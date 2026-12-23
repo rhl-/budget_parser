@@ -449,6 +449,18 @@
   "bytes": 508407,
   "sha256": "d6f3965d33ab547a0455c8394deaf21d3db4656ea4290c87c110c10d315c38f9"
  },
+ "county/boundaries-154.json": {
+  "url": "https://giswww.westchestergov.com/arcgis/rest/services/Datahub_Boundaries/MapServer/154/query?where=1%3D1&outFields=*&outSR=2263&f=geojson",
+  "fetched": "2026-12-23",
+  "bytes": 2679407,
+  "sha256": "6eb87493f04ade50137fbaed7997baa18cac722f582d09e7e8e1bd843514ca5a"
+ },
+ "county/boundaries-163.json": {
+  "url": "https://giswww.westchestergov.com/arcgis/rest/services/Datahub_Boundaries/MapServer/163/query?where=1%3D1&outFields=*&outSR=2263&f=geojson",
+  "fetched": "2026-12-23",
+  "bytes": 5233382,
+  "sha256": "cd9c002d47bb1108b31a5f332e6e38037070cad333b37479a4409eec5f82dcb2"
+ },
  "opendata/school-aid-0.json": {
   "url": "https://data.ny.gov/resource/9pb8-dg53.json?%24where=county%3D%27Westchester%27&%24order=%3Aid&%24limit=50000&%24offset=0",
   "fetched": "2026-12-23",

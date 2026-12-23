@@ -3,20 +3,29 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import shutil
+from collections import Counter
 from pathlib import Path
 
 import jinja2
 import polars as pl
 
+from .places import slug
+
 HERE = Path(__file__).parent
-CODES = {c: pl.String for c in ("muni_code", "beds_code", "tax_school_code", "tax_swis_prefix",
+CODES = {c: pl.String for c in ("account", "muni_code", "beds_code", "tax_school_code", "tax_swis_prefix",
                                 "swis_code", "school_code", "function", "object")}
-# Places whose pages have been reviewed: each municipality with its main school district.
-PUBLISHED = {
-    "city-of-new-rochelle": {"title": "City of New Rochelle", "short": "City", "district": "new-rochelle-city-school-district"},
-    "new-rochelle-city-school-district": {"title": "New Rochelle schools", "short": "School district", "town": "city-of-new-rochelle"},
-}
+KINDS = {"city": "City", "town": "Town", "village": "Village"}
+# Codes that cover several lines with names of their own.
+FUNCTIONS = {"A1710": "Administration", "A9785": "Installment Purchase Debt", "A9788": "Leases",
+             "A9901": "Transfers to Other Funds", "A9950": "Transfers to Capital Funds"}
+# A town and village that cover the same ground share one entry in the menu.
+SHARED = ("harrison", "mount-kisco", "scarsdale")
+# Everyone here also lives in a village, whose tax is missing from the state's rate table.
+NO_TAX_ESTIMATE = {"town-of-harrison", "town-of-mount-kisco", "town-of-pelham", "town-of-rye", "town-of-scarsdale"}
+# Villages that lie in a second town besides the one in their state code.
+ALSO_IN = {"village-of-briarcliff-manor": "town-of-mount-pleasant", "village-of-mamaroneck": "town-of-rye"}
 HOME_VALUE = 700_000
 
 # First match wins, by the start of the state function code.
@@ -80,25 +89,34 @@ def category(code: str) -> str:
     return next(name for prefix, name in SCHOOL_CATEGORIES if code.startswith(prefix))
 
 
-def tax_bill(levies: pl.DataFrame, town: dict, school: dict) -> dict:
-    rows = levies.filter(
-        pl.col("swis_code").str.starts_with(town["tax_swis_prefix"])
-        & (pl.col("school_code") == school["tax_school_code"])
-        & (pl.col("rate_basis") == "Full Value")
-    ).sort("fiscal_year_ending").tail(2).to_dicts()
-    before, now = rows
-    if now["fiscal_year_ending"] - before["fiscal_year_ending"] != 1:
-        raise ValueError(f"{town['place']}: tax years are not consecutive")
-    parts = [
-        {"name": name, "rate": now[f"{key}_rate"], "levy": now[f"{key}_levy"],
-         "moved": moved(now[f"{key}_levy"], before[f"{key}_levy"]),
-         "amount": now[f"{key}_rate"] * HOME_VALUE / 1000}
-        for key, name in (("school", "Schools"), ("municipal", town["kind"].capitalize()), ("county", "County"))
-    ]
-    total = sum(p["amount"] for p in parts)
-    for p in parts:
-        p["share"] = p["amount"] / total * 100
-    return {"year": now["fiscal_year_ending"], "parts": parts, "total": total, "value": HOME_VALUE}
+def tax_bills(levies: pl.DataFrame, pairs: list[tuple[dict, dict]]) -> dict | None:
+    """Rates for each pair of town and school district a reader can choose from."""
+    bills = []
+    for town, school in pairs:
+        rows = levies.filter(
+            pl.col("swis_code").str.starts_with(town["tax_swis_prefix"])
+            & (pl.col("school_code") == school["tax_school_code"])
+            & (pl.col("rate_basis") == "Full Value")
+        ).sort("fiscal_year_ending").tail(2).to_dicts()
+        keys = (("school", "Schools"), ("municipal", KINDS[town["kind"]]), ("county", "County"))
+        if town["place"] in NO_TAX_ESTIMATE or not rows or not all(rows[-1][f"{k}_rate"] for k, _ in keys):
+            continue
+        now = rows[-1]
+        before = next((r for r in rows if r["fiscal_year_ending"] == now["fiscal_year_ending"] - 1), None)
+        parts = []
+        for key, name in keys:
+            levy, old = now[f"{key}_levy"], before and before[f"{key}_levy"]
+            parts.append({"name": name, "rate": now[f"{key}_rate"], "levy": short(levy),
+                          "moved": moved(levy, old) if old else ""})
+        bills.append({"label": f"{town['name']}, {school['title']}", "town": town["base"],
+                      "year": now["fiscal_year_ending"], "size": now["school_levy"], "parts": parts})
+    if not bills:
+        return None
+    newest = max(b["year"] for b in bills)
+    bills = sorted((b for b in bills if b["year"] == newest), key=lambda b: -b["size"])
+    first = [p["rate"] * HOME_VALUE / 1000 for p in bills[0]["parts"]]
+    return {"year": newest, "bills": bills, "value": HOME_VALUE, "amounts": first, "total": sum(first),
+            "has_town": any(b["parts"][1]["name"] == "Town" for b in bills), "data": json.dumps(bills)}
 
 
 def history(filings: pl.DataFrame, code: str) -> list[dict]:
@@ -113,7 +131,7 @@ def line_chart(rows: list[dict], series: list[tuple[str, str]]) -> dict:
     """Coordinates for the template, in a 720 by 300 box."""
     left, right, top, bottom, width, height = 52, 12, 14, 28, 720, 300
     peak = max(r[key] for r in rows for key, _ in series)
-    step = next(s for s in (10e6, 20e6, 25e6, 50e6, 100e6, 250e6, 500e6, 1e9) if peak / s <= 6)
+    step = next(s for s in (0.2e6, 0.5e6, 1e6, 2e6, 5e6, 10e6, 20e6, 50e6, 100e6, 200e6, 500e6, 1e9) if peak / s <= 6)
     ceiling = step * (int(peak / step) + 1)
     first, last = rows[0]["year"], rows[-1]["year"]
 
@@ -123,12 +141,20 @@ def line_chart(rows: list[dict], series: list[tuple[str, str]]) -> dict:
     def y(value):
         return round(top + (1 - value / ceiling) * (height - top - bottom), 1)
 
+    # Break the line where a year was never reported.
+    runs = [[rows[0]]]
+    for row in rows[1:]:
+        if row["year"] - runs[-1][-1]["year"] > 1:
+            runs.append([])
+        runs[-1].append(row)
+
     return {
         "width": width, "height": height, "left": left, "right": width - right, "base": y(0), "top": top,
-        "ticks": [{"y": y(i * step), "label": f"${i * step / 1e6:,.0f}M" if i else "$0"}
+        "ticks": [{"y": y(i * step), "label": f"${i * step / 1e6:,g}M" if i else "$0"}
                   for i in range(int(ceiling / step) + 1)],
         "years": [{"x": x(r["year"]), "label": r["year"]} for r in rows if (last - r["year"]) % 2 == 0],
-        "lines": [{"name": name, "points": [(x(r["year"]), y(r[key])) for r in rows]} for key, name in series],
+        "lines": [{"name": name, "last": (x(last), y(rows[-1][key])),
+                   "runs": [[(x(r["year"]), y(r[key])) for r in run] for run in runs]} for key, name in series],
         "data": json.dumps([{"x": x(r["year"]), "year": r["year"],
                              "values": [[name, money(r[key]), y(r[key])] for key, name in series]} for r in rows]),
     }
@@ -185,11 +211,12 @@ def actual_spending(finances: pl.DataFrame, code: str) -> dict:
                            & (pl.col("group") != "Other Uses"))
     year = rows["year"].max()
     sums = {(g, y): a for g, y, a in rows.group_by("group", "year").agg(pl.col("amount").sum()).iter_rows()}
+    compare = any(y == year - 1 for _, y in sums)
     names = {g for g, y in sums if y in (year, year - 1)}
     groups = [{"name": g.capitalize(), "now": sums.get((g, year), 0), "before": sums.get((g, year - 1), 0)} for g in names]
     groups.sort(key=lambda g: -g["now"])
     return {"year": str(year), "before_year": str(year - 1), "groups": with_bars(groups),
-            "total": sum(g["now"] for g in groups), "before_total": sum(g["before"] for g in groups)}
+            "compare": compare, "total": sum(g["now"] for g in groups), "before_total": sum(g["before"] for g in groups)}
 
 
 def foundation_aid(aid: pl.DataFrame, beds: str) -> dict | None:
@@ -200,17 +227,96 @@ def foundation_aid(aid: pl.DataFrame, beds: str) -> dict | None:
     return {"year": r["school_year"], "amount": r["amount"], "moved": moved(r["amount"], r["base_year_amount"])}
 
 
+def account_spending(spending: pl.DataFrame, codes: pl.DataFrame, beds: str) -> dict | None:
+    """The newest two years of a district's general fund, by state function code."""
+    rows = spending.filter(pl.col("beds_code") == beds)
+    if rows.is_empty():
+        return None
+    year = rows["year"].max()
+    names = dict(codes.filter(pl.col("function").is_not_null()).select(
+        pl.col("account").str.extract(r"^(AL?\d+)"), "function").rows()) | FUNCTIONS
+    sums = dict(((code, y), v) for code, y, v in rows.group_by(
+        pl.col("account").str.extract(r"^(AL?\d+)").alias("code"), "year").agg(pl.col("amount").sum()).rows())
+    lines = [{"code": code, "name": names[code], "now": sums.get((code, year), 0), "before": sums.get((code, year - 1), 0)}
+             for code in sorted({c for c, y in sums if y >= year - 1})]
+    return {"year": year, "lines": lines, "total": sum(r["now"] for r in lines), "before_total": sum(r["before"] for r in lines)}
+
+
+def base_name(name: str) -> str:
+    """'Village of Croton-On-Hudson' becomes 'Croton-on-Hudson'."""
+    return re.sub(r"^(City|Town|Village|County) of ", "", name).replace("-On-", "-on-")
+
+
+def district_title(name: str) -> str:
+    name = name.replace("Union Free School District Of The ", "")
+    return re.sub(r"( Union Free| Central| City)? School District$", "", name).replace("-On-", "-on-") + " schools"
+
+
+def menu(places: dict, districts: dict[str, list[str]]) -> list[dict]:
+    """One entry for each municipality, holding its governments and its schools."""
+    entries: dict[str, dict] = {}
+    names = Counter(p["base"] for p in places.values() if p["kind"] in KINDS)
+    for place in places.values():
+        if place["kind"] not in KINDS:
+            continue
+        shared = slug(place["base"]) in SHARED
+        label = place["base"]
+        if names[label] > 1 and not shared:
+            label += f" ({place['kind']})"
+        entry = entries.setdefault(label, {"label": label, "governments": [], "schools": []})
+        entry["governments"].append({"place": place["place"], "label": f"{KINDS[place['kind']]} government"})
+        for school in districts[place["place"]]:
+            if school not in [s["place"] for s in entry["schools"]]:
+                entry["schools"].append({"place": school, "label": places[school]["title"]})
+    return sorted(entries.values(), key=lambda e: e["label"])
+
+
+def comparison(places: dict, histories: dict[str, list[dict]]) -> list[dict]:
+    """Every place's latest reported spending, grouped by kind."""
+    groups = []
+    for kind, title, unit in (("city", "Cities", "population"), ("town", "Towns", "population"),
+                              ("village", "Villages", "population"), ("school", "School districts", "enrollment")):
+        rows = []
+        for place in places.values():
+            if place["kind"] == kind and histories[place["place"]]:
+                last = histories[place["place"]][-1]
+                each = last["total_expenditures"] / last[unit] if last[unit] else None
+                rows.append({"place": place, "year": last["year"], "spending": last["total_expenditures"], "each": each})
+        rows.sort(key=lambda r: -r["spending"])
+        groups.append({"title": title, "rows": rows, "unit": "student" if unit == "enrollment" else "resident",
+                       "newest": max(r["year"] for r in rows)})
+    return groups
+
+
 def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) -> None:
     def table(name):
         return pl.read_csv(data / f"{name}.csv", schema_overrides=CODES, infer_schema_length=None)
 
-    places = {r["place"]: r for r in table("places").iter_rows(named=True)}
-    filings, finances, levies, aid = (table(n) for n in ("filings", "finances", "tax_levies", "school_aid"))
+    filings, finances, levies, aid, villages = (
+        table(n) for n in ("filings", "finances", "tax_levies", "school_aid", "village_districts"))
+    spending, dictionary = (pl.read_csv(data / "accounts" / f"{n}.csv", schema_overrides=CODES) for n in ("spending", "codes"))
+    places = {}
+    for row in table("places").iter_rows(named=True):
+        title = district_title(row["name"]) if row["kind"] == "school" else row["name"].replace("-On-", "-on-")
+        places[row["place"]] = {**row, "title": title, "base": base_name(row["name"])}
+    county = next(p for p in places.values() if p["kind"] == "county")
+    county["title"] = "Westchester County"
     reports = {(r["place"], r["budget_year"]): r for r in json.loads((data / "budgets/report.json").read_text())}
     sources = json.loads((data / "sources.json").read_text())
-    fetched = max(s["fetched"] for s in sources.values())
     with manifest.open() as handle:
         documents = list(csv.DictReader(handle))
+
+    # Which districts serve each municipality, largest share of the taxes or land first.
+    by_code = {p["tax_school_code"]: slug_ for slug_, p in places.items() if p["tax_school_code"]}
+    newest = levies.filter(pl.col("fiscal_year_ending") == pl.col("fiscal_year_ending").max()).sort("school_levy", descending=True)
+    districts = {}
+    for slug_, place in places.items():
+        if place["kind"] in ("city", "town"):
+            codes = newest.filter(pl.col("swis_code").str.starts_with(place["tax_swis_prefix"]))["school_code"]
+            districts[slug_] = [by_code[c] for c in codes if c in by_code]
+        elif place["kind"] == "village":
+            districts[slug_] = villages.filter(pl.col("village") == slug_)["district"].to_list()
+    towns_by_code = {p["muni_code"][4:7]: slug_ for slug_, p in places.items() if p["kind"] == "town"}
 
     if out.exists():
         shutil.rmtree(out)
@@ -218,43 +324,59 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
     shutil.copytree(HERE / "static", out / "static")
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(HERE / "templates"), autoescape=True,
                              trim_blocks=True, lstrip_blocks=True, undefined=jinja2.StrictUndefined)
-    env.filters.update(money=money, short=short, uncap=lambda t: t[:1].lower() + t[1:], dollars=lambda v: f"{'-' if v < 0 else ''}${abs(v):,.0f}")
-    env.globals.update(percent=percent, moved=moved, fetched=fetched)
+    env.filters.update(money=money, short=short, uncap=lambda t: t[:1].lower() + t[1:],
+                       dollars=lambda v: "not reported" if v is None else f"{'-' if v < 0 else ''}${abs(v):,.0f}")
+    entries = menu(places, districts)
+    listed = {s["place"] for e in entries for s in e["schools"]}
+    others = [{"place": p["place"], "label": p["title"]} for p in places.values()
+              if p["kind"] == "school" and p["place"] not in listed]
+    histories = {slug_: history(filings, p["muni_code"]) for slug_, p in places.items()}
+    env.globals.update(percent=percent, moved=moved, fetched=max(s["fetched"] for s in sources.values()),
+                       menu=entries, others=others, url=lambda slug_: "index.html" if slug_ == county["place"] else f"{slug_}.html")
 
-    pages = []
-    for slug, info in PUBLISHED.items():
-        place = places[slug]
+    for slug_, place in places.items():
         is_school = place["kind"] == "school"
-        school = place if is_school else places[info["district"]]
-        town = places[info["town"]] if is_school else place
-        other = info["town"] if is_school else info["district"]
+        if is_school:
+            serves = sorted((m for m, ds in districts.items() if slug_ in ds), key=lambda m: places[m]["base"])
+            pairs = [(places[m], place) for m in serves if places[m]["tax_swis_prefix"]]
+        else:
+            serves = []
+            pairs = [(place, places[d]) for d in districts.get(slug_, [])] if place["tax_swis_prefix"] else []
         docs = []
-        for doc in sorted((d for d in documents if d["place"] == slug), key=lambda d: d["budget_year"], reverse=True):
+        for doc in sorted((d for d in documents if d["place"] == slug_), key=lambda d: d["budget_year"], reverse=True):
             name = Path(doc["path"]).name
             if pdf_base:
-                url = pdf_base + name
+                link = pdf_base + name
             else:
                 (out / "documents").mkdir(exist_ok=True)
                 shutil.copy(manifest.parent / doc["path"], out / "documents" / name)
-                url = f"documents/{name}"
-            docs.append({**doc, **reports[slug, doc["budget_year"]], "url": url})
+                link = f"documents/{name}"
+            docs.append({**doc, **reports[slug_, doc["budget_year"]], "url": link})
         read = [d for d in docs if d["verified"]]
-        years = history(filings, place["muni_code"])
+        years = histories[slug_]
+        towns = []
+        if place["kind"] == "village" and slug(place["base"]) not in SHARED:
+            towns = [towns_by_code[place["muni_code"][4:7]]] + ([ALSO_IN[slug_]] if slug_ in ALSO_IN else [])
         page = {
-            "slug": slug, "title": info["title"], "place": place, "is_school": is_school,
-            "other": {"slug": other, "title": PUBLISHED[other]["title"]},
-            "tax": tax_bill(levies, town, school), "town": town,
-            "documents": docs, "budget": school_budget(data, slug, read[0]) if read else None,
-            "actual": None if read else actual_spending(finances, place["muni_code"]),
+            "slug": slug_, "title": place["title"], "place": place, "is_school": is_school,
+            "is_county": place is county, "districts": [places[d] for d in districts.get(slug_, [])],
+            "serves": [places[m] for m in serves], "towns": [places[t] for t in towns],
+            "entries": [e["label"] for e in entries
+                        if slug_ in [x["place"] for x in e["governments"] + e["schools"]]],
+            "tax": tax_bills(levies, pairs), "documents": docs,
+            "budget": school_budget(data, slug_, read[0]) if read and is_school else None,
+            "actual": actual_spending(finances, place["muni_code"]),
+            "accounts": account_spending(spending, dictionary, place["beds_code"]) if place["beds_code"] else None,
             "history": years, "first": years[0], "last": years[-1],
             "chart": line_chart(years, [("total_expenditures", "Spending"), ("total_revenues", "Revenue")]),
-            "aid": foundation_aid(aid, place["beds_code"]) if is_school else None,
+            "aid": foundation_aid(aid, place["beds_code"]) if place["beds_code"] else None,
+            "late": years[-1]["year"] < comptroller_year(filings),
+            "comparison": comparison(places, histories) if place is county else None,
         }
-        spending = page["budget"] or page["actual"]
-        page["summary"] = (
-            f"{'Budget' if page['budget'] else 'Actual spending'} for {spending['year']}: "
-            f"{money(spending['total'])}, {moved(spending['total'], spending['before_total'])} from {spending['before_year']}."
-        )
-        (out / f"{slug}.html").write_text(env.get_template("place.html").render(page=page))
-        pages.append(page)
-    (out / "index.html").write_text(env.get_template("index.html").render(pages=pages, total=len(places)))
+        (out / env.globals["url"](slug_)).write_text(env.get_template("place.html").render(page=page))
+
+
+def comptroller_year(filings: pl.DataFrame) -> int:
+    """The newest year that most places have reported."""
+    filed = filings.filter(pl.col("filed")).group_by("year").len()
+    return filed.filter(pl.col("len") > filings["muni_code"].n_unique() / 2)["year"].max()

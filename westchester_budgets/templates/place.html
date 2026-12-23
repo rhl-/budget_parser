@@ -1,16 +1,16 @@
 {% extends "base.html" %}
-{% block title %}{{ page.title }} | Westchester Budgets{% endblock %}
-{% block description %}{{ page.summary }}{% endblock %}
+{% block title %}{{ page.title }}{% if not page.is_county %} | Westchester Budgets{% else %} budgets{% endif %}{% endblock %}
+{% block description %}Taxes, spending and budgets for {{ page.title }}, from public records.{% endblock %}
 {% macro change_cell(now, before) %}<td class="n">{{ (now - before) | short(true) }}</td><td class="n opt">{{ percent(now, before) if before else "new" }}</td>{% endmacro %}
-{% macro category_table(groups, spending) %}
+{% macro category_table(groups, spending, compare=true) %}
 <table class="bars">
-<thead><tr><th>Category</th><th class="opt"><span class="hide">Relative size</span></th><th class="n">{{ spending.year }}</th><th class="n">Change</th><th class="n opt">Percent</th></tr></thead>
+<thead><tr><th>Category</th><th class="opt"><span class="hide">Relative size</span></th><th class="n">{{ spending.year }}</th>{% if compare %}<th class="n">Change</th><th class="n opt">Percent</th>{% endif %}</tr></thead>
 <tbody>
 {% for g in groups %}
-<tr><th scope="row">{{ g.name }}</th><td class="opt"><span class="bar" style="width:{{ '%.1f' | format(g.bar) }}%"></span></td><td class="n">{{ g.now | short }}</td>{{ change_cell(g.now, g.before) }}</tr>
+<tr><th scope="row">{{ g.name }}</th><td class="opt"><span class="bar" style="width:{{ '%.1f' | format(g.bar) }}%"></span></td><td class="n">{{ g.now | short }}</td>{% if compare %}{{ change_cell(g.now, g.before) }}{% endif %}</tr>
 {% endfor %}
 </tbody>
-<tfoot><tr><th scope="row">Total</th><td class="opt"></td><td class="n">{{ spending.total | short }}</td>{{ change_cell(spending.total, spending.before_total) }}</tr></tfoot>
+<tfoot><tr><th scope="row">Total</th><td class="opt"></td><td class="n">{{ spending.total | short }}</td>{% if compare %}{{ change_cell(spending.total, spending.before_total) }}{% endif %}</tr></tfoot>
 </table>
 {% endmacro %}
 {% block body %}
@@ -21,30 +21,44 @@
 <p>The {{ b.year }} budget is <strong>{{ b.total | money }}</strong>, {{ moved(b.total, b.before_total) }} from the year before.
 {% if b.changes.up %}The largest increase is {{ b.changes.up[0].name | uncap }}, up {{ (b.changes.up[0].now - b.changes.up[0].before) | money }}.{% endif %}</p>
 {% else %}
-<p>Actual spending in {{ a.year }} was <strong>{{ a.total | money }}</strong>, {{ moved(a.total, a.before_total) }} from the year before.</p>
+<p>Actual spending in {{ a.year }} was <strong>{{ a.total | money }}</strong>{% if a.compare %}, {{ moved(a.total, a.before_total) }} from the year before{% endif %}.</p>
 {% endif %}
-<p class="also">See also: <a href="{{ page.other.slug }}.html">{{ page.other.title }}</a></p>
+{% if page.is_county %}<p class="also">Choose a municipality from the menu to see its government and its schools.</p>{% endif %}
+{% if page.districts %}<p class="also">Schools: {% for d in page.districts %}<a href="{{ url(d.place) }}">{{ d.title }}</a>{{ ", " if not loop.last }}{% endfor %}</p>{% endif %}
+{% if page.towns %}<p class="also">Residents also pay taxes to the {% for d in page.towns %}<a href="{{ url(d.place) }}">{{ d.title }}</a>{{ " or the " if not loop.last }}{% endfor %}{{ ", depending on where they live" if page.towns | length > 1 }}.</p>{% endif %}
+{% if page.serves %}<p class="also">Serves all or part of: {% for d in page.serves %}<a href="{{ url(d.place) }}">{{ d.title }}</a>{{ ", " if not loop.last }}{% endfor %}</p>{% endif %}
 </div>
 <main>
 
-<section class="band" id="tax">
+{% if page.late %}
+<section class="band"><p><strong>The newest report in the state's files is for {{ page.last.year }}.</strong> Most places have reported later years.</p></section>
+{% endif %}
+{% if t %}
+<section class="band" id="tax" data-bills="{{ t.data }}">
 <h2>What a homeowner pays</h2>
-<p><label for="home-value">Market value of the home</label>
-<input id="home-value" inputmode="numeric" autocomplete="off" value="{{ '{:,}'.format(t.value) }}"></p>
+<div class="fields">
+{% if t.bills | length > 1 %}
+<p><label for="tax-place">Location</label><select id="tax-place">{% for x in t.bills %}<option value="{{ loop.index0 }}">{{ x.label }}</option>{% endfor %}</select></p>
+{% endif %}
+<p><label for="home-value">Market value of the home</label><input id="home-value" inputmode="numeric" autocomplete="off" value="{{ '{:,}'.format(t.value) }}"></p>
+</div>
 <p class="hero"><span id="tax-total">{{ t.total | dollars }}</span> <small>a year at {{ t.year }} rates</small></p>
 <div class="split" aria-hidden="true">
-{% for p in t.parts %}<span class="s{{ loop.index }}" style="flex-grow:{{ '%.2f' | format(p.share) }}">{{ '%.0f' | format(p.share) }}%</span>{% endfor %}
+{% for v in t.amounts %}<span class="s{{ loop.index }}" style="flex-grow:{{ '%.2f' | format(v / t.total * 100) }}">{{ '%.0f' | format(v / t.total * 100) }}%</span>{% endfor %}
 </div>
 <table>
-<thead><tr><th>Goes to</th><th class="n">This home</th><th class="n">Total collected from {{ page.town.name | replace("City of ", "") }}</th></tr></thead>
+<thead><tr><th>Goes to</th><th class="n">This home</th><th class="n">Raised from <span id="tax-town">{{ t.bills[0].town }}</span></th></tr></thead>
 <tbody>
-{% for p in t.parts %}
-<tr><th scope="row"><i class="s{{ loop.index }}"></i>{{ p.name }}</th><td class="n" data-rate="{{ p.rate }}">{{ p.amount | dollars }}</td><td class="n">{{ p.levy | short }}<small>{{ p.moved }}</small></td></tr>
+{% for p in t.bills[0].parts %}
+<tr><th scope="row"><i class="s{{ loop.index }}"></i>{{ p.name }}</th><td class="n">{{ t.amounts[loop.index0] | dollars }}</td><td class="n"><span>{{ p.levy }}</span><small>{{ p.moved }}</small></td></tr>
 {% endfor %}
 </tbody>
 </table>
-<p class="note">An estimate before STAR and other exemptions, using the state's {{ t.year }} full-value tax rates. Your bill uses the value on the assessment roll. Special districts are not included.</p>
+<p class="note">An estimate before STAR and other exemptions, using the state's {{ t.year }} full-value tax rates. Your bill uses the value on the assessment roll. Special districts are not included.{% if t.has_town %} Town figures are for homes outside a village. Homes in a village also pay village tax, and may pay a different town rate.{% endif %}</p>
 </section>
+{% elif not page.is_county and (page.districts or page.serves) %}
+<section class="band"><h2>What a homeowner pays</h2><p>There is no estimate here yet, because the state's tax rate table does not include village taxes.</p></section>
+{% endif %}
 
 {% if b %}
 <section class="band" id="budget">
@@ -88,7 +102,7 @@
 {% else %}
 <section class="band" id="spending">
 <h2>Where the money went in {{ a.year }}</h2>
-{{ category_table(a.groups, a) }}
+{{ category_table(a.groups, a, a.compare) }}
 <p class="note">Actual spending reported to the State Comptroller, including building projects and grants. The adopted budget is not on this site yet.</p>
 </section>
 {% endif %}
@@ -99,13 +113,13 @@
 <p>Actual spending went from {{ f.total_expenditures | money }} in {{ f.year }} to {{ l.total_expenditures | money }} in {{ l.year }}, {{ moved(l.total_expenditures, f.total_expenditures) }}. These figures are not adjusted for inflation.</p>
 {% if page.is_school %}
 <dl class="facts">
-<div><dt>Students, {{ l.year }}</dt><dd>{{ '{:,}'.format(l.enrollment) }}</dd><dd>{{ '{:,}'.format(f.enrollment) }} in {{ f.year }}</dd></div>
-<div><dt>Spending per student, {{ l.year }}</dt><dd>{{ (l.total_expenditures / l.enrollment) | dollars }}</dd><dd>{{ (f.total_expenditures / f.enrollment) | dollars }} in {{ f.year }}</dd></div>
+{% if l.enrollment %}<div><dt>Students, {{ l.year }}</dt><dd>{{ '{:,}'.format(l.enrollment) }}</dd><dd>{% if f.enrollment %}{{ '{:,}'.format(f.enrollment) }} in {{ f.year }}{% endif %}</dd></div>
+<div><dt>Spending per student, {{ l.year }}</dt><dd>{{ (l.total_expenditures / l.enrollment) | dollars }}</dd><dd>{% if f.enrollment %}{{ (f.total_expenditures / f.enrollment) | dollars }} in {{ f.year }}{% endif %}</dd></div>{% endif %}
 {% if page.aid %}<div><dt>State Foundation Aid, {{ page.aid.year }}</dt><dd>{{ page.aid.amount | money }}</dd><dd>{{ page.aid.moved }} from the year before</dd></div>{% endif %}
 </dl>
 {% else %}
 <dl class="facts">
-<div><dt>Spending per resident, {{ l.year }}</dt><dd>{{ (l.total_expenditures / l.population) | dollars }}</dd><dd>using the 2020 census</dd></div>
+{% if l.population %}<div><dt>Spending per resident, {{ l.year }}</dt><dd>{{ (l.total_expenditures / l.population) | dollars }}</dd><dd>for {{ '{:,}'.format(l.population) }} residents</dd></div>{% endif %}
 <div><dt>Debt outstanding, {{ l.year }}</dt><dd>{{ l.debt_outstanding | money }}</dd><dd>{{ f.debt_outstanding | money }} in {{ f.year }}</dd></div>
 </dl>
 {% endif %}
@@ -117,7 +131,7 @@
 {% endfor %}
 {% for y in c.years %}<text x="{{ y.x }}" y="{{ c.height - 6 }}" text-anchor="{{ 'end' if loop.last else 'middle' }}">{{ y.label }}</text>{% endfor %}
 <line class="cross" y1="{{ c.top }}" y2="{{ c.base }}" hidden/>
-{% for s in c.lines %}<polyline class="l{{ loop.index }}" points="{% for x, y in s.points %}{{ x }},{{ y }} {% endfor %}"/><circle class="d{{ loop.index }}" r="4.5" cx="{{ s.points[-1][0] }}" cy="{{ s.points[-1][1] }}"/>
+{% for s in c.lines %}{% set n = loop.index %}{% for run in s.runs %}<polyline class="l{{ n }}" points="{% for x, y in run %}{{ x }},{{ y }} {% endfor %}"/>{% endfor %}<circle class="d{{ n }}" r="4.5" cx="{{ s.last[0] }}" cy="{{ s.last[1] }}"/>
 {% endfor %}
 </svg><div class="tip" hidden></div></figure>
 <details><summary>Every year as a table</summary>
@@ -127,6 +141,36 @@
 <p class="note">From reports to the State Comptroller. {% if page.is_school %}They include grants and building projects, so they are larger than the yearly budget. A school year is labeled by the year it ends.{% endif %} Spending can be higher than revenue when projects are paid for with borrowed money, because borrowing is not counted as revenue.</p>
 </section>
 
+{% if page.accounts %}{% set g = page.accounts %}
+<section class="band" id="codes">
+<h2>General fund by state code</h2>
+<p>Every New York district reports its spending under the same state codes. In the year ending June {{ g.year }}, this district's general fund spent {{ g.total | money }}.</p>
+<details class="group"><summary>Every code, {{ g.year - 1 }} and {{ g.year }}</summary>
+<table>
+<thead><tr><th>Function</th><th class="n opt">{{ g.year - 1 }}</th><th class="n">{{ g.year }}</th><th class="n">Change</th></tr></thead>
+<tbody>{% for r in g.lines %}<tr><th scope="row">{{ r.name }}<small>{{ r.code }}</small></th><td class="n opt">{{ r.before | short }}</td><td class="n">{{ r.now | short }}</td><td class="n">{{ (r.now - r.before) | short(true) }}</td></tr>
+{% endfor %}</tbody>
+<tfoot><tr><th scope="row">Total</th><td class="n opt">{{ g.before_total | short }}</td><td class="n">{{ g.total | short }}</td><td class="n">{{ (g.total - g.before_total) | short(true) }}</td></tr></tfoot>
+</table></details>
+<p class="note">The codes change over time, and districts do not always start using a new one in the same year. Separate codes for security and for English language learners began in the year ending June 2019. A jump in one code can be a change in bookkeeping, so check the codes near it.</p>
+</section>
+{% endif %}
+
+{% if page.comparison %}
+<section class="band" id="compare">
+<h2>Every government and school district</h2>
+<p>Actual spending in the latest year each one has reported. Towns and villages overlap and provide different services, so compare places of the same kind, and do not add the lists together.</p>
+{% for g in page.comparison %}
+<details class="group"{{ " open" if loop.first }}><summary>{{ g.title }}</summary>
+<table>
+<thead><tr><th>Name</th><th class="n">Spending</th><th class="n">Per {{ g.unit }}</th></tr></thead>
+<tbody>{% for r in g.rows %}<tr><th scope="row"><a href="{{ url(r.place.place) }}">{{ r.place.title }}</a>{% if r.year != g.newest %}<small>{{ r.year }}</small>{% endif %}</th><td class="n">{{ r.spending | short }}</td><td class="n">{{ r.each | dollars if r.each else "" }}</td></tr>
+{% endfor %}</tbody>
+</table></details>
+{% endfor %}
+</section>
+{% endif %}
+
 <section class="band" id="documents">
 <h2>Documents and sources</h2>
 {% if page.documents %}
@@ -134,7 +178,8 @@
 {% if d.notes %}<details><summary>{{ d.notes | length }} notes about the book</summary><ul>{% for n in d.notes %}<li>{{ n }}</li>{% endfor %}</ul></details>{% endif %}</li>{% endfor %}</ul>
 {% endif %}
 <ul>
-<li>Tax rates and levies: <a href="https://data.ny.gov/d/iq85-sdzs">Open NY</a></li>
+{% if t %}<li>Tax rates and levies: <a href="https://data.ny.gov/d/iq85-sdzs">Open NY</a></li>{% endif %}
+{% if page.accounts %}<li>General fund by state code: <a href="https://stateaid.nysed.gov/st3/st3data.htm">State Education Department</a></li>{% endif %}
 <li>Actual spending, revenue and debt: <a href="https://wwe1.osc.state.ny.us/localgov/findata/financial-data-for-local-governments.cfm">State Comptroller</a></li>
 {% if page.aid %}<li>State aid: <a href="https://data.ny.gov/d/9pb8-dg53">Open NY</a></li>{% endif %}
 </ul>

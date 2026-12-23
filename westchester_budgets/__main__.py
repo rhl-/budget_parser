@@ -11,7 +11,7 @@ from urllib.error import HTTPError
 
 import polars as pl
 
-from . import comptroller, opendata, places, site
+from . import boundaries, comptroller, opendata, places, site, st3
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -124,6 +124,7 @@ def data(args) -> int:
     amounts = pl.DataFrame(amounts, schema=comptroller.SCHEMA)
     filings = pl.DataFrame(filings, schema=comptroller.FILING_SCHEMA)
     listing = places.build(filings, aid, levies)
+    villages = boundaries.village_districts(fetcher, listing)
 
     args.out.mkdir(parents=True, exist_ok=True)
     keys = ["muni_code", "year"]
@@ -133,12 +134,51 @@ def data(args) -> int:
         "finances": amounts.drop("kind", "name").sort(*keys, "side", "group", "category"),
         "school_aid": aid,
         "tax_levies": levies,
+        "village_districts": villages,
     }
     for name, table in tables.items():
         table.write_csv(args.out / f"{name}.csv")
         print(f"{name}: {len(table):,} rows")
     (args.out / "problems.json").write_text(json.dumps(problems, indent=1) + "\n")
     fetcher.write_sources(args.out / "sources.json")
+    for line in problems:
+        print("note:", line)
+    return 0
+
+
+def _read_accounts(job):
+    year, data, book, districts = job
+    codes = st3.dictionary(book)
+    return year, codes, *st3.read(data, codes, year, districts)
+
+
+def accounts(args) -> int:
+    """Download every district's spending by state account code, with the code dictionary."""
+    fetcher = Fetcher(args.raw)
+    listing = pl.read_csv(args.out / "places.csv", infer_schema=False).drop_nulls("beds_code")
+    districts = set(listing["beds_code"])
+    page, _ = fetcher.get("st3/index.html", st3.PAGE)
+    files = [(f"st3/{year}-{kind}{Path(url).suffix}", url)
+             for year, pair in st3.links(page.read_text(errors="replace")).items() for kind, url in pair.items()]
+    with ThreadPoolExecutor(4) as pool:
+        paths = dict(zip([name for name, _ in files], pool.map(lambda f: fetcher.get(*f)[0], files)))
+    years = sorted({int(Path(name).name[:4]) for name in paths})
+    jobs = [(y, *(next(p for n, p in paths.items() if n.startswith(f"st3/{y}-{k}")) for k in ("data", "dictionary")), districts)
+            for y in years]
+    books, rows, problems = {}, [], []
+    with ProcessPoolExecutor() as pool:
+        for year, codes, r, p in pool.map(_read_accounts, jobs):
+            books[year] = codes
+            rows += r
+            problems += p
+    out = args.out / "accounts"
+    out.mkdir(parents=True, exist_ok=True)
+    spending = pl.DataFrame(rows, schema=st3.SCHEMA).sort("beds_code", "year", "item")
+    spending.write_csv(out / "spending.csv")
+    st3.code_table(books).write_csv(out / "codes.csv")
+    (out / "problems.json").write_text(json.dumps(problems, indent=1) + "\n")
+    fetcher.write_sources(out / "sources.json")
+    print(f"accounts: {len(spending):,} rows, {years[0]} to {years[-1]}")
     for line in problems:
         print("note:", line)
     return 0
@@ -165,6 +205,10 @@ def main() -> int:
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))
     p.set_defaults(run=data)
+    p = commands.add_parser("accounts", help="download school spending by state account code")
+    p.add_argument("--raw", type=Path, default=Path("raw"))
+    p.add_argument("--out", type=Path, default=Path("data"))
+    p.set_defaults(run=accounts)
     p = commands.add_parser("site", help="build the website from the data directory")
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--manifest", type=Path, default=Path("documents.csv"))

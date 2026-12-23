@@ -1,0 +1,485 @@
+item,account,first_year,last_year,description,function
+6,A1010.0,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - Board of Education - Total Board of Education,Board of Education
+1,A1010.16,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - Board of Education - Noninstructional Salaries,
+2,A1010.2,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - Board of Education - Equipment,
+3,A1010.4,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - Board of Education - Contractual and Other,
+4,A1010.45,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - Board of Education - Materials and Supplies,
+5,A1010.49,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - Board of Education - BOCES Services,
+11,A1040.0,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - District Clerk - Total District Clerk,District Clerk
+7,A1040.16,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - District Clerk - Noninstructional Salaries,
+8,A1040.2,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - District Clerk - Equipment,
+9,A1040.4,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - District Clerk - Contractual and Other,
+10,A1040.45,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - District Clerk - Materials and Supplies,
+16,A1060.0,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - District Meeting - Total District Meeting,District Meeting
+12,A1060.16,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - District Meeting - Noninstructional Salaries,
+13,A1060.2,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - District Meeting - Equipment,
+14,A1060.4,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - District Meeting - Contractual and Other,
+15,A1060.45,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - District Meeting - Materials and Supplies,
+363,A1060.49,2021,2025,GENERAL SUPPORT - BOARD OF EDUCATION - District Meeting - BOCES Services,
+23,A1240.0,2012,2025,GENERAL SUPPORT - CENTRAL ADMINISTRATION - Chief School Administrator - TOTAL CHIEF SCHOOL ADMINISTRATOR,Chief school administrator
+18,A1240.15,2012,2025,GENERAL SUPPORT - CENTRAL ADMINISTRATION - Chief School Administrator - Instructional Salaries,
+19,A1240.16,2012,2025,GENERAL SUPPORT - CENTRAL ADMINISTRATION - Chief School Administrator - Noninstructional Salaries,
+20,A1240.2,2012,2025,GENERAL SUPPORT - CENTRAL ADMINISTRATION - Chief School Administrator - Equipment,
+21,A1240.4,2012,2025,GENERAL SUPPORT - CENTRAL ADMINISTRATION - Chief School Administrator - Contractual and Other,
+22,A1240.45,2012,2025,GENERAL SUPPORT - CENTRAL ADMINISTRATION - Chief School Administrator - Materials and Supplies,
+30,A1310.0,2012,2025,GENERAL SUPPORT - FINANCE - Business Administration - Total Business Administration,Business Administration
+24,A1310.15,2012,2025,GENERAL SUPPORT - FINANCE - Business Administration - Instructional Salaries,
+25,A1310.16,2012,2025,GENERAL SUPPORT - FINANCE - Business Administration - Noninstructional Salaries,
+26,A1310.2,2012,2025,GENERAL SUPPORT - FINANCE - Business Administration - Equipment,
+27,A1310.4,2012,2025,GENERAL SUPPORT - FINANCE - Business Administration - Contractual and Other,
+28,A1310.45,2012,2025,GENERAL SUPPORT - FINANCE - Business Administration - Materials and Supplies,
+29,A1310.49,2012,2025,GENERAL SUPPORT - FINANCE - Business Administration - BOCES Services,
+35,A1320.0,2012,2025,GENERAL SUPPORT - FINANCE - Auditing - Total Auditing,Auditing
+31,A1320.16,2012,2025,GENERAL SUPPORT - FINANCE - Auditing - Noninstructional Salaries,
+32,A1320.2,2012,2025,GENERAL SUPPORT - FINANCE - Auditing - Equipment,
+33,A1320.4,2012,2025,GENERAL SUPPORT - FINANCE - Auditing - Contractual and Other,
+34,A1320.45,2012,2025,GENERAL SUPPORT - FINANCE - Auditing - Materials and Supplies,
+40,A1325.0,2012,2025,GENERAL SUPPORT - FINANCE - Treasurer - Total Treasurer,Treasurer
+36,A1325.16,2012,2025,GENERAL SUPPORT - FINANCE - Treasurer - Noninstructional Salaries,
+37,A1325.2,2012,2025,GENERAL SUPPORT - FINANCE - Treasurer - Equipment,
+38,A1325.4,2012,2025,GENERAL SUPPORT - FINANCE - Treasurer - Contractual and Other,
+39,A1325.45,2012,2025,GENERAL SUPPORT - FINANCE - Treasurer - Materials and Supplies,
+46,A1330.0,2012,2025,GENERAL SUPPORT - FINANCE - Tax Collector - Total Tax Collector,Tax Collector
+41,A1330.16,2012,2025,GENERAL SUPPORT - FINANCE - Tax Collector - Noninstructional Salaries,
+42,A1330.2,2012,2025,GENERAL SUPPORT - FINANCE - Tax Collector - Equipment,
+43,A1330.4,2012,2025,GENERAL SUPPORT - FINANCE - Tax Collector - Contractual and Other,
+44,A1330.45,2012,2025,GENERAL SUPPORT - FINANCE - Tax Collector - Materials and Supplies,
+45,A1330.49,2012,2025,GENERAL SUPPORT - FINANCE - Tax Collector - BOCES Services,
+53,A1345.0,2012,2025,GENERAL SUPPORT - FINANCE - Purchasing - Total Purchasing,Purchasing
+47,A1345.15,2012,2025,GENERAL SUPPORT - FINANCE - Purchasing - Instructional Salaries,
+48,A1345.16,2012,2025,GENERAL SUPPORT - FINANCE - Purchasing - Noninstructional Salaries,
+49,A1345.2,2012,2025,GENERAL SUPPORT - FINANCE - Purchasing - Equipment,
+50,A1345.4,2012,2025,GENERAL SUPPORT - FINANCE - Purchasing - Contractual and Other,
+51,A1345.45,2012,2025,GENERAL SUPPORT - FINANCE - Purchasing - Materials and Supplies,
+52,A1345.49,2012,2025,GENERAL SUPPORT - FINANCE - Purchasing - BOCES Services,
+54,A1380.4,2012,2025,GENERAL SUPPORT - FINANCE - Other Finance - Fiscal Agent Fee,Fiscal Agent Fee
+61,A1420.0,2012,2025,GENERAL SUPPORT - STAFF - Legal - Total Legal,Legal
+56,A1420.16,2012,2025,GENERAL SUPPORT - STAFF - Legal - Noninstructional Salaries,
+57,A1420.2,2012,2025,GENERAL SUPPORT - STAFF - Legal - Equipment,
+58,A1420.4,2012,2025,GENERAL SUPPORT - STAFF - Legal - Contractual and Other,
+59,A1420.45,2012,2025,GENERAL SUPPORT - STAFF - Legal - Materials and Supplies,
+60,A1420.49,2012,2025,GENERAL SUPPORT - STAFF - Legal - BOCES Services,
+68,A1430.0,2012,2025,GENERAL SUPPORT - STAFF - Personnel - Total Personnel,Personnel
+62,A1430.15,2012,2025,GENERAL SUPPORT - STAFF - Personnel - Instructional Salaries,
+63,A1430.16,2012,2025,GENERAL SUPPORT - STAFF - Personnel - Noninstructional Salaries,
+64,A1430.2,2012,2025,GENERAL SUPPORT - STAFF - Personnel - Equipment,
+65,A1430.4,2012,2025,GENERAL SUPPORT - STAFF - Personnel - Contractual and Other,
+66,A1430.45,2012,2025,GENERAL SUPPORT - STAFF - Personnel - Materials and Supplies,
+67,A1430.49,2012,2025,GENERAL SUPPORT - STAFF - Personnel - BOCES Services,
+75,A1460.0,2012,2025,GENERAL SUPPORT - STAFF - Records Management Officer - Total Records Management Officer,Records Management Officer
+69,A1460.15,2012,2025,GENERAL SUPPORT - STAFF - Records Management Officer - Instructional Salaries,
+70,A1460.16,2012,2025,GENERAL SUPPORT - STAFF - Records Management Officer - Noninstructional Salaries,
+71,A1460.2,2012,2025,GENERAL SUPPORT - STAFF - Records Management Officer - Equipment,
+72,A1460.4,2012,2025,GENERAL SUPPORT - STAFF - Records Management Officer - Contractual and Other,
+73,A1460.45,2012,2025,GENERAL SUPPORT - STAFF - Records Management Officer - Materials and Supplies,
+74,A1460.49,2012,2025,GENERAL SUPPORT - STAFF - Records Management Officer - BOCES Services,
+82,A1480.0,2012,2025,GENERAL SUPPORT - STAFF - Public Information and Services - Total Public Information and Services,Public Information and Services
+76,A1480.15,2012,2025,GENERAL SUPPORT - STAFF - Public Information and Services - Instructional Salaries,
+77,A1480.16,2012,2025,GENERAL SUPPORT - STAFF - Public Information and Services - Noninstructional Salaries,
+78,A1480.2,2012,2025,GENERAL SUPPORT - STAFF - Public Information and Services - Equipment,
+79,A1480.4,2012,2025,GENERAL SUPPORT - STAFF - Public Information and Services - Contractual and Other,
+80,A1480.45,2012,2025,GENERAL SUPPORT - STAFF - Public Information and Services - Materials and Supplies,
+81,A1480.49,2012,2025,GENERAL SUPPORT - STAFF - Public Information and Services - BOCES Services,
+89,A1620.0,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Operation of Plant - Total Operation of Plant,Operation of Plant
+84,A1620.16,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Operation of Plant - Noninstructional Salaries,
+85,A1620.2,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Operation of Plant - Equipment,
+86,A1620.4,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Operation of Plant - Contractual and Other,
+87,A1620.45,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Operation of Plant - Materials and Supplies,
+88,A1620.49,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Operation of Plant - BOCES Services,
+95,A1621.0,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Maintenance of Plant - Total Maintenance of Plant,Maintenance of Plant
+90,A1621.16,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Maintenance of Plant - Noninstructional Salaries,
+91,A1621.2,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Maintenance of Plant - Equipment,
+92,A1621.4,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Maintenance of Plant - Contractual and Other,
+93,A1621.45,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Maintenance of Plant - Materials and Supplies,
+94,A1621.49,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Maintenance of Plant - BOCES Services,
+305,A1622.0,2019,2025,GENERAL SUPPORT - CENTRAL SERVICES - Security of Plant - Total Security of Plant,Security of Plant
+302,A1622.16,2019,2025,GENERAL SUPPORT - CENTRAL SERVICES - Security of Plant - Noninstructional Salaries,
+303,A1622.2,2019,2025,GENERAL SUPPORT - CENTRAL SERVICES - Security of Plant - Equipment,
+304,A1622.4,2019,2025,GENERAL SUPPORT - CENTRAL SERVICES - Security of Plant - Contractual and Other,
+172,A1622.45,2020,2025,GENERAL SUPPORT - CENTRAL SERVICES - Security of Plant - Materials and Supplies,
+183,A1622.49,2020,2025,GENERAL SUPPORT - CENTRAL SERVICES - Security of Plant - BOCES Services,
+100,A1660.0,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Storeroom - Total Central Storeroom,Central Storeroom
+96,A1660.16,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Storeroom - Noninstructional Salaries,
+97,A1660.2,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Storeroom - Equipment,
+98,A1660.4,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Storeroom - Contractual and Other,
+99,A1660.45,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Storeroom - Materials and Supplies,
+106,A1670.0,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Printing and Mailing - Total Central Printing and Mailing,Central Printing and Mailing
+101,A1670.16,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Printing and Mailing - Noninstructional Salaries,
+102,A1670.2,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Printing and Mailing - Equipment,
+103,A1670.4,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Printing and Mailing - Contractual and Other,
+104,A1670.45,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Printing and Mailing - Materials and Supplies,
+105,A1670.49,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Printing and Mailing - BOCES Services,
+112,A1680.0,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Data Processing - Total Central Data Processing,Central Data Processing
+107,A1680.16,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Data Processing - Noninstructional Salaries,
+108,A1680.2,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Data Processing - Equipment,
+109,A1680.4,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Data Processing - Contractual and Other,
+110,A1680.45,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Data Processing - Materials and Supplies,
+111,A1680.49,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Data Processing - BOCES Services,
+460,A1710.1,2012,2025,Special Items - Administration - Salaries,Administration - Salaries
+461,A1710.4,2012,2025,Special Items - Administration - Contractual,Administration - Contractual
+462,A1722.4,2012,2025,Special Items - Excess Insurance,Excess Insurance
+114,A1910.4,2012,2025,Special Items - Unallocated Insurance,Unallocated Insurance
+115,A1920.4,2012,2025,Special Items - School Association Dues,School Association Dues
+116,A1930.4,2012,2025,Special Items - Judgment and Claims (NOTE: Include Tax Certiorari),Judgment and Claims
+463,A1931.4,2012,2025,Special Items - Property Loss,Property Loss
+117,A1940.4,2012,2025,Special Items - Purchase of Land/Right of Way,Purchase of Land/Right of Way
+118,A1950.4,2012,2025,Special Items - Assessments on School Property,Assessments on School Property
+119,A1964.4,2012,2025,Special Items - Refund on Real Property Taxes (NOTE: Do NOT include Tax Certiorari),Refund on Real Property Taxes
+467,A1980.4,2012,2014,Reserved for Payment of MTA Payroll Tax,
+120,A1981.49,2012,2025,Special Items - BOCES Administrative Costs,BOCES Administrative Costs
+121,A1983.49,2012,2025,Special Items - BOCES Capital Expenditures,BOCES Capital Expenditures
+122,A1989.4,2012,2025,Special Items - Unclassified (Specify),Unclassified
+131,A2010.0,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Curriculum Development and Supervision - Total Curriculum Development and Supervision,Curriculum Development and Supervision
+125,A2010.15,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Curriculum Development and Supervision - Instructional Salaries,
+126,A2010.16,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Curriculum Development and Supervision - Noninstructional Salaries,
+127,A2010.2,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Curriculum Development and Supervision - Equipment,
+128,A2010.4,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Curriculum Development and Supervision - Contractual and Other,
+129,A2010.45,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Curriculum Development and Supervision - Materials and Supplies,
+130,A2010.49,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Curriculum Development and Supervision - BOCES Services,
+138,A2020.0,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Regular School - Total Supervision - Regular School,Supervision - Regular School
+132,A2020.15,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Regular School - Instructional Salaries,
+133,A2020.16,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Regular School - Noninstructional Salaries,
+134,A2020.2,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Regular School - Equipment,
+135,A2020.4,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Regular School - Contractual and Other,
+136,A2020.45,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Regular School - Materials and Supplies,
+137,A2020.49,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Regular School - BOCES Services,
+144,A2040.0,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Special School - Total Supervision - Special Schools,Supervision - Special Schools
+139,A2040.15,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Special School - Instructional Salaries,
+140,A2040.16,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Special School - Noninstructional Salaries,
+141,A2040.2,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Special School - Equipment,
+142,A2040.4,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Special School - Contractual and Other,
+143,A2040.45,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Supervision - Special School - Materials and Supplies,
+151,A2060.0,2012,2025,"INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Research, Planning, and Evaluation - Total Research, Planning, and Evaluation","Research, Planning, and Evaluation"
+145,A2060.15,2012,2025,"INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Research, Planning, and Evaluation - Instructional Salaries",
+146,A2060.16,2012,2025,"INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Research, Planning, and Evaluation - Noninstructional Salaries",
+147,A2060.2,2012,2025,"INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Research, Planning, and Evaluation - Equipment",
+148,A2060.4,2012,2025,"INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Research, Planning, and Evaluation - Contractual and Other",
+149,A2060.45,2012,2025,"INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Research, Planning, and Evaluation - Materials and Supplies",
+150,A2060.49,2012,2025,"INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Research, Planning, and Evaluation - BOCES Services",
+158,A2070.0,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Inservice Training - Instruction - Total Inservice Training - Instruction,Inservice Training - Instruction
+152,A2070.15,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Inservice Training - Instruction - Instructional Salaries,
+153,A2070.16,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Inservice Training - Instruction - Noninstructional Salaries,
+154,A2070.2,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Inservice Training - Instruction - Equipment,
+155,A2070.4,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Inservice Training - Instruction - Contractual and Other,
+156,A2070.45,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Inservice Training - Instruction - Materials and Supplies,
+157,A2070.49,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Inservice Training - Instruction - BOCES Services,
+174,A2110.0,2012,2025,INSTRUCTION - TEACHING - Teaching - Regular School - Total Teaching - Regular School,Teaching - Regular School
+160,A2110.10,2012,2025,"INSTRUCTION - TEACHING - Teaching - Regular School - Teacher Salaries, Pre-Kindergarten",
+161,A2110.11,2012,2025,"INSTRUCTION - TEACHING - Teaching - Regular School - Teacher Salaries, 1/2 Day Kindergarten",
+162,A2110.12,2012,2025,"INSTRUCTION - TEACHING - Teaching - Regular School - Teacher Salaries, Full Day Kindergarten - 3",
+466,A2110.12,2012,2025,"INSTRUCTION - TEACHING - Teaching - Regular School - Teacher Salaries, 4 - 6",
+163,A2110.13,2012,2025,"INSTRUCTION - TEACHING - Teaching - Regular School - Teacher Salaries, 7 - 12",
+164,A2110.14,2012,2025,INSTRUCTION - TEACHING - Teaching - Regular School - Substitute Teacher Salaries,
+165,A2110.16,2012,2025,INSTRUCTION - TEACHING - Teaching - Regular School - Noninstructional Salaries,
+166,A2110.2,2012,2025,INSTRUCTION - TEACHING - Teaching - Regular School - Equipment,
+167,A2110.4,2012,2025,INSTRUCTION - TEACHING - Teaching - Regular School - Contractual and Other,
+168,A2110.45,2012,2025,INSTRUCTION - TEACHING - Teaching - Regular School - Materials and Supplies,
+169,A2110.471,2012,2025,INSTRUCTION - TEACHING - Teaching - Regular School - Tuition Paid to Public Districts in NYS (excluding Special Act Districts),
+170,A2110.472,2012,2025,INSTRUCTION - TEACHING - Teaching - Regular School - Tuition - All Other (Specify),
+464,A2110.473,2012,2025,INSTRUCTION - TEACHING - Teaching - Regular School - Payments to Charter Schools,
+171,A2110.48,2012,2025,INSTRUCTION - TEACHING - Teaching - Regular School - Textbooks,
+172,A2110.49,2012,2018,BOCES Services - English Language Learner Only,
+173,A2110.49,2012,2025,INSTRUCTION - TEACHING - Teaching - Regular School - Other BOCES Services - Not ELL,
+194,A2250.0,2012,2025,INSTRUCTION - TEACHING - Program for Students with Disabilities School Age-School Year - Total Program for Students with Disabilities - School Age-School Year,Program for Students with Disabilities - School Age-School Year
+185,A2250.15,2012,2025,INSTRUCTION - TEACHING - Program for Students with Disabilities School Age-School Year - Instructional Salaries,
+186,A2250.16,2012,2025,INSTRUCTION - TEACHING - Program for Students with Disabilities School Age-School Year - Noninstructional Salaries,
+187,A2250.2,2012,2025,INSTRUCTION - TEACHING - Program for Students with Disabilities School Age-School Year - Equipment,
+188,A2250.4,2012,2025,INSTRUCTION - TEACHING - Program for Students with Disabilities School Age-School Year - Contractual and Other,
+189,A2250.45,2012,2025,INSTRUCTION - TEACHING - Program for Students with Disabilities School Age-School Year - Materials and Supplies,
+190,A2250.471,2012,2025,INSTRUCTION - TEACHING - Program for Students with Disabilities School Age-School Year - Tuition Paid to Public Districts in NYS (excluding Special Act Districts),
+191,A2250.472,2012,2025,INSTRUCTION - TEACHING - Program for Students with Disabilities School Age-School Year - Tuition - All Other (Specify),
+465,A2250.473,2012,2025,INSTRUCTION - TEACHING - Program for Students with Disabilities School Age-School Year - Payments to Charter Schools,
+192,A2250.48,2012,2025,INSTRUCTION - TEACHING - Program for Students with Disabilities School Age-School Year - Textbooks,
+193,A2250.49,2012,2025,INSTRUCTION - TEACHING - Program for Students with Disabilities School Age-School Year - BOCES Services,
+326,A2259.0,2019,2025,INSTRUCTION - TEACHING - Programs for English Language Learners (ELL) - Total for Programs for ELL,Programs for ELL
+306,A2259.15,2019,2025,INSTRUCTION - TEACHING - Programs for English Language Learners (ELL) - Instructional Salaries,
+307,A2259.16,2019,2025,INSTRUCTION - TEACHING - Programs for English Language Learners (ELL) - Noninstructional Salaries,
+308,A2259.2,2019,2025,INSTRUCTION - TEACHING - Programs for English Language Learners (ELL) - Equipment,
+309,A2259.4,2019,2025,INSTRUCTION - TEACHING - Programs for English Language Learners (ELL) - Contractual and Other,
+184,A2259.45,2020,2025,INSTRUCTION - TEACHING - Programs for English Language Learners (ELL) - Materials and Supplies,
+359,A2259.471,2020,2025,INSTRUCTION - TEACHING - Programs for English Language Learners (ELL) - Tuition Paid to Public Districts in NYS (excluding Special Act Districts),
+360,A2259.472,2020,2025,INSTRUCTION - TEACHING - Programs for English Language Learners (ELL) - Tuition - All Other (Specify),
+361,A2259.473,2020,2025,INSTRUCTION - TEACHING - Programs for English Language Learners (ELL) - Payments to Charter Schools,
+362,A2259.48,2020,2025,INSTRUCTION - TEACHING - Programs for English Language Learners (ELL) - Textbooks,
+310,A2259.49,2019,2025,INSTRUCTION - TEACHING - Programs for English Language Learners (ELL) - BOCES Services,
+204,A2280.0,2012,2025,INSTRUCTION - TEACHING - Occupational Education (Grades 9-12) - Total Occupational Education,Occupational Education
+195,A2280.15,2012,2025,INSTRUCTION - TEACHING - Occupational Education (Grades 9-12) - Instructional Salaries,
+196,A2280.16,2012,2025,INSTRUCTION - TEACHING - Occupational Education (Grades 9-12) - Noninstructional Salaries,
+197,A2280.2,2012,2025,INSTRUCTION - TEACHING - Occupational Education (Grades 9-12) - Equipment,
+198,A2280.4,2012,2025,INSTRUCTION - TEACHING - Occupational Education (Grades 9-12) - Contractual and Other,
+199,A2280.45,2012,2025,INSTRUCTION - TEACHING - Occupational Education (Grades 9-12) - Materials and Supplies,
+200,A2280.471,2012,2025,INSTRUCTION - TEACHING - Occupational Education (Grades 9-12) - Tuition Paid to Public Districts in NYS (excluding Special Act Districts),
+201,A2280.472,2012,2025,INSTRUCTION - TEACHING - Occupational Education (Grades 9-12) - Tuition - All Other (Specify),
+202,A2280.48,2012,2025,INSTRUCTION - TEACHING - Occupational Education (Grades 9-12) - Textbooks,
+203,A2280.49,2012,2025,INSTRUCTION - TEACHING - Occupational Education (Grades 9-12) - BOCES Services,
+216,A2330.0,2012,2025,INSTRUCTION - TEACHING - Teaching - Special Schools - Total Teaching - Special Schools,Teaching - Special Schools
+205,A2330.15,2012,2025,INSTRUCTION - TEACHING - Teaching - Special Schools - Instructional Salaries,
+206,A2330.16,2012,2025,INSTRUCTION - TEACHING - Teaching - Special Schools - Noninstructional Salaries,
+207,A2330.2,2012,2025,INSTRUCTION - TEACHING - Teaching - Special Schools - Equipment,
+208,A2330.4,2012,2025,INSTRUCTION - TEACHING - Teaching - Special Schools - Contractual and Other,
+209,A2330.45,2012,2025,INSTRUCTION - TEACHING - Teaching - Special Schools - Materials and Supplies,
+210,A2330.471,2012,2025,INSTRUCTION - TEACHING - Teaching - Special Schools - Tuition Paid to Public Districts in NYS (excluding Special Act Districts),
+211,A2330.472,2012,2025,INSTRUCTION - TEACHING - Teaching - Special Schools - Tuition - All Other (Specify),
+212,A2330.48,2012,2025,INSTRUCTION - TEACHING - Teaching - Special Schools - Textbooks,
+213,A2330.49,2012,2025,INSTRUCTION - TEACHING - Teaching - Special Schools - BOCES Services (Including Equivalent Attendance Programs Claimed for BOCES Aid),
+214,A2330.49,2012,2025,INSTRUCTION - TEACHING - Teaching - Special Schools - BOCES Services for Non-BOCES Aided Equivalent Attendance Programs,
+215,A2330.49,2012,2025,INSTRUCTION - TEACHING - Teaching - Special Schools - CVEEB Services,
+225,A2610.0,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - School Library and Audiovisual - Total School Library and Audiovisual,School Library and Audiovisual
+218,A2610.15,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - School Library and Audiovisual - Instructional Salaries,
+219,A2610.16,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - School Library and Audiovisual - Noninstructional Salaries,
+220,A2610.2,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - School Library and Audiovisual - Equipment,
+221,A2610.4,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - School Library and Audiovisual - Contractual and Other,
+222,A2610.45,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - School Library and Audiovisual - Materials and Supplies,
+223,A2610.46,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - School Library and Audiovisual - School Library A/V Loan Program,
+224,A2610.49,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - School Library and Audiovisual - BOCES Services,
+232,A2620.0,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Educational Television - Total Educational Television,Educational Television
+226,A2620.15,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Educational Television - Instructional Salaries,
+227,A2620.16,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Educational Television - Noninstructional Salaries,
+228,A2620.2,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Educational Television - Equipment,
+229,A2620.4,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Educational Television - Contractual and Other,
+230,A2620.45,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Educational Television - Materials and Supplies,
+231,A2620.49,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Educational Television - BOCES Services,
+243,A2630.0,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Computer Assisted Instruction - Total Computer Assisted Instruction,Computer Assisted Instruction
+233,A2630.15,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Computer Assisted Instruction - Instructional Salaries,
+234,A2630.16,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Computer Assisted Instruction - Noninstructional Salaries,
+235,A2630.2,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Computer Assisted Instruction - Equipment,
+236,A2630.22,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Computer Assisted Instruction - State-Aided Computer Hardware - Purchase,
+237,A2630.4,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Computer Assisted Instruction - Contractual and Other State-Aided Computer Hardware - Lease,
+238,A2630.4,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Computer Assisted Instruction - Contractual and Other State-Aided Computer Hardware - Repair,
+239,A2630.4,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Computer Assisted Instruction - Contractual and Other (Not State Aided Lease or Repair),
+240,A2630.45,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Computer Assisted Instruction - Materials and Supplies,
+241,A2630.46,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Computer Assisted Instruction - State-Aided Computer Software,
+242,A2630.49,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Computer Assisted Instruction - BOCES Services,
+251,A2805.0,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Services - Total Attendance - Regular School,Attendance - Regular School
+245,A2805.15,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Services - Instructional Salaries,
+246,A2805.16,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Services - Noninstructional Salaries,
+247,A2805.2,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Services - Equipment,
+248,A2805.4,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Services - Contractual and Other,
+249,A2805.45,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Services - Materials and Supplies,
+250,A2805.49,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Services - BOCES Services,
+258,A2810.0,2012,2025,INSTRUCTION - PUPIL SERVICES - Guidance - Regular School - Total Guidance - Regular School,Guidance - Regular School
+252,A2810.15,2012,2025,INSTRUCTION - PUPIL SERVICES - Guidance - Regular School - Instructional Salaries,
+253,A2810.16,2012,2025,INSTRUCTION - PUPIL SERVICES - Guidance - Regular School - Noninstructional Salaries,
+254,A2810.2,2012,2025,INSTRUCTION - PUPIL SERVICES - Guidance - Regular School - Equipment,
+255,A2810.4,2012,2025,INSTRUCTION - PUPIL SERVICES - Guidance - Regular School - Contractual and Other,
+256,A2810.45,2012,2025,INSTRUCTION - PUPIL SERVICES - Guidance - Regular School - Materials and Supplies,
+257,A2810.49,2012,2025,INSTRUCTION - PUPIL SERVICES - Guidance - Regular School - BOCES Services,
+265,A2815.0,2012,2025,INSTRUCTION - PUPIL SERVICES - Health Services - Regular School - Total Health Services - Regular School,Health Services - Regular School
+259,A2815.15,2012,2025,INSTRUCTION - PUPIL SERVICES - Health Services - Regular School - Instructional Salaries,
+260,A2815.16,2012,2025,INSTRUCTION - PUPIL SERVICES - Health Services - Regular School - Noninstructional Salaries,
+261,A2815.2,2012,2025,INSTRUCTION - PUPIL SERVICES - Health Services - Regular School - Equipment,
+262,A2815.4,2012,2025,INSTRUCTION - PUPIL SERVICES - Health Services - Regular School - Contractual and Other,
+263,A2815.45,2012,2025,INSTRUCTION - PUPIL SERVICES - Health Services - Regular School - Materials and Supplies,
+264,A2815.49,2012,2025,INSTRUCTION - PUPIL SERVICES - Health Services - Regular School - BOCES Services,
+272,A2820.0,2012,2025,INSTRUCTION - PUPIL SERVICES - Psychological Services - Regular School - Total Psychological Services - Regular School,Psychological Services - Regular School
+266,A2820.15,2012,2025,INSTRUCTION - PUPIL SERVICES - Psychological Services - Regular School - Instructional Salaries,
+267,A2820.16,2012,2025,INSTRUCTION - PUPIL SERVICES - Psychological Services - Regular School - Noninstructional Salaries,
+268,A2820.2,2012,2025,INSTRUCTION - PUPIL SERVICES - Psychological Services - Regular School - Equipment,
+269,A2820.4,2012,2025,INSTRUCTION - PUPIL SERVICES - Psychological Services - Regular School - Contractual and Other,
+270,A2820.45,2012,2025,INSTRUCTION - PUPIL SERVICES - Psychological Services - Regular School - Materials and Supplies,
+271,A2820.49,2012,2025,INSTRUCTION - PUPIL SERVICES - Psychological Services - Regular School - BOCES Services,
+279,A2825.0,2012,2025,INSTRUCTION - PUPIL SERVICES - Social Work Services - Regular School - Total Social Work Services - Regular School,Social Work Services - Regular School
+273,A2825.15,2012,2025,INSTRUCTION - PUPIL SERVICES - Social Work Services - Regular School - Instructional Salaries,
+274,A2825.16,2012,2025,INSTRUCTION - PUPIL SERVICES - Social Work Services - Regular School - Noninstructional Salaries,
+275,A2825.2,2012,2025,INSTRUCTION - PUPIL SERVICES - Social Work Services - Regular School - Equipment,
+276,A2825.4,2012,2025,INSTRUCTION - PUPIL SERVICES - Social Work Services - Regular School - Contractual and Other,
+277,A2825.45,2012,2025,INSTRUCTION - PUPIL SERVICES - Social Work Services - Regular School - Materials and Supplies,
+278,A2825.49,2012,2025,INSTRUCTION - PUPIL SERVICES - Social Work Services - Regular School - BOCES Services,
+286,A2830.0,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Personnel Services - Special Schools - Total Pupil Personnel Services - Special Schools,Pupil Personnel Services - Special Schools
+280,A2830.15,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Personnel Services - Special Schools - Instructional Salaries,
+281,A2830.16,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Personnel Services - Special Schools - Noninstructional Salaries,
+282,A2830.2,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Personnel Services - Special Schools - Equipment,
+283,A2830.4,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Personnel Services - Special Schools - Contractual and Other,
+284,A2830.45,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Personnel Services - Special Schools - Materials and Supplies,
+285,A2830.49,2012,2025,INSTRUCTION - PUPIL SERVICES - Pupil Personnel Services - Special Schools - BOCES Services,
+292,A2850.0,2012,2025,INSTRUCTION - PUPIL SERVICES - Co-Curricular Activities - Regular School - Total Co-Curricular Activities - Regular School,Co-Curricular Activities - Regular School
+287,A2850.15,2012,2025,INSTRUCTION - PUPIL SERVICES - Co-Curricular Activities - Regular School - Instructional Salaries,
+288,A2850.16,2012,2025,INSTRUCTION - PUPIL SERVICES - Co-Curricular Activities - Regular School - Noninstructional Salaries,
+289,A2850.2,2012,2025,INSTRUCTION - PUPIL SERVICES - Co-Curricular Activities - Regular School - Equipment,
+290,A2850.4,2012,2025,INSTRUCTION - PUPIL SERVICES - Co-Curricular Activities - Regular School - Contractual and Other,
+291,A2850.45,2012,2025,INSTRUCTION - PUPIL SERVICES - Co-Curricular Activities - Regular School - Materials and Supplies,
+299,A2855.0,2012,2025,INSTRUCTION - PUPIL SERVICES - Interscholastic Athletics - Regular School - Total Interscholastic Athletics - Regular School,Interscholastic Athletics - Regular School
+293,A2855.15,2012,2025,INSTRUCTION - PUPIL SERVICES - Interscholastic Athletics - Regular School - Instructional Salaries,
+294,A2855.16,2012,2025,INSTRUCTION - PUPIL SERVICES - Interscholastic Athletics - Regular School - Noninstructional Salaries,
+295,A2855.2,2012,2025,INSTRUCTION - PUPIL SERVICES - Interscholastic Athletics - Regular School - Equipment,
+296,A2855.4,2012,2025,INSTRUCTION - PUPIL SERVICES - Interscholastic Athletics - Regular School - Contractual and Other,
+297,A2855.45,2012,2025,INSTRUCTION - PUPIL SERVICES - Interscholastic Athletics - Regular School - Materials and Supplies,
+298,A2855.49,2012,2025,INSTRUCTION - PUPIL SERVICES - Interscholastic Athletics - Regular School - BOCES Services,
+180,A2870.0,2012,2025,INSTRUCTION - PUPIL SERVICES - School Store - Total School Store,School Store
+175,A2870.16,2012,2025,INSTRUCTION - PUPIL SERVICES - School Store - Noninstructional Salaries,
+176,A2870.2,2012,2025,INSTRUCTION - PUPIL SERVICES - School Store - Equipment,
+177,A2870.4,2012,2025,INSTRUCTION - PUPIL SERVICES - School Store - Contractual And Other,
+178,A2870.41,2012,2025,INSTRUCTION - PUPIL SERVICES - School Store - Merchandise for Resale,
+179,A2870.45,2012,2025,INSTRUCTION - PUPIL SERVICES - School Store - Materials And Supplies,
+368,A2915.0,2021,2025,INSTRUCTION - PUPIL SERVICES - Scholarships - Total Scholarships,Scholarships
+364,A2915.15,2021,2025,INSTRUCTION - PUPIL SERVICES - Scholarships - Instructional Salaries,
+365,A2915.16,2021,2025,INSTRUCTION - PUPIL SERVICES - Scholarships - Noninstructional Salaries,
+366,A2915.2,2021,2025,INSTRUCTION - PUPIL SERVICES - Scholarships - Equipment,
+367,A2915.4,2021,2025,INSTRUCTION - PUPIL SERVICES - Scholarships - Contractual And Other,
+320,A5510.0,2012,2025,PUPIL TRANSPORTATION - District Transportation Services - Total District Transportation Services,District Transportation Services
+311,A5510.15,2012,2025,PUPIL TRANSPORTATION - District Transportation Services - Instructional Salaries (Trans Supervisor Office),
+312,A5510.16,2012,2025,PUPIL TRANSPORTATION - District Transportation Services - Noninstructional Salaries (Excluding Transportation Supervisor's Office),
+313,A5510.16,2012,2025,PUPIL TRANSPORTATION - District Transportation Services - Noninstructional Salaries (Trans Supervisor Office),
+314,A5510.2,2012,2025,PUPIL TRANSPORTATION - District Transportation Services - Equipment,
+315,A5510.21,2012,2025,PUPIL TRANSPORTATION - District Transportation Services - Purchase of Non Zero-Emission Buses,
+480,A5510.21,2025,2025,PUPIL TRANSPORTATION - District Transportation Services - Purchase of Zero-Emission Buses,
+316,A5510.4,2012,2025,PUPIL TRANSPORTATION - District Transportation Services - Contractual and Other,
+317,A5510.45,2012,2025,PUPIL TRANSPORTATION - District Transportation Services - Materials and Supplies,
+318,A5510.49,2012,2025,PUPIL TRANSPORTATION - District Transportation Services - BOCES Bus Driver Training Services,
+319,A5510.49,2012,2025,PUPIL TRANSPORTATION - District Transportation Services - BOCES Bus Maintenance Services,
+325,A5530.0,2012,2025,PUPIL TRANSPORTATION - Garage Building - Total Garage Building,Garage Building
+321,A5530.16,2012,2025,PUPIL TRANSPORTATION - Garage Building - Noninstructional Salaries,Noninstructional Salaries
+322,A5530.2,2012,2025,PUPIL TRANSPORTATION - Garage Building - Equipment,Equipment
+479,A5530.2,2024,2025,PUPIL TRANSPORTATION - Garage Building - Zero Emission Equipment (Infrastructure),Zero Emission Equipment (Infrastructure)
+323,A5530.4,2012,2025,PUPIL TRANSPORTATION - Garage Building - Contractual and Other,Contractual and Other
+324,A5530.45,2012,2025,PUPIL TRANSPORTATION - Garage Building - Materials and Supplies,Materials and Supplies
+327,A5540.4,2012,2025,PUPIL TRANSPORTATION - Garage Building - Contract Transportation,Contract Transportation
+328,A5550.4,2012,2025,PUPIL TRANSPORTATION - Garage Building - Public Transportation,Public Transportation
+329,A5581.49,2012,2025,PUPIL TRANSPORTATION - Garage Building - Transportation from BOCES,Transportation from BOCES
+337,A7140.0,2012,2025,COMMUNITY SERVICE - Recreation - Total Recreation,Recreation
+331,A7140.15,2012,2025,COMMUNITY SERVICE - Recreation - Instructional Salaries,
+332,A7140.16,2012,2025,COMMUNITY SERVICE - Recreation - Noninstructional Salaries,
+333,A7140.2,2012,2025,COMMUNITY SERVICE - Recreation - Equipment,
+334,A7140.4,2012,2025,COMMUNITY SERVICE - Recreation - Contractual and Other,
+335,A7140.45,2012,2025,COMMUNITY SERVICE - Recreation - Materials and Supplies,
+336,A7140.49,2012,2025,COMMUNITY SERVICE - Recreation - BOCES Services,
+344,A7310.0,2012,2025,COMMUNITY SERVICE - Youth Program - Total Youth Program,Youth Program
+338,A7310.15,2012,2025,COMMUNITY SERVICE - Youth Program - Instructional Salaries,
+339,A7310.16,2012,2025,COMMUNITY SERVICE - Youth Program - Noninstructional Salaries,
+340,A7310.2,2012,2025,COMMUNITY SERVICE - Youth Program - Equipment,
+341,A7310.4,2012,2025,COMMUNITY SERVICE - Youth Program - Contractual and Other,
+342,A7310.45,2012,2025,COMMUNITY SERVICE - Youth Program - Materials and Supplies,
+343,A7310.49,2012,2025,COMMUNITY SERVICE - Youth Program - BOCES Services,
+351,A8060.0,2012,2025,COMMUNITY SERVICE - Civic Activities - Total Civic Activities,Civic Activities
+345,A8060.15,2012,2025,COMMUNITY SERVICE - Civic Activities - Instructional Salaries,
+346,A8060.16,2012,2025,COMMUNITY SERVICE - Civic Activities - Noninstructional Salaries,
+347,A8060.2,2012,2025,COMMUNITY SERVICE - Civic Activities - Equipment,
+348,A8060.4,2012,2025,COMMUNITY SERVICE - Civic Activities - Contractual and Other,
+349,A8060.45,2012,2025,COMMUNITY SERVICE - Civic Activities - Materials and Supplies,
+350,A8060.49,2012,2025,COMMUNITY SERVICE - Civic Activities - BOCES Services,
+357,A8070.0,2012,2025,COMMUNITY SERVICE - Census - Total Census,Census
+352,A8070.16,2012,2025,COMMUNITY SERVICE - Census - Noninstructional Salaries,
+353,A8070.2,2012,2025,COMMUNITY SERVICE - Census - Equipment,
+354,A8070.4,2012,2025,COMMUNITY SERVICE - Census - Contractual and Other,
+355,A8070.45,2012,2025,COMMUNITY SERVICE - Census - Materials and Supplies,
+356,A8070.49,2012,2025,COMMUNITY SERVICE - Census - BOCES Services,
+370,A9010.8,2012,2025,Undistributed Expenditures - Employee Benefits - State Retirement,State Retirement
+371,A9020.8,2012,2025,Undistributed Expenditures - Employee Benefits - Teachers' Retirement,Teachers' Retirement
+372,A9030.8,2012,2025,Undistributed Expenditures - Employee Benefits - Social Security,Social Security
+373,A9040.8,2012,2025,Undistributed Expenditures - Employee Benefits - Workers' Compensation,Workers' Compensation
+374,A9045.8,2012,2025,Undistributed Expenditures - Employee Benefits - Life Insurance,Life Insurance
+375,A9050.8,2012,2025,Undistributed Expenditures - Employee Benefits - Unemployment Insurance,Unemployment Insurance
+376,A9055.8,2012,2025,Undistributed Expenditures - Employee Benefits - Disability Insurance,Disability Insurance
+377,A9060.8,2012,2025,"Undistributed Expenditures - Employee Benefits - Hospital, Medical, and Dental Insurance","Hospital, Medical, and Dental Insurance"
+378,A9070.8,2012,2025,Undistributed Expenditures - Employee Benefits - Union Welfare Benefits,Union Welfare Benefits
+379,A9089.8,2012,2025,Undistributed Expenditures - Employee Benefits - Other Employee Benefits (Specify),Other Employee Benefits
+385,A9700.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Term Bonds - Other (Specify),Term Bonds - Other
+418,A9700.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Term Bonds - Other (Specify),Term Bonds - Other
+382,A9701.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Term Bonds - School Construction,Term Bonds - School Construction
+415,A9701.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Term Bonds - School Construction,Term Bonds - School Construction
+383,A9702.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Term Bonds - Bus Purchases,Term Bonds - Bus Purchases
+416,A9702.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Term Bonds - Bus Purchases,Term Bonds - Bus Purchases
+384,A9703.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Term Bonds - BOCES Construction,Term Bonds - BOCES Construction
+417,A9703.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Term Bonds - BOCES Construction,Term Bonds - BOCES Construction
+391,A9710.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Serial Bonds - Other (Specify),Serial Bonds - Other
+424,A9710.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Serial Bonds - Other (Specify),Serial Bonds - Other
+387,A9711.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Serial Bonds - School Construction,Serial Bonds - School Construction
+420,A9711.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Serial Bonds - School Construction,Serial Bonds - School Construction
+388,A9712.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Serial Bonds - Bus Purchases,Serial Bonds - Bus Purchases
+421,A9712.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Serial Bonds - Bus Purchases,Serial Bonds - Bus Purchases
+389,A9713.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Serial Bonds - BOCES Construction,Serial Bonds - BOCES Construction
+422,A9713.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Serial Bonds - BOCES Construction,Serial Bonds - BOCES Construction
+390,A9714.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Serial Bonds - Real Property Tax Refund,Serial Bonds - Real Property Tax Refund
+423,A9714.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Serial Bonds - Real Property Tax Refund,Serial Bonds - Real Property Tax Refund
+397,A9720.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Statutory Bonds - Other (Specify),Statutory Bonds - Other
+430,A9720.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Statutory Bonds - Other (Specify),Statutory Bonds - Other
+393,A9721.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Statutory Bonds - School Construction,Statutory Bonds - School Construction
+426,A9721.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Statutory Bonds - School Construction,Statutory Bonds - School Construction
+394,A9722.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Statutory Bonds - Bus Purchases,Statutory Bonds - Bus Purchases
+427,A9722.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Statutory Bonds - Bus Purchases,Statutory Bonds - Bus Purchases
+395,A9723.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Statutory Bonds - BOCES Construction,Statutory Bonds - BOCES Construction
+428,A9723.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Statutory Bonds - BOCES Construction,Statutory Bonds - BOCES Construction
+396,A9724.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Statutory Bonds - Real Property Tax Refund,Statutory Bonds - Real Property Tax Refund
+429,A9724.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Statutory Bonds - Real Property Tax Refund,Statutory Bonds - Real Property Tax Refund
+402,A9730.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Bond Anticipation Notes - Other (Specify),Bond Anticipation Notes - Other
+436,A9730.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Bond Anticipation Notes - Other (Specify),Bond Anticipation Notes - Other
+399,A9731.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Bond Anticipation Notes - School Construction,Bond Anticipation Notes - School Construction
+432,A9731.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Bond Anticipation Notes - School Construction,Bond Anticipation Notes - School Construction
+400,A9732.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Bond Anticipation Notes - Bus Purchases,Bond Anticipation Notes - Bus Purchases
+433,A9732.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Bond Anticipation Notes - Bus Purchases,Bond Anticipation Notes - Bus Purchases
+401,A9733.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Bond Anticipation Notes - BOCES Construction,Bond Anticipation Notes - BOCES Construction
+434,A9733.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Bond Anticipation Notes - BOCES Construction,Bond Anticipation Notes - BOCES Construction
+435,A9734.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Bond Anticipation Notes - Real Property Tax Refund,Bond Anticipation Notes - Real Property Tax Refund
+408,A9740.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Capital Notes - Other (Specify),Capital Notes - Other
+442,A9740.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Capital Notes - Other (Specify),Capital Notes - Other
+404,A9741.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Capital Notes - School Construction,Capital Notes - School Construction
+438,A9741.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Capital Notes - School Construction,Capital Notes - School Construction
+405,A9742.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Capital Notes - Bus Purchases,Capital Notes - Bus Purchases
+439,A9742.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Capital Notes - Bus Purchases,Capital Notes - Bus Purchases
+406,A9743.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Capital Notes - BOCES Construction,Capital Notes - BOCES Construction
+440,A9743.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Capital Notes - BOCES Construction,Capital Notes - BOCES Construction
+407,A9744.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Capital Notes - Real Property Tax Refund,Capital Notes - Real Property Tax Refund
+441,A9744.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Capital Notes - Real Property Tax Refund,Capital Notes - Real Property Tax Refund
+443,A9750.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Budget Notes,Budget Notes
+468,A9755.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Deficiency Notes - Interest,Deficiency Notes - Interest
+444,A9760.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Tax Anticipation Notes,Tax Anticipation Notes
+445,A9770.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Revenue Anticipation Notes,Revenue Anticipation Notes
+473,A9781.6,2023,2025,"Undistributed Expenditures - Debt Service - Principal - Subscription-Based Information Technology Arrangements, Principal","Subscription-Based Information Technology Arrangements, Principal"
+474,A9781.7,2023,2025,"Undistributed Expenditures - Debt Service - Interest - Subscription-Based Information Technology Arrangements, Interest","Subscription-Based Information Technology Arrangements, Interest"
+410,A9785.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Installment Purchase Debt - State,Installment Purchase Debt - State
+411,A9785.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Installment Purchase Debt - Other (Specify),Installment Purchase Debt - Other
+447,A9785.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Installment Purchase Debt - State Aided Computer Hardware,Installment Purchase Debt - State Aided Computer Hardware
+448,A9785.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Installment Purchase Debt - Other (Specify),Installment Purchase Debt - Other
+409,A9787.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Installment Purchase Debt - Bus Purchases,Installment Purchase Debt - Bus Purchases
+446,A9787.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Installment Purchase Debt - Bus Purchases,Installment Purchase Debt - Bus Purchases
+369,A9788.6,2022,2025,Undistributed Expenditures - Debt Service - Principal - Leases,Leases
+476,A9788.6,2023,2025,Undistributed Expenditures - Debt Service - Principal - Leases - BOCES,Leases - BOCES
+477,A9788.6,2024,2025,Undistributed Expenditures - Debt Service - Principal - Leases - Buses and Garage Rentals,Leases - Buses and Garage Rentals
+469,A9788.7,2022,2025,Undistributed Expenditures - Debt Service - Interest - Leases,Leases
+475,A9788.7,2023,2025,Undistributed Expenditures - Debt Service - Interest - Leases - BOCES,Leases - BOCES
+478,A9788.7,2024,2025,Undistributed Expenditures - Debt Service - Interest - Leases - Buses and Garage Rentals,Leases - Buses and Garage Rentals
+412,A9789.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Other Debt (Specify),Other Debt
+449,A9789.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Other Debt (Specify),Other Debt
+470,A9901.9,2024,2025,Undistributed Expenditures - Interfund Transfers - Transfer to Public Library Fund,Transfer to Public Library Fund
+471,A9901.9,2024,2025,Undistributed Expenditures - Interfund Transfers - Transfer to Custodial Fund,Transfer to Custodial Fund
+472,A9901.9,2024,2025,Undistributed Expenditures - Interfund Transfers - Transfer to Miscellaneous Special Revenue Fund,Transfer to Miscellaneous Special Revenue Fund
+452,A9901.93,2012,2025,Undistributed Expenditures - Interfund Transfers - Transfer to School Food Service Fund,Transfer to School Food Service Fund
+453,A9901.94,2012,2012,Transfer To School Store Fund,
+454,A9901.95,2012,2025,Undistributed Expenditures - Interfund Transfers - Transfer to Special Aid Fund,Transfer to Special Aid Fund
+453,A9901.96,2022,2025,Undistributed Expenditures - Interfund Transfers - Transfer to Debt Service Fund for School Construction,Transfer to Debt Service Fund for School Construction
+455,A9901.96,2012,2025,Undistributed Expenditures - Interfund Transfers - Transfer to Debt Service Fund for Other Than School Construction,Transfer to Debt Service Fund for Other Than School Construction
+456,A9950.9,2012,2025,Undistributed Expenditures - Interfund Transfers - Transfer to Capital Funds for Other Than School Construction,Transfer to Capital Funds for Other Than School Construction
+467,A9950.9,2022,2025,Undistributed Expenditures - Interfund Transfers - Transfer to Capital Funds for School Construction,Transfer to Capital Funds for School Construction
+470,A9950.9,2022,2023,Transfer to Public Library Fund (Undistributed Expenditures - Interfund Transfers) (General Fund),
+471,A9950.9,2023,2023,Transfer to Custodial Fund (Undistributed Expenditures - Interfund Transfers) (General Fund),
+472,A9950.9,2023,2023,Transfer to Miscellaneous Special Revenue Fund (Undistributed Expenditures - Interfund Transfers) (General Fund),
+381,AL9700.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Term Bonds - Public Library,Term Bonds - Public Library
+414,AL9700.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Term Bonds - Public Library,Term Bonds - Public Library
+386,AL9710.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Serial Bonds - Public Library,Serial Bonds - Public Library
+419,AL9710.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Serial Bonds - Public Library,Serial Bonds - Public Library
+392,AL9720.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Statutory Bonds - Public Library,Statutory Bonds - Public Library
+425,AL9720.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Statutory Bonds - Public Library,Statutory Bonds - Public Library
+398,AL9730.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Bond Anticipation Notes - Public Library,Bond Anticipation Notes - Public Library
+431,AL9730.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Bond Anticipation Notes - Public Library,Bond Anticipation Notes - Public Library
+403,AL9740.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Capital Notes - Public Library,Capital Notes - Public Library
+437,AL9740.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Capital Notes - Public Library,Capital Notes - Public Library
+17,AT1099.0,2012,2025,GENERAL SUPPORT - BOARD OF EDUCATION - District Meeting - TOTAL BOARD OF EDUCATION,Board of education
+55,AT1399.0,2012,2025,GENERAL SUPPORT - FINANCE - Other Finance - TOTAL FINANCE,Finance
+83,AT1499.0,2012,2025,GENERAL SUPPORT - STAFF - Public Information and Services - TOTAL STAFF,Staff
+113,AT1699.0,2012,2025,GENERAL SUPPORT - CENTRAL SERVICES - Central Data Processing - TOTAL CENTRAL SERVICES,Central services
+123,AT1998.0,2012,2025,Special Items - Total Special Items,Special Items
+124,AT1999.0,2012,2025,Special Items - TOTAL GENERAL SUPPORT,General support
+159,AT2099.0,2012,2025,INSTRUCTION - ADMINISTRATION AND IMPROVEMENT - Inservice Training - Instruction - TOTAL ADMINISTRATION AND IMPROVEMENT,Administration and improvement
+217,AT2399.0,2012,2025,INSTRUCTION - TEACHING - TOTAL TEACHING,Teaching
+244,AT2699.0,2012,2025,INSTRUCTION - INSTRUCTIONAL MEDIA - Computer Assisted Instruction - TOTAL INSTRUCTIONAL MEDIA,Instructional media
+300,AT2899.0,2012,2025,INSTRUCTION - PUPIL SERVICES - Scholarships - TOTAL PUPIL SERVICES,Pupil services
+301,AT2999.0,2012,2025,INSTRUCTION - PUPIL SERVICES - TOTAL INSTRUCTION,Instruction
+330,AT5599.0,2012,2025,PUPIL TRANSPORTATION - Garage Building - TOTAL PUPIL TRANSPORTATION,Pupil transportation
+358,AT8099.0,2012,2025,COMMUNITY SERVICE - TOTAL COMMUNITY SERVICES,Community services
+380,AT9098.0,2012,2025,Undistributed Expenditures - Employee Benefits - Total Employee Benefits,Employee Benefits
+413,AT9798.6,2012,2025,Undistributed Expenditures - Debt Service - Principal - Total Principal,Principal
+450,AT9798.7,2012,2025,Undistributed Expenditures - Debt Service - Interest - Total Interest,Interest
+451,AT9898.0,2012,2025,Undistributed Expenditures - Debt Service - Interest - Total Debt Service,Debt Service
+457,AT9951.0,2012,2025,Undistributed Expenditures - Interfund Transfers - Total Interfund Transfers,Interfund Transfers
+458,AT9959.0,2012,2025,Undistributed Expenditures - TOTAL UNDISTRIBUTED EXPENDITURES,Undistributed expenditures
+459,AT9999.0,2012,2025,TOTAL EXPENDITURES AND INTERFUND TRANSFERS,Expenditures and interfund transfers

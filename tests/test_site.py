@@ -55,3 +55,34 @@ def test_only_the_newest_year_may_be_missing(monkeypatch):
     assert commands._fetch_workbook(None, "city", comptroller.last_year()) is None
     with pytest.raises(HTTPError):
         commands._fetch_workbook(None, "city", comptroller.last_year() - 1)
+
+
+def test_menu_reaches_every_place_once(built):
+    import csv
+    import re
+
+    menu = re.search(r"<nav.*?</nav>", (built / "index.html").read_text(), re.S)[0]
+    linked = re.findall(r'href="([^"]+)\.html"', menu)
+    with (ROOT / "data/places.csv").open() as handle:
+        kinds = {r["place"]: r["kind"] for r in csv.DictReader(handle)}
+    for place, kind in kinds.items():
+        assert (built / ("index.html" if kind == "county" else f"{place}.html")).exists()
+        if kind in ("city", "town", "village"):
+            assert linked.count(place) == 1, place
+        elif kind == "school":
+            assert place in linked, place
+
+
+@pytest.mark.parametrize("place, words", [
+    ("city-of-mount-vernon", "newest report in the state's files is for 2021"),
+    ("village-of-elmsford", "newest report in the state's files is for 2017"),
+    ("village-of-mamaroneck", "Town of Rye"),
+    ("village-of-tarrytown", "does not include village taxes"),
+])
+def test_pages_state_what_is_missing(built, place, words):
+    assert words in (built / f"{place}.html").read_text()
+
+
+def test_chart_breaks_where_a_year_is_missing():
+    rows = [{"year": y, "spent": 5e6} for y in (2014, 2015, 2019, 2020)]
+    assert [len(run) for run in site.line_chart(rows, [("spent", "Spending")])["lines"][0]["runs"]] == [2, 2]

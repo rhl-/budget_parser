@@ -8,12 +8,28 @@
 <link rel="stylesheet" href="static/site.css">
 </head>
 <body>
-<header class="top"><a href="index.html">Westchester Budgets</a></header>
+<header class="top"><a href="index.html">Westchester Budgets</a><button id="menu-button" aria-expanded="false" aria-controls="menu">Choose a place</button></header>
+<div class="page">
+<nav id="menu" aria-label="Places">
+<p><label for="menu-search">Find a municipality</label><input id="menu-search" type="search" autocomplete="off"></p>
+<a class="county" href="index.html"{% if page.is_county %} aria-current="page"{% endif %}>Westchester County</a>
+{% for e in menu %}
+<details{% if page.entries and e.label == page.entries[0] %} open{% endif %}><summary>{{ e.label }}</summary>
+{% for x in e.governments + e.schools %}<a href="{{ url(x.place) }}"{% if x.place == page.slug %} aria-current="page"{% endif %}>{{ x.label }}</a>
+{% endfor %}</details>
+{% endfor %}
+<details{% if page.is_school and not page.entries %} open{% endif %}><summary>Special school districts</summary>
+{% for x in others %}<a href="{{ url(x.place) }}"{% if x.place == page.slug %} aria-current="page"{% endif %}>{{ x.label }}</a>
+{% endfor %}</details>
+</nav>
+<div class="content">
 {% block body %}{% endblock %}
 <footer class="band">
 <p><strong>Independent, and not run by any government.</strong> Software reads public records and checks that they add up. State data was last downloaded on {{ fetched }}.</p>
 <p><a href="https://github.com/rhl-/budget_parser">Code and data</a> · <a href="https://github.com/rhl-/budget_parser/issues">Report an error</a></p>
 </footer>
+</div>
+</div>
 <script src="static/site.js"></script>
 </body>
 </html>

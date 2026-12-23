@@ -23,6 +23,9 @@ pytest
 | `finances.csv` | Actual revenues and spending by category, 2011 on. Zero amounts are left out | State Comptroller |
 | `school_aid.csv` | State aid by category as enacted, 1996-97 on | data.ny.gov 9pb8-dg53 |
 | `tax_levies.csv` | Tax levies and rates for each municipality and school district pair | data.ny.gov iq85-sdzs |
+| `village_districts.csv` | School districts serving each village, by share of the village's area | County boundary maps |
+| `accounts/spending.csv` | School general fund spending by state account code, 2012 on | State Education Department, ST-3 |
+| `accounts/codes.csv` | The state's code dictionary, with the years each code was in use | State Education Department, ST-3 |
 | `budgets/` | Line items parsed from budget PDFs, with `report.json` on how each checked out | the PDFs in `documents.csv` |
 | `sources.json` | Address, date and fingerprint of every download | |
 | `problems.json` | Places where a state file does not add up to its own total | |
@@ -32,8 +35,9 @@ pytest
 ## Website
 
 GitHub Actions rebuilds and publishes the site after every change to `main` and
-after the weekly data refresh. Add a place by listing it in `PUBLISHED` in
-`westchester_budgets/site.py`, once its page has been looked over.
+after the weekly data refresh. The front page is the county. Every municipality
+and school district has a page built from the state data, and a place with a
+verified budget in `documents.csv` also gets its budget, line by line.
 
 ## How a budget is checked
 

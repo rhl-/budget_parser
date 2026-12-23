@@ -1,25 +1,53 @@
 {
   const dollars = n => "$" + Math.round(n).toLocaleString("en-US");
 
-  const home = document.getElementById("home-value");
-  if (home) {
-    const cells = [...document.querySelectorAll("[data-rate]")];
-    const total = document.getElementById("tax-total");
+  const menu = document.getElementById("menu");
+  const button = document.getElementById("menu-button");
+  const entries = [...menu.querySelectorAll("details")];
+  button.addEventListener("click", () => {
+    button.setAttribute("aria-expanded", menu.classList.toggle("shown"));
+  });
+  document.getElementById("menu-search").addEventListener("input", event => {
+    const text = event.target.value.trim().toLowerCase();
+    for (const entry of entries) entry.hidden = !entry.textContent.toLowerCase().includes(text);
+  });
+  // A district can serve several towns: keep open the one the reader came from.
+  const label = entry => entry.querySelector("summary").textContent;
+  try {
+    const chosen = entries.find(e => label(e) === sessionStorage.getItem("place") && e.querySelector("[aria-current]"));
+    if (chosen) for (const entry of entries) entry.open = entry === chosen;
+    menu.addEventListener("click", event => {
+      const entry = event.target.closest("a") && event.target.closest("details");
+      if (entry) sessionStorage.setItem("place", label(entry));
+    });
+  } catch { /* storage can be turned off; the first town stays open */ }
+  const current = menu.querySelector("details[open] [aria-current]");
+  if (current && menu.scrollHeight > menu.clientHeight) menu.scrollTop = current.offsetTop - menu.clientHeight / 2;
+
+  const tax = document.getElementById("tax");
+  if (tax) {
+    const bills = JSON.parse(tax.dataset.bills);
+    const home = document.getElementById("home-value"), where = document.getElementById("tax-place");
+    const rows = [...tax.querySelectorAll("tbody tr")], blocks = [...tax.querySelectorAll(".split span")];
+    const amount = () => Math.min(Number(home.value.replace(/[^\d.]/g, "")) || 0, 1e9);
     const update = () => {
-      const value = Math.min(Number(home.value.replace(/[^\d.]/g, "")) || 0, 1e9);
-      let sum = 0;
-      for (const cell of cells) {
-        const tax = value / 1000 * Number(cell.dataset.rate);
-        cell.textContent = dollars(tax);
-        sum += tax;
-      }
-      total.textContent = dollars(sum);
+      const bill = bills[where ? where.value : 0];
+      const rates = bill.parts.reduce((sum, part) => sum + part.rate, 0);
+      bill.parts.forEach((part, i) => {
+        const [name, mine, raised] = rows[i].cells, share = part.rate / rates * 100;
+        name.lastChild.data = part.name;
+        mine.textContent = dollars(amount() / 1000 * part.rate);
+        raised.children[0].textContent = part.levy;
+        raised.children[1].textContent = part.moved;
+        blocks[i].style.flexGrow = share;
+        blocks[i].textContent = share >= 6 ? Math.round(share) + "%" : "";
+      });
+      document.getElementById("tax-town").textContent = bill.town;
+      document.getElementById("tax-total").textContent = dollars(amount() / 1000 * rates);
     };
     home.addEventListener("input", update);
-    home.addEventListener("change", () => {
-      const value = Number(home.value.replace(/[^\d.]/g, ""));
-      if (value) home.value = Math.round(value).toLocaleString("en-US");
-    });
+    home.addEventListener("change", () => { if (amount()) home.value = Math.round(amount()).toLocaleString("en-US"); });
+    if (where) where.addEventListener("change", update);
     update();
   }
 

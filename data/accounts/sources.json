@@ -1,0 +1,176 @@
+{
+ "st3/2012-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/st3-2012.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4262232,
+  "sha256": "15a0d26a6e4b39c1d308f95caeede793e54f76ae3268272cff4d7dd513b19a34"
+ },
+ "st3/2012-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/public1112st3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 10725156,
+  "sha256": "a14a148895e82826405ff6940ab82b0dd2d920d3ae45fc799758d996bba52ef5"
+ },
+ "st3/2013-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/st3-2013.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4198906,
+  "sha256": "07b41075d5c298229df1a40b21ff8d61824c8b7c24ac1c58718023a7fb0b538b"
+ },
+ "st3/2013-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/1213st3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 10777500,
+  "sha256": "8d9839f960ba49d30ddd04c9dbe706421aff7ec9b9f339a7b49a16b8db20cf86"
+ },
+ "st3/2014-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/st3-2014.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4197143,
+  "sha256": "1c98511dddab6cc62b0467a30ebdc90c4b26133ba6e8d5cd1a34334e28709842"
+ },
+ "st3/2014-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/1314st3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 10902523,
+  "sha256": "3b265cbc57f05c0f229f6b1df3d578ff07766ebddacaad60a04a300a00122f84"
+ },
+ "st3/2015-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/st3-2015.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4252772,
+  "sha256": "4ba3c6539d222ef346dc0bf5e227b17be3c4d5213589fb586953c4058e170ab1"
+ },
+ "st3/2015-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/1415st3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 23081927,
+  "sha256": "941fc29e576a22d2daab7593c39d1f8d403824361c0f51602840afda03d42021"
+ },
+ "st3/2016-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/st3-2016.zip",
+  "fetched": "2026-12-23",
+  "bytes": 8787773,
+  "sha256": "6a5bd6d0a25471f4b3f08c20abd2291709f648c0797e800cf86e0fd0b50b0b28"
+ },
+ "st3/2016-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/1516st3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 22539985,
+  "sha256": "21261626d0b09c3caa0d159679426f36e1978a5439db0eef177030f5e7df2faf"
+ },
+ "st3/2017-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/st3-2017.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4397895,
+  "sha256": "f7196730e2e731231ec7f50f856cc6f6c00806128f32cf4afbd24d0318b507ad"
+ },
+ "st3/2017-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/2016-17_School_Year_2017-18_SAMS%20ST-3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 11887640,
+  "sha256": "d9d1f11280b9c55e45c5bfe8c686903d3d1b69f8edc7d47158aa69899b1b5797"
+ },
+ "st3/2018-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/Raw_2017-2018_School_Year_2018-2019_SAMS_ST-3_Data.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4281982,
+  "sha256": "28c79f226ce4adb5e81ca06464d755cc8bb0055f8bc5aa0c2fe370e6c8975189"
+ },
+ "st3/2018-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/2017-2018_School_Year_2018-2019_SAMS%20ST-3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 12046040,
+  "sha256": "183549208c33adcfc6dd0917e4a1d0a77bc120cff9129f3feba91a7b8d09e91d"
+ },
+ "st3/2019-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/Raw_2018-2019_School_Year_2019-2020_SAMS_ST-3_Data.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4524603,
+  "sha256": "8eb5ceed9b445f5bc4a653a000fd7f8f2e51dd0fe6a64c8b61bc78ad67775f2b"
+ },
+ "st3/2019-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/2018-2019_School_Year_2019-2020_SAMS%20ST-3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 12957949,
+  "sha256": "11a903d1e8191c35f462dddd7038790cc15991a03fbc81fc8f88c39b668c0531"
+ },
+ "st3/2020-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/Raw_2019-2020_School_Year_2020-2021_SAMS_ST-3_Data.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4548049,
+  "sha256": "93a0158d849fd1d35bb31ab11026058736541d557ec6fe5f66471f8df5a4b08e"
+ },
+ "st3/2020-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/2019-2020_School_Year_2020-2021_SAMS%20ST-3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 15574678,
+  "sha256": "0058b97f897787b6557f05bf8871579227fba8ce8d82adbb4b00774fbc1af61b"
+ },
+ "st3/2021-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/Raw_2020-2021_School_Year_2021-2022_SAMS_ST-3_Data.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4633396,
+  "sha256": "6d91e96f7b4333fef68d9bc990c7d7a04dc50e05f82737da58f16d63d22678e3"
+ },
+ "st3/2021-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/2020-2021_School_Year_2021-2022_SAMS%20ST-3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 13265907,
+  "sha256": "499f11d2deab007b92d2b567fdccfa6672364d37db16d8a08fec5c99c4f2c0af"
+ },
+ "st3/2022-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/Raw_2021-2022_School_Year_2022-2023_SAMS_ST-3_Data.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4797618,
+  "sha256": "a44981cce7ebde66d9e45cf2914e52455451aae89891d491b9f9812d3afe46d1"
+ },
+ "st3/2022-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/2021-2022_School_Year_2022-2023_SAMS%20ST-3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 13753835,
+  "sha256": "c51ce297eedccba4569df6f8fbb61693ed1688070eb5f7a5fdfce4fa24b4b8f3"
+ },
+ "st3/2023-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/Raw_2022-2023_School_Year_2023-2024_SAMS_ST-3_Data.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4939767,
+  "sha256": "1b33951b9c2b7dae5dc2e8f295409d9529e323a2da854d2d972cd411176039ff"
+ },
+ "st3/2023-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/2022-2023_School_Year_2023-2024_SAMS%20ST-3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 14136336,
+  "sha256": "eba3491118064270dcf04a17957b5ec51a668a5e7156db2a842b06fde802fe03"
+ },
+ "st3/2024-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/Raw_2023-2024_School_Year_2024-2025_SAMS_ST-3%20Data.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4975623,
+  "sha256": "8ef72c5f349cbfeffe05f46d8c549df459ab31cffbe7f868c2a5969c3f946643"
+ },
+ "st3/2024-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/2023-2024_School_Year_2024-2025_SAMS%20ST-3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 14740160,
+  "sha256": "516822245d885db14e83e73234e75a79c6bcfd6e3b7c561223dbfffbdbbba1de"
+ },
+ "st3/2025-data.zip": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/Raw_2024-2025_School_Year_2025-2026_SAMS_ST-3%20Data.zip",
+  "fetched": "2026-12-23",
+  "bytes": 4948657,
+  "sha256": "1bbb93906ea0c45215584e3a532b1571d7557eef4c2d19d07b6f46421b3292dd"
+ },
+ "st3/2025-dictionary.xlsx": {
+  "url": "https://stateaid.nysed.gov/st3/st3data/2024-2025_School_Year_2025-2026_SAMS%20ST-3.xlsx",
+  "fetched": "2026-12-23",
+  "bytes": 14872977,
+  "sha256": "8bccce8000daa41eca15eae40ecf0e8fb0f6ff06e28faffed4adc3f08a0d04db"
+ },
+ "st3/index.html": {
+  "url": "https://stateaid.nysed.gov/st3/st3data.htm",
+  "fetched": "2026-12-23",
+  "bytes": 28616,
+  "sha256": "f70d686fd5d89e9ded5845267ef13cc0a4a477a6a192e3ebc82f2f55db27f43a"
+ }
+}
