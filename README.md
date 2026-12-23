@@ -51,3 +51,18 @@ A new document style needs a `Layout` in `westchester_budgets/budget_pdf.py`.
 
 `budget_parser.py`, `pilot.py` and `assesment_history.py` are the original
 scripts. They are unchanged and are not used by the package.
+
+## Budget documents
+
+`python -m westchester_budgets websites` lists each place's official website, and
+`python -m westchester_budgets find` visits them and downloads the budget PDFs they
+link to. It obeys robots.txt, waits between requests, and stops when a site refuses
+it. `.github/workflows/find-budgets.yml` runs both every Wednesday and stores new
+PDFs in this repo's releases (`documents-county`, `documents-city` and so on).
+
+- `data/documents/found.csv` lists each document, where it came from and its fingerprint.
+- `data/documents/visits.csv` says how each visit went, including the sites that refused.
+- `website_fixes.csv` corrects addresses that have moved.
+
+The year and stage (adopted, proposed, tentative) come from the wording of the link.
+They have not been checked against the document.

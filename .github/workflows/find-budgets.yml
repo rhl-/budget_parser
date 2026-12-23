@@ -3,8 +3,6 @@ on:
   schedule:
     - cron: "43 9 * * 3"  # Wednesdays, early morning in New York
   workflow_dispatch:
-  push:
-    branches: [find-budgets]
 permissions:
   contents: write
 concurrency: find-budgets
