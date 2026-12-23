@@ -1,0 +1,82 @@
+import http.server
+import threading
+
+import pytest
+
+from westchester_budgets import finder, websites
+
+
+@pytest.mark.parametrize("text, year", [
+    ("2025-26 Adopted Budget", "2025-26"), ("2025-2026 Budget", "2025-26"), ("Adopted_Budget_2026.pdf", "2026"),
+    ("FY26 Budget", "2026"), ("Budget 2019 revised 2020", "2020"), ("Budget", None), ("View/120251", None),
+])
+def test_budget_year(text, year):
+    assert finder.budget_year(text) == year
+
+
+@pytest.mark.parametrize("text, url, wanted", [
+    ("2026 Adopted Budget", "https://x.gov/DocumentCenter/View/9", True),
+    ("Click here", "https://x.gov/files/2026_tentative_budget.pdf", True),
+    ("Notice of Budget Hearing", "https://x.gov/a.pdf", False),
+    ("Budget Committee Minutes", "https://x.gov/a.pdf", False),
+    ("Dog license", "https://x.gov/a.pdf", False),
+])
+def test_names_budget(text, url, wanted):
+    assert finder.names_budget(text, url) is wanted
+
+
+@pytest.fixture
+def town():
+    pages = {
+        "/robots.txt": ("text/plain", b"User-agent: *\nDisallow: /private/"),
+        "/": ("text/html", b'<a href="/finance">Finance</a> <a href="/parks">Parks</a> <a href="/private/budget">Budget</a>'),
+        "/finance": ("text/html", b'<h2>2026 budgets</h2><a href="/a.pdf">Adopted Budget</a><a href="/b.pdf">Budget 2025</a>'
+                                  b'<a href="/c.pdf">Budget hearing notice</a>'),
+        "/a.pdf": ("application/pdf", b"%PDF-1.7 adopted"),
+        "/b.pdf": ("text/html", b"Sorry, moved"),
+    }
+    asked = []
+
+    class Handler(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            asked.append(self.path)
+            kind, body = pages.get(self.path, ("text/html", None))
+            self.send_response(200 if body else 403)
+            self.send_header("Content-Type", kind)
+            self.end_headers()
+            self.wfile.write(body or b"")
+
+        def log_message(self, *args):
+            pass
+
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    yield f"http://127.0.0.1:{server.server_port}", asked
+    server.shutdown()
+
+
+def test_finds_and_saves_only_budgets(town, tmp_path):
+    home, asked = town
+    browser = finder.Browser(wait=0)
+    documents, report = finder.explore(home + "/", browser)
+    assert report["status"] == "ok"
+    documents = finder.save(documents, tmp_path, browser)
+    assert [(d["budget_year"], d["stage"], d["result"]) for d in documents] == [
+        ("2026", "adopted", "ok"), ("2025", "unlabeled", "not a PDF")]
+    assert len(list(tmp_path.glob("*.pdf"))) == 1
+    assert "/private/budget" not in asked and "/parks" not in asked
+
+
+def test_a_refusal_ends_the_visit(town):
+    home, asked = town
+    documents, report = finder.explore(home + "/closed", finder.Browser(wait=0))
+    assert documents == [] and report["status"] == "refused"
+    assert asked.count("/closed") == 1
+
+
+def test_municipal_websites():
+    assert websites.municipal([
+        {"type": "City", "city_name": "Mt Vernon", "website": {"url": "http://a"}},
+        {"type": "Village", "town_name": "Cortlandt", "village_name": "Croton-on-Hudson", "website": {"url": "http://b"}},
+        {"type": "County", "website": {"url": "http://c"}},
+    ]) == {"city-of-mount-vernon": "http://a", "village-of-croton-on-hudson": "http://b", "county-of-westchester": "http://c"}

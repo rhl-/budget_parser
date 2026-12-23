@@ -1,0 +1,248 @@
+"""Find and download the budget documents each place posts on its website.
+
+Starts at the home page, follows the links most likely to lead to budgets, and
+keeps documents whose link names a budget. It says who it is, obeys robots.txt,
+waits between requests, and gives up on a site that refuses it.
+"""
+from __future__ import annotations
+
+import hashlib
+import heapq
+import re
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import urllib.robotparser
+from dataclasses import dataclass, field
+from html.parser import HTMLParser
+from pathlib import Path
+
+USER_AGENT = "westchester-budgets/0.1 (+https://github.com/rhl-/budget_parser)"
+WAIT = 1.0
+MAX_PAGES = 40
+MAX_SECONDS = 420
+MAX_BYTES = 60_000_000
+MAX_DOCUMENTS = 30
+REFUSED = {401, 403, 406, 429, 451, 503}
+
+BUDGET = re.compile(r"budget", re.I)
+# Budget-related papers that are not the budget.
+OTHER = re.compile(
+    r"minutes|agenda|calendar|notice|hearing|newsletter|flyer|postcard|absentee|ballot|application|transfer|resolution|"
+    r"committee|survey|timeline|audit|faq|questions|video|registration|press|letter|message|memo|vote\b|results|"
+    r"energy|carbon|participatory|budget request|instructions", re.I)
+STAGES = (("adopted", r"adopted|approved|final"), ("tentative", r"tentative|preliminary"),
+          ("proposed", r"proposed|recommended|executive budget|superintendent"), ("presentation", r"presentation|slides|workshop|overview"))
+YEARS = re.compile(r"(?<!\d)(20[0-3]\d)\s*(?:[-–_/ ]|to)\s*(?:20)?([0-3]\d)(?!\d)|(?<!\d)(20[0-3]\d)(?!\d)|\bFY\s*'?([0-3]\d)\b", re.I)
+PAGE_WORDS = ((r"budget", 10), (r"financ|business (office|admin|service)|comptroller|treasurer|fiscal", 5),
+              (r"department|government|district|administration|document|transparen|board of ed|archive", 2))
+SKIP_PAGE = re.compile(r"\.(jpe?g|png|gif|svg|ics|mp[34]|docx?|xlsx?|pptx?|zip|css|js|xml)$|/(calendar|event|login|search)|"
+                       r"[?&](month|day|date|sort|print|share)=", re.I)
+DOCUMENT = re.compile(r"\.pdf($|\?)|/documentcenter/view/|/resource-manager/view/|/sites/[^/]+/files/.*\.pdf|"
+                      r"drive\.google\.com/(file/d/|open\?id=|uc\?)|showpublisheddocument|/viewfile/|/home/showdocument", re.I)
+
+
+class Links(HTMLParser):
+    def __init__(self, base: str):
+        super().__init__(convert_charrefs=True)
+        self.base, self.links, self.href, self.text, self.heading, self.in_heading = base, [], None, [], "", False
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "base" and attrs.get("href"):
+            self.base = urllib.parse.urljoin(self.base, attrs["href"])
+        if tag == "a" and attrs.get("href"):
+            self.close_link()
+            self.href, self.text = attrs["href"], [attrs.get("title") or attrs.get("aria-label") or ""]
+        if tag in ("h1", "h2", "h3", "h4"):
+            self.in_heading, self.heading = True, ""
+
+    def handle_data(self, data):
+        if self.href is not None:
+            self.text.append(data)
+        if self.in_heading:
+            self.heading += data
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            self.close_link()
+        if tag in ("h1", "h2", "h3", "h4"):
+            self.in_heading = False
+
+    def close_link(self):
+        if self.href is not None:
+            try:
+                url = urllib.parse.urldefrag(urllib.parse.urljoin(self.base, self.href.strip()))[0]
+            except ValueError:
+                url = ""
+            if url.startswith("http"):
+                self.links.append((url, squeeze(" ".join(self.text)), squeeze(self.heading)))
+        self.href = None
+
+
+def squeeze(text: str) -> str:
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def budget_year(*texts: str) -> str | None:
+    """The budget year named in the first text that has one, as 2026 or 2025-26."""
+    for text in texts:
+        found = []
+        for m in YEARS.finditer(urllib.parse.unquote(text)):
+            if m[1] and int(m[2]) == (int(m[1]) + 1) % 100:
+                found.append(f"{m[1]}-{m[2]}")
+            elif m[1] or m[3]:
+                found.append(m[1] or m[3])
+            else:
+                found.append(f"20{m[4]}")
+        if found:
+            return max(found)
+    return None
+
+
+def stage(text: str) -> str:
+    return next((name for name, words in STAGES if re.search(words, text, re.I)), "unlabeled")
+
+
+def names_budget(text: str, url: str) -> bool:
+    """Whether a link is to a budget, going by its own words before its address."""
+    path = urllib.parse.unquote(urllib.parse.urlsplit(url).path).replace("_", " ").replace("-", " ").split("/")[-1]
+    words = f"{text} {path}"
+    return bool(BUDGET.search(words)) and not OTHER.search(words)
+
+
+def site_of(url: str) -> str:
+    return ".".join((urllib.parse.urlsplit(url).hostname or "").lower().removeprefix("www.").split(".")[-2:])
+
+
+def download_address(url: str) -> str:
+    """Google Drive's viewer links, turned into the file itself."""
+    m = re.search(r"drive\.google\.com/(?:file/d/|open\?id=|uc\?(?:.*&)?id=)([\w-]+)", url)
+    if m:
+        return f"https://drive.google.com/uc?export=download&id={m[1]}"
+    parts = urllib.parse.urlsplit(url)
+    return urllib.parse.urlunsplit(parts._replace(path=urllib.parse.quote(parts.path, safe="/%:@!$&'()*+,;=~"),
+                                                  query=urllib.parse.quote(parts.query, safe="=&%/:?+,;@")))
+
+
+class Refused(Exception):
+    pass
+
+
+@dataclass
+class Browser:
+    """One place's visit: remembers robots.txt and when it last asked."""
+    wait: float = WAIT
+    last: float = 0
+    robots: dict = field(default_factory=dict)
+
+    def get(self, url: str, limit: int = 5_000_000) -> tuple[str, str, bytes]:
+        """Return (final address, content type, body)."""
+        url = download_address(url)
+        if not self.allowed(url):
+            raise Refused("robots.txt")
+        return self._ask(url, limit)
+
+    def _ask(self, url, limit):
+        time.sleep(max(0.0, self.last + self.wait - time.monotonic()))
+        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html,application/pdf,*/*"})
+        try:
+            with urllib.request.urlopen(request, timeout=40) as response:
+                body = response.read(limit + 1)
+                if len(body) > limit:
+                    raise OSError(f"larger than {limit:,} bytes")
+                return response.url, response.headers.get_content_type(), body
+        except urllib.error.HTTPError as error:
+            if error.code in REFUSED:
+                raise Refused(f"HTTP {error.code}") from None
+            raise
+        finally:
+            self.last = time.monotonic()
+
+    def allowed(self, url: str) -> bool:
+        parts = urllib.parse.urlsplit(url)
+        root = f"{parts.scheme}://{parts.netloc}"
+        if root not in self.robots:
+            rules = urllib.robotparser.RobotFileParser()
+            try:
+                rules.parse(self._ask(f"{root}/robots.txt", 500_000)[2].decode("utf-8", "replace").splitlines())
+            except Refused as why:
+                # A site that will not show its rules has refused; a busy one may be tried another day.
+                rules.disallow_all = True
+                self.robots[root] = rules
+                raise Refused(f"{why} for robots.txt") from None
+            except (OSError, ValueError):
+                rules.allow_all = True
+            self.robots[root] = rules
+        return self.robots[root].can_fetch(USER_AGENT, url)
+
+
+def page_score(url: str, text: str) -> int:
+    words = f"{text} {urllib.parse.urlsplit(url).path}"
+    return sum(points for pattern, points in PAGE_WORDS if re.search(pattern, words, re.I))
+
+
+def explore(home: str, browser: Browser, max_pages=MAX_PAGES, max_seconds=MAX_SECONDS) -> tuple[list[dict], dict]:
+    """Return (links to budget documents, what happened)."""
+    started = time.monotonic()
+    queue, seen, documents = [(-100, 0, home, "")], {home}, {}
+    report = {"pages": 0, "status": "ok", "detail": "", "failed_pages": 0}
+    sites = {site_of(home)}
+    while queue and report["pages"] < max_pages and time.monotonic() - started < max_seconds:
+        score, _, url, _ = heapq.heappop(queue)
+        try:
+            final, kind, body = browser.get(url)
+        except (Refused, OSError, ValueError) as error:
+            if url == home:
+                report |= {"status": "refused" if isinstance(error, Refused) else "failed", "detail": str(error)[:200]}
+                return [], report
+            report["failed_pages"] += 1
+            continue
+        if url == home:
+            sites.add(site_of(final))
+        report["pages"] += 1
+        if kind != "text/html" or site_of(final) not in sites:
+            continue
+        reader = Links(final)
+        reader.feed(body.decode("utf-8", "replace"))
+        reader.close_link()
+        on_budget_page = bool(BUDGET.search(f"{final} {url}"))
+        for link, text, heading in reader.links:
+            if DOCUMENT.search(link):
+                if names_budget(text, link) or (on_budget_page and names_budget(f"budget {text}", link) and budget_year(text, link)
+                                                and stage(f"{text} {link}") != "unlabeled"):
+                    documents.setdefault(link, {
+                        "url": link, "text": text[:200], "page": final,
+                        "budget_year": budget_year(text, urllib.parse.urlsplit(link).path.split("/")[-1], heading),
+                        "stage": stage(f"{text} {link.split('/')[-1]} {heading}"),
+                    })
+            elif link not in seen and site_of(link) in sites and not SKIP_PAGE.search(link):
+                points = page_score(link, text) + (3 if on_budget_page else 0)
+                if points > (3 if on_budget_page else 0):
+                    seen.add(link)
+                    heapq.heappush(queue, (-points, len(seen), link, text))
+    return list(documents.values()), report
+
+
+def save(documents: list[dict], folder: Path, browser: Browser, limit=MAX_DOCUMENTS) -> list[dict]:
+    """Download the newest documents, naming each file by its fingerprint."""
+    order = {"adopted": 0, "proposed": 1, "tentative": 2, "unlabeled": 3, "presentation": 4}
+    documents = sorted(documents, key=lambda d: (order[d["stage"]], d["url"]))
+    documents.sort(key=lambda d: d["budget_year"] or "", reverse=True)
+    for doc in documents[limit:]:
+        doc["result"] = "not downloaded: over the limit for one visit"
+    for doc in documents[:limit]:
+        try:
+            _, _, body = browser.get(doc["url"], MAX_BYTES)
+        except (Refused, OSError, ValueError) as error:
+            doc["result"] = f"{'refused' if isinstance(error, Refused) else 'failed'}: {str(error)[:120]}"
+            continue
+        if not body[:1024].lstrip().startswith(b"%PDF"):
+            doc["result"] = "not a PDF"
+            continue
+        digest = hashlib.sha256(body).hexdigest()
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / f"{digest[:16]}.pdf").write_bytes(body)
+        doc |= {"result": "ok", "sha256": digest, "bytes": len(body)}
+    return documents

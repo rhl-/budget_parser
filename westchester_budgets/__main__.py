@@ -11,7 +11,7 @@ from urllib.error import HTTPError
 
 import polars as pl
 
-from . import boundaries, comptroller, opendata, places, site, st3
+from . import boundaries, comptroller, finder, opendata, places, site, st3, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -184,6 +184,46 @@ def accounts(args) -> int:
     return 0
 
 
+def websites(args) -> int:
+    """List every place's official website."""
+    fetcher = Fetcher(args.raw)
+    listing, missing = directory.build(fetcher, pl.read_csv(args.data / "places.csv", infer_schema=False), args.fixes)
+    listing.write_csv(args.data / "websites.csv")
+    print(f"websites: {len(listing)} rows")
+    for line in missing:
+        print("note:", line)
+    return 0
+
+
+def find(args) -> int:
+    """Visit the websites and download the budget PDFs they link to."""
+    sites = pl.read_csv(args.data / "websites.csv").rows()
+    if args.place:
+        sites = [s for s in sites if s[0] in args.place]
+
+    def visit(job):
+        place, home, _ = job
+        browser = finder.Browser()
+        documents, report = finder.explore(home, browser)
+        documents = finder.save(documents, args.files / place, browser)
+        return [{"place": place, **d} for d in documents], {"place": place, "website": home, **report}
+
+    with ThreadPoolExecutor(24) as pool:
+        results = list(pool.map(visit, sites))
+    schema = {n: pl.String for n in ("place", "budget_year", "stage", "text", "url", "page", "result", "sha256")} | {"bytes": pl.Int64}
+    found = pl.DataFrame([d for docs, _ in results for d in docs], schema=schema)
+    visits = []
+    for docs, report in results:
+        saved = sum(d["result"] == "ok" for d in docs)
+        visits.append({**report, "documents": len(docs), "downloaded": saved})
+        print(f"{report['place']}: {report['status']} {report['detail']} {report['pages']} pages, "
+              f"{len(docs)} budget links, {saved} PDFs")
+    args.out.mkdir(parents=True, exist_ok=True)
+    found.sort("place", "budget_year", "stage", "url", descending=[False, True, False, False], nulls_last=True).write_csv(args.out / "found.csv")
+    pl.DataFrame(visits).write_csv(args.out / "visits.csv")
+    return 0
+
+
 def website(args) -> int:
     site.build(args.data, args.manifest, args.out, args.pdf_base)
     print(f"built {args.out}/index.html")
@@ -209,6 +249,17 @@ def main() -> int:
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))
     p.set_defaults(run=accounts)
+    p = commands.add_parser("websites", help="list every place's official website")
+    p.add_argument("--raw", type=Path, default=Path("raw"))
+    p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--fixes", type=Path, default=Path("website_fixes.csv"))
+    p.set_defaults(run=websites)
+    p = commands.add_parser("find", help="find and download budget PDFs from those websites")
+    p.add_argument("place", nargs="*", help="only these places")
+    p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--out", type=Path, default=Path("data/documents"))
+    p.add_argument("--files", type=Path, default=Path("raw/documents"))
+    p.set_defaults(run=find)
     p = commands.add_parser("site", help="build the website from the data directory")
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--manifest", type=Path, default=Path("documents.csv"))
