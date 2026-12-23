@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="title band"><h1>See what your local governments spend</h1>
+<p>Westchester has {{ total }} local governments and school districts, counting the county itself. New Rochelle is the first one here.</p></div>
+<main class="band">
+<ul class="places">
+{% for page in pages %}
+<li><a href="{{ page.slug }}.html">{{ page.title }}</a><p>{{ page.summary }}</p></li>
+{% endfor %}
+</ul>
+</main>
+{% endblock %}

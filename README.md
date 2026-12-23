@@ -10,6 +10,7 @@ pip install -e ".[test]"
 python -m westchester_budgets parse BOOK.pdf --out lines.csv   # one budget PDF
 python -m westchester_budgets budgets                          # every PDF in documents.csv
 python -m westchester_budgets data                             # download the state data
+python -m westchester_budgets site                             # build the website in _site
 pytest
 ```
 
@@ -27,6 +28,12 @@ pytest
 | `problems.json` | Places where a state file does not add up to its own total | |
 
 `finances.csv` holds what governments spent, not what they budgeted.
+
+## Website
+
+GitHub Actions rebuilds and publishes the site after every change to `main` and
+after the weekly data refresh. Add a place by listing it in `PUBLISHED` in
+`westchester_budgets/site.py`, once its page has been looked over.
 
 ## How a budget is checked
 

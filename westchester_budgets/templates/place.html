@@ -1,0 +1,143 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }} | Westchester Budgets{% endblock %}
+{% block description %}{{ page.summary }}{% endblock %}
+{% macro change_cell(now, before) %}<td class="n">{{ (now - before) | short(true) }}</td><td class="n opt">{{ percent(now, before) if before else "new" }}</td>{% endmacro %}
+{% macro category_table(groups, spending) %}
+<table class="bars">
+<thead><tr><th>Category</th><th class="opt"><span class="hide">Relative size</span></th><th class="n">{{ spending.year }}</th><th class="n">Change</th><th class="n opt">Percent</th></tr></thead>
+<tbody>
+{% for g in groups %}
+<tr><th scope="row">{{ g.name }}</th><td class="opt"><span class="bar" style="width:{{ '%.1f' | format(g.bar) }}%"></span></td><td class="n">{{ g.now | short }}</td>{{ change_cell(g.now, g.before) }}</tr>
+{% endfor %}
+</tbody>
+<tfoot><tr><th scope="row">Total</th><td class="opt"></td><td class="n">{{ spending.total | short }}</td>{{ change_cell(spending.total, spending.before_total) }}</tr></tfoot>
+</table>
+{% endmacro %}
+{% block body %}
+{% set b = page.budget %}{% set a = page.actual %}{% set t = page.tax %}
+<div class="title band">
+<h1>{{ page.title }}</h1>
+{% if b %}
+<p>The {{ b.year }} budget is <strong>{{ b.total | money }}</strong>, {{ moved(b.total, b.before_total) }} from the year before.
+{% if b.changes.up %}The largest increase is {{ b.changes.up[0].name | uncap }}, up {{ (b.changes.up[0].now - b.changes.up[0].before) | money }}.{% endif %}</p>
+{% else %}
+<p>Actual spending in {{ a.year }} was <strong>{{ a.total | money }}</strong>, {{ moved(a.total, a.before_total) }} from the year before.</p>
+{% endif %}
+<p class="also">See also: <a href="{{ page.other.slug }}.html">{{ page.other.title }}</a></p>
+</div>
+<main>
+
+<section class="band" id="tax">
+<h2>What a homeowner pays</h2>
+<p><label for="home-value">Market value of the home</label>
+<input id="home-value" inputmode="numeric" autocomplete="off" value="{{ '{:,}'.format(t.value) }}"></p>
+<p class="hero"><span id="tax-total">{{ t.total | dollars }}</span> <small>a year at {{ t.year }} rates</small></p>
+<div class="split" aria-hidden="true">
+{% for p in t.parts %}<span class="s{{ loop.index }}" style="flex-grow:{{ '%.2f' | format(p.share) }}">{{ '%.0f' | format(p.share) }}%</span>{% endfor %}
+</div>
+<table>
+<thead><tr><th>Goes to</th><th class="n">This home</th><th class="n">Total collected from {{ page.town.name | replace("City of ", "") }}</th></tr></thead>
+<tbody>
+{% for p in t.parts %}
+<tr><th scope="row"><i class="s{{ loop.index }}"></i>{{ p.name }}</th><td class="n" data-rate="{{ p.rate }}">{{ p.amount | dollars }}</td><td class="n">{{ p.levy | short }}<small>{{ p.moved }}</small></td></tr>
+{% endfor %}
+</tbody>
+</table>
+<p class="note">An estimate before STAR and other exemptions, using the state's {{ t.year }} full-value tax rates. Your bill uses the value on the assessment roll. Special districts are not included.</p>
+</section>
+
+{% if b %}
+<section class="band" id="budget">
+<h2>Where the {{ b.year }} budget goes</h2>
+{{ category_table(b.groups, b) }}
+<p class="note">Compared with the {{ b.before_year }} budget as printed in the same book. The book was adopted by the school board; this page has not checked it against the May vote or later changes. It is the newest budget read so far.</p>
+</section>
+
+<section class="band" id="changes">
+<h2>What changed most</h2>
+<div class="pair">
+{% for title, rows in (("Largest increases", b.changes.up), ("Largest decreases", b.changes.down)) %}
+<table>
+<caption>{{ title }}</caption>
+<thead><tr><th>Budget section</th><th class="n">{{ b.year }}</th><th class="n">Change</th></tr></thead>
+<tbody>{% for r in rows %}<tr><th scope="row">{{ r.name }}</th><td class="n">{{ r.now | short }}</td><td class="n">{{ (r.now - r.before) | short(true) }}</td></tr>
+{% endfor %}</tbody>
+</table>
+{% endfor %}
+</div>
+<p class="note">A drop can mean that costs moved to another section or to a grant, not that a service ended.</p>
+</section>
+
+<section class="band" id="lines">
+<h2>All {{ '{:,}'.format(b.count) }} lines</h2>
+<p><label for="line-search">Search the lines</label> <input id="line-search" type="search" placeholder="for example, nurse"> <span id="line-count" role="status"></span></p>
+{% for g in b.groups %}
+<details class="group"><summary>{{ g.name }} <span>{{ g.now | money }}</span></summary>
+{% for s in g.sections %}
+<details class="section"><summary>{{ s.name }} <span>{{ s.now | money }}</span></summary>
+<table>
+<thead><tr><th>Line, as printed</th><th class="n">{{ b.year }}</th><th class="n opt">{{ b.before_year }}</th><th class="n">PDF</th></tr></thead>
+<tbody>
+{% for l in s.lines %}<tr><td>{{ l.description }}<small>{{ l.code }}</small></td><td class="n">{{ l.now | dollars }}</td><td class="n opt">{{ l.before | dollars }}</td><td class="n"><a href="{{ b.document.url }}#page={{ l.page }}">p. {{ l.page }}</a></td></tr>
+{% endfor %}
+</tbody></table></details>
+{% endfor %}
+</details>
+{% endfor %}
+</section>
+{% else %}
+<section class="band" id="spending">
+<h2>Where the money went in {{ a.year }}</h2>
+{{ category_table(a.groups, a) }}
+<p class="note">Actual spending reported to the State Comptroller, including building projects and grants. The adopted budget is not on this site yet.</p>
+</section>
+{% endif %}
+
+<section class="band" id="history">
+{% set f = page.first %}{% set l = page.last %}
+<h2>Spending since {{ f.year }}</h2>
+<p>Actual spending went from {{ f.total_expenditures | money }} in {{ f.year }} to {{ l.total_expenditures | money }} in {{ l.year }}, {{ moved(l.total_expenditures, f.total_expenditures) }}. These figures are not adjusted for inflation.</p>
+{% if page.is_school %}
+<dl class="facts">
+<div><dt>Students, {{ l.year }}</dt><dd>{{ '{:,}'.format(l.enrollment) }}</dd><dd>{{ '{:,}'.format(f.enrollment) }} in {{ f.year }}</dd></div>
+<div><dt>Spending per student, {{ l.year }}</dt><dd>{{ (l.total_expenditures / l.enrollment) | dollars }}</dd><dd>{{ (f.total_expenditures / f.enrollment) | dollars }} in {{ f.year }}</dd></div>
+{% if page.aid %}<div><dt>State Foundation Aid, {{ page.aid.year }}</dt><dd>{{ page.aid.amount | money }}</dd><dd>{{ page.aid.moved }} from the year before</dd></div>{% endif %}
+</dl>
+{% else %}
+<dl class="facts">
+<div><dt>Spending per resident, {{ l.year }}</dt><dd>{{ (l.total_expenditures / l.population) | dollars }}</dd><dd>using the 2020 census</dd></div>
+<div><dt>Debt outstanding, {{ l.year }}</dt><dd>{{ l.debt_outstanding | money }}</dd><dd>{{ f.debt_outstanding | money }} in {{ f.year }}</dd></div>
+</dl>
+{% endif %}
+{% set c = page.chart %}
+<p class="legend">{% for s in c.lines %}<span><i class="s{{ loop.index }}"></i>{{ s.name }}</span>{% endfor %}</p>
+<figure class="chart" tabindex="0" aria-label="Spending and revenue by year. Use the arrow keys to step through years; the table below has every figure." data-points="{{ c.data }}">
+<svg viewBox="0 0 {{ c.width }} {{ c.height }}" role="presentation">
+{% for k in c.ticks %}<line class="grid" x1="{{ c.left }}" x2="{{ c.right }}" y1="{{ k.y }}" y2="{{ k.y }}"/><text x="{{ c.left - 8 }}" y="{{ k.y + 4 }}" text-anchor="end">{{ k.label }}</text>
+{% endfor %}
+{% for y in c.years %}<text x="{{ y.x }}" y="{{ c.height - 6 }}" text-anchor="{{ 'end' if loop.last else 'middle' }}">{{ y.label }}</text>{% endfor %}
+<line class="cross" y1="{{ c.top }}" y2="{{ c.base }}" hidden/>
+{% for s in c.lines %}<polyline class="l{{ loop.index }}" points="{% for x, y in s.points %}{{ x }},{{ y }} {% endfor %}"/><circle class="d{{ loop.index }}" r="4.5" cx="{{ s.points[-1][0] }}" cy="{{ s.points[-1][1] }}"/>
+{% endfor %}
+</svg><div class="tip" hidden></div></figure>
+<details><summary>Every year as a table</summary>
+<table><thead><tr><th>Year</th><th class="n">Spending</th><th class="n">Revenue</th><th class="n opt">Debt outstanding</th></tr></thead><tbody>
+{% for r in page.history | reverse %}<tr><th scope="row">{{ r.year }}</th><td class="n">{{ r.total_expenditures | dollars }}</td><td class="n">{{ r.total_revenues | dollars }}</td><td class="n opt">{{ r.debt_outstanding | dollars }}</td></tr>
+{% endfor %}</tbody></table></details>
+<p class="note">From reports to the State Comptroller. {% if page.is_school %}They include grants and building projects, so they are larger than the yearly budget. A school year is labeled by the year it ends.{% endif %} Spending can be higher than revenue when projects are paid for with borrowed money, because borrowing is not counted as revenue.</p>
+</section>
+
+<section class="band" id="documents">
+<h2>Documents and sources</h2>
+{% if page.documents %}
+<ul>{% for d in page.documents %}<li><a href="{{ d.url }}">{{ d.budget_year }} budget book (PDF)</a>: {{ "every line adds up to the printed totals" if d.verified else "not yet verified" }}.
+{% if d.notes %}<details><summary>{{ d.notes | length }} notes about the book</summary><ul>{% for n in d.notes %}<li>{{ n }}</li>{% endfor %}</ul></details>{% endif %}</li>{% endfor %}</ul>
+{% endif %}
+<ul>
+<li>Tax rates and levies: <a href="https://data.ny.gov/d/iq85-sdzs">Open NY</a></li>
+<li>Actual spending, revenue and debt: <a href="https://wwe1.osc.state.ny.us/localgov/findata/financial-data-for-local-governments.cfm">State Comptroller</a></li>
+{% if page.aid %}<li>State aid: <a href="https://data.ny.gov/d/9pb8-dg53">Open NY</a></li>{% endif %}
+</ul>
+</section>
+</main>
+{% endblock %}

@@ -2,7 +2,7 @@
 name = "westchester-budgets"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["openpyxl>=3.1", "polars>=1.0", "pymupdf>=1.24", "xlrd>=2.0"]
+dependencies = ["jinja2>=3.1", "openpyxl>=3.1", "polars>=1.0", "pymupdf>=1.24", "xlrd>=2.0"]
 
 [project.optional-dependencies]
 test = ["pytest>=8"]
@@ -13,6 +13,9 @@ build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
 packages = ["westchester_budgets"]
+
+[tool.setuptools.package-data]
+westchester_budgets = ["static/*", "templates/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

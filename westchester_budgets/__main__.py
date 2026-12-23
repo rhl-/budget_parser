@@ -1,4 +1,4 @@
-"""Commands: `parse FILE`, `budgets`, `data`."""
+"""Commands: `parse FILE`, `budgets`, `data`, `site`."""
 from __future__ import annotations
 
 import argparse
@@ -7,10 +7,11 @@ import json
 import sys
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
+from urllib.error import HTTPError
 
 import polars as pl
 
-from . import comptroller, opendata, places
+from . import comptroller, opendata, places, site
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -86,6 +87,16 @@ def budgets(args) -> int:
     return int(failed)
 
 
+def _fetch_workbook(fetcher, kind, year):
+    try:
+        return comptroller.fetch(fetcher, kind, year)
+    except HTTPError as error:
+        # Early in the year, last year's reports are not posted yet.
+        if error.code == 404 and year == comptroller.last_year():
+            return None
+        raise
+
+
 def _parse_workbook(job):
     path, kind, year = job
     return comptroller.parse(comptroller.load_rows(path), kind, year)
@@ -100,12 +111,13 @@ def data(args) -> int:
         for kind in comptroller.KINDS
     ]
     with ThreadPoolExecutor(4) as pool:
-        paths = list(pool.map(lambda job: comptroller.fetch(fetcher, *job), jobs))
+        paths = list(pool.map(lambda job: _fetch_workbook(fetcher, *job), jobs))
+    jobs = [(path, *job) for path, job in zip(paths, jobs) if path]
     aid, levies = opendata.school_aid(fetcher), opendata.tax_levies(fetcher)
 
     amounts, filings, problems = [], [], []
     with ProcessPoolExecutor() as pool:
-        for a, f, p in pool.map(_parse_workbook, [(p, *job) for p, job in zip(paths, jobs)]):
+        for a, f, p in pool.map(_parse_workbook, jobs):
             amounts += a
             filings += f
             problems += p
@@ -132,6 +144,12 @@ def data(args) -> int:
     return 0
 
 
+def website(args) -> int:
+    site.build(args.data, args.manifest, args.out, args.pdf_base)
+    print(f"built {args.out}/index.html")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(prog="westchester_budgets")
     commands = parser.add_subparsers(required=True)
@@ -147,6 +165,12 @@ def main() -> int:
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))
     p.set_defaults(run=data)
+    p = commands.add_parser("site", help="build the website from the data directory")
+    p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--manifest", type=Path, default=Path("documents.csv"))
+    p.add_argument("--out", type=Path, default=Path("_site"))
+    p.add_argument("--pdf-base", help="link PDFs here instead of copying them into the site")
+    p.set_defaults(run=website)
     args = parser.parse_args()
     return args.run(args)
 

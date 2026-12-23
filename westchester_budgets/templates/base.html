@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{% block title %}Westchester Budgets{% endblock %}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{% block description %}Local budgets in Westchester County, read and checked by software.{% endblock %}">
+<link rel="stylesheet" href="static/site.css">
+</head>
+<body>
+<header class="top"><a href="index.html">Westchester Budgets</a></header>
+{% block body %}{% endblock %}
+<footer class="band">
+<p><strong>Independent, and not run by any government.</strong> Software reads public records and checks that they add up. State data was last downloaded on {{ fetched }}.</p>
+<p><a href="https://github.com/rhl-/budget_parser">Code and data</a> · <a href="https://github.com/rhl-/budget_parser/issues">Report an error</a></p>
+</footer>
+<script src="static/site.js"></script>
+</body>
+</html>
