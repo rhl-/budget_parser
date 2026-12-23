@@ -1,0 +1,60 @@
+[
+ {
+  "place": "new-rochelle-city-school-district",
+  "budget_year": "2024-25",
+  "path": "Budget_Book_Approved-24.pdf",
+  "layout": "nrps-variance",
+  "verified": true,
+  "total": 347487639,
+  "lines": 1022,
+  "errors": [],
+  "notes": [
+   "page 2: A 1430.161-00-3000: blank adopted",
+   "page 2: A 1430.162-39-0000: blank adopted",
+   "page 2: A 1430.162-39-3000: blank adopted",
+   "page 2: A 1433.501-39-0000: blank proposed",
+   "page 2: A 1460.160-39-3000: blank proposed",
+   "page 2: A 1460.400-39-0000: blank proposed",
+   "page 2: A 1460.501-39-0000: blank proposed",
+   "page 2: A 1480.160-00-0000: blank adopted",
+   "page 2: A 1480.161-39-0000: blank proposed",
+   "page 3: A 1621.160-00-6001: blank adopted",
+   "page 5: A 1930.400-39-1430: blank adopted",
+   "page 5: A 1950.400-39-0000: blank adopted",
+   "page 5: A 1964.400-39-0000: blank adopted",
+   "page 6: A 2010.159-39-0000: blank adopted",
+   "page 6: A 2015.152-00-0000: blank adopted",
+   "page 6: A 2015.160-00-0000: blank adopted",
+   "page 6: A 2015.490-00-0000: blank adopted",
+   "page 6: A 2015.501-00-0000: blank adopted",
+   "page 14: A 2110.501-07-0098: blank proposed",
+   "page 21: A 2825.121-02-0000: blank proposed"
+  ]
+ },
+ {
+  "place": "new-rochelle-city-school-district",
+  "budget_year": "2025-26",
+  "path": "Board_Adopted_Budget_Book_3-21-25.pdf",
+  "layout": "nrps-change",
+  "verified": true,
+  "total": 359468597,
+  "lines": 1085,
+  "errors": [],
+  "notes": [
+   "page 2: A 1345.160-39-0000: blank adopted",
+   "page 3: A 1620.160-39-0000: blank adopted",
+   "page 4: A 1621.400-00-6001: blank proposed, adopted",
+   "page 5: A 1623.400-39-0000: blank proposed",
+   "page 7: A 2015.158-00-0000: blank proposed, adopted",
+   "page 8: A 2020.200-04-0000: printed change 0 but 0 - 3,000 = -3,000",
+   "page 8: A 2020.501-04-0000: printed change 0 but 7,000 - 4,000 = 3,000",
+   "page 14: A 2110.200-11-0000: printed change 0 but 0 - 1,000 = -1,000",
+   "page 16: A 2110.490-39-2010: blank proposed, adopted",
+   "page 16: A 2110.501-11-0000: printed change 2,614 but 8,200 - 4,586 = 3,614",
+   "page 19: A 2259.159-39-0000: blank adopted",
+   "page 26: A 2855.201-00-0000: blank proposed",
+   "page 27: A 5540.412-39-0074: blank adopted",
+   "2024-25 total is 347,485,714 here but 347,487,639 in that year's own book"
+  ]
+ }
+]

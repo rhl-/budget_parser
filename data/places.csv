@@ -1,0 +1,96 @@
+place,name,kind,muni_code,beds_code,tax_school_code,tax_swis_prefix
+city-of-mount-vernon,City of Mount Vernon,city,550231000000,,,5508
+city-of-new-rochelle,City of New Rochelle,city,550233000000,,,5510
+city-of-peekskill,City of Peekskill,city,550243000000,,,5512
+city-of-rye,City of Rye,city,550250000000,,,5514
+city-of-white-plains,City of White Plains,city,550261000000,,,5517
+city-of-yonkers,City of Yonkers,city,550262000000,,,5518
+county-of-westchester,County of Westchester,county,550100000000,,,
+ardsley-union-free-school-district,Ardsley Union Free School District,school,550634200500,660405,552605,
+bedford-central-school-district,Bedford Central School District,school,550605700200,660102,552002,
+blind-brook-rye-union-free-school-district,Blind Brook-Rye Union Free School District,school,550973400500,661905,554805,
+briarcliff-manor-union-free-school-district,Briarcliff Manor Union Free School District,school,550962200200,661402,554202,
+bronxville-union-free-school-district,Bronxville Union Free School District,school,550624700300,660303,552403,
+byram-hills-central-school-district,Byram Hills Central School District,school,550659000100,661201,553801,
+chappaqua-central-school-district,Chappaqua Central School District,school,550657000400,661004,553604,
+croton-harmon-union-free-school-district,Croton-Harmon Union Free School District,school,550620300200,660202,552202,
+dobbs-ferry-union-free-school-district,Dobbs Ferry Union Free School District,school,550634200300,660403,552603,
+eastchester-union-free-school-district,Eastchester Union Free School District,school,550624700100,660301,552401,
+edgemont-union-free-school-district,Edgemont Union Free School District,school,550634200600,660406,552606,
+elmsford-union-free-school-district,Elmsford Union Free School District,school,550934200900,660409,552609,
+greenburgh-central-school-district,Greenburgh Central School District,school,550634200700,660407,552607,
+greenburgh-eleven-union-free-school-district,Greenburgh Eleven Union Free School District,school,550934201100,,,
+greenburgh-graham-union-free-school-district,Greenburgh-Graham Union Free School District,school,550934201000,,,
+greenburgh-north-castle-union-free-school-district,Greenburgh-North Castle Union Free School District,school,550934201200,,,
+harrison-central-school-district,Harrison Central School District,school,550637700100,660501,552801,
+hastings-on-hudson-union-free-school-district,Hastings-On-Hudson Union Free School District,school,550634200400,660404,552604,
+hawthorne-cedar-knolls-union-free-school-district,Hawthorne-Cedar Knolls Union Free School District,school,550955600300,,,
+hendrick-hudson-central-school-district,Hendrick Hudson Central School District,school,550620300300,660203,552203,
+irvington-union-free-school-district,Irvington Union Free School District,school,550934200200,660402,552602,
+katonah-lewisboro-union-free-school-district,Katonah-Lewisboro Union Free School District,school,550605700100,660101,552001,
+lakeland-central-school-district,Lakeland Central School District,school,550693200100,662401,555401,
+mamaroneck-union-free-school-district,Mamaroneck Union Free School District,school,550650300100,660701,553201,
+mount-pleasant-blythedale-union-free-school-district,Mount Pleasant-Blythedale Union Free School District,school,550955600600,,,
+mount-pleasant-central-school-district,Mount Pleasant Central School District,school,550655600100,660801,553401,
+mount-pleasant-cottage-union-free-school-district,Mount Pleasant-Cottage Union Free School District,school,550955600400,,,
+mount-vernon-school-district,Mount Vernon School District,school,550531000000,660900,550800,
+new-rochelle-city-school-district,New Rochelle City School District,school,550533000000,661100,551000,
+north-salem-central-school-district,North Salem Central School District,school,550760000100,661301,554001,
+ossining-union-free-school-district,Ossining Union Free School District,school,550662200100,661401,554201,
+peekskill-city-school-district,Peekskill City School District,school,550543000000,661500,551200,
+pelham-union-free-school-district,Pelham Union Free School District,school,550664600100,661601,554401,
+pleasantville-union-free-school-district,Pleasantville Union Free School District,school,550655600900,660809,553409,
+pocantico-hills-central-school-district,Pocantico Hills Central School District,school,550755600200,660802,553402,
+port-chester-rye-union-free-school-district,Port Chester-Rye Union Free School District,school,550673400400,661904,554804,
+rye-city-school-district,Rye City School District,school,550550000000,661800,551400,
+rye-neck-union-free-school-district,Rye Neck Union Free School District,school,550673400100,661901,554801,
+scarsdale-union-free-school-district,Scarsdale Union Free School District,school,550675100100,662001,555001,
+somers-central-school-district,Somers Central School District,school,550678500100,662101,555201,
+tuckahoe-union-free-school-district,Tuckahoe Union Free School District,school,550624700200,660302,552402,
+union-free-school-district-of-the-tarrytowns,Union Free School District Of The Tarrytowns,school,550634200100,660401,552601,
+valhalla-union-free-school-district,Valhalla Union Free School District,school,550655600500,660805,553405,
+white-plains-city-school-district,White Plains City School District,school,550561000000,662200,551700,
+yonkers-city-school-district,Yonkers City School District,school,550562000000,662300,551800,
+yorktown-central-school-district,Yorktown Central School District,school,550693200200,662402,555402,
+town-of-bedford,Town of Bedford,town,550305700000,,,5520
+town-of-cortlandt,Town of Cortlandt,town,550320300000,,,5522
+town-of-eastchester,Town of Eastchester,town,550324700000,,,5524
+town-of-greenburgh,Town of Greenburgh,town,550334200000,,,5526
+town-of-harrison,Town of Harrison,town,550337700000,,,5528
+town-of-lewisboro,Town of Lewisboro,town,550346300000,,,5530
+town-of-mamaroneck,Town of Mamaroneck,town,550350300000,,,5532
+town-of-mount-kisco,Town of Mount Kisco,town,550355450000,,,5556
+town-of-mount-pleasant,Town of Mount Pleasant,town,550355600000,,,5534
+town-of-new-castle,Town of New Castle,town,550357000000,,,5536
+town-of-north-castle,Town of North Castle,town,550359000000,,,5538
+town-of-north-salem,Town of North Salem,town,550360000000,,,5540
+town-of-ossining,Town of Ossining,town,550362200000,,,5542
+town-of-pelham,Town of Pelham,town,550364600000,,,5544
+town-of-pound-ridge,Town of Pound Ridge,town,550368700000,,,5546
+town-of-rye,Town of Rye,town,550373400000,,,5548
+town-of-scarsdale,Town of Scarsdale,town,550375100000,,,5550
+town-of-somers,Town of Somers,town,550378500000,,,5552
+town-of-yorktown,Town of Yorktown,town,550393200000,,,5554
+village-of-ardsley,Village of Ardsley,village,550434200220,,,
+village-of-briarcliff-manor,Village of Briarcliff Manor,village,550462200520,,,
+village-of-bronxville,Village of Bronxville,village,550424700580,,,
+village-of-buchanan,Village of Buchanan,village,550420300620,,,
+village-of-croton-on-hudson,Village of Croton-On-Hudson,village,550420301200,,,
+village-of-dobbs-ferry,Village of Dobbs Ferry,village,550434201330,,,
+village-of-elmsford,Village of Elmsford,village,550434201570,,,
+village-of-harrison,Village of Harrison,village,550437702165,,,
+village-of-hastings-on-hudson,Village of Hastings-On-Hudson,village,550434202180,,,
+village-of-irvington,Village of Irvington,village,550434202450,,,
+village-of-larchmont,Village of Larchmont,village,550450302610,,,
+village-of-mamaroneck,Village of Mamaroneck,village,550450302890,,,
+village-of-mount-kisco,Village of Mount Kisco,village,550455453270,,,
+village-of-ossining,Village of Ossining,village,550462203680,,,
+village-of-pelham,Village of Pelham,village,550464603820,,,
+village-of-pelham-manor,Village of Pelham Manor,village,550464603830,,,
+village-of-pleasantville,Village of Pleasantville,village,550455603980,,,
+village-of-port-chester,Village of Port Chester,village,550473404020,,,
+village-of-rye-brook,Village of Rye Brook,village,550473404325,,,
+village-of-scarsdale,Village of Scarsdale,village,550475104450,,,
+village-of-sleepy-hollow,Village of Sleepy Hollow,village,550455604635,,,
+village-of-tarrytown,Village of Tarrytown,village,550434204850,,,
+village-of-tuckahoe,Village of Tuckahoe,village,550424704920,,,

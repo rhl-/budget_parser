@@ -1,0 +1,155 @@
+"""Commands: `parse FILE`, `budgets`, `data`."""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import sys
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+from pathlib import Path
+
+import polars as pl
+
+from . import comptroller, opendata, places
+from .budget_pdf import Budget, read_budget
+from .checks import check
+from .fetch import Fetcher
+
+
+def budget_table(budget: Budget) -> pl.DataFrame:
+    return pl.DataFrame(
+        [
+            {
+                "code": r.code, "function": r.code[2:6], "object": r.code[7:10],
+                "section": r.section, "description": r.description,
+                budget.proposed_year: r.proposed, budget.adopted_year: r.adopted,
+                "printed_change": r.change, "page": r.page,
+            }
+            for r in budget.of("line")
+        ],
+        infer_schema_length=None,
+    )
+
+
+def show(budget: Budget, report) -> None:
+    print(f"{budget.source}: {budget.proposed_year}, {len(budget.of('line'))} lines,",
+          "verified" if report.verified else "NOT VERIFIED")
+    for total in budget.of("grand_total"):
+        print(f"  total {total.proposed or 0:,}; year before {total.adopted or 0:,}")
+    for line in report.errors:
+        print("  error:", line)
+    for line in report.notes:
+        print("  note:", line)
+
+
+def parse(args) -> int:
+    budget = read_budget(args.file)
+    report = check(budget)
+    show(budget, report)
+    if args.out:
+        budget_table(budget).write_csv(args.out)
+    return 0 if report.verified else 1
+
+
+def budgets(args) -> int:
+    """Parse every document listed in documents.csv."""
+    root = args.manifest.parent
+    results, seen, failed = [], {}, False
+    with args.manifest.open() as handle:
+        documents = sorted(csv.DictReader(handle), key=lambda d: (d["place"], d["budget_year"]))
+    for doc in documents:
+        budget = read_budget(root / doc["path"])
+        report = check(budget)
+        if budget.proposed_year != doc["budget_year"]:
+            report.errors.append(f"document is for {budget.proposed_year}, listed as {doc['budget_year']}")
+        # A book restates the year before; say so when that differs from last year's book.
+        total = next(iter(budget.of("grand_total")), None)
+        earlier = seen.get((doc["place"], budget.adopted_year))
+        if total and earlier is not None and earlier != total.adopted:
+            report.notes.append(
+                f"{budget.adopted_year} total is {total.adopted:,} here but {earlier:,} in that year's own book"
+            )
+        seen[doc["place"], budget.proposed_year] = total.proposed if total else None
+        show(budget, report)
+        failed |= not report.verified
+        results.append({
+            **doc, "layout": budget.layout, "verified": report.verified,
+            "total": total.proposed if total else None, "lines": len(budget.of("line")),
+            "errors": report.errors, "notes": report.notes,
+        })
+        if report.verified:
+            out = args.out / doc["place"]
+            out.mkdir(parents=True, exist_ok=True)
+            budget_table(budget).write_csv(out / f"{doc['budget_year']}.csv")
+    args.out.mkdir(parents=True, exist_ok=True)
+    (args.out / "report.json").write_text(json.dumps(results, indent=1) + "\n")
+    return int(failed)
+
+
+def _parse_workbook(job):
+    path, kind, year = job
+    return comptroller.parse(comptroller.load_rows(path), kind, year)
+
+
+def data(args) -> int:
+    """Download the state tables and rebuild the data directory."""
+    fetcher = Fetcher(args.raw)
+    jobs = [
+        (kind, year)
+        for year in range(comptroller.FIRST_YEAR, comptroller.last_year() + 1)
+        for kind in comptroller.KINDS
+    ]
+    with ThreadPoolExecutor(4) as pool:
+        paths = list(pool.map(lambda job: comptroller.fetch(fetcher, *job), jobs))
+    aid, levies = opendata.school_aid(fetcher), opendata.tax_levies(fetcher)
+
+    amounts, filings, problems = [], [], []
+    with ProcessPoolExecutor() as pool:
+        for a, f, p in pool.map(_parse_workbook, [(p, *job) for p, job in zip(paths, jobs)]):
+            amounts += a
+            filings += f
+            problems += p
+    amounts = pl.DataFrame(amounts, schema=comptroller.SCHEMA)
+    filings = pl.DataFrame(filings, schema=comptroller.FILING_SCHEMA)
+    listing = places.build(filings, aid, levies)
+
+    args.out.mkdir(parents=True, exist_ok=True)
+    keys = ["muni_code", "year"]
+    tables = {
+        "places": listing,
+        "filings": filings.drop("kind", "name").sort(keys),
+        "finances": amounts.drop("kind", "name").sort(*keys, "side", "group", "category"),
+        "school_aid": aid,
+        "tax_levies": levies,
+    }
+    for name, table in tables.items():
+        table.write_csv(args.out / f"{name}.csv")
+        print(f"{name}: {len(table):,} rows")
+    (args.out / "problems.json").write_text(json.dumps(problems, indent=1) + "\n")
+    fetcher.write_sources(args.out / "sources.json")
+    for line in problems:
+        print("note:", line)
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(prog="westchester_budgets")
+    commands = parser.add_subparsers(required=True)
+    p = commands.add_parser("parse", help="parse and check one budget PDF")
+    p.add_argument("file", type=Path)
+    p.add_argument("--out", type=Path, help="write the line items to this CSV")
+    p.set_defaults(run=parse)
+    p = commands.add_parser("budgets", help="parse every PDF in documents.csv")
+    p.add_argument("--manifest", type=Path, default=Path("documents.csv"))
+    p.add_argument("--out", type=Path, default=Path("data/budgets"))
+    p.set_defaults(run=budgets)
+    p = commands.add_parser("data", help="download the state open data")
+    p.add_argument("--raw", type=Path, default=Path("raw"))
+    p.add_argument("--out", type=Path, default=Path("data"))
+    p.set_defaults(run=data)
+    args = parser.parse_args()
+    return args.run(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
