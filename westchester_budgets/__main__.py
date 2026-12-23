@@ -1,17 +1,20 @@
-"""Commands: `parse FILE`, `budgets`, `data`, `site`."""
+"""Commands: `parse FILE`, `budgets`, `municipal`, `data`, `site`."""
 from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
+import shutil
 import sys
+import urllib.request
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 from urllib.error import HTTPError
 
 import polars as pl
 
-from . import boundaries, comptroller, finder, opendata, places, site, st3, websites as directory
+from . import boundaries, comptroller, finder, municipal_pdf, opendata, places, site, st3, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -85,6 +88,87 @@ def budgets(args) -> int:
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / "report.json").write_text(json.dumps(results, indent=1) + "\n")
     return int(failed)
+
+
+MINIMUM_LINES = 40  # fewer is a summary, not a line-item budget
+RELEASES = "https://github.com/rhl-/budget_parser/releases/download"
+
+
+def _read_municipal(job) -> dict:
+    row, path = job
+    result = {**row, "layout": None, "verified": False, "lines": 0, "problems": []}
+    try:
+        budget = municipal_pdf.read(path, row["budget_year"])
+    except Exception as error:  # one odd PDF must not stop the others
+        return {**result, "problems": [f"could not be read: {error!r}"]}
+    if budget is None:
+        return {**result, "problems": ["no known layout"]}
+    problems = budget.problems()
+    if len(budget.lines) < MINIMUM_LINES:
+        problems.append(f"only {len(budget.lines)} lines found under a heading that says adopted")
+    if any(not x.side for x in budget.lines):
+        problems.append("some lines are not marked as revenue or spending")
+    if not any(x.side == "expense" and x.fund in municipal_pdf.GENERAL_FUNDS for x in budget.lines) and not problems:
+        sides = {x.side for x in budget.lines}
+        if "expense" in sides:
+            problems.append("the general fund is not in this file")
+    notes = [f"page {t.page}: {t.label}: printed total differs from its lines by ${abs(t.off_by)}"
+             for t in budget.totals if t.off_by]
+    if budget.skipped:
+        notes.append(f"pages {', '.join(map(str, budget.skipped))}: accounts listed without a column headed as adopted for this year; not read")
+    return {**result, "layout": budget.style, "verified": not problems, "lines": len(budget.lines),
+            "totals": len(budget.totals), "problems": problems[:5], "problem_count": len(problems),
+            "notes": notes, "table": municipal_pdf.table(budget) if not problems else None}
+
+
+def municipal(args) -> int:
+    """Read the adopted city, town and village budgets the finder has stored."""
+    kinds = dict(pl.read_csv(args.data / "places.csv", infer_schema=False).select("place", "kind").rows())
+    found = pl.read_csv(args.data / "documents/found.csv", infer_schema=False).filter(
+        (pl.col("result") == "ok") & (pl.col("stage") == "adopted")
+        & (pl.col("budget_year").str.slice(0, 4) >= args.since)
+        & pl.col("place").replace_strict(kinds).is_in(["city", "town", "village"])
+    ).unique("file").sort("place", "budget_year", "file")
+    args.files.mkdir(parents=True, exist_ok=True)
+
+    def get(row):
+        path = args.files / row["file"]
+        address = f"{RELEASES}/documents-{kinds[row['place']]}/{row['file']}"
+        if not path.exists():
+            with urllib.request.urlopen(address, timeout=120) as response:
+                content = response.read()
+            if hashlib.sha256(content).hexdigest() != row["sha256"]:
+                raise ValueError(f"{row['file']} is not the file the finder stored")
+            path.write_bytes(content)
+        return {k: row[k] for k in ("place", "budget_year", "file")} | {"source": row["url"], "copy": address}, path
+
+    with ThreadPoolExecutor(6) as pool:
+        jobs = list(pool.map(get, found.to_dicts()))
+    with ProcessPoolExecutor() as pool:
+        results = list(pool.map(_read_municipal, jobs))
+
+    best: dict[tuple, dict] = {}  # revenue and spending can come from separate files
+    for result in results:
+        lines = result.pop("table", None)
+        if lines is None:
+            continue
+        for side in lines["side"].unique():
+            part = lines.filter(pl.col("side") == side).with_columns(file=pl.lit(result["file"]))
+            key = (result["place"], result["budget_year"], side)
+            if key not in best or part.height > best[key].height:
+                best[key] = part
+    if args.out.exists():
+        shutil.rmtree(args.out)
+    args.out.mkdir(parents=True)
+    for place, year in sorted({k[:2] for k in best}):
+        (args.out / place).mkdir(exist_ok=True)
+        pl.concat(best[k] for k in sorted(best) if k[:2] == (place, year)).write_csv(args.out / place / f"{year}.csv")
+    (args.out / "report.json").write_text(json.dumps(results, indent=1) + "\n")
+    good = [r for r in results if r["verified"]]
+    print(f"{len(results)} adopted budgets, {len(good)} add up")
+    for r in results:
+        print(" ", "ok " if r["verified"] else "-- ", r["file"], r["layout"], r["lines"], r.get("problem_count", ""), *r["problems"][:1])
+    return 0
 
 
 def _fetch_workbook(fetcher, kind, year):
@@ -247,6 +331,12 @@ def main() -> int:
     p.add_argument("file", type=Path)
     p.add_argument("--out", type=Path, help="write the line items to this CSV")
     p.set_defaults(run=parse)
+    p = commands.add_parser("municipal", help="read the adopted municipal budgets the finder stored")
+    p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--files", type=Path, default=Path("raw/municipal"))
+    p.add_argument("--out", type=Path, default=Path("data/municipal"))
+    p.add_argument("--since", default="2011")
+    p.set_defaults(run=municipal)
     p = commands.add_parser("budgets", help="parse every PDF in documents.csv")
     p.add_argument("--manifest", type=Path, default=Path("documents.csv"))
     p.add_argument("--out", type=Path, default=Path("data/budgets"))

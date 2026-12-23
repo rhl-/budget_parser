@@ -1,0 +1,307 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,101,LEGISLATIVE,PERSONNEL SERVICES,20300.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1010,404,LEGISLATIVE,MATERIALS & SUPPLIES,400.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1010,427,LEGISLATIVE,EDUCATION & TRAINING,0.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1010,428,LEGISLATIVE,PRINTING & ADVERTISING,1500.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1110,101,JUDICIAL,JUDGE,30016.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1110,102,JUDICIAL,ACTING JUSTICE,7506.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1110,103,JUDICIAL,COURT CLERK,52400.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1110,104,JUDICIAL,ASST. COURT CLERK,35653.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1110,105,JUDICIAL,PART-TIME,800.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1110,201,JUDICIAL,EQUIPMENT,1500.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1110,404,JUDICIAL,MATERIALS & SUPPLIES,3000.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1110,407,JUDICIAL,REPAIRS & MAINTENANCE,1200.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1110,408,JUDICIAL,OUTSIDE SERVICES,4000.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1110,414,JUDICIAL,COURT STENOGRAPHER,11500.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1110,417,JUDICIAL,TELEPHONE,100.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1110,427,JUDICIAL,EDUCATION & TRAINING,2500.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1210,101,EXECUTIVE,PERSONNEL SERVICES,7282.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1210,404,EXECUTIVE,MATERIALS & SUPPLIES,0.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1320,437,AUDITOR,PROFESSIONAL FEES,31775.0,6,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1325,101,TREASURER,PERSONNEL SVC - TREASURER,81600.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1325,404,TREASURER,MATERIALS & SUPPLIES,0.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1325,408,TREASURER,PAYROLL & MISCELLANEOUS SERVICES,9000.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1325,410,TREASURER,LEGAL ADVERTISEMENT,2800.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1325,417,TREASURER,TELEPHONE,75.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1325,427,TREASURER,EDUCATION & TRAINING,1000.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1355,110,ASSESSOR,ASSESSMENT CLERK,4820.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1355,408,ASSESSOR,OUTSIDE SERVICES,4500.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1355,410,ASSESSOR,ADVERTISEMENT,0.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1355,414,ASSESSOR,STENOGRAPHER,0.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1380,408,FISCAL AGENT FEES,OUTSIDE SERVICES,500.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1410,101,VILLAGE CLERK,PERSONNEL SVC - VILLAGE CLERK,88045.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1410,102,VILLAGE CLERK,PERSONNEL SVC - DEP. VILLAGE CLERK,54014.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1410,105,VILLAGE CLERK,PERSONNEL SVC - RECEPT/CLERK,23567.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1410,201,VILLAGE CLERK,EQUIPMENT,0.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1410,407,VILLAGE CLERK,REPAIRS & MAINTENANCE,500.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1410,410,VILLAGE CLERK,LEGAL ADVERTISEMENT,1000.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1410,417,VILLAGE CLERK,TELEPHONE,1000.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1410,427,VILLAGE CLERK,EDUCATION & TRAINING,500.0,7,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1420,101,VILLAGE ATTORNEY,PERSONNEL SVC - ATTORNEY,54754.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1420,102,VILLAGE ATTORNEY,PERSONNEL SVC - DEP. ATTORNEY,17978.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1420,416,VILLAGE ATTORNEY,CODE ORDINANCES - UPDATES,4000.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1420,417,VILLAGE ATTORNEY,TELEPHONE,0.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1420,441,VILLAGE ATTORNEY,MEMBERSHIP DUES,0.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1430,408,RECORDS MANAGEMENT,OUTSIDE SERVICES,500.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1440,415,ENGINEERING,CONSULTANT FEES,1000.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1450,404,ELECTIONS,MATERIALS & SUPPLIES,500.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1450,410,ELECTIONS,ADVERTISEMENT,175.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1450,430,ELECTIONS,RENTAL/POLLING,700.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1450,431,ELECTIONS,VOTING MACHINES,250.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1450,437,ELECTIONS,PROFESSIONAL FEES,3200.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1450,492,ELECTIONS,CONTR/MISC. - CUSTODIAN,1300.0,8,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1620,114,BUILDINGS - VILLAGE HALL,MAINTENANCE - PART TIME,16000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1620,201,BUILDINGS - VILLAGE HALL,EQUIPMENT,15000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1620,404,BUILDINGS - VILLAGE HALL,MATERIALS & SUPPLIES,6000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1620,405,BUILDINGS - VILLAGE HALL,HEATING,15000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1620,407,BUILDINGS - VILLAGE HALL,REPAIRS & MAINTENANCE,15150.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1620,408,BUILDINGS - VILLAGE HALL,OUTSIDE SERVICE - CLEANING,8000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1620,409,BUILDINGS - VILLAGE HALL,ELEVATOR MAINTENANCE,13600.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1620,413,BUILDINGS - VILLAGE HALL,ELECTRICITY,64000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1620,418,BUILDINGS - VILLAGE HALL,CONTRACTUAL/WATER,2000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1621,404,BUILDINGS - COMMUNITY CENTER,MATERIALS & SUPPLIES,1500.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1621,405,BUILDINGS - COMMUNITY CENTER,HEATING,7000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1621,407,BUILDINGS - COMMUNITY CENTER,REPAIRS & MAINTENANCE,8000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1621,408,BUILDINGS - COMMUNITY CENTER,OUTSIDE SERVICE - CLEANING,8000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1621,413,BUILDINGS - COMMUNITY CENTER,ELECTRICITY,18500.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1621,418,BUILDINGS - COMMUNITY CENTER,CONTRACTUAL/WATER,1200.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1622,404,BUILDINGS - DPW,MATERIALS & SUPPLIES,2000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1622,405,BUILDINGS - DPW,HEATING,8000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1622,407,BUILDINGS - DPW,REPAIRS & MAINTENANCE,4000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1622,413,BUILDINGS - DPW,ELECTRICITY,4096.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1622,418,BUILDINGS - DPW,CONTRACTUAL/WATER,2000.0,9,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1650,459,CENTRAL COMMUNICATIONS,HIGH SPEED DATA (T1),5000.0,10,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1650,460,CENTRAL COMMUNICATIONS,VOICE SYSTEM/CENTREX,11500.0,10,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1650,461,CENTRAL COMMUNICATIONS,WEBSITE MAINTENANCE,3000.0,10,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1910,467,UNALLOCATED INSURANCE,LIABILITY INSURANCE,223104.0,10,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1920,439,MUNICIPAL ASSOC. DUES,MUNICIPAL DUES,4000.0,10,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1935,437,LEGAL FEES,CONTRACTUAL/MISCELLANEOUS,0.0,10,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1935,437,LEGAL FEES,PROFESSIONAL FEES,55000.0,10,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1950,441,TAXES ON VILLAGE PROPERTY,TAXES & ASSESSMENTS,87500.0,10,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1964,422,TAX CERTIORARI,TAX REFUNDS,130000.0,10,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1980,456,MTA PAYROLL TAX,MTA PAYROLL TAX,20000.0,10,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1985,201,CENTRAL DATA PROCESSING,EQUIPMENT,5000.0,11,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1985,453,CENTRAL DATA PROCESSING,COMPUTER SOFTWARE,8500.0,11,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1985,455,CENTRAL DATA PROCESSING,SYSTEMS SUPPORT,18000.0,11,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1987,404,CENTRAL OFFICE SUPPLIES,MATERIALS & SUPPLIES,26500.0,11,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,1990,491,CONTINGENCY,CONTINGENCY,30000.0,11,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,101,POLICE DEPARTMENT,PERSONNEL SVC - POWER OF ARREST,2315655.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,107,POLICE DEPARTMENT,TYPIST CLERK/SECRETARY,46860.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,108,POLICE DEPARTMENT,JAIL MATRON,919.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,112,POLICE DEPARTMENT,SCHOOL GUARDS,1200.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,114,POLICE DEPARTMENT,OVERTIME & TRAINING,140000.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,115,POLICE DEPARTMENT,HOLIDAY PAY,150008.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,116,POLICE DEPARTMENT,LONGEVITY,23300.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,119,POLICE DEPARTMENT,SICK PAY INCENTIVE,15000.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,201,POLICE DEPARTMENT,EQUIPMENT,38500.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,403,POLICE DEPARTMENT,INVESTIGATION,2400.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,404,POLICE DEPARTMENT,MATERIALS & SUPPLIES,40250.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,406,POLICE DEPARTMENT,FUEL - POLICE VEHICLES,34000.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,407,POLICE DEPARTMENT,REPAIRS & MAINTENANCE,17250.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,410,POLICE DEPARTMENT,LEGAL ADVERTISING,150.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,417,POLICE DEPARTMENT,TELEPHONE,11000.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,419,POLICE DEPARTMENT,ENERGY & TRAFFIC LIGHTS,5500.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,423,POLICE DEPARTMENT,CONTRACTUAL/UNIFORMS,21275.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,424,POLICE DEPARTMENT,RADIO MAINTENANCE,8550.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,425,POLICE DEPARTMENT,TRAFFIC CONTROL,8500.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,427,POLICE DEPARTMENT,EDUCATION & TRAINING,4250.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,428,POLICE DEPARTMENT,PRINTING & ADVERTISING,200.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,438,POLICE DEPARTMENT,MISCELLANEOUS,7250.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,444,POLICE DEPARTMENT,CARE OF ANIMALS,1600.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,453,POLICE DEPARTMENT,COMPUTER SOFTWARE,11250.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3120,458,POLICE DEPARTMENT,CHIEFS EXPENDITURES,3325.0,12,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3220,110,ON STREET PARKING,PART-TIME,3200.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3220,113,ON STREET PARKING,MAINTENANCE PERSON,93636.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3220,114,ON STREET PARKING,OVERTIME,3000.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3220,423,ON STREET PARKING,CONTRACTUAL/UNIFORMS,1000.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3220,426,ON STREET PARKING,METERS-MAINT/REPLACE,4000.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3320,117,OFF STREET PARKING,PARKING ENFORCEMENT,38000.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3320,416,OFF STREET PARKING,SIGNS,4000.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3620,101,BUILDING INSPECTOR,BUILDING INSPECTOR,89561.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3620,102,BUILDING INSPECTOR,CODE ENFORCEMENT OFFICER,26099.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3620,114,BUILDING INSPECTOR,PART TIME,500.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3620,120,BUILDING INSPECTOR,CLERICAL - ASSISTANT,34720.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3620,201,BUILDING INSPECTOR,EQUIPMENT,2000.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3620,404,BUILDING INSPECTOR,MATERIALS & SUPPLIES,5000.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3620,406,BUILDING INSPECTOR,FUEL,8000.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3620,408,BUILDING INSPECTOR,OUTSIDE SERVICES,7500.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3620,417,BUILDING INSPECTOR,TELEPHONE,2100.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3620,427,BUILDING INSPECTOR,EDUCATION & TRAINING,2500.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,3640,489,CIVIL DEFENSE/AUXILIARY POLICE,CIVIL DEFENSE/AUXILIARY POLICE,500.0,13,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,4020,101,HEALTH,PERSONNEL SVC - PHYSICIAN,8826.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,4020,135,HEALTH,REGISTRAR FEES - PER NYS LAW,2869.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5010,101,HIGHWAY ADMINISTRATION,PERSONNEL SVC - SUPT,88698.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5010,201,HIGHWAY ADMINISTRATION,EQUIPMENT,500.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5010,404,HIGHWAY ADMINISTRATION,MATERIALS & SUPPLIES,750.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5010,410,HIGHWAY ADMINISTRATION,ADVERTISEMENT,150.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5010,417,HIGHWAY ADMINISTRATION,TELEPHONE,9500.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5010,427,HIGHWAY ADMINISTRATION,EDUCATION & TRAINING,1000.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,101,STREET MAINTENANCE,PERSONNEL SERVICES,550738.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,110,STREET MAINTENANCE,PART-TIME,20000.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,114,STREET MAINTENANCE,OVERTIME,34000.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,123,STREET MAINTENANCE,TROLLEY DRIVERS,15000.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,140,STREET MAINTENANCE,SHIFT DIFFERENTIAL,3300.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,201,STREET MAINTENANCE,EQUIPMENT,30000.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,202,STREET MAINTENANCE,EQUIPMENT-SAFETY,4890.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,404,STREET MAINTENANCE,MATERIALS & SUPPLIES,50000.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,406,STREET MAINTENANCE,FUEL-TRUCKS,9000.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,407,STREET MAINTENANCE,REPAIRS & MAINTENANCE,48000.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,410,STREET MAINTENANCE,ADVERTISING,150.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,415,STREET MAINTENANCE,OUTSIDE/CONTRACT SERVICES,14250.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,416,STREET MAINTENANCE,STREET SIGNS,950.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,419,STREET MAINTENANCE,ENERGY & STREET LIGHTS,50000.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,427,STREET MAINTENANCE,EDUCATION & TRAINING,3000.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,433,STREET MAINTENANCE,LIGHTING & INSTALLATION,5000.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,442,STREET MAINTENANCE,STREET RESURFACING,60800.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5110,443,STREET MAINTENANCE,TREE PURCHASES,15000.0,14,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5142,101,SNOW REMOVAL,PERSONNEL SERVICES,25000.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5142,404,SNOW REMOVAL,MATERIALS & SUPPLIES,30000.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5142,407,SNOW REMOVAL,REPAIRS & MAINTENANCE,20000.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5180,201,STREET LIGHTS,EQUIPMENT,1000.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,5180,401,STREET LIGHTS,LIGHTING USAGE,8500.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7140,201,MISCELLANEOUS SERVICES,CABLE EQUIPMENT,3000.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7140,404,MISCELLANEOUS SERVICES,MATERIALS & SUPPLIES,400.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7140,408,MISCELLANEOUS SERVICES,OUTSIDE SERVICES - CABLE,18000.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7140,413,MISCELLANEOUS SERVICES,ELECTRICITY,2000.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7140,414,MISCELLANEOUS SERVICES,WATER - FOUNTAINS IN PARKS,100.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7140,446,MISCELLANEOUS SERVICES,EAST. COMMUNITY ACTION PROGRAM,5700.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7140,447,MISCELLANEOUS SERVICES,CELEBRATIONS,2500.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7140,449,MISCELLANEOUS SERVICES,AFTER SCHOOL CARE,500.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7140,450,MISCELLANEOUS SERVICES,DIAL-A-RIDE,15000.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7140,451,MISCELLANEOUS SERVICES,EAST. VOLUNTEER AMBULANCE CORP.,7000.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7140,470,MISCELLANEOUS SERVICES,SENIOR CITIZEN CENTER - VILLAGE,7000.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7140,471,MISCELLANEOUS SERVICES,SENIOR CITIZEN CENTER - TOWN,6098.0,15,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7141,101,RECREATION ADMINISTRATION,RECREATION DIRECTOR,75480.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7141,404,RECREATION ADMINISTRATION,MATERIALS & SUPPLIES,1500.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7141,417,RECREATION ADMINISTRATION,TELEPHONE,1450.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,7141,461,RECREATION ADMINISTRATION,CONTRACTUAL/PART TIME,5000.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8010,415,ZONING BOARD,STENOGRAPHER,3600.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8020,415,PLANNING BOARD,STENOGRAPHER,3600.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8090,415,ENVIRONMENTAL CONTROL,CONSULTANT,0.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8120,101,SANITARY SEWER,PERSONNEL SERVICES,63697.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8120,114,SANITARY SEWER,OVERTIME,2000.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8120,140,SANITARY SEWER,SHIFT DIFFERENTIAL,250.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8120,201,SANITARY SEWER,EQUIPMENT,0.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8120,202,SANITARY SEWER,EQUIPMENT - SAFETY,350.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8120,404,SANITARY SEWER,MATERIALS & SUPPLIES,7600.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8120,407,SANITARY SEWER,REPAIR & MAINTENANCE,2000.0,16,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8160,101,REFUSE/RECYCLING,PERSONNEL SERVICES,432724.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8160,201,REFUSE/RECYCLING,EQUIPMENT,0.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8160,404,REFUSE/RECYCLING,MATERIALS & SUPPLIES,8000.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8160,406,REFUSE/RECYCLING,FUEL - SANITATION EQUIPMENT,25000.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8160,407,REFUSE/RECYCLING,REPAIRS & MAINTENANCE,40000.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8160,410,REFUSE/RECYCLING,ADVERTISEMENT,250.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8160,423,REFUSE/RECYCLING,CONTRACTUAL/UNIFORMS,11000.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8160,445,REFUSE/RECYCLING,DUMPING FEES-WESTCHESTER COUNTY,76000.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8160,472,REFUSE/RECYCLING,DUMPING FEES-CONSTRUCTION DEBRIS,2000.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8160,473,REFUSE/RECYCLING,DUMPING FEES-STREET SWEEPING,8000.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8160,474,REFUSE/RECYCLING,DUMPING FEES-COMPOST SITE,20000.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,8350,421,WATER SERVICE/PIPE RENT,WATER SERVICE/PIPE RENT,100000.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9010,104,EMPLOYEE BENEFITS,HEALTH INSURANCE STIPEND,15250.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9010,116,EMPLOYEE BENEFITS,LONGEVITY,10500.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9010,119,EMPLOYEE BENEFITS,SICK PAY INCENTIVE,4000.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9010,801,EMPLOYEE BENEFITS,EMPLOYEE RETIREMENT - NYS ERS,381494.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9015,811,POLICE RETIREMENT,POLICE RETIREMENT - NYS PFRS,628162.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9030,802,SOCIAL SECURITY,SOCIAL SECURITY - VILLAGE SHARE,363643.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9040,803,WORKERS COMPENSATION,WORKERS COMPENSATION,148500.0,17,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9045,804,LIFE INSURANCE,GROUP LIFE INSURANCE,4300.0,18,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9050,805,UNEMPLOYMENT INSURANCE,UNEMPLOYMENT INSURANCE,5000.0,18,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9060,807,MEDICAL INSURANCE,HOSP. & MEDICAL INSURANCE,1566000.0,18,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9720,610,"",DEBT SERVICE - BOND PRINCIPAL,235434.0,18,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9720,710,"",DEBT SERVICE - BOND INTEREST,86877.0,18,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9730,610,"",DEBT SERVICE - BAN PRINCIPAL,0.0,18,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9730,710,"",DEBT SERVICE - BAN INTEREST,8815.0,18,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,A,9901,901,TRANSFER TO LIBRARY FUND,TRANSFER TO LIBRARY,436350.0,18,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,101,LIBRARY,PERSONNEL - DIRECTOR,70000.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,109,LIBRARY,PERSONNEL - LIBRARIAN,27407.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,122,LIBRARY,PERSONNEL - P/T HOURLY CLERKS,26000.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,124,LIBRARY,PERSONNEL - LIBRARY CLERK,0.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,125,LIBRARY,PERSONNEL - SR. LIBRARY CLERK,24277.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,126,LIBRARY,PERSONNEL - CHILD LIBRARIAN,44525.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,127,LIBRARY,PERSONNEL - TEEN LIBRARIAN,10400.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,128,LIBRARY,PERSONNEL - P/T LIBRARIANS,8000.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,129,LIBRARY,PERSONNEL - LIBRARY CLERK,34881.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,130,LIBRARY,PERSONNEL - STAFF ASSISTANT,46996.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,201,LIBRARY,EQUIPMENT,100.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,203,LIBRARY,LIBRARY SYSTEM EQUIPMENT,33928.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,404,LIBRARY,MATERIALS & SUPPLIES,3000.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,408,LIBRARY,OUTSIDE SERVICES,500.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,417,LIBRARY,TELEPHONE,1500.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,427,LIBRARY,CULTURE & EDUCATION,100.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,434,LIBRARY,BOOKS & PROCESS,22000.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,435,LIBRARY,PERIODICALS,1000.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,438,LIBRARY,STAFF DEVELOPMENT,100.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,7410,452,LIBRARY,AUDIO/VISUAL,1000.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,9010,801,EMPLOYEE BENEFITS,EMPLOYEE RETIREMENT,20100.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,9030,802,SOCIAL SECURITY,SOCIAL SECURITY TAX,26412.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,9040,803,WORKERS COMPENSATION,WORKERS COMPENSATION,1803.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,9060,807,MEDICAL INSURANCE,MED/DENT/LIFE/VIS INSURANCE,52321.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+expense,L,9090,191,"",LONGEVITY/SICK PAY,2500.0,23,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1080,"","",HOUSING AUTHORITY - PILOT,12500.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1090,"","",INTEREST & PENALTIES,15000.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1131,"","",UTILITY FEES - ELECTRIC,85000.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1132,"","",UTILITY FEES - TELEPHONE,20000.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1133,"","",UTILITY FEES - UNITED WATER,20000.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1134,"","",UTILITY FEES - CABLE TV,90000.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1235,"","",SALES TAX,855000.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1255,"","",CLERK FEES,1000.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1260,"","",REGISTRAR FEES,2000.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1520,"","",POLICE FEES,17000.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1560,"","",SAFETY INSPECTION FEES/FINES,55000.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1720,"","",PARKING PERMITS,630650.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1722,"","",PARKING LOT METERS,86520.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1723,"","",STREET PARKING METERS,272180.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1724,"","",LAKE AVENUE CASH KEY,112000.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1725,"","",RESIDENT PARKING,0.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2035,"","",RECREATIONAL FACILITY CHARGE,8000.0,19,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2302,"","",SNOW REMOVAL,2000.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2389,"","",RECREATION SERVICE TO TOWN,30000.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2391,"","",SR. CITIZEN - EASTCHESTER,6098.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2401,"","",INTEREST EARNINGS,40000.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2410,"","",RENTS - VILLAGE HALL,138000.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2501,"","",AMUSEMENT LICENSES,700.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2502,"","",LANDLORD REGISTRATION FEES,300.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2503,"","",TAXI & BIKE LICENSES,9800.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2506,"","",PEDDLER LICENSES,2500.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2507,"","",PARKING LOT LICENSES,5000.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2591,"","",PERMITS - SIGNS,0.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2592,"","",PERMITS - BUILDINGS & ALTERATIONS,380000.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2593,"","",PERMITS - ZONING & PLANNING,10000.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2594,"","",PERMITS - STREET OPENING,10000.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2595,"","",PERMITS - PLUMBING,18000.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2596,"","",PERMITS - ELECTRICAL,6000.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2597,"","",PERMITS - ELEVATOR,4000.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2610,"","",FINES AND FORFEITURES,320000.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2620,"","",FORFEITURE OF DEPOSITS,200.0,20,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2650,"","",SALE OF SCRAP AND EXCESS,5000.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2655,"","",SALE OF CODE ORDINANCES,500.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2665,"","",SALE OF EQUIPMENT,5000.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2666,"","",GARBAGE BIN SALES,4000.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2670,"","",SANITATION REVENUES,80000.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2680,"","",INSURANCE RECOVERIES,0.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2690,"","",OTHER COMPENSATION FOR LOSS,0.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2701,"","",REFUND OF PY EXPENDITURES,0.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2730,"","",MEDICARE PART D REIMBURSEMENT,28000.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2770,"","",UNCLASSIFIED REVENUES,5000.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2771,"","",DIAL-A-RIDE,5625.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2772,"","",OP. COST CHARGEBACKS -DPW,7625.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2774,"","",DPW FINES AND FEES,0.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2776,"","",OPERATING COST CHARGEBACKS - TPD,0.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,2777,"","",BIG BELLY RENTALS,500.0,21,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,3001,"","",NYS REVENUE SHARING,79630.0,22,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,3005,"","",MORTGAGE TAX,80000.0,22,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,3389,"","",OTHER PUBLIC SAFETY,24000.0,22,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,3840,"","",CONSOLIDATED HIGHWAY AID,60800.0,22,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,3960,"","",STATE AID - EMERGENCY DISISTER AID,0.0,22,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,3989,"","",HOME & COMMUNITY SERVICES,0.0,22,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,4340,"","",FEDERAL AID - SEVERE STORMS,0.0,22,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,5033,"","",TRANSFER FROM TRUST FUND,0.0,22,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,5720,"","",SERIAL BONDS,0.0,22,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,5730,"","",BOND ANTICIPATION NOTES,0.0,22,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,4795,"","",GENERAL FUND,0.0,22,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,A,1001,"","",REAL PROPERTY TAX,6966235.0,22,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,L,2082,"","",LIBRARY CHARGES/FINES,8500.0,24,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,L,2410,"","",RENTAL - LIBRARY,5000.0,24,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,L,2770,"","",UNCLASSIFIED REVENUES,1500.0,24,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,L,3840,"","",STATE AID,1500.0,24,village-of-tuckahoe_2013_adopted_66c47bb3.pdf
+revenue,L,5031,"","",TRANSFER FROM GENERAL FUND,436350.0,24,village-of-tuckahoe_2013_adopted_66c47bb3.pdf

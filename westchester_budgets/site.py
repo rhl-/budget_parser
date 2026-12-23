@@ -11,6 +11,7 @@ from pathlib import Path
 import jinja2
 import polars as pl
 
+from .municipal_pdf import GENERAL_FUNDS
 from .places import slug
 
 HERE = Path(__file__).parent
@@ -38,6 +39,12 @@ SCHOOL_CATEGORIES = (
     ("90", "Employee benefits"),
     ("97", "Debt payments"),
     ("", "Transfers and community programs"),
+)
+# State function codes mean the same in every city, town and village.
+MUNICIPAL_CATEGORIES = (
+    ("1", "General government"), ("3", "Public safety"), ("4", "Health"), ("5", "Roads and transportation"),
+    ("6", "Economic assistance"), ("7", "Parks, recreation and culture"), ("8", "Home and community services"),
+    ("90", "Employee benefits"), ("97", "Debt payments"), ("99", "Transfers to other funds"), ("", "Not coded to a department"),
 )
 # Plain names for the functions whose printed titles are abbreviated.
 FUNCTION_NAMES = {
@@ -205,6 +212,56 @@ def school_budget(root: Path, place: str, document: dict) -> dict:
     }
 
 
+def municipal_budget(root: Path, place: str, reports: list[dict]) -> dict | None:
+    """The newest adopted budget that adds up: the general fund by department, and the other funds' totals."""
+    years = sorted(p.stem for p in (root / "municipal" / place).glob("*.csv"))
+    if not years:
+        return None
+
+    def spending(year):
+        frame = pl.read_csv(root / "municipal" / place / f"{year}.csv", schema_overrides={"fund": pl.String, "function": pl.String, "object": pl.String})
+        return frame.filter(pl.col("side") == "expense").fill_null("")
+
+    year = years[-1]
+    earlier = f"{int(year[:4]) - 1}" + (f"-{int(year[-2:]) - 1:02}" if "-" in year else "")
+    lines = spending(year)
+    old = spending(earlier) if earlier in years else None
+    general = pl.col("fund").is_in(GENERAL_FUNDS)
+
+    def by_function(frame):
+        return dict(frame.filter(general).group_by("function").agg(pl.col("amount").sum()).rows())
+
+    before = by_function(old) if old is not None else {}
+    names = {}
+    for frame in (old, lines):
+        if frame is not None:
+            names |= {r["function"]: r["department"] for r in frame.iter_rows(named=True) if r["department"]}
+    groups: dict[str, dict] = {}
+    now = by_function(lines)
+    for code in sorted(set(now) | set(before)):
+        name = next(n for prefix, n in MUNICIPAL_CATEGORIES if code.startswith(prefix))
+        group = groups.setdefault(name, {"name": name, "now": 0, "before": 0, "sections": []})
+        rows = lines.filter(general & (pl.col("function") == code)).to_dicts()
+        title = names.get(code) or (rows[0]["description"] if len(rows) == 1 else "") or f"Function {code}"
+        section = {"code": code, "name": title.capitalize() if title.isupper() else title,
+                   "now": now.get(code, 0), "before": before.get(code, 0),
+                   "lines": [r for r in rows if r["amount"]]}
+        if section["now"] or section["before"]:
+            group["now"] += section["now"]
+            group["before"] += section["before"]
+            group["sections"].append(section)
+    ordered = sorted((g for g in groups.values() if g["sections"]), key=lambda g: -g["now"])
+    for group in ordered:
+        group["sections"].sort(key=lambda s: -s["now"])
+    others = lines.filter(~general)["amount"].sum()
+    files = {r["file"]: r for r in reports if r["place"] == place and r["verified"]}
+    used = lines["file"].unique().to_list()
+    return {"year": year, "before_year": earlier, "compare": old is not None,
+            "total": sum(g["now"] for g in ordered), "before_total": sum(before.values()),
+            "others": others, "groups": with_bars(ordered), "count": sum(len(s["lines"]) for g in ordered for s in g["sections"]),
+            "url": files[used[0]]["copy"], "source": files[used[0]]["source"]}
+
+
 def actual_spending(finances: pl.DataFrame, code: str) -> dict:
     """Latest year of comptroller spending by group; transfers between funds are left out."""
     rows = finances.filter((pl.col("muni_code") == code) & (pl.col("side") == "expenditures")
@@ -302,6 +359,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
     county = next(p for p in places.values() if p["kind"] == "county")
     county["title"] = "Westchester County"
     reports = {(r["place"], r["budget_year"]): r for r in json.loads((data / "budgets/report.json").read_text())}
+    municipal = json.loads((data / "municipal/report.json").read_text())
     sources = json.loads((data / "sources.json").read_text())
     with manifest.open() as handle:
         documents = list(csv.DictReader(handle))
@@ -365,6 +423,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
                         if slug_ in [x["place"] for x in e["governments"] + e["schools"]]],
             "tax": tax_bills(levies, pairs), "documents": docs,
             "budget": school_budget(data, slug_, read[0]) if read and is_school else None,
+            "adopted": None if is_school else municipal_budget(data, slug_, municipal),
             "actual": actual_spending(finances, place["muni_code"]),
             "accounts": account_spending(spending, dictionary, place["beds_code"]) if place["beds_code"] else None,
             "history": years, "first": years[0], "last": years[-1],

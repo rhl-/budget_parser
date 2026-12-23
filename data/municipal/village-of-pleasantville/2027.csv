@@ -1,0 +1,641 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,100,Board of Trustees,Board of Trustees Personal Ser,21700.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1010,403,Board of Trustees,Conference/Training,1600.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1010,411,Board of Trustees,Misc,4545.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1110,100,Justice,PS Full-time,210742.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1110,101,Justice,PS Part-time,8700.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1110,105,Justice,Court Overtime,3000.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1110,109,Justice,Vacation Buy-Back,1995.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1110,402,Justice,Steno Service,3000.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1110,403,Justice,Conference/Training,4360.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1110,406,Justice,Supplies,5000.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1110,419,Justice,Auditing Service,3638.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1110,425,Justice,Outside Services,1900.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1110,473,Justice,Dues & Subscriptions,1540.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1110,477,Justice,Interpreter,7500.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1110,490,Justice,Bank Fees,3600.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1210,100,Mayor,PS Full-time,7500.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1210,403,Mayor,Conference/Training,2000.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1210,406,Mayor,Supplies,200.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1210,411,Mayor,Misc,150.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1320,419,Auditors,Auditing Service,26918.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1325,100,Finance Dept,PS Full-time,298327.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1325,109,Finance Dept,Vacation Buy-Back,3065.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1325,403,Finance Dept,Conference/Training,6326.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1325,406,Finance Dept,Supplies,4800.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1325,407,Finance Dept,Maintenance/Maint. Contracts,543.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1325,410,Finance Dept,Printing,1800.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1325,425,Finance Dept,Outside Service,5520.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1325,473,Finance Dept,Dues & Subscriptions,330.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1325,488,Finance Dept,Software Support/Expense,41788.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1325,490,Finance Dept,Bank Fees,5000.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1355,101,Assessor,PS Part-time,40587.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1355,406,Assessor,Supplies,300.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1355,488,Assessor,Software Support/Expense,5701.0,1,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1380,400,Fiscal Agent Fees,Fiscal Agent Fees-Misc Charges,25000.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1410,100,Administrative Staff,PS Full-time,191230.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1410,109,Administrative Staff,Vacation Buy-Back,1310.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1410,403,Administrative Staff,Conference/Training,1812.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1410,406,Administrative Staff,Supplies,2000.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1410,407,Administrative Staff,Maintenance/Maint. Contracts,475.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1410,425,Administrative Staff,Outside Service,36820.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1410,473,Administrative Staff,Dues & Subscriptions,1325.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1410,488,Administrative Staff,Software Support/Expense,7845.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1420,100,Law,PS Full-time,5000.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1420,400,Law,Law Contractual Services,140000.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1440,400,Engineer,Engineer Contractual Service,20000.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1620,200,Village Hall,Equipment,0.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1620,406,Village Hall,Supplies,5000.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1620,407,Village Hall,Maintenance/Maint. Contracts,19371.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1620,415,Village Hall,Utilities,4000.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1620,416,Village Hall,Fuel (Natural Gas),14000.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1620,417,Village Hall,Repairs & Maintenance,30000.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1620,418,Village Hall,Elevator Service,8665.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1620,425,Village Hall,Outside Service,21700.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1620,429,Village Hall,Cleaning Service,117766.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1620,440,Village Hall,Power Expenses PASNY,40000.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1670,406,Central Printing & Mailing,Postage Supplies,600.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1670,407,Central Printing & Mailing,Maintenance/Maint. Contracts,2655.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1670,442,Central Printing & Mailing,Copy Machine,1000.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1670,447,Central Printing & Mailing,Postage Expense,7000.0,2,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1681,200,Central Technology Imprv/Maint,Equipment,22000.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1681,400,Central Technology Imprv/Maint,CdRed Code Red Program,6656.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1681,405,Central Technology Imprv/Maint,Telephone,33600.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1681,406,Central Technology Imprv/Maint,Supplies,4000.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1681,481,Central Technology Imprv/Maint,LightPath -High Speed + E-mail,12018.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1681,482,Central Technology Imprv/Maint,Website Expense,12279.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1681,484,Central Technology Imprv/Maint,Telephone - Mobile Telephones,13500.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1681,485,Central Technology Imprv/Maint,Consulting Services,71444.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1681,488,Central Technology Imprv/Maint,Software Support/Expense,9238.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1910,400,Unallocated Insurance,Unallocated Insurance,253711.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1916,400,Legal Notices,Legal Notices Contractual,5000.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1920,400,Municipal Associations,Municipal Associations,6090.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1930,400,Judgments & Claims,Judgments & Claims,20000.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1950,400,Taxes on Vill. Property,Taxes on Village Property,16300.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1980,400,MTA PR Tax Payment,MTA PR Tax Payment,0.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1984,400,Ordinance Updating Expenses,Ordinance Updating Expenses,5000.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1986,400,E.T.P.A. Expenses,E. T. P. A. Expenses,480.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,1990,400,Contingent Account,Contingent Account,470000.0,3,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3010,100,Police Administration,PS Full-time,571272.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3010,106,Police Administration,Holiday Pay,30762.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3010,109,Police Administration,Vacation Buy-Back,0.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3010,403,Police Administration,Conference/Training,6600.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3010,404,Police Administration,Tuition,0.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3010,406,Police Administration,Supplies,2550.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3010,444,Police Administration,Uniforms,3800.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3010,473,Police Administration,Dues & Subscriptions,1560.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3010,475,Police Administration,CDL & Physicals,1075.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3010,488,Police Administration,Software Support/Expense,1275.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,100,Police Uniform Div,PS Full-time,2652559.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,105,Police Uniform Div,Police Uniform Overtime,450000.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,106,Police Uniform Div,Holiday Pay,142758.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,109,Police Uniform Div,Vacation Buy-Back,0.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,200,Police Uniform Div,Equipment,13671.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,203,Police Uniform Div,Uniforms - New Hires,0.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,403,Police Uniform Div,Conference/Training,11925.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,404,Police Uniform Div,Tuition,0.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,405,Police Uniform Div,Telephone,7560.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,406,Police Uniform Div,Supplies,21425.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,407,Police Uniform Div,Maintenance/Maint. Contracts,12425.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,413,Police Uniform Div,Investigations,500.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,420,Police Uniform Div,Vehicle Repair & Maintenance,15000.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,421,Police Uniform Div,Radio Purchase/Repairs,3000.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,422,Police Uniform Div,Vehicle Fuel,15000.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,425,Police Uniform Div,Outside Service,9460.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,438,Police Uniform Div,Firearm Training Sup/Munitions,59850.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,444,Police Uniform Div,Uniforms,26600.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,444,Police Uniform Div,Vests Bullet Proof Vests,10255.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,455,Police Uniform Div,Program Supplies,1000.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,473,Police Uniform Div,Dues & Subscriptions,3880.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3120,488,Police Uniform Div,Software Support/Expense,35870.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3310,101,Police School Crossing Guards,PS Part-time,129000.0,4,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3320,100,Parking Enforcement Officer,PS Full-time,113580.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3320,105,Parking Enforcement Officer,Parking Enforcement Overtime,5000.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3320,109,Parking Enforcement Officer,Vacation Buy-Back,0.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3320,400,Parking Enforcement Officer,Parking Contractual Services,14000.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3320,406,Parking Enforcement Officer,Supplies,5850.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3320,444,Parking Enforcement Officer,Uniforms,1200.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3320,484,Parking Enforcement Officer,Telephone - Mobile Telephones,1000.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3510,425,Animal Control,Outside Services,500.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,100,Safety Inspection,PS Full-time,341160.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,101,Safety Inspection,PS Part-time,9000.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,109,Safety Inspection,Vacation Buy-back,1500.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,403,Safety Inspection,Conference/Training,500.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,406,Safety Inspection,Supplies,3500.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,409,Safety Inspection,Consult/Steno,5000.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,420,Safety Inspection,Vehicle Repair & Maintenance,1000.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,422,Safety Inspection,Vehicle Fuel,600.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,425,Safety Inspection,Outside Service,1000.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,442,Safety Inspection,Copy Machine,1482.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,444,Safety Inspection,Uniforms,450.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,473,Safety Inspection,Dues & Subscriptions,2000.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,3620,488,Safety Inspection,Software Support/Expense,8400.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,4050,403,"Public Health, Other",DFC Conference/Training,0.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,4050,406,"Public Health, Other",DFC Supplies,0.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,4050,411,"Public Health, Other",DFC Other,0.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,4050,425,"Public Health, Other",DFC Outside Services,0.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5010,100,Street Administration,PS Full-time,173847.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5010,109,Street Administration,Vacation Buy-Back,2400.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5010,403,Street Administration,Conference/Training,1050.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5010,406,Street Administration,Supplies,5200.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5010,422,Street Administration,Vehicle Fuel,3000.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5010,442,Street Administration,Copy Machine,315.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5010,444,Street Administration,Uniforms,500.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5010,473,Street Administration,Dues & Subscriptions,900.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5010,475,Street Administration,CDL & Physicals,3850.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5010,488,Street Administration,Software Support/Expense,8000.0,5,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,100,Street Maintenance,PS Full-time,816584.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,101,Street Maintenance,PS Part-time,19000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,105,Street Maintenance,Street Maintenance Overtime,9000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,108,Street Maintenance,Sick Bonus/Retirement Pay Out,4000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,109,Street Maintenance,Vacation Buy-Back,5000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,200,Street Maintenance,Equipment,10000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,403,Street Maintenance,Conference/Training,1950.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,406,Street Maintenance,Supplies,14000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,421,Street Maintenance,Radio Repairs,500.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,423,Street Maintenance,Signs,8000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,425,Street Maintenance,Outside Service,4500.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,430,Street Maintenance,Patching Material,15000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,444,Street Maintenance,Uniforms,9800.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,444,Street Maintenance,ANSI CSEA ANSI Jackets,900.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5110,473,Street Maintenance,Dues & Subscriptions,90.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,100,Central Garage,PS Full-time,156978.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,105,Central Garage,Central Garage Overtime,3000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,109,Central Garage,Vacation Buy-Back,1620.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,200,Central Garage,Equipment,0.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,403,Central Garage,Conference/Training,500.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,406,Central Garage,Supplies,32120.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,407,Central Garage,Maintenance/Maint. Contracts,3900.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,415,Central Garage,Utilities,35000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,417,Central Garage,Repairs & Maintenance,12000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,420,Central Garage,Vehicle Repair & Maintenance,52000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,422,Central Garage,Vehicle Fuel,38000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,422,Central Garage,Fire Gas & Diesel- Fire Dept,9000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,422,Central Garage,Schl Gas & Diesel- School District,4500.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,425,Central Garage,Outside Service,10150.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,435,Central Garage,Tools Allowance,1000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,444,Central Garage,Uniforms,2000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,444,Central Garage,ANSI CSEA ANSI Jackets,200.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5132,488,Central Garage,Software Support/Expense,16350.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5142,105,Snow Removal,Snow Removal Overtime,70000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5142,200,Snow Removal,Equipment,0.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5142,406,Snow Removal,Supplies,7000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5142,414,Snow Removal,Road Salt,95000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5142,425,Snow Removal,Outside Service,3000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5142,432,Snow Removal,Chains & Blades,5000.0,6,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5182,200,Street Lighting,Equipment,8000.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5182,406,Street Lighting,Supplies,2000.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5182,425,Street Lighting,Outside Service,8000.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5182,440,Street Lighting,Power Expenses PASNY,70000.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5660,406,Metered Parking,Supplies,9000.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5660,407,Metered Parking,Maintenance/Maint. Contracts,14245.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5660,415,Metered Parking,Utilities,4500.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5660,425,Metered Parking,Outside Services,6000.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5660,488,Metered Parking,Software Support/Expense,6040.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,5660,489,Metered Parking,Credit Card Fees,3735.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,100,Clinton Street Center,PS Full-time,227685.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,101,Clinton Street Center,PS Part-time,4625.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,105,Clinton Street Center,Clinton Street Center Overtime,500.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,109,Clinton Street Center,Vacation Buy-Back,0.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,200,Clinton Street Center,Equipment,0.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,403,Clinton Street Center,Conference/Training,100.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,406,Clinton Street Center,Supplies,2000.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,407,Clinton Street Center,Maintenance/Maint. Contracts,8197.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,410,Clinton Street Center,Printing,100.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,415,Clinton Street Center,Utilities,23718.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,416,Clinton Street Center,Fuel (Natural Gas),2000.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,417,Clinton Street Center,Repairs & Maintenance,3000.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,420,Clinton Street Center,Vehicle Repair & Maintenance,5000.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,422,Clinton Street Center,Vehicle Fuel,1500.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,425,Clinton Street Center,Outside Service,30320.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,442,Clinton Street Center,Copy Machine,2282.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,455,Clinton Street Center,Program Supplies,2500.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,473,Clinton Street Center,Dues & Subscriptions,70.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,474,Clinton Street Center,Clinton Street Center Rent,60640.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,488,Clinton Street Center,Software Support/Expense,650.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6771,489,Clinton Street Center,Credit Card Fees,600.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6772,101,Senior Transportation,PS Part-time,16000.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6772,431,Senior Transportation,Trips,1400.0,7,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6773,100,Nutrition Center,PS Full-time,0.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6773,101,Nutrition Center,PS Part-time,29120.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6773,105,Nutrition Center,Nutrition Overtime,0.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6773,109,Nutrition Center,Vacation Buy-Back,0.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6773,200,Nutrition Center,Equipment,0.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6773,403,Nutrition Center,Conference/Training,250.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6773,406,Nutrition Center,Supplies,10000.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6773,417,Nutrition Center,Repairs & Maintenance,9680.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6773,444,Nutrition Center,Uniforms,150.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,6773,455,Nutrition Center,Program Supplies,35000.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,100,Recreation Administration,PS Full-time,300026.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,101,Recreation Administration,PS Part-Time,1000.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,105,Recreation Administration,Recreation Admn Overtime,750.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,108,Recreation Administration,Sick Bonus/Retirement Pay Out,0.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,109,Recreation Administration,Vacation Buy-Back,0.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,403,Recreation Administration,Conference/Training,2500.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,405,Recreation Administration,Telephone,500.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,406,Recreation Administration,Supplies,3500.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,420,Recreation Administration,Vehicle Repair & Maintenance,1000.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,422,Recreation Administration,Vehicle Fuel,400.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,425,Recreation Administration,Outside Service,0.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,442,Recreation Administration,Copy Machine,1500.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,473,Recreation Administration,Dues & Subscriptions,1095.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7020,488,Recreation Administration,Software Support/Expense,3443.0,8,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,100,Parks Administration,PS Full-time,378157.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,101,Parks Administration,PS Part-time,69000.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,105,Parks Administration,Parks Overtime,26500.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,109,Parks Administration,Vacation Buy-Back,2230.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,200,Parks Administration,Equipment,15000.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,403,Parks Administration,Conference/Training,300.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,406,Parks Administration,Supplies,85000.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,415,Parks Administration,Utilities,54000.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,417,Parks Administration,Repairs & Maintenance,25000.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,420,Parks Administration,Vehicle Repair & Maintenance,10000.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,422,Parks Administration,Vehiicle Fuel,9000.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,425,Parks Administration,Outside Service,47300.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,440,Parks Administration,PASNY - Field Lights,37000.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,444,Parks Administration,Uniforms,3200.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,444,Parks Administration,ANSI CSEA ANSI Jackets,500.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7110,473,Parks Administration,Dues & Subscriptions,140.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7141,406,Recreation Center Marble Ave,RecCtr Marble Supplies,700.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7141,407,Recreation Center Marble Ave,Maintenance/Maint. Contracts,1550.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7141,415,Recreation Center Marble Ave,RecCtr Marble Utilities,10500.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7141,417,Recreation Center Marble Ave,RecMarble Repairs & Maint,2500.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7141,425,Recreation Center Marble Ave,RecMarble Outside Services,3295.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7142,406,Recreation Center Lake St.,RecLakeSt - Supplies,200.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7142,407,Recreation Center Lake St.,Maintenance/Maint. Contracts,825.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7142,415,Recreation Center Lake St.,RecLakeSt - Utilities,14000.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7142,417,Recreation Center Lake St.,RecLakeSt - Repairs & Maint,2500.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7142,425,Recreation Center Lake St.,RecLakeSt - Outside Services,1350.0,9,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7220,101,Pool,PS Part-time,327000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7220,105,Pool,Pool Overtime,1000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7220,200,Pool,Equipment,0.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7220,403,Pool,Training,4750.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7220,406,Pool,Supplies,58200.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7220,415,Pool,Utilities,24200.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7220,417,Pool,Repairs & Maintenance,15000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7220,425,Pool,Outside Services,27171.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7220,451,Pool,Operating Permits,1000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7220,462,Pool,Water Expenses,12500.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7220,488,Pool,Software Support/Expense,5050.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7220,489,Pool,Credit Card Fees,13000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7225,101,Pool Swim Team,PS Part-time,16000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7225,406,Pool Swim Team,Supplies,3000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7225,473,Pool Swim Team,Dues & Subscriptions,800.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7230,101,Day Camp,PS Part-time,280000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7230,105,Day Camp,Day Camp Overtime,1300.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7230,400,Day Camp,Scholarships,13000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7230,406,Day Camp,Supplies,7500.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7230,425,Day Camp,Outside Service,19500.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7230,428,Day Camp,Transportation,139000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7230,456,Day Camp,Custodial Expenses,4100.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7230,489,Day Camp,Credit Card Fees,15000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7311,400,Adapted Recreation Services,Adaptive Rec Contractual,9800.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7313,101,Special Events,PS Part-time,500.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7313,105,Special Events,Special Events Overtime,18500.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7313,400,Special Events,PvlDy Pleasantville Day Expenditures,13000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7313,406,Special Events,Supplies,7700.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7313,425,Special Events,Outside Service,18500.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7323,101,Pre-school Programs,PS Part-time,5000.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7323,425,Pre-school Programs,Outside Service,2700.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7323,455,Pre-school Programs,Program Supplies,800.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7323,489,Pre-school Programs,Credit Card Fees,500.0,10,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7324,101,Youth Programs,PS Part-time,40000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7324,105,Youth Programs,Youth Programs Overtime,6000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7324,406,Youth Programs,Supplies,12000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7324,425,Youth Programs,Outside Service,46500.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7324,489,Youth Programs,Credit Card Fees,4000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7330,100,Panther Club,PS - Full-time,68350.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7330,101,Panther Club,PS Part Time,372000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7330,105,Panther Club,Panther Club Overtime,500.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7330,403,Panther Club,Conference/Training,100.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7330,406,Panther Club,Supplies,6500.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7330,425,Panther Club,Outside Services,5000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7330,456,Panther Club,Custodial Services Fee,25000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7330,473,Panther Club,Dues & Subscriptions,435.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7330,484,Panther Club,Telephone - Mobile Telephones,400.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7330,488,Panther Club,Software Support/Expense,2200.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7330,489,Panther Club,Credit Card Fees,26000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7410,400,Library,Library,1070350.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7550,101,Community Celebrations,Fstvl PS Part-time,3000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7550,105,Community Celebrations,Fstvl Festival Overtime,36000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7550,400,Community Celebrations,Fstvl Festival Expenditures,312001.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7550,489,Community Celebrations,Fstvl Credit Card Fees,2500.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7622,101,Adult Programs,PS Part-time,14300.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7622,105,Adult Programs,Adult Programs Overtime,1500.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7622,406,Adult Programs,Supplies,4500.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7622,425,Adult Programs,Outside Service,9000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7622,489,Adult Programs,Credit Card Fees,1000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7989,101,Farmers Market,PS Part Time,13230.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7989,105,Farmers Market,Farmers Market Overtime,4500.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7989,400,Farmers Market,Farmer's Market,40000.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,7989,425,Farmers Market,Outside Services,3220.0,11,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8010,400,Consultant Planning/Zoning,Planning/Zoning Contractual,5000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8010,425,Consultant Planning/Zoning,Outside Service,8000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8120,105,Sanitary Sewers,Sanitary Sewers Overtime,1500.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8120,406,Sanitary Sewers,Supplies,5420.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8120,425,Sanitary Sewers,Outside Service,52000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8140,105,Storm Sewers,Storm Sewer Overtime,1500.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8140,406,Storm Sewers,Supplies,10420.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8140,425,Storm Sewers,Outside Service,16120.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8170,105,Street Cleaning,Street Cleaning Overtime,500.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8170,406,Street Cleaning,Supplies,3000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8170,420,Street Cleaning,Vehicle Repair & Maintenance,12000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8170,422,Street Cleaning,Vehicle Fuel,5000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8189,105,Leaf Collection,Leaf Collection Overtime,12000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8189,406,Leaf Collection,Supplies,9000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8189,425,Leaf Collection,Outside Services,15000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8189,437,Leaf Collection,Equipment Repair,1000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8410,407,EV Charge Stations,Maintenance/Maint. Contracts,0.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8410,415,EV Charge Stations,Utilities,17000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8410,415,EV Charge Stations,WhlEV Utilities,10000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8410,488,EV Charge Stations,Software Support/Expense,0.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8510,400,Beautification Committee,Beautification Contractual,77000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8511,400,Business Revitalization Commit,Chamber of Commerce Svcs,5000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8512,400,"Banners, Signs, Lights, Etc.",Banners & Signs,5000.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8560,400,Shade Trees,Shade Trees Contractual Svcs,87500.0,12,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8989,400,Pleasantville Comm T.V.,Comm TV Contractual Services,0.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,8989,400,Pleasantville Comm T.V.,PEG PEG Pass-thru Payments to PCTV,0.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9010,800,Employees State Retirement Sys,Employees State Retirement Sys,575000.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9015,800,Police & Fire Retirement Sys,Police & Fire Retirement Sys,1272600.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9030,800,Social Security,Emp Benefit - Social Security,557232.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9035,800,Medicare,Employee Benefit - Medicare,130000.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9040,800,Workers Compensation,Employee Benefit -Workers Comp,99561.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9045,800,Life Insurance,Emp Benefit - Life Insurance,5418.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9050,800,Unemployment Insurance,Emp Benefit - Unemployment Ins,25000.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9055,800,Disability Insurance,Employee Benefit - Disability,6000.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9060,800,Hospital & Medical Insurance,Emp Benefit - Hospital/Medical,2855000.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9060,805,Hospital & Medical Insurance,Medicare Reimbursement,215000.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9060,827,Hospital & Medical Insurance,Health - PBA Well Care Fund,70000.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9065,800,Dental & Vision,Emp Benefit - Dental & Vision,192000.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9066,800,Employee Assistance Service,Employee Assistance Program,4784.0,13,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9710,600,Serial Bonds,Principal/Transfer Out,390376.0,14,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9710,601,Serial Bonds,Principal Pool/Transfer Out,209000.0,14,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9710,700,Serial Bonds,Interest/Transfer Out,59727.0,14,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9710,701,Serial Bonds,Interest Pool/Transfer Out,334140.0,14,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9730,720,Bond Anticipations Notes,BAN Interest/Transfer Out,0.0,14,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9788,600,Leases,Leases Principal/Transfer Out,0.0,14,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9788,700,Leases,Leases Interest/Transfer Out,0.0,14,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9901,907,Interfund Transfers,Interfund Transfer SpecPurpose,0.0,14,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,A,9950,901,Transfer to Capital Fund,Transfer to Capital Fund,0.0,14,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1380,400,Fiscal Agent Fees,Fiscal Agent Fees-Misc Charges,44000.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1420,400,Law,Law Contractual Services,6000.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1670,406,Central Printing & Mailing,Postage Supplies,300.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1670,407,Central Printing & Mailing,Maintenance/Maint. Contracts,970.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1670,447,Central Printing & Mailing,Postage Expense,8000.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1681,406,Central Technology Imprv/Maint,Supplies,300.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1681,481,Central Technology Imprv/Maint,LightPath -High Speed + E-mail,3872.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1681,482,Central Technology Imprv/Maint,Website Expense,4205.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1681,484,Central Technology Imprv/Maint,Telephone - Mobile Telephones,3000.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1681,485,Central Technology Imprv/Maint,Consulting Services,20540.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1681,488,Central Technology Imprv/Maint,Software Support/Expense,3188.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1910,400,Unallocated Insurance,Unallocated Insurance,72489.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1950,400,Taxes on Vill. Property,Taxes on Village Property,3500.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1980,400,MTA PR Tax Payment,MTA PR Tax Payment,0.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,1990,400,Contingent Account,Contingent Account,94588.0,15,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,100,Water Administration,PS Full-time,378600.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,109,Water Administration,Vacation Buy-Back,7715.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,200,Water Administration,Equipment,0.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,403,Water Administration,Conference/Training,1500.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,403,Water Administration,Adm Adm Conference/Training,865.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,403,Water Administration,Fin Conference/Training,3163.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,406,Water Administration,Supplies,6150.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,406,Water Administration,Fin Supplies,2850.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,407,Water Administration,Fin Maintenance/Maint. Contracts,272.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,410,Water Administration,Printing,2970.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,410,Water Administration,Fin Printing,2900.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,419,Water Administration,Auditing Service,13459.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,425,Water Administration,Adm Adm Outside Services,17820.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,425,Water Administration,Fin Outside Service,4348.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,442,Water Administration,Copy Machine,125.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,443,Water Administration,Engineering,3000.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,473,Water Administration,Dues & Subscriptions,1015.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,473,Water Administration,Adm Adm Dues & Subscriptions,1647.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,473,Water Administration,Fin Dues & Subscriptions,165.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,475,Water Administration,CDL & Physicals,2700.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,488,Water Administration,Software Support/Expense,5000.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,488,Water Administration,Fin Software Support/Expense,26958.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8310,490,Water Administration,Fin Bank Fees,0.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8320,405,"Water Supply, Power & Pumping",Telephone,1050.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8320,406,"Water Supply, Power & Pumping",Supplies,2000.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8320,415,"Water Supply, Power & Pumping",Utilities,30000.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8320,416,"Water Supply, Power & Pumping",Fuel (Natural Gas),800.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8320,417,"Water Supply, Power & Pumping",Repairs & Maintenance,3500.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8320,425,"Water Supply, Power & Pumping",Outside Service,9000.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8320,447,"Water Supply, Power & Pumping",Postage Expense,1500.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8320,488,"Water Supply, Power & Pumping",Software Support/Expense,7500.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8330,406,Water Purification,Supplies,7350.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8330,407,Water Purification,Maintenance/Maint. Contracts,4620.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8330,448,Water Purification,Lab Testing Fees,9000.0,16,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,100,Water Transportation & Distrib,PS Full-time,300839.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,101,Water Transportation & Distrib,PS Part-time,0.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,105,Water Transportation & Distrib,Water Trans & Distr Overtime,50000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,109,Water Transportation & Distrib,Vacation Buy-Back,0.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,200,Water Transportation & Distrib,Equipment,5500.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,406,Water Transportation & Distrib,Supplies,70000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,407,Water Transportation & Distrib,Maintenance/Maint. Contracts,4535.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,420,Water Transportation & Distrib,Vehicle Repair & Maintenance,4000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,422,Water Transportation & Distrib,Vehicle Fuel,5000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,425,Water Transportation & Distrib,Outside Service,20000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,430,Water Transportation & Distrib,Patching Material,20000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,444,Water Transportation & Distrib,Uniforms,4500.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,444,Water Transportation & Distrib,ANSI CSEA ANSI Jackets,300.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,446,Water Transportation & Distrib,Meter Maintenance,40000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,449,Water Transportation & Distrib,Hydrant Repair,35000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8340,481,Water Transportation & Distrib,LightPath -High Speed + E-mail,5290.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8345,400,Filtration Plant Variable,Contractual Services,1180000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,8346,400,Filtration Plant Fixed,Contractual Services,825000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9010,800,Employees State Retirement Sys,Employees State Retirement Sys,125000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9030,800,Social Security,Emp Benefit - Social Security,48000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9035,800,Medicare,Employee Benefit - Medicare,12000.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9040,800,Workers Compensation,Employee Benefit -Workers Comp,21778.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9045,800,Life Insurance,Emp Benefit - Life Insurance,1161.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9055,800,Disability Insurance,Employee Benefit - Disability,945.0,17,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9060,800,Hospital & Medical Insurance,Emp Benefit - Hospital/Medical,257600.0,18,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9060,805,Hospital & Medical Insurance,Medicare Reimbursement,14000.0,18,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9065,800,Dental & Vision,Emp Benefit - Dental & Vision,15000.0,18,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9066,800,Employee Assistance Service,Employee Assistance Program,180.0,18,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9710,600,Serial Bonds,Principal/Transfer Out,329424.0,18,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9710,700,Serial Bonds,Interest/Transfer Out,18678.0,18,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9901,902,Interfund Transfers,Interfund Transfer To General,100000.0,18,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,F,9950,901,Transfer to Capital Fund,Transfer To Capital,0.0,18,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,1380,400,Fiscal Agent Fees,Fiscal Agent Fees-Misc Charges,500.0,19,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,1420,400,Law,Law Contractual Services,1040.0,19,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,1670,406,Central Printing & Mailing,Postage Supplies,100.0,19,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,1670,407,Central Printing & Mailing,Maintenance/Maint. Contracts,315.0,19,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,1670,447,Central Printing & Mailing,Postage Expense,1000.0,19,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,1681,481,Central Technology Imprv/Maint,LightPath -High Speed + E-mail,1180.0,19,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,1681,484,Central Technology Imprv/Maint,Telephone - Mobile Telephones,1200.0,19,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,1910,400,Unallocated Insurance,Unallocated Insurance,36245.0,19,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,1980,400,MTA PR Tax Payment,MTA PR Tax Payment,0.0,19,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,1990,400,Contingent Account,Contingent Account,30000.0,19,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,100,Sanitation,PS Full-time,493441.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,101,Sanitation,PS Part-time,0.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,105,Sanitation,Sanitation Overtime,35420.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,108,Sanitation,Sick Bonus/Retirement Pay Out,2700.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,109,Sanitation,Vacation Buy-Back,2670.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,403,Sanitation,Conference/Training,50.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,403,Sanitation,Adm Adm Conference/Training,288.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,403,Sanitation,Fin Conference/Training,1055.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,406,Sanitation,Supplies,5000.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,406,Sanitation,Fin Supplies,1000.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,407,Sanitation,Fin Maintenance/Maint. Contracts,91.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,410,Sanitation,Printing,1000.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,410,Sanitation,Fin Printing,600.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,419,Sanitation,Auditing Service,4487.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,420,Sanitation,Vehicle Repair & Maintenance,53000.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,422,Sanitation,Vehicle Fuel,25000.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,425,Sanitation,Outside Service,500.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,425,Sanitation,Adm Adm Outside Services,3120.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,425,Sanitation,Fin Outside Services,1450.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,433,Sanitation,Dump Fees,100000.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,442,Sanitation,Copy Machine,50.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,444,Sanitation,Uniforms,3500.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,444,Sanitation,ANSI CSEA ANSI Jackets,400.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,458,Sanitation,Recycling\Composting,2300.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,473,Sanitation,Dues & Subscriptions,350.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,473,Sanitation,Adm Adm Dues & Subscriptions,226.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,473,Sanitation,Fin Dues & Subscriptions,58.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,475,Sanitation,CDL & Physicals,700.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,488,Sanitation,Software Support/Expense,2600.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,488,Sanitation,Fin Software Support/Expense,6965.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,8160,490,Sanitation,Fin Bank Fees,650.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,9010,800,Employees State Retirement Sys,Employees State Retirement Sys,90000.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,9030,800,Social Security,Emp Benefit - Social Security,35000.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,9035,800,Medicare,Employee Benefit - Medicare,9000.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,9040,800,Workers Compensation,Employee Benefit -Workers Comp,36855.0,20,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,9045,800,Life Insurance,Emp Benefit - Life Insurance,387.0,21,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,9055,800,Disability Insurance,Employee Benefit - Disability,410.0,21,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,9060,800,Hospital & Medical Insurance,Emp Benefit - Hospital/Medical,265000.0,21,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,9060,805,Hospital & Medical Insurance,Medicare Reimbursement,10000.0,21,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,9065,800,Dental & Vision,Emp Benefit - Dental & Vision,13000.0,21,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,9066,800,Employee Assistance Service,Employee Assistance Program,180.0,21,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,9710,600,Serial Bonds,Principal/Transfer Out,16200.0,21,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,P,9710,700,Serial Bonds,Interest/Transfer Out,1736.0,21,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,V,9710,600,Serial Bonds,Principal/Transfer Out,945000.0,22,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,V,9710,700,Serial Bonds,Interest/Transfer Out,414278.0,22,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+expense,V,9901,902,Interfund Transfers,Interfund Transfer To General,0.0,22,village-of-pleasantville_2027_adopted_4ae7222a.pdf
+revenue,A,010,1001,"",Real Property Taxes,14470690.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,010,1003,"",Delinquent Water Trans. To Tax,0.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,010,1030,"",Special Assessments,1200.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,010,1081,"",Payments In Lieu of Taxes,4010.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,010,1090,"",Interest & Penalties on Taxes,35000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,011,1120,"",Non-Property Sales Tax County,1750000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,011,1128,"",Tax -Utility Gr Rcpts-Electric,65000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,011,1129,"",Tax -Utility Gr Rcpts - Gas,40000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,011,1130,"",Tax -Utility Gr Rcpts - Phone,5000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,011,1170,"",Franchise Cable - CSC,70000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,011,1170,"",Vrzn Franchise Cable - Verizon,60000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,011,1172,"",PEG - Cablevision,0.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,011,1172,"",Verzn PEG - Verizon,0.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,012,1232,"",Tax Collector Fees,0.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,012,1255,"",Clerk Fees,1000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,012,1257,"",Clerk-Foil Fees,50.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,014,1560,"",Fees Safety Inspection,200000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,015,1520,"",Fees - Police,25.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,015,1522,"",Fees Police Prisoner Movement,3500.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,015,1523,"",Fees Alarm Reg & Renewals,9000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,015,1524,"",Fees Police - Traffic Control,10000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,017,1721,"",Fees Parking Permits,151000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,017,1741,"",Fees Parking Meters,175000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,017,1742,"",Fees E-Z Park Cards,1000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,017,1743,"",Fees Pango Parking,135000.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,019,2035,"",Fees Misc Senior Programs,23176.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,019,2039,"",Senior Meals,27664.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,019,2040,"",Senior Trips,1500.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,019,2041,"",Senior Transportation - Van,1440.0,1,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,020,2005,"",Fees Panther Club,940000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,020,2006,"",Fees Summer Day Camp,520000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,020,2008,"",Fees Adult Programs,33000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,020,2012,"",Fees Rental Snack Bar,1600.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,020,2017,"",Fees Youth Programs,145000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,020,2022,"",Fees Pre-school Programs,9000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,020,2023,"",Fees - Music Festival,300000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,020,2024,"",Fees Pleasantville Day,2000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,020,2025,"",Fees Swimming Pool,440000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,020,2026,"",Fees Swim Team,23000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,020,2032,"",Fees Field Lights,4000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,021,2110,"",Fees Zoning Applications,7500.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,021,2115,"",Fees Planning Board,2000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,021,2122,"",Fees Sewer Connection,34350.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,021,2165,"",Fees - E.T.P.A.,480.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,022,2260,"",Police Selective Enforcement,5000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,023,2302,"",Charges Snow Removal,35000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,024,2401,"",Interest & Earnings,185000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,024,2410,"",Rental of Real Property,0.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,024,2410,"",LakeS Rental of Real Property-LakeSt,0.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,024,2415,"",Rental of Real Prop (Wireless),158703.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,024,5788,"",Lease Revenue,0.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,025,2501,"","Licenses-Business,Taxi,Peddler",100.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,025,2503,"","LicensesCabaret,Amusement,Film",500.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,025,2560,"",Street Opening Permits,19000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,025,2590,"","Licenses Permits -Plumbing,etc",15000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,026,2610,"",Fines & Forfeited Bail,30000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,026,2610,"",Prkng Fines - Parking,100000.0,2,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,0261,2150,Sale of Property/Comp for Loss,EV Rev - EV Charging Stations,17000.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,0261,2189,Sale of Property/Comp for Loss,Other Home & Comm Svcs Income,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,0261,2655,Sale of Property/Comp for Loss,Sale of Minor Items,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,0261,2665,Sale of Property/Comp for Loss,Sale of Equipment,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,0261,2668,Sale of Property/Comp for Loss,Fire Sale of Unleaded/Diesel-Fire,6000.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,0261,2668,Sale of Property/Comp for Loss,Schl Sale of Unleaded/Diesel-School,4000.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,0261,2680,Sale of Property/Comp for Loss,Insurance Recoveries-Prop Dmg.,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,0261,2681,Sale of Property/Comp for Loss,Insurance Recoveries-WrkrsComp,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,027,2701,"",Refund Prior Year Expenditures,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,027,2750,"",Aim-Related Payments,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,027,2770,"",Miscellaneous Revenue,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,027,2774,"",Health Ins - Employee Contrib,126000.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,027,2776,"",Health Ins - Retirees' Contrib,60000.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,027,2777,"",Dental/Vision Retirees Contrib,50000.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,027,2778,"",Dental/Vision Employee Contrib,40000.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,030,3001,"",State Revenue Sharing,50999.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,030,3005,"",Mortgage Tax,100000.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,030,3021,"",JCP25 State Aid - Court Facilities,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,030,3021,"",JCP26 State Aid - Court Facilities,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,030,3089,"",State Aid - Other (Per Capita),0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,030,3097,"",State Aid - Capital Projects,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,030,3397,"",DCJ25 DCJS State Grant/Police Tech,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,030,3897,"",StAid: Recreation Capital Proj,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,035,3589,"",StateAid -Other Transportation,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,040,4089,"",Fed Aid: Other,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,044,4401,"",DFC Fed Aid: Public Health,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,049,4960,"",COVID Fed Aid: FEMA COVID-19,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,049,4960,"",Ida Fed Aid: FEMA Hurricane Ida,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,050,5033,"",Transfer In- From Water Fund,100000.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,050,5034,"",Transfer In- From Capital Fund,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,A,050,5035,"",Transfers In - Debt Service,0.0,3,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2139,"",Bulk Water Sales,232000.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2140,"",Res-Metered Sales,2100000.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2141,"",Non-Res Metered Sales,690000.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2142,"",Res-Ready to Serve,800000.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2143,"",Non-Res Ready to Serve,185000.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2144,"",Res Repair,500.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2145,"",Non-Res Repair,500.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2148,"",Water Penalties,75000.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2150,"",Sprinkler System,95000.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2151,"",Cross Connection Fee/RPV,1200.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2152,"",Meter-Remove/Install/Test/Repl,1000.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2153,"",Service On/Off/Discontinue,2300.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2154,"",Special/Final Read,3300.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,021,2155,"",Water Taps,6000.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,024,2401,"",Interest & Earnings,30000.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,024,2414,"",Hydrant Rental,101060.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,0261,2650,Sale of Property/Comp for Loss,Sales of Scrap/Excess Material,0.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,0261,2665,Sale of Property/Comp for Loss,Sale of Equipment,0.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,027,2701,"",Refund Prior Year Expenditures,0.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,027,2770,"",Miscellaneous Revenue,0.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,027,2774,"",Health Ins - Employee Contrib,13500.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,027,2776,"",Health Ins - Retirees' Contrib,1864.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,F,050,5034,"",Transfer In- From Capital Fund,0.0,5,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,P,010,1002,"",Special Refuse Tax,1270714.0,6,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,P,017,1711,"",Fees Recycling Glass/Metal,6000.0,6,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,P,017,1714,"",Fees Cloth/Tires,200.0,6,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,P,024,2401,"",Interest & Earnings,10005.0,6,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,P,0261,2655,Sale of Property/Comp for Loss,Sale of Minor Items-Composting,100.0,6,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,P,027,2770,"",Miscellaneous Revenue,0.0,6,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,P,027,2774,"",Health Ins - Employee Contrib,10000.0,6,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,P,027,2776,"",Health Ins - Retirees' Contrib,1000.0,6,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,P,050,5034,"",Transfer In- From Capital Fund,0.0,6,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,V,024,2401,"",Interest & Earnings,0.0,7,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,V,027,2710,"",Premium on Obligations,0.0,7,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,V,050,5032,"",Transfer In- From General Fund,993240.0,7,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,V,050,5033,"",Transfer In- From Water Fund,348102.0,7,village-of-pleasantville_2027_adopted_196aaeda.pdf
+revenue,V,050,5036,"",Transfer In- From Refuse Fund,17936.0,7,village-of-pleasantville_2027_adopted_196aaeda.pdf

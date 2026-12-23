@@ -9,6 +9,7 @@ school districts, collected and checked by code.
 pip install -e ".[test]"
 python -m westchester_budgets parse BOOK.pdf --out lines.csv   # one budget PDF
 python -m westchester_budgets budgets                          # every PDF in documents.csv
+python -m westchester_budgets municipal                        # the adopted municipal budgets the finder stored
 python -m westchester_budgets data                             # download the state data
 python -m westchester_budgets site                             # build the website in _site
 pytest
@@ -47,7 +48,13 @@ row must be understood. A book that fails is not written to `data/budgets`.
 Where a book contradicts itself, the printed numbers are kept and the
 contradiction is listed in `report.json`.
 
-A new document style needs a `Layout` in `westchester_budgets/budget_pdf.py`.
+City, town and village budgets share no template, so `municipal_pdf.py` finds the
+adopted column by its own heading and requires every printed total to equal the
+lines above it. A budget with any unexplained total, or any line in no total, is
+listed in `data/municipal/report.json` with its first problems and is not
+published. Totals that miss by $1 or $2 are treated as rounding and noted.
+
+A new school document style needs a `Layout` in `westchester_budgets/budget_pdf.py`.
 
 `budget_parser.py`, `pilot.py` and `assesment_history.py` are the original
 scripts. They are unchanged and are not used by the package.
