@@ -197,29 +197,39 @@ def websites(args) -> int:
 
 def find(args) -> int:
     """Visit the websites and download the budget PDFs they link to."""
-    sites = pl.read_csv(args.data / "websites.csv").rows()
+    schema = {n: pl.String for n in ("place", "budget_year", "stage", "text", "url", "page", "result", "file", "sha256", "found")}
+    schema["bytes"] = pl.Int64
+    kinds = dict(pl.read_csv(args.data / "places.csv", infer_schema=False).select("place", "kind").rows())
+    sites = pl.read_csv(args.data / "websites.csv", infer_schema=False).to_dicts()
+    # A town and village run as one government share a website: visit it once.
+    villages = {s["website"] for s in sites if kinds[s["place"]] == "village"}
+    sites = [s for s in sites if not (kinds[s["place"]] == "town" and s["website"] in villages)]
     if args.place:
-        sites = [s for s in sites if s[0] in args.place]
+        sites = [s for s in sites if s["place"] in args.place]
+    listing = args.out / "found.csv"
+    kept = pl.read_csv(listing, schema_overrides=schema).filter(pl.col("result") == "ok").to_dicts() if listing.exists() else []
+    known = {(d["place"], d["url"]) for d in kept}
 
-    def visit(job):
-        place, home, _ = job
+    def visit(site):
+        place = site["place"]
         browser = finder.Browser()
-        documents, report = finder.explore(home, browser)
-        documents = finder.save(documents, args.files / place, browser)
-        return [{"place": place, **d} for d in documents], {"place": place, "website": home, **report}
+        documents, report = finder.explore(site["website"], browser, site["start"])
+        fresh = [d for d in documents if (place, d["url"]) not in known]
+        fresh = finder.save(fresh, args.files / kinds[place], place, browser)
+        return [{"place": place, **d} for d in fresh], {"place": place, "website": site["website"], **report, "links": len(documents)}
 
     with ThreadPoolExecutor(24) as pool:
         results = list(pool.map(visit, sites))
-    schema = {n: pl.String for n in ("place", "budget_year", "stage", "text", "url", "page", "result", "sha256")} | {"bytes": pl.Int64}
-    found = pl.DataFrame([d for docs, _ in results for d in docs], schema=schema)
+    # A document stays listed after its website drops the link, because we have a copy.
+    found = pl.DataFrame(kept + [d for docs, _ in results for d in docs], schema=schema)
     visits = []
     for docs, report in results:
-        saved = sum(d["result"] == "ok" for d in docs)
-        visits.append({**report, "documents": len(docs), "downloaded": saved})
-        print(f"{report['place']}: {report['status']} {report['detail']} {report['pages']} pages, "
-              f"{len(docs)} budget links, {saved} PDFs")
+        have = found.filter((pl.col("place") == report["place"]) & (pl.col("result") == "ok"))["sha256"].n_unique()
+        visits.append({**report, "documents": have})
+        print(f"{report['place']}: {report['status']} {report['detail']} {report['pages']} pages, {report['links']} budget links, "
+              f"{sum(d['result'] == 'ok' for d in docs)} new, {have} in all")
     args.out.mkdir(parents=True, exist_ok=True)
-    found.sort("place", "budget_year", "stage", "url", descending=[False, True, False, False], nulls_last=True).write_csv(args.out / "found.csv")
+    found.sort("place", "budget_year", "stage", "url", descending=[False, True, False, False], nulls_last=True).write_csv(listing)
     pl.DataFrame(visits).write_csv(args.out / "visits.csv")
     return 0
 

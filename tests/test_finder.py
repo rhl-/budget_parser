@@ -8,7 +8,7 @@ from westchester_budgets import finder, websites
 
 @pytest.mark.parametrize("text, year", [
     ("2025-26 Adopted Budget", "2025-26"), ("2025-2026 Budget", "2025-26"), ("Adopted_Budget_2026.pdf", "2026"),
-    ("FY26 Budget", "2026"), ("Budget 2019 revised 2020", "2020"), ("Budget", None), ("View/120251", None),
+    ("FY26 Budget", "2026"), ("Budget 2019 revised 2020", "2020"), ("Budget", None), ("26-27 Budget Analysis", "2026-27"), ("P4-26-28", None), ("View/120251", None),
 ])
 def test_budget_year(text, year):
     assert finder.budget_year(text) == year
@@ -60,10 +60,11 @@ def test_finds_and_saves_only_budgets(town, tmp_path):
     browser = finder.Browser(wait=0)
     documents, report = finder.explore(home + "/", browser)
     assert report["status"] == "ok"
-    documents = finder.save(documents, tmp_path, browser)
+    documents = finder.save(documents, tmp_path, "town-of-x", browser)
     assert [(d["budget_year"], d["stage"], d["result"]) for d in documents] == [
         ("2026", "adopted", "ok"), ("2025", "unlabeled", "not a PDF")]
-    assert len(list(tmp_path.glob("*.pdf"))) == 1
+    assert [p.name for p in tmp_path.iterdir()] == [documents[0]["file"]]
+    assert documents[0]["file"].startswith("town-of-x_2026_adopted_")
     assert "/private/budget" not in asked and "/parks" not in asked
 
 
@@ -72,6 +73,20 @@ def test_a_refusal_ends_the_visit(town):
     documents, report = finder.explore(home + "/closed", finder.Browser(wait=0))
     assert documents == [] and report["status"] == "refused"
     assert asked.count("/closed") == 1
+
+
+@pytest.mark.parametrize("text, wanted", [
+    ("2026 Adopted Budget", "adopted"), ("2026-Proposed-City-Budget-Presentation---FINAL", "presentation"),
+    ("Proposed Budget FINAL", "proposed"), ("2025/2026 Final Budget", "adopted"), ("Budget", "unlabeled"),
+])
+def test_stage(text, wanted):
+    assert finder.stage(text) == wanted
+
+
+def test_reads_links_written_by_scripts():
+    page = '<a href="/x">X</a><script>var d="\\u003ca href=\\"https:\\/\\/files.org\\/b.pdf\\"\\u003e2026-27 Budget Book\\u003c/a\\u003e"</script>'
+    assert finder.read_links("https://x.org/", page) == [
+        ("https://x.org/x", "X", ""), ("https://files.org/b.pdf", "2026-27 Budget Book", "")]
 
 
 def test_municipal_websites():

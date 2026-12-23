@@ -1,8 +1,9 @@
 """Find each place's official website in public directories.
 
 Municipal addresses come from the state's locality list and school districts'
-from the federal Common Core of Data. `website_fixes.csv` holds corrections for
-addresses that have since moved.
+from the federal Common Core of Data. `website_fixes.csv` corrects addresses that
+have since moved, mostly from the federal registry of .gov names, and can name a
+budget page to start from.
 """
 from __future__ import annotations
 
@@ -61,16 +62,17 @@ def build(fetcher: Fetcher, places: pl.DataFrame, fixes: Path) -> tuple[pl.DataF
     towns = municipal(json.loads(fetcher.get("websites/localities.json", LOCALITIES)[0].read_text()))
     schools = school(fetcher.get("websites/districts.zip", DISTRICTS)[0])
     with fixes.open() as handle:
-        corrected = {r["place"]: r["website"] for r in csv.DictReader(handle)}
+        corrected = {r["place"]: r for r in csv.DictReader(handle)}
     rows, missing = [], []
     for place in places.iter_rows(named=True):
         name = place["place"]
         listed = schools.get(place["beds_code"]) if place["kind"] == "school" else \
             towns.get(name)
         source = "corrected" if name in corrected else "federal list" if place["kind"] == "school" else "state list"
-        site = corrected.get(name) or listed
+        site = corrected[name]["website"] if name in corrected else listed
         if site:
-            rows.append({"place": name, "website": site if "://" in site else f"https://{site}", "source": source})
+            rows.append({"place": name, "website": site if "://" in site else f"https://{site}", "source": source,
+                         "start": corrected.get(name, {}).get("start") or None})
         else:
             missing.append(f"{name}: no website listed")
-    return pl.DataFrame(rows), missing
+    return pl.DataFrame(rows, infer_schema_length=None), missing

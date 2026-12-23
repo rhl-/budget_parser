@@ -15,6 +15,7 @@ import urllib.parse
 import urllib.request
 import urllib.robotparser
 from dataclasses import dataclass, field
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -31,10 +32,13 @@ BUDGET = re.compile(r"budget", re.I)
 OTHER = re.compile(
     r"minutes|agenda|calendar|notice|hearing|newsletter|flyer|postcard|absentee|ballot|application|transfer|resolution|"
     r"committee|survey|timeline|audit|faq|questions|video|registration|press|letter|message|memo|vote\b|results|"
-    r"energy|carbon|participatory|budget request|instructions", re.I)
-STAGES = (("adopted", r"adopted|approved|final"), ("tentative", r"tentative|preliminary"),
-          ("proposed", r"proposed|recommended|executive budget|superintendent"), ("presentation", r"presentation|slides|workshop|overview"))
-YEARS = re.compile(r"(?<!\d)(20[0-3]\d)\s*(?:[-–_/ ]|to)\s*(?:20)?([0-3]\d)(?!\d)|(?<!\d)(20[0-3]\d)(?!\d)|\bFY\s*'?([0-3]\d)\b", re.I)
+    r"energy|carbon|participatory|budget request|instructions|assessment roll|financial (report|statement)|acfr|fees|"
+    r"\bida\b|rescue plan|arpa|citizens.{0,3}guide", re.I)
+STAGES = (("presentation", r"presentation|slides|workshop|overview|\.pptx"), ("adopted", r"adopted|approved"),
+          ("tentative", r"tentative|preliminary|first pass|second pass"), ("proposed", r"proposed|recommended|executive budget"),
+          ("adopted", r"\bfinal"))
+YEARS = re.compile(r"(?<!\d)(20[0-3]\d)\s*(?:[-–_/ ]|to)\s*(?:20)?([0-3]\d)(?!\d)|(?<!\d)(20[0-3]\d)(?!\d)|\bFYE?\s*'?([0-3]\d)\b"
+                   r"|(?<![\d-])([12]\d)[-/]([123]\d)(?![\d/-])", re.I)
 PAGE_WORDS = ((r"budget", 10), (r"financ|business (office|admin|service)|comptroller|treasurer|fiscal", 5),
               (r"department|government|district|administration|document|transparen|board of ed|archive", 2))
 SKIP_PAGE = re.compile(r"\.(jpe?g|png|gif|svg|ics|mp[34]|docx?|xlsx?|pptx?|zip|css|js|xml)$|/(calendar|event|login|search)|"
@@ -81,6 +85,23 @@ class Links(HTMLParser):
         self.href = None
 
 
+def read_links(address: str, page: str) -> list[tuple[str, str, str]]:
+    """(address, words, heading) of each link, including links a script would write in later."""
+    reader = Links(address)
+    reader.feed(page)
+    reader.close_link()
+    found = reader.links
+    if "\\u003c" in page.lower() or '\\"' in page:
+        plain = re.sub(r"\\u([0-9a-f]{4})", lambda m: chr(int(m[1], 16)), page, flags=re.I)
+        inner = Links(address)
+        for piece in re.findall(r"<a\b[^>]{0,2000}>.{0,400}?</a>", plain.replace('\\"', '"').replace("\\/", "/"), re.S | re.I):
+            inner.feed(piece)
+        inner.close_link()
+        known = {link for link, _, _ in found}
+        found = found + [x for x in inner.links if x[0] not in known]
+    return found
+
+
 def squeeze(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
@@ -94,8 +115,10 @@ def budget_year(*texts: str) -> str | None:
                 found.append(f"{m[1]}-{m[2]}")
             elif m[1] or m[3]:
                 found.append(m[1] or m[3])
-            else:
+            elif m[4]:
                 found.append(f"20{m[4]}")
+            elif int(m[6]) == int(m[5]) + 1:
+                found.append(f"20{m[5]}-{m[6]}")
         if found:
             return max(found)
     return None
@@ -183,10 +206,13 @@ def page_score(url: str, text: str) -> int:
     return sum(points for pattern, points in PAGE_WORDS if re.search(pattern, words, re.I))
 
 
-def explore(home: str, browser: Browser, max_pages=MAX_PAGES, max_seconds=MAX_SECONDS) -> tuple[list[dict], dict]:
+def explore(home: str, browser: Browser, start: str | None = None, max_pages=MAX_PAGES, max_seconds=MAX_SECONDS) -> tuple[list[dict], dict]:
     """Return (links to budget documents, what happened)."""
     started = time.monotonic()
     queue, seen, documents = [(-100, 0, home, "")], {home}, {}
+    if start:
+        queue.append((-90, 1, start, "budget"))
+        seen.add(start)
     report = {"pages": 0, "status": "ok", "detail": "", "failed_pages": 0}
     sites = {site_of(home)}
     while queue and report["pages"] < max_pages and time.monotonic() - started < max_seconds:
@@ -204,18 +230,16 @@ def explore(home: str, browser: Browser, max_pages=MAX_PAGES, max_seconds=MAX_SE
         report["pages"] += 1
         if kind != "text/html" or site_of(final) not in sites:
             continue
-        reader = Links(final)
-        reader.feed(body.decode("utf-8", "replace"))
-        reader.close_link()
         on_budget_page = bool(BUDGET.search(f"{final} {url}"))
-        for link, text, heading in reader.links:
+        for link, text, heading in read_links(final, body.decode("utf-8", "replace")):
             if DOCUMENT.search(link):
                 if names_budget(text, link) or (on_budget_page and names_budget(f"budget {text}", link) and budget_year(text, link)
                                                 and stage(f"{text} {link}") != "unlabeled"):
                     documents.setdefault(link, {
                         "url": link, "text": text[:200], "page": final,
                         "budget_year": budget_year(text, urllib.parse.urlsplit(link).path.split("/")[-1], heading),
-                        "stage": stage(f"{text} {link.split('/')[-1]} {heading}"),
+                        "stage": next((x for x in map(stage, (text, urllib.parse.unquote(link.split('/')[-1]).replace("_", " "), heading))
+                                       if x != "unlabeled"), "unlabeled"),
                     })
             elif link not in seen and site_of(link) in sites and not SKIP_PAGE.search(link):
                 points = page_score(link, text) + (3 if on_budget_page else 0)
@@ -225,13 +249,14 @@ def explore(home: str, browser: Browser, max_pages=MAX_PAGES, max_seconds=MAX_SE
     return list(documents.values()), report
 
 
-def save(documents: list[dict], folder: Path, browser: Browser, limit=MAX_DOCUMENTS) -> list[dict]:
-    """Download the newest documents, naming each file by its fingerprint."""
+def save(documents: list[dict], folder: Path, place: str, browser: Browser, limit=MAX_DOCUMENTS) -> list[dict]:
+    """Download the newest documents, naming each by place, year, stage and fingerprint."""
     order = {"adopted": 0, "proposed": 1, "tentative": 2, "unlabeled": 3, "presentation": 4}
     documents = sorted(documents, key=lambda d: (order[d["stage"]], d["url"]))
     documents.sort(key=lambda d: d["budget_year"] or "", reverse=True)
+    names: dict[str, str] = {}
     for doc in documents[limit:]:
-        doc["result"] = "not downloaded: over the limit for one visit"
+        doc["result"] = "waiting for a later visit"
     for doc in documents[:limit]:
         try:
             _, _, body = browser.get(doc["url"], MAX_BYTES)
@@ -242,7 +267,10 @@ def save(documents: list[dict], folder: Path, browser: Browser, limit=MAX_DOCUME
             doc["result"] = "not a PDF"
             continue
         digest = hashlib.sha256(body).hexdigest()
-        folder.mkdir(parents=True, exist_ok=True)
-        (folder / f"{digest[:16]}.pdf").write_bytes(body)
-        doc |= {"result": "ok", "sha256": digest, "bytes": len(body)}
+        if digest not in names:
+            names[digest] = f"{place}_{doc['budget_year'] or 'undated'}_{doc['stage']}_{digest[:8]}.pdf"
+            folder.mkdir(parents=True, exist_ok=True)
+            (folder / names[digest]).write_bytes(body)
+        doc |= {"result": "ok", "file": names[digest], "sha256": digest, "bytes": len(body),
+                "found": date.today().isoformat()}
     return documents

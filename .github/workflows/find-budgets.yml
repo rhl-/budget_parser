@@ -11,7 +11,7 @@ concurrency: find-budgets
 jobs:
   find:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,8 +19,17 @@ jobs:
       - run: pip install -e .
       - run: python -m westchester_budgets websites
       - run: python -m westchester_budgets find
-      - uses: actions/upload-artifact@v4
-        with: {name: budget-pdfs, path: raw/documents, retention-days: 14}
+      - name: Store new PDFs in releases
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          for folder in raw/documents/*/; do
+            [ -d "$folder" ] || continue
+            tag="documents-$(basename "$folder")"
+            gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --latest=false \
+              --title "Budget documents: $(basename "$folder")" \
+              --notes "Copies of budget PDFs posted on official websites. data/documents/found.csv lists where each one came from."
+            find "$folder" -name '*.pdf' -print0 | xargs -0 -n 20 gh release upload "$tag" --clobber
+          done
       - name: Commit what changed
         run: |
           git config user.name "github-actions[bot]"
