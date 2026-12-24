@@ -42,6 +42,18 @@ has an overview with its whole tax bill, and each government and school district
 has its own page built from the state data, and a place with a
 verified budget in `documents.csv` also gets its budget, line by line.
 
+## How figures are checked against each other
+
+`python -m westchester_budgets verify --pages _site` checks that categories add up to
+reported totals, that cities and towns do not have more residents than the county, that
+a government has one tax levy a year, and that a school general fund is not larger than
+all of the district's funds. It then reads the finished pages back and compares every
+figure marked `data-fact` with the data. A contradiction stops the site from publishing
+and stops the weekly refresh from saving. Unusual jumps in spending are listed as
+notices, because a building project can cause one.
+
+It cannot tell whether a label is clear, only whether the number under it is right.
+
 ## How a budget is checked
 
 Numbers are assigned to columns by their position on the page. Line items must

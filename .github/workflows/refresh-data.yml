@@ -17,6 +17,8 @@ jobs:
       - run: python -m westchester_budgets data
       - run: python -m westchester_budgets accounts
       - run: python -m westchester_budgets staff
+      - name: Keep the last good data if the new figures contradict each other
+        run: python -m westchester_budgets verify
       - name: Commit what changed
         run: |
           git config user.name "github-actions[bot]"

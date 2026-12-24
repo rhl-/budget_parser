@@ -14,7 +14,7 @@ from urllib.error import HTTPError
 
 import polars as pl
 
-from . import boundaries, comptroller, finder, municipal_pdf, opendata, places, site, st3, staff, websites as directory
+from . import boundaries, comptroller, finder, municipal_pdf, opendata, places, site, st3, staff, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -351,6 +351,20 @@ def website(args) -> int:
     return 0
 
 
+def verify_figures(args) -> int:
+    errors, notices = verify.check_data(args.data)
+    count = 0
+    if args.pages:
+        more, count = verify.check_pages(args.data, args.pages)
+        errors += more
+    for text in notices:
+        print(f"notice: {text}")
+    for text in errors:
+        print(f"ERROR: {text}")
+    print(f"{len(errors)} contradictions, {len(notices)} notices, {count} figures read back from the pages")
+    return 1 if errors else 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(prog="westchester_budgets")
     commands = parser.add_subparsers(required=True)
@@ -397,6 +411,10 @@ def main() -> int:
     p.add_argument("--out", type=Path, default=Path("_site"))
     p.add_argument("--pdf-base", help="link PDFs here instead of copying them into the site")
     p.set_defaults(run=website)
+    p = commands.add_parser("verify", help="look for figures that contradict each other")
+    p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--pages", type=Path, help="also check a built website")
+    p.set_defaults(run=verify_figures)
     args = parser.parse_args()
     return args.run(args)
 

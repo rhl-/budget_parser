@@ -27,6 +27,8 @@ jobs:
       - run: pip install -e ".[test]"
       - run: pytest
       - run: python -m westchester_budgets site
+      - name: Figures that contradict each other stop the publish
+        run: python -m westchester_budgets verify --pages _site
       - uses: actions/upload-pages-artifact@v3
       - run: sleep 15  # a deploy straight after the upload can fail because GitHub does not list the upload yet
       - uses: actions/deploy-pages@v4
