@@ -125,9 +125,13 @@ lists the contracts whose raises it could not read. Contracts on sites that refu
 Few cities post contracts, but their councils approve each new deal in public. `reference/council_deals.csv`
 lists those deals, with the agenda or minutes and the pages to read, and `python -m westchester_budgets council-raises`
 reads each one's raises into `data/contracts/council_raises.csv`. `data/contracts/unread_council_deals.csv` lists deals
-whose raises the council's papers leave out, which is all of Peekskill's. The deals were found by searching the council
-records of White Plains, New Rochelle, Mount Vernon and Peekskill. Yonkers and Rye keep theirs on sites that refuse
-programs. In Mount Vernon's police deal, the 2027 and 2028 raises are for officers in their fifth year and up; newer
+whose raises the papers leave out. The deals were found by searching the records of the councils and boards in
+`reference/council_sites.csv` back to 2019. `council-search` keeps looking: each week it lists new pages about labor
+deals in `data/contracts/council_mentions.csv`, and a deal found there is added to `council_deals.csv`. The cities of
+Yonkers and Rye, the towns of Greenburgh, Lewisboro, Mamaroneck, Pound Ridge, Rye, Somers and Yorktown, and the villages
+of Ardsley, Bronxville, Dobbs Ferry, Harrison, Ossining, Pleasantville, Rye Brook and Tarrytown keep theirs on sites that
+refuse programs. A listed raise is the general one; yearly pay steps come on top. For Scarsdale's police and firefighters
+it is the raise in top pay. In Mount Vernon's police deal, the 2027 and 2028 raises are for officers in their fifth year and up; newer
 officers get set salaries.
 
 The state labor board's library of contracts (perb.ny.gov/collective-bargaining-agreements) turns programs away.
