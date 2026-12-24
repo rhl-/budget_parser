@@ -16,7 +16,7 @@ from urllib.error import HTTPError
 import polars as pl
 import pymupdf
 
-from . import boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, school_books, site, st3, staff, statements, teacher_raises as teacher_table, verify, websites as directory
+from . import boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, school_books, site, st3, staff, statements, steps, teacher_raises as teacher_table, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -322,7 +322,8 @@ def accounts(args) -> int:
 
 
 def _read_staff(job):
-    return staff.read(*job)
+    path, year, districts = job
+    return staff.read(path, year, districts), steps.read(path, year)
 
 
 def school_staff(args) -> int:
@@ -339,9 +340,12 @@ def school_staff(args) -> int:
         with ThreadPoolExecutor(3) as pool:
             paths = dict(zip(links, pool.map(lambda y: fetcher.get(f"staff/{y}.xlsx", links[y])[0], links)))
         with ProcessPoolExecutor() as pool:
-            new = [row for rows in pool.map(_read_staff, [(p, y, districts) for y, p in paths.items()]) for row in rows]
-        old = staff.table(old.to_dicts() + new)
+            read = list(pool.map(_read_staff, [(p, y, districts) for y, p in paths.items()]))
+        old = staff.table(old.to_dicts() + [row for rows, _ in read for row in rows])
         old.write_csv(target)
+        kept = pl.read_csv(args.out / "steps.csv", schema_overrides={"beds_code": pl.String}) if (args.out / "steps.csv").exists() else None
+        added = pl.DataFrame([row for _, rows in read for row in rows]).select(steps.FIELDS)
+        (pl.concat([kept, added]) if kept is not None else added).sort("beds_code", "school_year").write_csv(args.out / "steps.csv")
         fetcher.write_sources(record)
     print(f"staff: {len(old):,} rows, {len(links)} new years, {old['school_year'].min()} to {old['school_year'].max()}")
     return 0

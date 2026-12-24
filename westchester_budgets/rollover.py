@@ -24,7 +24,6 @@ from .model import Period
 
 FIRST_SCHOOL = 2015  # the first budget year with two earlier years of spending on file and a year of growth to work from
 FIRST_MUNICIPAL = 2020  # the first with raises from at least three unions of each kind
-STEPS = (0.0, 1.0, 1.6)  # points that yearly pay steps add to a school's general raise, after and before departures
 MUNICIPAL_STEPS = (0.0, 0.25, 1.0)
 NEW_YORK_CITY = "300000"
 FRESH = 18  # months after which a debt schedule is too old to use
@@ -42,6 +41,9 @@ NAMES = {
 }
 FOLLOW_PAY = ("pay", "protection_pay", "social_security", "teacher_pensions", "pensions", "police_pensions")
 BENEFITS = ("health", "pensions", "police_pensions", "social_security", "workers_comp", "benefits")
+# Set so that about 8 in 10 results fall inside the range, on half of the districts and places. The other half is the test.
+WIDER = 2.0
+WIDER_BENEFITS = 2.9
 UNSAID = 3  # points added to each side of the range for benefits whose kind is not reported
 OVERSPENT = 2  # percent over budget at which a page says so
 BUS_RULE = "https://p12.nysed.gov/schoolbus/regulations/html/section156.5_annual_extensions_of_transportation_contracts.html"
@@ -98,15 +100,16 @@ def _rows(path: Path) -> list[dict]:
         return list(csv.DictReader(handle))
 
 
-def together(parts: list[dict], base: float) -> tuple[float, float, float]:
-    """(low, middle, high) of the whole. Pay and what follows it is one error; the others are independent of it."""
+def together(parts: list[dict], wider: float) -> tuple[float, float, float]:
+    """(low, middle, high) of the whole. Pay and what follows it is one error; the others are independent of it.
+    `wider` allows for what no part's range covers, such as each district's own choices about what to carry over."""
     middle = sum(p["next"] for p in parts)
     ends = []
     for side in ("low", "high"):
         paid = sum(p[side] - p["next"] for p in parts if p["part"] in FOLLOW_PAY)
         rest = [p[side] - p["next"] for p in parts if p["part"] not in FOLLOW_PAY]
         ends.append(math.sqrt(paid**2 + sum(d**2 for d in rest)))
-    return middle - ends[0], middle, middle + ends[1]
+    return middle - wider * ends[0], middle, middle + wider * ends[1]
 
 
 class Rollover:
@@ -154,6 +157,9 @@ class Rollover:
                 pair = self.aid[place][int(r["school_year"][:4]) + 1]
                 pair[0] += float(r["base_year_amount"] or 0)
                 pair[1] += float(r["amount"] or 0)
+        self.steps = defaultdict(dict)  # district code: year: what pay steps add, in percent
+        for r in _rows(data / "steps.csv"):
+            self.steps[r["beds_code"]][int(r["school_year"][:4]) + 1] = float(r["step_percent"])
         self.books = {}  # adopted budgets read line by line. A book also has the year before; a year's own book comes first
         for path in sorted((data / "budgets").glob("*/*.csv")):
             rows = _rows(path)
@@ -216,7 +222,18 @@ class Rollover:
 
     # Schools
 
-    def school_pay(self, place: str | None, year: int) -> Rate:
+    def step(self, code: str, year: int) -> float:
+        """What yearly steps add to pay if everyone stays, from the average of the three newest years known, or the middle district's."""
+        known = lambda d: [v for y, v in sorted(self.steps.get(d, {}).items()) if y <= year - 2][-3:]
+        found = known(code)
+        if found:
+            return sum(found) / len(found)
+        key = "step", year
+        if key not in self._growths:
+            self._growths[key] = statistics.median(sum(k) / len(k) for d in self.steps if d[:2] == "66" and (k := known(d)))
+        return self._growths[key]
+
+    def school_pay(self, place: str | None, year: int, code: str = "") -> Rate:
         span = date(year - 1, 7, 1), date(year, 6, 30)
         known = self.raise_in(place, "teachers", *span) if place else None
         typical = self.typical("teachers", *span)
@@ -229,7 +246,10 @@ class Rollover:
         else:
             growth = self.growths("pay", year, place is not None)
             return Rate(growth - 1, growth, growth + 1, "how fast the county's districts had been spending more on pay", "accounts")
-        return Rate(*(raise_ + s for s in STEPS), why, source)
+        step = self.step(code or self.places[place]["beds_code"][:6], year)
+        # Newer staff on lower pay replace those who leave, which over the years cancels the steps. So the cost is between
+        # the raise alone and the raise with every step, and the middle is halfway.
+        return Rate(raise_, raise_ + step / 2, raise_ + step, f"{why} worth {step:.1f}% if nobody leaves", source)
 
     def premium(self, start: date, months: int, written: date) -> tuple[float, float]:
         """(change in the average state plan premium over a budget year, share of the year whose rate was not out yet)."""
@@ -386,7 +406,7 @@ class Rollover:
             else:
                 parts.append(self.priced(part, base, self.school_rate(part, place, year, pay)))
         parts.sort(key=lambda p: -p["base"])
-        return Estimate(place, year, card["budget"], parts, *together(parts, card["budget"]), notes)
+        return Estimate(place, year, card["budget"], parts, *together(parts, WIDER), notes)
 
     def anywhere(self, code: str, year: int) -> tuple[float, float, float] | None:
         """The same estimate for any New York district, from the state's broad cost groups, in percent. Debt and transfers are held."""
@@ -394,7 +414,7 @@ class Rollover:
         if not costs:
             return None
         place, pay = self.by_code.get(code), None
-        pay = self.school_pay(place, year)
+        pay = self.school_pay(place, year, code)
         parts = []
         for cost, amount in costs.items():
             if cost in ("debt", "transfers"):
@@ -405,7 +425,7 @@ class Rollover:
                 parts.append(self.priced(*{"benefits": ("social_security", amount), "tuition": ("boces", amount)}.get(cost, (cost, amount)),
                                          self.school_rate({"benefits": "social_security", "tuition": "boces"}.get(cost, cost), place, year, pay)))
         base = sum(costs.values())
-        return tuple((v / base - 1) * 100 for v in together(parts, base))
+        return tuple((v / base - 1) * 100 for v in together(parts, WIDER))
 
     def gap(self, estimate: Estimate) -> dict | None:
         """What is left to find: the rollover less the money there would be without new savings: last year's other revenue
@@ -474,20 +494,21 @@ class Rollover:
                 parts.append(self.priced(part, amount, cpi(2, 2)))
         parts.sort(key=lambda p: -p["base"])
         base = sum(costs.values())
-        return Estimate(place, year, base, parts, *together(parts, base))
+        return Estimate(place, year, base, parts, *together(parts, WIDER_BENEFITS))
 
     # How well the method does
 
     def stated_test(self) -> dict:
-        """Our estimate beside each increase that a New York district published for its own rollover budget."""
-        found = []
+        """Our estimate beside each increase that a New York district published for its own rollover budget.
+        The method was adjusted on the districts in the tuning group only."""
+        found = {"tuning": [], "test": []}
         for r in self.stated:
             year = int(r["budget_year"][:4]) + 1
             ours = self.anywhere(r["beds_code"], year) if r["use"] == "yes" and r["rollover_percent"] and year >= FIRST_SCHOOL else None
             if ours:
                 theirs = float(r["rollover_percent"])
-                found.append((abs(ours[1] - theirs), ours[0] <= theirs <= ours[2]))
-        return {"count": len(found), "miss": statistics.median(m for m, _ in found), "inside": sum(i for _, i in found)}
+                found[r["group"]].append((abs(ours[1] - theirs), ours[0] <= theirs <= ours[2]))
+        return {group: {"count": len(f), "miss": statistics.median(m for m, _ in f), "inside": sum(i for _, i in f)} for group, f in (*found.items(), ("all", [x for f in found.values() for x in f]))}
 
     def municipal_test(self) -> dict:
         """The typical miss against what each place spent a year later, beside that of assuming inflation, for all costs and for benefits."""
@@ -502,7 +523,7 @@ class Rollover:
                     if base:
                         actual = (sum(years[year].get(p["part"], 0) for p in parts) / base - 1) * 100
                         misses[name].append(abs((sum(p["next"] for p in parts) / base - 1) * 100 - actual))
-                        low, _, high = together(parts, base)
+                        low, _, high = together(parts, WIDER_BENEFITS)
                         inside[name] += (low / base - 1) * 100 <= actual <= (high / base - 1) * 100
                         misses[f"{name}, inflation"].append(abs(self.inflation(year - 1) - actual))
         return {"count": len(misses["all"]), "inside": 100 * inside["benefits"] / len(misses["benefits"])} | {name: statistics.median(m) for name, m in misses.items()}
@@ -560,7 +581,7 @@ class Rollover:
             estimate = self.municipality(place, year)
             if estimate and (parts := self.benefits(estimate)):
                 base, month = sum(p["base"] for p in parts), self.ends[place, year - 1].month
-                low, middle, high = together(parts, base)
+                low, middle, high = together(parts, WIDER_BENEFITS)
                 spent = self.municipal[place].get(year)
                 years.append({"year": Period.ending(year, month).fy, "before": Period.ending(year - 1, month).fy, "before_end": year - 1, "base": base, "low": low, "middle": middle, "high": high,
                               "growth": (middle / base - 1) * 100, "parts": parts, "spent": sum(spent.get(p, 0) for p in BENEFITS) if spent else None})
