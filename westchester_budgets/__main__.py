@@ -16,7 +16,7 @@ from urllib.error import HTTPError
 import polars as pl
 import pymupdf
 
-from . import boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, offered, opendata, places, prices, raises, report_cards, site, st3, staff, statements, verify, websites as directory
+from . import boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, offered, opendata, places, prices, raises, report_cards, site, st3, staff, statements, teacher_raises as teacher_table, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -517,7 +517,7 @@ def contract_raises(args) -> int:
     listed = list(csv.DictReader((args.out / "found.csv").open()))
     contracts_found = [(r["place"], r["union"], r["url"]) for r in listed if r["result"] == "ok" or r["result"].startswith("scanned")]
     with args.pages.open() as handle:  # contracts found by hand on sites the finder does not reach
-        contracts_found += [(r["place"], contracts.union(r["what"]), r["url"]) for r in csv.DictReader(handle)
+        contracts_found += [(r["place"], contracts.union(r["what"]) or r["what"].removesuffix(" contract"), r["url"]) for r in csv.DictReader(handle)
                             if r["url"].endswith(".pdf") and "refuses" not in r["checked"]]
     listing, unread = args.out / "raises.csv", args.out / "unread_contracts.csv"
     rows, problems = ([dict(r) for r in csv.DictReader(p.open())] if p.exists() else [] for p in (listing, unread))
@@ -539,6 +539,23 @@ def contract_raises(args) -> int:
                  schema={k: pl.String for k in raises.COLUMNS}).sort("place", "source", "effective").write_csv(listing)
     pl.DataFrame(problems, schema={k: pl.String for k in ("place", "source", "problem")}).write_csv(unread)
     print(f"{len(rows)} raises in {len({r['source'] for r in rows})} contracts, {len(problems)} contracts without readable raises")
+    return 0
+
+
+def teacher_raises(args) -> int:
+    """List each district's teacher raises from the school boards association's tables."""
+    districts = {teacher_table.key(p["name"]): p["place"] for p in pl.read_csv(args.data / "places.csv", infer_schema=False).to_dicts()
+                 if p["kind"] == "school"}
+    browser, editions = finder.Browser(), []
+    with args.tables.open() as handle:
+        for table in csv.DictReader(handle):
+            editions.append((table["edition"], table["url"], teacher_table.read(browser.get(table["url"], contracts.MAX_BYTES)[2], districts)))
+    rows = teacher_table.newest(editions)
+    pl.DataFrame([{k: "" if r[k] is None else str(r[k]) for k in teacher_table.COLUMNS} for r in rows],
+                 schema={k: pl.String for k in teacher_table.COLUMNS}).write_csv(args.out / "teacher_raises.csv")
+    for line in teacher_table.differences(rows, list(csv.DictReader((args.out / "raises.csv").open()))):
+        print(f"differs: {line}")
+    print(f"{len(rows)} years for {len({r['place'] for r in rows})} districts, {sum(r['raise_percent'] is not None for r in rows)} with one general raise")
     return 0
 
 
@@ -705,6 +722,11 @@ def main() -> int:
     p.add_argument("--pages", type=Path, default=Path("reference/contract_pages.csv"))
     p.add_argument("--out", type=Path, default=Path("data/contracts"))
     p.set_defaults(run=contract_raises)
+    p = commands.add_parser("teacher-raises", help="list teacher raises from the school boards association's tables")
+    p.add_argument("--tables", type=Path, default=Path("reference/teacher_raise_tables.csv"))
+    p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--out", type=Path, default=Path("data/contracts"))
+    p.set_defaults(run=teacher_raises)
     p = commands.add_parser("council-raises", help="list the pay raises in the labor deals councils approved")
     p.add_argument("--deals", type=Path, default=Path("reference/council_deals.csv"))
     p.add_argument("--out", type=Path, default=Path("data/contracts"))

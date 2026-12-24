@@ -25,6 +25,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
           python -m westchester_budgets raises
+          python -m westchester_budgets teacher-raises
           python -m westchester_budgets council-raises
           python -m westchester_budgets council-search
         continue-on-error: true
