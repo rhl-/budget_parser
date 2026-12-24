@@ -1,0 +1,231 @@
+"""Charts of how one government's figures changed, one question to a chart.
+
+Every year is drawn over its real dates, in the dollars of that year. A dashed line shows what the first year's
+figure would have become if it had only kept up with consumer prices. The sentences are made here too.
+"""
+from __future__ import annotations
+
+import csv
+import json
+import statistics
+from collections import defaultdict
+from pathlib import Path
+
+from .model import Model, Period
+from .prices import average
+from .words import listing, money
+
+SHOWN = 7  # groups that get a chart of their own; the rest are added together
+# What school spending buys, from the state's account code: the function before the dot, the object after it.
+BUYS = {"pay": "Pay", "health": "Health insurance", "busing": "Busing, besides staff pay", "pensions": "Pensions",
+        "tuition": "BOCES and tuition", "benefits": "Social Security and other benefits", "debt": "Debt payments",
+        "transfers": "Moved to other funds, such as building projects", "other": "Supplies, contracts and the rest"}
+
+
+def buys(account: str) -> str:
+    function, _, object_ = account.partition(".")
+    number = int("".join(c for c in function if c.isdigit()))
+    if 9000 <= number < 9700:
+        return {9060: "health", 9010: "pensions", 9020: "pensions"}.get(number, "benefits")
+    if 9700 <= number < 9900:
+        return "debt"
+    if number >= 9900:
+        return "transfers"
+    if object_[:2] in ("12", "13", "14", "15", "16"):
+        return "pay"
+    if 5500 <= number < 5600:
+        return "busing"
+    return "tuition" if object_[:2] in ("47", "49") else "other"
+
+
+def growth(new: float, old: float) -> str:
+    change = round((new / old - 1) * 100)
+    return f"rose {change}%" if change > 0 else f"fell {-change}%" if change else "barely changed"
+
+
+def ordinal(n: int) -> str:
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
+class Trends:
+    def __init__(self, data: Path, model: Model, prices: dict):
+        self.model, self.prices = model, prices
+
+        def rows(name):
+            with (data / name).open(newline="") as handle:
+                yield from csv.DictReader(handle)
+
+        self.general = defaultdict(lambda: defaultdict(lambda: defaultdict(float)))  # district code: group: year: amount
+        for r in rows("accounts/spending.csv"):
+            self.general[r["beds_code"]][buys(r["account"])][int(r["year"])] += float(r["amount"])
+        self.teachers = defaultdict(dict)
+        for r in rows("staff.csv"):
+            if r["group"] == "Classroom Teachers" and r["fte"]:
+                self.teachers[r["beds_code"]][int(r["school_year"][:4]) + 1] = (float(r["fte"]), float(r["average_pay_per_fte"]))
+
+    # Pieces
+
+    def inflation(self, first: Period, last: Period) -> float:
+        return average(self.prices, last.start, last.end) / average(self.prices, first.start, first.end)
+
+    def panel(self, title: str, values: dict[int, float], month: int, unit: str = "$", priced: bool = True, fact: str = "") -> dict:
+        """One small chart. `values` is by the year a fiscal year ends in; `month` is the month it ends in."""
+        years = [(Period.ending(y, month), v) for y, v in sorted(values.items())]
+        first = years[0][0]
+        line = [{"start": p.start.isoformat(), "end": p.end.isoformat(), "label": p.label, "dates": p.dates, "value": round(v, 2),
+                 **({"prices": round(years[0][1] * self.inflation(first, p))} if priced else {})} for p, v in years]
+        return {"title": title, "unit": unit, "years": line, "fact": fact, "first": years[0], "last": years[-1]}
+
+    def chart(self, id_: str, title: str, lead: str, panels: list[dict], note: str = "", same: bool = True, total: str = "", **more) -> dict:
+        """Charts side by side, with a table of every figure. `total` names what the panels of a year add up to."""
+        labels = {y["end"]: y["label"] for p in panels for y in p["years"]}
+        ends = sorted({y["end"][:4] for p in panels for y in p["years"]}, reverse=True)
+        table = []
+        for end in ends:
+            cells = [next((y for y in p["years"] if y["end"][:4] == end), None) for p in panels]
+            names = list(dict.fromkeys(labels[c["end"]] for c in cells if c))
+            table.append({"year": " / ".join(names), "sum": f"{total}|{end}" if total else "", "amounts": [round(c["value"]) for c in cells if c],
+                          "cells": [{"value": c["value"], "unit": p["unit"], "fact": p["fact"] and f"{p['fact']}|{end}"} if c else None
+                                    for c, p in zip(cells, panels)]})
+        shown = [{k: p[k] for k in ("title", "unit", "years")} for p in panels]
+        return {"id": id_, "title": title, "lead": lead, "note": note, "same": same, "heads": [p["title"] for p in panels], "table": table,
+                "priced": any("prices" in p["years"][0] for p in panels), "data": json.dumps({"same": same, "panels": shown}), **more}
+
+    def grew(self, p: dict) -> str:
+        return growth(p["last"][1], p["first"][1])
+
+    def prices_rose(self, panels: list[dict]) -> str:
+        rises = sorted({round((self.inflation(p["first"][0], p["last"][0]) - 1) * 100) for p in panels})
+        return f"Consumer prices rose {' to '.join(f'{r}%' for r in dict.fromkeys((rises[0], rises[-1])))}"
+
+    # Questions
+
+    def tax(self, where: str, payees: list[tuple[str, str]]) -> dict | None:
+        """Dollars raised, by who gets them. Each payee comes with the municipality the tax is raised in."""
+        panels, names = [], []
+        for payee, town in payees:
+            g = self.model.governments[payee]
+            years = self.model.raised.get((payee, town))
+            if years:
+                name = "Schools" if g.kind == "school" else g.kind.capitalize()
+                panels.append(self.panel(name, years, g.year_ends, fact=f"raised|{payee}|{town}"))
+                names.append("schools" if g.kind == "school" else f"the {g.kind}")
+        if not panels:
+            return None
+        spans = [f"{p['first'][0].label} to {p['last'][0].label}" for p in panels]
+        lead = (f"Property tax raised in {where} " + listing([f"{self.grew(p)} for {n} ({s})" for p, n, s in zip(panels, names, spans)], "and")
+                + f". {self.prices_rose(panels)} over the same years.")
+        note = ("These are the dollars raised from all property in the municipality, before any one home's share."
+                + (" The county's figure is the one in the state's table, which is more than the county's tax rate explains."
+                   if any(self.model.governments[p].kind == "county" for p, _ in payees) else ""))
+        return self.chart("tax", "How has the property tax changed?", lead, panels, note)
+
+    def groups(self, section: dict, month: int) -> list[tuple[str, dict[int, float]]]:
+        """The largest groups of a revenue or spending table, by year, and everything else together."""
+        ends = [section["end"], *(y["end"] for y in section["past"])]
+        rows = [(g["name"], dict(zip(ends, [g["now"], *g["past"]]))) for g in section["groups"]]
+        if len(rows) > SHOWN + 1:
+            rest = [values for _, values in rows[SHOWN:]]
+            rows = rows[:SHOWN] + [("Everything else", {y: sum(v[y] for v in rest) for y in ends})]
+        return rows
+
+    def money_in(self, place: str, revenue: dict) -> dict:
+        month = self.model.governments[place].year_ends
+        rows = self.groups(revenue, month)
+        first, last = min(rows[0][1]), max(rows[0][1])
+        totals = {y: sum(v[y] for _, v in rows) for y in (first, last)}
+        largest = sorted((r for r in rows if r[0] != "Everything else"), key=lambda r: -r[1][last])[:2]
+        lead = " ".join(f"{name} went from {v[first] / totals[first]:.0%} of revenue in {Period.ending(first, month).label} to "
+                        f"{v[last] / totals[last]:.0%} in {Period.ending(last, month).label}." for name, v in largest)
+        return self.chart("money", "Where has the money come from?", lead, [self.panel(n, v, month) for n, v in rows], total=f"revenue|{place}",
+                          note="Actual revenue of all funds, reported to the State Comptroller. Property tax here is what was reported as revenue, "
+                               "which can differ from the amount levied in the chart above.")
+
+    def rise(self, what: str, totals: dict[int, float], month: int) -> str:
+        first, last = Period.ending(min(totals), month), Period.ending(max(totals), month)
+        old, new = totals[min(totals)], totals[max(totals)]
+        rise = round((self.inflation(first, last) - 1) * 100)
+        return f"{what} went from {money(old)} in {first.label} to {money(new)} in {last.label}. It {growth(new, old)}, while consumer prices rose {rise}%."
+
+    def overview(self, where: str, payees: list[tuple[str, str]]) -> list[dict]:
+        return [c for c in (self.tax(where, payees),) if c]
+
+    def municipality(self, place: str, spending: dict, revenue: dict) -> list[dict]:
+        g = self.model.governments[place]
+        rows = self.groups(spending, g.year_ends)
+        years = rows[0][1]
+        spent = self.chart("spent", "What has the money been spent on?",
+                           self.rise("Actual spending", {y: sum(v[y] for _, v in rows) for y in years}, g.year_ends),
+                           [self.panel(n, v, g.year_ends) for n, v in rows], total=f"spending|{place}",
+                           note="Actual spending of all funds, reported to the State Comptroller. It includes building projects, "
+                                "so a category can jump for a few years and fall back.")
+        return [c for c in (self.tax(where(g.title), [(place, place)]), self.money_in(place, revenue), spent) if c]
+
+    def school(self, place: str, revenue: dict) -> list[dict]:
+        g = self.model.governments[place]
+        beds = g.codes["beds_code"]
+        towns = [t for p, t in self.model.raised if p == place]
+        general = self.general[beds]
+        years = sorted({y for v in general.values() for y in v})
+        values = {k: {y: general[k].get(y, 0) for y in years} for k in BUYS}
+        totals = {y: sum(v[y] for v in values.values()) for y in years}
+        order = sorted((k for k in BUYS if any(values[k].values())), key=lambda k: -values[k][years[-1]])
+        first, last = Period.ending(years[0], 6), Period.ending(years[-1], 6)
+        rise = self.inflation(first, last) - 1
+        added = sorted(({"name": BUYS[k], "added": v[years[-1]] - v[years[0]], "prices": v[years[0]] * rise} for k, v in values.items() if k in order),
+                       key=lambda r: -r["added"])
+        most = max(max(r["added"], r["prices"]) for r in added)
+        bars = [{**r, "width": max(r["added"], 0) / most * 100, "mark": max(r["prices"], 0) / most * 100} for r in added]
+        bought = self.chart("buys", "What do the schools' dollars buy?", self.rise("General fund spending", totals, 6),
+                            [self.panel(BUYS[k], values[k], 6) for k in order], total=f"general|{place}", bars=bars, since=first.label,
+                            note="Accounts are grouped by what they pay for, not by department, so a cost that moves between departments stays in one group. "
+                                 "The grouping is this project's, made from the state's account codes.")
+        charts = [self.tax(where(self.model.governments[t].title), [(place, t)]) for t in towns[:1] if len(towns) == 1]
+        return [c for c in (*charts, self.money_in(place, revenue), bought, self.staff(place, beds, values["pay"]), self.peers(place)) if c]
+
+    def staff(self, place: str, beds: str, pay: dict[int, float]) -> dict | None:
+        teachers = self.teachers.get(beds[:6], {})
+        students = {y: self.model.counts.get((place, "students, with charter schools", y)) for y in teachers}
+        years = [y for y in sorted(teachers) if y in pay and students[y]]
+        if len(years) < 5:
+            return None
+        panels = [self.panel("Pay for all staff, general fund", {y: pay[y] for y in years}, 6),
+                  self.panel("Average pay of a full-time teacher", {y: teachers[y][1] for y in years}, 6, "$1", fact=f"teacherpay|{place}"),
+                  self.panel("Teachers, counted as full-time", {y: teachers[y][0] for y in years}, 6, "n", False, f"teachers|{place}"),
+                  self.panel("Students", {y: students[y] for y in years}, 6, "n", False, f"heads|{place}")]
+        span = f"From {panels[0]['first'][0].label} to {panels[0]['last'][0].label}"
+        lead = (f"{span}, pay for all staff {self.grew(panels[0])}. Average teacher pay {self.grew(panels[1])}, the number of teachers {self.grew(panels[2])} "
+                f"and the number of students {self.grew(panels[3])}. {self.prices_rose(panels[:1])}.")
+        return self.chart("pay", "Is pay growing because of more staff or higher pay?", lead, panels, same=False,
+                          note="The state counts teachers and other professional staff, not aides, custodians or office staff, while pay for all staff covers everyone. "
+                               "Average pay also falls when new teachers replace senior ones. A jump in one year can be a change in how staff were reported.")
+
+    def peers(self, place: str) -> dict:
+        """General fund spending per student, beside every district that serves all grades."""
+        each = {}
+        for g in self.model.governments.values():
+            general = self.general.get(g.codes["beds_code"]) if g.codes["beds_code"] else None
+            if general and any(n for (d, who, _), n in self.model.counts.items() if d == g.id and who == "high school students"):
+                heads = {y: self.model.counts.get((g.id, "students, with charter schools", y)) for y in {y for v in general.values() for y in v}}
+                each[g.id] = {y: sum(v.get(y, 0) for v in general.values()) / n for y, n in heads.items() if n}
+        years = sorted(each[place])
+        each = {k: v for k, v in each.items() if set(years) <= set(v)}
+        middle = {y: statistics.median(v[y] for v in each.values()) for y in years}
+        labels = [Period.ending(y, 6).label for y in years]
+        rank = lambda y: sorted(v[y] for v in each.values()).index(each[place][y]) + 1
+        a, b = years[0], years[-1]
+        title = lambda k: self.model.governments[k].title
+        lead = (f"This district's general fund spent ${each[place][a]:,.0f} per student in {labels[0]}, {ordinal(rank(a))} lowest of {len(each)} districts. "
+                f"In {labels[-1]} it spent ${each[place][b]:,.0f}, {ordinal(rank(b))} lowest. The middle district spent ${middle[b]:,.0f}.")
+        lines = [{"name": title(k), "values": [round(v[y]) for y in years], "own": k == place} for k, v in each.items()]
+        lines.sort(key=lambda r: -r["values"][-1])
+        return {"id": "peers", "title": "How does spending per student compare?", "lead": lead, "peers": lines, "years": labels,
+                "middle": [round(middle[y]) for y in years],
+                "data": json.dumps({"years": labels, "lines": lines, "middle": [round(middle[y]) for y in years]}),
+                "note": "Every district that serves all grades, with the same fiscal year and the same state account codes. Students include those in charter schools, whose tuition "
+                        "the district pays. Spending per student also rises when there are fewer students, even if spending does not."}
+
+
+def where(title: str) -> str:
+    """'City of New Rochelle' is 'New Rochelle' when it is a place and not a government."""
+    return title.partition(" of ")[2] or title

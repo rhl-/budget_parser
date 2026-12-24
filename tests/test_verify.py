@@ -20,7 +20,7 @@ def data(tmp_path):
     shutil.copytree(ROOT / "reference", tmp_path / "reference")
     tmp_path = tmp_path / "data"
     tmp_path.mkdir()
-    for name in ("places.csv", "filings.csv", "finances.csv", "tax_levies.csv", "enrollment.csv", "accounts/spending.csv"):
+    for name in ("places.csv", "filings.csv", "finances.csv", "tax_levies.csv", "enrollment.csv", "staff.csv", "accounts/spending.csv"):
         (tmp_path / name).parent.mkdir(exist_ok=True)
         shutil.copy(ROOT / "data" / name, tmp_path / name)
     return tmp_path

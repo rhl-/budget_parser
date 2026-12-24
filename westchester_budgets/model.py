@@ -132,6 +132,10 @@ def comparable(now: Statement, before: Statement) -> Refusal | bool:
     return True
 
 
+def _out_of_line(levy: float, around: list[float | None]) -> bool:
+    return len(around) == 2 and all(around) and max(around) < 1.35 * min(around) and not 0.5 * min(around) < levy < 1.5 * max(around)
+
+
 def read_csv(path: Path) -> list[dict]:
     with path.open(newline="") as handle:
         return list(csv.DictReader(handle))
@@ -161,6 +165,7 @@ class Model:
         self.statements: list[Statement] = []
         self.lines: dict[str, list[dict]] = defaultdict(list)
         self.taxes: list[dict] = []
+        self.raised: dict[tuple[str, str], dict[int, float]] = defaultdict(dict)  # (who gets the tax, where): amount by year
         self.issues = {(r["government"], int(r["year"]), r["figure"]): r["note"]
                        for r in read_csv(reference / "known_issues.csv")}
         places = read_csv(data / "places.csv")
@@ -295,10 +300,14 @@ class Model:
         schools = {p["tax_school_code"]: p["place"] for p in places if p["tax_school_code"]}
         towns = {p["tax_swis_prefix"]: p["place"] for p in places if p["tax_swis_prefix"]}
         for r in read_csv(self.data / "tax_levies.csv"):
-            if r["rate_basis"] != "Full Value" or r["school_code"] not in schools:
+            if r["school_code"] not in schools:
                 continue
             town, school = towns[r["swis_code"][:4]], schools[r["school_code"]]
             for payee, key in ((school, "school"), (town, "municipal"), (self.county.id, "county")):
+                if amount := float(r[f"{key}_levy"] or 0):
+                    self.raised[payee, town][int(r["fiscal_year_ending"])] = amount
+                if r["rate_basis"] != "Full Value":  # earlier rates are on a different basis, but the dollars raised are not
+                    continue
                 self.taxes.append({"government": payee, "raised_in": town, "district": school, "year": int(r["fiscal_year_ending"]),
                                    "levy": float(r[f"{key}_levy"] or 0) or None, "rate": float(r[f"{key}_rate"] or 0) or None})
         series = defaultdict(dict)
@@ -308,8 +317,9 @@ class Model:
             for year, t in years.items():
                 around = [years[y]["levy"] for y in (year - 1, year + 1) if y in years]
                 # A levy that leaves and returns within a year is a mistake in the state's table.
-                t["suspect"] = (t["levy"] is not None and len(around) == 2 and all(around) and max(around) < 1.35 * min(around)
-                                and not 0.5 * min(around) < t["levy"] < 1.5 * max(around))
+                t["suspect"] = t["levy"] is not None and _out_of_line(t["levy"], around)
+        for key, years in self.raised.items():
+            self.raised[key] = {y: v for y, v in years.items() if not _out_of_line(v, [years[n] for n in (y - 1, y + 1) if n in years])}
 
     # Questions the rest of the code may ask
 

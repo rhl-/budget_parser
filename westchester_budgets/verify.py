@@ -20,6 +20,7 @@ from .municipal_pdf import GENERAL_FUNDS
 
 NOT_REVENUE = {"Other Sources", "Proceeds of Debt"}  # borrowing and transfers in, which the state leaves out of its total
 NOT_SPENDING = {"Other Uses"}  # transfers out, which the state leaves out of its total
+SUM = re.compile(r'data-sum="([^"]+)" data-amounts="([^"]+)"')
 FACT = re.compile(r'data-fact="([^"]+)"[^>]*>\s*([^<]*?)\s*<')
 
 
@@ -136,6 +137,20 @@ def expected(data: Path) -> dict[str, float]:
             out[f"each|{base}|{year}"] = total / town["population"]
     for r in json.loads((data / "budgets/report.json").read_text()):
         out[f"budget|{r['place']}|{int(r['budget_year'][:4]) + 1}"] = r["total"]
+    codes = {p["tax_school_code"]: p["place"] for p in loaded["places"].values() if p["tax_school_code"]}
+    towns_by_code = {p["tax_swis_prefix"]: p["place"] for p in loaded["places"].values() if p["tax_swis_prefix"]}
+    county = next(p["place"] for p in loaded["places"].values() if p["kind"] == "county")
+    for r in _read(data / "tax_levies.csv"):
+        if r["school_code"] in codes:
+            town = towns_by_code[r["swis_code"][:4]]
+            for key, payee in (("school", codes[r["school_code"]]), ("municipal", town), ("county", county)):
+                if r[f"{key}_levy"]:
+                    out[f"raised|{payee}|{town}|{r['fiscal_year_ending']}"] = float(r[f"{key}_levy"])
+    staffed = {p["beds_code"][:6]: p["place"] for p in loaded["places"].values() if p["beds_code"]}
+    for r in _read(data / "staff.csv"):
+        if r["group"] == "Classroom Teachers" and r["fte"]:
+            for name, key in (("teachers", "fte"), ("teacherpay", "average_pay_per_fte")):
+                out[f"{name}|{staffed.get(r['beds_code'])}|{int(r['school_year'][:4]) + 1}"] = float(r[key])
     # Older school budgets are shown as the newest book that has them prints them.
     for r in sorted(json.loads((data / "budgets/report.json").read_text()), key=lambda r: r["budget_year"]):
         rows = _read(data / "budgets" / r["place"] / f"{r['budget_year']}.csv")
@@ -146,9 +161,6 @@ def expected(data: Path) -> dict[str, float]:
         if r["beds_code"] in beds:
             name = f"general|{beds[r['beds_code']]}|{r['year']}"
             out[name] = out.get(name, 0) + float(r["amount"])
-    codes = {p["tax_school_code"]: p["place"] for p in loaded["places"].values() if p["tax_school_code"]}
-    towns_by_code = {p["tax_swis_prefix"]: p["place"] for p in loaded["places"].values() if p["tax_swis_prefix"]}
-    county = next(p["place"] for p in loaded["places"].values() if p["kind"] == "county")
     for r in _read(data / "tax_levies.csv"):
         rates = {k: float(r[f"{k}_rate"] or 0) for k in ("school", "municipal", "county")}
         if r["rate_basis"] == "Full Value" and r["school_code"] in codes and all(rates.values()):
@@ -211,6 +223,12 @@ def check_years(text: str, truth: dict[str, float]) -> tuple[list[str], int]:
                 errors.append(f"{name}: the rows add to {sum(row[i] for row in table['rows']):,}, the total is {total:,}")
             if truth.get(name) is None or abs(truth[name] - total) > slack:
                 errors.append(f"{name}: the page has {total:,}, the data says {truth.get(name)}")
+    # In the tables of years, the parts named on a row add up to one total.
+    for name, amounts in SUM.findall(text):
+        count += 1
+        total = sum(json.loads(amounts))
+        if truth.get(name) is None or abs(truth[name] - total) > 20:
+            errors.append(f"{name}: the parts add to {total:,}, the data says {truth.get(name)}")
     return errors, count
 
 

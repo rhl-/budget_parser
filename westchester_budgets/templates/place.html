@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "tax.html" import tax_section with context %}
+{% from "trends.html" import trends_section %}
 {% block title %}{{ page.title }}{% if not page.is_county %} | Westchester Budgets{% else %} budgets{% endif %}{% endblock %}
 {% block description %}Taxes, spending and budgets for {{ page.title }}, from public records.{% endblock %}
 {# A table with "changes" columns lists every earlier year in data-past, so a reader can pick the year to compare with. #}
@@ -220,6 +221,7 @@
 </section>
 {% endif %}
 
+{{ trends_section(page.trends) }}
 {% if page.holdings %}
 <section class="band" id="holdings">
 <h2>What data we have</h2>

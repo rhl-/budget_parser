@@ -1,0 +1,50 @@
+{# Charts of how one page's figures changed over the years, with a table of the figures under each chart. #}
+{% macro amount(cell) %}{% if cell.unit == "$" %}{{ cell.value | short }}{% elif cell.unit == "$1" %}{{ cell.value | dollars }}{% else %}{{ "{:,.0f}".format(cell.value) }}{% endif %}{% endmacro %}
+{% macro trends_section(charts) %}{% if charts %}
+<section class="band" id="over-time">
+<h2>Over time</h2>
+<p>Amounts are in the dollars of each year, from the earliest year on file, and each year is drawn over its real dates. A gap means a year is missing.</p>
+{% for c in charts %}
+<div class="trend" id="trend-{{ c.id }}">
+<h3>{{ c.title }}</h3>
+<p>{{ c.lead }}</p>
+{% if c.peers is defined %}
+<p class="keys"><span class="key own">This district</span><span class="key middle">Middle district</span><span class="key other">Other districts</span></p>
+<div class="peers" data-peers="{{ c.data }}" role="group" tabindex="0" aria-label="Line chart: {{ c.title }} The table below has every figure. Use the arrow keys to read each year."><p class="reading" aria-live="polite"></p><svg aria-hidden="true"></svg></div>
+{% else %}
+{% if c.bars is defined %}
+<h4 id="added">What was added since {{ c.since }}</h4>
+<p class="keys"><span class="key bar-key">Added</span><span class="key mark-key">What rising prices alone would have added</span></p>
+<table class="added" aria-labelledby="added">
+<thead class="hide"><tr><th>What it pays for</th><th>Chart</th><th>Added</th><th>Prices alone</th></tr></thead>
+<tbody>{% for r in c.bars %}<tr><th scope="row">{{ r.name }}</th><td class="track" aria-hidden="true"><i style="width:{{ "%.1f" | format(r.width) }}%"></i><u style="left:{{ "%.1f" | format(r.mark) }}%"></u></td><td class="n">{{ r.added | short(true) }}</td><td class="hide">{{ r.prices | short(true) }}</td></tr>
+{% endfor %}</tbody>
+</table>
+<h4>Year by year</h4>
+{% endif %}
+{% if c.priced %}<p class="keys"><span class="key own">Actual dollars</span><span class="key middle">If it had only kept up with prices</span></p>{% endif %}
+<div class="panels{% if c.heads | length == 1 %} single{% endif %}" data-trend="{{ c.data }}" role="group" tabindex="0" aria-label="Charts: {{ c.title }} The table below has every figure. Use the arrow keys to read each year."></div>
+{% if not c.same %}<p class="note">Each chart has its own scale.</p>{% elif c.heads | length > 1 %}<p class="note">All charts here share one scale.</p>{% endif %}
+{% endif %}
+<p class="note">{{ c.note }}</p>
+<details><summary>Every figure in this chart</summary>
+<div class="wide" tabindex="0" role="region" aria-label="Table: {{ c.title }}">
+<table>
+{% if c.peers is defined %}
+<thead><tr><th>District</th>{% for y in c.years %}<th class="n">{{ y }}</th>{% endfor %}</tr></thead>
+<tbody><tr><th scope="row">Middle district</th>{% for v in c.middle %}<td class="n">{{ v | dollars }}</td>{% endfor %}</tr>
+{% for d in c.peers %}<tr{% if d.own %} class="own"{% endif %}><th scope="row">{{ d.name }}</th>{% for v in d["values"] %}<td class="n">{{ v | dollars }}</td>{% endfor %}</tr>
+{% endfor %}</tbody>
+{% else %}
+<thead><tr><th>Fiscal year</th>{% for h in c.heads %}<th class="n">{{ h }}</th>{% endfor %}</tr></thead>
+<tbody>{% for r in c.table %}<tr{% if r.sum %} data-sum="{{ r.sum }}" data-amounts="{{ r.amounts }}"{% endif %}><th scope="row">{{ r.year }}</th>{% for x in r.cells %}<td class="n">{% if x %}<span{% if x.fact %} data-fact="{{ x.fact }}"{% endif %}>{{ amount(x) }}</span>{% else %}<small>none on file</small>{% endif %}</td>{% endfor %}</tr>
+{% endfor %}</tbody>
+{% endif %}
+</table>
+</div>
+</details>
+</div>
+{% endfor %}
+<p class="note">Consumer prices are the Bureau of Labor Statistics index for the New York, Newark and Jersey City area, averaged over the months of each fiscal year.</p>
+</section>
+{% endif %}{% endmacro %}

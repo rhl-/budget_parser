@@ -196,3 +196,144 @@
     });
   }
 }
+
+// Charts over time
+{
+  const make = (tag, attributes, parent) => {
+    const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, value);
+    parent.append(node);
+    return node;
+  };
+  const add = (tag, name, text, parent) => {
+    const node = document.createElement(tag);
+    if (name) node.className = name;
+    node.textContent = text;
+    parent.append(node);
+    return node;
+  };
+  const DAY = 864e5, day = text => Date.parse(text + "T00:00:00Z");
+  const whole = value => Math.round(value).toLocaleString("en-US");
+  const write = (value, unit) => unit === "n" ? whole(value) : unit === "$" && value >= 999950 ? `$${(value / 1e6).toFixed(1)}M` : `$${whole(value)}`;
+  const tick = (value, unit) => unit === "n" ? whole(value) : value >= 1e6 ? `$${value / 1e6}M` : value >= 1e3 ? `$${value / 1e3}K` : `$${value}`;
+  const top = value => {  // the round number at the top of a scale
+    const power = 10 ** Math.floor(Math.log10(value));
+    return [1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10].find(step => step * power >= value) * power;
+  };
+  const clamp = (value, low, high) => Math.max(low, Math.min(high, value));
+  const arrows = (box, move) => box.addEventListener("keydown", event => {
+    const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
+    if (step) { event.preventDefault(); move(step); }
+  });
+
+  for (const box of document.querySelectorAll("[data-trend]")) {
+    const { same, panels } = JSON.parse(box.dataset.trend);
+    const high = panel => Math.max(...panel.years.flatMap(y => [y.value, y.prices ?? 0]));
+    const shared = Math.max(...panels.map(high));
+    const all = panels.flatMap(panel => panel.years);
+    const start = Math.min(...all.map(y => day(y.start))), end = Math.max(...all.map(y => day(y.end))) + DAY;
+    const views = panels.map(panel => {
+      const cell = add("div", "", "", box);
+      add("h4", "", panel.title, cell);
+      return { panel, max: top(same ? shared : high(panel)), value: add("div", "value", "", cell), dates: add("div", "dates", "", cell),
+               then: "prices" in panel.years[0] ? add("div", "then", "", cell) : null, svg: make("svg", { "aria-hidden": "true" }, cell) };
+    });
+    let moment = end - DAY;  // the day being read, so that charts with different fiscal years stay together
+    const show = () => {
+      for (const view of views) {
+        const { years, unit } = view.panel;
+        const year = years.find(y => day(y.end) >= moment) ?? years.at(-1);
+        view.value.textContent = write(year.value, unit);
+        view.dates.textContent = year.dates;
+        if (view.then) view.then.textContent = `Prices alone: ${write(year.prices, unit)}`;
+        if (view.now) {
+          view.now.setAttribute("x", view.x(day(year.start)));
+          view.now.setAttribute("width", view.x(day(year.end) + DAY) - view.x(day(year.start)));
+        }
+      }
+    };
+    const draw = () => {
+      for (const view of views) {
+        const { svg, max, panel: { years, unit } } = view;
+        const width = svg.clientWidth, height = 150, left = 50, floor = height - 20;
+        if (!width) continue;
+        svg.replaceChildren();
+        svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+        svg.style.height = `${height}px`;
+        const x = view.x = time => left + (time - start) / (end - start) * (width - left - 2);
+        const y = value => floor - value / max * (floor - 10);
+        for (const value of [0, max / 2, max]) {
+          make("line", { class: "grid", x1: left, x2: width, y1: y(value), y2: y(value) }, svg);
+          make("text", { x: left - 6, y: y(value) + 4, "text-anchor": "end" }, svg).textContent = tick(value, unit);
+        }
+        make("text", { x: x(day(years[0].start)), y: height - 4 }, svg).textContent = years[0].label;
+        make("text", { x: width - 2, y: height - 4, "text-anchor": "end" }, svg).textContent = years.at(-1).label;
+        view.now = make("rect", { class: "now", y: 10, height: floor - 10 }, svg);
+        // Years that follow each other make one stepped line. A missing year starts a new one.
+        const runs = [];
+        years.forEach((year, i) => {
+          if (i && day(year.start) - day(years[i - 1].end) <= DAY) runs.at(-1).push(year); else runs.push([year]);
+        });
+        for (const run of runs) {
+          const steps = run.map(r => `L${x(day(r.start))} ${y(r.value)}H${x(day(r.end) + DAY)}`).join("").slice(1);
+          make("path", { class: "area", d: `M${x(day(run[0].start))} ${floor}L${steps}V${floor}Z` }, svg);
+          make("path", { class: "own", d: `M${steps}` }, svg);
+        }
+        if (view.then) make("polyline", { class: "middle", points: years.map(r => `${x((day(r.start) + day(r.end)) / 2)},${y(r.prices)}`).join(" ") }, svg);
+        svg.onpointermove = svg.onpointerdown = event => {
+          moment = clamp(start + (event.clientX - svg.getBoundingClientRect().left - left) / (width - left - 2) * (end - start), start, end - DAY);
+          show();
+        };
+        svg.onpointerleave = () => { moment = end - DAY; show(); };
+      }
+      show();
+    };
+    arrows(box, step => { moment = clamp(moment + step * 365.25 * DAY, start, end - DAY); show(); });
+    new ResizeObserver(draw).observe(box);
+  }
+
+  for (const box of document.querySelectorAll("[data-peers]")) {
+    const { years, lines, middle } = JSON.parse(box.dataset.peers);
+    const svg = box.querySelector("svg"), reading = box.querySelector(".reading"), own = lines.find(line => line.own);
+    const max = top(Math.max(...lines.flatMap(line => line.values))), last = years.length - 1;
+    let at = last;
+    const rest = () => { reading.textContent = `${years[at]}: ${own.name} $${whole(own.values[at])}, middle district $${whole(middle[at])}`; };
+    const draw = () => {
+      const width = svg.clientWidth, narrow = width < 600, height = narrow ? 330 : 420, left = 52, right = narrow ? 8 : 130, floor = height - 26;
+      if (!width) return;
+      svg.replaceChildren();
+      svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+      svg.style.height = `${height}px`;
+      const x = i => left + i / last * (width - left - right), y = value => floor - value / max * (floor - 12);
+      const points = values => values.map((value, i) => `${x(i)},${y(value)}`).join(" ");
+      for (let k = 0; k <= 4; k++) {
+        make("line", { class: "grid", x1: left, x2: width - right, y1: y(max * k / 4), y2: y(max * k / 4) }, svg);
+        make("text", { x: left - 8, y: y(max * k / 4) + 4, "text-anchor": "end" }, svg).textContent = tick(max * k / 4, "$");
+      }
+      const every = narrow ? 5 : 3;
+      years.forEach((year, i) => {
+        if (i === last || i % every === 0 && last - i >= every * 0.8)
+          make("text", { x: x(i), y: height - 5, "text-anchor": i === 0 ? "start" : i === last ? "end" : "middle" }, svg).textContent = year;
+      });
+      const drawn = lines.filter(line => !line.own).map(line => ({ line, path: make("polyline", { class: "other", points: points(line.values) }, svg) }));
+      make("polyline", { class: "middle", points: points(middle) }, svg);
+      make("polyline", { class: "own thick", points: points(own.values) }, svg);
+      if (!narrow) {
+        const above = own.values[last] > middle[last], a = y(own.values[last]), b = y(middle[last]), near = Math.max(0, 18 - Math.abs(a - b)) / 2;
+        make("text", { x: x(last) + 10, y: a + 4 + (above ? -near : near) }, svg).textContent = "This district";
+        make("text", { x: x(last) + 10, y: b + 4 + (above ? near : -near) }, svg).textContent = "Middle district";
+      }
+      svg.onpointermove = svg.onpointerdown = event => {
+        const area = svg.getBoundingClientRect(), height = event.clientY - area.top;
+        const i = clamp(Math.round((event.clientX - area.left - left) / (width - left - right) * last), 0, last);
+        const nearest = lines.reduce((best, line) => Math.abs(y(line.values[i]) - height) < Math.abs(y(best.values[i]) - height) ? line : best);
+        for (const { line, path } of drawn) path.classList.toggle("near", line === nearest);
+        reading.textContent = `${years[i]}: ${nearest.name} $${whole(nearest.values[i])}`;
+      };
+      svg.onpointerleave = () => { for (const { path } of drawn) path.classList.remove("near"); at = last; rest(); };
+      rest();
+    };
+    arrows(box, step => { at = clamp(at + step, 0, last); rest(); });
+    new ResizeObserver(draw).observe(box);
+  }
+}

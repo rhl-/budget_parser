@@ -11,8 +11,11 @@ from pathlib import Path
 import jinja2
 import polars as pl
 
+from . import prices
 from .holdings import Holdings
 from .model import PROPERTY_TAX, Model, Period, same_kind
+from .trends import Trends
+from .words import listing, money, moved, percent, short
 from .municipal_pdf import GENERAL_FUNDS
 from .places import slug
 
@@ -78,34 +81,6 @@ FUNCTION_NAMES = {
 }
 
 
-def money(value: float, sign: bool = False) -> str:
-    """Rounded for reading: $359.5 million, $82,895."""
-    mark = "-" if value < 0 else "+" if sign and value > 0 else ""
-    value = abs(value)
-    if value >= 999_950:
-        return f"{mark}${value / 1e6:,.1f} million"
-    return f"{mark}${value:,.0f}"
-
-
-def short(value: float, sign: bool = False) -> str:
-    """For table cells: $359.5M."""
-    return money(value, sign).replace(" million", "M")
-
-
-def percent(new: float, old: float, sign: bool = True) -> str:
-    if not old:
-        return "new"
-    change = (new / old - 1) * 100
-    return f"{change:{'+' if sign else ''}.1f}%"
-
-
-def moved(new: float, old: float) -> str:
-    """'up $12.0 million (3.4%)', for use in a sentence."""
-    if new == old:
-        return "unchanged"
-    return f"{'up' if new > old else 'down'} {money(abs(new - old))} ({abs(new / old - 1) * 100:.1f}%)"
-
-
 def function_name(code: str, section: str) -> str:
     return FUNCTION_NAMES.get(code) or section.capitalize().replace("Boces", "BOCES")
 
@@ -152,11 +127,6 @@ def tax_bills(model: Model, pairs: list[tuple[str, str]], only: str | None = Non
             "county_dates": Period.ending(newest, model.county.year_ends).dates, "bills": bills, "value": HOME_VALUE,
             "amounts": first, "total": sum(first), "outside": listing(villages, "or") if only != "school" else "",
             "data": json.dumps(bills)}
-
-
-def listing(names: list[str], word: str) -> str:
-    """'A, B or C'."""
-    return f" {word} ".join(filter(None, (", ".join(names[:-1]), *names[-1:])))
 
 
 def history(model: Model, government: str) -> list[dict]:
@@ -515,6 +485,9 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
                        menu=entries, others=others, url=lambda slug_: "index.html" if slug_ == county["place"] else f"{slug_}.html")
 
     holdings = Holdings(data, model)
+    trends = Trends(data, model, prices.load(data / "prices.csv"))
+    with (data.parent / "reference/over_time.csv").open() as handle:
+        over_time = {r["page"] for r in csv.DictReader(handle)}  # pages whose data has been read closely enough
     pages = {}
     for slug_, place in places.items():
         is_school = place["kind"] == "school"
@@ -557,6 +530,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
             "late": years[-1]["year"] < most,
             "comparison": comparison(model) if place is county else None,
         }
+        page["trends"] = trends.school(slug_, page["revenue"]) if slug_ in over_time and is_school else trends.municipality(slug_, page["actual"], page["revenue"]) if slug_ in over_time else None
         pages[slug_] = page
         (out / env.globals["url"](slug_)).write_text(env.get_template("place.html").render(page=page))
 
@@ -571,5 +545,6 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
                  "property_tax": model.property_tax_percent(model.history(p)[-1])}
                 for p in [*own, *towns, *schools, county["place"]]]
         page = {"slug": entry["slug"], "title": entry["label"], "entries": [entry["label"]], "overviews": [entry],
-                "is_school": False, "is_special": False, "is_county": False, "tax": tax_bills(model, pairs), "rows": rows}
+                "is_school": False, "is_special": False, "is_county": False, "tax": tax_bills(model, pairs), "rows": rows,
+                "trends": trends.overview(entry["label"], [(g, own[0]) for g in [*schools, *own, county["place"]]]) if entry["slug"] in over_time else None}
         (out / env.globals["url"](entry["slug"])).write_text(env.get_template("overview.html").render(page=page))

@@ -26,6 +26,7 @@ pytest
 | `tax_levies.csv` | Tax levies and rates for each municipality and school district pair | data.ny.gov iq85-sdzs |
 | `enrollment.csv` | Students in each district and charter school, 2015-16 on | State Education Department enrollment files |
 | `offered.csv` | Which years the state's own pages offer for each school source, loaded or not |
+| `prices.csv` | Consumer price index for the New York area by month, from the Bureau of Labor Statistics |
 | `towns.csv` | Whether each town has land outside its villages | County boundary maps |
 | `village_districts.csv` | School districts serving each village, by share of the village's area | County boundary maps |
 | `accounts/spending.csv` | School general fund spending by state account code, 2012 on | State Education Department, ST-3 |

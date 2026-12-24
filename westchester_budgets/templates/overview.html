@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "tax.html" import tax_section with context %}
+{% from "trends.html" import trends_section %}
 {% block title %}{{ page.title }} | Westchester Budgets{% endblock %}
 {% block description %}The local government, schools and county that {{ page.title }} residents pay for, from public records.{% endblock %}
 {% block body %}
@@ -27,6 +28,7 @@
 </table>
 <p class="note">Actual spending from all funds, including building projects and grants. Each government reports its own fiscal year, so the dates can differ, and the figures are not adjusted to match. Property tax and revenue are for the same dates as the spending beside them, and property tax includes what the state pays for homeowners through STAR. Choose a name for its budget and details.</p>
 </section>
+{{ trends_section(page.trends) }}
 <section class="band" id="documents">
 <h2>Sources</h2>
 <ul>
