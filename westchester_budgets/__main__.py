@@ -16,7 +16,7 @@ from urllib.error import HTTPError
 import polars as pl
 import pymupdf
 
-from . import boundaries, comptroller, contracts, costs, county_pdf, enrollment, finder, headcount, model, municipal_pdf, offered, opendata, places, prices, report_cards, site, st3, staff, verify, websites as directory
+from . import boundaries, comptroller, contracts, costs, county_pdf, enrollment, finder, headcount, model, municipal_pdf, offered, opendata, places, prices, report_cards, site, st3, staff, statements, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -496,6 +496,22 @@ def union_contracts(args) -> int:
     return 0
 
 
+def contract_ends(args) -> int:
+    """List when each union's contract runs out, from the statements governments give bond buyers."""
+    places = pl.read_csv(args.data / "places.csv", infer_schema=False).to_dicts()
+    listing = args.out / "expirations.csv"
+    before = list(csv.DictReader(listing.open())) if listing.exists() else []
+    found, problems = statements.collect(places, finder.Browser(), {r["source"]: r["place"] for r in before})
+    renewed = {r["place"] for r in found}
+    rows = [r for r in before if r["place"] not in renewed] + found
+    args.out.mkdir(parents=True, exist_ok=True)
+    pl.DataFrame([{k: str(r[k] or "") for k in statements.COLUMNS} for r in rows],
+                 schema={k: pl.String for k in statements.COLUMNS}).sort("place", maintain_order=True).write_csv(listing)
+    pl.DataFrame(problems, schema={"place": pl.String, "source": pl.String, "problem": pl.String}).write_csv(args.out / "unread_statements.csv")
+    print(f"{len(rows)} unions in {len({r['place'] for r in rows})} places, {len(renewed)} places new or updated, {len(problems)} statements not read")
+    return 0
+
+
 def website(args) -> int:
     site.build(args.data, args.manifest, args.out, args.pdf_base)
     print(f"built {args.out}/index.html")
@@ -586,6 +602,10 @@ def main() -> int:
     p.add_argument("--unions", type=Path, default=Path("reference/union_sites.csv"))
     p.add_argument("--out", type=Path, default=Path("data/contracts"))
     p.set_defaults(run=union_contracts)
+    p = commands.add_parser("contract-ends", help="list when union contracts run out, from bond statements")
+    p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--out", type=Path, default=Path("data/contracts"))
+    p.set_defaults(run=contract_ends)
     p = commands.add_parser("site", help="build the website from the data directory")
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--manifest", type=Path, default=Path("documents.csv"))

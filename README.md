@@ -106,9 +106,16 @@ scripts. They are unchanged and are not used by the package.
 each one's dates and address. It keeps links, not copies.
 
 - `reference/contract_pages.csv` lists contract pages found by web search on sites that refuse programs.
-- `reference/contract_expirations.csv` lists when each union's contract runs out, as governments
-  told bond buyers in their official statements. That is the best source for the cities, which mostly do
-  not post contracts.
+- `reference/contract_expirations.csv` holds end dates read by hand from statements the program can't
+  read, mostly because they use sentences instead of a table: Yonkers and its schools, White Plains,
+  Irvington village, North Castle and the county.
+- `reference/contract_raises.csv` holds the few raises found so far, and says what each one measures.
+
+`python -m westchester_budgets contract-ends` reads the statements governments give bond buyers, posted at
+capmark.org, and lists each union, how many employees it covers and when its contract ends in
+`data/contracts/expirations.csv`. Every row has the statement's date and page. It uses each place's
+newest readable statement, which for some places is years old. A table is skipped unless every row
+is understood; `data/contracts/unread_statements.csv` lists the ones skipped.
 
 The state labor board's library of contracts (perb.ny.gov/collective-bargaining-agreements) turns programs away.
 
