@@ -1,20 +1,33 @@
-place,union,members,expires,note,as_of,source
-city-of-new-rochelle,Civil Service Employees Association,127,2026-12-31,,2024-06-25,https://capmark.org/wp-content/uploads/2024/06/POS-New-Rochelle-2024-Bonds.pdf
-city-of-new-rochelle,Police Association of New Rochelle,145,2026-12-31,,2024-06-25,https://capmark.org/wp-content/uploads/2024/06/POS-New-Rochelle-2024-Bonds.pdf
-city-of-new-rochelle,Superior Police Officers' Association,42,2026-12-31,,2024-06-25,https://capmark.org/wp-content/uploads/2024/06/POS-New-Rochelle-2024-Bonds.pdf
-city-of-new-rochelle,AFL-CIO Local 663,163,2026-12-31,,2024-06-25,https://capmark.org/wp-content/uploads/2024/06/POS-New-Rochelle-2024-Bonds.pdf
-city-of-new-rochelle,United Firefighters Association,169,2026-12-31,,2024-06-25,https://capmark.org/wp-content/uploads/2024/06/POS-New-Rochelle-2024-Bonds.pdf
-city-of-new-rochelle,School Crossing Guards,17,2026-12-31,,2024-06-25,https://capmark.org/wp-content/uploads/2024/06/POS-New-Rochelle-2024-Bonds.pdf
-city-of-new-rochelle,Superior Fire Officers' Association,5,2026-12-31,,2024-06-25,https://capmark.org/wp-content/uploads/2024/06/POS-New-Rochelle-2024-Bonds.pdf
-city-of-white-plains,Civil Service Employees Association,,2028-06-30,,2026-03,https://www.cityofwhiteplains.com/DocumentCenter/View/12553/March-2026-General-Obligation-Serial-Bonds
-city-of-white-plains,White Plains Police Benevolent Association,,2028-06-30,,2026-03,https://www.cityofwhiteplains.com/DocumentCenter/View/12553/March-2026-General-Obligation-Serial-Bonds
-city-of-white-plains,White Plains Professional Firefighters Association,,2028-06-30,,2026-03,https://www.cityofwhiteplains.com/DocumentCenter/View/12553/March-2026-General-Obligation-Serial-Bonds
-city-of-white-plains,Deputy Fire Chiefs Unit,,2028-06-30,,2026-03,https://www.cityofwhiteplains.com/DocumentCenter/View/12553/March-2026-General-Obligation-Serial-Bonds
-city-of-white-plains,International Brotherhood of Teamsters,,2028-06-30,,2026-03,https://www.cityofwhiteplains.com/DocumentCenter/View/12553/March-2026-General-Obligation-Serial-Bonds
-city-of-mount-vernon,Civil Service Employees Association,197,2023-12-31,under negotiation; the May 19 2026 agenda lists a ratified 2024-2027 agreement,2025-11,https://capmark.org/wp-content/uploads/2025/11/POS-Mount-Vernon-City-2025-TAN.pdf
-city-of-mount-vernon,Teamsters Local 456,139,2023-12-31,under negotiation,2025-11,https://capmark.org/wp-content/uploads/2025/11/POS-Mount-Vernon-City-2025-TAN.pdf
-city-of-mount-vernon,Uniformed Fire Fighters Association,150,2027-12-31,,2025-11,https://capmark.org/wp-content/uploads/2025/11/POS-Mount-Vernon-City-2025-TAN.pdf
-city-of-mount-vernon,"Uniformed Fire Fighters Association, deputy chiefs",6,2017-12-31,under negotiation,2025-11,https://capmark.org/wp-content/uploads/2025/11/POS-Mount-Vernon-City-2025-TAN.pdf
-city-of-mount-vernon,Police Association of the City of Mount Vernon,193,2023-12-31,under negotiation,2025-11,https://capmark.org/wp-content/uploads/2025/11/POS-Mount-Vernon-City-2025-TAN.pdf
-new-rochelle-city-school-district,Administrators-Supervisory Association,55,2026-06-30,under negotiation,2026-05-21,https://arizent.brightspotcdn.com/c3/07/021170394c10bae5920dc2bfccc8/052726-ny-new-rochelle-city-sd-2026-bonds-and-ban-pos-060126.pdf
-new-rochelle-city-school-district,Federation of United School Employees (FUSE),1350,2026-06-30,under negotiation,2026-05-21,https://arizent.brightspotcdn.com/c3/07/021170394c10bae5920dc2bfccc8/052726-ny-new-rochelle-city-sd-2026-bonds-and-ban-pos-060126.pdf
+place,union,employees,expires,status,as_of,source,page
+city-of-white-plains,Civil Service Employees Association,,2028-06-30,,2026-02-18,https://capmark.org/wp-content/uploads/2026/02/POS-White-Plains-City-2026.pdf,25
+city-of-white-plains,White Plains Police Benevolent Association,,2028-06-30,,2026-02-18,https://capmark.org/wp-content/uploads/2026/02/POS-White-Plains-City-2026.pdf,25
+city-of-white-plains,White Plains Professional Firefighters Association,,2028-06-30,,2026-02-18,https://capmark.org/wp-content/uploads/2026/02/POS-White-Plains-City-2026.pdf,25
+city-of-white-plains,Deputy Fire Chiefs Unit,,2028-06-30,,2026-02-18,https://capmark.org/wp-content/uploads/2026/02/POS-White-Plains-City-2026.pdf,25
+city-of-white-plains,International Brotherhood of Teamsters,,2028-06-30,,2026-02-18,https://capmark.org/wp-content/uploads/2026/02/POS-White-Plains-City-2026.pdf,25
+village-of-irvington,Irvington Police Association,21,2026-05-31,,2026-11-03,https://capmark.org/wp-content/uploads/2026/11/POS-Irvington-Village-2026-BAN-1.pdf,19
+village-of-irvington,"Civil Service Employees Association, Village of Irvington unit",19,2026-05-31,,2026-11-03,https://capmark.org/wp-content/uploads/2026/11/POS-Irvington-Village-2026-BAN-1.pdf,19
+county-of-westchester,Police Benevolent Association,262,2023-12-31,,2023-11-16,https://capmark.org/wp-content/uploads/2023/11/POS-Westchester-County-December-2023-Bonds.pdf,38
+county-of-westchester,Superior Officers Unit (police),25,2023-12-31,,2023-11-16,https://capmark.org/wp-content/uploads/2023/11/POS-Westchester-County-December-2023-Bonds.pdf,38
+county-of-westchester,Teamsters,136,2025-12-31,,2023-11-16,https://capmark.org/wp-content/uploads/2023/11/POS-Westchester-County-December-2023-Bonds.pdf,38
+county-of-westchester,New York State Nurses Association,32,2026-12-31,,2023-11-16,https://capmark.org/wp-content/uploads/2023/11/POS-Westchester-County-December-2023-Bonds.pdf,38
+county-of-westchester,Civil Service Employees Association,2847,2027-12-31,,2023-11-16,https://capmark.org/wp-content/uploads/2023/11/POS-Westchester-County-December-2023-Bonds.pdf,38
+county-of-westchester,Correction Officers' Benevolent Association,692,2019-12-31,in negotiation,2023-11-16,https://capmark.org/wp-content/uploads/2023/11/POS-Westchester-County-December-2023-Bonds.pdf,38
+county-of-westchester,Superior Officers' Association (corrections),118,2019-12-31,in negotiation,2023-11-16,https://capmark.org/wp-content/uploads/2023/11/POS-Westchester-County-December-2023-Bonds.pdf,38
+county-of-westchester,District Attorney Investigators,33,2019-12-31,in negotiation,2023-11-16,https://capmark.org/wp-content/uploads/2023/11/POS-Westchester-County-December-2023-Bonds.pdf,38
+city-of-yonkers,Police Benevolent Association,,2024-06-30,,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,64
+city-of-yonkers,"Police Captains, Lieutenants and Sergeants Association",,2024-06-30,,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,64
+city-of-yonkers,Teamsters Local 456 (blue collar),,2028-12-31,,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,64
+city-of-yonkers,"American Federation of State, County and Municipal Employees",,2025-06-30,,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,64
+city-of-yonkers,Service Employees International Union,,2023-12-31,in negotiation,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,64
+city-of-yonkers,Yonkers Firefighters Local 628,,2024-06-30,,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,65
+city-of-yonkers,Yonkers Uniformed Fire Officers Association,,2024-06-30,,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,65
+city-of-yonkers,Teamsters Local 456 (white collar),,2025-06-30,in negotiation,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,65
+city-of-yonkers,SEIU Local 704B (library),,2024-06-30,,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,65
+yonkers-city-school-district,Civil Service Employees Association,,2027-06-30,,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,65
+yonkers-city-school-district,Yonkers Federation of Teachers,,2027-06-30,,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,65
+yonkers-city-school-district,Yonkers Council of Administrators,,2027-06-30,,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,65
+yonkers-city-school-district,Teamsters (white collar),,2025-06-30,in negotiation,2026-01-20,https://capmark.org/wp-content/uploads/2026/01/POS-City-of-Yonkers-2026ABCD-Bonds.pdf,65
+town-of-north-castle,"Highway - Civil Service Employees Association, Unit I",25,2021-12-31,,2021-04-22,https://capmark.org/wp-content/uploads/2021/04/POS-North-Castle-Town-2021-Bonds.pdf,22
+town-of-north-castle,"Town - Civil Service Employees Association, Unit II",34,2021-12-31,,2021-04-22,https://capmark.org/wp-content/uploads/2021/04/POS-North-Castle-Town-2021-Bonds.pdf,22
+town-of-north-castle,"Library - Civil Service Employees Association, Unit III",8,2021-12-31,,2021-04-22,https://capmark.org/wp-content/uploads/2021/04/POS-North-Castle-Town-2021-Bonds.pdf,22
+town-of-north-castle,Police Benevolent Association,31,2023-12-31,,2021-04-22,https://capmark.org/wp-content/uploads/2021/04/POS-North-Castle-Town-2021-Bonds.pdf,22
