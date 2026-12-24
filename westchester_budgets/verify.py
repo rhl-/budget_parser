@@ -96,7 +96,7 @@ def check_data(data: Path) -> tuple[list[str], list[str]]:
         general[codes.get(r["beds_code"]), int(r["year"])] += float(r["amount"])
     for (code, year), amount in sorted(general.items(), key=str):
         if (code, year) in filings and amount > added[code, year, "expenditures", "all"] * 1.02:
-            errors.append(f"{places[code]["place"]} {year}: general fund {amount:,.0f} is more than all funds "
+            errors.append(f"{places[code]['place']} {year}: general fund {amount:,.0f} is more than all funds "
                           f"{added[code, year, 'expenditures', 'all']:,.0f}")
     return errors, notices
 
