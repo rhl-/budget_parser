@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "tax.html" import tax_section with context %}
 {% block title %}{{ page.title }}{% if not page.is_county %} | Westchester Budgets{% else %} budgets{% endif %}{% endblock %}
 {% block description %}Taxes, spending and budgets for {{ page.title }}, from public records.{% endblock %}
 {% macro change_cell(now, before) %}<td class="n">{{ (now - before) | short(true) }}</td><td class="n opt">{{ percent(now, before) if before else "new" }}</td>{% endmacro %}
@@ -26,41 +27,16 @@
 <p>Actual spending in {{ a.year }} was <strong>{{ a.total | money }}</strong>{% if a.compare %}, {{ moved(a.total, a.before_total) }} from the year before{% endif %}.</p>
 {% endif %}
 {% if page.is_county %}<p class="also">Choose a municipality from the menu to see its government and its schools.</p>{% endif %}
-{% if page.districts %}<p class="also">Schools: {% for d in page.districts %}<a href="{{ url(d.place) }}">{{ d.title }}</a>{{ ", " if not loop.last }}{% endfor %}</p>{% endif %}
+{% if page.overviews and not page.is_school %}<p class="also">See the government, schools and county together: {% for e in page.overviews %}<a href="{{ url(e.slug) }}">{{ e.label }}</a>{{ ", " if not loop.last }}{% endfor %}</p>{% endif %}
 {% if page.towns %}<p class="also">Residents also pay taxes to the {% for d in page.towns %}<a href="{{ url(d.place) }}">{{ d.title }}</a>{{ " or the " if not loop.last }}{% endfor %}{{ ", depending on where they live" if page.towns | length > 1 }}.</p>{% endif %}
-{% if page.serves %}<p class="also">Serves all or part of: {% for d in page.serves %}<a href="{{ url(d.place) }}">{{ d.title }}</a>{{ ", " if not loop.last }}{% endfor %}</p>{% endif %}
+{% if page.is_school and page.overviews %}<p class="also">Serves all or part of: {% for e in page.overviews %}<a href="{{ url(e.slug) }}">{{ e.label }}</a>{{ ", " if not loop.last }}{% endfor %}</p>{% endif %}
 </div>
 <main>
 
 {% if page.late %}
 <section class="band"><p><strong>The newest report in the state's files is for {{ page.last.year }}.</strong> Most places have reported later years.</p></section>
 {% endif %}
-{% if t %}
-<section class="band" id="tax" data-bills="{{ t.data }}">
-<h2>What a homeowner pays</h2>
-<div class="fields">
-{% if t.bills | length > 1 %}
-<p><label for="tax-place">Location</label><select id="tax-place">{% for x in t.bills %}<option value="{{ loop.index0 }}">{{ x.label }}</option>{% endfor %}</select></p>
-{% endif %}
-<p><label for="home-value">Market value of the home</label><input id="home-value" inputmode="numeric" autocomplete="off" value="{{ '{:,}'.format(t.value) }}"></p>
-</div>
-<p class="hero"><span id="tax-total">{{ t.total | dollars }}</span> <small>a year at {{ t.year }} rates</small></p>
-<div class="split" aria-hidden="true">
-{% for v in t.amounts %}<span class="s{{ loop.index }}" style="flex-grow:{{ '%.2f' | format(v / t.total * 100) }}">{{ '%.0f' | format(v / t.total * 100) }}%</span>{% endfor %}
-</div>
-<table>
-<thead><tr><th>Goes to</th><th class="n">This home</th><th class="n">Raised from <span id="tax-town">{{ t.bills[0].town }}</span></th></tr></thead>
-<tbody>
-{% for p in t.bills[0].parts %}
-<tr><th scope="row"><i class="s{{ loop.index }}"></i>{{ p.name }}</th><td class="n">{{ t.amounts[loop.index0] | dollars }}</td><td class="n"><span>{{ p.levy }}</span><small>{{ p.moved }}</small></td></tr>
-{% endfor %}
-</tbody>
-</table>
-<p class="note">An estimate before STAR and other exemptions, using the state's {{ t.year }} full-value tax rates. Your bill uses the value on the assessment roll. Special districts are not included.{% if t.has_town %} Town figures are for homes outside a village. Homes in a village also pay village tax, and may pay a different town rate.{% endif %}</p>
-</section>
-{% elif not page.is_county and (page.districts or page.serves) %}
-<section class="band"><h2>What a homeowner pays</h2><p>There is no estimate here yet, because the state's tax rate table does not include village taxes.</p></section>
-{% endif %}
+{{ tax_section(page) }}
 
 {% if b %}
 <section class="band" id="budget">

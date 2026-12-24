@@ -3,7 +3,7 @@
 
   const menu = document.getElementById("menu");
   const button = document.getElementById("menu-button");
-  const entries = [...menu.querySelectorAll("details")];
+  const entries = [...menu.querySelectorAll(".entry, details")];
   button.addEventListener("click", () => {
     button.setAttribute("aria-expanded", menu.classList.toggle("shown"));
   });
@@ -11,17 +11,23 @@
     const text = event.target.value.trim().toLowerCase();
     for (const entry of entries) entry.hidden = !entry.textContent.toLowerCase().includes(text);
   });
+  const towns = entries.filter(e => e.matches(".entry"));
+  const setOpen = (entry, open) => {
+    entry.classList.toggle("open", open);
+    entry.querySelector("button").setAttribute("aria-expanded", open);
+  };
+  for (const entry of towns) entry.querySelector("button").addEventListener("click", () => setOpen(entry, !entry.matches(".open")));
   // A district can serve several towns: keep open the one the reader came from.
-  const label = entry => entry.querySelector("summary").textContent;
+  const label = entry => entry.querySelector(".name").textContent;
   try {
-    const chosen = entries.find(e => label(e) === sessionStorage.getItem("place") && e.querySelector("[aria-current]"));
-    if (chosen) for (const entry of entries) entry.open = entry === chosen;
+    const chosen = towns.find(e => label(e) === sessionStorage.getItem("place") && e.querySelector("[aria-current]"));
+    if (chosen) for (const entry of towns) setOpen(entry, entry === chosen);
     menu.addEventListener("click", event => {
-      const entry = event.target.closest("a") && event.target.closest("details");
+      const entry = event.target.closest("a") && event.target.closest(".entry");
       if (entry) sessionStorage.setItem("place", label(entry));
     });
   } catch { /* storage can be turned off; the first town stays open */ }
-  const current = menu.querySelector("details[open] [aria-current]");
+  const current = menu.querySelector(".open [aria-current], details[open] [aria-current]");
   if (current && menu.scrollHeight > menu.clientHeight) menu.scrollTop = current.offsetTop - menu.clientHeight / 2;
 
   const tax = document.getElementById("tax");
@@ -34,6 +40,11 @@
       const bill = bills[where ? where.value : 0];
       const rates = bill.parts.reduce((sum, part) => sum + part.rate, 0);
       bill.parts.forEach((part, i) => {
+        if (!rows.length) {  // a page about one government shows one figure
+          tax.querySelector(".levy").textContent = part.levy;
+          tax.querySelector(".moved").textContent = part.moved && ", " + part.moved + " from the year before";
+          return;
+        }
         const [name, mine, raised] = rows[i].cells, share = part.rate / rates * 100;
         name.lastChild.data = part.name;
         mine.textContent = dollars(amount() / 1000 * part.rate);

@@ -97,8 +97,8 @@ def category(code: str) -> str:
     return next(name for prefix, name in SCHOOL_CATEGORIES if code.startswith(prefix))
 
 
-def tax_bills(levies: pl.DataFrame, pairs: list[tuple[dict, dict]]) -> dict | None:
-    """Rates for each pair of town and school district a reader can choose from."""
+def tax_bills(levies: pl.DataFrame, pairs: list[tuple[dict, dict]], only: str | None = None) -> dict | None:
+    """Rates for each pair of town and school district a reader can choose from, or one government's own tax."""
     bills = []
     for town, school in pairs:
         rows = levies.filter(
@@ -107,7 +107,9 @@ def tax_bills(levies: pl.DataFrame, pairs: list[tuple[dict, dict]]) -> dict | No
             & (pl.col("rate_basis") == "Full Value")
         ).sort("fiscal_year_ending").tail(2).to_dicts()
         keys = (("school", "Schools"), ("municipal", KINDS[town["kind"]]), ("county", "County"))
-        if town["place"] in NO_TAX_ESTIMATE or not rows or not all(rows[-1][f"{k}_rate"] for k, _ in keys):
+        if only:
+            keys = tuple(k for k in keys if k[0] == only)
+        if (town["place"] in NO_TAX_ESTIMATE and only != "school") or not rows or not all(rows[-1][f"{k}_rate"] for k, _ in keys):
             continue
         now = rows[-1]
         before = next((r for r in rows if r["fiscal_year_ending"] == now["fiscal_year_ending"] - 1), None)
@@ -116,15 +118,17 @@ def tax_bills(levies: pl.DataFrame, pairs: list[tuple[dict, dict]]) -> dict | No
             levy, old = now[f"{key}_levy"], before and before[f"{key}_levy"]
             parts.append({"name": name, "rate": now[f"{key}_rate"], "levy": short(levy),
                           "moved": moved(levy, old) if old else ""})
-        bills.append({"label": f"{town['name']}, {school['title']}", "town": town["base"],
+        bills.append({"label": town["name"] if only else f"{town['name']}, {school['title']}", "town": town["base"],
                       "year": now["fiscal_year_ending"], "size": now["school_levy"], "parts": parts})
     if not bills:
         return None
     newest = max(b["year"] for b in bills)
     bills = sorted((b for b in bills if b["year"] == newest), key=lambda b: -b["size"])
+    if only == "municipal":
+        bills = bills[:1]  # a government charges one rate, whichever school district the home is in
     first = [p["rate"] * HOME_VALUE / 1000 for p in bills[0]["parts"]]
     return {"year": newest, "bills": bills, "value": HOME_VALUE, "amounts": first, "total": sum(first),
-            "has_town": any(b["parts"][1]["name"] == "Town" for b in bills), "data": json.dumps(bills)}
+            "has_town": any(p["name"] == "Town" for b in bills for p in b["parts"]), "data": json.dumps(bills)}
 
 
 def history(filings: pl.DataFrame, code: str) -> list[dict]:
@@ -321,7 +325,7 @@ def menu(places: dict, districts: dict[str, list[str]]) -> list[dict]:
         label = place["base"]
         if names[label] > 1 and not shared:
             label += f" ({place['kind']})"
-        entry = entries.setdefault(label, {"label": label, "governments": [], "schools": []})
+        entry = entries.setdefault(label, {"label": label, "slug": slug(label), "governments": [], "schools": []})
         entry["governments"].append({"place": place["place"], "label": f"{KINDS[place['kind']]} government"})
         for school in districts[place["place"]]:
             if school not in [s["place"] for s in entry["schools"]]:
@@ -393,6 +397,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
     env.globals.update(percent=percent, moved=moved, fetched=max(s["fetched"] for s in sources.values()),
                        menu=entries, others=others, url=lambda slug_: "index.html" if slug_ == county["place"] else f"{slug_}.html")
 
+    pages = {}
     for slug_, place in places.items():
         is_school = place["kind"] == "school"
         if is_school:
@@ -418,11 +423,11 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
             towns = [towns_by_code[place["muni_code"][4:7]]] + ([ALSO_IN[slug_]] if slug_ in ALSO_IN else [])
         page = {
             "slug": slug_, "title": place["title"], "place": place, "is_school": is_school,
-            "is_county": place is county, "districts": [places[d] for d in districts.get(slug_, [])],
-            "serves": [places[m] for m in serves], "towns": [places[t] for t in towns],
+            "is_county": place is county, "towns": [places[t] for t in towns],
             "entries": [e["label"] for e in entries
                         if slug_ in [x["place"] for x in e["governments"] + e["schools"]]],
-            "tax": tax_bills(levies, pairs), "documents": docs,
+            "overviews": [e for e in entries if slug_ in [x["place"] for x in e["governments"] + e["schools"]]],
+            "tax": tax_bills(levies, pairs, "school" if is_school else "municipal"), "documents": docs,
             "budget": school_budget(data, slug_, read[0]) if read and is_school else None,
             "adopted": None if is_school else municipal_budget(data, slug_, municipal),
             "actual": actual_spending(finances, place["muni_code"]),
@@ -433,7 +438,21 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
             "late": years[-1]["year"] < comptroller_year(filings),
             "comparison": comparison(places, histories) if place is county else None,
         }
+        pages[slug_] = page
         (out / env.globals["url"](slug_)).write_text(env.get_template("place.html").render(page=page))
+
+    for entry in entries:
+        if entry["slug"] in places:
+            raise ValueError(f"{entry['slug']} names both an overview and a place")
+        own = [x["place"] for x in entry["governments"]]
+        schools = [x["place"] for x in entry["schools"]]
+        towns = [t["place"] for g in own for t in pages[g]["towns"]]
+        pairs = [(places[g], places[d]) for g in own if places[g]["tax_swis_prefix"] for d in districts[g]]
+        rows = [{"place": places[p], "budget": pages[p]["budget"] or pages[p]["adopted"], "last": pages[p]["last"]}
+                for p in [*own, *towns, *schools, county["place"]]]
+        page = {"slug": entry["slug"], "title": entry["label"], "entries": [entry["label"]], "overviews": [entry],
+                "is_school": False, "is_county": False, "tax": tax_bills(levies, pairs), "rows": rows}
+        (out / env.globals["url"](entry["slug"])).write_text(env.get_template("overview.html").render(page=page))
 
 
 def comptroller_year(filings: pl.DataFrame) -> int:

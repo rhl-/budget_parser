@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% from "tax.html" import tax_section with context %}
+{% block title %}{{ page.title }} | Westchester Budgets{% endblock %}
+{% block description %}The local government, schools and county that {{ page.title }} residents pay for, from public records.{% endblock %}
+{% block body %}
+{% set t = page.tax %}
+<div class="title band">
+<h1>{{ page.title }}</h1>
+{% if t %}
+<p>A {{ t.value | dollars }} home{% if t.bills | length > 1 %} in the {{ t.bills[0].label }} area{% endif %} pays about <strong>{{ t.total | dollars }}</strong> a year in property tax. Schools get {{ '%.0f' | format(t.amounts[0] / t.total * 100) }}% of it.</p>
+{% else %}
+<p>The local government, schools and county that residents pay for.</p>
+{% endif %}
+</div>
+<main>
+{{ tax_section(page) }}
+<section class="band" id="bodies">
+<h2>Who spends the money</h2>
+<table>
+<thead><tr><th>Budget</th><th class="n">Newest budget here</th><th class="n">Actual spending</th></tr></thead>
+<tbody>
+{% for r in page.rows %}
+<tr><th scope="row"><a href="{{ url(r.place.place) }}">{{ r.place.title }}</a></th><td class="n">{% if r.budget %}{{ r.budget.total | short }}<small>{{ r.budget.year }}{{ " general fund" if r.place.kind != "school" }}</small>{% else %}<small>not here yet</small>{% endif %}</td><td class="n">{{ r.last.total_expenditures | short }}<small>{{ r.last.year }}</small></td></tr>
+{% endfor %}
+</tbody>
+</table>
+<p class="note">Totals are for each whole government or district, which can cover more than {{ page.title }}. The county serves all of Westchester. Actual spending includes building projects and grants, so it is usually larger than a yearly budget. Choose a name for the details.</p>
+</section>
+<section class="band" id="documents">
+<h2>Sources</h2>
+<ul>
+{% if t %}<li>Tax rates and levies: <a href="https://data.ny.gov/d/iq85-sdzs">Open NY</a></li>{% endif %}
+<li>Actual spending: <a href="https://wwe1.osc.state.ny.us/localgov/findata/financial-data-for-local-governments.cfm">State Comptroller</a></li>
+<li>Budgets: linked from each page above</li>
+</ul>
+</section>
+</main>
+{% endblock %}

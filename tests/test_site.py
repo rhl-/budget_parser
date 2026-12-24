@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 from urllib.error import HTTPError
 
@@ -19,8 +20,6 @@ def built(tmp_path_factory):
 
 
 def test_every_local_link_exists(built):
-    import re
-
     for page in built.glob("*.html"):
         for link in re.findall(r'(?:href|src)="([^"#]+)', page.read_text()):
             assert link.startswith("https://") or (built / link).exists(), link
@@ -42,6 +41,20 @@ def test_pages_say_which_budget_they_show(built):
     assert "The adopted budget is not on this site yet" in (built / "city-of-white-plains.html").read_text()
 
 
+def test_each_page_keeps_to_its_own_government(built):
+    def section(name):
+        text = (built / f"{name}.html").read_text()
+        return text[text.index('id="tax"'):text.index("</section>", text.index('id="tax"'))]
+
+    overview, schools, city = section("new-rochelle"), section(SCHOOL), section("city-of-new-rochelle")
+    assert all(name in overview for name in ("Schools", "City", "County"))
+    names = [re.findall(r"&#34;name&#34;: &#34;(.*?)&#34;", text) for text in (overview, schools, city)]
+    assert names == [["Schools", "City", "County"], ["Schools"], ["City"]]
+    assert "in school tax" in schools and "in city tax" in city
+    whole = (built / "new-rochelle.html").read_text()
+    assert all(f'href="{link}"' in whole for link in ("city-of-new-rochelle.html", f"{SCHOOL}.html", "index.html"))
+
+
 @pytest.mark.parametrize("value, text", [
     (359_468_597, "$359.5 million"), (999_960, "$1.0 million"), (999_949, "$999,949"), (-2_062_731, "-$2.1 million"), (0, "$0"),
 ])
@@ -61,8 +74,6 @@ def test_only_the_newest_year_may_be_missing(monkeypatch):
 
 def test_menu_reaches_every_place_once(built):
     import csv
-    import re
-
     menu = re.search(r"<nav.*?</nav>", (built / "index.html").read_text(), re.S)[0]
     linked = re.findall(r'href="([^"]+)\.html"', menu)
     with (ROOT / "data/places.csv").open() as handle:
@@ -71,6 +82,7 @@ def test_menu_reaches_every_place_once(built):
         assert (built / ("index.html" if kind == "county" else f"{place}.html")).exists()
         if kind in ("city", "town", "village"):
             assert linked.count(place) == 1, place
+            assert (built / f"{linked[linked.index(place) - 1]}.html").exists()
         elif kind == "school":
             assert place in linked, place
 

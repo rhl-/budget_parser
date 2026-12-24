@@ -1,0 +1,34 @@
+{% macro tax_section(page) %}
+{% set t = page.tax %}
+{% if t %}
+{% set one = t.bills[0].parts | length == 1 %}
+<section class="band" id="tax" data-bills="{{ t.data }}">
+<h2>{% if not one %}What a homeowner pays{% elif page.is_school %}What a homeowner pays in school tax{% else %}What a homeowner pays in {{ t.bills[0].parts[0].name | lower }} tax{% endif %}</h2>
+<div class="fields">
+{% if t.bills | length > 1 %}
+<p><label for="tax-place">Location</label><select id="tax-place">{% for x in t.bills %}<option value="{{ loop.index0 }}">{{ x.label }}</option>{% endfor %}</select></p>
+{% endif %}
+<p><label for="home-value">Market value of the home</label><input id="home-value" inputmode="numeric" autocomplete="off" value="{{ '{:,}'.format(t.value) }}"></p>
+</div>
+<p class="hero"><span id="tax-total">{{ t.total | dollars }}</span> <small>a year at {{ t.year }} rates</small></p>
+{% if one %}
+<p><span id="tax-town">{{ t.bills[0].town }}</span> property owners pay <span class="levy">{{ t.bills[0].parts[0].levy }}</span> in all<span class="moved">{{ ", " ~ t.bills[0].parts[0].moved ~ " from the year before" if t.bills[0].parts[0].moved }}</span>.</p>
+{% else %}
+<div class="split" aria-hidden="true">
+{% for v in t.amounts %}<span class="s{{ loop.index }}" style="flex-grow:{{ '%.2f' | format(v / t.total * 100) }}">{{ '%.0f' | format(v / t.total * 100) }}%</span>{% endfor %}
+</div>
+<table>
+<thead><tr><th>Goes to</th><th class="n">This home</th><th class="n">Raised from <span id="tax-town">{{ t.bills[0].town }}</span></th></tr></thead>
+<tbody>
+{% for p in t.bills[0].parts %}
+<tr><th scope="row"><i class="s{{ loop.index }}"></i>{{ p.name }}</th><td class="n">{{ t.amounts[loop.index0] | dollars }}</td><td class="n"><span class="levy">{{ p.levy }}</span><small class="moved">{{ p.moved }}</small></td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+<p class="note">An estimate before STAR and other exemptions, using the state's {{ t.year }} full-value tax rates. Your bill uses the value on the assessment roll. {% if one %}Other property taxes are not included.{% if page.overviews | length == 1 %} See <a href="{{ url(page.overviews[0].slug) }}">the whole tax bill</a>.{% endif %}{% else %}Special districts are not included.{% endif %}{% if t.has_town %} Town figures are for homes outside a village. Homes in a village also pay village tax, and may pay a different town rate.{% endif %}</p>
+</section>
+{% elif not page.is_county %}
+<section class="band"><h2>What a homeowner pays</h2><p>There is no estimate here yet, because the state's tax rate table does not include village taxes.</p></section>
+{% endif %}
+{% endmacro %}

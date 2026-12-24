@@ -14,9 +14,10 @@
 <p><label for="menu-search">Find a municipality</label><input id="menu-search" type="search" autocomplete="off"></p>
 <a class="county" href="index.html"{% if page.is_county %} aria-current="page"{% endif %}>Westchester County</a>
 {% for e in menu %}
-<details{% if page.entries and e.label == page.entries[0] %} open{% endif %}><summary>{{ e.label }}</summary>
+{% set open = page.entries and e.label == page.entries[0] %}
+<div class="entry{{ " open" if open }}"><a class="name" href="{{ url(e.slug) }}"{% if e.slug == page.slug %} aria-current="page"{% endif %}>{{ e.label }}</a><button aria-label="Pages for {{ e.label }}" aria-expanded="{{ "true" if open else "false" }}"></button><div class="pages">
 {% for x in e.governments + e.schools %}<a href="{{ url(x.place) }}"{% if x.place == page.slug %} aria-current="page"{% endif %}>{{ x.label }}</a>
-{% endfor %}</details>
+{% endfor %}</div></div>
 {% endfor %}
 <details{% if page.is_school and not page.entries %} open{% endif %}><summary>Special school districts</summary>
 {% for x in others %}<a href="{{ url(x.place) }}"{% if x.place == page.slug %} aria-current="page"{% endif %}>{{ x.label }}</a>
