@@ -21,9 +21,8 @@ def test_only_the_table_of_employers_is_read():
     rows = payroll.rows(page(["Mid-Hudson", "Cities", "New Rochelle", "General Employee", "1,348", "$81,903"],
                              ["Mid-Hudson", "Towns", "Scarsdale", "General Employee", "272", "$58,829"],
                              ["Long Island", "Towns", "Scarsdale", "General Employee", "5", "$1"]))
-    assert payroll.read(rows, 2025, PLACES) == [
-        {"government": "city-of-new-rochelle", "year": 2025, "group": "General Employee", "employees": 1348, "average_pay": 81903.0},
-        {"government": "town-of-scarsdale", "year": 2025, "group": "General Employee", "employees": 272, "average_pay": 58829.0}]
+    assert [(r["government"], r["group"], r["employees"], r["average_pay"]) for r in payroll.read(rows, 2025, PLACES)] == [
+        ("city-of-new-rochelle", "General Employee", 1348, 81903.0), ("town-of-scarsdale", "General Employee", 272, 58829.0)]
     assert payroll.rows("<table><tr><th>Name</th></tr></table>") is None
 
 
@@ -32,9 +31,12 @@ def test_a_missing_place_is_an_error():
         payroll.read([["Mid-Hudson", "Cities", "New Rochelle", "General Employee", "1", "$1"]], 2025, PLACES)
 
 
-def test_the_chart_holds_the_same_table():
-    line = "Mid-Hudson\tCities\tNew Rochelle\tGeneral Employee\t348\t$81,903"
-    assert payroll.chart_rows("\t".join(payroll.HEADING) + "\n" + line) == [line.split("\t")]
+def test_the_chart_gives_everyone_and_police_and_fire():
+    head = 'Government,Type,County,Region,Employees,Total Pay,Average Pay,Median Pay,"Share Paid $100,000+","Paid more than $250,000",Police/Fire Employees,Police/Fire Average'
+    text = head + "\nCity of New Rochelle,City,Westchester,Mid-Hudson,10,1000,100,90,5.5,1,4,175\nVillage of X,Village,Nassau,Long Island,1,1,1,1,0,0,0,0"
+    rows = payroll.read_chart(payroll.chart_rows(text), 2026, PLACES[:1])
+    assert [(r["group"], r["employees"], r["average_pay"], r["total_pay"]) for r in rows] == [
+        ("Everyone", 10, 100.0, 1000.0), ("Police/Fire", 4, 175.0, None), ("General Employee", 6, 50.0, None)]
     with pytest.raises(ValueError, match="columns"):
         payroll.chart_rows("Name,Pay\nx,1")
 
@@ -50,5 +52,8 @@ def test_pay_keeps_its_own_dates_and_employer():
     # One entry covers Scarsdale's town and village, so both show it under the shared name.
     assert model.staff("village-of-scarsdale") == model.staff("town-of-scarsdale")
     assert {r["employer"] for r in model.staff("village-of-scarsdale")} == {"scarsdale"}
+    # Harrison's town and village shared an entry until 2025 and are listed apart from 2026.
+    harrison = {(r["employer"], r["period"].end.year) for r in model.staff("town-of-harrison")}
+    assert ("harrison", 2025) in harrison and ("town-of-harrison", 2026) in harrison and ("harrison", 2026) not in harrison
     # Rye's city, town and village are separate employers.
     assert not {r["employer"] for r in model.staff("town-of-rye")} & {r["employer"] for r in model.staff("city-of-rye")}

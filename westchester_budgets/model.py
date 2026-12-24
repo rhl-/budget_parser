@@ -302,20 +302,21 @@ class Model:
     def _read_payroll(self):
         """Employers report to the pension system for years ending March 31, whatever their own fiscal year is."""
         rows = read_csv(self.data / "payroll.csv")
-        listed = {r["government"] for r in rows}
+        listed = {(r["government"], r["year"]) for r in rows}
         self.payroll = []
         for r in rows:
             shared = next((m for m in self.municipalities.values() if r["government"] in m.governments and len(m.governments) > 1), None)
             # Where a town and village share the work and only one is listed, its entry cannot be split between them.
-            whole = shared and not all(g in listed for g in shared.governments)
+            whole = shared and not all((g, r["year"]) in listed for g in shared.governments)
             self.payroll.append({"employer": shared.id if whole else r["government"], "period": Period.ending(int(r["year"]), 3),
-                                 "group": r["group"], "employees": int(r["employees"]), "average_pay": float(r["average_pay"])})
+                                 "group": r["group"], "employees": int(r["employees"]), "average_pay": float(r["average_pay"]),
+                                 **{k: float(r[k]) if r[k] else None for k in ("total_pay", "median_pay", "percent_100k", "over_250k")}})
 
     # Questions the rest of the code may ask
 
     def staff(self, government: str) -> list[dict]:
         """Everyone on a government's payroll, by year and group, the newest first."""
-        names = {government} | {m.id for m in self.municipalities.values() if government in m.governments}
+        names = {government} | {m.id for m in self.municipalities.values() if government in m.governments and len(m.governments) > 1}
         return sorted((r for r in self.payroll if r["employer"] in names), key=lambda r: (r["period"].end, r["employees"]), reverse=True)
 
     @property

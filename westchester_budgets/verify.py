@@ -134,14 +134,16 @@ def expected(data: Path) -> dict[str, float]:
         out[f"budget|{path.parent.name}|20{path.stem[-2:]}"] = sum(
             float(r["amount"]) for r in _read(path) if r["side"] == "expense" and r["fund"] in GENERAL_FUNDS)
     listed = _read(data / "payroll.csv")
-    employers = {r["government"] for r in listed}
+    employers = {(r["government"], r["year"]) for r in listed}
     pairs = {f"{kind}-of-{b}": b for b in towns if f"village-of-{b}" in latest for kind in ("town", "village")
              if latest[f"town-of-{b}"][1]["population"] == latest[f"village-of-{b}"][1]["population"]}
     for r in listed:
         base = pairs.get(r["government"])
-        whole = base and not {f"town-of-{base}", f"village-of-{base}"} <= employers
+        whole = base and not {(f"town-of-{base}", r["year"]), (f"village-of-{base}", r["year"])} <= employers
         name = f"{base if whole else r['government']}|{r['year']}|{r['group']}"
         out[f"people|{name}"], out[f"pay|{name}"] = int(r["employees"]), float(r["average_pay"])
+        if r["total_pay"]:
+            out[f"totalpay|{name}"], out[f"medianpay|{name}"] = float(r["total_pay"]), float(r["median_pay"])
     return out
 
 

@@ -156,6 +156,7 @@
 {% endfor %}
 </tbody>
 </table>
+{% if w.whole %}<p>Everyone together: <span data-fact="people|{{ w.employer }}|{{ w.end }}|Everyone">{{ '{:,}'.format(w.whole.employees) }}</span> people were paid <span data-fact="totalpay|{{ w.employer }}|{{ w.end }}|Everyone">{{ w.whole.total_pay | dollars }}</span> in all. Half of them were paid less than <span data-fact="medianpay|{{ w.employer }}|{{ w.end }}|Everyone">{{ w.whole.median_pay | dollars }}</span>.</p>{% endif %}
 <p class="note">Pay from {{ w.dates }}, the state pension system's year, which is not this government's fiscal year. It counts full-time and part-time workers in the pension system and includes overtime, but not health insurance or pension costs.{% if w.shared %} The report has one entry for {{ page.place.base }}, so these figures may cover both the town and the village.{% endif %}</p>
 </section>
 {% endif %}

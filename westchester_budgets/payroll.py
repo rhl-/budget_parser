@@ -21,7 +21,11 @@ CHART = re.compile(r'<iframe[^>]*title="Pay at every local government[^"]*"[^>]*
 HEADING = ["Region", "Municipality Type", "Municipality", "Employee Type", "Employee Count", "Average Pay"]
 REGION = "Mid-Hudson"
 KINDS = {"Counties": "county", "Cities": "city", "Towns": "town", "Villages": "village"}
-SCHEMA = {"government": pl.String, "year": pl.Int32, "group": pl.String, "employees": pl.Int64, "average_pay": pl.Float64}
+EVERYONE = "Everyone"  # the whole payroll; only reports from 2026 on give it
+CHART_COLUMNS = {"Government", "Type", "County", "Employees", "Total Pay", "Average Pay", "Median Pay", "Share Paid $100,000+",
+                 "Paid more than $250,000", "Police/Fire Employees", "Police/Fire Average"}
+SCHEMA = {"government": pl.String, "year": pl.Int32, "group": pl.String, "employees": pl.Int64, "average_pay": pl.Float64,
+          "total_pay": pl.Float64, "median_pay": pl.Float64, "percent_100k": pl.Float64, "over_250k": pl.Int64}
 
 
 def address(year: int) -> str:
@@ -58,27 +62,59 @@ def rows(html: str) -> list[list[str]] | None:
     return next((t[1:] for t in parser.tables if t and t[0] == HEADING), None)
 
 
-def chart_rows(text: str) -> list[list[str]]:
-    """The same table from the data behind a chart."""
-    table = list(csv.reader(io.StringIO(text), delimiter="\t" if "\t" in text.splitlines()[0] else ","))
-    if table[0] != HEADING:
-        raise ValueError(f"the chart's columns are {table[0]}")
-    return table[1:]
+def chart_rows(text: str) -> list[dict]:
+    """The employers behind a chart. Reports from 2026 on give the whole payroll and its police and fire part."""
+    table = list(csv.DictReader(io.StringIO(text)))
+    if not table or not CHART_COLUMNS <= table[0].keys():
+        raise ValueError(f"the chart's columns are {list(table[0]) if table else []}")
+    return table
+
+
+def _places(places: list[dict]) -> dict[tuple[str, str], str]:
+    return {(p["kind"], re.sub(r"^\w+ of ", "", p["name"], flags=re.I).lower()): p["place"] for p in places if p["kind"] != "school"}
+
+
+def _check_all_found(out: list[dict], year: int, places: list[dict]) -> None:
+    """Some town and village pairs have one entry between them, so one of the two may be missing, but never both."""
+    missing = {p["place"].split("-of-")[1] for p in places if p["kind"] != "school"} - {r["government"].split("-of-")[1] for r in out}
+    if missing:
+        raise ValueError(f"{year}: no pay found for {sorted(missing)}")
+
+
+def _row(government: str, year: int, group: str, employees: int, average: float, **more) -> dict:
+    return dict.fromkeys(SCHEMA) | {"government": government, "year": year, "group": group, "employees": employees, "average_pay": average} | more
+
+
+def read_chart(table: list[dict], year: int, places: list[dict]) -> list[dict]:
+    known, out = _places(places), []
+    for r in table:
+        if r["County"] != "Westchester":
+            continue
+        kind = r["Type"].lower()
+        place = known[kind, re.sub(r"^\w+ of | county$", "", r["Government"], flags=re.I).lower()]
+        everyone, total = int(r["Employees"]), float(r["Total Pay"])
+        uniformed = int(r["Police/Fire Employees"] or 0)
+        uniformed_average = float(r["Police/Fire Average"] or 0)
+        out.append(_row(place, year, EVERYONE, everyone, float(r["Average Pay"]), total_pay=total, median_pay=float(r["Median Pay"]),
+                        percent_100k=float(r["Share Paid $100,000+"]), over_250k=int(r["Paid more than $250,000"] or 0)))
+        if uniformed:
+            out.append(_row(place, year, "Police/Fire", uniformed, uniformed_average))
+        if everyone > uniformed:
+            # The chart leaves general employees out; they are everyone who is not police or fire.
+            out.append(_row(place, year, "General Employee", everyone - uniformed,
+                            float(round((total - uniformed * uniformed_average) / (everyone - uniformed)))))
+    _check_all_found(out, year, places)
+    return out
 
 
 def read(table: list[list[str]], year: int, places: list[dict]) -> list[dict]:
-    known = {(p["kind"], re.sub(r"^\w+ of ", "", p["name"], flags=re.I).lower()): p["place"] for p in places if p["kind"] != "school"}
+    known = _places(places)
     out = []
     for region, kind, name, group, employees, pay in table:
         place = known.get((KINDS.get(kind), name.lower()))
         if region == REGION and place and employees.replace(",", "") != "0":
-            out.append({"government": place, "year": year, "group": group, "employees": int(employees.replace(",", "")),
-                        "average_pay": float(re.sub(r"[$,]", "", pay))})
-    # Harrison, Mount Kisco and Scarsdale have one entry for a town and village, so two of a pair can be missing.
-    bases = {p["place"].split("-of-")[1] for p in places if p["kind"] != "school"}
-    missing = bases - {r["government"].split("-of-")[1] for r in out}
-    if missing:
-        raise ValueError(f"{year}: no pay found for {sorted(missing)}")
+            out.append(_row(place, year, group, int(employees.replace(",", "")), float(re.sub(r"[$,]", "", pay))))
+    _check_all_found(out, year, places)
     return out
 
 

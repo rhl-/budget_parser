@@ -307,13 +307,14 @@ def actual_spending(model: Model, government: str) -> dict:
 
 def staffing(model: Model, government: str) -> dict | None:
     """The newest year of staff counts and average pay, next to the year before when it is on file and grouped the same way."""
-    rows = model.staff(government)
+    rows = [r for r in model.staff(government) if r["group"] != "Everyone"]
     if not rows:
         return None
     now = [r for r in rows if r["period"] == rows[0]["period"]]
-    before = {r["group"]: r for r in rows if now[0]["period"].follows(r["period"])}
+    before = {r["group"]: r for r in rows if now[0]["period"].follows(r["period"]) and r["employer"] == now[0]["employer"]}
     compare = before.keys() == {r["group"] for r in now}
-    return {"dates": now[0]["period"].dates, "end": now[0]["period"].end.year, "employer": now[0]["employer"],
+    whole = next((r for r in model.staff(government) if r["group"] == "Everyone" and r["period"] == now[0]["period"]), None)
+    return {"whole": whole, "dates": now[0]["period"].dates, "end": now[0]["period"].end.year, "employer": now[0]["employer"],
             "shared": now[0]["employer"] != government, "before_dates": compare and next(iter(before.values()))["period"].dates,
             "groups": [{"name": PAY_GROUPS[r["group"]], "group": r["group"], "employees": r["employees"], "average_pay": r["average_pay"],
                         "before": before[r["group"]] if compare else None} for r in now]}

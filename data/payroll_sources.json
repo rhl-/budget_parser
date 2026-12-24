@@ -2,31 +2,37 @@
  "payroll/2020.html": {
   "url": "https://www.empirecenter.org/what-they-make-2019-20/",
   "fetched": "2026-12-24",
-  "bytes": 689312,
-  "sha256": "df81851000707f58aaef1489f0068a64297ac5407a74763f016b468109d1e090"
+  "bytes": 689314,
+  "sha256": "6b7c5c2ce6d7ce72b9a71cd7038b9b3ff38b7fb0167e1ad6562490fde16a0fcd"
  },
  "payroll/2023.html": {
   "url": "https://www.empirecenter.org/publications/what-they-make-2023/",
   "fetched": "2026-12-24",
-  "bytes": 671213,
-  "sha256": "5d0c49668ce84077aa7af4d7c961f25b1b7c6bc646472768677252bd3b26a71c"
+  "bytes": 671211,
+  "sha256": "7cfd14fa0addd5f7456330c0ad59ad1d7b6ef922202d5cccf24968c004b5c667"
  },
  "payroll/2024.html": {
   "url": "https://www.empirecenter.org/publications/what-they-make-2024/",
   "fetched": "2026-12-24",
-  "bytes": 683360,
-  "sha256": "dc74c2dc25acaff2d20e1268427cd4f75adbf2c65e2da6d7246f16606d44add1"
+  "bytes": 683361,
+  "sha256": "a5afbd96773454f0cd6018bf0a0337cbc038f87c10877a016d560c1c64a3b3e5"
  },
  "payroll/2025.html": {
   "url": "https://www.empirecenter.org/publications/what-they-make-2025/",
   "fetched": "2026-12-24",
   "bytes": 684933,
-  "sha256": "e99c7ea9fcb6c5f998a6bcb2a3ca85ae11da5396713b5e2f76e83c8f82c7e8f0"
+  "sha256": "e4643cc7e403eee1d10c808f6e9ed5733c980464924c5bdc84ebbd966830cf9c"
+ },
+ "payroll/2026.csv": {
+  "url": "https://datawrapper.dwcdn.net/EuuwC/8/dataset.csv",
+  "fetched": "2026-12-24",
+  "bytes": 133627,
+  "sha256": "04f09a84acf2487df4c945a7267284fda086a0ace8edc5ba3d88fb5a509a4d9d"
  },
  "payroll/2026.html": {
   "url": "https://www.empirecenter.org/publications/what-they-make-2026/",
   "fetched": "2026-12-24",
   "bytes": 272917,
-  "sha256": "089546c3cc7b0b8526e6da2c2727faa9fe90c63feff42e2011cbc670fd1eb432"
+  "sha256": "d2d7c0fced9611a14304702189038ee1f3ba926a53bcb8578c79011af3193bfb"
  }
 }

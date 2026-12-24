@@ -341,10 +341,12 @@ def pay(args) -> int:
         table = payroll.rows(page)
         if table is None and (chart := payroll.CHART.search(page)):
             try:
-                table = payroll.chart_rows(fetcher.get(f"payroll/{year}.csv", chart[1] + "dataset.csv")[0].read_text())
+                chart_file = fetcher.get(f"payroll/{year}.csv", chart[1] + "dataset.csv")[0]
             except urllib.error.URLError as error:
                 print(f"{year}: the chart's data could not be downloaded ({error}); it will be tried again next time")
                 continue
+            rows += payroll.read_chart(payroll.chart_rows(chart_file.read_text()), year, places)
+            continue
         if table is None:
             print(f"{year}: the report has no table of employers")
             continue
