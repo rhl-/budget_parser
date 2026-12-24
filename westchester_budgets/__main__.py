@@ -14,7 +14,7 @@ from urllib.error import HTTPError
 
 import polars as pl
 
-from . import boundaries, comptroller, finder, municipal_pdf, opendata, places, site, st3, websites as directory
+from . import boundaries, comptroller, finder, municipal_pdf, opendata, places, site, st3, staff, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -269,6 +269,32 @@ def accounts(args) -> int:
     return 0
 
 
+def _read_staff(job):
+    return staff.read(*job)
+
+
+def school_staff(args) -> int:
+    """Add the years of school staff counts not downloaded yet; each file is about 45 MB."""
+    fetcher = Fetcher(args.raw)
+    listing = pl.read_csv(args.out / "places.csv", infer_schema=False).drop_nulls("beds_code")
+    districts = {code[:6] for code in listing["beds_code"]}
+    target, record = args.out / "staff.csv", args.out / "staff_sources.json"
+    old = pl.read_csv(target, schema=staff.SCHEMA) if target.exists() else pl.DataFrame(schema=staff.SCHEMA)
+    page, _ = fetcher.get("staff/index.html", staff.PAGE)
+    links = {y: u for y, u in staff.links(page.read_text(errors="replace")).items() if y not in set(old["school_year"])}
+    fetcher.sources = json.loads(record.read_text()) if record.exists() else {}
+    if links:
+        with ThreadPoolExecutor(3) as pool:
+            paths = dict(zip(links, pool.map(lambda y: fetcher.get(f"staff/{y}.xlsx", links[y])[0], links)))
+        with ProcessPoolExecutor() as pool:
+            new = [row for rows in pool.map(_read_staff, [(p, y, districts) for y, p in paths.items()]) for row in rows]
+        old = staff.table(old.to_dicts() + new)
+        old.write_csv(target)
+        fetcher.write_sources(record)
+    print(f"staff: {len(old):,} rows, {len(links)} new years, {old['school_year'].min()} to {old['school_year'].max()}")
+    return 0
+
+
 def websites(args) -> int:
     """List every place's official website."""
     fetcher = Fetcher(args.raw)
@@ -350,6 +376,10 @@ def main() -> int:
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))
     p.set_defaults(run=accounts)
+    p = commands.add_parser("staff", help="download school staff counts and average pay")
+    p.add_argument("--raw", type=Path, default=Path("raw"))
+    p.add_argument("--out", type=Path, default=Path("data"))
+    p.set_defaults(run=school_staff)
     p = commands.add_parser("websites", help="list every place's official website")
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--data", type=Path, default=Path("data"))

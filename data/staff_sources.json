@@ -1,0 +1,56 @@
+{
+ "staff/2016-17.xlsx": {
+  "url": "https://www.p12.nysed.gov/irs/pmf/PersonnelMasterFileStatisticalRuns2016-17.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 35510670,
+  "sha256": "a674e335031fc46a9131ab7dd0e3e48bc4e582d3ff87bac7c7b1ce3e6f763d6b"
+ },
+ "staff/2017-18.xlsx": {
+  "url": "https://www.p12.nysed.gov/irs/pmf/PersonnelMasterFileStatisticalRuns2017-18.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 35858519,
+  "sha256": "9bead38bff2f810921a289b36eec7ba14a240316b151befd22f30fd70d71884b"
+ },
+ "staff/2018-19.xlsx": {
+  "url": "https://www.p12.nysed.gov/irs/pmf/PersonnelMasterFileStatisticalRuns2018-19.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 36016990,
+  "sha256": "9efef4c8ef6a665c289d0b760d16cabe0701c50b8fc7bfea28a386536ed3faba"
+ },
+ "staff/2019-20.xlsx": {
+  "url": "https://www.p12.nysed.gov/irs/pmf/personnel-master-file-statistical-run-2019-20.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 44157259,
+  "sha256": "b9fcd66019d13935a955fa171fd9f1a3453606d2aa98c3cc3939ca5fcc84167f"
+ },
+ "staff/2020-21.xlsx": {
+  "url": "https://www.p12.nysed.gov/irs/pmf/personnel-master-file-statistical-run-2020-21.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 44692244,
+  "sha256": "e542052ebc027bbea1f713ecd2e8ea4c578fdb5279b75cbe1a728f97458905ea"
+ },
+ "staff/2021-22.xlsx": {
+  "url": "https://www.p12.nysed.gov/irs/pmf/personnel-master-file-statistical-run-2021-22.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 45524609,
+  "sha256": "cbf02aae48e4505c1e3951ff9353e67507e83187039b1d8a35c0eda07854b92a"
+ },
+ "staff/2022-23.xlsx": {
+  "url": "https://www.p12.nysed.gov/irs/pmf/personnel-master-file-statistical-run-2022-23.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 46371938,
+  "sha256": "dd5457d23d5caec96d115c2e8e0f72ab7e9daea7cd26cb557ff7d80c7d9c49f3"
+ },
+ "staff/2023-24.xlsx": {
+  "url": "https://www.p12.nysed.gov/irs/pmf/personnel-master-file-statistical-run-2023-24.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 48006361,
+  "sha256": "7bb53255d28739ad6ead1afb88f5162a2bbcc0aec5f468f84ee59d76934fe7cb"
+ },
+ "staff/2024-25.xlsx": {
+  "url": "https://www.p12.nysed.gov/irs/pmf/personnel-master-file-statistical-run-2024-25.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 47725166,
+  "sha256": "fff89aaa45dd5d59785945187de427afa0f96836c43037ae77549d281e95ddda"
+ }
+}

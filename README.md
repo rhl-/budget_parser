@@ -27,6 +27,7 @@ pytest
 | `village_districts.csv` | School districts serving each village, by share of the village's area | County boundary maps |
 | `accounts/spending.csv` | School general fund spending by state account code, 2012 on | State Education Department, ST-3 |
 | `accounts/codes.csv` | The state's code dictionary, with the years each code was in use | State Education Department, ST-3 |
+| `staff.csv` | Teachers, administrators and other professional staff by job group, with average pay, 2016-17 on. Aides, custodians and office staff are not in it | State Education Department, Personnel Master File |
 | `budgets/` | Line items parsed from budget PDFs, with `report.json` on how each checked out | the PDFs in `documents.csv` |
 | `sources.json` | Address, date and fingerprint of every download | |
 | `problems.json` | Places where a state file does not add up to its own total | |

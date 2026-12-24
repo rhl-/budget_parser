@@ -16,6 +16,7 @@ jobs:
       - run: pip install -e .
       - run: python -m westchester_budgets data
       - run: python -m westchester_budgets accounts
+      - run: python -m westchester_budgets staff
       - name: Commit what changed
         run: |
           git config user.name "github-actions[bot]"
