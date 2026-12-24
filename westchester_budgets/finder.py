@@ -18,6 +18,7 @@ from dataclasses import dataclass, field
 from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
+from typing import Callable
 
 USER_AGENT = "westchester-budgets/0.1 (+https://github.com/rhl-/budget_parser)"
 WAIT = 1.0
@@ -201,17 +202,45 @@ class Browser:
         return self.robots[root].can_fetch(USER_AGENT, url)
 
 
-def page_score(url: str, text: str) -> int:
+def page_score(url: str, text: str, page_words=PAGE_WORDS) -> int:
     words = f"{text} {urllib.parse.urlsplit(url).path}"
-    return sum(points for pattern, points in PAGE_WORDS if re.search(pattern, words, re.I))
+    return sum(points for pattern, points in page_words if re.search(pattern, words, re.I))
 
 
-def explore(home: str, browser: Browser, start: str | None = None, max_pages=MAX_PAGES, max_seconds=MAX_SECONDS) -> tuple[list[dict], dict]:
-    """Return (links to budget documents, what happened)."""
+def wants_budget(text: str, link: str, on_page: bool) -> bool:
+    return names_budget(text, link) or (on_page and names_budget(f"budget {text}", link) and bool(budget_year(text, link))
+                                        and stage(f"{text} {link}") != "unlabeled")
+
+
+def describe_budget(text: str, link: str, heading: str) -> dict:
+    name = link.split("/")[-1]
+    return {
+        "budget_year": budget_year(text, urllib.parse.urlsplit(link).path.split("/")[-1], heading),
+        "stage": next((x for x in map(stage, (text, urllib.parse.unquote(name).replace("_", " "), heading)) if x != "unlabeled"),
+                      "unlabeled"),
+    }
+
+
+@dataclass(frozen=True)
+class Subject:
+    """What a visit looks for."""
+    page: re.Pattern  # names a page that is all about it
+    page_words: tuple  # points for links likely to lead there
+    document: re.Pattern  # addresses that are documents, not pages
+    wants: Callable[[str, str, bool], bool]  # (words, address, on such a page)
+    describe: Callable[[str, str, str], dict]  # (words, address, heading)
+
+
+BUDGETS = Subject(BUDGET, PAGE_WORDS, DOCUMENT, wants_budget, describe_budget)
+
+
+def explore(home: str, browser: Browser, start: str | None = None, max_pages=MAX_PAGES, max_seconds=MAX_SECONDS,
+            subject: Subject = BUDGETS) -> tuple[list[dict], dict]:
+    """Return (links to the subject's documents, what happened)."""
     started = time.monotonic()
     queue, seen, documents = [(-100, 0, home, "")], {home}, {}
     if start:
-        queue.append((-90, 1, start, "budget"))
+        queue.append((-90, 1, start, ""))
         seen.add(start)
     report = {"pages": 0, "status": "ok", "detail": "", "failed_pages": 0}
     sites = {site_of(home)}
@@ -230,20 +259,15 @@ def explore(home: str, browser: Browser, start: str | None = None, max_pages=MAX
         report["pages"] += 1
         if kind != "text/html" or site_of(final) not in sites:
             continue
-        on_budget_page = bool(BUDGET.search(f"{final} {url}"))
+        on_page = bool(subject.page.search(f"{final} {url}"))
         for link, text, heading in read_links(final, body.decode("utf-8", "replace")):
-            if DOCUMENT.search(link):
-                if names_budget(text, link) or (on_budget_page and names_budget(f"budget {text}", link) and budget_year(text, link)
-                                                and stage(f"{text} {link}") != "unlabeled"):
-                    documents.setdefault(link, {
-                        "url": link, "text": text[:200], "page": final,
-                        "budget_year": budget_year(text, urllib.parse.urlsplit(link).path.split("/")[-1], heading),
-                        "stage": next((x for x in map(stage, (text, urllib.parse.unquote(link.split('/')[-1]).replace("_", " "), heading))
-                                       if x != "unlabeled"), "unlabeled"),
-                    })
+            if subject.document.search(link):
+                if subject.wants(text, link, on_page):
+                    documents.setdefault(link, {"url": link, "text": text[:200], "page": final, **subject.describe(text, link, heading)})
             elif link not in seen and site_of(link) in sites and not SKIP_PAGE.search(link):
-                points = page_score(link, text) + (3 if on_budget_page else 0)
-                if points > (3 if on_budget_page else 0):
+                bonus = 3 if on_page else 0
+                points = page_score(link, text, subject.page_words) + bonus
+                if points > bonus:
                     seen.add(link)
                     heapq.heappush(queue, (-points, len(seen), link, text))
     return list(documents.values()), report
