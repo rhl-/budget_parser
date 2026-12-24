@@ -17,6 +17,8 @@ jobs:
       - run: pip install -e ".[test]"
       - run: python -m westchester_budgets websites
       - run: python -m westchester_budgets find
+      - run: python -m westchester_budgets contracts
+        continue-on-error: true  # the budget documents do not depend on it
       - name: Store new PDFs in releases
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
