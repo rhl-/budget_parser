@@ -35,6 +35,31 @@ def village_districts(fetcher: Fetcher, places: pl.DataFrame) -> pl.DataFrame:
     return match(_shapes(fetcher, MUNICIPALITIES, "NAME"), _shapes(fetcher, DISTRICTS, "DISTNAME"), places)
 
 
+def towns(fetcher: Fetcher, places: pl.DataFrame) -> pl.DataFrame:
+    return outside_villages(set(_shapes(fetcher, MUNICIPALITIES, "NAME")), places)
+
+
+def outside_villages(names: set[str], places: pl.DataFrame) -> pl.DataFrame:
+    """Whether each town has any land outside its villages. The map draws only that land under the town's name."""
+    left = {slug(n) for n in names}
+    for kind in ("city", "village"):
+        for place in places.filter(pl.col("kind") == kind)["place"]:
+            name = place.removeprefix(f"{kind}-of-")
+            found = next((n for n in (f"{name}-{kind}", name) if n in left), None)
+            if not found:
+                raise ValueError(f"{place} is not on the county map")
+            left.discard(found)
+    rows = []
+    for town in places.filter(pl.col("kind") == "town")["place"]:
+        name = town.removeprefix("town-of-")
+        mine = left & {name, f"{name}-town"}
+        left -= mine
+        rows.append({"town": town, "land_outside_villages": bool(mine)})
+    if left:
+        raise ValueError(f"the county map has places nobody claims: {sorted(left)}")
+    return pl.DataFrame(rows).sort("town")
+
+
 def match(municipalities: dict, districts: dict, places: pl.DataFrame) -> pl.DataFrame:
     schools = {school_key(r["name"]): r["place"] for r in places.iter_rows(named=True) if r["kind"] == "school"}
     areas = {slug(re.sub(r" Village$", "", name)): area for name, area in municipalities.items()}

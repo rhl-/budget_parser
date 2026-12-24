@@ -93,7 +93,7 @@ def test_menu_reaches_every_place_once(built):
 
 @pytest.mark.parametrize("place, words", [
     ("city-of-mount-vernon", "newest report in the state's files is for 2021"),
-    ("village-of-elmsford", "newest report in the state's files is for 2017"),
+    ("village-of-elmsford", "newest report in the state's files is for 2016-17"),
     ("village-of-mamaroneck", "Town of Rye"),
     ("village-of-tarrytown", "does not include village taxes"),
 ])
@@ -102,7 +102,7 @@ def test_pages_state_what_is_missing(built, place, words):
 
 
 def test_chart_breaks_where_a_year_is_missing():
-    rows = [{"year": y, "spent": 5e6} for y in (2014, 2015, 2019, 2020)]
+    rows = [{"year": y, "label": str(y), "spent": 5e6} for y in (2014, 2015, 2019, 2020)]
     assert [len(run) for run in site.line_chart(rows, [("spent", "Spending")])["lines"][0]["runs"]] == [2, 2]
 
 

@@ -17,11 +17,8 @@ from pathlib import Path
 
 from .municipal_pdf import GENERAL_FUNDS
 
-# The state's own 2018 figures disagree: the revenue lines add to less than the printed total.
-KNOWN_REVENUE_GAPS = {("county-of-westchester", 2018), ("city-of-new-rochelle", 2018), ("town-of-cortlandt", 2018)}
 NOT_REVENUE = {"Other Sources", "Proceeds of Debt"}  # borrowing and transfers in, which the state leaves out of its total
 NOT_SPENDING = {"Other Uses"}  # transfers out, which the state leaves out of its total
-JOINED = ("harrison", "mount-kisco", "scarsdale")
 FACT = re.compile(r'data-fact="([^"]+)"[^>]*>\s*([^<]*?)\s*<')
 
 
@@ -40,6 +37,7 @@ def load(data: Path) -> dict:
     for r in _read(data / "filings.csv"):
         if r["filed"] == "true" and r["muni_code"] in places:
             row = {k: _number(r[k]) for k in ("total_expenditures", "total_revenues", "debt_outstanding", "population", "enrollment")}
+            row["ends"] = r["fiscal_year_end"]
             filings[r["muni_code"], int(r["year"])] = row
     sums = defaultdict(float)
     for r in _read(data / "finances.csv"):
@@ -50,6 +48,7 @@ def load(data: Path) -> dict:
 def check_data(data: Path) -> tuple[list[str], list[str]]:
     errors, notices = [], []
     loaded = load(data)
+    known = {(r["government"], int(r["year"])) for r in _read(data.parent / "reference/known_issues.csv") if r["figure"] == "revenue"}
     places, filings, sums = loaded["places"], loaded["filings"], loaded["sums"]
     added = defaultdict(float)
     for (code, year, side, group), amount in sums.items():
@@ -64,7 +63,7 @@ def check_data(data: Path) -> tuple[list[str], list[str]]:
             total = row[key]
             if not total or total <= 0:
                 errors.append(f"{label}: reported, but its {side} are {total}")
-            elif abs(added[code, year, side, "own"] - total) > 2 and not (side == "revenues" and (name, year) in KNOWN_REVENUE_GAPS):
+            elif abs(added[code, year, side, "own"] - total) > 2 and not (side == "revenues" and (name, year) in known):
                 errors.append(f"{label}: {side} add to {added[code, year, side, 'own']:,.0f}, reported total is {total:,.0f}")
         before = filings.get((code, year - 1))
         if before and year >= max(y for _, y in filings) - 1:
@@ -98,6 +97,13 @@ def check_data(data: Path) -> tuple[list[str], list[str]]:
         if (code, year) in filings and amount > added[code, year, "expenditures", "all"] * 1.02:
             errors.append(f"{places[code]['place']} {year}: general fund {amount:,.0f} is more than all funds "
                           f"{added[code, year, 'expenditures', 'all']:,.0f}")
+    # Two state agencies count students. They agree once charter schools are added to the districts.
+    students, ids = defaultdict(int), {p["place"]: c for c, p in places.items()}
+    for r in _read(data / "enrollment.csv"):
+        students[ids[r["district"]], int(r["year"])] += int(r["k12"])
+    for key, count in students.items():
+        if key in filings and filings[key]["enrollment"] and filings[key]["enrollment"] != count:
+            errors.append(f"{places[key[0]]['place']} {key[1]}: {filings[key]['enrollment']:,.0f} students in one state file, {count:,} in another")
     return errors, notices
 
 
@@ -115,16 +121,17 @@ def expected(data: Path) -> dict[str, float]:
         if heads:
             out[f"heads|{name}|{year}"] = heads
             out[f"each|{name}|{year}"] = row["total_expenditures"] / heads
-    for base in JOINED:
+    towns = [n.removeprefix("town-of-") for n in latest if n.startswith("town-of-")]
+    for base in (b for b in towns if f"village-of-{b}" in latest):
         (year, town), (other, village) = latest[f"town-of-{base}"], latest[f"village-of-{base}"]
-        if year == other:
+        if year == other and town["population"] == village["population"] and town["ends"] == village["ends"]:
             total = town["total_expenditures"] + village["total_expenditures"]
             out[f"spending|{base}|{year}"] = total
             out[f"each|{base}|{year}"] = total / town["population"]
     for r in json.loads((data / "budgets/report.json").read_text()):
-        out[f"budget|{r['place']}|{r['budget_year']}"] = r["total"]
+        out[f"budget|{r['place']}|{int(r['budget_year'][:4]) + 1}"] = r["total"]
     for path in (data / "municipal").glob("*/*.csv"):
-        out[f"budget|{path.parent.name}|{path.stem}"] = sum(
+        out[f"budget|{path.parent.name}|20{path.stem[-2:]}"] = sum(
             float(r["amount"]) for r in _read(path) if r["side"] == "expense" and r["fund"] in GENERAL_FUNDS)
     return out
 

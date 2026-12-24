@@ -24,6 +24,8 @@ pytest
 | `finances.csv` | Actual revenues and spending by category, 2011 on. Zero amounts are left out | State Comptroller |
 | `school_aid.csv` | State aid by category as enacted, 1996-97 on | data.ny.gov 9pb8-dg53 |
 | `tax_levies.csv` | Tax levies and rates for each municipality and school district pair | data.ny.gov iq85-sdzs |
+| `enrollment.csv` | Students in each district and charter school, 2015-16 on | State Education Department enrollment files |
+| `towns.csv` | Whether each town has land outside its villages | County boundary maps |
 | `village_districts.csv` | School districts serving each village, by share of the village's area | County boundary maps |
 | `accounts/spending.csv` | School general fund spending by state account code, 2012 on | State Education Department, ST-3 |
 | `accounts/codes.csv` | The state's code dictionary, with the years each code was in use | State Education Department, ST-3 |
@@ -41,6 +43,24 @@ after the weekly data refresh. The front page is the county. Every municipality
 has an overview with its whole tax bill, and each government and school district
 has its own page built from the state data, and a place with a
 verified budget in `documents.csv` also gets its budget, line by line.
+
+## The data model
+
+The files in `data/` keep each source as its agency publishes it. `model.py` turns them into one
+model, and every page is built from that. `python -m westchester_budgets model` writes it as tables,
+which the site also publishes under `data/`:
+
+- `governments`: each government, the month its fiscal year ends and whether it levies property tax.
+- `links`: which governments run a municipality, which town a village lies in, and which districts serve it.
+- `counts`: residents and students, each saying who is counted.
+- `statements`: one row for a government, exact start and end dates, actual or adopted, the funds covered and the source.
+- `figures`: the lines of each statement, with category or account code.
+- `taxes`: levies and rates by government, town and district.
+
+Dates are never moved to make years match. The state's "2025" is June 2024 to May 2025 for most
+villages, July 2024 to June 2025 for schools and January to December 2025 for towns. `model.py` also
+holds the only rules for what may be compared, added or divided by a count, and gives a reason when
+it refuses. Facts no source supplies are in `reference/`, one row each, never in the code or the pages.
 
 ## How figures are checked against each other
 

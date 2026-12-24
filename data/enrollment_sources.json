@@ -1,0 +1,38 @@
+{
+ "enrollment/2018.zip": {
+  "url": "https://data.nysed.gov/files/enrollment/17-18/enrollment_2018.zip",
+  "fetched": "2026-12-24",
+  "bytes": 6063008,
+  "sha256": "16b6bd7831b3ed47f8a2233b35881bf00fc00c0c3ee885a58752e973232cb058"
+ },
+ "enrollment/2020.zip": {
+  "url": "https://data.nysed.gov/files/enrollment/19-20/enrollment_2020.zip",
+  "fetched": "2026-12-24",
+  "bytes": 6487860,
+  "sha256": "30c0cd6807c5ebdae4e7fa055dadfc2684accf45e3cdd67e54d0df205a8aec70"
+ },
+ "enrollment/2022.zip": {
+  "url": "https://data.nysed.gov/files/enrollment/21-22/enrollment_2022.zip",
+  "fetched": "2026-12-24",
+  "bytes": 6536452,
+  "sha256": "ed1ed96377270addd33ec732d7df95d3f6603eab753aa476298726580861531b"
+ },
+ "enrollment/2024.zip": {
+  "url": "https://data.nysed.gov/files/enrollment/23-24/enrollment_2024.zip",
+  "fetched": "2026-12-24",
+  "bytes": 6463378,
+  "sha256": "7834a6e40fb96ec2df5bacb5f3f6a1afafc4509e1e363492cd94872aad84d981"
+ },
+ "enrollment/2026.zip": {
+  "url": "https://data.nysed.gov/files/enrollment/25-26/ENROLLMENT_2026.zip",
+  "fetched": "2026-12-24",
+  "bytes": 6619000,
+  "sha256": "c2bb10ea98624bd4340c5c89f6f6b0e70f7e887b25f3369180f6663d3fd30718"
+ },
+ "enrollment/index.html": {
+  "url": "https://data.nysed.gov/downloads.php",
+  "fetched": "2026-12-24",
+  "bytes": 92208,
+  "sha256": "37d7fffc069e5ce4cd205e9edb15f8475d8d1c4700513ff144c3da04d3d3e4bc"
+ }
+}

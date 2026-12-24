@@ -20,11 +20,11 @@
 <thead><tr><th>Budget</th><th class="n">Newest budget here</th><th class="n">Actual spending, all funds</th></tr></thead>
 <tbody>
 {% for r in page.rows %}
-<tr><th scope="row"><a href="{{ url(r.place.place) }}">{{ r.place.title }}</a></th><td class="n">{% if r.budget %}<span data-fact="budget|{{ r.place.place }}|{{ r.budget.year }}">{{ r.budget.total | short }}</span><small>{{ r.budget.year }} general fund</small>{% else %}<small>not here yet</small>{% endif %}</td><td class="n"><span data-fact="spending|{{ r.place.place }}|{{ r.last.year }}">{{ r.last.total_expenditures | short }}</span><small>{{ yr(r.last.year, r.place.kind == "school") }}</small></td></tr>
+<tr><th scope="row"><a href="{{ url(r.place.place) }}">{{ r.place.title }}</a></th><td class="n">{% if r.budget %}<span data-fact="budget|{{ r.place.place }}|{{ r.budget.end }}">{{ r.budget.total | short }}</span><small>general fund, {{ r.budget.dates }}</small>{% else %}<small>not here yet</small>{% endif %}</td><td class="n"><span data-fact="spending|{{ r.place.place }}|{{ r.last.year }}">{{ r.last.total_expenditures | short }}</span><small>{{ r.last.dates }}</small></td></tr>
 {% endfor %}
 </tbody>
 </table>
-<p class="note">Totals are for each whole government or district, which can cover more than {{ page.title }}. The county serves all of Westchester. The two columns are not meant to match: a general fund budget is the plan for day-to-day costs, while actual spending also counts building projects, grants and other funds, often for a different year. Choose a name for the details.</p>
+<p class="note">Totals are for each whole government or district, which can cover more than {{ page.title }}. The county serves all of Westchester. The two columns are not meant to match: a general fund budget is the plan for day-to-day costs, while actual spending also counts building projects, grants and other funds, and the dates can differ. Each figure keeps the dates of its own fiscal year. Choose a name for the details.</p>
 </section>
 <section class="band" id="documents">
 <h2>Sources</h2>

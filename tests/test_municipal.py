@@ -9,6 +9,7 @@ import pytest
 
 from westchester_budgets import municipal_pdf as m
 from westchester_budgets import site
+from westchester_budgets.model import Model
 
 DATA = Path(__file__).parent.parent / "data"
 HEAD = [("ACTUAL", "BUDGET", "ADOPTED"), ("2025", "2026", "2027")]
@@ -147,10 +148,11 @@ def test_department_pages_must_reach_the_total_at_the_front_of_the_book(tmp_path
 
 def test_site_keeps_the_general_fund_total():
     reports = json.loads((DATA / "municipal/report.json").read_text())
+    model = Model(DATA, DATA.parent / "reference")
     for folder in (DATA / "municipal").iterdir():
         if folder.is_dir():
-            budget = site.municipal_budget(DATA, folder.name, reports)
-            with (folder / f"{budget['year']}.csv").open() as handle:
+            budget = site.municipal_budget(model, DATA, folder.name, reports)
+            with (folder / f"{max(p.stem for p in folder.glob('*.csv'))}.csv").open() as handle:
                 total = sum(float(r["amount"]) for r in csv.DictReader(handle)
                             if r["side"] == "expense" and r["fund"] in m.GENERAL_FUNDS)
             assert budget["total"] == pytest.approx(total)

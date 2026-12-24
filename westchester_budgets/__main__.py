@@ -14,7 +14,7 @@ from urllib.error import HTTPError
 
 import polars as pl
 
-from . import boundaries, comptroller, finder, municipal_pdf, opendata, places, site, st3, staff, verify, websites as directory
+from . import boundaries, comptroller, enrollment, finder, model, municipal_pdf, opendata, places, site, st3, staff, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -209,7 +209,7 @@ def data(args) -> int:
     amounts = pl.DataFrame(amounts, schema=comptroller.SCHEMA)
     filings = pl.DataFrame(filings, schema=comptroller.FILING_SCHEMA)
     listing = places.build(filings, aid, levies)
-    villages = boundaries.village_districts(fetcher, listing)
+    villages, towns = boundaries.village_districts(fetcher, listing), boundaries.towns(fetcher, listing)
 
     args.out.mkdir(parents=True, exist_ok=True)
     keys = ["muni_code", "year"]
@@ -220,6 +220,7 @@ def data(args) -> int:
         "school_aid": aid,
         "tax_levies": levies,
         "village_districts": villages,
+        "towns": towns,
     }
     for name, table in tables.items():
         table.write_csv(args.out / f"{name}.csv")
@@ -292,6 +293,35 @@ def school_staff(args) -> int:
         old.write_csv(target)
         fetcher.write_sources(record)
     print(f"staff: {len(old):,} rows, {len(links)} new years, {old['school_year'].min()} to {old['school_year'].max()}")
+    return 0
+
+
+def _read_enrollment(job):
+    year, path = job
+    return year, enrollment.read(path)
+
+
+def students(args) -> int:
+    """Download students by grade for every district and charter school."""
+    fetcher = Fetcher(args.raw)
+    page, _ = fetcher.get("enrollment/index.html", enrollment.PAGE)
+    urls = enrollment.links(page.read_text(errors="replace"))
+    # Each file covers three years, so every other one leaves no gap.
+    wanted = sorted(urls, reverse=True)[::2]
+    with ThreadPoolExecutor(4) as pool:
+        paths = list(pool.map(lambda y: fetcher.get(f"enrollment/{y}.zip", urls[y])[0], wanted))
+    with ProcessPoolExecutor() as pool:
+        files = dict(pool.map(_read_enrollment, zip(wanted, paths)))
+    table = enrollment.table(files, pl.read_csv(args.out / "places.csv", infer_schema=False))
+    table.write_csv(args.out / "enrollment.csv")
+    fetcher.write_sources(args.out / "enrollment_sources.json")
+    print(f"enrollment: {len(table):,} rows, {table['year'].min()} to {table['year'].max()}")
+    return 0
+
+
+def export_model(args) -> int:
+    for name, rows in model.Model(args.data, args.reference).export(args.out).items():
+        print(f"{name}: {rows:,} rows")
     return 0
 
 
@@ -394,6 +424,15 @@ def main() -> int:
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))
     p.set_defaults(run=school_staff)
+    p = commands.add_parser("enrollment", help="download students by grade")
+    p.add_argument("--raw", type=Path, default=Path("raw"))
+    p.add_argument("--out", type=Path, default=Path("data"))
+    p.set_defaults(run=students)
+    p = commands.add_parser("model", help="write the governments, links, counts, statements and figures as tables")
+    p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--reference", type=Path, default=Path("reference"))
+    p.add_argument("--out", type=Path, default=Path("_model"))
+    p.set_defaults(run=export_model)
     p = commands.add_parser("websites", help="list every place's official website")
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--data", type=Path, default=Path("data"))
