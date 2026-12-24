@@ -80,6 +80,7 @@ class Line:
     amount: Decimal
     heading: str
     side: str = ""
+    group: str = ""  # what the line pays for, where the reader knows it
 
 
 @dataclass
@@ -400,5 +401,5 @@ def table(budget: MunicipalBudget):
     return pl.DataFrame([{
         "side": x.side, "fund": x.fund, "function": x.function, "object": x.object,
         "department": budget.names.get(x.function, ""), "description": re.sub(r"^(- |[RE] )", "", x.description),
-        "amount": float(x.amount), "page": x.page,
+        "amount": float(x.amount), "page": x.page, **({"group": x.group} if x.group else {}),
     } for x in budget.lines], infer_schema_length=None)

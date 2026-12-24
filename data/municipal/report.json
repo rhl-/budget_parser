@@ -645,6 +645,171 @@
   ]
  },
  {
+  "place": "county-of-westchester",
+  "budget_year": "2015",
+  "file": "county-of-westchester_2015_adopted_526ef032.pdf",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2015/2015AdoptedOperating.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2015_adopted_526ef032.pdf",
+  "layout": "county-comparison",
+  "verified": false,
+  "lines": 54,
+  "problems": [
+   "page 35: Office for the Disabled: printed 699,044 does not match the lines above it",
+   "page 35: General Government & Support: printed 51,548,767 does not match the lines above it",
+   "page 36: (4280) Insurance: printed 670,500 does not match the lines above it",
+   "page 36: Misc & Fixed Expenditures: printed 502,170,532 does not match the lines above it",
+   "page 37: TOTAL: printed 1,749,060,745 does not match the lines above it"
+  ],
+  "totals": 19,
+  "problem_count": 30,
+  "notes": [
+   "page 35: Home & Community Services: printed total differs from its lines by $1",
+   "page 36: Roads, Transportation & Parks: printed total differs from its lines by $1"
+  ]
+ },
+ {
+  "place": "county-of-westchester",
+  "budget_year": "2015",
+  "file": "county-of-westchester_2015_adopted_839f85c3.pdf",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2015/2015AdoptedCapital.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2015_adopted_839f85c3.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
+  "place": "county-of-westchester",
+  "budget_year": "2015",
+  "file": "county-of-westchester_2015_adopted_ca0ad25d.pdf",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2015/2015AdoptedDistricts.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2015_adopted_ca0ad25d.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
+  "place": "county-of-westchester",
+  "budget_year": "2016",
+  "file": "county-of-westchester_2016_adopted_4aef983e.pdf",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2016/2016adoptedOperating.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2016_adopted_4aef983e.pdf",
+  "layout": "county-comparison",
+  "verified": false,
+  "lines": 56,
+  "problems": [
+   "page 39: (4280) Insurance: printed 646,000 does not match the lines above it",
+   "page 39: Misc & Fixed Expenditures: printed 514,594,338 does not match the lines above it",
+   "page 40: TOTAL: printed 1,803,048,909 does not match the lines above it",
+   "page 41: Sales Tax: printed 525,769,000 does not match the lines above it",
+   "page 41: Auto Use Tax: printed 15,942,000 does not match the lines above it"
+  ],
+  "totals": 18,
+  "problem_count": 17,
+  "notes": []
+ },
+ {
+  "place": "county-of-westchester",
+  "budget_year": "2016",
+  "file": "county-of-westchester_2016_adopted_8c603e33.pdf",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2016/2016adoptedSD.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2016_adopted_8c603e33.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
+  "place": "county-of-westchester",
+  "budget_year": "2016",
+  "file": "county-of-westchester_2016_adopted_d6a19623.pdf",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2016/2016adoptedCapital.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2016_adopted_d6a19623.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
+  "place": "county-of-westchester",
+  "budget_year": "2025-26",
+  "file": "county-of-westchester_2025-26_adopted_21d56ea8.pdf",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2026/Westchester_Community_College_Adopted_Operating_and_Capital_Budget_2025-2026.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2025-26_adopted_21d56ea8.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
+  "place": "county-of-westchester",
+  "budget_year": "2026",
+  "file": "county-of-westchester_2026_adopted_1715808a.pdf",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2026/westchester-county-2026-adopted-capital-budget.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2026_adopted_1715808a.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
+  "place": "county-of-westchester",
+  "budget_year": "2026",
+  "file": "county-of-westchester_2026_adopted_61abdf9e.pdf",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2026/2026_Adopted_Special_Districts_Budget.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2026_adopted_61abdf9e.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
+  "place": "county-of-westchester",
+  "budget_year": "2026",
+  "file": "county-of-westchester_2026_adopted_a5e471cf.pdf",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2026/2026_Adopted_Operating_Budget.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2026_adopted_a5e471cf.pdf",
+  "layout": "county-comparison",
+  "verified": true,
+  "lines": 67,
+  "problems": [],
+  "totals": 9,
+  "problem_count": 0,
+  "notes": [
+   "page 35: Home & Community Services: printed total differs from its lines by $1",
+   "page 36: Roads, Transportation & Parks: printed total differs from its lines by $1",
+   "page 37: TOTAL: printed total differs from its lines by $1"
+  ]
+ },
+ {
+  "place": "county-of-westchester",
+  "budget_year": "2026-27",
+  "file": "county-of-westchester_2026-27_adopted_98db5a0c.pdf",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2027/Westchester_Community_College_2026-2027_Adopted_Operating_and_Capital_Budget_Web_Version_002.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2026-27_adopted_98db5a0c.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
   "place": "town-of-bedford",
   "budget_year": "2019",
   "file": "town-of-bedford_2019_adopted_cf3fc2ac.pdf",

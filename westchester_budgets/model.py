@@ -277,6 +277,7 @@ class Model:
         return Period.ending(year, self.governments[government].year_ends)
 
     def _read_adopted(self):
+        books = {r["file"]: r["budget_year"] for r in json.loads((self.data / "municipal/report.json").read_text())}
         for path in sorted((self.data / "municipal").glob("*/*.csv")):
             place, period = path.parent.name, self.budget_period(path.parent.name, path.stem)
             by_funds = defaultdict(list)
@@ -287,7 +288,7 @@ class Model:
                     "description": r["description"], "amount": float(r["amount"]), "page": int(r["page"])})
             for funds, rows in by_funds.items():
                 spent, raised = (sum(r["amount"] for r in rows if r["side"] == side) for side in ("spending", "revenue"))
-                self._add(Statement(place, period, "adopted", funds, f"{path.stem} budget book", spent, raised), rows)
+                self._add(Statement(place, period, "adopted", funds, f"{books[r['file']]} budget book", spent, raised), rows)
         for document in json.loads((self.data / "budgets/report.json").read_text()):
             if not document["verified"]:
                 continue
@@ -388,11 +389,11 @@ class Model:
             return self._rate(statement, self.counts.get((first, "residents", year)), "resident")
         g = self.governments[statement.government]
         if g.kind != "school":
-            if g.kind == "town" and self.linked("lies in", object_=g.id):
-                return Refusal("some of a town's spending is only for the area outside its villages")
             town = next((m for m in self.municipalities.values() if g.id in m.governments and len(m.governments) > 1), None)
             if town:
                 return Refusal("a town and a village share the work here")
+            if g.kind == "town" and self.linked("lies in", object_=g.id):
+                return Refusal("some of a town's spending is only for the area outside its villages")
             return self._rate(statement, self.counts.get((g.id, "residents", year)), "resident")
         high = [n for (d, measure, _), n in self.counts.items() if d == g.id and measure == "high school students"]
         if not any(high):

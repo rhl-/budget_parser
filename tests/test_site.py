@@ -232,7 +232,8 @@ def test_percent_says_where_a_large_change_started():
 
 def test_the_county_figure_is_not_read_as_everyones(built):
     page = words(built, "index")
-    assert "The county government spent" in page and "That is the county government only." in page
+    assert "These figures are for the county government only." in page
+    assert page.index("operating budget is") < page.index("Actual spending from all of the county's funds")
 
 
 def test_a_missing_report_is_explained(built):

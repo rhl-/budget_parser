@@ -252,8 +252,10 @@ def school_budget(root: Path, place: str, documents: list[dict]) -> dict:
     }
 
 
-def municipal_category(function: str, object_: str) -> str:
+def municipal_category(function: str, object_: str, group: str | None = None) -> str:
     """Benefits and transfers are their own groups wherever a book prints them, as in the comptroller's reports."""
+    if group:  # the county's book has its own codes, so its reader says what each line is for
+        return group
     kind = object_.lstrip("0")[:1]  # the first digit of a state object code: 1 pay, 4 contracts, 8 benefits, 9 transfers
     if kind == "8" and not function.startswith(("97", "99")) or kind == "8" and function == "9999":
         return "Employee benefits"
@@ -278,7 +280,7 @@ def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) 
     for frame in spending:
         year = Counter()
         for r in frame.filter(general).iter_rows(named=True):
-            year[r["function"], municipal_category(r["function"], r["object"])] += r["amount"]
+            year[r["function"], municipal_category(r["function"], r["object"], r.get("group"))] += r["amount"]
         sums.append(year)
     names = {}
     for frame in reversed(spending):
@@ -292,7 +294,7 @@ def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) 
         group["now"] += amounts[0]
         group["past"] = [a + b for a, b in zip(group["past"], amounts[1:])]
         rows = [r for r in lines.filter(general & (pl.col("function") == code)).to_dicts()
-                if municipal_category(code, r["object"]) == name and r["amount"]]
+                if municipal_category(code, r["object"], r.get("group")) == name and r["amount"]]
         if rows:
             # A book does not name every code. Its largest line then says what it is for.
             largest = max(rows, key=lambda r: r["amount"])["description"] or f"Function {code}"
@@ -314,6 +316,8 @@ def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) 
 
 def revenue_group(line: dict) -> str | None:
     """The group a budget's revenue line belongs to, or None for a code this does not know."""
+    if line.get("group"):
+        return line["group"]
     code = next((c for c in (line["object"], line["function"]) if re.match(r"[1-9]\d{3}", c)), "")
     return (next((name for pattern, name in REVENUE_NAMES if pattern.search(line["description"])), None)
             or next((name for prefix, name in REVENUE_CODES if code.startswith(prefix)), None))

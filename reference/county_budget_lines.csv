@@ -1,0 +1,68 @@
+side,line,group
+expense,Board of Legislators,General government
+expense,Office of the County Executive,General government
+expense,Youth Bureau,General government
+expense,Office for People with Disabilities,General government
+expense,Energy Conservation,General government
+expense,Advocacy & Community Services,General government
+expense,Office for Women,General government
+expense,Human Resources,General government
+expense,Budget,General government
+expense,Board of Elections,General government
+expense,Finance,General government
+expense,Information Technology,General government
+expense,Acquisition & Contract,General government
+expense,Law,General government
+expense,Planning,General government
+expense,Human Rights Commission,General government
+expense,Tax Commission,General government
+expense,County Clerk,General government
+expense,Economic Development,Economic development
+expense,Tourism,Economic development
+expense,Social Services,Social services
+expense,Senior Programs & Services,Social services
+expense,Consumer Protection,Community services
+expense,Community Mental Health,Health
+expense,Health,Health
+expense,Laboratories & Research,Health
+expense,Emergency Services,Public safety
+expense,Correction,Public safety
+expense,District Attorney,Public safety
+expense,Public Safety,Public safety
+expense,Probation,Public safety
+expense,Public Administrator,Public safety
+expense,Solid Waste Commission,Public safety
+expense,Office of Assigned Counsel,Public safety
+expense,"Parks, Rec & Conservation",Culture and recreation
+expense,Transportation,Transportation
+expense,Public Works,Public works
+expense,Debt Service,Debt service
+expense,Miscellaneous Budgets,Other shared costs
+expense,Judgments,Other shared costs
+expense,Contribution 6-N Fund,Other shared costs
+expense,Sales Tax Distributed,Sales tax shared with local governments
+expense,Retirement Systems,Employee benefits
+expense,FICA/Medicare,Employee benefits
+expense,Employee Hlth Insurance,Employee benefits
+expense,MCTD Mobility Tax,Employee benefits
+expense,Employee Benefit Fund,Employee benefits
+expense,Unemployment Insurance,Employee benefits
+expense,Cont-Workers Comp Fund,Employee benefits
+expense,WCC Sponsor Contribution,Education
+revenue,State Aid,State aid
+revenue,Federal Aid,Federal aid
+revenue,Real Property Taxes,Property tax
+revenue,Payments in Lieu of Taxes,Other property charges
+revenue,Sales and Use Tax,Sales and use taxes
+revenue,Hotel Occupancy Tax,Sales and use taxes
+revenue,Auto Use Tax (DMV Registrations),Other taxes
+revenue,Mortgage Recording Tax,Other taxes
+revenue,Harness Racing Admission,Other taxes
+revenue,Departmental Income,Fees and charges
+revenue,Inter-Fund Transfers,Transfers from other funds
+revenue,Indirect Cost Recovery,Transfers from other funds
+revenue,Bond and Note Revenues,Borrowing
+revenue,WCHCC Rent,"Fines, interest, rent and other"
+revenue,Interest on Investments,"Fines, interest, rent and other"
+revenue,Tobacco Settlement Payment,"Fines, interest, rent and other"
+revenue,Miscellaneous,"Fines, interest, rent and other"

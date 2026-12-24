@@ -50,7 +50,7 @@
 {{ compare_with(a, "spending-year", "actual") }}
 {{ category_table(a, "actual", "spending|" ~ page.key ~ "|" ~ page.last.year, "spending|" ~ page.key) }}
 {{ every_line(a, "actual", "Every item", "Item") }}
-<p class="note">{% if plan %}This is actual spending from every fund in {{ a.year | fy }}, {{ a.dates }}, as reported to the State Comptroller. The budget above is planned general fund spending for {{ plan.year | fy }}.{% else %}Actual spending from {{ a.dates }}, as reported to the State Comptroller, including building projects and grants. The adopted budget is not on this site yet.{% endif %}{% if a.passed_on %} General government includes {{ a.passed_on | money }} of sales tax passed on to other local governments.{% endif %}{% for n in page.category_notes %} {{ n }}{% endfor %}</p>
+<p class="note">{% if plan %}This is actual spending from every fund in {{ a.year | fy }}, {{ a.dates }}, as reported to the State Comptroller. The budget above is planned general fund spending for {{ plan.year | fy }}.{% if page.is_county %} The two are not the same measure: this one also counts building projects, the sewer and refuse districts and all of the community college.{% endif %}{% else %}Actual spending from {{ a.dates }}, as reported to the State Comptroller, including building projects and grants. The adopted budget is not on this site yet.{% endif %}{% if a.passed_on %} General government includes {{ a.passed_on | money }} of sales tax passed on to other local governments.{% endif %}{% for n in page.category_notes %} {{ n }}{% endfor %}</p>
 </section>
 {% endmacro %}
 {% block body %}
@@ -60,12 +60,15 @@
 {% if b %}
 <p>The {{ b.year | fy }} budget is <strong data-fact="budget|{{ page.key }}|{{ b.end }}">{{ b.total | money }}</strong>, {{ moved(b.total, b.before_total) }} from {{ b.before_year | fy }}.
 {% if b.changes.up %}The largest increase is {{ b.changes.up[0].name | uncap }}, up {{ (b.changes.up[0].now - b.changes.up[0].before) | money }}.{% endif %}</p>
+{% elif m and page.is_county %}
+<p>The county's {{ m.year | fy }} operating budget is <strong data-fact="budget|{{ page.key }}|{{ m.end }}">{{ m.total | money }}</strong>{% if m.compare %}, {{ moved(m.total, m.before_total) }} from {{ m.before_year | fy }}{% endif %}. It pays for most day-to-day county services.</p>
+<p class="also">Actual spending from all of the county's funds was <span data-fact="spending|{{ page.key }}|{{ page.last.year }}">{{ a.total | money }}</span> in {{ a.year | fy }}. That is a wider measure: it also counts building projects, the sewer and refuse districts, and all of Westchester Community College, which the operating budget leaves out or pays only part of.</p>
 {% elif m %}
 <p>The {{ m.year | fy }} adopted budget spends <strong data-fact="budget|{{ page.key }}|{{ m.end }}">{{ m.total | money }}</strong> from the general fund, which pays for most day-to-day services{% if m.compare %}. That is {{ moved(m.total, m.before_total) }} from {{ m.before_year | fy }}{% endif %}.</p>
 {% else %}
 <p>{% if page.is_county %}The county government spent{% else %}Actual spending in {{ a.year | fy }} was{% endif %} <strong data-fact="spending|{{ page.key }}|{{ page.last.year }}">{{ a.total | money }}</strong>{% if page.is_county %} in {{ a.year | fy }}{% endif %}{% if a.compare %}, {{ moved(a.total, a.before_total) }} from {{ a.before_year | fy }}{% endif %}.</p>
 {% endif %}
-{% if page.is_county %}<p>That is the county government only. Cities, towns, villages and school districts spend their own money, which is not in this figure.</p>
+{% if page.is_county %}<p>These figures are for the county government only. Cities, towns, villages and school districts have their own budgets, which are not included.</p>
 <p class="also">Choose a municipality from the menu to see its government and its schools.</p>{% endif %}
 {% if page.overviews and not page.is_school %}<p class="also">See the government, schools and county together: {% for e in page.overviews %}<a href="{{ url(e.slug) }}">{{ e.label }}</a>{{ ", " if not loop.last }}{% endfor %}</p>{% endif %}
 {% if page.towns %}<p class="also">Residents also pay taxes to the {% for d in page.towns %}<a href="{{ url(d.place) }}">{{ d.title }}</a>{{ " or the " if not loop.last }}{% endfor %}{{ ", depending on where they live" if page.towns | length > 1 }}.</p>{% endif %}
@@ -135,7 +138,7 @@
 <h2>Planned: where the {{ m.year | fy }} budget goes</h2>
 {{ compare_with(m, "budget-year", "budget") }}
 {{ category_table(m, "budget", "budget|" ~ page.key ~ "|" ~ m.end, "budget|" ~ page.key) }}
-<p class="note">The general fund, as adopted, for {{ m.dates }}.{% if m.others %} Other funds, such as {% if page.place.kind == "city" %}building projects, parking or debt{% else %}water, sewer or library{% endif %} funds, spend {{ m.others | money }} more. Transfers between funds are counted in both.{% endif %} It is the newest budget read so far, and leaves out changes made after it was adopted.</p>
+<p class="note">The general fund, as adopted, for {{ m.dates }}.{% if m.others %} Other funds, such as {% if page.place.kind == "city" %}building projects, parking or debt{% else %}water, sewer or library{% endif %} funds, spend {{ m.others | money }} more. Transfers between funds are counted in both.{% endif %} It is the newest budget read so far, and leaves out changes made after it was adopted.{% if page.is_county %} Sales tax shared with local governments is money the county collects and passes on. The groups are ours; the lines are the county's.{% if m.compare %} The {{ m.before_year | fy }} amounts are as printed in the {{ m.year | fy }} book.{% endif %}{% endif %}</p>
 </section>
 <section class="band" id="lines">
 <h2>All {{ '{:,}'.format(m.count) }} general fund lines</h2>

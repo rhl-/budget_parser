@@ -13,8 +13,9 @@ from pathlib import Path
 from urllib.error import HTTPError
 
 import polars as pl
+import pymupdf
 
-from . import boundaries, comptroller, costs, enrollment, finder, model, municipal_pdf, offered, opendata, places, prices, report_cards, site, st3, staff, verify, websites as directory
+from . import boundaries, comptroller, costs, county_pdf, enrollment, finder, model, municipal_pdf, offered, opendata, places, prices, report_cards, site, st3, staff, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -97,14 +98,19 @@ RELEASES = "https://github.com/rhl-/budget_parser/releases/download"
 def _read_municipal(job) -> dict:
     row, path = job
     result = {**row, "layout": None, "verified": False, "lines": 0, "problems": []}
+    earlier = []
     try:
-        budget = municipal_pdf.read(path, row["budget_year"])
+        if result.pop("kind") == "county":
+            with pymupdf.open(path) as doc:  # the county's other books, such as its capital budget, have no such tables
+                budget, *earlier = county_pdf.read(doc, row["budget_year"]) if county_pdf.is_county_book(doc) else [None]
+        else:
+            budget = municipal_pdf.read(path, row["budget_year"])
     except Exception as error:  # one odd PDF must not stop the others
         return {**result, "problems": [f"could not be read: {error!r}"]}
     if budget is None:
         return {**result, "problems": ["no known layout"]}
     result["budget_year"] = budget.year  # the year printed in the book, where it differs from the link
-    problems = budget.problems()
+    problems = [p for b in (budget, *earlier) for p in b.problems()]
     if len(budget.lines) < MINIMUM_LINES:
         problems.append(f"only {len(budget.lines)} lines found under a heading that says adopted")
     if any(not x.side for x in budget.lines):
@@ -119,16 +125,16 @@ def _read_municipal(job) -> dict:
         notes.append(f"pages {', '.join(map(str, budget.skipped))}: accounts listed without a column headed as adopted for this year; not read")
     return {**result, "layout": budget.style, "verified": not problems, "lines": len(budget.lines),
             "totals": len(budget.totals), "problems": problems[:5], "problem_count": len(problems),
-            "notes": notes, "table": municipal_pdf.table(budget) if not problems else None}
+            "notes": notes, "tables": {} if problems else {b.year: municipal_pdf.table(b) for b in (budget, *earlier)}}
 
 
 def municipal(args) -> int:
-    """Read the adopted city, town and village budgets the finder has stored."""
+    """Read the adopted city, town, village and county budgets the finder has stored."""
     kinds = dict(pl.read_csv(args.data / "places.csv", infer_schema=False).select("place", "kind").rows())
     found = pl.read_csv(args.data / "documents/found.csv", infer_schema=False).filter(
         (pl.col("result") == "ok") & (pl.col("stage") == "adopted")
         & (pl.col("budget_year").str.slice(0, 4) >= args.since)
-        & pl.col("place").replace_strict(kinds).is_in(["city", "town", "village"])
+        & pl.col("place").replace_strict(kinds).is_in(["city", "town", "village", "county"])
     ).unique("file").sort("place", "budget_year", "file")
     args.files.mkdir(parents=True, exist_ok=True)
 
@@ -141,7 +147,7 @@ def municipal(args) -> int:
             if hashlib.sha256(content).hexdigest() != row["sha256"]:
                 raise ValueError(f"{row['file']} is not the file the finder stored")
             path.write_bytes(content)
-        return {k: row[k] for k in ("place", "budget_year", "file")} | {"source": row["url"], "copy": address}, path
+        return {k: row[k] for k in ("place", "budget_year", "file")} | {"kind": kinds[row["place"]], "source": row["url"], "copy": address}, path
 
     with ThreadPoolExecutor(6) as pool:
         jobs = list(pool.map(get, found.to_dicts()))
@@ -150,20 +156,19 @@ def municipal(args) -> int:
 
     best: dict[tuple, dict] = {}  # revenue and spending can come from separate files
     for result in results:
-        lines = result.pop("table", None)
-        if lines is None:
-            continue
-        for side in lines["side"].unique():
-            part = lines.filter(pl.col("side") == side).with_columns(file=pl.lit(result["file"]))
-            key = (result["place"], result["budget_year"], side)
-            if key not in best or part.height > best[key].height:
-                best[key] = part
+        for year, lines in result.pop("tables", {}).items():
+            own = year == result["budget_year"]  # a year's own book comes before what the next one prints for it
+            for side in lines["side"].unique():
+                part = lines.filter(pl.col("side") == side).with_columns(file=pl.lit(result["file"]))
+                key = (result["place"], year, side)
+                if key not in best or (own, part.height) > (best[key][0], best[key][1].height):
+                    best[key] = own, part
     if args.out.exists():
         shutil.rmtree(args.out)
     args.out.mkdir(parents=True)
     for place, year in sorted({k[:2] for k in best}):
         (args.out / place).mkdir(exist_ok=True)
-        pl.concat(best[k] for k in sorted(best) if k[:2] == (place, year)).write_csv(args.out / place / f"{year}.csv")
+        pl.concat(best[k][1] for k in sorted(best) if k[:2] == (place, year)).write_csv(args.out / place / f"{year}.csv")
     (args.out / "report.json").write_text(json.dumps(results, indent=1) + "\n")
     good = [r for r in results if r["verified"]]
     print(f"{len(results)} adopted budgets, {len(good)} add up")
