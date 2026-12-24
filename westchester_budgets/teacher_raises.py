@@ -1,4 +1,4 @@
-"""Teacher raises by district and school year, from the tables of the Westchester Putnam School Boards Association.
+"""Teacher raises and health insurance contributions by district and school year, from the tables of the Westchester Putnam School Boards Association.
 
 The association is run by the county's school boards. Its tables are a summary of the districts' contracts, not the
 contracts, so where data/contracts/raises.csv has a district's own contract, that is the better source.
@@ -10,9 +10,12 @@ import re
 import pymupdf
 
 COLUMNS = ("place", "school_year", "raise_percent", "terms", "edition", "source", "page")
+INSURANCE_COLUMNS = ("place", "school_year", "employee_percent", "terms", "edition", "source", "page")
 YEAR = re.compile(r"(20\d\d)\s*-\s*(20\d\d)")
 # One raise for the whole scale. Ranges tied to inflation, dollar amounts and raises for some steps are left as words.
 GENERAL = re.compile(r"(\d*\.?\d+) ?%\s*(?:$|;|plus steps?\b|\+ ?steps?\b|\+\$)", re.I)
+# One share of the premium for every teacher. Shares that depend on when a teacher was hired are left as words.
+SHARE = re.compile(r"(?:all employees contribute )?(\d+(?:\.\d+)?) ?%(?: for all unit members)?", re.I)
 KIND = re.compile(r"\b(?:ufsd|csd|union free school district|central school district|city school district|school district|public schools|of the)\b|[^a-z]")
 SPELLED = {"bryamhills": "byramhills", "tarrytown": "tarrytowns", "unionfreeschooldistricttarrytowns": "tarrytowns"}
 
@@ -27,20 +30,39 @@ def percent(terms: str) -> float | None:
     return float(found[1]) if found else None
 
 
-def read(body: bytes, districts: dict[str, str]) -> list[dict]:
+def share(terms: str) -> float | None:
+    found = SHARE.fullmatch(terms)
+    return float(found[1]) if found else None
+
+
+def _years(heading: list[str]) -> list[str]:
+    """The school years above the columns. One edition prints "x" over its last column, which is the year after."""
+    years = []
+    for cell in heading:
+        found = YEAR.fullmatch(cell)
+        if found:
+            years.append(int(found[1]))
+        elif cell == "x" and years:
+            years.append(years[-1] + 1)
+        else:
+            raise ValueError(f"the table's heading has changed: {cell!r}")
+    return [f"{y}-{(y + 1) % 100:02}" for y in years]
+
+
+def read(body: bytes, districts: dict[str, str], column: str = "raise_percent", number_in=percent) -> list[dict]:
     """The filled cells of one edition. `districts` gives the place for each `key` of a district's name."""
     rows = []
     with pymupdf.open(stream=body, filetype="pdf") as pdf:
         for number, page in enumerate(pdf, 1):
             for table in page.find_tables().tables:
                 heading, *lines = [[re.sub(r"\s+", " ", cell or "").strip() for cell in line] for line in table.extract()]
-                years = [YEAR.fullmatch(cell) for cell in heading[1:]]
-                if heading[0] != "School District" or not all(years):
-                    raise ValueError(f"page {number}: the table's heading has changed")
+                if heading[0] != "School District":
+                    raise ValueError(f"the table's heading has changed: {heading[0]!r}")
+                years = _years(heading[1:])
                 for name, *cells in lines:
                     place = districts.get(key(name))
                     if place:
-                        rows += [{"place": place, "school_year": f"{year[1]}-{year[2][2:]}", "raise_percent": percent(terms),
+                        rows += [{"place": place, "school_year": year, column: number_in(terms),
                                   "terms": terms, "page": number} for year, terms in zip(years, cells) if terms]
     return rows
 

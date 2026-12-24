@@ -142,6 +142,12 @@ summary, not the contracts**, and cover teachers only. `terms` keeps the table's
 where one raise applies to the whole pay scale. Where both exist, use the contract. A new edition comes out each spring;
 add its address to `reference/teacher_raise_tables.csv`.
 
+What employees pay toward health insurance is stored the same way. `python -m westchester_budgets teacher-insurance`
+reads the association's insurance tables into `data/contracts/teacher_insurance.csv` (teachers' share of the premium;
+`employee_percent` is blank where the share depends on when someone was hired, and `terms` has the wording).
+`reference/contract_insurance.csv` holds the shares written in contracts, copied by hand with the page, for teachers and
+other unions. The last column of the April 2026 insurance table is headed "x"; it is read as 2028-29, the year that follows.
+
 The state labor board's library of contracts (perb.ny.gov/collective-bargaining-agreements) turns programs away.
 
 ## Budget documents
