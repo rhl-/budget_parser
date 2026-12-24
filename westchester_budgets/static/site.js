@@ -35,7 +35,10 @@
     const bills = JSON.parse(tax.dataset.bills);
     const home = document.getElementById("home-value"), where = document.getElementById("tax-place");
     const rows = [...tax.querySelectorAll("tbody tr")], blocks = [...tax.querySelectorAll(".split span")];
-    const amount = () => Math.min(Number(home.value.replace(/[^\d.]/g, "")) || 0, 1e9);
+    const amount = () => {  // people also type "500k" and "$1.2 million"
+      const typed = home.value.toLowerCase().replace(/[$,\s]/g, "").match(/^(\d*\.?\d+)\.?(k|thousand|m|mil|million)?$/);
+      return typed ? Math.min(Number(typed[1]) * ({ k: 1e3, t: 1e3, m: 1e6 }[(typed[2] || "")[0]] || 1), 1e9) : 0;
+    };
     const update = () => {
       const bill = bills[where ? where.value : 0];
       const rates = bill.parts.reduce((sum, part) => sum + part.rate, 0);

@@ -144,13 +144,19 @@ def tax_bills(model: Model, pairs: list[tuple[str, str]], only: str | None = Non
     if only == "municipal":
         bills = bills[:1]  # a government charges one rate, whichever school district the home is in
     first = [p["rate"] * HOME_VALUE / 1000 for p in bills[0]["parts"]]
+    villages = sorted({base_name(model.governments[v].title) for town, _ in pairs for v in model.linked("lies in", object_=town)})
     own, school = bills[0]["label_year"], Period.ending(newest, 6)
     for bill in bills:
         del bill["label_year"]
     return {"year": own.label, "dates": own.dates, "school_year": school.label, "school_dates": school.dates,
             "county_dates": Period.ending(newest, model.county.year_ends).dates, "bills": bills, "value": HOME_VALUE,
-            "amounts": first, "total": sum(first), "has_town": any(p["name"] == "Town" for b in bills for p in b["parts"]),
+            "amounts": first, "total": sum(first), "outside": listing(villages, "or") if only != "school" else "",
             "data": json.dumps(bills)}
+
+
+def listing(names: list[str], word: str) -> str:
+    """'A, B or C'."""
+    return f" {word} ".join(filter(None, (", ".join(names[:-1]), *names[-1:])))
 
 
 def history(model: Model, government: str) -> list[dict]:

@@ -187,3 +187,13 @@ def test_part_of_a_total_the_state_does_not_itemize_is_shown():
     reported = next(s.revenue for s in model.history("city-of-new-rochelle") if s.period.end.year == 2018)
     assert revenue["past_total"][at] == pytest.approx(reported)
     assert any(g["name"] == "Not listed by source" and g["past"][at] for g in revenue["groups"])
+
+
+def test_tax_figures_say_whose_tax_they_are(built):
+    def words(name):
+        section = (built / f"{name}.html").read_text().partition('id="tax"')[2].partition("</section>")[0]
+        return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", section))
+    assert "this district's property owners in Greenburgh pay" in words("edgemont-union-free-school-district")
+    assert "for a home outside a village" in words("greenburgh")
+    assert "in the village of Ardsley, Dobbs Ferry" in words("greenburgh")
+    assert "village" not in words("new-rochelle") and "village" not in words("somers")
