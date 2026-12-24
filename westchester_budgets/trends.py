@@ -252,34 +252,36 @@ class Trends:
         health = next(r for r in rows if r["cost"] == "health")
         ahead = sum(added["here"]["health"][b] / added["here"]["health"][a] < self.districts[d]["health"][b] / self.districts[d]["health"][a]
                     for d in groups["county"] if self.districts[d]["health"].get(a))
-        lead = (f"From {first} to {last}, health insurance {growth(100 + health['here'], 100)} here, compared with {health['county']:.0f}% in the other Westchester districts "
+        lead = (f"From {first} to {last}, total health insurance spending {growth(100 + health['here'], 100)} here, compared with {health['county']:.0f}% in the other Westchester districts "
                 f"and {health['state']:.0f}% across the state. Here it was the {ordinal(ahead + 1) + ' ' if ahead else ''}largest increase of the "
                 f"{len(groups['county']) + 1} Westchester districts.")
         covers = (f"The state is the {len(complete)} districts outside New York City that reported every year, added together. Westchester is the other "
                   f"{len(groups['county'])} districts in the county.")
-        compared = {"id": "elsewhere", "title": "Did costs rise faster here than in other districts?", "lead": lead, "elsewhere": rows, "zero": -low / (high - low) * 100,
+        compared = {"id": "elsewhere", "title": "Which costs rose faster here than in other districts?", "lead": lead, "elsewhere": rows, "zero": -low / (high - low) * 100,
                     "span": f"{first} to {last}", "place": place,
-                    "note": f"General fund spending in total, so more staff or students also raises it. {covers} Transfers to other funds are left out, because one building project can multiply them."}
+                    "note": f"General fund spending in total, not adjusted for the number of staff or students, so growth in either also raises it. Transfers to other funds are left out, because one building project can multiply them."}
         hundred = [self.panel(name, {y: v / added[g]["health"][a] * 100 for y, v in added[g]["health"].items()}, 6, "$1", fact=f"health100|{names[g]}")
                    for g, name in (("here", "This district"), ("county", "Other Westchester districts"), ("state", "New York State, outside New York City"))]
         nation = {y: average(self.public_health, (p := Period.ending(y, 6)).start, p.end, quarters=True) for y in years}
         if all(nation.values()):
             hundred.append(self.panel("State and local governments nationwide, for each hour worked", {y: v / nation[a] * 100 for y, v in nation.items()}, 6, "$1", fact="health100|nation"))
         ends = [f"${p['last'][1]:,.0f} {where_}" for p, where_ in zip(hundred, ("here", "in the other Westchester districts", "across the state", "for state and local governments nationwide"))]
-        against = self.chart("health", "How does health insurance compare with the state and the country?",
+        against = self.chart("health", "How fast has total health insurance spending grown?",
                              f"For every $100 spent on health insurance in {first}, the cost in {last} was {listing(ends, 'and')}. "
                              f"Keeping up with inflation (CPI, New York area) would have made it ${100 * self.inflation(hundred[0]['first'][0], hundred[0]['last'][0]):,.0f}.",
-                             hundred, f"{covers} District figures are total spending, so they also rise when more people are covered. "
+                             hundred, "District figures are total spending, not adjusted for the number of staff, retirees or students, so they also rise when more people are covered. "
                                       "The national figure is what state and local governments, schools included, pay for each hour worked, "
                                       "from the Bureau of Labor Statistics, so it does not rise with the number of staff. The two are not the same measure.", measure=f"What $100 in {first} became")
         ratio = [self.panel(name, {y: added[g]["health"][y] / added[g]["pay"][y] * 100 for y in years}, 6, "$1", False, f"healthpay|{names[g]}")
                  for g, name in (("here", "This district"), ("county", "Other Westchester districts"), ("state", "New York State, outside New York City"))]
-        spoken = [f"${p['first'][1]:.0f} to ${p['last'][1]:.0f} {where_}" for p, where_ in zip(ratio, ("here", "in the other Westchester districts", "across the state"))]
-        per_pay = self.chart("healthpay", "How much is health insurance for every $100 of pay?",
-                             f"From {first} to {last} it went from {listing(spoken, 'and')}.", ratio,
-                             "Setting health insurance against pay takes out most of the effect of having more or fewer staff. "
-                             "It still depends on how much of the premium employees pay themselves, on part-time staff, and on how many retirees are covered.")
-        return [compared, against, per_pay]
+        spoken = [f"${p['first'][1]:.0f} to ${p['last'][1]:.0f} {where_}, {growth(p['last'][1], p['first'][1]).replace('rose', 'up').replace('fell', 'down')}"
+                  for p, where_ in zip(ratio, ("here", "in the other Westchester districts", "across the state"))]
+        per_pay = self.chart("healthpay", "How does health insurance compare, for every $100 of pay?",
+                             f"From {first} to {last}, health insurance for every $100 of pay went from {'; '.join(spoken[:-1])}; and {spoken[-1]}.", ratio,
+                             "This is a stand-in for cost per employee, which the state does not report. Dividing by pay takes out most of the effect of having more or fewer staff. "
+                             "It does not adjust for pay levels: where pay is higher, the same insurance is a smaller share. "
+                             f"It also rises with the number of retirees a district insures, and falls when employees pay more of the premium. {covers}")
+        return [per_pay, against, compared]
 
     def staff(self, place: str, beds: str, pay: dict[int, float]) -> dict | None:
         teachers = self.teachers.get(beds[:6], {})
