@@ -182,6 +182,10 @@ def expected(data: Path) -> dict[str, float]:
         out[f"cap-budget|{name}"], out[f"cap-levy|{name}"] = float(r["budget"]), float(r["levy"])
         out[f"cap-most|{name}"] = float(r["levy"]) + float(r["limit"]) - float(r["levy_counted"])
         out[f"cap-room|{name}"] = float(r["limit"]) - float(r["levy_counted"])
+    for r in _read(data / "municipal_costs.csv"):
+        if r["part"] in ("health", "pensions", "police_pensions", "social_security", "workers_comp", "benefits"):
+            name = f"benefits|{r['place']}|{r['year']}"
+            out[name] = out.get(name, 0) + float(r["amount"])
     # Older school budgets are shown as the newest book that has them prints them.
     for r in sorted((r for r in json.loads((data / "budgets/report.json").read_text()) if r["verified"]), key=lambda r: r["budget_year"]):
         rows = _read(data / "budgets" / r["place"] / f"{r['budget_year']}.csv")

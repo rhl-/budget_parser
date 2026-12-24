@@ -16,7 +16,7 @@ from urllib.error import HTTPError
 import polars as pl
 import pymupdf
 
-from . import boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, offered, opendata, places, prices, raises, report_cards, school_books, site, st3, staff, statements, teacher_raises as teacher_table, verify, websites as directory
+from . import boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, school_books, site, st3, staff, statements, teacher_raises as teacher_table, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -392,6 +392,24 @@ def tax_cap(args) -> int:
     table.write_csv(args.out / "tax_cap.csv")
     fetcher.write_sources(args.out / "tax_cap_sources.json")
     print(f"tax cap: {len(table):,} rows, {table['school_year'].min()} to {table['school_year'].max()}")
+    return 0
+
+
+def municipal_costs(args) -> int:
+    """Load what every city, town and village spends on pay, benefits and purchases, from the comptroller's detailed files."""
+    fetcher = Fetcher(args.raw)
+    listing = {r["muni_code"]: r["place"] for r in pl.read_csv(args.out / "places.csv", infer_schema=False).to_dicts() if r["muni_code"]}
+    rows = []
+    for kind in objects.KINDS:
+        path, _ = fetcher.get(f"detailed/{kind}.zip", objects.URL, objects.request(kind))
+        rows += objects.read(path, listing)
+    table = pl.DataFrame(rows).select(objects.COLUMNS).sort("place", "year", "part")
+    target = args.out / "municipal_costs.csv"
+    if target.exists() and len(table) < 0.95 * len(pl.read_csv(target)):
+        raise ValueError(f"only {len(table)} rows, fewer than are on file")
+    table.write_csv(target)
+    fetcher.write_sources(args.out / "municipal_costs_sources.json")
+    print(f"municipal costs: {len(table):,} rows, {table['year'].min()} to {table['year'].max()}")
     return 0
 
 
@@ -798,6 +816,10 @@ def main() -> int:
     p.add_argument("--days", type=int, default=45)
     p.add_argument("--out", type=Path, default=Path("data/contracts"))
     p.set_defaults(run=council_search)
+    p = commands.add_parser("municipal-costs", help="load what cities, towns and villages spend on pay, benefits and purchases")
+    p.add_argument("--raw", type=Path, default=Path("raw"))
+    p.add_argument("--out", type=Path, default=Path("data"))
+    p.set_defaults(run=municipal_costs)
     p = commands.add_parser("site", help="build the website from the data directory")
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--manifest", type=Path, default=Path("documents.csv"))

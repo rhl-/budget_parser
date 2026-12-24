@@ -200,6 +200,9 @@ footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: 15px;
 .added .n { width: 6em; }
 .wide { overflow-x: auto; }
 .wide tbody th { white-space: nowrap; }
+#rollover .capped th { white-space: nowrap; }
+.priced small { display: block; white-space: nowrap; }
+.priced td:last-child { width: 38%; }
 .wide .own th, .wide .own td { font-weight: 650; }
 @media print {
   .title, .top { background: none; color: #000; } .title a, .top a { color: #000; }

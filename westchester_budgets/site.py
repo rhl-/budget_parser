@@ -20,6 +20,7 @@ from .trends import Trends
 from .words import listing, money, moved, percent, short
 from .municipal_pdf import GENERAL_FUNDS
 from .places import slug
+from .rollover import Rollover
 
 HERE = Path(__file__).parent
 CODES = {c: pl.String for c in ("account", "muni_code", "beds_code", "tax_school_code", "tax_swis_prefix",
@@ -529,7 +530,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(HERE / "templates"), autoescape=True,
                              trim_blocks=True, lstrip_blocks=True, undefined=jinja2.StrictUndefined)
     env.filters.update(money=money, short=short, fy=lambda label: f"FY{label}", sections=lambda rows: [[r["name"], round(r["now"]), [round(p) for p in r["past"]]] for r in rows],
-                       whole=lambda amounts: json.dumps([round(a) for a in amounts]), uncap=lambda t: t[:1].lower() + t[1:], capitalize_first=lambda t: t[:1].upper() + t[1:],
+                       whole=lambda amounts: json.dumps([round(a) for a in amounts]), rise=lambda v: f"{round(v, 1) + 0:+.1f}%", about=lambda v: f"{'-' if v < 0 else ''}${abs(v) / 1e6:,.1f}M", uncap=lambda t: t[:1].lower() + t[1:], capitalize_first=lambda t: t[:1].upper() + t[1:],
                        dollars=lambda v: "not reported" if v is None else f"{'-' if v < 0 else ''}${abs(v):,.0f}")
     entries = menu(model, districts)
     listed = {s["place"] for e in entries for s in e["schools"]}
@@ -543,6 +544,9 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
 
     holdings = Holdings(data, model)
     trends = Trends(data, model, prices.load(data / "prices.csv"))
+    rollover = Rollover(data, data.parent / "reference", prices.load(data / "prices.csv"))
+    rollover.export(out / "data" / "rollover.csv")
+    env.globals["rollover_test"] = {"stated": rollover.stated_test(), "municipal": rollover.municipal_test()}
     pages = {}
     for slug_, place in places.items():
         is_school = place["kind"] == "school"
@@ -591,6 +595,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
             "late": years[-1]["year"] < most,
             "comparison": comparison(model) if place is county else None,
         }
+        page["rollover"] = (rollover.school_page if is_school else rollover.municipal_page)(slug_)
         page["trends"] = (trends.school if is_school else trends.municipality)(slug_, page["actual"], page["revenue"])
         pages[slug_] = page
         (out / env.globals["url"](slug_)).write_text(env.get_template("place.html").render(page=page))
