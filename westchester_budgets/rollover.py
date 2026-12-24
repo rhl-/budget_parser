@@ -487,7 +487,8 @@ class Rollover:
                 parts.append(self.debt(place, year, amount, 0.29))
             elif part == "benefits":  # benefits charged to departments, whose kind is not said
                 mixed = [sum(costs[p] * getattr(rates[p], side) for p in split) / whole if whole else getattr(rates["health"], side) for side in ("low", "middle", "high")]
-                parts.append(self.priced(part, amount, Rate(mixed[0] - UNSAID, mixed[1], mixed[2] + UNSAID, "the average rise of its named benefits, because the state's file does not say what these are", "")))
+                parts.append(self.priced(part, amount, Rate(mixed[0] - UNSAID, mixed[1], mixed[2] + UNSAID, f"{'the average rise of its named benefits' if whole else 'premium change of the state health plan'}, because the state's file does not say what these are",
+                                                                "" if whole else "nyship")))
             elif rates.get(part):
                 parts.append(self.priced(part, amount, rates[part]))
             else:
