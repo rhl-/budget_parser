@@ -30,6 +30,7 @@ pytest
 | `public_health_costs.csv` | What health insurance costs state and local governments across the country for each hour worked, by quarter | Bureau of Labor Statistics, series CMU3150000000000D |
 | `offered.csv` | Which years the state's own pages offer for each school source, loaded or not |
 | `prices.csv` | Consumer price index for the New York area by month, from the Bureau of Labor Statistics |
+| `steps.csv` | What yearly pay steps add to teachers' pay in each New York district if nobody leaves, worked out from pay by years of experience, 2016-17 on | State Education Department, Personnel Master File |
 | `municipal_costs.csv` | What each city, town and village spends on pay, benefits, debt and purchases, 2016 on | State Comptroller, detailed files |
 | `towns.csv` | Whether each town has land outside its villages | County boundary maps |
 | `village_districts.csv` | School districts serving each village, by share of the village's area | County boundary maps |
@@ -58,7 +59,7 @@ verified budget in `documents.csv` also gets its budget, line by line.
 services. It splits the budget by what each account buys and raises each part by its own rate: raises
 and pay steps, pension rates, insurance premiums, debt schedules, busing contracts or inflation. Rates
 that no data file has are in `reference/rates/`, each with the page it was read from. `stated_rollovers.csv`
-there lists rollovers and gaps that districts published; the estimate is tested against them and does not use them.
+there lists rollovers and gaps that districts published; the width of the range was set on the rows marked `tuning`, and the rows marked `test` were left for checking it.
 For cities, towns and villages only benefits are published, because pay and purchases failed the test.
 
 ## The data model

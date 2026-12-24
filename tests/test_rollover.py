@@ -5,7 +5,7 @@ from datetime import date
 
 import pytest
 
-from westchester_budgets import objects, prices, rollover
+from westchester_budgets import objects, prices, rollover, steps
 
 from test_site import ROOT, built  # noqa: F401
 
@@ -27,9 +27,9 @@ def test_accounts_are_split_by_how_they_are_priced():
 
 def test_errors_that_are_independent_partly_cancel():
     parts = [{"part": p, "next": 100, "low": 97, "high": 103} for p in ("pay", "social_security")]
-    assert rollover.together(parts, 200) == pytest.approx((194, 200, 206))
+    assert rollover.together(parts, 1) == pytest.approx((194, 200, 206))
     parts[1]["part"] = "health"
-    assert rollover.together(parts, 200)[2] == pytest.approx(200 + 18**0.5)
+    assert rollover.together(parts, 1)[2] == pytest.approx(200 + 18**0.5)
 
 
 def test_the_parts_add_up_to_last_years_budget(model):
@@ -55,7 +55,20 @@ def test_savings_do_not_count_as_money_available(model):
 
 def test_estimates_are_close_to_the_rollovers_districts_published(model):
     test = model.stated_test()
-    assert test["count"] >= 20 and test["miss"] < 1.2 and test["inside"] / test["count"] > 0.5
+    assert test["all"]["count"] >= 20 and test["all"]["miss"] < 1.2
+    assert test["test"]["inside"] / test["test"]["count"] >= 0.7
+
+
+def test_steps_are_worth_what_the_next_band_is_paid():
+    # Three bands $10,000 apart: $2,000 more a year for each teacher, except in the last band, where most are at the top.
+    assert steps.worth({"1-5": (10, 60_000), "6-10": (10, 70_000), "11-15": (10, 80_000)}) == pytest.approx(100 * 40_000 / 2_100_000)
+    assert steps.worth({"1-5": (5, 60_000), "6-10": (5, 70_000), "11-15": (5, 80_000)}) is None  # too few people
+    assert steps.rising([60, 80, 70], [1, 1, 1]) == [60, 75, 75]
+
+
+def test_pay_runs_from_the_raise_alone_to_the_raise_with_every_step(model):
+    pay = model.school_pay(HERE, 2026)
+    assert pay.low == 2.75 and pay.high == pytest.approx(2.75 + model.step("661100", 2026)) and 1.5 < model.step("661100", 2026) < 2.5
 
 
 def test_municipal_benefits_beat_assuming_inflation(model):
