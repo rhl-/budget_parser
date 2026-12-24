@@ -7,7 +7,7 @@
 <div class="title band">
 <h1>{{ page.title }}</h1>
 {% if t %}
-<p>A {{ t.value | dollars }} home{% if t.bills | length > 1 %} in the {{ t.bills[0].label }} area{% endif %} pays about <strong>{{ t.total | dollars }}</strong> a year in property tax. Schools get {{ '%.0f' | format(t.amounts[0] / t.total * 100) }}% of it.</p>
+<p>A {{ t.value | dollars }} home{% if t.bills | length > 1 %} in the {{ t.bills[0].label }} area{% endif %} pays about <strong>{{ t.total | dollars }}</strong> a year in property tax. {% for p in t.bills[0].parts %}{% if loop.first %}{{ p.name }} get{% elif loop.last %} and the {{ p.name | lower }}{% else %}, the {{ p.name | lower }}{% endif %} {{ '%.0f' | format(t.amounts[loop.index0] / t.total * 100) }}%{% endfor %}.</p>
 {% else %}
 <p>The local government, schools and county that residents pay for.</p>
 {% endif %}
@@ -15,16 +15,17 @@
 <main>
 {{ tax_section(page) }}
 <section class="band" id="bodies">
-<h2>Who spends the money</h2>
+<h2>What each government spends in all</h2>
+<p>{% if t %}These totals do not follow the split above, because property tax pays only part of them.{% else %}Property tax pays only part of these totals.{% endif %} The rest comes from other sources, such as state aid, sales tax and fees. The county total covers all of Westchester, not only {{ page.title }}.</p>
 <table>
-<thead><tr><th>Budget</th><th class="n">Newest budget here</th><th class="n">Actual spending, all funds</th></tr></thead>
+<thead><tr><th>Government</th><th class="n">Total spending</th><th class="n">Property tax as a share of its revenue</th></tr></thead>
 <tbody>
 {% for r in page.rows %}
-<tr><th scope="row"><a href="{{ url(r.place.place) }}">{{ r.place.title }}</a></th><td class="n">{% if r.budget %}<span data-fact="budget|{{ r.place.place }}|{{ r.budget.end }}">{{ r.budget.total | short }}</span><small>general fund, {{ r.budget.dates }}</small>{% else %}<small>not here yet</small>{% endif %}</td><td class="n"><span data-fact="spending|{{ r.place.place }}|{{ r.last.year }}">{{ r.last.total_expenditures | short }}</span><small>{{ r.last.dates }}</small></td></tr>
+<tr><th scope="row"><a href="{{ url(r.place.place) }}">{{ r.place.title }}</a></th><td class="n"><span data-fact="spending|{{ r.place.place }}|{{ r.last.year }}">{{ r.last.total_expenditures | short }}</span><small>{{ r.last.dates }}</small></td><td class="n">{% if r.property_tax is none %}<small>not reported</small>{% else %}<span data-fact="taxpart|{{ r.place.place }}|{{ r.last.year }}">{{ '%.0f' | format(r.property_tax) }}%</span>{% endif %}</td></tr>
 {% endfor %}
 </tbody>
 </table>
-<p class="note">Totals are for each whole government or district, which can cover more than {{ page.title }}. The county serves all of Westchester. The two columns are not meant to match: a general fund budget is the plan for day-to-day costs, while actual spending also counts building projects, grants and other funds, and the dates can differ. Each figure keeps the dates of its own fiscal year. Choose a name for the details.</p>
+<p class="note">Actual spending from all funds, including building projects and grants. Each government reports its own fiscal year, so the dates can differ, and the figures are not adjusted to match. Property tax and revenue are for the same dates as the spending beside them, and property tax includes what the state pays for homeowners through STAR. Choose a name for its budget and details.</p>
 </section>
 <section class="band" id="documents">
 <h2>Sources</h2>

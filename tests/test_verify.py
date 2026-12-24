@@ -36,10 +36,10 @@ def test_a_wrong_figure_on_a_page_is_caught(built, tmp_path):
     pages = shutil.copytree(built, tmp_path / "pages")
     page = pages / "new-rochelle.html"
     text = page.read_text()
-    assert "$181.9M" in text
-    page.write_text(text.replace("$181.9M", "$191.9M"))
+    assert "$267.4M" in text
+    page.write_text(text.replace("$267.4M", "$277.4M"))
     errors, _ = verify.check_pages(ROOT / "data", pages)
-    assert len(errors) == 1 and "budget|city-of-new-rochelle|2025 shows $191.9M" in errors[0]
+    assert len(errors) == 1 and "spending|city-of-new-rochelle|2025 shows $277.4M" in errors[0]
 
 
 def test_a_changed_category_is_caught(data):

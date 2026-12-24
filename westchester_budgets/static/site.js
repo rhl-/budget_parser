@@ -45,15 +45,15 @@
           tax.querySelector(".moved").textContent = part.moved && ", " + part.moved + " from the year before";
           return;
         }
-        const [name, mine, raised] = rows[i].cells, share = part.rate / rates * 100;
+        const [name, mine, portion] = rows[i].cells, share = part.rate / rates * 100;
         name.lastChild.data = part.name;
         mine.textContent = dollars(amount() / 1000 * part.rate);
-        raised.children[0].textContent = part.levy;
-        raised.children[1].textContent = part.moved;
+        portion.textContent = Math.round(share) + "%";
         blocks[i].style.flexGrow = share;
         blocks[i].textContent = share >= 6 ? Math.round(share) + "%" : "";
       });
-      document.getElementById("tax-town").textContent = bill.town;
+      const town = document.getElementById("tax-town");  // only on a page about one government
+      if (town) town.textContent = bill.town;
       document.getElementById("tax-total").textContent = dollars(amount() / 1000 * rates);
     };
     home.addEventListener("input", update);

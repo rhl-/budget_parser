@@ -112,3 +112,13 @@ def test_special_districts_are_kept_apart(built):
     county = (built / "index.html").read_text()
     regular, special = county.split("<summary>School districts</summary>")[1].split("<summary>Special school districts</summary>")
     assert "Greenburgh Eleven" in special and "Greenburgh Eleven" not in regular
+
+
+def test_the_tax_split_and_total_spending_are_told_apart(built):
+    page = (built / "new-rochelle.html").read_text()
+    table = page.split('id="tax"')[1].split("</table>")[0]
+    assert sum(int(n) for n in re.findall(r'data-fact="share[^>]*>(\d+)%', table)) in (99, 100, 101)
+    assert "levy" not in re.sub(r'data-bills="[^"]*"', "", table)  # what is raised in all does not follow the rates
+    spending = page.split('id="bodies"')[1]
+    assert "property tax pays only part of them" in spending
+    assert len(re.findall(r'data-fact="taxpart', spending)) == 3

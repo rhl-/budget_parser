@@ -117,6 +117,7 @@ def tax_bills(model: Model, pairs: list[tuple[str, str]], only: str | None = Non
                           (t["levy"] or 0 for t in model.bills(town, school) if t["government"] == school), 0),
                       "parts": [{"name": names[t["government"]], "rate": t["rate"], "levy": short(t["levy"]),
                                  "fact": f"levy|{town}|{t['government']}|{year}",
+                                 "share_fact": f"share|{town}|{school}|{t['government']}|{year}",
                                  "moved": moved(t["levy"], t["before"]) if t["before"] else ""} for t in rows]})
     if not bills:
         return None
@@ -458,7 +459,8 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
         schools = [x["place"] for x in entry["schools"]]
         towns = [t["place"] for g in own for t in pages[g]["towns"]]
         pairs = [(g, d) for g in own if places[g]["tax_swis_prefix"] for d in districts[g]]
-        rows = [{"place": places[p], "budget": pages[p]["budget"] or pages[p]["adopted"], "last": pages[p]["last"]}
+        rows = [{"place": places[p], "last": pages[p]["last"],
+                 "property_tax": model.property_tax_percent(model.history(p)[-1])}
                 for p in [*own, *towns, *schools, county["place"]]]
         page = {"slug": entry["slug"], "title": entry["label"], "entries": [entry["label"]], "overviews": [entry],
                 "is_school": False, "is_special": False, "is_county": False, "tax": tax_bills(model, pairs), "rows": rows}

@@ -3,7 +3,7 @@
 {% if t %}
 {% set one = t.bills[0].parts | length == 1 %}
 <section class="band" id="tax" data-bills="{{ t.data }}">
-<h2>{% if not one %}What a homeowner pays{% elif page.is_school %}What a homeowner pays in school tax{% else %}What a homeowner pays in {{ t.bills[0].parts[0].name | lower }} tax{% endif %}</h2>
+<h2>{% if not one %}Where the property tax bill goes{% elif page.is_school %}What a homeowner pays in school tax{% else %}What a homeowner pays in {{ t.bills[0].parts[0].name | lower }} tax{% endif %}</h2>
 <div class="fields">
 {% if t.bills | length > 1 %}
 <p><label for="tax-place">Location</label><select id="tax-place">{% for x in t.bills %}<option value="{{ loop.index0 }}">{{ x.label }}</option>{% endfor %}</select></p>
@@ -18,10 +18,10 @@
 {% for v in t.amounts %}<span class="s{{ loop.index }}" style="flex-grow:{{ '%.2f' | format(v / t.total * 100) }}">{{ '%.0f' | format(v / t.total * 100) }}%</span>{% endfor %}
 </div>
 <table>
-<thead><tr><th>Goes to</th><th class="n">This home</th><th class="n">Raised from <span id="tax-town">{{ t.bills[0].town }}</span></th></tr></thead>
+<thead><tr><th>Goes to</th><th class="n">This home</th><th class="n">Share of the bill</th></tr></thead>
 <tbody>
 {% for p in t.bills[0].parts %}
-<tr><th scope="row"><i class="s{{ loop.index }}"></i>{{ p.name }}</th><td class="n">{{ t.amounts[loop.index0] | dollars }}</td><td class="n"><span class="levy" data-fact="{{ p.fact }}">{{ p.levy }}</span><small class="moved">{{ p.moved }}</small></td></tr>
+<tr><th scope="row"><i class="s{{ loop.index }}"></i>{{ p.name }}</th><td class="n">{{ t.amounts[loop.index0] | dollars }}</td><td class="n"><span data-fact="{{ p.share_fact }}">{{ '%.0f' | format(t.amounts[loop.index0] / t.total * 100) }}%</span></td></tr>
 {% endfor %}
 </tbody>
 </table>

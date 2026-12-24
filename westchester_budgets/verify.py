@@ -39,10 +39,12 @@ def load(data: Path) -> dict:
             row = {k: _number(r[k]) for k in ("total_expenditures", "total_revenues", "debt_outstanding", "population", "enrollment")}
             row["ends"] = r["fiscal_year_end"]
             filings[r["muni_code"], int(r["year"])] = row
-    sums = defaultdict(float)
+    sums, property_tax = defaultdict(float), defaultdict(lambda: defaultdict(float))
     for r in _read(data / "finances.csv"):
+        if r["side"] == "revenues" and r["category"] in ("Real Property Taxes", "Star Payments"):
+            property_tax[r["muni_code"], int(r["year"])][r["category"]] += float(r["amount"])
         sums[r["muni_code"], int(r["year"]), r["side"], r["group"]] += float(r["amount"])
-    return {"places": places, "filings": filings, "sums": sums}
+    return {"places": places, "filings": filings, "sums": sums, "property_tax": property_tax}
 
 
 def check_data(data: Path) -> tuple[list[str], list[str]]:
@@ -117,6 +119,9 @@ def expected(data: Path) -> dict[str, float]:
         latest[name] = (year, row)
         for key, value in (("spending", "total_expenditures"), ("revenue", "total_revenues"), ("debt", "debt_outstanding")):
             out[f"{key}|{name}|{year}"] = row[value]
+        if row["total_revenues"]:
+            paid = sum(loaded["property_tax"][code, year].values())
+            out[f"taxpart|{name}|{year}"] = paid / row["total_revenues"] * 100
         heads = row["enrollment" if place["kind"] == "school" else "population"]
         if heads:
             out[f"heads|{name}|{year}"] = heads
@@ -130,6 +135,15 @@ def expected(data: Path) -> dict[str, float]:
             out[f"each|{base}|{year}"] = total / town["population"]
     for r in json.loads((data / "budgets/report.json").read_text()):
         out[f"budget|{r['place']}|{int(r['budget_year'][:4]) + 1}"] = r["total"]
+    codes = {p["tax_school_code"]: p["place"] for p in loaded["places"].values() if p["tax_school_code"]}
+    towns_by_code = {p["tax_swis_prefix"]: p["place"] for p in loaded["places"].values() if p["tax_swis_prefix"]}
+    county = next(p["place"] for p in loaded["places"].values() if p["kind"] == "county")
+    for r in _read(data / "tax_levies.csv"):
+        rates = {k: float(r[f"{k}_rate"] or 0) for k in ("school", "municipal", "county")}
+        if r["rate_basis"] == "Full Value" and r["school_code"] in codes and all(rates.values()):
+            town, school = towns_by_code[r["swis_code"][:4]], codes[r["school_code"]]
+            for k, payee in (("school", school), ("municipal", town), ("county", county)):
+                out[f"share|{town}|{school}|{payee}|{r['fiscal_year_ending']}"] = rates[k] / sum(rates.values()) * 100
     for path in (data / "municipal").glob("*/*.csv"):
         out[f"budget|{path.parent.name}|20{path.stem[-2:]}"] = sum(
             float(r["amount"]) for r in _read(path) if r["side"] == "expense" and r["fund"] in GENERAL_FUNDS)
@@ -138,10 +152,10 @@ def expected(data: Path) -> dict[str, float]:
 
 def shown(text: str) -> tuple[float, float] | None:
     """A printed figure and how far rounding can have moved it: '$359.5M' is 359,500,000 give or take 50,000."""
-    m = re.fullmatch(r"(-?)\$?([\d,]+(?:\.\d+)?)( million|M)?", text)
+    m = re.fullmatch(r"(-?)\$?([\d,]+(?:\.\d+)?)( million|M|%)?", text)
     if not m:
         return None
-    scale = 1e6 if m[3] else 1
+    scale = 1e6 if m[3] in (" million", "M") else 1
     places = len(m[2].partition(".")[2])
     return float(m[2].replace(",", "")) * scale * (-1 if m[1] else 1), 0.51 * scale / 10**places
 

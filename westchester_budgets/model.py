@@ -59,6 +59,9 @@ class Government:
     codes: dict = field(compare=False)
 
 
+PROPERTY_TAX = {("Real Property Taxes and Assessments", "Real Property Taxes"), ("Other Real Property Tax Items", "Star Payments")}
+
+
 @dataclass(frozen=True)
 class Municipality:
     """Somewhere people say they live. Usually one government runs it, sometimes a town and a village both do."""
@@ -314,6 +317,13 @@ class Model:
     def history(self, government: str) -> list[Statement]:
         return sorted((s for s in self.statements if (s.government, s.basis, s.funds) == (government, "actual", "all")),
                       key=lambda s: s.period)
+
+    def property_tax_percent(self, statement: Statement) -> float | None:
+        """How much of a year's revenue was property tax, with the part the state paid for homeowners through STAR."""
+        if not statement.revenue:
+            return None
+        return sum(line["amount"] for line in self.lines[statement.id] if line["side"] == "revenue"
+                   and (line["category"], line["description"]) in PROPERTY_TAX) / statement.revenue * 100
 
     def adopted(self, government: str, funds: str = "general") -> list[Statement]:
         """One statement a year, from the book for that year where there is one."""
