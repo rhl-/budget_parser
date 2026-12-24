@@ -176,11 +176,19 @@ footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: 15px;
 .reading { min-height: 1.5em; margin: 0; font-size: 16px; }
 .added { max-width: 760px; margin: 8px 0 26px; }
 .added th { width: 38%; font-weight: 400; }
-.added .track { position: relative; padding: 0; }
+.added .track { vertical-align: middle; position: relative; padding: 0; }
 .added i { display: block; height: 14px; background: var(--s1); border-radius: 0 4px 4px 0; }
 .added u { position: absolute; top: 20%; bottom: 20%; border-left: 3px solid var(--ink); }
+.key.dot-key::before { width: 11px; height: 11px; border: 2px solid var(--s2); border-radius: 50%; vertical-align: -1px; }
+.capped { max-width: 860px; }
+.capped thead th { font-size: 14px; }
+.capped th { width: auto; white-space: nowrap; }
+.capped .track { width: 42%; }
+.capped b { position: absolute; top: 50%; width: 13px; height: 13px; margin: -6.5px 0 0 -6.5px; border: 3px solid var(--s2); border-radius: 50%; background: var(--bg); }
+.capped td.n:last-child { width: 8.5em; }
 .added .n { width: 6em; }
 .wide { overflow-x: auto; }
+.wide tbody th { white-space: nowrap; }
 .wide .own th, .wide .own td { font-weight: 650; }
 @media print {
   .title, .top { background: none; color: #000; } .title a, .top a { color: #000; }

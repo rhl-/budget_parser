@@ -34,7 +34,8 @@ def test_a_year_is_held_offered_or_missing(holdings):
     assert rows["General fund by state code"]["2024-25"] == "held"
     assert rows["General fund by state code"]["2002-03"] == "offered"
     assert rows["State aid by type"]["2010-11"] == "none"
-    assert rows["Budget and tax levy before the May vote"]["2026-27"] == "offered"
+    assert rows["Budget, tax levy and tax cap"]["2026-27"] == "held"
+    assert rows["Budget, tax levy and tax cap"]["2011-12"] == "offered"
     assert rows["Adopted budget, line by line"]["2025-26"] == "held"
 
 

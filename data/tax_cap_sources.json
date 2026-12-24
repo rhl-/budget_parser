@@ -1,0 +1,92 @@
+{
+ "report-cards/2012-13.xls": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/docs/2012-13_PTRC5_10_12_Full_Data_Post.xls",
+  "fetched": "2026-12-24",
+  "bytes": 262144,
+  "sha256": "6523d099b95bcab0f23552ea4e8591dd6ea34c60e20066ba7e86183d0c10dfe2"
+ },
+ "report-cards/2013-14.xls": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/docs/2013-14_PTRC_5_10_13_post.xls",
+  "fetched": "2026-12-24",
+  "bytes": 191488,
+  "sha256": "71474fb2bf4f69db77f1ab98ac1f6e26d5edfa8374eff8c921c1a9572e2e6a7e"
+ },
+ "report-cards/2014-15.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/docs/2014-15_PTRC_revised_5_14_14_post.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 186012,
+  "sha256": "a84473ef166a2ffa1d6528a2f6fab2c1bb9c6769cdd00743ba267136dbaf4033"
+ },
+ "report-cards/2015-16.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/docs/2015-16_PTRC_Final_5_12_15.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 193893,
+  "sha256": "b8a3e25d618866b12b226d9d3ed80c6b85d768d353b8a39ea43c0774e445c161"
+ },
+ "report-cards/2016-17.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/2016_17PTRC_Post_Final.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 187036,
+  "sha256": "817d895e3769f29329004fc3a3dfddcd1964796ca7857c33f0379f0aecd5e0d7"
+ },
+ "report-cards/2017-18.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/Copyof2017-18_PTRC_FINAL_Posting_5-15-17_POSTONLY_R.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 183734,
+  "sha256": "a649f9f9ef2a9c5b8c2cf07b88e9ba4deafcc77f4666e69174d1b87c4272aee1"
+ },
+ "report-cards/2018-19.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/2018-19PTRC5_11_18_Post_Final_000.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 500929,
+  "sha256": "3d94d8626b5a986e6d4eefa2e71b803bed4152e11c0e8b9b4959a6ab090413ad"
+ },
+ "report-cards/2019-20.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/2019-20PTRCPost_R_ELW.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 503795,
+  "sha256": "0a0856f116771bf8c7197ff6bf3319124032637f6489447af69260f2eb5f771e"
+ },
+ "report-cards/2020-21.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/docs/2020-21-ptrc-sams-data.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 189696,
+  "sha256": "ac8a04d8dd24ed77253ca7200c65fa5679b270d1ee4f8e1fea8ae14bc22ebd00"
+ },
+ "report-cards/2021-22.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/docs/2021-22_PTRC.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 188209,
+  "sha256": "d883422982ff3d96af95666cc7266930112a623d13b6b16bc4d945125a2ecda5"
+ },
+ "report-cards/2022-23.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/docs/PTRC_2022-2023_FINAL.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 192398,
+  "sha256": "efbe9d014ea6c7eec8b74c072e404ce3b6604c7ca1e9a872c89b156aaa454039"
+ },
+ "report-cards/2023-24.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/docs/PTRC_23-24_FINAL.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 191793,
+  "sha256": "3d83cb7c2439c85940722e3e47ef007137d610a01d84c5278fe93ef23099a60e"
+ },
+ "report-cards/2024-25.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/docs/2024-25-ptrc-20240510-.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 191181,
+  "sha256": "3c19c03e561eaa43438ca375c40a3e76e52b05681b9e194ea359cfa9ed525bcf"
+ },
+ "report-cards/2025-26.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/docs/2025-26-ptrc-20250509.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 189176,
+  "sha256": "0cabe994d3723fc450fa28d8741e73c069d1ca5baa28d832b28811634a415baf"
+ },
+ "report-cards/2026-27.xlsx": {
+  "url": "https://www.p12.nysed.gov/mgtserv/propertytax/docs/2026-27-ptrc-final.xlsx",
+  "fetched": "2026-12-24",
+  "bytes": 187955,
+  "sha256": "760c60b119b8ff52b1ea25a6c158b8ec2b86518c4f4dde1ea7cb17bb2d721beb"
+ }
+}

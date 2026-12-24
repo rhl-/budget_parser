@@ -18,6 +18,7 @@ jobs:
       - run: python -m westchester_budgets data
       - run: python -m westchester_budgets accounts
       - run: python -m westchester_budgets staff
+      - run: python -m westchester_budgets cap
       - run: python -m westchester_budgets enrollment
       - run: python -m westchester_budgets offered
       - name: Keep the last good data if the new figures contradict each other

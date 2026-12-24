@@ -55,6 +55,10 @@ class Holdings:
         staff = files("staff_sources.json")
         for r in rows("staff.csv"):
             held["staff"][by_staff[r["beds_code"]]][int(r["school_year"][:4]) + 1] = staff[f"staff/{r['school_year']}.xlsx"]
+        cards = files("tax_cap_sources.json")
+        for r in rows("tax_cap.csv"):
+            held["report cards"][by_staff[r["beds_code"]]][int(r["school_year"][:4]) + 1] = next(
+                url for name, url in cards.items() if name.startswith(f"report-cards/{r['school_year']}."))
         students = {int(k[11:15]): v for k, v in files("enrollment_sources.json").items() if k.endswith(".zip")}
         for r in rows("enrollment.csv"):
             year = int(r["year"])  # each file covers its own year and the two before
@@ -80,7 +84,7 @@ class Holdings:
                 ("accounts", "General fund by state code", "State Education Department"),
                 ("students", "Students by grade", "State Education Department"),
                 ("staff", "Teachers and other professional staff, with average pay", "State Education Department"),
-                ("report cards", "Budget and tax levy before the May vote", "State Education Department"),
+                ("report cards", "Budget, tax levy and tax cap", "State Education Department"),
                 ("books", "Adopted budget, line by line", "School district")):
             held = books if key == "books" else self.held[key][place]
             offered = {} if special else self.offered[key]

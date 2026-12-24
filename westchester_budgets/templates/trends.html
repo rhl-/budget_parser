@@ -8,7 +8,17 @@
 <div class="trend" id="trend-{{ c.id }}">
 <h3>{{ c.title }}</h3>
 <p>{{ c.lead }}</p>
-{% if c.peers is defined %}
+{% if c.cap is defined %}
+<p class="keys"><span class="key bar-key">Tax levy</span><span class="key mark-key">Most the cap allowed</span><span class="key dot-key">Budget</span></p>
+<h4 id="moves">Change from the year before</h4>
+<table class="added capped" aria-labelledby="moves">
+<thead><tr><th>Fiscal year</th><th><span class="hide">Chart</span></th><th class="n opt">Tax levy</th><th class="n opt">Most allowed</th><th class="n opt">Budget</th><th class="n">Levy against the cap</th></tr></thead>
+<tbody>{% for r in c.cap if r.moves %}<tr><th scope="row">{{ r.year }}</th><td class="track" aria-hidden="true"><i style="margin-left:{{ "%.1f" | format([r["at"].levy, c.zero] | min) }}%;width:{{ "%.1f" | format((r["at"].levy - c.zero) | abs) }}%"></i><u style="left:{{ "%.1f" | format(r["at"].most) }}%"></u><b style="left:{{ "%.1f" | format(r["at"].budget) }}%"></b></td>{% for k in ("levy", "most", "budget") %}<td class="n opt">{{ "%+.1f%%" | format(r.moves[k]) }}</td>{% endfor %}<td class="n">{{ r.stands | replace(" million", "M") | replace(" the cap", "") | capitalize_first }}</td></tr>
+{% endfor %}</tbody>
+</table>
+{% if c.pending %}<p class="note">{{ c.pending }} is as the district filed it before the vote. Earlier years are as reported a year later.</p>{% endif %}
+{% for text in c.changed %}<p class="note">{{ text }}</p>{% endfor %}
+{% elif c.peers is defined %}
 <p class="keys"><span class="key own">This district</span><span class="key middle">Middle district</span><span class="key other">Other districts</span></p>
 <div class="peers" data-peers="{{ c.data }}" role="group" tabindex="0" aria-label="Line chart: {{ c.title }} The table below has every figure. Use the arrow keys to read each year."><p class="reading" aria-live="polite"></p><svg aria-hidden="true"></svg></div>
 {% else %}
@@ -30,7 +40,11 @@
 <details><summary>Every figure in this chart</summary>
 <div class="wide" tabindex="0" role="region" aria-label="Table: {{ c.title }}">
 <table>
-{% if c.peers is defined %}
+{% if c.cap is defined %}
+<thead><tr><th>Fiscal year</th><th class="n">Budget</th><th class="n">Tax levy</th><th class="n">Most the cap allowed</th><th class="n">Room under the cap</th></tr></thead>
+<tbody>{% for r in c.cap %}<tr><th scope="row">{{ r.year }}</th>{% for k in ("budget", "levy", "most", "room") %}<td class="n"><span data-fact="cap-{{ k }}|{{ c.place }}|{{ r.end }}">{{ r[k] | short }}</span></td>{% endfor %}</tr>
+{% endfor %}</tbody>
+{% elif c.peers is defined %}
 <thead><tr><th>District</th>{% for y in c.years %}<th class="n">{{ y }}</th>{% endfor %}</tr></thead>
 <tbody><tr><th scope="row">Middle district</th>{% for v in c.middle %}<td class="n">{{ v | dollars }}</td>{% endfor %}</tr>
 {% for d in c.peers %}<tr{% if d.own %} class="own"{% endif %}><th scope="row">{{ d.name }}</th>{% for v in d["values"] %}<td class="n">{{ v | dollars }}</td>{% endfor %}</tr>

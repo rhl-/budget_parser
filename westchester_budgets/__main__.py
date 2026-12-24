@@ -14,7 +14,7 @@ from urllib.error import HTTPError
 
 import polars as pl
 
-from . import boundaries, comptroller, enrollment, finder, model, municipal_pdf, offered, opendata, places, prices, site, st3, staff, verify, websites as directory
+from . import boundaries, comptroller, enrollment, finder, model, municipal_pdf, offered, opendata, places, prices, report_cards, site, st3, staff, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -296,6 +296,26 @@ def school_staff(args) -> int:
     return 0
 
 
+def tax_cap(args) -> int:
+    """Load school budgets, tax levies and levy limits from every property tax report card since the cap began."""
+    fetcher = Fetcher(args.raw)
+    page, _ = fetcher.get("report-cards/index.html", offered.REPORT_CARDS)
+    links = {y: u for y, u in offered.report_card_years(page.read_text(errors="replace")).items() if y >= report_cards.FIRST}
+    if missing := [y for y in range(report_cards.FIRST, max(links) + 1) if y not in links]:
+        raise ValueError(f"no report cards found for {missing}")
+    listing = pl.read_csv(args.out / "places.csv", infer_schema=False).drop_nulls("beds_code")
+    districts = {code[:6] for code in listing["beds_code"]}
+    label = lambda y: f"{y - 1}-{y % 100:02d}"
+    fetcher.sources = {}
+    with ThreadPoolExecutor(4) as pool:
+        paths = dict(zip(links, pool.map(lambda y: fetcher.get(f"report-cards/{label(y)}{Path(links[y]).suffix}", links[y])[0], links)))
+    table = report_cards.table([row for y, path in paths.items() for row in report_cards.read(path, label(y), districts)])
+    table.write_csv(args.out / "tax_cap.csv")
+    fetcher.write_sources(args.out / "tax_cap_sources.json")
+    print(f"tax cap: {len(table):,} rows, {table['school_year'].min()} to {table['school_year'].max()}")
+    return 0
+
+
 def _read_enrollment(job):
     year, path = job
     return year, enrollment.read(path)
@@ -444,6 +464,10 @@ def main() -> int:
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))
     p.set_defaults(run=school_staff)
+    p = commands.add_parser("cap", help="download school budgets, tax levies and levy limits")
+    p.add_argument("--raw", type=Path, default=Path("raw"))
+    p.add_argument("--out", type=Path, default=Path("data"))
+    p.set_defaults(run=tax_cap)
     p = commands.add_parser("enrollment", help="download students by grade")
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))

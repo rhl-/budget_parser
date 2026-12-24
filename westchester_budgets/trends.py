@@ -63,6 +63,11 @@ class Trends:
             if r["group"] == "Classroom Teachers" and r["fte"]:
                 self.teachers[r["beds_code"]][int(r["school_year"][:4]) + 1] = (float(r["fte"]), float(r["average_pay_per_fte"]))
 
+        self.caps = defaultdict(lambda: defaultdict(list))  # district code: year: what each card says, oldest card first
+        for r in rows("tax_cap.csv"):
+            self.caps[r["beds_code"]][int(r["school_year"][:4]) + 1].append(
+                {"card": r["filed_for"], **{k: int(r[k]) for k in ("budget", "levy", "exclusions", "limit", "levy_counted")}})
+
     # Pieces
 
     def inflation(self, first: Period, last: Period) -> float:
@@ -118,7 +123,26 @@ class Trends:
         note = ("These are the dollars raised from all property in the municipality, before any one home's share."
                 + (" The county's figure is the one in the state's table, which is more than the county's tax rate explains."
                    if any(self.model.governments[p].kind == "county" for p, _ in payees) else ""))
+        note += "".join(self.disagreement(payee, town) for payee, town in payees)
         return self.chart("tax", "How has the property tax changed?", lead, panels, note)
+
+    def disagreement(self, payee: str, town: str) -> str:
+        """Says so when the state's levy table and the district's own report differ, since that bends the line."""
+        g = self.model.governments[payee]
+        if g.kind != "school" or len([t for p, t in self.model.raised if p == payee]) != 1:
+            return ""
+        table = self.model.raised.get((payee, town), {})
+        reported = {y: cards[-1]["levy"] for y, cards in self.caps.get(g.codes["beds_code"][:6], {}).items()}
+        gaps = {y: table[y] - v for y, v in sorted(reported.items()) if y in table}
+        off = [y for y, gap in gaps.items() if abs(gap) > 0.01 * reported[y]]
+        if not off:
+            return ""
+        label = lambda y: Period.ending(y, g.year_ends).label
+        sizes = sorted(abs(gaps[y]) for y in off)
+        later = [y for y in gaps if y > off[-1]]
+        same = f" From {label(later[0])} the two agree within 1%, so a rise measured from before then may be shown {'smaller' if gaps[off[0]] > 0 else 'larger'} than it was." if later else ""
+        return (f" For the {len(off)} years from {label(off[0])} to {label(off[-1])}, the state's table has the school levy {money(sizes[0])} to {money(sizes[-1])} a year "
+                f"{'higher' if gaps[off[0]] > 0 else 'lower'} than the district reported in its tax cap filings.{same}")
 
     def groups(self, section: dict, month: int) -> list[tuple[str, dict[int, float]]]:
         """The largest groups of a revenue or spending table, by year, and everything else together."""
@@ -181,7 +205,44 @@ class Trends:
                             note="Accounts are grouped by what they pay for, not by department, so a cost that moves between departments stays in one group. "
                                  "The grouping is this project's, made from the state's account codes.")
         charts = [self.tax(where(self.model.governments[t].title), [(place, t)]) for t in towns[:1] if len(towns) == 1]
-        return [c for c in (*charts, self.money_in(place, revenue), bought, self.staff(place, beds, values["pay"]), self.peers(place)) if c]
+        return [c for c in (*charts, self.cap(place, beds), self.money_in(place, revenue), bought, self.staff(place, beds, values["pay"]), self.peers(place)) if c]
+
+    def cap(self, place: str, beds: str) -> dict | None:
+        """How the levy and the budget moved each year, beside the most the tax cap allowed the levy to move."""
+        years = {y: cards[-1] for y, cards in sorted(self.caps.get(beds[:6], {}).items())}
+        if len(years) < 5:
+            return None
+        label = {y: Period.ending(y, 6).label for y in years}
+        rows = []
+        for y, c in years.items():
+            before = years.get(y - 1)
+            most = c["limit"] + c["exclusions"]
+            rows.append({"year": label[y], "end": y, "budget": c["budget"], "levy": c["levy"], "most": most, "room": c["limit"] - c["levy_counted"],
+                         "stands": stands(c), "moves": before and {k: (v / before[b] - 1) * 100 for k, v, b in (
+                             ("levy", c["levy"], "levy"), ("most", most, "levy"), ("budget", c["budget"], "budget"))}})
+        moves = [v for r in rows if r["moves"] for v in r["moves"].values()]
+        low, high = min(0, *moves), max(moves) * 1.05  # room for the last mark
+        for r in rows:
+            if r["moves"]:
+                r["at"] = {k: (v - low) / (high - low) * 100 for k, v in r["moves"].items()}
+        first, last = rows[0], rows[-1]
+        counts = [f"{word} its cap in {n}" for word in ("at", "under", "over") if (n := sum(side(c) == word for c in years.values()))]
+        lead = (f"From {first['year']} to {last['year']}, the budget {growth(last['budget'], first['budget'])} and the property tax levy "
+                f"{growth(last['levy'], first['levy'])}. Of those {len(rows)} years, the levy was {listing(counts, 'and')}.")
+        changed = []
+        for y, cards in sorted(self.caps[beds[:6]].items()):
+            old, new = cards[0], cards[-1]
+            if stands(old) != stands(new):
+                what = [f"the {name} from {money(a)} to {money(b)}" for name, a, b in (
+                    ("levy", old["levy"], new["levy"]), ("most the cap allowed", old["limit"] + old["exclusions"], new["limit"] + new["exclusions"])) if a != b]
+                changed.append(f"For {label[y]}, the report filed before the vote had the levy {stands(old)}. The next year's report changed "
+                               f"{listing(what, 'and')}, which puts it {stands(new)}.")
+        pending = years[max(years)]["card"] == label[max(years)]
+        return {"id": "cap", "title": "How have the budget and tax levy moved compared with the tax cap?", "lead": lead, "cap": rows[::-1], "zero": -low / (high - low) * 100,
+                "changed": changed, "pending": last["year"] if pending else "", "place": place,
+                "note": "The tax cap limits the levy, which is the total property tax a district raises, and not its budget. The most it allows is worked out for each district "
+                        "and year, with some costs left out, so it is not always 2%. A levy over the cap needs 60% of the vote. "
+                        "These are the figures the district reported to the State Education Department."}
 
     def staff(self, place: str, beds: str, pay: dict[int, float]) -> dict | None:
         teachers = self.teachers.get(beds[:6], {})
@@ -224,6 +285,17 @@ class Trends:
                 "data": json.dumps({"years": labels, "lines": lines, "middle": [round(middle[y]) for y in years]}),
                 "note": "Every district that serves all grades, with the same fiscal year and the same state account codes. Students include those in charter schools, whose tuition "
                         "the district pays. Spending per student also rises when there are fewer students, even if spending does not."}
+
+
+def side(card: dict) -> str:
+    room = card["limit"] - card["levy_counted"]
+    return "at" if abs(room) < 1000 else "under" if room > 0 else "over"
+
+
+def stands(card: dict) -> str:
+    """'at the cap' or '$3.4 million under the cap'."""
+    room, word = card["limit"] - card["levy_counted"], side(card)
+    return "at the cap" if word == "at" else f"{money(abs(room))} {word} the cap"
 
 
 def where(title: str) -> str:

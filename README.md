@@ -25,6 +25,7 @@ pytest
 | `school_aid.csv` | State aid by category as enacted, 1996-97 on | data.ny.gov 9pb8-dg53 |
 | `tax_levies.csv` | Tax levies and rates for each municipality and school district pair | data.ny.gov iq85-sdzs |
 | `enrollment.csv` | Students in each district and charter school, 2015-16 on | State Education Department enrollment files |
+| `tax_cap.csv` | School budgets, tax levies and tax levy limits, 2012-13 on. Most years appear twice: as filed before the vote, and as reported a year later | State Education Department, Property Tax Report Cards |
 | `offered.csv` | Which years the state's own pages offer for each school source, loaded or not |
 | `prices.csv` | Consumer price index for the New York area by month, from the Bureau of Labor Statistics |
 | `towns.csv` | Whether each town has land outside its villages | County boundary maps |

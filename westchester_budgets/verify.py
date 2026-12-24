@@ -151,6 +151,12 @@ def expected(data: Path) -> dict[str, float]:
         if r["group"] == "Classroom Teachers" and r["fte"]:
             for name, key in (("teachers", "fte"), ("teacherpay", "average_pay_per_fte")):
                 out[f"{name}|{staffed.get(r['beds_code'])}|{int(r['school_year'][:4]) + 1}"] = float(r[key])
+    # Each year's cap figures come from the last report card that has the year.
+    for r in sorted(_read(data / "tax_cap.csv"), key=lambda r: r["filed_for"]):
+        name = f"{staffed.get(r['beds_code'])}|{int(r['school_year'][:4]) + 1}"
+        out[f"cap-budget|{name}"], out[f"cap-levy|{name}"] = float(r["budget"]), float(r["levy"])
+        out[f"cap-most|{name}"] = float(r["limit"]) + float(r["exclusions"])
+        out[f"cap-room|{name}"] = float(r["limit"]) - float(r["levy_counted"])
     # Older school budgets are shown as the newest book that has them prints them.
     for r in sorted(json.loads((data / "budgets/report.json").read_text()), key=lambda r: r["budget_year"]):
         rows = _read(data / "budgets" / r["place"] / f"{r['budget_year']}.csv")
