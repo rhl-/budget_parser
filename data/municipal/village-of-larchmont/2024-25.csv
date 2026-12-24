@@ -1,0 +1,651 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A1,1010,4009,"",Office Supplies,0.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1010,4010,"",Operating Supplies,2500.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1010,4017,"",Seminars/Conferences/Du,1500.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1010,4018,"",Miscellaneous,0.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1010,4030,"",Printg/Stationery,500.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1110,1010,"",Salaries,163912.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1110,1012,"",Emergency Compensation,0.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1110,4009,"",Office Supplies,1000.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1110,4017,"",Seminars/Conferences/Du,2000.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1110,4018,"",Miscellaneous,0.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1110,4030,"",Printg/Stationery,2000.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1110,4040,"",Law Books,0.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1110,4102,"",Court Steno,15000.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1110,4103,"",Court Interpreter,15000.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1221,1010,"",Salaries,129798.0,36,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1221,4017,"",Seminars/Conferences/Du,8000.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1221,4018,"",Miscellaneous,0.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1221,4030,"",Printg/Stationery,300.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1325,1010,"",Salaries,151368.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1325,1012,"",Emergency Compensation,300.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1325,4009,"",Office Supplies,500.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1325,4017,"",Seminars/Conferences/Du,3000.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1325,4018,"",Miscellaneous,500.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1325,4021,"",Public Notices,500.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1325,4022,"",Bond & Note Expense,10000.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1325,4030,"",Printg/Stationery,2000.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1325,4107,"",Independent Audit,42000.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1340,1010,"",Salaries,0.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1340,1012,"",Emergency Compensation,0.0,37,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1340,4030,"",Printg/Stationery,1250.0,38,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1345,4021,"",Public Notices,0.0,38,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1345,4030,"",Printg/Stationery,0.0,38,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1355,1010,"",Salaries,57953.0,38,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1355,1012,"",Emergency Compensation,2500.0,38,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1355,4002,"",Service Contracts,1000.0,38,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1355,4010,"",Operating Supplies,500.0,38,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1355,4018,"",Miscellaneous,200.0,38,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1355,4021,"",Public Notices,500.0,38,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1355,4026,"",Part-Time Clerk,0.0,38,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1355,4108,"",Appraisals,1500.0,38,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1355,4110,"",Assessment Rolls,0.0,38,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1380,4000,"",Bond Issuance Costs,0.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1410,1010,"",Salaries,104439.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1410,1012,"",Emergency Compensation,0.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1410,4009,"",Office Supplies,500.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1410,4017,"",Seminars/Conferences/Du,1000.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1410,4018,"",Miscellaneous,0.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1410,4020,"",Temporary Services,0.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1410,4021,"",Public Notices,1250.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1410,4030,"",Printg/Stationery,2000.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1410,4042,"","Printing,Decals,Debit C",0.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1410,4113,"",Records Management,6500.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1420,4018,"",Miscellaneous,0.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1420,4060,"",Arbitration Fees,0.0,39,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1420,4114,"",Professional Services,60000.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1420,4119,"",Prosecutor Fee,4000.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1420,4120,"",Retainer Fee,75000.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1430,1010,"",Salaries,50237.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1430,1012,"",Emergency Compensation,650.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1430,4009,"",Office Supplies,0.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1430,4018,"",Miscellaneous,0.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1430,4035,"",Consultant Services,2500.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1430,4056,"",Labor Relations Consult,50000.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1430,4186,"",Professional Developmen,3000.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1430,4270,"",Employee Assistance Prg,3500.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1430,4337,"",Employee Evaluation,4000.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1430,9015,"",Retirement,0.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1440,4018,"",Miscellaneous,0.0,40,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1440,4019,"",Publications/Subscripti,0.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1440,4035,"",Consultant Services,42000.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1440,4122,"",Blue Prints/Maps,1500.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,1010,"",Salaries,88975.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,1012,"",Emergency Compensation,25000.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,2102,"",Miscellaneous Equipment,6157.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,4002,"",Service Contracts,6970.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,4003,"",Electricity,32600.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,4005,"",Fuel Oil,30000.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,4010,"",Operating Supplies,2000.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,4011,"",Bldg & Grounds Supplies,9000.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,4012,"",Bldg & Grds Rprs/Maint,20000.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,4015,"",Electrical Repairs,6000.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,4016,"",Plumbing Repairs,3000.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,4018,"",Miscellaneous,500.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,4061,"",Boiler/Oil Tank Svcs,4000.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,4062,"",Painting,2000.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1620,4063,"",Gas Heat,1500.0,41,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1621,4018,"",Miscellaneous,1200.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,1010,"",Salaries,78750.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,1012,"",Emergency Compensation,20000.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4002,"",Service Contracts,1000.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4003,"",Electricity,6300.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4004,"",Gasoline,65000.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4006,"",Diesel Oil,34000.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4012,"",Bldg & Grds Rprs/Maint,15000.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4018,"",Miscellaneous,500.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4063,"",Gas Heat,25250.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4064,"",Uniform Rental,6000.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4065,"","Oil, Grease, Etc.",7500.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4242,"",Tires,15000.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4245,"",Equip Repairs/Parts,37500.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4247,"",Equip Parts,34500.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4255,"",Tools & Operating Suppl,9000.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1640,4300,"",Safety Equipment,2500.0,42,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1650,4001,"",Telephone,30000.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1650,4024,"",Telephone Svc,0.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1650,4257,"",Cellular Phones,25500.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1650,4288,"",Reverse Dialer,6650.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1670,4002,"",Service Contracts,4500.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1670,4009,"",Office Supplies,5000.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1670,4025,"",Postage,10000.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1670,4027,"",Computer Supplies,4000.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1670,4051,"",Equipment Rental,4500.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1680,4002,"",Service Contracts,42000.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1680,4035,"",Consultant Services,5000.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1680,4037,"",Banking Fees,12000.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1680,4101,"",Tax Bill Processing,2000.0,43,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1680,4136,"",Payroll Processing,27000.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1680,4138,"",Parking/Scoflaws Violtn,23000.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1680,4391,"",Justice Court Fee,46800.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1900,1910,"",Unallocated Insurance,321000.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1900,1920,"",Municipal Assoc. Dues,4000.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1900,1930,"",Judgments & Claims,10000.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1900,1950,"",Taxes/Assess Muni Propt,35000.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1900,1955,"",Refund Real Prop Taxes,80000.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,1900,1990,"",Contingent Account,148906.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,1010,"",Salaries,3525722.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,1011,"",Salaries - Other,329050.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,1012,"",Emergency Compensation,250000.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,1013,"",Other Emergency Compensation,0.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,1015,"",Parking Enforcement Overtime,20000.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,1016,"",Special Duty O.T.,110000.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,1017,"",Compensated Absences,40000.0,44,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,2101,"",Office Equipment,5500.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,2102,"",Miscellaneous Equipment,8500.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,2105,"",Uniforms,18000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,2122,"",Radios and Pagers,2000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,2124,"",Detective Equipment,2100.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,2125,"",Guns/Firearms Equipment,2000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,2305,"",Security Camera-Cells,0.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4002,"",Service Contracts,48500.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4009,"",Office Supplies,8000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4017,"",Seminars/Conferences/Du,4000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4018,"",Miscellaneous,7000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4027,"",Computer Supplies,2500.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4029,"",Vehicle Repairs,15000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4030,"",Printg/Stationery,1500.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4034,"",Petty Cash,1000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4035,"",Consultant Services,0.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4040,"",Law Books,500.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4065,"","Oil, Grease, Etc.",1000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4070,"",Crime Prevention,2500.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4071,"",Police School/Training,6000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4072,"",Recruitment,2000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4073,"",Investigations,3500.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4186,"",Professional Developmen,2000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4195,"",Ammunition/Parts,10000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4242,"",Tires,3500.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4244,"",Radio Repairs,3000.0,45,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4255,"",Tools & Operating Suppl,4000.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4290,"",Security Camera Maint,9000.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,4292,"",Live Scan-Fingerprintin,3200.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3120,9015,"",Police Retirement,1089000.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3310,4010,"",Operating Supplies,0.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3310,4017,"",Seminars/Conferences/Du,0.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3310,4018,"",Miscellaneous,0.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3310,4045,"",Traffic Light Repairs,6500.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3310,4067,"",Traffic Sign Repair/Sup,8000.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3310,4202,"",Street Painting,8000.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,1010,"",Salaries,2247323.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,1012,"",Emergency Compensation,225000.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,1013,"",Emergency Comp/Training,50000.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,2101,"",Office Equipment,1500.0,46,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,2105,"",Uniforms,7000.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,2122,"",Radios and Pagers,4000.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,2135,"",Firefighting Equipment,7000.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,2303,"",Turnout Gear,16000.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,2304,"",Rescue & Aid Equipment,7000.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4002,"",Service Contracts,12500.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4004,"",Gasoline,800.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4009,"",Office Supplies,750.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4017,"",Seminars/Conferences/Du,1000.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4018,"",Miscellaneous,500.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4019,"",Publications/Subscripti,0.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4027,"",Computer Supplies,500.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4029,"",Vehicle Repairs,40000.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4030,"",Printg/Stationery,1000.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4034,"",Petty Cash,0.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4065,"","Oil, Grease, Etc.",500.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4072,"",Recruitment,1500.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4075,"",Flares/Traffic Warning,0.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4076,"",Laundry,3500.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4079,"",Parades & Functions,600.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4141,"",Training Program,6500.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4142,"",Annual Inspection Dinne,0.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4166,"",Fire Prevention Program,2000.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4186,"",Professional Developmen,750.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4206,"",Administrative Expense,250.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4244,"",Radio Repairs,3000.0,47,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4255,"",Tools & Operating Suppl,6000.0,48,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4256,"",Refills/Recharge,1000.0,48,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4285,"",Scott Pack Maintenance,5000.0,48,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4286,"",Physical Exams,500.0,48,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,4400,"",Clean & Maint Trnout Ge,4000.0,48,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3410,9015,"",Fire Retirement,734000.0,48,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3510,4204,"",Humane Society,8200.0,48,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3510,4394,"",Animal Removal Svcs,7000.0,48,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3620,1010,"",Salaries,340250.0,48,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3620,1012,"",Emergency Compensation,1000.0,48,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3620,2102,"",Miscellaneous Equipment,1000.0,48,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3620,4002,"",Service Contracts,4200.0,48,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3620,4009,"",Office Supplies,1000.0,49,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3620,4017,"",Seminars/Conferences/Du,3000.0,49,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3620,4018,"",Miscellaneous,0.0,49,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3620,4019,"",Publications/Subscripti,500.0,49,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3620,4029,"",Vehicle Repairs,1000.0,49,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3620,4030,"",Printg/Stationery,500.0,49,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,3620,4035,"",Consultant Services,1000.0,49,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,4210,4048,"",Operating Expenses,61500.0,49,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,4210,4050,"",LMC TV,83500.0,49,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5010,1010,"",Salaries,147581.0,49,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5010,4017,"",Seminars/Conferences/Du,2000.0,49,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5110,1010,"",Salaries,444833.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5110,1012,"",Emergency Compensation,55000.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5110,4018,"",Miscellaneous,0.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5110,4043,"",Street Name Signs,1000.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5110,4081,"",Sea Walls/Repairs,500.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5110,4082,"",Guide Rails & Fences,500.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5110,4083,"","Lamps, Barricades, Etc",1000.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5110,4231,"",Repaving,0.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5110,4232,"",Patching & Sealing,15000.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5110,4254,"",Manhole Adj Rings,2000.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5110,4255,"",Tools & Operating Suppl,5000.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5110,4300,"",Safety Equipment,500.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5142,1012,"",Emergency Compensation,45000.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5142,4018,"",Miscellaneous,0.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5142,4051,"",Equipment Rental,0.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5142,4054,"",Meal Allowance,600.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5142,4250,"",Rock Salt,44000.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5142,4253,"",Calcium Chloride,4000.0,50,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5182,1010,"",Salaries,84300.0,51,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5182,1012,"",Emergency Compensation,3000.0,51,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5182,2102,"",Miscellaneous Equipment,1000.0,51,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5182,4003,"",Electricity,65000.0,51,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5182,4018,"",Miscellaneous,0.0,51,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5182,4085,"","Light Bulbs, Etc",1000.0,51,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5182,4201,"",Repairs & Maintenance,1000.0,51,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5410,4018,"",Miscellaneous,0.0,51,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5410,4233,"",Sidewalk Repairs,0.0,51,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,1010,"",Salaries,0.0,51,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,1012,"",Emergency Compensation,0.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,2102,"",Miscellaneous Equipment,2000.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,4002,"",Service Contracts,10600.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,4003,"",Electricity,30200.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,4018,"",Miscellaneous,0.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,4041,"",Meter Repairs/Replaceme,5000.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,4058,"",Tunnel Maintenance,3000.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,4086,"",Parking Signs & Repairs,1000.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,4087,"",Rent - MTA - Cab Area,0.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,4088,"",Meters - MTA,28000.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,4089,"",Parking Lot Maintenance,2250.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,4248,"",Exterminating,380.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,5650,4255,"",Tools & Operating Suppl,500.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7110,1010,"",Salaries,331061.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7110,1012,"",Emergency Compensation,20000.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7110,4003,"",Electricity,1600.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7110,4017,"",Seminars/Conferences/Du,500.0,52,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7110,4018,"",Miscellaneous,70000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7110,4091,"",Top Soil,2000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7110,4092,"","Seed, Fertilizer, Lime",2000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7110,4093,"",Play Equipment,2000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7110,4118,"","Shrubs, Flowers, Etc",2000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7110,4144,"",General Repairs,10000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7110,4255,"",Tools & Operating Suppl,2000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7110,4296,"",Constitution Pk,0.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,1010,"",Salaries,80000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,1014,"",Salaries Tennis/Paddle,15000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,2102,"",Miscellaneous Equipment,5000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4002,"",Service Contracts,0.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4003,"",Electricity,4000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4005,"",Fuel Oil,4550.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4007,"",Propane - Paddle Courts,5000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4018,"",Miscellaneous,3000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4044,"",Tennis Court Maintenanc,3000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4094,"",Paddle Tennis Ct Maint.,3000.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4095,"","Bases, Pitchers Bx, Pai",500.0,53,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4098,"",Tennis Lessons,2250.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4099,"",Paddle Tennis Lessons,2250.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4236,"",Bldg Repairs & Supplies,6000.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4255,"",Tools & Operating Suppl,1000.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4301,"",Sprint to Flint,14500.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4355,"",Ragamuffin Parade,1500.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7140,4357,"",Tour D'Larchmont,1000.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7270,4048,"",Operating Expenses,500.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7270,4302,"",Music in the Park,5000.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7270,4305,"",Art Show/Exhibits,1500.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7310,1010,"",Salaries,110788.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7310,4001,"",Telephone,0.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7310,4002,"",Service Contracts,12000.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7310,4018,"",Miscellaneous,0.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7310,4303,"",Day Camp,20000.0,54,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7410,4002,"",Service Contract,0.0,55,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7550,4217,"",Larchmont Day,3000.0,55,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7550,4218,"",Fourth of July,0.0,55,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7550,4219,"",Memorial Day,7000.0,55,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7550,4220,"",Community Events,1500.0,55,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,7989,4208,"",Emelin Theatre,2500.0,55,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8010,4021,"",Public Notices,3000.0,55,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8010,4030,"",Printg/Stationery,0.0,55,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8010,4035,"",Consultant Services,0.0,55,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8020,4017,"",Seminars/Conferences/Du,200.0,56,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8020,4018,"",Miscellaneous,0.0,56,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8020,4020,"",Temporary Services,0.0,56,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8020,4021,"",Public Notices,5000.0,56,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8020,4035,"",Consultant Services,5000.0,56,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8050,4009,"",Office Supplies,0.0,56,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8050,4021,"",Public Notices,2250.0,56,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8050,4030,"",Printg/Stationery,0.0,56,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8140,4018,"",Miscellaneous,0.0,56,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8140,4035,"",Consultant Services,3250.0,56,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8140,4229,"",Drainage Repairs,6000.0,56,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8140,4308,"",Parts & Supplies,2000.0,56,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8160,4018,"",Miscellaneous,0.0,57,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8160,4029,"",Vehicle Repairs,60000.0,57,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8160,4242,"",Tires,0.0,57,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8160,4251,"",Disposal Operation,1664367.0,57,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8160,4309,"",Litter Containers,1500.0,57,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8170,1010,"",Salaries,93525.0,57,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8170,1012,"",Emergency Compensation,1500.0,57,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8170,4018,"",Miscellaneous,0.0,57,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8170,4308,"",Parts & Supplies,1000.0,57,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8170,4310,"",Sweeper Brooms,3000.0,57,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8510,4018,"",Miscellaneous,0.0,57,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8510,4035,"",Consultant Services,0.0,57,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8510,4248,"",Exterminating,0.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8510,4275,"",Composting,45000.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8510,4276,"",Business District,6000.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8510,4279,"",Beautification Committe,3000.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8510,4311,"",Absorbent Boom,1000.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8510,4350,"",LISWIC,0.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8510,4365,"",Environmental Committee,1500.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8560,4035,"",Consultant Services,5000.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8560,4176,"",Equip Rental/Operation,1000.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8560,4255,"",Tools & Operating Suppl,2200.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8560,4312,"",Shade Trees,10000.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8560,4313,"",Tree Removal,17500.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8560,4314,"",Tree Pruning,3500.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,8989,4315,"",Admin Costs - ETPA,3840.0,58,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9000,9010,"",State Retirement,351759.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9000,9030,"",Social Security,712865.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9000,9035,"",MTA Commuter Tax,31683.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9000,9040,"",Workmens Compensation,250000.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9000,9045,"",Life Insurance,1700.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9000,9050,"",Unemployment Insurance,3000.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9000,9060,"",Health Insurance,2735000.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9000,9070,"",Dental Insurance,113190.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9710,6000,"",Public Imp Bd-2009,0.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9710,6000,"",Public Imp Bd-2013,0.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9710,6000,"",Bond Principal,520761.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9710,7000,"",Bond Interest,44949.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9730,6000,"",BAN Principal,38000.0,59,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9730,7000,"",BAN Interest,3800.0,60,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9740,7000,"",Interest,0.0,60,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9900,9903,"",Transfer To Library Fd,1015416.0,60,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9900,9904,"",Transfer To Water Fd,0.0,60,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9900,9950,"",Transfer To Capital Fd,669000.0,60,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9900,9950,"",Transfer To Capital Deficit,0.0,60,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,A1,9991,4000,"",Payment to Bond Escrow Agent,0.0,60,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1650,4001,"",Telephone,1600.0,65,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1650,4024,"",Telephone Svc,0.0,65,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1670,4002,"",Service Contracts,0.0,65,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1670,4025,"",Postage,100.0,65,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1680,4002,"",Service Contracts,6800.0,65,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1680,4035,"",Consultant Services,3800.0,65,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1680,4136,"",Payroll Processing,1700.0,65,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1680,4317,"",Water Billing,12500.0,65,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1900,1910,"",Unallocated Insurance,38000.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1900,1911,"",3rd Party Administratio,0.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1900,1920,"",Municipal Assoc. Dues,360.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1900,1930,"",Judgments & Claims,0.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1900,1950,"",Taxes/Assess Muni Propt,5250.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,1900,1990,"",Contingent Account,52361.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,1010,"",Salaries,367691.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,1012,"",Emergency Compensation,0.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,2101,"",Office Equipment,0.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4002,"",Service Contracts,0.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4009,"",Office Supplies,300.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4012,"",Bldg & Grds Rprs/Maint,2100.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4017,"",Seminars/Conferences/Du,150.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4018,"",Miscellaneous,300.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4021,"",Public Notices,0.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4022,"",Bond & Note Expense,0.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4030,"",Printg/Stationery,200.0,66,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4035,"",Consultant Services,3000.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4056,"",Labor Relations Consult,0.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4107,"",Independent Audit,4500.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4114,"",Professional Services,0.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4318,"",Water Bills,0.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8310,4319,"",Water System Permit,330.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,1010,"",Salaries,0.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,1012,"",Emergency Compensation,0.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,2102,"",Miscellaneous Equipment,35000.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4003,"",Electricity,40000.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4005,"",Fuel Oil,300.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4035,"",Consultant Services,10000.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4245,"",Equip Repairs/Parts,0.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4246,"",Bldg Maint & Supplies,0.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4320,"",Purchase of Water,842000.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4320,"",Excess Per Capita,322000.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4321,"",Water Meter Test Contra,200.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4322,"","30"" Main Repair Charges",50000.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4323,"",Distribution Maint Chgs,9000.0,67,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4324,"",Dam Repairs,15000.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4325,"",Reservoir Maintenance,2700.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8320,4326,"",Treatment of Purchased Water,48100.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8330,1010,"",Salaries,0.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8330,1012,"",Emergency Compensation,0.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8330,2102,"",Miscellaneous Equipment,0.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8330,4018,"",Miscellaneous,0.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8330,4021,"",Public Notices,0.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8330,4035,"",Consultant Services,0.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8330,4327,"",Chemicals,0.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8330,4328,"",Lab Supplies,0.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8330,4329,"",Lead Sampling,0.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8330,4343,"",Radionuclide Testing,0.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8330,4345,"",Caustic Soda Operation,0.0,68,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,1010,"",Salaries,194201.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,1012,"",Emergency Compensation,11000.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,2102,"",Miscellaneous Equipment,0.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4003,"",Electricity,2750.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4017,"",Seminars/Conferences/Du,0.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4018,"",Miscellaneous,0.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4019,"",Publications/Subscripti,0.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4020,"",Temporary Services,0.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4029,"",Vehicle Repairs,15000.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4035,"",Consultant Services,7500.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4041,"",Meter Repairs/Replaceme,8000.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4144,"",General Repairs,5000.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4245,"",Equip Repairs Parts,2000.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4246,"",Bldg Maint & Supplies,0.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4255,"",Tools & Operating Suppl,35000.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4300,"",Safety Equipment,500.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4328,"",Lab Supplies,0.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4329,"",Lead Sampling,8000.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4330,"",House Connections,13000.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4331,"",Water Main Improvements,65000.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4332,"",Hydrant Installations,5000.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,8340,4333,"",Metering/Recording Supp,0.0,69,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9000,9010,"",State Retirement,79000.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9000,9030,"",Social Security,43000.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9000,9035,"",MTA Commuter Tax,2000.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9000,9040,"",Workmens Compensation,18000.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9000,9045,"",Life Insurance,0.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9000,9050,"",Unemployment Insurance,0.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9000,9055,"",Disability Insurance,0.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9000,9060,"",Health Insurance,201000.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9000,9070,"",Dental Insurance,7000.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9710,6000,"",Public Imp Bd-1992,0.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9710,6000,"",Public Imp Bd-1994,0.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9710,6000,"",Public Imp Bd-1996,0.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9710,6000,"",Public Imp Bd-2009,0.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9710,6000,"",Public Imp Bd-2012 Bd,0.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9710,6000,"",Public Imp Bd-2013,0.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9710,6000,"",Public Imp Bd-2017,294239.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9710,7000,"",Interest,45118.0,70,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9730,6000,"",Byron Pump Station,0.0,71,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9730,6000,"",Recon Water Facilitie,0.0,71,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9730,6000,"",Recons Bozell Plza-20,0.0,71,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9730,6000,"",Rep Resevr Ped Bridge,0.0,71,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9730,6000,"",LMJGFacVehDPWBldEqpFH,0.0,71,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9730,7000,"",Interest,0.0,71,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9900,9901,"",Transfer To General Fd,120000.0,71,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9900,9902,"",Transfer To Trust Fd,0.0,71,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,F1,9900,9950,"",Transfer To Capital Fd,0.0,71,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,1900,1910,"",Unallocated Insurance,28500.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,1900,1911,"",3rd Party Administratio,0.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,1900,1930,"",Judgments & Claims,0.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,1900,1950,"",Taxes/Assess Muni Propt,6000.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,1900,1990,"",Contingent Account,0.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,1010,"",Salaries,1298200.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,1012,"",Emergency Compensation,6000.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,2101,"",Office Equipment,2500.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,2104,"",Building Equipment,3000.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,2146,"",Audio,0.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,2147,"",Books,72000.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,2148,"",Bindery,0.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,2149,"",Periodicals/Serials,11500.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,2150,"",Video,4000.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,2160,"",Music,0.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,2162,"",eBooks,52000.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,2164,"",eAudios,25000.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4001,"",Telephone,3000.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4002,"",Service Contracts,55000.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4003,"",Electricity,50000.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4005,"",Fuel Oil,19700.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4008,"",Water,3200.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4010,"",Operating Supplies,0.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4011,"",Bldg & Grounds Supplies,10000.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4012,"",Bldg & Grds Rprs/Maint,40000.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4017,"",Seminars/Conferences/Du,11000.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4018,"",Miscellaneous,500.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4020,"",Temporary Services,0.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4025,"",Postage,500.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4027,"",Computer Supplies,1000.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4034,"",Petty Cash,0.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4107,"",Independent Audit,4500.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4114,"",Professional Services,10000.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4123,"",Equipment Maintenance,0.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4132,"",Architectural Fees,0.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4136,"",Payroll Processing,3750.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4164,"",Publicity,6500.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4271,"",Rent-Parking Area,3750.0,76,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4334,"",Library Supplies,12000.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4335,"",Library System Fees,80000.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,7410,4395,"",Programming,27000.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,9000,9010,"",State Retirement,145000.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,9000,9030,"",Social Security,99554.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,9000,9035,"",MTA Commuter Tax,0.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,9000,9040,"",Workmens Compensation,5000.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,9000,9050,"",Unemployment Insurance,0.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,9000,9055,"",Disability Insurance,2100.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,9000,9060,"",Health Insurance,335500.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,9000,9070,"",Dental Insurance,23100.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,9000,9075,"",Life Insurance,0.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,9900,9901,"",Transfer To General Fd,0.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,9900,9902,"",Transfer To Trust Fd,0.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,L1,9900,9950,"",Transfer To Capital Fd,50000.0,77,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,S1,1900,1930,"",Judgements & Claims,0.0,88,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,S1,8120,4001,"",Telephone,2200.0,88,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,S1,8120,4002,"",Service Contracts,1400.0,88,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,S1,8120,4003,"",Electricity,5000.0,88,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,S1,8120,4029,"",Vehicle Repairs,5000.0,88,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,S1,8120,4144,"",General Repairs,24500.0,88,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,S1,8120,4308,"",Parts & Supplies,5000.0,89,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,S1,9730,6000,"",BAN PRINCIPAL PAYMENT,207000.0,89,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,S1,9730,7000,"",BAN INTEREST,20650.0,89,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+expense,S1,9900,9901,"",Transfer to General Fd,0.0,89,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1001,"",Real Property Taxes,16561868.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1030,"",Special Taxes,32741.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1090,"",Penalties/Interest-Taxe,25000.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2421,"",Lease Payments Collected,0.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1130,"",Utilities Gross Recpt T,115000.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1162,"",Sales Tax,1600000.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1235,"",Tax Advertising Charges,0.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1255,"",Clerk Fees,500.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1289,"",Search Fee,2500.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1510,"",Traffic Detail,1000.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1520,"",Police Fees,10000.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1525,"",Fire Dept,7000.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1540,"",Fire Inspection Fees,25000.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1710,"",Public Works Service,13500.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1720,"",Parking Lots & Permits,650000.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1740,"",Parking Meter Fees,56000.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,1741,"",Parking Meter Fees/Othe,150000.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2001,"",Park & Recreation Charg,0.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2002,"",Sprint to Flint,18500.0,28,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2003,"",Tennis Fees & Permits,25000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2004,"",Paddle Tennis Fees/Perm,27000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2005,"",Tennis Lessons/Clinic,5250.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2006,"",Paddle Tennis Lesson/Cl,3750.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2010,"",Field Permits,212000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2011,"",Music in the Park,5000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2012,"",Memorial Day,0.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2013,"",Larchmont Day,8000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2014,"",Art Festival,1500.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2015,"",Parades & Events Offset,15000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2091,"",Day Camp Registrations,185000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2092,"",Day Camp T-Shirts,1000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2110,"",Zoning Fees,17500.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2115,"",Planning Fees,10000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2115,"",Planning Consultant Fee,5000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2165,"",E.T.P.A.,0.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2260,"",Special Duty OT Recovery,128500.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2300,"",Snow Removal-Other Gov',14350.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2385,"",Town Share Memorial Day,3500.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2395,"",Franchise Fees,125000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2401,"",Interest Earnings,250000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2410,"",Real Property Rental,124000.0,29,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2450,"",Commissions,0.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2501,"",Occupational Licenses,58000.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2545,"",Licenses - Other,0.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2590,"",Permits - Other,625000.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2591,"",Alarm Permits,35000.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2592,"",Architectural Review Fe,15000.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2610,"",Fines & Forfeited Bail,475000.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2612,"",Fines/Handicap,0.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2626,"",Forfeit of Crime Prceeds Restr,0.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2650,"",Sale of Scrap/Excess Ma,1000.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2655,"",Minor Sales,10000.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2680,"",Insurance Recoveries,25000.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2701,"",Refund of Appro-Prior Y,10000.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2705,"",Gifts & Donations,0.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2770,"",Miscellaneous,10000.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2771,"",Other Miscellaneous,0.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2777,"",Environmental Com,0.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2801,"",Transfer From Library F,0.0,30,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2802,"",Transfer From Debt Svc,0.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2803,"",Transfer From Water Fun,120000.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2750,"",AIM Related Payments,72949.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,3001,"",Per Capita,0.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,3005,"",Mortgage Tax,250000.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,3089,"",Emergency Disaster Assistance,0.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,3289,"",Other State Aid,2500.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,3389,"",Public Safety - Police,2500.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,3390,"",Public Safety - Fire,0.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,3502,"",Chips Program,0.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,4960,"",Emerg Disaster Asst Fem,0.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,4990,"",Fed Aid Sewer Cap Proj,0.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,2710,"",Premium/AccruedInt. Obligation,0.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,A1,0000,5791,"",Proceeds from Refunding Bond,0.0,31,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2140,"",Metered Water Sales,2705000.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2142,"",Unmetered Water Sales,9000.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2143,"",Lead Sampling Charges,0.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2144,"",Water Service Charges,2500.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2155,"",Water Sales Semi S/C,280000.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2156,"",Penalties/Late Fees,28000.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2401,"",Interest Earnings,32000.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2650,"",Sale of Scrap/Excess Ma,0.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2680,"",Insurance Recoveries,0.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2690,"",Compensatn For Loss/Oth,0.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2701,"",Refund of Appro-Prior Y,0.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2705,"",Gifts & Donations,0.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2770,"",Miscellaneous,150.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2794,"",Unexpended Balance,0.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2799,"",Unexpended Balance,0.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2802,"",Transfer From Debt Svc,0.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2810,"",Transfer From General F,0.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2850,"",Transfer From Capital P,0.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,F1,0000,2855,"",Transfer From Trust Fd,0.0,64,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2082,"",Library Charges - Fines,12000.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2360,"",Library Svcs - Other Go,1402238.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2401,"",Interest Earnings,2500.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2655,"",Minor Sales,3000.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2670,"",Sale of Instructnl Mate,1000.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2680,"",Insurance Recoveries,0.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2701,"",Refund of Appro-Prior Y,0.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2705,"",Gifts & Donations,3000.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2750,"",Facility Rental,18000.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2770,"",Miscellaneous,17000.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2799,"",Unexpended Balance,30000.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2810,"",Transfer From General F,1015416.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2850,"",Transfer From Capital P,0.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,2855,"",Transfer From Trust Fd,0.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,3089,"",Emergency Disaster Assistance,0.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,3840,"",State Aid For Libraries,6200.0,74,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,L1,0000,4960,"",Emerg Disaster Asst Fem,0.0,75,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,S1,0000,2120,"",Sewer Rents,255000.0,88,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,S1,0000,2156,"",Penalties/Late Fees,2200.0,88,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,S1,0000,2401,"",Interesting Earning,8000.0,88,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,S1,0000,2799,"",Unexpended Balance,5550.0,88,village-of-larchmont_2024-25_adopted_f1c012fc.pdf
+revenue,S1,0000,2710,"",Premium/AccruedInt. Obligation,0.0,88,village-of-larchmont_2024-25_adopted_f1c012fc.pdf

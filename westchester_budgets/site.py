@@ -18,7 +18,7 @@ from .holdings import Holdings
 from .model import PROPERTY_TAX, Model, Period, same_kind
 from .trends import Trends
 from .words import listing, money, moved, percent, short
-from .municipal_pdf import GENERAL_FUNDS
+from .municipal_pdf import general_fund
 from .places import slug
 from .rollover import Rollover
 
@@ -72,7 +72,9 @@ REVENUE_CODES = (
 )
 # Some books give these their own codes, so their names decide.
 REVENUE_NAMES = ((re.compile(r"\bFUND BAL|\bAPPROPRIATED FB\b", re.I), "Savings from earlier years"),
-                 (re.compile(r"^(SALES TAX|HOTEL OCC)", re.I), "Sales and use taxes"))
+                 (re.compile(r"^(SALES TAX|HOTEL OCC)", re.I), "Sales and use taxes"),
+                 (re.compile(r"\bREC(REATION)? FEES\b|\bSPECIALTY CAMPS\b|\bPERMIT FEES\b", re.I), "Fees and charges"),
+                 (re.compile(r"^INTERFUND TRANSFER", re.I), "Transfers from other funds"))
 # Plain names for the functions whose printed titles are abbreviated.
 FUNCTION_NAMES = {
     "1240": "Superintendent's office", "1380": "Fiscal agent fee", "1622": "School security",
@@ -275,7 +277,7 @@ def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) 
     earlier = [p for p in earlier if p.end.month == period.end.month]
     books = [pl.read_csv(root / "municipal" / place / f"{periods[p]}.csv", schema_overrides={"fund": pl.String, "function": pl.String, "object": pl.String}).fill_null("")
              for p in (period, *earlier)]
-    general = pl.col("fund").is_in(GENERAL_FUNDS)
+    general = pl.col("fund") == general_fund(books[0]["fund"])
     spending = [b.filter(pl.col("side") == "expense") for b in books]
     lines = spending[0]
     sums = []
@@ -313,14 +315,15 @@ def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) 
             "others": lines.filter(~general)["amount"].sum(), "groups": with_bars(ordered),
             "count": sum(len(s["lines"]) for g in ordered for s in g["sections"]),
             "revenue": budgeted_revenue(books[0], list(zip(earlier, books[1:])), period),
-            "url": files[used[0]]["copy"], "source": files[used[0]]["source"]}
+            "notes": files[used[0]]["notes"], "url": files[used[0]]["copy"], "source": files[used[0]]["source"]}
 
 
 def revenue_group(line: dict) -> str | None:
     """The group a budget's revenue line belongs to, or None for a code this does not know."""
     if line.get("group"):
         return line["group"]
-    code = next((c for c in (line["object"], line["function"]) if re.match(r"[1-9]\d{3}", c)), "")
+    # Some software puts a 4 before the state's revenue code: 41120 is 1120, sales tax.
+    code = next((c for c in (re.sub(r"^4(?=\d{4}$)", "", line["object"]), line["function"]) if re.match(r"[1-9]\d{3}", c)), "")
     return (next((name for pattern, name in REVENUE_NAMES if pattern.search(line["description"])), None)
             or next((name for prefix, name in REVENUE_CODES if code.startswith(prefix)), None))
 
@@ -361,7 +364,7 @@ def _groups(years: list[list[tuple]]) -> dict:
 def budgeted_revenue(frame: pl.DataFrame, earlier: list[tuple[Period, pl.DataFrame]] = (), period: Period | None = None) -> dict | None:
     """Where a general fund budget's money comes from, when the lines read pay for all of its spending."""
     def rows(f):
-        f = f.filter(pl.col("fund").is_in(GENERAL_FUNDS))
+        f = f.filter(pl.col("fund") == general_fund(f["fund"]))
         out = [(revenue_group(r), r["description"], r["amount"])
                for r in f.filter(pl.col("side") == "revenue").to_dicts() if r["amount"]]
         spent = f.filter(pl.col("side") == "expense")["amount"].sum()

@@ -17,7 +17,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 from .headcount import steady
-from .municipal_pdf import GENERAL_FUNDS
+from .municipal_pdf import general_fund
 
 NOT_REVENUE = {"Other Sources", "Proceeds of Debt"}  # borrowing and transfers in, which the state leaves out of its total
 NOT_SPENDING = {"Other Uses"}  # transfers out, which the state leaves out of its total
@@ -203,8 +203,10 @@ def expected(data: Path) -> dict[str, float]:
             for k, payee in (("school", school), ("municipal", town), ("county", county)):
                 out[f"share|{town}|{school}|{payee}|{r['fiscal_year_ending']}"] = rates[k] / sum(rates.values()) * 100
     for path in (data / "municipal").glob("*/*.csv"):
+        book = _read(path)
+        general = general_fund(r["fund"] for r in book)
         out[f"budget|{path.parent.name}|20{path.stem[-2:]}"] = sum(
-            float(r["amount"]) for r in _read(path) if r["side"] == "expense" and r["fund"] in GENERAL_FUNDS)
+            float(r["amount"]) for r in book if r["side"] == "expense" and r["fund"] == general)
     return out
 
 

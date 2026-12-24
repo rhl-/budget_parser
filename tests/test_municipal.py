@@ -70,6 +70,40 @@ def test_small_rounding_is_reported_not_hidden(tmp_path):
     assert budget.problems() == [] and budget.totals[-1].off_by == Decimal(1)
 
 
+def test_a_subtotal_the_book_has_wrong_is_reported_when_the_larger_total_is_right(tmp_path):
+    rows = [*BOOK[:3], ("TOTAL TOWN BOARD", "950", "2,060", "2,900"), *BOOK[4:]]
+    budget = m.read(book(tmp_path / "a.pdf", rows), "2027")
+    assert budget.problems() == [] and [t.label for t in budget.misprints()] == ["TOTAL TOWN BOARD"]
+
+
+def test_a_department_printed_twice_is_counted_once(tmp_path):
+    court = [(f"A1110.{n} ITEM {n}", "1", "2", f"{n}") for n in range(100, 105)]
+    total = ("TOTAL COURT", "5", "10", "510")
+    budget = m.read(book(tmp_path / "a.pdf", [*court, total, *court, total, ("GRAND TOTAL", "5", "10", "510")]), "2027")
+    assert budget.problems() == [] and sum(x.amount for x in budget.lines) == 510 and len(budget.repeated) == 1
+
+
+def test_a_book_without_totals_is_proved_by_its_balance(tmp_path):
+    def rows(tax):
+        return [("REVENUES",), ("A1-0000-1001-000-00 TAXES", "1", "2", tax), ("EXPENDITURES",),
+                ("A1-1010-4010-000-00 SUPPLIES", "1", "2", "900"), ("A1-1010-4018 OTHER", "1", "2", "100")]
+
+    def read(name, tax):
+        path = book(tmp_path / name, rows(tax), title="GENERAL FUND")
+        with pymupdf.open(path) as doc:  # the style is recognized by its codes on five pages
+            for page in list(doc)[1:]:
+                page.insert_text((40, 120), "A1-1010-4010-000-00 NOTE")
+            doc.saveIncr()
+        return m.read(path, "2027")
+
+    assert read("a.pdf", "1,000").problems() == []
+    assert read("b.pdf", "1,500").problems()
+
+
+def test_only_one_fund_is_the_general_fund():
+    assert m.general_fund(["001", "010"]) == "001" and m.general_fund(iter(["050", "010"])) == "010"
+
+
 @pytest.mark.parametrize("stage", ["TENTATIVE", "PROPOSED", "REVISED", "ACTUAL"])
 def test_a_column_not_called_adopted_is_never_used(tmp_path, stage):
     head = [("ACTUAL", "BUDGET", stage), HEAD[1]]
@@ -101,14 +135,17 @@ def test_published_budgets_balance_or_say_why():
     """Spending equals revenue in each fund of a balanced book: a check the reader does not use itself."""
     # Funds whose revenue page, tax levy or use of savings is not among the lines read.
     known = {("city-of-mount-vernon", "A"), ("city-of-mount-vernon", "V"), ("village-of-pleasantville", "A"),
-             ("village-of-tuckahoe", "L")}
+             ("village-of-tuckahoe", "L"), ("village-of-ossining", "011"), ("village-of-briarcliff-manor", "V"),
+             *(("town-of-bedford", f) for f in ("120", "130", "801", "802", "804", "810", "814"))}  # small special districts
+    no_revenue = ("village-of-briarcliff-manor/2019-20.csv", "village-of-briarcliff-manor/2023-24.csv",
+                  "village-of-tuckahoe/2013.csv")
     for path in (DATA / "municipal").glob("*/*.csv"):
         funds = defaultdict(lambda: {"expense": 0.0, "revenue": 0.0})
         with path.open() as handle:
             for row in csv.DictReader(handle):
                 funds[row["fund"]][row["side"]] += float(row["amount"])
         for fund, sides in funds.items():
-            if (path.parent.name, fund) in known or path.match("village-of-tuckahoe/2013.csv"):
+            if (path.parent.name, fund) in known or any(map(path.match, no_revenue)):
                 continue
             if path.parent.name == "city-of-new-rochelle" and fund != "A" and not sides["revenue"]:
                 continue  # parking, railroad, marina and capital revenue pages are in a layout not read yet
@@ -153,7 +190,8 @@ def test_site_keeps_the_general_fund_total():
         if folder.is_dir():
             budget = site.municipal_budget(model, DATA, folder.name, reports)
             with (folder / f"{max(p.stem for p in folder.glob('*.csv'))}.csv").open() as handle:
-                total = sum(float(r["amount"]) for r in csv.DictReader(handle)
-                            if r["side"] == "expense" and r["fund"] in m.GENERAL_FUNDS)
+                rows = list(csv.DictReader(handle))
+            general = m.general_fund(r["fund"] for r in rows)
+            total = sum(float(r["amount"]) for r in rows if r["side"] == "expense" and r["fund"] == general)
             assert budget["total"] == pytest.approx(total)
             assert sum(l["amount"] for g in budget["groups"] for s in g["sections"] for l in s["lines"]) == pytest.approx(total)

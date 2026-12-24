@@ -1,0 +1,995 @@
+side,fund,function,object,department,description,amount,page,file
+expense,001,1010,100000,"",PERS SVCE-REGULAR,38492.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1010,106000,"",HEALTH STIPEND,1000.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1010,406000,"",OFFICE AND SUPPLIES EXPENSE,1500.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1010,409000,"",PROFESSIONAL DUES & MEETINGS,8000.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1130,405000,"",PRINTING AND POSTAGE,2000.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1130,520000,"",INTER MUNICIPAL CONTRACTUAL,102813.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1210,100000,"",PERS SVCE-REGULAR,14437.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1210,405000,"",PRINTING AND POSTAGE,100.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1210,406000,"",OFFICE AND SUPPLIES EXPENSE,200.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1210,452000,"",TRAINING SCH CONTRACTUAL,0.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1210,409000,"",PROFESSIONAL DUES & MEETINGS,2000.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,100000,"",PERS SVCE-REGULAR,388339.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,102000,"",LONGEVITY,1700.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,104000,"",SICK PAY INCENTIVE,6360.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,110000,"",PART TIME,0.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,122000,"",IN LIEU OF VACATION,12311.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,200000,"",VILLAGE MGR - EQUIPMENT,0.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,211000,"",EQUIPMENT-COMPUTERS,500.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,400000,"",CONTRACTUAL,3998.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,402000,"",TELEPHONE/INTERNET,9500.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,405000,"",PRINTING AND POSTAGE,500.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,406000,"",OFFICE AND SUPPLIES EXPENSE,3500.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,407000,"",MAINT/RPR OFFICE EQPT & LEASES,3790.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,409000,"",PROFESSIONAL DUES & MEETINGS,7000.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,410000,"",VEHICLE OPERATING EXPENSES,250.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,411000,"",UNLEADED FUEL,755.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1230,444000,"",VILLAGE MGR TRANSLATION/ORG OUTREACH,0.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1320,450000,"",CONTRACTUAL-AUDITOR,41900.0,78,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,100000,"",PERS SVCE-REGULAR,201313.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,101000,"",PERS SVCE-OVERTIME,6000.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,102000,"",LONGEVITY,2575.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,104000,"",SICK PAY INCENTIVE,2191.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,122000,"",IN LIEU OF VACATION,7744.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,211000,"",EQUIPMENT-COMPUTERS,500.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,402000,"",TELEPHONE/INTERNET,4000.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,405000,"",PRINTING AND POSTAGE,7800.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,406000,"",OFFICE AND SUPPLIES EXPENSE,3750.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,407000,"",MAINT/RPR OFFICE EQPT & LEASES,1400.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,409000,"",PROFESSIONAL DUES & MEETINGS,2300.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,417000,"",BOND & NOTE EXPENSE,14500.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1325,446000,"",CONSULTING SERVICES,10710.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1410,400000,"",CONTRACTUAL,31000.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1410,401000,"",PUBLICATION OF LEGAL NOTICES,1500.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1410,405000,"",PRINTING AND POSTAGE,600.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1410,406000,"",OFFICE AND SUPPLIES EXPENSE,1500.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1410,452000,"",TRAINING SCHOOL/EDUCATION,1500.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1410,520000,"",INTER MUNICIPAL CONTRACTUAL,229462.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,100000,"",PERS SVCE-REGULAR,271988.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,100000,"",LONGEVITY,750.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,104000,"",SICK PAY INCENTIVE,0.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,122000,"",LAW IN LIEU OF V PERSONAL SVCS,0.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,201000,"",EQUIPMENT,250.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,211000,"",EQUIPMENT-COMPUTERS,500.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,400000,"",CONTRACTUAL,7600.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,402000,"",TELEPHONE/INTERNET,1100.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,405000,"",PRINTING AND POSTAGE,1700.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,406000,"",OFFICE AND SUPPLIES EXPENSE,700.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,409000,"",PROFESSIONAL DUES & MEETINGS,1500.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,458000,"",SPECIAL LEGAL SERVICES,150000.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1420,458010,"",APPRAISALS,2000.0,79,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,100000,"",PERS SVCE-REGULAR,210278.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,101000,"",PERS SVCE-OVERTIME,6000.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,102000,"",LONGEVITY,1225.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,104000,"",SICK PAY INCENTIVE,1693.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,110000,"",PART TIME,14577.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,122000,"",IN LIEU OF VACATION,4231.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,211000,"",EQUIPMENT-COMPUTERS,500.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,402000,"",TELEPHONE/INTERNET,500.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,405000,"",PRINTING AND POSTAGE,250.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,406000,"",OFFICE AND SUPPLIES EXPENSE,2000.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,407000,"",MAINT/RPR OFFICE EQPT & LEASES,1500.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,409000,"",PROFESSIONAL DUES & MEETINGS,2000.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,452000,"",TRAINING SCHOOL/EDUCATION,5000.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1430,553000,"",COMPUTER SOFTWARE,0.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1431,406000,"",OFFICE AND SUPPLIES EXPENSE,2500.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1431,435000,"",UNIFORMS,14375.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1431,452000,"",TRAINING SCHOOL/EDUCATION,14000.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1431,518000,"",OSHA COMPLIANCE,8500.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1440,100000,"",PERS SVCE-REGULAR,80222.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1440,104000,"",SICK PAY INCENTIVE,1235.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1440,122000,"",IN LIEU OF VACATION,3086.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1440,459000,"",CONTRACTUAL-ENGINEER,42000.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,100000,"",PERS SVCE-REGULAR,123726.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,101000,"",PERS SVCE-OVERTIME,40000.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,102000,"",LONGEVITY,2325.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,103000,"",OUT OF TITLE,100.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,104000,"",SICK PAY INCENTIVE,1252.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,110000,"",MUNICIPAL BUILD-PART TIME PERS SERVICES,0.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,112000,"",STANDBY-PERSONNEL,14966.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,201000,"",EQUIPMENT,500.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,402000,"",TELEPHONE/INTERNET,3900.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,403000,"",ELECTRICITY,32128.0,80,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,404000,"",HEAT,21600.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,410000,"",VEHICLE OPERATING EXPENSES,1800.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,411000,"",UNLEADED FUEL,17000.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,413000,"",MATERIALS AND SUPPLIES,10000.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,432000,"",MAINT & REPAIR BLDG/GROUNDS,27619.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1620,435000,"",UNIFORMS,3500.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1630,100000,"",PERS SVCE-REGULAR,54116.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1630,101000,"",PERS SVCE-OVERTIME,15000.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1630,103000,"",OUT OF TITLE,4100.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1630,104000,"",SICK PAY INCENTIVE,1190.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1630,402000,"",TELEPHONE/INTERNET,1200.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1630,403000,"",ELECTRICITY,89544.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1630,404000,"",HEAT,48000.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1630,413000,"",MATERIALS AND SUPPLIES,10000.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1630,435000,"",UNIFORMS,0.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1630,432000,"",MAINT & REPAIR BLDG/GROUNDS,45000.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,100000,"",PERS SVCE-REGULAR,210813.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,101000,"",PERS SVCE-OVERTIME,25000.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,102000,"",LONGEVITY,3125.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,103000,"",OUT OF TITLE,2500.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,104000,"",SICK PAY INCENTIVE,3274.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,110000,"",PART TIME,0.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,122000,"",IN LIEU OF VACATION,1445.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,201000,"",EQUIPMENT,3600.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,413000,"",MATERIALS AND SUPPLIES,54805.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,432000,"",MAINT & REPAIR BLDG/GROUNDS,900.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,456000,"",REPAIRS & MAINTENACE EQUIP,1500.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,461010,"",STREET MAINTENANCE VEHCL PARTS,45000.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,461020,"",SNOW REMOVAL VEHICLE PARTS,8000.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,461030,"",STREET LIGHTS,500.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,461050,"",SANITARY SEWER VEHICLE PARTS,0.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,461060,"",REFUSE VEHICLE PARTS,40901.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,461070,"",STREET CLEAINING VEHICLE PARTS,15000.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,461090,"",STORM SEWER VEHICLE PARTS,1000.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,461100,"",BUILDING INSPECTOR VEHCL PARTS,1800.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,461110,"",POLICE VEHICLE PARTS,20000.0,81,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,461120,"",FIRE VEHICLE PARTS,50.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,461130,"",RECREATION & PARKS VEHCL PARTS,6000.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1640,461140,"",MAINTENANCE VEHCILE PARTS,3750.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1650,100000,"",PERS SVCE-REGULAR,58949.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1650,101000,"",PERS SVCE-OVERTIME,2620.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1650,104000,"",SICK PAY INCENTIVE,907.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1650,203000,"",EQUIPMENT-GOV'T ACCESS,44500.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1650,211000,"",EQUIPMENT-COMPUTERS,26247.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1650,400000,"",CONTRACTUAL,6500.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1650,402000,"",TELEPHONE/INTERNET,8500.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1650,413000,"",MATERIALS AND SUPPLIES,4800.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1650,446000,"",CONSULTING SERVICES,134938.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1650,460000,"",OTHER,200.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1650,553000,"",COMPUTER SOFTWARE,91055.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,100000,"",PERS SVCE-REGULAR,359192.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,101000,"",PERS SVCE-OVERTIME,14000.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,102000,"",LONGEVITY,2925.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,104000,"",SICK PAY INCENTIVE,907.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,106000,"",HEALTH STIPEND,1000.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,122000,"",IN LIEU OF VACATION,5157.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,211000,"",EQUIPMENT-COMPUTERS,1800.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,402000,"",TELEPHONE/INTERNET,0.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,405000,"",PRINTING AND POSTAGE,7000.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,406000,"",OFFICE AND SUPPLIES EXPENSE,4500.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,407000,"",MAINT/RPR OFFICE EQPT & LEASES,2500.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,409000,"",PROFESSIONAL DUES & MEETINGS,500.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,452000,"",TRAINING SCHOOL/EDUCATION,500.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1680,553000,"",COMPUTER SOFTWARE,60550.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1910,400000,"",CONTRACTUAL,579610.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1910,458000,"",SPECIAL LEGAL SERVICES,300000.0,82,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1920,400000,"",CONTRACTUAL,11300.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1930,400000,"",CONTRACTUAL,100000.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1950,400000,"",CONTRACTUAL,140.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1964,400000,"",CONTRACTUAL,75000.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1980,400000,"",CONTRACTUAL,0.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,1990,400000,"",CONTRACTUAL,762310.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,100000,"",PERS SVCE-REGULAR,8910588.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,101000,"",PERS SVCE-OVERTIME,1621981.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,102000,"",LONGEVITY,89100.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,103000,"",OUT OF TITLE,4244.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,104000,"",SICK PAY INCENTIVE,49700.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,106000,"",HEALTH STIPEND,110640.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,107000,"",HOLIDAY PAY,402700.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,108000,"",SUPER HOLIDAY,85500.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,121000,"",PERSONAL TIME INCENTIVE,23000.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,122000,"",IN LIEU OF VACATION,8000.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,156000,"",COLLEGE CREDITS-POLICE,1500.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,160000,"",LANGUAGE STIPEND,25500.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,201000,"",EQUIPMENT,104875.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,207000,"",EQUIPMENT-VEHICLES,0.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,211000,"",EQUIPMENT-COMPUTERS,20000.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,260000,"",EQUIPMENT-MISCELLANEOUS,57750.0,83,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,400000,"",CONTRACTUAL,10000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,402000,"",TELEPHONE/INTERNET,96305.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,405000,"",PRINTING AND POSTAGE,5000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,406000,"",OFFICE AND SUPPLIES EXPENSE,15000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,407000,"",MAINT/RPR OFFICE EQPT & LEASES,10500.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,409000,"",PROFESSIONAL DUES & MEETINGS,3000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,410000,"",VEHICLE OPERATING EXPENSES,5000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,411000,"",UNLEADED FUEL,95000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,421000,"",RADIO REPAIRS,6000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,438000,"",AUXILLERY POLICE,0.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,442000,"",CAR WASHING AND CLEANING,1500.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,445000,"",TOWING,1500.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,451000,"",IN SERVICE TRAINING,15000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,452000,"",TRAINING SCHOOL/EDUCATION,18000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,454000,"",CONTRACTUAL-CLERICAL,1500.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,455000,"",REPAIRS TO VEHILCLES EQUIP,30000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,553000,"",COMPUTER SOFTWARE,276429.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,555000,"",UNIFORM CLEANING,47250.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3120,556000,"",UNIFORMS,87200.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3121,100000,"",PERS SVCE-REGULAR,606371.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3121,101000,"",PERS SVCE-OVERTIME,25000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3121,102000,"",LONGEVITY,3950.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3121,103000,"",POLICE CIVIL OUT OF TITLE,9000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3121,106000,"",HEALTH STIPEND,1000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3121,104000,"",SICK PAY INCENTIVE,0.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3121,110000,"",PART TIME,133821.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3121,122000,"",IN LIEU OF VACATION,0.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3121,555000,"",UNIFORM CLEANING,1250.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3121,556000,"",UNIFORMS,2750.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3122,100000,"",PERS SVCE-REGULAR,91684.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3122,101000,"",PERS SVCE-OVERTIME,5000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3122,103000,"",OUT OF TITLE PERSONAL SVC,0.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3122,104000,"",SICK PAY INCENTIVE,411.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3122,403000,"",ELECTRICITY,54310.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3122,404000,"",HEAT,13500.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3122,432000,"",MAINT & REPAIR BLDG/GROUNDS,48000.0,84,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3150,440000,"",MEALS FOR PRISONERS,2000.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3310,100000,"",PERS SVCE-REGULAR,49125.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3310,101000,"",PERS SVCE-OVERTIME,4350.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3310,102000,"",LONGEVITY,950.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3310,403000,"",ELECTRICITY,14700.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3310,413000,"",MATERIALS AND SUPPLIES,45000.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3310,456000,"",REPAIRS & MAINTENACE EQUIP,10000.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3320,201000,"",MATERIALS AND SUPPLIES,0.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3320,413000,"",MATERIALS AND SUPPLIES,6100.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3320,456000,"",REPAIRS & MAINTENACE EQUIP,2500.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3389,260000,"",EQUIPMENT-MISCELLANEOUS,0.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3389,410000,"",VEHICLE OPERATING EXPENSES,0.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3389,411000,"",UNLEADED FUEL,2500.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,100000,"",PERS SVCE-REGULAR,76652.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,110000,"",PART TIME,4490.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,201000,"",EQUIPMENT,2000.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,207000,"",EQUIPMENT-VEHICLES,1000.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,211000,"",EQUIPMENT-COMPUTERS,21300.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,223000,"",COATS BOOTS HELMETS,60000.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,224000,"",EQUIPMENT-HOSE,8000.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,260000,"",EQUIPMENT-MISCELLANEOUS,70722.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,261000,"",EQUIPMENT-CONFINED SPACE,1000.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,402000,"",TELEPHONE/INTERNET,21000.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,403000,"",ELECTRICITY,66500.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,404000,"",HEAT,70000.0,85,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,406000,"",OFFICE AND SUPPLIES EXPENSE,6000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,409000,"",PROFESSIONAL DUES & MEETINGS,860.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,410000,"",VEHICLE OPERATING EXPENSES,3500.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,411000,"",UNLEADED FUEL,16500.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,412000,"",DIESEL FUEL,21000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,413000,"",MATERIALS AND SUPPLIES,10000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,415000,"",ABRASIVES AND CHEMICLES,4000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,416000,"",MAINTENANCE OF FIRE ALARM,1500.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,420000,"",STANDBY EXPENSES,3000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,421000,"",RADIO REPAIRS,20000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,424000,"",PHYSICIAN FEES,10000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,431000,"",RENTAL OF PROPERTY/POLLING,42906.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,432000,"",MAINT & REPAIR BLDG/GROUNDS,70000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,435000,"",UNIFORMS,500.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,452000,"",TRAINING SCHOOL/EDUCATION,9500.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,454000,"",CONTRACTUAL-CLERICAL,0.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,455000,"",REPAIRS TO VEHILCLES EQUIP,105000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,456000,"",REPAIRS & MAINTENACE EQUIP,38000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,511000,"",FIRE PREVENTION AND TRAINING,8000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,518000,"",OSHA COMPLIANCE,17500.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3410,520000,"",INTER MUNICIPAL CONTRACTUAL,140000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3510,100000,"",PERS SVCE-REGULAR,80318.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3510,101000,"",PERS SVCE-OVERTIME,5000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3510,406000,"",OFFICE AND SUPPLIES EXPENSE,495.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3510,430000,"",S.P.C.A. FEES,40148.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3510,435000,"",UNIFORMS,550.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3510,451000,"",IN SERVICE TRAINING,500.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3510,555000,"",UNIFORM CLEANING,250.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,100000,"",PERS SVCE-REGULAR,837293.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,101000,"",PERS SVCE-OVERTIME,50000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,102000,"",LONGEVITY,1700.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,103000,"",OUT OF TITLE,3500.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,104000,"",SICK PAY INCENTIVE,2080.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,110000,"",PART TIME,0.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,106000,"",HEALTH STIPEND,1000.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,122000,"",IN-LIEU OF VACATION,0.0,86,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,207000,"",EQUIPMENT-VEHICLES,0.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,211000,"",EQUIPMENT-COMPUTERS,2000.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,400000,"",CONTRACTUAL,5500.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,402000,"",TELEPHONE/INTERNET,10000.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,405000,"",PRINTING AND POSTAGE,9500.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,406000,"",OFFICE AND SUPPLIES EXPENSE,2000.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,407000,"",MAINT/RPR OFFICE EQPT & LEASES,3350.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,408000,"",CONSTABLE/SECURITY SERVICES,8000.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,409000,"",PROFESSIONAL DUES & MEETINGS,3100.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,410000,"",VEHICLE OPERATING EXPENSES,500.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,411000,"",UNLEADED FUEL,2100.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,435000,"",UNIFORMS,4000.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,446000,"",SAFETY INSPE CONSULTING SVC,30000.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,452000,"",TRAINING SCHOOL/EDUCATION,2000.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,455000,"",REPAIRS TO VEHILCLES EQUIP,1000.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3620,553000,"",COMPUTER SOFTWARE,27195.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,3650,460000,"",OTHER,0.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,4980,460000,"",OTHER,8000.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,100000,"",PERS SVCE-REGULAR,297264.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,101000,"",PERS SVCE-OVERTIME,16000.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,102000,"",LONGEVITY,3875.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,103000,"",OUT OF TITLE,29059.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,104000,"",SICK PAY INCENTIVE,2945.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,106000,"",HEALTH STIPEND,2000.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,110000,"",PART TIME,0.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,122000,"",IN LIEU OF VACATION,3086.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,211000,"",EQUIPMENT-COMPUTERS,1500.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,402000,"",TELEPHONE/INTERNET,19450.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,405000,"",PRINTING AND POSTAGE,3600.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,406000,"",OFFICE AND SUPPLIES EXPENSE,7200.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,407000,"",MAINT/RPR OFFICE EQPT & LEASES,2500.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,409000,"",PROFESSIONAL DUES & MEETINGS,3600.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,410000,"",VEHICLE OPERATING EXPENSES,900.0,87,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5010,452000,"",TRAINING SCHOOL/EDUCATION,3150.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,100000,"",PERS SVCE-REGULAR,1156448.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,101000,"",PERS SVCE-OVERTIME,85000.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,102000,"",LONGEVITY,9475.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,103000,"",OUT OF TITLE,20000.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,104000,"",SICK PAY INCENTIVE,1513.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,106000,"",HEALTH STIPEND,3000.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,110000,"",PART TIME,0.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,112000,"",STANDBY-PERSONNEL,9955.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,122000,"",IN LIEU OF VACATION,6670.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,201000,"",EQUIPMENT,3000.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,211000,"",EQUIPMENT-COMPUTERS,0.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,404000,"",HEAT,75000.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,410000,"",VEHICLE OPERATING EXPENSES,30000.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,411000,"",UNLEADED FUEL,32205.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,412000,"",DIESEL FUEL,50435.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,413000,"",MATERIALS AND SUPPLIES,110000.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,432000,"",MAINT & REPAIR BLDG/GROUNDS,36110.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,433000,"",EQUIPMENT OR TRUCK RENTAL,10586.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,435000,"",UNIFORMS,13500.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,437000,"",STREET SIGNS,2700.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,439000,"",ROAD MATERIAL & MAINTENANCE,83750.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5110,456000,"",REPAIRS & MAINTENACE EQUIP,13500.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5142,101000,"",PERS SVCE-OVERTIME,165000.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5142,103000,"",OUT OF TITLE,1050.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5142,201000,"",EQUIPMENT,1500.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5142,410000,"",VEHICLE OPERATING EXPENSES,4500.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5142,411000,"",UNLEADED FUEL,300.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5142,412000,"",DIESEL FUEL,5200.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5142,413000,"",MATERIALS AND SUPPLIES,5000.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5142,415000,"",ABRASIVES AND CHEMICLES,176000.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5142,433000,"",EQUIPMENT OR TRUCK RENTAL,0.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5142,456000,"",REPAIRS & MAINTENACE EQUIP,0.0,88,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5182,100000,"",PERS SVCE-REGULAR,49124.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5182,101000,"",PERS SVCE-OVERTIME,500.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5182,403000,"",ELECTRICITY,131270.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5182,410000,"",VEHICLE OPERATING EXPENSES,2800.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5182,412000,"",DIESEL FUEL,2040.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5182,413000,"",MATERIALS AND SUPPLIES,28000.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5182,456000,"",REPAIRS & MAINTENACE EQUIP,2000.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5650,100000,"",PERS SVCE-REGULAR,31409.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,5650,101000,"",PERS SVCE-OVERTIME,1800.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,6410,400000,"",CONTRACTUAL,5000.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,6989,402000,"",TELEPHONE/INTERNET,0.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,100000,"",PERS SVCE-REGULAR,654575.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,101000,"",PERS SVCE-OVERTIME,60456.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,102000,"",LONGEVITY,5125.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,103000,"",OUT OF TITLE,2163.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,104000,"",SICK PAY INCENTIVE,4327.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,106000,"",HEALTH STIPEND,1000.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,110000,"",PART TIME,82880.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,111000,"",CUSTODIAL/RANGER,0.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,122000,"",IN LIEU OF VACATION,3345.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,201000,"",EQUIPMENT,15000.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,400000,"",CONTRACTUAL,0.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,403000,"",ELECTRICITY,61000.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,404000,"",HEAT,6000.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,409000,"",PROFESSIONAL DUES & MEETINGS,250.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,410000,"",VEHICLE OPERATING EXPENSES,100.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,411000,"",UNLEADED FUEL,23800.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,412000,"",DIESEL FUEL,2100.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,413000,"",MATERIALS AND SUPPLIES,3000.0,89,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,432000,"",MAINT & REPAIR BLDG/GROUNDS,30000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,435000,"",UNIFORMS,6800.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,444000,"",LEASING,1000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,455000,"",REPAIRS TO VEHILCLES EQUIP,12000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,456000,"",REPAIRS & MAINTENACE EQUIP,16000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,484000,"",MAINT OF BALLFIELDS&LIGHTS,14000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,485000,"",REPAIR/MAINT OF PARK FACILITY,22000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,486000,"",BEAUTIFICATION,40000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,488000,"",MAINTENANCE OF TENNIS COURTS,5000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7110,498000,"",TREE SERVICE,25000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,100000,"",PERS SVCE-REGULAR,435575.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,101000,"",PERS SVCE-OVERTIME,22000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,102000,"",LONGEVITY,2600.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,103000,"",OUT OF TITLE,2200.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,104000,"",SICK PAY INCENTIVE,2990.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,106000,"",HEALTH STIPEND,1000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,110000,"",PART TIME,265000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,122000,"",IN LIEU OF VACATION,0.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,211000,"",EQUIPMENT-COMPUTERS,1500.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,400000,"",CONTRACTUAL,15570.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,402000,"",TELEPHONE/INTERNET,14560.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,403000,"",ELECTRICITY,66445.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,404000,"",HEAT,23400.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,405000,"",PRINTING AND POSTAGE,500.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,406000,"",OFFICE AND SUPPLIES EXPENSE,2500.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,407000,"",MAINT/RPR OFFICE EQPT & LEASES,3965.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,409000,"",PROFESSIONAL DUES & MEETINGS,1500.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,410000,"",VEHICLE OPERATING EXPENSES,0.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,432000,"",MAINT & REPAIR BLDG/GROUNDS,45000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,452000,"",TRAINING SCHOOL/EDUCATION,1200.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,455000,"",REPAIRS TO VEHILCLES EQUIP,0.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7140,463000,"",CONT SVCS BUILDNG/GRNDS,18200.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,100000,"",PERS SVCE-REGULAR,190480.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,101000,"",PERS SVCE-OVERTIME,7000.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,102000,"",LONGEVITY,1100.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,104000,"",SICK PAY INCENTIVE,0.0,90,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,106000,"",HEALTH STIPEND,1000.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,110000,"",PART TIME,225900.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,122000,"",IN-LIEU OF VACATION,0.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,201000,"",EQUIPMENT,0.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,211000,"",EQUIPMENT-COMPUTERS,1500.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,403000,"",ELECTRICITY,66445.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,404000,"",HEAT,50000.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,406000,"",OFFICE AND SUPPLIES EXPENSE,400.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,407000,"",MAINT/RPR OFFICE EQPT & LEASES,0.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,413000,"",MATERIALS AND SUPPLIES,5000.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,415000,"",ABRASIVES AND CHEMICLES,21500.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,432000,"",MAINT & REPAIR BLDG/GROUNDS,25000.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,452000,"",TRAINING SCHOOL/EDUCATION,500.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,463000,"",CONT SVCS BUILDNG/GRNDS,5000.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7141,487000,"",POOL OPERATING EXPENSES,3000.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7180,100000,"",PERS SVCE-REGULAR,113713.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7180,101000,"",PERS SVCE-OVERTIME,6000.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7180,103000,"",OUT OF TITLE,1200.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7180,104000,"",SICK PAY INCENTIVE,501.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7181,100000,"",PERS SVCE-REGULAR,86969.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7181,101000,"",PERS SVCE-OVERTIME,6000.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7181,102000,"",PERS SVCE-LONGEVITY,1100.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7181,104000,"",SICK PAY INCENTIVE,0.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7310,100000,"",PERS SVCE-REGULAR,142732.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7310,104000,"",SICK PAY INCENTIVE,1608.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7310,110000,"",YOUTH PROGRAM-PART TIME,0.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7310,413000,"",MATERIALS AND SUPPLIES,40000.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7310,448000,"",SPECIAL RECREATION TRIPS,2500.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7310,494000,"",INSTRUCTORS,30000.0,91,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,100000,"",PERS SVCE-REGULAR,224892.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,101000,"",PERS SVCE-OVERTIME,8500.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,102000,"",YOUTH BUREAU LONGEVITY PERSONAL SVCS,750.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,104000,"",YOUTH BUREAU SICK PAY INC. PERS,1700.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,106000,"",HEALTH STIPEND,1000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,110000,"",PART TIME,434403.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,122000,"",IN LIEU OF V PERSONAL SERVICE,3965.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,211000,"",EQUIPMENT-COMPUTERS,2000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,400000,"",CONTRACTUAL EXPENSE,16500.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,402000,"",TELEPHONE/INTERNET,3500.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,406000,"",OFFICE AND SUPPLIES EXPENSE,2500.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,407000,"",YOUTH BUREAU MNT/RPR OFFICE EQUIP,1000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,409000,"",PROFESSIONAL DUES & MEETINGS,2000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,411000,"",UNLEADED FUEL,600.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,413000,"",MATERIALS AND SUPPLIES,23000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7311,497000,"",EVENTS/CELEBRATIONS,5000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7315,110000,"",PART TIME,359000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7315,400000,"",CONTRACTUAL,20000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7315,413000,"",MATERIALS AND SUPPLIES,22000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7315,448000,"",SPECIAL RECREATION TRIPS,26000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7315,492000,"",BUS TRANSPORTATION,20000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7320,494000,"",INSTRUCTORS,32000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7325,413000,"",MATERIALS AND SUPPLIES,6500.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7325,494000,"",INSTRUCTORS,100000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7550,460000,"",OTHER,25000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7550,497000,"",CELEBRATIONS OTHER,0.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7551,497000,"",CELEBRATIONS OTHER,4000.0,92,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7620,413000,"",MATERIALS AND SUPPLIES,2500.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7620,492000,"",BUS TRANSPORTATION,3800.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,7620,493000,"",SENIOR ACTIVITIES,4500.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8015,100000,"",PERS SVCE-REGULAR,49124.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8015,101000,"",PERS SVCE-OVERTIME,2500.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8015,400000,"",CONTRACTUAL,1000.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8015,401000,"",PUBLICATION OF LEGAL NOTICES,0.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8015,402000,"",TELEPHONE/INTERNET,475.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8015,405000,"",PRINTING AND POSTAGE,100.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8015,406000,"",OFFICE AND SUPPLIES EXPENSE,500.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8015,407000,"",MAINT/RPR OFFICE EQPT & LEASES,363.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8015,446000,"",CONSULTING SERVICES,1000.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8015,452000,"",TRAINING SCHOOL/EDUCATION,1400.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8015,453000,"",STENOGRAPHER/TRANSLATOR SRVCS,500.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8015,458000,"",SPECIAL LEGAL SERVICES,15000.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,100000,"",PERS SVCE-REGULAR,74087.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,101000,"",PERS SVCE-OVERTIME,2500.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,102000,"",LONGEVITY,750.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,211000,"",EQUIPMENT-COMPUTERS,500.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,400000,"",CONTRACTUAL,1550.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,401000,"",PUBLICATION OF LEGAL NOTICES,0.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,402000,"",TELEPHONE/INTERNET,1350.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,405000,"",PRINTING AND POSTAGE,1500.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,406000,"",OFFICE AND SUPPLIES EXPENSE,1200.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,407000,"",MAINT/RPR OFFICE EQPT & LEASES,500.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,409000,"",PROFESSIONAL DUES & MEETINGS,800.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,446000,"",CONSULTING SERVICES,90000.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,452000,"",TRAINING SCHOOL/EDUCATION,1800.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,453000,"",STENOGRAPHER/TRANSLATOR SRVCS,500.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,458000,"",SPECIAL LEGAL SERVICES,40000.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8020,553000,"",COMPUTER SOFTWARE,6430.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8140,100000,"",PERS SVCE-REGULAR,95997.0,93,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8140,101000,"",PERS SVCE-OVERTIME,2000.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8140,102000,"",LONGEVITY,1225.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8140,103000,"",OUT OF TITLE,3000.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8140,413000,"",MATERIALS AND SUPPLIES,41300.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8140,433000,"",EQUIPMENT OR TRUCK RENTAL,4500.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,100000,"",PERS SVCE-REGULAR,868279.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,101000,"",PERS SVCE-OVERTIME,52839.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,102000,"",LONGEVITY,7100.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,103000,"",OUT OF TITLE,8000.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,104000,"",SICK PAY INCENTIVE,1000.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,106000,"",HEALTH STIPEND,2000.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,122000,"",IN LIEU OF VACATION,3693.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,405000,"",PRINTING AND POSTAGE,5500.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,410000,"",VEHICLE OPERATING EXPENSES,31500.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,411000,"",UNLEADED FUEL,13200.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,412000,"",DIESEL FUEL,60500.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,413000,"",MATERIALS AND SUPPLIES,10000.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,428000,"",DUMPING,367742.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,433000,"",EQUIPMENT OR TRUCK RENTAL,900.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,435000,"",UNIFORMS,5000.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8160,456000,"",REPAIRS & MAINTENACE EQUIP,0.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8161,100000,"",PERS SVCE-REGULAR,229237.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8161,101000,"",PERS SVCE-OVERTIME,10000.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8161,411000,"",UNLEADED FUEL,0.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8161,413000,"",MATERIALS AND SUPPLIES,0.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8161,428000,"",DUMPING,103515.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8161,435000,"",UNIFORMS,2000.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8170,100000,"",PERS SVCE-REGULAR,62818.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8170,101000,"",PERS SVCE-OVERTIME,1156.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8170,410000,"",VEHICLE OPERATING EXPENSES,2000.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8170,412000,"",DIESEL FUEL,7500.0,94,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8560,498000,"",TREE SERVICE,115500.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8611,400000,"",RENT SUBSIDY ADMINISTRATION,0.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8987,406000,"",SUPPLIES,1000.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8987,452000,"",TRAINING,500.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8988,409000,"",PROFESSIONAL DUES & MEETINGS,1800.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8989,401000,"",PUBLICATION OF LEGAL NOTICES,750.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8989,405000,"",PRINTING AND POSTAGE,500.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,8989,452000,"",TRAINING SCHOOL/EDUCATION,1400.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9010,800000,"",EMPLOYEE BENEFITS,0.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9010,800100,"",EMPL.BENEFITS-GEN.GOVT SUPPORT,321522.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9010,800310,"",EMPL.BENEFITS-PUBLIC SAFETY,299326.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9010,800500,"",EMPL.BENEFITS-TRANSPORTATION,350281.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9010,800700,"",EMPL.BENEFITS-RECREATION/PARKS,347780.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9010,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,244149.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9020,800300,"",EMPL.BENEFITS-POLICE,3784648.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9025,400000,"",CONTRACTUAL,14000.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9025,800300,"",RETIREMENT BENEFITS,242788.0,95,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9030,800000,"",EMPLOYEE BENEFITS,0.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9030,800100,"",EMPL.BENEFITS-GEN.GOVT SUPPORT,164433.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9030,800300,"",EMPL.BENEFITS-POLICE,779356.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9030,800310,"",EMPL.BENEFITS-PUBLIC SAFETY,135257.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9030,800500,"",EMPL.BENEFITS-TRANSPORTATION,158249.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9030,800700,"",EMPL.BENEFITS-RECREATION/PARKS,246095.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9030,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,102275.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9040,800000,"",EMPLOYEE BENEFITS,0.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9040,800100,"",EMPL.BENEFITS-GEN.GOVT SUPPORT,45158.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9040,800300,"",EMPL.BENEFITS-POLICE,282751.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9040,800310,"",EMPL.BENEFITS-PUBLIC SAFETY,195633.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9040,800500,"",EMPL.BENEFITS-TRANSPORTATION,73258.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9040,800700,"",EMPL.BENEFITS-RECREATION/PARKS,64272.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9040,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,100444.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9050,800000,"",EMPLOYEE BENEFITS,0.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9050,800100,"",EMPL.BENEFITS-GEN.GOVT SUPPORT,4430.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9050,800500,"",EMPL.BENEFITS-TRANSPORTATION,4158.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9050,800700,"",EMPL.BENEFITS-RECREATION/PARKS,6412.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9060,800000,"",EMPLOYEE BENEFITS,0.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9060,800100,"",EMPL.BENEFITS-GEN.GOVT SUPPORT,1105581.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9060,800300,"",EMPL.BENEFITS-POLICE,4082269.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9060,800310,"",EMPL.BENEFITS-PUBLIC SAFETY,690055.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9060,800500,"",EMPL.BENEFITS-TRANSPORTATION,1127144.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9060,800700,"",EMPL.BENEFITS-RECREATION/PARKS,654390.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9060,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,634485.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9090,800000,"",EMPL.BENEFITS-PUBLIC SAFETY,19000.0,96,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9730,600000,"",DEBT SERVICE PRINCIPAL,1068269.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9730,700000,"",DEBT SERVICE INTEREST,624185.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9785,601000,"",INSTALLMENT PURCH. LOAN PRIN,0.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9785,602000,"",INSTALLMENT PRCH PRIN DEBT LED,0.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9785,701000,"",INSTALLMENT PURCH. LOAN INT,0.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9785,702000,"",INSTALLMENT PRCH INT DEBT LED,0.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9905,905000,"",INTERFUND TRANSFER CAPITAL,0.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9908,908000,"",INTERFUND TRANSFER SECTION 8,88007.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,600000,"",DEBT SERVICE PRINCIPAL,0.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,605000,"",2018R DEBT SERVICE PRINCIPAL,188801.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,614000,"",2014 DEBT SERVICE PRINCIPAL,17000.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,615000,"",2015 DEBT SERVICE PRINCIPAL,0.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,616000,"",2016 DEBT SERVICE PRINCIPAL,60800.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,618000,"",2018 DEBT SERVICE PRINCIPAL,214218.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,621000,"",2021 REFNDG DEBT SERVICE PRINCIPAL,89983.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,700000,"",DEBT SERVICE INTEREST,0.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,705000,"",2018R DEBT SERVICE INTEREST,29258.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,714000,"",2014 DEBT SERVICE INTEREST,1590.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,715000,"",2015 DEBT SERVICE INTEREST,0.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,716000,"",2016 DEBT SERVICE INTEREST,5680.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,718000,"",2018 DEBT SERVICE INTEREST,69732.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,001,9911,721000,"",2021 REFNDG DEBT SERVICE INTEREST,12858.0,97,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1320,450000,"",CONTRACTUAL-AUDITOR,20500.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1431,435000,"",UNIFORMS,5550.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1431,452000,"",TRAINING SCHOOL/EDUCATION,4000.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1431,518000,"",OSHA COMPLIANCE,2000.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1440,400000,"",CONTRACTUAL,63000.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1650,211000,"",EQUIPMENT-COMPUTERS,13124.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1650,400000,"",CONTRACTUAL,6000.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1650,402000,"",TELEPHONE/INTERNET,1800.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1650,413000,"",MATERIALS AND SUPPLIES,2400.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1650,446000,"",CONSULTING SERVICES,72469.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1650,553000,"",COMPUTER SOFTWARE,45529.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1680,211000,"",EQUIPMENT-COMPUTERS,1200.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1680,406000,"",OFFICE AND SUPPLIES EXPENSE,2500.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1680,407000,"",MAINT/RPR OFFICE EQPT & LEASES,1800.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1680,409000,"",PROFESSIONAL DUES & MEETINGS,600.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1680,452000,"",TRAINING SCHOOL/EDUCATION,250.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1680,553000,"",COMPUTER SOFTWARE,22000.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1910,400000,"",CONTRACTUAL,268646.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1910,458000,"",SPECIAL LEGAL SERVICES,3000.0,108,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1930,400000,"",CONTRACTUAL,1000.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1950,400000,"",CONTRACTUAL,64000.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1980,400000,"",CONTRACTUAL,0.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,1990,400000,"",CONTRACTUAL,10000.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,100000,"",PERS SVCE-REGULAR,225379.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,101000,"",PERS SVCE-OVERTIME,3000.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,102000,"",LONGEVITY,1100.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,103000,"",OUT OF TITLE,14530.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,104000,"",SICK PAY INCENTIVE,11945.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,109000,"",PERSONNEL-MULTI FUNDS,932512.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,110000,"",PART TIME,0.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,112000,"",STANDBY-PERSONNEL,4826.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,122000,"",IN LIEU OF VACATION,23966.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,201000,"",EQUIPMENT,0.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,211000,"",EQUIPMENT-COMPUTERS,1500.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,400000,"",CONTRACTUAL,1200.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,402000,"",TELEPHONE/INTERNET,38000.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,405000,"",PRINTING AND POSTAGE,35000.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,406000,"",OFFICE AND SUPPLIES EXPENSE,9000.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,407000,"",MAINT/RPR OFFICE EQPT & LEASES,2800.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,409000,"",PROFESSIONAL DUES & MEETINGS,5000.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,417000,"",BOND & NOTE EXPENSE,80000.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,431000,"",RENTAL OF PROPERTY/POLLING,153419.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,435000,"",UNIFORMS,7500.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,446000,"",CONSULTING SERVICES,2800.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,452000,"",TRAINING SCHOOL/EDUCATION,10000.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8319,460000,"",OTHER,3150.0,109,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,100000,"",PERS SVCE-REGULAR,177247.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,101000,"",PERS SVCE-OVERTIME,61200.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,104000,"",SICK PAY INCENTIVE,2615.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,400000,"",CONTRACTUAL,5355.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,413000,"",MATERIALS AND SUPPLIES,2000.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,418000,"",ALARM MONITORING,155970.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,456000,"",REPAIRS & MAINTENACE EQUIP,49500.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,470000,"",HAVELL STREET PUMPING STATION,41400.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,471000,"",INDIAN BROOK PUMPING STATION,384000.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,474000,"",PLEASANTVILLE PUMPING STATION,80000.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,475000,"",H.W. TERRY MEM. PUMPING STATN,30000.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,478000,"",TORBANK TANK,10000.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,479000,"",WATSON TANK,45.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,480000,"",PLEASANTVILLE ROAD TANK,43100.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,481000,"",LAKEVILLE ROAD TANK,4200.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,482000,"",PURCHASE OF WATER FOR RESALE,900.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,512000,"",PURCHASE OF WATER INDIAN BRK,2737005.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8320,552000,"",SCADA,13500.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,100000,"",PERS SVCE-REGULAR,639383.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,101000,"",PERS SVCE-OVERTIME,68000.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,102000,"",LONGEVITY,4425.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,103000,"",OUT OF TITLE,2725.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,104000,"",SICK PAY INCENTIVE,4118.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,105000,"",SHIFT DIFFERENTIAL,7000.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,106000,"",HEALTH STIPEND,1000.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,110000,"",PART TIME,0.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,122000,"",IN LIEU OF VACATION,0.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,201000,"",EQUIPMENT,13500.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,211000,"",EQUIPMENT-COMPUTERS,500.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,400000,"",CONTRACTUAL,11250.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,407000,"",MAINT/RPR OFFICE EQPT & LEASES,3045.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,410000,"",VEHICLE OPERATING EXPENSES,1000.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,413000,"",MATERIALS AND SUPPLIES,108675.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,415000,"",ABRASIVES AND CHEMICLES,556575.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,418000,"",ALARM MONITORING,43992.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,432000,"",MAINT & REPAIR BLDG/GROUNDS,27000.0,110,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,456000,"",REPAIRS & MAINTENACE EQUIP,145260.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,513000,"",LABORATORY-CHEM & MATERIALS,117000.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,519000,"",ALUM WASTER REMOVAL,450952.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8330,552000,"",SCADA,15000.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,100000,"",PERS SVCE-REGULAR,745981.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,101000,"",PERS SVCE-OVERTIME,160000.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,102000,"",LONGEVITY,6275.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,103000,"",OUT OF TITLE,13000.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,104000,"",SICK PAY INCENTIVE,5363.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,110000,"",PART TIME,0.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,112000,"",STANDBY-PERSONNEL,19276.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,122000,"",IN LIEU OF VACATION,0.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,201000,"",EQUIPMENT,22500.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,211000,"",EQUIPMENT-COMPUTERS,450.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,410000,"",VEHICLE OPERATING EXPENSES,18000.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,411000,"",UNLEADED FUEL,30260.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,412000,"",DIESEL FUEL,2500.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,413000,"",MATERIALS AND SUPPLIES,220000.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,431000,"",RENTAL OF PROPERTY/POLLING,326016.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,433000,"",EQUIPMENT OR TRUCK RENTAL,27000.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,435000,"",UNIFORMS,0.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,456000,"",REPAIRS & MAINTENACE,120000.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,8340,516000,"",METERS,82143.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9010,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,564245.0,111,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9030,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,242298.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9040,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,130414.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9050,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,0.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9060,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,676250.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9730,600000,"",DEBT SERVICE PRINCIPAL,3066250.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9730,700000,"",DEBT SERVICE INTEREST,2743189.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9785,601000,"",INSTALLMENT PURCH. LOAN PRIN,0.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9785,701000,"",INSTALLMENT PURCH. LOAN INT,0.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9905,905000,"",INTERFUND TRANSFER CAPITAL,0.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,600000,"",DEBT SERVICE PRINCIPAL,0.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,605000,"",2018R DEBT SERVICE PRINCIPAL,361200.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,614000,"",2014 DEBT SERVICE PRINCIPAL,68000.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,615000,"",2015 DEBT SERVICE PRINCIPAL,0.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,616000,"",2016 DEBT SERVICE PRINCIPAL,256600.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,618000,"",2018 DEBT SERVICE PRINCIPAL,27837.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,621000,"",2021 REFUNDING DEBT SVC PRINCIPL,199502.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,700000,"",DEBT SERVICE INTEREST,0.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,705000,"",2018R DEBT SERVICE INTEREST,37344.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,714000,"",2014 DEBT SERVICE INTEREST,5760.0,112,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,715000,"",2015 DEBT SERVICE INTEREST,0.0,113,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,716000,"",2016 DEBT SERVICE INTEREST,56286.0,113,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,718000,"",2018 DEBT SERVICE INTEREST,7492.0,113,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,002,9911,721000,"",2021 REFUNDING DEBT SVC INTEREST,47072.0,113,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1320,450000,"",CONTRACTUAL-AUDITOR,6800.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1431,435000,"",UNIFORMS,1950.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1431,452000,"",TRAINING SCHOOL/EDUCATION,4000.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1431,518000,"",OSHA COMPLIANCE,1000.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1440,400000,"",CONTRACTUAL,9450.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1650,211000,"",EQUIPMENT-COMPUTERS,4375.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1650,400000,"",CONTRACTUAL,2160.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1650,402000,"",TELEPHONE/INTERNET,0.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1650,413000,"",MATERIALS AND SUPPLIES,800.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1650,446000,"",CONSULTING SERVICES,25490.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1650,553000,"",COMPUTER SOFTWARE,15178.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1680,400000,"",CONTRACTUAL,0.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1680,406000,"",OFFICE AND SUPPLIES EXPENSE,400.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1680,452000,"",TRAINING SCHOOL/EDUCATION,409.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1680,553000,"",COMPUTER SOFTWARE,9200.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1910,400000,"",CONTRACTUAL,67626.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1910,458000,"",SPECIAL LEGAL SERVICES,2000.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1930,400000,"",CONTRACTUAL,13875.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1950,400000,"",CONTRACTUAL,65000.0,122,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1980,400000,"",CONTRACTUAL,0.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,1990,400000,"",CONTRACTUAL,100000.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,101000,"",PERS SVCE-OVERTIME,1350.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,103000,"",OUT OF TITLE,4840.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,104000,"",SICK PAY INCENTIVE,2501.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,109000,"",PERSONNEL-MULTI FUNDS,361158.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,112000,"",STANDBY-PERSONNEL,9955.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,122000,"",IN LIEU OF VACATION,4261.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,200000,"",SEWER ADMIN EQUIPMENT & CAP,0.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,400000,"",CONTRACTUAL,0.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,402000,"",TELEPHONE/INTERNET,1590.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,405000,"",PRINTING AND POSTAGE,225.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,417000,"",BOND & NOTE EXPENSE,300.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,431000,"",RENTAL OF PROPERTY/POLLING,39040.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,446000,"",CONSULTING SERVICES,720.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8110,460000,"",OTHER,450.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8120,100000,"",PERS SVCE-REGULAR,273807.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8120,101000,"",PERS SVCE-OVERTIME,11000.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8120,102000,"",LONGEVITY,2325.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8120,103000,"",OUT OF TITLE,3100.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8120,410000,"",VEHICLE OPERATING EXPENSES,13500.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8120,413000,"",MATERIALS AND SUPPLIES,21865.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8120,431000,"",RENTAL OF PROPERTY/POLLING,166432.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8120,435000,"",UNIFORMS,1500.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8120,456000,"",REPAIRS & MAINTENACE EQUIP,55500.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,101000,"",PERS SVCE-OVERTIME,12100.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,201000,"",EQUIPMENT,2000.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,402000,"",TELEPHONE/INTERNET,1340.0,123,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,403000,"",ELECTRICITY,7500.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,404000,"",HEAT,600.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,410000,"",VEHICLE OPERATING EXPENSES,225.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,411000,"",UNLEADED FUEL,150.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,412000,"",DIESEL FUEL,7500.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,413000,"",MATERIALS AND SUPPLIES,6750.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,418000,"",ALARM MONITORING,22219.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,476000,"",WATER STREET PUMPS,20885.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,506000,"",PARKER BALE LIFT STATION TOWN,31280.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,8130,552000,"",SCADA,4770.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9010,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,143385.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9030,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,68815.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9040,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,45623.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9060,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,234824.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9730,600000,"",DEBT SERVICE PRINCIPAL,0.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9730,700000,"",DEBT SERVICE INTEREST,0.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9905,905000,"",INTERFUND TRANSFER CAPITAL,0.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9911,600000,"",DEBT SERVICE PRINCIPAL,0.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9911,614000,"",2014 DEBT SERVICE PRINCIPAL,145000.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9911,616000,"",2016 DEBT SERVICE PRINCIPAL,17600.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9911,618000,"",2018 DEBT SERVICE PRINCIPAL,2945.0,124,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9911,621000,"",2021 REFUNDING DEBT SVC PRINCIPL,90515.0,125,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9911,700000,"",DEBT SERVICE INTEREST,0.0,125,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9911,714000,"",2014 DEBT SERVICE INTEREST,35526.0,125,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9911,716000,"",2016 DEBT SERVICE INTEREST,1760.0,125,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9911,718000,"",2018 DEBT SERVICE INTEREST,534.0,125,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,007,9911,721000,"",2021 REFUNDING DEBT SVC INTEREST,26674.0,125,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,1320,450000,"",CONTRACTUAL-AUDITOR,13000.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,1980,400000,"",CONTRACTUAL,0.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,100000,"",PERS SVCE-REGULAR,196840.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,101000,"",PERS SVCE-OVERTIME,3500.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,102000,"",LONGEVITY,2050.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,104000,"",SICK PAY INCENTIVE,1654.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,110000,"",PART TIME,17782.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,211000,"",EQUIPMENT-COMPUTERS,1800.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,400000,"",CONTRACTUAL,8503.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,401000,"",PUBLICATION OF LEGAL NOTICES,100.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,402000,"",TELEPHONE/INTERNET,4250.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,405000,"",PRINTING AND POSTAGE,5000.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,406000,"",OFFICE AND SUPPLIES EXPENSE,3500.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,407000,"",MAINT/RPR OFFICE EQPT & LEASES,5674.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,409000,"",PROFESSIONAL DUES & MEETINGS,1000.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,431000,"",RENTAL OF PROPERTY/POLLING,20696.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,451000,"",IN SERVICE TRAINING,2200.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,532000,"",PAYMENT TO LANDLORD PORT INS,5000.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,533000,"",PAYMENT TO LANDLORD VCHR,3831828.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,534000,"",PAYMENT TO LANDLORD VCHR PORT,18277.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,8615,553000,"",COMPUTER SOFTWARE,19695.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,9010,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,39765.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,9030,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,19970.0,134,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,9040,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,3956.0,135,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,008,9060,800800,"",EMPL.BENEFITS-HOME & COMM SVCE,74544.0,135,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,011,9710,600000,"",DEBT SERVICE PRINCIPAL,1740001.0,141,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,011,9710,700000,"",DEBT SERVICE INTEREST,337566.0,141,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,011,9730,700000,"",DEBT SERVICE INTEREST,1532406.0,141,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,011,9911,901000,"",INTERFUND TRANSFER GENERAL,38000.0,141,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,011,9911,902000,"",INTERFUND TRANSFER WATER,0.0,141,village-of-ossining_2027_adopted_a6cc31ac.pdf
+expense,011,9911,907000,"",INTERFUND TRANSFER SEWER,0.0,141,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0100,100100,"",REAL PROPERTY TAXES,27094372.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0100,100200,"",REAL PROPERTY TAX OVERLAY,0.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0100,109000,"",INTEREST & PENALTIES ON TAXES,150000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0100,110000,"",SIDEWALKS & CURBS ASSESSMENTS,0.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0100,110100,"",MISC LIENS-GRASS,7500.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0110,108200,"",PILOT - PINES AT NARRAGANSETT,10910.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0110,108300,"",PILOT - SNOWDEN HOUSE,15958.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0110,108600,"",PILOT - MAPLE HOUSE,16237.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0110,108800,"",PILOT - 30 WATER ST,22712.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0110,108900,"",PILOT - 136-140 CROTON AVE,15465.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0110,108700,"",PILOT - HARBOR SQUARE,0.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0120,111000,"",SALES TAX DISTRIBUTION,7600000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0120,111600,"",TAX ON ADULT USE CANNABIS,60000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0120,113000,"",GROSS UTILITIES TAX,380000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0120,117000,"",CABLE T.V. FRANCHISE FEES,315000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0201,123500,"",CHARGES-TAX ADVERTISING & EXP,2000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0201,125500,"",CLERK FEES,900.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0201,126000,"",TRANS OF PRISONERS-COUNTY,15000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0201,128900,"",PEG ACCESS FEE,44500.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0201,171000,"",PUBLIC WORKS SERVICES,2000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0201,171100,"",PUBLIC WORKS SERVICE CHG-FUEL(TWN),4000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0203,152000,"",POLICE FEES-REPORT COPIES,12000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0203,152300,"",POLICE FEES-TAXICAB INSPECT,1000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0203,152400,"",NON-CRIMINAL FINGER PRINT FEES,1000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0203,156000,"",SAFETY INSPECTION FEES,32000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0203,156100,"",DORMANT PROPERTY REGISTRY,5000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0203,156200,"",FIRE INSPECTION FEES (BLDNG),4000.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0203,158900,"",OTHER PUBLIC SAFTY DEPT INC,0.0,72,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0204,160100,"",PUBLIC HEALTH FEES,500.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0205,171100,"",CHARGING STATION REVENUE,0.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0205,172000,"",PARKING-STATION TAGS,240000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0205,172100,"",PARKING-MUNICIPAL LOT TAGS,70000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0205,172200,"",PARKING - MULTI MODAL TRANSPORTATION H,100000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0205,172500,"",PARKING METERS,185000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0205,176000,"",ADMIN FEES-OVERNIGHT HARDSHIP,150000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,200100,"",PARK AND RECREATION CHARGES,75000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,200200,"",TENNIS FEES,6500.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,200300,"",DAY CAMP FEES,465000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,200500,"",CHILDRENS RECREATION,140000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,200600,"",ADULT RECREATION,50000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,200700,"",AFTER SCHOOL PROGRAM-RECREATN,180000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,202100,"",LAP SWIM,50000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,202200,"",OPEN SWIMMING PERMIT FEES,22000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,202300,"",B'DAY PARTIES-POOL,3000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,202400,"",SPARTAN SWIM,52000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,202500,"",SPECIALTY SWIM PROGRAMS,0.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,202600,"",ADULT SWIM CLASSES,30000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,202700,"",YOUTH SWIM CLASSES,175000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,202800,"",SENIOR SWIM LESSONS,3000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,202900,"",POOL RENTAL-SWIM,3500.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0207,205000,"",ART CENTER PROGRAM REVENUE,160000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0208,211000,"",ZONING FEES,8000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0208,211200,"",HISTORIC PRESERVATION COMM.,750.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0208,211500,"",PLANNING BOARD FEES,15000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0208,213000,"",GREENWASTE FEES,40000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0208,213100,"",REFUSE & GARBAGE-DUMPSTERS,340000.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0208,218900,"",ETPA PER UNIT FEES,7300.0,73,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0220,222700,"",ENGINEERING IMA SVCS-TOWN,122145.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0220,222800,"",DATA PROCESSINING CHGS-TOWN,447771.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0220,222900,"",IT CHGS-TOWN,128982.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0220,226000,"",POLICE PATROL IMA SVCS-TOWN,3129671.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0220,226200,"",CORP.COUNSEL IMA SVCE-TOWN,14834.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0220,226300,"",STREET LIGHTING IMA-TOWN,2500.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0220,226400,"",FIRE PROTECTION SVCS-TOWN,703343.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0220,235100,"",SNOW REMOVAL-COUNTY & STATE,40600.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0220,235200,"",RECREATIONAL SERVICES-TOWN,474806.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0240,240100,"",INTEREST EARNINGS,550000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0240,240101,"",INTEREST EARNED-REC SITE,0.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0240,240102,"",INTEREST EARNED-FIRE EQUIP,0.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0240,240103,"",INTEREST EARNED-ECON DVLPMT,0.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0240,240104,"",INTEREST EARNED-LAW ENFRC,0.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0240,240105,"",INTEREST EARNED-PEG CAPITAL,0.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0240,241000,"",RENTAL OF PROPERTY-INDIVIDUAL,190000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0240,241200,"",RENTAL OF PROPERTY-TOWN,271259.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0240,241300,"",RENTAL OF PROPERTY-RECRTN,30000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0250,250100,"",BUSINESS LICENSES,40000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0250,255500,"",FILMING PERMITS,2000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0250,255600,"",SPECIAL PERMIT-PLANNING/ZONING,0.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0250,259000,"",BUILDING PERMITS,200000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0250,259100,"",STREET OPENING PERMITS,25000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0250,259200,"",TREE REMOVAL PERMIT,5000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0250,259300,"",PUBLIC SAFETY PERMITS,60000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0250,259400,"",WETLAND PERMIT FEES,1000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0250,259500,"",SIGN & AWNING FEES,500.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0250,259800,"",RESIDENTIAL REFERRAL BLDG PETMIT FEE,1000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0250,259900,"",COMM REFERRAL BLDG PERMIT FEE,1000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0250,259700,"",FIRE ALARM FEE,5000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0260,261000,"",FINES AND FORFEITURES,850000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0260,261100,"",BLDG FINES AND FORFEITURES,25000.0,74,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0260,262000,"",FORFEITURE OF DEPOSITS,1000.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0265,265500,"",MINOR SALES/RECYCLABLES,8000.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0265,266000,"",SALE OF REAL PROPERTY,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0265,266500,"",SALE OF SURPLUS EQUIPMENT,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0265,268000,"",INSURANCE RECOVERIES,924534.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0265,268100,"",OTHER RECOVERIES,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0266,265500,"",MINOR SALES-JOURNALS & MISC,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0270,270000,"",REIMBURSEMENT MEDICARE PART D,80000.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0270,270100,"",REFUND OF PRIOR YEARS EXPEND.,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0270,270500,"",GIFTS AND DONATIONS,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0270,270600,"",LOCAL SOURCE GRANT-RECREATION,571063.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0270,275000,"",AIM RELATED PAYMENTS,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0270,277000,"",UNCLASSIFIED REVENUES-BOUNCED CHECK FE,500.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0270,277100,"",MEMO FEES/COPIES/FOIL,1000.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0270,279800,"",LOCAL SOURCE GRANT,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0280,241100,"",RENTAL OF PROPERTY-INTERFUND,684905.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0280,280100,"",INTERFUND REV.-GENERAL FUND,22236.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0280,280200,"",INTERFUND REV.-WATER,222181.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0300,300100,"",STATE AID-AIM RELATED PAYMENTS,202408.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0300,300500,"",STATE AID MORTGAGE TAX,185000.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0300,308900,"",STATE AID-OTHER GENERAL GOVT,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0300,308901,"",STATE AID OTHER GEN.GOV'T AR,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0300,338900,"",STATE AID-OTHER PUBLIC SAFETY,15000.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0300,338901,"",NYS GRANT REV AR,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0300,382000,"",STATE AID-YOUTH PROGRAMS,52600.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0300,382500,"",STATE GRANT - RECREATION,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0300,396000,"",STATE AID-EMERG DISASTER ASST,0.0,75,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0400,408900,"",FEDERAL AID - ARPA FUND,0.0,76,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0400,438900,"",FEDERAL-OTHER PUBLIC SAFETY,4000.0,76,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0400,496000,"",FEDERAL-EMERG DISASTER ASST,0.0,76,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0500,503000,"",I/F TRANS IN-CAPITAL FUND,0.0,76,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0500,503400,"",I/F TRANS IN-DEBT SVCE FUND,38000.0,76,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,001,0600,479500,"",APPROPRIATED FUND BALANCE,795000.0,76,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0208,214000,"",METERED WATER RENTS SALES,11442119.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0208,214001,"",METERED WATER RENTS SALES-ACCRL,0.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0208,214100,"",TOWN OUTSIDE METERED WATER,4295791.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0208,214101,"",TOWN OUTSIDE METERED WATER-ACCRL,0.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0208,214200,"",UNMETERED WATER SALES,15000.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0208,214201,"",UNMETERED WATER SALES-ACCRL,0.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0208,214400,"",WATER SERVICE CHARGES,10000.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0208,214800,"",INT & PENALTIES-WATER RENTS,205000.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0240,240100,"",INTEREST EARNINGS,103323.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0240,240300,"",INTEREST EARNED-BRIARCLIFF WTR,0.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0265,268000,"",INSURANCE RECOVERIES,69964.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0265,268100,"",OTHER RECOVERIES,0.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0270,270000,"",REIMBURSEMENT MEDICARE PART D,6000.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0270,270100,"",REFUND OF PRIOR YEARS EXPEND.,0.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0270,277000,"",UNCLASSIFIED REVENUES,0.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0270,277010,"",MISCELLANEOUS REVENUE-AR,14000.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0500,503000,"",INTER-FUND TRANSFER CAPITAL FUND,0.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0500,503000,"",INTER-FUND TRANSFER DEBT SVC FUND,0.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,002,0600,479500,"",APPROPRIATED FUND BALANCE,2323738.0,106,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,007,0208,212000,"",SEWER RENTS,2031358.0,120,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,007,0208,212001,"",SEWER RENTS-ACCRUAL,0.0,120,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,007,0208,212800,"",INT & PENALTIES-SEWER RENTS,25000.0,120,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,007,0220,237400,"",SEWER SERVICES IMA-TOWN,151000.0,120,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,007,0240,240100,"",INTEREST EARNINGS,1807.0,120,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,007,0265,268000,"",INSURANCE RECOVERIES,24987.0,120,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,007,0270,270000,"",REIMBURSEMENT MEDICARE PART D,1500.0,120,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,007,0270,270100,"",REFUND OF PRIOR YEARS EXPEND.,0.0,120,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,007,0500,503000,"",I/F TRANSFER-IN CAPITAL FUND,0.0,120,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,007,0500,503400,"",I/F TRANSFER-IN CAPITAL FUND,0.0,120,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,008,0208,128700,"",SECTION 8 ADMIN INCOME PORT-IN,1000.0,132,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,008,0208,218700,"",OTHER INC-FRAUD RECOVERY HAP,716.0,132,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,008,0208,218900,"",OTHER INC-FRAUD RECOVERY ADMIN,716.0,132,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,008,0240,240100,"",INTEREST EARNINGS,500.0,132,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,008,0400,443200,"",SECTION 8-HAP PORT IN REVENUE,5000.0,132,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,008,0400,443700,"",HUD SECTION 8-VOUCHER REVENUE,3850105.0,132,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,008,0400,443800,"",HUD SECT 8 ADMIN REV,354540.0,132,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,008,0500,503100,"",I/F TRANS IN-OTHER,88007.0,132,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,011,0240,240100,"",INTEREST EARNINGS,600.0,140,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,011,0240,240200,"",INT EARNED-WATER FUND,400.0,140,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,011,0240,240700,"",INT EARNED-SEWER FUND,100.0,140,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,011,0270,271000,"",PREM/INT ACCRUED ON OBLIGATION,0.0,140,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,011,0270,277000,"",UNCLASSIFIED REVENUES,0.0,140,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,011,0500,503100,"",I/F TRANS IN-GENERAL,689920.0,140,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,011,0500,503200,"",I/F TRANS IN-WATER FUND,1067093.0,140,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,011,0500,503600,"",I/F TRANS IN-CAPITAL FUND,0.0,140,village-of-ossining_2027_adopted_a6cc31ac.pdf
+revenue,011,0500,503700,"",I/F TRANS IN-SEWER FUND,320554.0,140,village-of-ossining_2027_adopted_a6cc31ac.pdf

@@ -16,7 +16,7 @@ from dataclasses import asdict, dataclass, field
 from datetime import date, timedelta
 from pathlib import Path
 
-from .municipal_pdf import GENERAL_FUNDS
+from .municipal_pdf import general_fund
 from .places import slug
 
 GOVERNS = {"city": "City", "town": "Town", "village": "Village"}
@@ -281,8 +281,10 @@ class Model:
         for path in sorted((self.data / "municipal").glob("*/*.csv")):
             place, period = path.parent.name, self.budget_period(path.parent.name, path.stem)
             by_funds = defaultdict(list)
-            for r in read_csv(path):
-                by_funds["general" if r["fund"] in GENERAL_FUNDS else "other"].append({
+            book = read_csv(path)
+            general = general_fund(r["fund"] for r in book)
+            for r in book:
+                by_funds["general" if r["fund"] == general else "other"].append({
                     "side": "spending" if r["side"] == "expense" else "revenue", "flow": "own", "category": "",
                     "code": f"{r['fund']}{r['function']}" + (f".{r['object']}" if r["object"] else ""),
                     "description": r["description"], "amount": float(r["amount"]), "page": int(r["page"])})

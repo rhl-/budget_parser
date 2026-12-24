@@ -153,12 +153,18 @@ def _read_municipal(job) -> dict:
         problems.append(f"only {len(budget.lines)} lines found under a heading that says adopted")
     if any(not x.side for x in budget.lines):
         problems.append("some lines are not marked as revenue or spending")
-    if not any(x.side == "expense" and x.fund in municipal_pdf.GENERAL_FUNDS for x in budget.lines) and not problems:
+    general = municipal_pdf.general_fund(x.fund for x in budget.lines)
+    if not any(x.side == "expense" and x.fund == general for x in budget.lines) and not problems:
         sides = {x.side for x in budget.lines}
         if "expense" in sides:
             problems.append("the general fund is not in this file")
     notes = [f"page {t.page}: {t.label}: printed total differs from its lines by ${abs(t.off_by)}"
              for t in budget.totals if t.off_by]
+    notes += [f"page {t.page}: {t.label}: the book prints {t.amount:,}, which is not what its lines add up to; the larger total they belong to is right"
+              for t in budget.misprints()]
+    notes += [f"page {t.page}: {t.label}: the book prints these lines twice; counted once" for t in budget.repeated]
+    if budget.tentative:
+        notes.append(f"{budget.tentative} pages of this book are still marked \"Tentative Budget\", though its amounts are headed as adopted")
     if budget.skipped:
         notes.append(f"pages {', '.join(map(str, budget.skipped))}: accounts listed without a column headed as adopted for this year; not read")
     return {**result, "layout": budget.style, "verified": not problems, "lines": len(budget.lines),

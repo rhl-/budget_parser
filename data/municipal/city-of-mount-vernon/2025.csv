@@ -389,6 +389,8 @@ expense,A,6774,479,RECREATION DEPARTMENT - NUTRITION,Weekday Nutrition - Food (m
 expense,A,7550,471,"",Independence Day Fund,1000.0,32,city-of-mount-vernon_2025_adopted_966fcca5.pdf
 expense,A,7550,482,"",Christmas Decorations & Supplies,5000.0,32,city-of-mount-vernon_2025_adopted_966fcca5.pdf
 expense,A,"","","",Provision for Uncollected Taxes,1000000.0,32,city-of-mount-vernon_2025_adopted_966fcca5.pdf
+expense,V,9710,6,"",PRINCIPAL SERIAL BONDS,1245000.0,64,city-of-mount-vernon_2025_adopted_966fcca5.pdf
+expense,V,9710,7,"",INTEREST SERIAL BONDS,234206.0,64,city-of-mount-vernon_2025_adopted_966fcca5.pdf
 revenue,A,1081,"","",Payment in Lieu of Taxes,900000.0,6,city-of-mount-vernon_2025_adopted_966fcca5.pdf
 revenue,A,1090,"","",Interest and Penalties on Real Property Taxes,1750000.0,6,city-of-mount-vernon_2025_adopted_966fcca5.pdf
 revenue,A,1090,1,"",Interest on School Real Property Taxes,200000.0,6,city-of-mount-vernon_2025_adopted_966fcca5.pdf
@@ -478,5 +480,3 @@ revenue,A,4009,1,"",ARPA Technical Compliance Positions,1891659.0,9,city-of-moun
 revenue,A,4803,"","",Office for the Aging - Federal,20000.0,9,city-of-mount-vernon_2025_adopted_966fcca5.pdf
 revenue,A,4803,1,"",Westchester County Nutrition,300000.0,9,city-of-mount-vernon_2025_adopted_966fcca5.pdf
 revenue,V,5031,"","",TRANSFERS IN - GENERAL FUND,1479206.0,64,city-of-mount-vernon_2025_adopted_966fcca5.pdf
-revenue,V,9710,6,"",PRINCIPAL SERIAL BONDS,1245000.0,64,city-of-mount-vernon_2025_adopted_966fcca5.pdf
-revenue,V,9710,7,"",INTEREST SERIAL BONDS,234206.0,64,city-of-mount-vernon_2025_adopted_966fcca5.pdf
