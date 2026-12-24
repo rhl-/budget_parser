@@ -542,20 +542,33 @@ def contract_raises(args) -> int:
     return 0
 
 
-def teacher_raises(args) -> int:
-    """List each district's teacher raises from the school boards association's tables."""
+def _association_tables(args, column: str, number_in) -> list[dict]:
     districts = {teacher_table.key(p["name"]): p["place"] for p in pl.read_csv(args.data / "places.csv", infer_schema=False).to_dicts()
                  if p["kind"] == "school"}
-    browser, editions = finder.Browser(), []
+    browser = finder.Browser()
     with args.tables.open() as handle:
-        for table in csv.DictReader(handle):
-            editions.append((table["edition"], table["url"], teacher_table.read(browser.get(table["url"], contracts.MAX_BYTES)[2], districts)))
-    rows = teacher_table.newest(editions)
-    pl.DataFrame([{k: "" if r[k] is None else str(r[k]) for k in teacher_table.COLUMNS} for r in rows],
-                 schema={k: pl.String for k in teacher_table.COLUMNS}).write_csv(args.out / "teacher_raises.csv")
+        rows = teacher_table.newest([(t["edition"], t["url"], teacher_table.read(browser.get(t["url"], contracts.MAX_BYTES)[2], districts, column, number_in))
+                                     for t in csv.DictReader(handle)])
+    print(f"{len(rows)} years for {len({r['place'] for r in rows})} districts, {sum(r[column] is not None for r in rows)} with one percentage for all")
+    return rows
+
+
+def _write(rows: list[dict], columns: tuple, path: Path) -> None:
+    pl.DataFrame([{k: "" if r[k] is None else str(r[k]) for k in columns} for r in rows], schema={k: pl.String for k in columns}).write_csv(path)
+
+
+def teacher_raises(args) -> int:
+    """List each district's teacher raises from the school boards association's tables."""
+    rows = _association_tables(args, "raise_percent", teacher_table.percent)
+    _write(rows, teacher_table.COLUMNS, args.out / "teacher_raises.csv")
     for line in teacher_table.differences(rows, list(csv.DictReader((args.out / "raises.csv").open()))):
         print(f"differs: {line}")
-    print(f"{len(rows)} years for {len({r['place'] for r in rows})} districts, {sum(r['raise_percent'] is not None for r in rows)} with one general raise")
+    return 0
+
+
+def teacher_insurance(args) -> int:
+    """List the share of health insurance premiums each district's teachers pay, from the association's tables."""
+    _write(_association_tables(args, "employee_percent", teacher_table.share), teacher_table.INSURANCE_COLUMNS, args.out / "teacher_insurance.csv")
     return 0
 
 
@@ -727,6 +740,11 @@ def main() -> int:
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--out", type=Path, default=Path("data/contracts"))
     p.set_defaults(run=teacher_raises)
+    p = commands.add_parser("teacher-insurance", help="list what teachers pay toward health insurance, from the same association's tables")
+    p.add_argument("--tables", type=Path, default=Path("reference/teacher_insurance_tables.csv"))
+    p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--out", type=Path, default=Path("data/contracts"))
+    p.set_defaults(run=teacher_insurance)
     p = commands.add_parser("council-raises", help="list the pay raises in the labor deals councils approved")
     p.add_argument("--deals", type=Path, default=Path("reference/council_deals.csv"))
     p.add_argument("--out", type=Path, default=Path("data/contracts"))

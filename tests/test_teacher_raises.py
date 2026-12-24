@@ -50,3 +50,25 @@ def test_the_stored_table_agrees_with_the_contracts():
     folder = Path(__file__).parents[1] / "data" / "contracts"
     rows = [{**r, "raise_percent": float(r["raise_percent"]) if r["raise_percent"] else None} for r in csv.DictReader((folder / "teacher_raises.csv").open())]
     assert teacher_raises.differences(rows, list(csv.DictReader((folder / "raises.csv").open()))) == []
+
+
+def test_insurance_shares_and_a_last_column_headed_x():
+    body = edition(("School District", "2027-2028", "x"), ("Bryam Hills CSD", "17.50%", "18%"))
+    rows = teacher_raises.read(body, DISTRICTS, "employee_percent", teacher_raises.share)
+    assert [(r["school_year"], r["employee_percent"]) for r in rows] == [("2027-28", 17.5), ("2028-29", 18.0)]
+    assert teacher_raises.share("All employees contribute 15.65%") == 15.65
+    assert teacher_raises.share("16% individual; 15% family") is None
+    assert teacher_raises.share("5% (Pre-7/1/91 Hires); 15% (Post 7/1/91 Hires)") is None
+
+
+def test_the_stored_insurance_table_agrees_with_the_teachers_contracts():
+    root = Path(__file__).parents[1]
+    table = {(r["place"], r["school_year"][:4] + "-07-01"): r["employee_percent"] for r in csv.DictReader((root / "data/contracts/teacher_insurance.csv").open())}
+    compared = 0
+    for r in csv.DictReader((root / "reference/contract_insurance.csv").open()):
+        if r["union"] == "teachers" and not r["applies_to"]:
+            for (place, day), share in table.items():
+                if place == r["place"] and share and r["from"] <= day <= r["until"]:
+                    compared += 1
+                    assert float(share) == float(r["employee_percent"]), (place, day)
+    assert compared >= 4
