@@ -101,7 +101,7 @@ class Trends:
 
     def prices_rose(self, panels: list[dict]) -> str:
         rises = sorted({round((self.inflation(p["first"][0], p["last"][0]) - 1) * 100) for p in panels})
-        return f"Consumer prices rose {' to '.join(f'{r}%' for r in dict.fromkeys((rises[0], rises[-1])))}"
+        return f"Inflation (CPI, New York area) was {' to '.join(f'{r}%' for r in dict.fromkeys((rises[0], rises[-1])))}"
 
     # Questions
 
@@ -169,7 +169,7 @@ class Trends:
         first, last = Period.ending(min(totals), month), Period.ending(max(totals), month)
         old, new = totals[min(totals)], totals[max(totals)]
         rise = round((self.inflation(first, last) - 1) * 100)
-        return f"{what} went from {money(old)} in {first.label} to {money(new)} in {last.label}. It {growth(new, old)}, while consumer prices rose {rise}%."
+        return f"{what} went from {money(old)} in {first.label} to {money(new)} in {last.label}. It {growth(new, old)}, while inflation (CPI, New York area) was {rise}%."
 
     def overview(self, where: str, payees: list[tuple[str, str]]) -> list[dict]:
         return [c for c in (self.tax(where, payees),) if c]

@@ -44,3 +44,11 @@ def test_a_wrong_amount_in_a_table_of_years_is_caught():
 
 def test_ordinals():
     assert [trends.ordinal(n) for n in (1, 2, 3, 4, 11, 12, 13, 21, 32)] == ["1st", "2nd", "3rd", "4th", "11th", "12th", "13th", "21st", "32nd"]
+
+
+def test_every_price_comparison_names_the_index(tmp_path):
+    from westchester_budgets import site
+    site.build(ROOT / "data", ROOT / "documents.csv", tmp_path / "site", "https://example.org/")
+    for page in ("new-rochelle", "city-of-new-rochelle", "new-rochelle-city-school-district"):
+        text = (tmp_path / "site" / f"{page}.html").read_text()
+        assert "Consumer Price Index (CPI) for the New York area" in text and "rising prices" not in text and "consumer prices" not in text.lower()

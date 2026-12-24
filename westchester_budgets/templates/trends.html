@@ -3,7 +3,7 @@
 {% macro trends_section(charts) %}{% if charts %}
 <section class="band" id="over-time">
 <h2>Over time</h2>
-<p>Amounts are in the dollars of each year, from the earliest year on file, and each year is drawn over its real dates. A gap means a year is missing.</p>
+<p>Amounts are in the dollars of each year, from the earliest year on file, and each year is drawn over its real dates. A gap means a year is missing. Inflation is measured by the Consumer Price Index (CPI) for the New York area, from the Bureau of Labor Statistics.</p>
 {% for c in charts %}
 <div class="trend" id="trend-{{ c.id }}">
 <h3>{{ c.title }}</h3>
@@ -24,15 +24,15 @@
 {% else %}
 {% if c.bars is defined %}
 <h4 id="added">What was added since {{ c.since }}</h4>
-<p class="keys"><span class="key bar-key">Added</span><span class="key mark-key">What rising prices alone would have added</span></p>
+<p class="keys"><span class="key bar-key">Added</span><span class="key mark-key">What inflation alone would have added (CPI, New York area)</span></p>
 <table class="added" aria-labelledby="added">
-<thead class="hide"><tr><th>What it pays for</th><th>Chart</th><th>Added</th><th>Prices alone</th></tr></thead>
+<thead class="hide"><tr><th>What it pays for</th><th>Chart</th><th>Added</th><th>Inflation alone</th></tr></thead>
 <tbody>{% for r in c.bars %}<tr><th scope="row">{{ r.name }}</th><td class="track" aria-hidden="true"><i style="width:{{ "%.1f" | format(r.width) }}%"></i><u style="left:{{ "%.1f" | format(r.mark) }}%"></u></td><td class="n">{{ r.added | short(true) }}</td><td class="hide">{{ r.prices | short(true) }}</td></tr>
 {% endfor %}</tbody>
 </table>
 <h4>Year by year</h4>
 {% endif %}
-{% if c.priced %}<p class="keys"><span class="key own">Actual dollars</span><span class="key middle">If it had only kept up with prices</span></p>{% endif %}
+{% if c.priced %}<p class="keys"><span class="key own">Actual dollars</span><span class="key middle">If it had only kept up with inflation (CPI, New York area)</span></p>{% endif %}
 <div class="panels{% if c.heads | length == 1 %} single{% endif %}" data-trend="{{ c.data }}" role="group" tabindex="0" aria-label="Charts: {{ c.title }} The table below has every figure. Use the arrow keys to read each year."></div>
 {% if not c.same %}<p class="note">Each chart has its own scale.</p>{% elif c.heads | length > 1 %}<p class="note">All charts here share one scale.</p>{% endif %}
 {% endif %}
@@ -59,6 +59,6 @@
 </details>
 </div>
 {% endfor %}
-<p class="note">Consumer prices are the Bureau of Labor Statistics index for the New York, Newark and Jersey City area, averaged over the months of each fiscal year.</p>
+<p class="note">The CPI used is <a href="https://data.bls.gov/timeseries/CUURS12ASA0">series CUURS12ASA0</a>: all items, all urban consumers, for New York, Newark and Jersey City, not seasonally adjusted. It is averaged over the months of each fiscal year.</p>
 </section>
 {% endif %}{% endmacro %}

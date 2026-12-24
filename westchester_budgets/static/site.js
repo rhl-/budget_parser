@@ -245,7 +245,7 @@
         const year = years.find(y => day(y.end) >= moment) ?? years.at(-1);
         view.value.textContent = write(year.value, unit);
         view.dates.textContent = year.dates;
-        if (view.then) view.then.textContent = `Prices alone: ${write(year.prices, unit)}`;
+        if (view.then) view.then.textContent = `Inflation alone: ${write(year.prices, unit)}`;
         if (view.now) {
           view.now.setAttribute("x", view.x(day(year.start)));
           view.now.setAttribute("width", view.x(day(year.end) + DAY) - view.x(day(year.start)));
