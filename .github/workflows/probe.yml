@@ -1,0 +1,16 @@
+name: Probe
+on: {push: {branches: [probe-series]}}
+permissions: {contents: read}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python3 - <<'P'
+          import json,urllib.request
+          ids=["CMU3150000000000D","CMU3156111000000D","CMU315000012A000D","CMU315000012C000D","CMU3156100000000D","CMU3126111000000D","CMU2150000000000D","CMU3120000000000D"]
+          for a,b in((2011,2020),(2021,2026)):
+              r=urllib.request.Request("https://api.bls.gov/publicAPI/v1/timeseries/data/",json.dumps({"seriesid":ids,"startyear":str(a),"endyear":str(b)}).encode(),{"Content-Type":"application/json"})
+              d=json.load(urllib.request.urlopen(r,timeout=60)); print(d["status"],d["message"])
+              for s in d["Results"]["series"]: print(s["seriesID"],[(x["year"]+x["period"],x["value"]) for x in s["data"]][::-1])
+          P
