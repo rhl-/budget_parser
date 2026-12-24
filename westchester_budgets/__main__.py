@@ -16,7 +16,7 @@ from urllib.error import HTTPError
 import polars as pl
 import pymupdf
 
-from . import boundaries, comptroller, contracts, costs, county_pdf, enrollment, finder, headcount, model, municipal_pdf, offered, opendata, places, prices, report_cards, site, st3, staff, statements, verify, websites as directory
+from . import boundaries, comptroller, contracts, costs, county_pdf, enrollment, finder, headcount, model, municipal_pdf, offered, opendata, places, prices, raises, report_cards, site, st3, staff, statements, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -512,6 +512,36 @@ def contract_ends(args) -> int:
     return 0
 
 
+def contract_raises(args) -> int:
+    """List the pay raises in every posted contract that can be opened."""
+    listed = list(csv.DictReader((args.out / "found.csv").open()))
+    contracts_found = [(r["place"], r["union"], r["url"]) for r in listed if r["result"] == "ok" or r["result"].startswith("scanned")]
+    with args.pages.open() as handle:  # contracts found by hand on sites the finder does not reach
+        contracts_found += [(r["place"], contracts.union(r["what"]), r["url"]) for r in csv.DictReader(handle)
+                            if r["url"].endswith(".pdf") and "refuses" not in r["checked"]]
+    listing, unread = args.out / "raises.csv", args.out / "unread_contracts.csv"
+    rows, problems = ([dict(r) for r in csv.DictReader(p.open())] if p.exists() else [] for p in (listing, unread))
+    known = {r["source"] for r in rows + problems}
+
+    def visit(contract):
+        place, union, url = contract
+        try:
+            found, problem = raises.read(finder.Browser().get(url, contracts.MAX_BYTES)[2])
+        except (finder.Refused, OSError, ValueError, RuntimeError) as error:
+            print(f"not opened: {url}: {str(error)[:100]}")  # tried again next time
+            return [], []
+        return ([{"place": place, "union": union, "source": url, **row} for row in found],
+                [{"place": place, "source": url, "problem": problem}] if problem else [])
+
+    for found, problem in map(visit, [c for c in contracts_found if c[2] not in known]):
+        rows, problems = rows + found, problems + problem
+    pl.DataFrame([{k: str(r[k]) for k in raises.COLUMNS} for r in rows],
+                 schema={k: pl.String for k in raises.COLUMNS}).sort("place", "source", "effective").write_csv(listing)
+    pl.DataFrame(problems, schema={k: pl.String for k in ("place", "source", "problem")}).write_csv(unread)
+    print(f"{len(rows)} raises in {len({r['source'] for r in rows})} contracts, {len(problems)} contracts without readable raises")
+    return 0
+
+
 def website(args) -> int:
     site.build(args.data, args.manifest, args.out, args.pdf_base)
     print(f"built {args.out}/index.html")
@@ -606,6 +636,10 @@ def main() -> int:
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--out", type=Path, default=Path("data/contracts"))
     p.set_defaults(run=contract_ends)
+    p = commands.add_parser("raises", help="list the pay raises in the posted contracts")
+    p.add_argument("--pages", type=Path, default=Path("reference/contract_pages.csv"))
+    p.add_argument("--out", type=Path, default=Path("data/contracts"))
+    p.set_defaults(run=contract_raises)
     p = commands.add_parser("site", help="build the website from the data directory")
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--manifest", type=Path, default=Path("documents.csv"))

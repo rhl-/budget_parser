@@ -109,13 +109,18 @@ each one's dates and address. It keeps links, not copies.
 - `reference/contract_expirations.csv` holds end dates read by hand from statements the program can't
   read, mostly because they use sentences instead of a table: Yonkers and its schools, White Plains,
   Irvington village, North Castle and the county.
-- `reference/contract_raises.csv` holds the few raises found so far, and says what each one measures.
+- `reference/contract_raises.csv` holds raises the program can't read, mostly from pay tables, and says what each one measures.
 
 `python -m westchester_budgets contract-ends` reads the statements governments give bond buyers, posted at
 capmark.org, and lists each union, how many employees it covers and when its contract ends in
 `data/contracts/expirations.csv`. Every row has the statement's date and page. It uses each place's
 newest readable statement, which for some places is years old. A table is skipped unless every row
 is understood; `data/contracts/unread_statements.csv` lists the ones skipped.
+
+`python -m westchester_budgets raises` opens the posted contracts and lists the raise added to the pay
+scale on each date in `data/contracts/raises.csv`, with the contract's own words and page. Scans are read
+with Tesseract. Yearly steps and longevity come on top of these raises. `data/contracts/unread_contracts.csv`
+lists the contracts whose raises it could not read. Contracts on sites that refuse programs are not opened.
 
 The state labor board's library of contracts (perb.ny.gov/collective-bargaining-agreements) turns programs away.
 
