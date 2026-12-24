@@ -41,6 +41,11 @@ def test_pages_say_which_budget_they_show(built):
     assert "The adopted budget is not on this site yet" in (built / "city-of-white-plains.html").read_text()
 
 
+def test_per_resident_figures_say_whose_spending_it_is(built):
+    assert "County government spending per county resident" in (built / "index.html").read_text()
+    assert "City government spending per city resident" in (built / "city-of-new-rochelle.html").read_text()
+
+
 def test_each_page_keeps_to_its_own_government(built):
     def section(name):
         text = (built / f"{name}.html").read_text()

@@ -122,7 +122,7 @@
 </dl>
 {% else %}
 <dl class="facts">
-{% if l.population %}<div><dt>Spending per resident, {{ l.year }}</dt><dd>{{ (l.total_expenditures / l.population) | dollars }}</dd><dd>for {{ '{:,}'.format(l.population) }} residents</dd></div>{% endif %}
+{% if l.population %}<div><dt>{{ page.place.kind | capitalize }} government spending per {{ page.place.kind }} resident, {{ l.year }}</dt><dd>{{ (l.total_expenditures / l.population) | dollars }}</dd><dd>for {{ '{:,}'.format(l.population) }} residents. {{ "Cities, towns, villages and schools spend" if page.is_county else "The county and schools spend" }} separately.</dd></div>{% endif %}
 <div><dt>Debt outstanding, {{ l.year }}</dt><dd>{{ l.debt_outstanding | money }}</dd><dd>{{ f.debt_outstanding | money }} in {{ f.year }}</dd></div>
 </dl>
 {% endif %}
@@ -162,11 +162,11 @@
 {% if page.comparison %}
 <section class="band" id="compare">
 <h2>Every government and school district</h2>
-<p>Actual spending in the latest year each one has reported. Towns and villages overlap and provide different services, so compare places of the same kind, and do not add the lists together.</p>
+<p>Actual spending in the latest year each one has reported. Each figure is that one government's own spending, divided by its own residents or students. It leaves out what the county government spends ({{ (page.last.total_expenditures / page.last.population) | dollars }} for each county resident). Towns and villages overlap and provide different services, so compare places of the same kind, and do not add the lists together.</p>
 {% for g in page.comparison %}
 <details class="group"{{ " open" if loop.first }}><summary>{{ g.title }}</summary>
 <table>
-<thead><tr><th>Name</th><th class="n">Spending</th><th class="n">Per {{ g.unit }}</th></tr></thead>
+<thead><tr><th>Name</th><th class="n">Own spending</th><th class="n">Per {{ g.unit }}</th></tr></thead>
 <tbody>{% for r in g.rows %}<tr><th scope="row"><a href="{{ url(r.place.place) }}">{{ r.place.title }}</a>{% if r.year != g.newest %}<small>{{ r.year }}</small>{% endif %}</th><td class="n">{{ r.spending | short }}</td><td class="n">{{ r.each | dollars if r.each else "" }}</td></tr>
 {% endfor %}</tbody>
 </table></details>

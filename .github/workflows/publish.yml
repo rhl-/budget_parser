@@ -28,5 +28,6 @@ jobs:
       - run: pytest
       - run: python -m westchester_budgets site
       - uses: actions/upload-pages-artifact@v3
+      - run: sleep 15  # a deploy straight after the upload can fail because GitHub does not list the upload yet
       - uses: actions/deploy-pages@v4
         id: deploy
