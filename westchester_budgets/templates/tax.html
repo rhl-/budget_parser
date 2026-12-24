@@ -6,14 +6,16 @@
 <h2>{% if not one %}Where the property tax bill goes{% elif page.is_school %}What a homeowner pays in school tax{% else %}What a homeowner pays in {{ t.bills[0].parts[0].name | lower }} tax{% endif %}</h2>
 <div class="fields">
 {% if t.bills | length > 1 %}
-<p><label for="tax-place">Location</label><select id="tax-place">{% for x in t.bills %}<option value="{{ loop.index0 }}">{{ x.label }}</option>{% endfor %}</select></p>
+<p><label for="tax-place">{{ "Town or city" if one else "Town and school district" }}</label><select id="tax-place">{% for x in t.bills %}<option value="{{ loop.index0 }}">{{ x.label }}</option>{% endfor %}</select></p>
 {% endif %}
-<p><label for="home-value">Market value of the home</label><input id="home-value" inputmode="numeric" autocomplete="off" value="{{ '{:,}'.format(t.value) }}"></p>
+<p><label for="home-value">Market value of the home</label><input id="home-value" autocomplete="off" aria-describedby="home-help" value="{{ '{:,}'.format(t.value) }}"></p>
 </div>
-<p class="hero"><span id="tax-total">{{ t.total | dollars }}</span> <small>a year at {{ t.school_year if one and page.is_school else t.year }} rates{% if t.outside %}, for a home outside a village{% endif %}</small></p>
+<p id="home-help" role="status" hidden>Enter a dollar amount, such as 500,000.</p>
+<p class="hero"><span id="tax-total">{{ t.total | dollars }}</span> <small>a year, at {% if one %}{{ (t.school_year if page.is_school else t.year) | fy }} rates{% else %}the newest rates in the state's table{% endif %}{% if t.outside %}, for a home outside a village{% endif %}</small></p>
 {% if t.outside %}<p>A home in the village of {{ t.outside }} also pays village tax, which is not included here because the state's tax rate table leaves it out.</p>{% endif %}
 {% if one %}
-<p>Together, {% if page.is_school %}this district's property owners in <span id="tax-town">{{ t.bills[0].town }}</span>{% else %}<span id="tax-town">{{ t.bills[0].town }}</span> property owners{% endif %} pay <span class="levy" data-fact="{{ t.bills[0].parts[0].fact }}">{{ t.bills[0].parts[0].levy }}</span> in {{ "school" if page.is_school else t.bills[0].parts[0].name | lower }} tax<span class="moved">{{ ", " ~ t.bills[0].parts[0].moved ~ " from the year before" if t.bills[0].parts[0].moved }}</span>.</p>
+<p>Property owners in the <span id="tax-area">{{ t.bills[0].area }}</span> pay <span class="levy" data-fact="{{ t.bills[0].parts[0].fact }}">{{ t.bills[0].parts[0].levy }}</span> in {{ "school" if page.is_school else t.bills[0].parts[0].name | lower }} tax<span class="moved">{{ ", " ~ t.bills[0].parts[0].moved if t.bills[0].parts[0].moved }}</span>. That is the amount in the state's tax table.</p>
+{% if t.all_villages %}<p>Everyone in this town also pays village tax, which is not included here because the state's table leaves it out.</p>{% endif %}
 {% else %}
 <div class="split" aria-hidden="true">
 {% for v in t.amounts %}<span class="s{{ loop.index }}" style="flex-grow:{{ '%.2f' | format(v / t.total * 100) }}">{{ '%.0f' | format(v / t.total * 100) }}%</span>{% endfor %}
@@ -27,11 +29,11 @@
 </tbody>
 </table>
 {% endif %}
-<p class="note">An estimate before STAR and other exemptions, using the state's full-value tax rates{% if one and page.is_school %} for {{ t.school_dates }}{% elif one %} for {{ t.dates }}{% else %}: {{ t.school_dates }} for schools, {{ t.dates }} for the local government, and {{ t.county_dates }} for the county{% endif %}. Your bill uses the value on the assessment roll. {% if one %}Other property taxes are not included.{% if page.overviews | length == 1 %} See <a href="{{ url(page.overviews[0].slug) }}">the whole tax bill</a>.{% endif %}{% else %}Special districts are not included.{% endif %}{% if t.outside %} Homes in a village may also pay a different town rate.{% endif %}</p>
+<p class="note">An estimate before exemptions such as STAR, the state's school tax break for homeowners. It uses the state's full-value tax rates, which are rates for each $1,000 of market value{% if one and page.is_school %}, for {{ t.school_dates }}{% elif one %}, for {{ t.dates }}{% else %}: {{ t.school_dates }} for schools, {{ t.dates }} for the local government, and {{ t.county_dates }} for the county{% endif %}. Your bill uses the value on the assessment roll. {% if one %}Other property taxes are not included.{% if page.whole_bill | length == 1 %} See <a href="{{ url(page.whole_bill[0].slug) }}">the whole tax bill</a>.{% endif %}{% else %}Special districts, such as fire or water, are not included.{% endif %}{% if t.outside %} Homes in a village may also pay a different town rate.{% endif %}</p>
 </section>
 {% elif page.is_special %}
 <section class="band"><h2>Who pays</h2><p>This special district levies no property tax. Nearly all of its money is tuition paid by the districts and agencies that send students here, so its spending per student cannot be compared with a regular district.</p></section>
 {% elif not page.is_county %}
-<section class="band"><h2>What a homeowner pays</h2><p>There is no estimate here yet, because the state's tax rate table does not include village taxes.</p></section>
+<section class="band"><h2>What a homeowner pays</h2>{% if page.place.kind == "town" and page.charges_none %}<p>This town charges no property tax of its own.</p>{% else %}<p>The state's tax rate table leaves out village taxes, so the full tax bill cannot be estimated here.</p>{% endif %}{% if page.school_taxes %}<p>School tax, usually the largest part of a bill, is on {% if page.school_taxes | length == 1 %}the page for {% else %}each district's page: {% endif %}{% for d in page.school_taxes %}<a href="{{ url(d.place) }}#tax">{{ d.title }}</a>{{ ", " if not loop.last }}{% endfor %}.</p>{% endif %}</section>
 {% endif %}
 {% endmacro %}

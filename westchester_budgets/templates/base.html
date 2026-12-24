@@ -11,7 +11,7 @@
 <header class="top"><a href="index.html">Westchester Budgets</a><button id="menu-button" aria-expanded="false" aria-controls="menu">Choose a place</button></header>
 <div class="page">
 <nav id="menu" aria-label="Places">
-<p><label for="menu-search">Find a municipality</label><input id="menu-search" type="search" autocomplete="off"></p>
+<p><label for="menu-search">Find a municipality</label><input id="menu-search" type="search" autocomplete="off"> <span id="menu-none" role="status"></span></p>
 <a class="county" href="index.html"{% if page.is_county %} aria-current="page"{% endif %}>Westchester County</a>
 {% for e in menu %}
 {% set open = page.entries and e.label == page.entries[0] %}

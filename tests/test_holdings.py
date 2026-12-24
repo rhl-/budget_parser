@@ -16,8 +16,8 @@ def holdings():
 
 
 def test_ranges():
-    assert ranges([2025]) == "2024-25"
-    assert ranges([2001, 2003]) == "2000-01 to 2002-03, without 2001-02"
+    assert ranges([2025]) == "FY2024-25"
+    assert ranges([2001, 2003]) == "FY2000-01 to FY2002-03, without FY2001-02"
     assert ranges([]) == "None in our data yet"
 
 
@@ -31,12 +31,12 @@ def test_every_loaded_year_opens_a_government_file(holdings):
 def test_a_year_is_held_offered_or_missing(holdings):
     books = [{"budget_year": "2025-26", "verified": True, "url": "https://example.gov/book.pdf"}]
     rows = {r["name"]: {c["year"]: c["state"] for c in r["cells"]} for r in holdings.table(SCHOOL, books)["rows"]}
-    assert rows["General fund by state code"]["2024-25"] == "held"
-    assert rows["General fund by state code"]["2002-03"] == "offered"
-    assert rows["State aid by type"]["2010-11"] == "none"
-    assert rows["Budget, tax levy and tax cap"]["2026-27"] == "held"
-    assert rows["Budget, tax levy and tax cap"]["2011-12"] == "offered"
-    assert rows["Adopted budget, line by line"]["2025-26"] == "held"
+    assert rows["General fund by state code"]["FY2024-25"] == "held"
+    assert rows["General fund by state code"]["FY2002-03"] == "offered"
+    assert rows["State aid by type"]["FY2010-11"] == "none"
+    assert rows["Budget, tax levy and tax cap"]["FY2026-27"] == "held"
+    assert rows["Budget, tax levy and tax cap"]["FY2011-12"] == "offered"
+    assert rows["Adopted budget, line by line"]["FY2025-26"] == "held"
 
 
 def test_reading_the_states_pages():

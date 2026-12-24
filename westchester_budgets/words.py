@@ -16,11 +16,13 @@ def short(value: float, sign: bool = False) -> str:
     return money(value, sign).replace(" million", "M")
 
 
-def percent(new: float, old: float, sign: bool = True) -> str:
+def percent(new: float, old: float, year: str) -> str:
+    """A change in percent, or the starting amount where a percent would say little. Written the same way in site.js."""
     if not old:
-        return "new"
-    change = (new / old - 1) * 100
-    return f"{change:{'+' if sign else ''}.1f}%"
+        return f"none in {year}"
+    if old < 0 or new / old > 4:
+        return f"from {short(old)}"
+    return f"{(new / old - 1) * 100:+.1f}%"
 
 
 def moved(new: float, old: float) -> str:

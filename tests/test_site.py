@@ -37,7 +37,7 @@ def test_budget_groups_keep_the_verified_total():
 
 
 def test_pages_say_which_budget_they_show(built):
-    assert re.search(r"The 2025-26 budget is <strong[^>]*>\$359\.5 million</strong>", (built / f"{SCHOOL}.html").read_text())
+    assert re.search(r"The FY2025-26 budget is <strong[^>]*>\$359\.5 million</strong>", (built / f"{SCHOOL}.html").read_text())
     assert "$181.9 million" in (built / "city-of-new-rochelle.html").read_text()
     assert "The adopted budget is not on this site yet" in (built / "city-of-white-plains.html").read_text()
 
@@ -94,10 +94,10 @@ def test_menu_reaches_every_place_once(built):
 
 
 @pytest.mark.parametrize("place, words", [
-    ("city-of-mount-vernon", "newest report in the state's files is for 2021"),
-    ("village-of-elmsford", "newest report in the state's files is for 2016-17"),
+    ("city-of-mount-vernon", "newest report in the state's files is for FY2021"),
+    ("village-of-elmsford", "newest report in the state's files is for FY2016-17"),
     ("village-of-mamaroneck", "Town of Rye"),
-    ("village-of-tarrytown", "does not include village taxes"),
+    ("village-of-tarrytown", "leaves out village taxes"),
 ])
 def test_pages_state_what_is_missing(built, place, words):
     assert words in (built / f"{place}.html").read_text()
@@ -161,7 +161,7 @@ def test_every_change_names_the_year_it_is_measured_from(built):
     for path in built.glob("*.html"):
         text = path.read_text()
         assert not re.search(r"<th[^>]*>(Change|Percent)</th>", text), path.name
-        for years in re.findall(r'data-years="([^"]+)"', text):
+        for years in re.findall(r'class="compare"[^>]* data-years="([^"]+)"', text):
             years = json.loads(html.unescape(years))
             assert [y["end"] for y in years] == sorted({y["end"] for y in years}, reverse=True), path.name
     school = (built / f"{SCHOOL}.html").read_text()
@@ -193,7 +193,55 @@ def test_tax_figures_say_whose_tax_they_are(built):
     def words(name):
         section = (built / f"{name}.html").read_text().partition('id="tax"')[2].partition("</section>")[0]
         return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", section))
-    assert "this district's property owners in Greenburgh pay" in words("edgemont-union-free-school-district")
+    assert "Property owners in the Town of Greenburgh part of the Edgemont school district pay" in words("edgemont-union-free-school-district")
     assert "for a home outside a village" in words("greenburgh")
     assert "in the village of Ardsley, Dobbs Ferry" in words("greenburgh")
     assert "village" not in words("new-rochelle") and "village" not in words("somers")
+
+
+def words(built, name):
+    text = re.sub(r"<nav.*?</nav>", "", (built / f"{name}.html").read_text(), flags=re.S)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text)))
+
+
+def test_the_reason_for_no_tax_estimate_fits_the_place(built):
+    assert "charges no property tax of its own" in words(built, "town-of-scarsdale")
+    assert "leaves out village taxes" in words(built, "village-of-scarsdale")
+    rye = words(built, "town-of-rye")
+    assert "Everyone in this town also pays village tax" in rye and "outside a village" not in rye
+
+
+def test_an_overview_says_which_governments_a_home_pays(built):
+    greenburgh = words(built, "greenburgh")
+    assert "For example, a $700,000 home in the Town of Greenburgh, outside its villages and in the Greenburgh school district, pays" in greenburgh
+    assert "Schools (each home is in one district)" in greenburgh and "Village of Tarrytown" in greenburgh
+    assert "Town (each home is in one)" in words(built, "briarcliff-manor")
+    assert "each home" not in words(built, "new-rochelle")
+
+
+def test_residents_are_dated_by_the_census_they_come_from(built):
+    assert "residents in the 2010 census" in words(built, "village-of-elmsford")
+    assert "residents in the 2020 census" in words(built, "city-of-mount-vernon")
+
+
+def test_percent_says_where_a_large_change_started():
+    assert site.percent(150, 100, "FY2024") == "+50.0%"
+    assert site.percent(6_000_000, 76_000, "FY2024") == "from $76,000"
+    assert site.percent(5, 0, "FY2011") == "none in FY2011"
+
+
+def test_the_county_figure_is_not_read_as_everyones(built):
+    page = words(built, "index")
+    assert "The county government spent" in page and "That is the county government only." in page
+
+
+def test_a_missing_report_is_explained(built):
+    assert "no report for FY2016 to FY2018" in words(built, "city-of-mount-vernon")
+    assert "no report for" not in words(built, "city-of-new-rochelle")
+
+
+def test_only_yonkers_has_a_city_income_tax(built):
+    def groups(name):
+        revenue = (built / f"{name}.html").read_text().partition('id="revenue"')[2].partition("</table>")[0]
+        return re.findall(r'<th scope="row">([^<]+)</th>', revenue)
+    assert "City income tax" in groups("city-of-yonkers") and "City income tax" not in groups("city-of-peekskill")

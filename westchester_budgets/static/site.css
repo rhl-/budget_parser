@@ -56,7 +56,8 @@ select { width: auto; }
 .fields label { display: block; }
 :focus-visible { outline: 3px solid var(--s1); outline-offset: 2px; }
 .hero { font-size: clamp(44px, 7vw, 64px); font-weight: 650; line-height: 1.1; margin: 8px 0 14px; }
-.hero small { display: inline; font-size: 17px; font-weight: 400; }
+.hero small { display: inline-block; font-size: 17px; font-weight: 400; line-height: 1.4; }
+tr.kind th { font-weight: 650; padding-top: 20px; color: var(--ink); }
 .split { display: flex; gap: 2px; margin-bottom: 14px; }
 .split span { height: 28px; border-radius: 4px; color: #fff; font: 600 14px/28px system-ui, sans-serif; padding-left: 8px; flex-basis: 0; }
 i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; }
@@ -72,7 +73,7 @@ td.n, #tax tbody th { white-space: nowrap; }
 td.n small { white-space: normal; }
 .bars tbody td.opt:nth-child(2) { width: 34%; vertical-align: middle; }
 .bar { display: block; height: 16px; background: var(--s1); border-radius: 0 4px 4px 0; min-width: 2px; }
-.from, .from-to { white-space: nowrap; }
+.from, .from-to, .since-year { white-space: nowrap; }
 .compare p { margin: 0 0 6px; }
 .compare .note { margin-bottom: 12px; }
 .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 28px 44px; align-items: start; }
@@ -87,8 +88,8 @@ h3 small { display: inline; font-weight: 400; margin-left: 6px; }
 .years { grid-column: 1 / -1; display: flex; gap: 2px; list-style: none; margin: 4px 0 0; padding: 0; }
 .years > * { flex: 1 1 0; }
 .years a, .years b { display: block; height: 26px; border-radius: 3px; overflow: hidden; color: transparent; font-size: 1px; }
-.key { flex-wrap: wrap; gap: 6px 20px; font-size: 15px; }
-#holdings .key i { height: 14px; width: 14px; vertical-align: -2px; }
+.squares { flex-wrap: wrap; gap: 6px 20px; font-size: 15px; }
+#holdings .squares i { height: 14px; width: 14px; vertical-align: -2px; }
 #holdings .held { background: var(--s1); }
 #holdings .saved { background: linear-gradient(135deg, var(--s1) 50%, transparent 50%); border: 1px solid var(--s1); }
 #holdings .offered { border: 1.5px dashed var(--soft); }
@@ -138,13 +139,15 @@ footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: 15px;
   th, td { padding-right: 7px; }
   .source { display: block; }
   .years { flex-wrap: wrap; gap: 5px; margin-top: 8px; }
-  .years > li { flex: 0 0 62px; }
+  .years > li { flex: 0 0 76px; }
   .years a, .years b { height: 34px; font: 600 13px/32px system-ui, sans-serif; text-align: center; text-decoration: none; color: var(--ink); }
   #holdings .held { color: #fff; }
   #holdings .years .none { color: var(--soft); font-weight: 400; text-decoration: line-through; background: none; }
   #holdings .years .saved { background: none; border-width: 2px; }
   .ticks, .years .outside { display: none; }
   table { font-size: 15px; }
+  td.percent { white-space: normal; }
+  table[data-kind] tbody th { min-width: 98px; }
   tbody th, tfoot th, td:first-child { overflow-wrap: anywhere; hyphens: auto; }
   .group .n { letter-spacing: -.01em; }
   .bars thead th, #codes thead th { font-size: 13px; }

@@ -16,7 +16,7 @@ def ranges(years: list[int]) -> str:
     """'2003-04 to 2024-25, without 2010-11'."""
     if not years:
         return "None in our data yet"
-    label = lambda y: Period.ending(y, 6).label
+    label = lambda y: Period.ending(y, 6).fy
     missing = [label(y) for y in range(min(years), max(years)) if y not in years]
     span = label(min(years)) + (f" to {label(max(years))}" if len(years) > 1 else "")
     return span + (f", without {' and '.join(missing)}" if missing else "")
@@ -97,7 +97,7 @@ class Holdings:
             cells = []
             for y in span:
                 state = next((s for s, part in zip(("held", "saved", "offered"), parts) if y in part), "none")
-                cells.append({"year": Period.ending(y, 6).label, "tick": y if y % 5 == 0 else "", "state": state, "says": STATES[state],
+                cells.append({"year": Period.ending(y, 6).fy, "tick": y if y % 5 == 0 else "", "state": state, "says": STATES[state],
                               "url": next((part[y] for part in parts if y in part), "")})
             known = [i for i, c in enumerate(cells) if c["state"] != "none"] or [0]
             for i, cell in enumerate(cells):

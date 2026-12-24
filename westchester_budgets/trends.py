@@ -63,7 +63,7 @@ class Trends:
         """One small chart. `values` is by the year a fiscal year ends in; `month` is the month it ends in."""
         years = [(Period.ending(y, month), v) for y, v in sorted(values.items())]
         first = years[0][0]
-        line = [{"start": p.start.isoformat(), "end": p.end.isoformat(), "label": p.label, "dates": p.dates, "value": round(v, 2),
+        line = [{"start": p.start.isoformat(), "end": p.end.isoformat(), "label": p.fy, "dates": p.dates, "value": round(v, 2),
                  **({"prices": round(years[0][1] * self.inflation(first, p))} if priced else {})} for p, v in years]
         return {"title": title, "unit": unit, "years": line, "fact": fact, "first": years[0], "last": years[-1]}
 
@@ -103,7 +103,7 @@ class Trends:
                 names.append("schools" if g.kind == "school" else f"the {g.kind}")
         if not panels:
             return None
-        spans = [f"{p['first'][0].label} to {p['last'][0].label}" for p in panels]
+        spans = [f"{p['first'][0].fy} to {p['last'][0].fy}" for p in panels]
         lead = (f"Property tax raised in {where} " + listing([f"{self.grew(p)} for {n} ({s})" for p, n, s in zip(panels, names, spans)], "and")
                 + f". {self.prices_rose(panels)} over the same years.")
         note = ("These are the dollars raised from all property in the municipality, before any one home's share."
@@ -123,7 +123,7 @@ class Trends:
         off = [y for y, gap in gaps.items() if abs(gap) > 0.01 * reported[y]]
         if not off:
             return ""
-        label = lambda y: Period.ending(y, g.year_ends).label
+        label = lambda y: Period.ending(y, g.year_ends).fy
         sizes = sorted(abs(gaps[y]) for y in off)
         later = [y for y in gaps if y > off[-1]]
         same = f" From {label(later[0])} the two agree within 1%, so a rise measured from before then may be shown {'smaller' if gaps[off[0]] > 0 else 'larger'} than it was." if later else ""
@@ -145,8 +145,8 @@ class Trends:
         first, last = min(rows[0][1]), max(rows[0][1])
         totals = {y: sum(v[y] for _, v in rows) for y in (first, last)}
         largest = sorted((r for r in rows if r[0] != "Everything else"), key=lambda r: -r[1][last])[:2]
-        lead = " ".join(f"{name} went from {v[first] / totals[first]:.0%} of revenue in {Period.ending(first, month).label} to "
-                        f"{v[last] / totals[last]:.0%} in {Period.ending(last, month).label}." for name, v in largest)
+        lead = " ".join(f"{name} went from {v[first] / totals[first]:.0%} of revenue in {Period.ending(first, month).fy} to "
+                        f"{v[last] / totals[last]:.0%} in {Period.ending(last, month).fy}." for name, v in largest)
         return self.chart("money", "Where has the money come from?", lead, [self.panel(n, v, month) for n, v in rows], total=f"revenue|{place}",
                           note="Actual revenue of all funds, reported to the State Comptroller. Property tax here is what was reported as revenue, "
                                "which can differ from the amount levied in the chart above.")
@@ -155,7 +155,7 @@ class Trends:
         first, last = Period.ending(min(totals), month), Period.ending(max(totals), month)
         old, new = totals[min(totals)], totals[max(totals)]
         rise = round((self.inflation(first, last) - 1) * 100)
-        return f"{what} went from {money(old)} in {first.label} to {money(new)} in {last.label}. It {growth(new, old)}, while inflation (CPI, New York area) was {rise}%."
+        return f"{what} went from {money(old)} in {first.fy} to {money(new)} in {last.fy}. It {growth(new, old)}, while inflation (CPI, New York area) was {rise}%."
 
     def overview(self, where: str, payees: list[tuple[str, str]]) -> list[dict]:
         return [c for c in (self.tax(where, payees),) if c]
@@ -187,7 +187,7 @@ class Trends:
         most = max(max(r["added"], r["prices"]) for r in added)
         bars = [{**r, "width": max(r["added"], 0) / most * 100, "mark": max(r["prices"], 0) / most * 100} for r in added]
         bought = self.chart("buys", "What do the schools' dollars buy?", self.rise("General fund spending", totals, 6),
-                            [self.panel(BUYS[k], values[k], 6) for k in order], total=f"general|{place}", bars=bars, since=first.label,
+                            [self.panel(BUYS[k], values[k], 6) for k in order], total=f"general|{place}", bars=bars, since=first.fy,
                             note="Accounts are grouped by what they pay for, not by department, so a cost that moves between departments stays in one group. "
                                  "The grouping is this project's, made from the state's account codes.")
         charts = [self.tax(where(self.model.governments[t].title), [(place, t)]) for t in towns[:1] if len(towns) == 1]
@@ -198,7 +198,7 @@ class Trends:
         years = {y: cards[-1] for y, cards in sorted(self.caps.get(beds[:6], {}).items())}
         if len(years) < 5:
             return None
-        label = {y: Period.ending(y, 6).label for y in years}
+        label = {y: Period.ending(y, 6).fy for y in years}
         rows = []
         for y, c in years.items():
             before = years.get(y - 1)
@@ -223,7 +223,7 @@ class Trends:
                     ("levy", old["levy"], new["levy"]), ("most the cap allowed", old["limit"] + old["exclusions"], new["limit"] + new["exclusions"])) if a != b]
                 changed.append(f"For {label[y]}, the report filed before the vote had the levy {stands(old)}. The next year's report changed "
                                f"{listing(what, 'and')}, which puts it {stands(new)}.")
-        pending = years[max(years)]["card"] == label[max(years)]
+        pending = f"FY{years[max(years)]['card']}" == label[max(years)]
         return {"id": "cap", "title": "How have the budget and tax levy moved compared with the tax cap?", "lead": lead, "cap": rows[::-1], "zero": -low / (high - low) * 100,
                 "changed": changed, "pending": last["year"] if pending else "", "place": place,
                 "note": "The tax cap limits the levy, which is the total property tax a district raises, and not its budget. The most it allows is worked out for each district "
@@ -238,7 +238,7 @@ class Trends:
             return []
         years = sorted(own["pay"])
         a, b = years[0], years[-1]
-        first, last = (Period.ending(y, 6).label for y in (a, b))
+        first, last = (Period.ending(y, 6).fy for y in (a, b))
         complete = [d for d, costs in self.districts.items() if d != NEW_YORK_CITY and all(costs["pay"].get(y) for y in years)]
         groups = {"here": [beds], "county": [d for d in complete if d[:2] == beds[:2] and d != beds], "state": complete}
         names = {"here": place, "county": f"besides {place}", "state": "state"}
@@ -293,7 +293,7 @@ class Trends:
                   self.panel("Average pay of a full-time teacher", {y: teachers[y][1] for y in years}, 6, "$1", fact=f"teacherpay|{place}"),
                   self.panel("Teachers, counted as full-time", {y: teachers[y][0] for y in years}, 6, "n", False, f"teachers|{place}"),
                   self.panel("Students", {y: students[y] for y in years}, 6, "n", False, f"heads|{place}")]
-        span = f"From {panels[0]['first'][0].label} to {panels[0]['last'][0].label}"
+        span = f"From {panels[0]['first'][0].fy} to {panels[0]['last'][0].fy}"
         lead = (f"{span}, pay for all staff {self.grew(panels[0])}. Average teacher pay {self.grew(panels[1])}, the number of teachers {self.grew(panels[2])} "
                 f"and the number of students {self.grew(panels[3])}. {self.prices_rose(panels[:1])}.")
         return self.chart("pay", "Is pay growing because of more staff or higher pay?", lead, panels, same=False,
@@ -311,7 +311,7 @@ class Trends:
         years = sorted(each[place])
         each = {k: v for k, v in each.items() if set(years) <= set(v)}
         middle = {y: statistics.median(v[y] for v in each.values()) for y in years}
-        labels = [Period.ending(y, 6).label for y in years]
+        labels = [Period.ending(y, 6).fy for y in years]
         rank = lambda y: sorted(v[y] for v in each.values()).index(each[place][y]) + 1
         a, b = years[0], years[-1]
         title = lambda k: self.model.governments[k].title

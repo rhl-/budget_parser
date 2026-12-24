@@ -40,6 +40,10 @@ class Period:
         return str(self.end.year) if self.start.year == self.end.year else f"{self.start.year}-{self.end.year % 100:02}"
 
     @property
+    def fy(self) -> str:
+        return f"FY{self.label}"
+
+    @property
     def dates(self) -> str:
         """The months covered, for a reader: 'June 2024 to May 2025'."""
         return f"{self.start:%B}{'' if self.start.year == self.end.year else f' {self.start.year}'} to {self.end:%B %Y}"
@@ -323,16 +327,22 @@ class Model:
 
     # Questions the rest of the code may ask
 
-    @property
-    def census(self) -> int:
-        """The state repeats one census count each year until the next, so the last change dates it."""
+    def census(self, year: int) -> int:
+        """Which census a year's count of residents is from. The state repeats one count each year until the next, so the
+        last change before that year dates it, and counts from before the first change are from the census of that decade."""
         counts = sorted((y, n) for (g, measure, y), n in self.counts.items() if (g, measure) == (self.county.id, "residents"))
-        return next(y for (y, n), (_, before) in zip(counts[:0:-1], counts[-2::-1]) if n != before)
+        changed = [y for (_, before), (y, n) in zip(counts, counts[1:]) if n != before and y <= year]
+        return changed[-1] if changed else counts[0][0] // 10 * 10
 
     def linked(self, relation: str, subject: str | None = None, object_: str | None = None) -> list[str]:
         """The other ends of a government's links, in order."""
         return [x.object if subject else x.subject for x in self.links
                 if x.relation == relation and (x.subject == subject if subject else x.object == object_)]
+
+    def villages(self, town: str) -> list[str]:
+        """Villages in a town, except one that covers all of it and is part of the same municipality."""
+        whole = {g for m in self.municipalities.values() if town in m.governments for g in m.governments}
+        return [v for v in self.linked("lies in", object_=town) if v not in whole]
 
     def history(self, government: str) -> list[Statement]:
         return sorted((s for s in self.statements if (s.government, s.basis, s.funds) == (government, "actual", "all")),

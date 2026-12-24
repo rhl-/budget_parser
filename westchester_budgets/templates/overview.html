@@ -2,27 +2,30 @@
 {% from "tax.html" import tax_section with context %}
 {% from "trends.html" import trends_section %}
 {% block title %}{{ page.title }} | Westchester Budgets{% endblock %}
-{% block description %}The local government, schools and county that {{ page.title }} residents pay for, from public records.{% endblock %}
+{% block description %}What {{ page.title }} homes pay in property tax, and what the governments and schools that serve them spend, from public records.{% endblock %}
 {% block body %}
 {% set t = page.tax %}
 <div class="title band">
 <h1>{{ page.title }}</h1>
 {% if t %}
-<p>A {{ t.value | dollars }} home{% if t.outside %} outside a village{% endif %}{% if t.bills | length > 1 %} in the {{ t.bills[0].label }} area{% endif %} pays about <strong>{{ t.total | dollars }}</strong> a year in property tax. {% for p in t.bills[0].parts %}{% if loop.first %}{{ p.name }} get{% elif loop.last %} and the {{ p.name | lower }}{% else %}, the {{ p.name | lower }}{% endif %} {{ '%.0f' | format(t.amounts[loop.index0] / t.total * 100) }}%{% endfor %}.</p>
+<p>For example, a {{ t.value | dollars }} home in the {{ t.bills[0].home }} pays about <strong>{{ t.total | dollars }}</strong> a year in property tax. {% for p in t.bills[0].parts %}{% if loop.first %}{{ p.name }} get{% elif loop.last %} and the {{ p.name | lower }}{% else %}, the {{ p.name | lower }}{% endif %} {{ '%.0f' | format(t.amounts[loop.index0] / t.total * 100) }}%{% endfor %}.</p>
 {% else %}
-<p>The local government, schools and county that residents pay for.</p>
+<p>The governments and schools that serve {{ page.title }}.{% if page.choices %} No home pays all of them, so they are grouped below by who pays.{% endif %}</p>
 {% endif %}
 </div>
 <main>
 {{ tax_section(page) }}
 <section class="band" id="bodies">
-<h2>What each government spends in all</h2>
+<h2>What each government spends across its whole area</h2>
 <p>{% if t %}These totals do not follow the split above, because property tax pays only part of them.{% else %}Property tax pays only part of these totals.{% endif %} The rest comes from other sources, such as state aid, sales tax and fees. The county total covers all of Westchester, not only {{ page.title }}.</p>
 <table>
 <thead><tr><th>Government</th><th class="n">Total spending</th><th class="n">Property tax as a share of its revenue</th></tr></thead>
 <tbody>
-{% for r in page.rows %}
-<tr><th scope="row"><a href="{{ url(r.place.place) }}">{{ r.place.title }}</a></th><td class="n"><span data-fact="spending|{{ r.place.place }}|{{ r.last.year }}">{{ r.last.total_expenditures | short }}</span><small>{{ r.last.dates }}</small></td><td class="n">{% if r.property_tax is none %}<small>not reported</small>{% else %}<span data-fact="taxpart|{{ r.place.place }}|{{ r.last.year }}">{{ '%.0f' | format(r.property_tax) }}%</span>{% endif %}</td></tr>
+{% for name, rows in page.groups %}
+<tr class="kind"><th scope="rowgroup" colspan="3">{{ name }}</th></tr>
+{% for r in rows %}
+<tr><th scope="row"><a href="{{ url(r.place.place) }}">{{ r.place.title }}</a></th><td class="n"><span data-fact="spending|{{ r.place.place }}|{{ r.last.year }}">{{ r.last.total_expenditures | short }}</span>{% if r.last.year < most %}<br>Older report: {{ r.last.label | fy }}{% endif %}<small>{{ r.last.dates }}</small></td><td class="n">{% if r.property_tax is none %}<small>not reported</small>{% else %}<span data-fact="taxpart|{{ r.place.place }}|{{ r.last.year }}">{{ '%.0f' | format(r.property_tax) }}%</span>{% endif %}</td></tr>
+{% endfor %}
 {% endfor %}
 </tbody>
 </table>

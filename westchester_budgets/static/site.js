@@ -10,6 +10,7 @@
   document.getElementById("menu-search").addEventListener("input", event => {
     const text = event.target.value.trim().toLowerCase();
     for (const entry of entries) entry.hidden = !entry.textContent.toLowerCase().includes(text);
+    document.getElementById("menu-none").textContent = entries.every(entry => entry.hidden) ? "No match" : "";
   });
   const towns = entries.filter(e => e.matches(".entry"));
   const setOpen = (entry, open) => {
@@ -45,18 +46,21 @@
       bill.parts.forEach((part, i) => {
         if (!rows.length) {  // a page about one government shows one figure
           tax.querySelector(".levy").textContent = part.levy;
-          tax.querySelector(".moved").textContent = part.moved && ", " + part.moved + " from the year before";
+          tax.querySelector(".moved").textContent = part.moved && ", " + part.moved;
           return;
         }
         const [name, mine, portion] = rows[i].cells, share = part.rate / rates * 100;
         name.lastChild.data = part.name;
-        mine.textContent = dollars(amount() / 1000 * part.rate);
+        mine.textContent = amount() ? dollars(amount() / 1000 * part.rate) : "";
         portion.textContent = Math.round(share) + "%";
         blocks[i].style.flexGrow = share;
         blocks[i].textContent = share >= 6 ? Math.round(share) + "%" : "";
       });
-      const town = document.getElementById("tax-town");  // only on a page about one government
-      if (town) town.textContent = bill.town;
+      const area = document.getElementById("tax-area");  // only on a page about one government
+      if (area) area.textContent = bill.area;
+      const wrong = !amount();
+      document.getElementById("home-help").hidden = !wrong;
+      document.querySelector("#tax .hero").hidden = wrong;
       document.getElementById("tax-total").textContent = dollars(amount() / 1000 * rates);
     };
     home.addEventListener("input", update);
@@ -89,7 +93,7 @@
           part.open = words.length > 0 && open.has(part);
         }
       }
-      count.textContent = words.length ? found.toLocaleString("en-US") + (found === 1 ? " line" : " lines") : "";
+      count.textContent = !words.length ? "" : found ? found.toLocaleString("en-US") + (found === 1 ? " line" : " lines") : "No match";
     });
   }
 
@@ -99,8 +103,9 @@
     return mark + (size >= 999950 ? "$" + (size / 1e6).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + "M" : dollars(size));
   };
   const signed = n => (n > 0 ? "+" : "") + money(n);
-  const percent = (now, before) => {
-    if (!before) return now ? "new" : "";
+  const percent = (now, before, year) => {  // the same rule as percent() in words.py
+    if (!before) return now ? "none in " + year : "";
+    if (before < 0 || now / before > 4) return "from " + money(before);
     const change = (now / before - 1) * 100;
     return (change < 0 ? "" : "+") + change.toFixed(1) + "%";
   };
@@ -120,7 +125,7 @@
         row.hidden = !now && !before;
         const set = (name, text) => { const cell = row.querySelector(name); if (cell) cell.textContent = text; };
         set(".change", signed(now - before));
-        set(".percent", percent(now, before));
+        set(".percent", percent(now, before, "FY" + year.label));
         set(".before", (before < 0 ? "-" : "") + dollars(Math.abs(before)));
       }
       for (const group of section.querySelectorAll("details tbody")) {
@@ -152,6 +157,18 @@
     select.disabled = false;
     select.value = select.options[0].value;  // a browser can restore an earlier choice without telling the page
     select.addEventListener("change", () => compare(box.dataset.kind, Number(select.value)));
+  }
+
+  const start = document.getElementById("since");
+  if (start) {
+    const years = JSON.parse(start.dataset.years);
+    start.disabled = false;
+    start.value = "0";
+    start.addEventListener("change", () => {
+      for (const [name, text] of Object.entries(years[start.value])) {
+        for (const spot of document.querySelectorAll("#history .since-" + name)) spot.textContent = text;
+      }
+    });
   }
 
   for (const chart of document.querySelectorAll(".chart")) {
