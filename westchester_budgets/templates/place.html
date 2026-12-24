@@ -127,6 +127,7 @@
 <div><dt>Debt outstanding, {{ l.year }}</dt><dd data-fact="debt|{{ page.key }}|{{ l.year }}">{{ l.debt_outstanding | money }}</dd><dd>{{ f.debt_outstanding | money }} in {{ f.year }}</dd></div>
 </dl>
 {% endif %}
+{% if page.is_school %}<p class="note">Students are kindergarten to grade 12. Preschool students are not counted, but their costs are included in the spending.{% if page.key in ("yonkers-city-school-district", "mount-vernon-school-district") %} The count includes students at local charter schools.{% elif page.key == "pocantico-hills-central-school-district" %} This district has no high school of its own, so its count stops at grade 8.{% endif %}</p>{% endif %}
 {% set c = page.chart %}
 <p class="legend">{% for s in c.lines %}<span><i class="s{{ loop.index }}"></i>{{ s.name }}</span>{% endfor %}</p>
 <figure class="chart" tabindex="0" aria-label="Spending and revenue by year. Use the arrow keys to step through years; the table below has every figure." data-points="{{ c.data }}">
@@ -166,6 +167,7 @@
 <p>Actual spending in the latest year each one has reported. Each figure is that one government's own spending, divided by its own residents or students. It leaves out what the county government spends (<span data-fact="each|{{ page.key }}|{{ page.last.year }}">{{ (page.last.total_expenditures / page.last.population) | dollars }}</span> for each county resident). Towns and villages overlap and provide different services, so compare places of the same kind, and do not add the lists together. A town's residents include people in its villages, who also have a village government. Resident counts are from the 2020 census.</p>
 {% for g in page.comparison %}
 <details class="group"{{ " open" if loop.first }}><summary>{{ g.title }}</summary>
+{% if g.title == "Special school districts" %}<p class="note">These districts levy no property tax. Other districts and agencies pay tuition to send students here, so do not compare them with regular districts.</p>{% endif %}
 <table>
 <thead><tr><th>Name</th><th class="n">Own spending</th><th class="n">Per {{ g.unit }}</th></tr></thead>
 <tbody>{% for r in g.rows %}<tr><th scope="row"><a href="{{ url(r.place) }}">{{ r.title }}</a>{% if r.year != g.newest %}<small>{{ r.year }}</small>{% endif %}</th><td class="n" data-fact="spending|{{ r.place }}|{{ r.end }}">{{ r.spending | short }}</td><td class="n"{% if r.each %} data-fact="each|{{ r.place }}|{{ r.end }}"{% endif %}>{{ r.each | dollars if r.each else "" }}</td></tr>

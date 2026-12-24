@@ -230,6 +230,11 @@ def municipal_category(function: str, object_: str) -> str:
     return next(name for prefix, name in MUNICIPAL_CATEGORIES if function.startswith(prefix))
 
 
+def table_kind(place: dict) -> str:
+    """The state gives special districts no code in its general fund files. They live on tuition, not property tax."""
+    return "special" if place["kind"] == "school" and not place["beds_code"] else place["kind"]
+
+
 def year_label(year: int, school: bool) -> str:
     """A school year is written 2024-25, so that it cannot be taken for the calendar year or the next budget."""
     return f"{year - 1}-{year % 100:02}" if school else str(year)
@@ -367,15 +372,16 @@ def comparison(places: dict, histories: dict[str, list[dict]]) -> list[dict]:
             skip.add(small)
     groups = []
     for kind, title, unit in (("city", "Cities", "population"), ("town", "Towns", "population"),
-                              ("village", "Villages", "population"), ("school", "School districts", "enrollment")):
+                              ("village", "Villages", "population"), ("school", "School districts", "enrollment"),
+                              ("special", "Special school districts", "enrollment")):
         rows = []
         for place in places.values():
-            if place["kind"] == kind and histories[place["place"]] and place["place"] not in skip:
+            if table_kind(place) == kind and histories[place["place"]] and place["place"] not in skip:
                 last = histories[place["place"]][-1]
                 spent = joined.get(place["place"], last["total_expenditures"])
                 rows.append({"place": place["place"] if place["place"] not in joined else slug(place["base"]),
                              "title": place["title"] if place["place"] not in joined else f"{place['base']} (town and village)",
-                             "year": year_label(last["year"], kind == "school"), "end": last["year"], "spending": spent,
+                             "year": year_label(last["year"], place["kind"] == "school"), "end": last["year"], "spending": spent,
                              "each": spent / last[unit] if last[unit] else None})
         rows.sort(key=lambda r: -r["spending"])
         groups.append({"title": title, "rows": rows, "unit": "student" if unit == "enrollment" else "resident",
@@ -455,7 +461,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
         if place["kind"] == "village" and slug(place["base"]) not in SHARED:
             towns = [towns_by_code[place["muni_code"][4:7]]] + ([ALSO_IN[slug_]] if slug_ in ALSO_IN else [])
         page = {
-            "slug": slug_, "key": slug_, "title": place["title"], "place": place, "is_school": is_school,
+            "slug": slug_, "key": slug_, "title": place["title"], "place": place, "is_school": is_school, "is_special": table_kind(place) == "special",
             "is_county": place is county, "towns": [places[t] for t in towns],
             "entries": [e["label"] for e in entries
                         if slug_ in [x["place"] for x in e["governments"] + e["schools"]]],
@@ -484,7 +490,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
         rows = [{"place": places[p], "budget": pages[p]["budget"] or pages[p]["adopted"], "last": pages[p]["last"]}
                 for p in [*own, *towns, *schools, county["place"]]]
         page = {"slug": entry["slug"], "title": entry["label"], "entries": [entry["label"]], "overviews": [entry],
-                "is_school": False, "is_county": False, "tax": tax_bills(levies, pairs), "rows": rows}
+                "is_school": False, "is_special": False, "is_county": False, "tax": tax_bills(levies, pairs), "rows": rows}
         (out / env.globals["url"](entry["slug"])).write_text(env.get_template("overview.html").render(page=page))
 
 

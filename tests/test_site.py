@@ -104,3 +104,11 @@ def test_pages_state_what_is_missing(built, place, words):
 def test_chart_breaks_where_a_year_is_missing():
     rows = [{"year": y, "spent": 5e6} for y in (2014, 2015, 2019, 2020)]
     assert [len(run) for run in site.line_chart(rows, [("spent", "Spending")])["lines"][0]["runs"]] == [2, 2]
+
+
+def test_special_districts_are_kept_apart(built):
+    page = (built / "greenburgh-eleven-union-free-school-district.html").read_text()
+    assert "levies no property tax" in page and "village taxes" not in page
+    county = (built / "index.html").read_text()
+    regular, special = county.split("<summary>School districts</summary>")[1].split("<summary>Special school districts</summary>")
+    assert "Greenburgh Eleven" in special and "Greenburgh Eleven" not in regular
