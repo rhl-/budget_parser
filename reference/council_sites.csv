@@ -1,0 +1,20 @@
+place,kind,url,words
+city-of-mount-vernon,agenda center,https://www.mountvernonny.gov/,
+city-of-peekskill,agenda center,https://www.cityofpeekskillny.gov/,
+city-of-white-plains,agenda center,https://www.cityofwhiteplains.com/,
+town-of-bedford,agenda center,https://www.bedfordny.gov/,
+town-of-eastchester,links,https://www.eastchester.gov/how_do_i/find/minutes.php,town board|\bTB\b
+town-of-north-castle,agenda center,https://www.northcastleny.gov/,
+town-of-north-salem,agenda center,https://www.northsalemny.gov/,
+village-of-briarcliff-manor,agenda center,https://www.briarcliffmanor.gov/,
+village-of-buchanan,links,https://www.buchananny.gov/trustees/minutes.html,.
+village-of-croton-on-hudson,agenda center,https://www.crotononhudson-ny.gov/,
+village-of-elmsford,agenda center,https://www.elmsford.gov/,
+village-of-hastings-on-hudson,agenda center,https://www.hohny.gov/,
+village-of-mount-kisco,links,https://www.mountkiscony.gov/government/agendas_and_minutes_central/village_board_of_trustees.php,agenda|minute|packet
+village-of-pelham,agenda center,https://www.pelhamny.gov/,
+village-of-pelham-manor,agenda center,https://www.pelhammanor.gov/,
+village-of-port-chester,agenda center,https://www.portchesterny.gov/,
+village-of-scarsdale,agenda center,https://www.scarsdale.gov/,
+village-of-sleepy-hollow,agenda center,https://www.sleepyhollowny.gov/,
+village-of-tuckahoe,agenda center,https://www.tuckahoe.gov/,

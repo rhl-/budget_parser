@@ -9,7 +9,7 @@ import shutil
 import sys
 import urllib.request
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.error import HTTPError
 
@@ -553,7 +553,7 @@ def council_raises(args) -> int:
     for deal in deals:
         url = deal["url"]
         try:
-            bodies[url] = bodies.get(url) or browser.get(url, contracts.MAX_BYTES)[2]
+            bodies[url] = bodies.get(url) or browser.get(url, council.MAX_BYTES)[2]
             texts = council.pages(bodies[url], int(deal["first_page"]), int(deal["last_page"]))
         except (finder.Refused, OSError, ValueError, RuntimeError) as error:
             print(f"not opened: {url}: {str(error)[:100]}")  # tried again next time
@@ -569,6 +569,41 @@ def council_raises(args) -> int:
         pl.DataFrame([{k: str(r[k]) for k in columns} for r in listed],
                      schema={k: pl.String for k in columns}).sort("place", "union", "starts", columns[5]).write_csv(path)
     print(f"{len(rows)} raises, {len(problems)} deals without readable raises")
+    return 0
+
+
+def council_search(args) -> int:
+    """Look through recent board agendas and minutes for labor deals, to be added to reference/council_deals.csv."""
+    listing = args.out / "council_mentions.csv"
+    rows = [dict(r) for r in csv.DictReader(listing.open())] if listing.exists() else []
+    known, today = {r["source"] for r in rows}, date.today()
+    with args.sites.open() as handle:
+        sites = list(csv.DictReader(handle))
+
+    def visit(site):
+        browser, found = finder.Browser(), []
+        try:
+            listed = council.records(site, browser, today - timedelta(days=args.days), today)
+        except (finder.Refused, OSError, ValueError) as error:
+            print(f"not searched: {site['place']}: {str(error)[:100]}")
+            return found
+        for record in listed:
+            if record["url"] in known:
+                continue
+            try:
+                pages = council.mentions(browser.get(record["url"], council.MAX_BYTES)[2])
+            except (finder.Refused, OSError, ValueError, RuntimeError) as error:
+                print(f"not opened: {record['url']}: {str(error)[:100]}")
+                continue
+            found += [{"place": site["place"], "date": record["date"], "source": record["url"], **page} for page in pages]
+        return found
+
+    with ThreadPoolExecutor(8) as pool:
+        new = [row for found in pool.map(visit, sites) for row in found]
+    columns = ("place", "date", "raises", "source", "page")  # no wording: it can name people
+    pl.DataFrame([{k: str(r[k]) for k in columns} for r in rows + new],
+                 schema={k: pl.String for k in columns}).sort("place", "date", "source", maintain_order=True).write_csv(listing)
+    print(f"{len(new)} new pages about labor deals")
     return 0
 
 
@@ -674,6 +709,11 @@ def main() -> int:
     p.add_argument("--deals", type=Path, default=Path("reference/council_deals.csv"))
     p.add_argument("--out", type=Path, default=Path("data/contracts"))
     p.set_defaults(run=council_raises)
+    p = commands.add_parser("council-search", help="look through recent board agendas and minutes for labor deals")
+    p.add_argument("--sites", type=Path, default=Path("reference/council_sites.csv"))
+    p.add_argument("--days", type=int, default=45)
+    p.add_argument("--out", type=Path, default=Path("data/contracts"))
+    p.set_defaults(run=council_search)
     p = commands.add_parser("site", help="build the website from the data directory")
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--manifest", type=Path, default=Path("documents.csv"))
