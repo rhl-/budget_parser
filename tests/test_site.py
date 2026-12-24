@@ -37,7 +37,9 @@ def test_budget_groups_keep_the_verified_total():
 
 def test_pages_say_which_budget_they_show(built):
     assert "The 2025-26 budget is <strong>$359.5 million</strong>" in (built / f"{SCHOOL}.html").read_text()
-    assert "The adopted budget is not on this site yet" in (built / "city-of-new-rochelle.html").read_text()
+    assert "Shared benefits and transfers" in (built / "city-of-new-rochelle.html").read_text()
+    assert "$181.9 million" in (built / "city-of-new-rochelle.html").read_text()
+    assert "The adopted budget is not on this site yet" in (built / "city-of-white-plains.html").read_text()
 
 
 @pytest.mark.parametrize("value, text", [

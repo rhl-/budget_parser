@@ -103,6 +103,7 @@ def _read_municipal(job) -> dict:
         return {**result, "problems": [f"could not be read: {error!r}"]}
     if budget is None:
         return {**result, "problems": ["no known layout"]}
+    result["budget_year"] = budget.year  # the year printed in the book, where it differs from the link
     problems = budget.problems()
     if len(budget.lines) < MINIMUM_LINES:
         problems.append(f"only {len(budget.lines)} lines found under a heading that says adopted")

@@ -44,7 +44,8 @@ SCHOOL_CATEGORIES = (
 MUNICIPAL_CATEGORIES = (
     ("1", "General government"), ("3", "Public safety"), ("4", "Health"), ("5", "Roads and transportation"),
     ("6", "Economic assistance"), ("7", "Parks, recreation and culture"), ("8", "Home and community services"),
-    ("90", "Employee benefits"), ("97", "Debt payments"), ("99", "Transfers to other funds"), ("", "Not coded to a department"),
+    ("90", "Employee benefits"), ("97", "Debt payments"), ("9999", "Shared benefits and transfers to other funds"),
+    ("99", "Transfers to other funds"), ("", "Not coded to a department"),
 )
 # Plain names for the functions whose printed titles are abbreviated.
 FUNCTION_NAMES = {

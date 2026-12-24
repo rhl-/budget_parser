@@ -106,7 +106,7 @@
 <section class="band" id="budget">
 <h2>Where the {{ m.year }} budget goes</h2>
 {{ category_table(m.groups, m, m.compare) }}
-<p class="note">The general fund, as adopted.{% if page.place.kind == "village" and "-" not in m.year %} The village labels its budget by the year it ends in.{% endif %}{% if m.others %} Other funds, such as water, sewer or library funds, spend {{ m.others | money }} more. Transfers between funds are counted in both.{% endif %}{% if m.compare %} Compared with the {{ m.before_year }} adopted budget.{% endif %} It is the newest budget read so far, and leaves out changes made after it was adopted.</p>
+<p class="note">The general fund, as adopted.{% if page.place.kind == "village" and "-" not in m.year %} The village labels its budget by the year it ends in.{% endif %}{% if m.others %} Other funds, such as {% if page.place.kind == "city" %}building projects, parking or debt{% else %}water, sewer or library{% endif %} funds, spend {{ m.others | money }} more. Transfers between funds are counted in both.{% endif %}{% if m.compare %} Compared with the {{ m.before_year }} adopted budget.{% endif %} It is the newest budget read so far, and leaves out changes made after it was adopted.</p>
 </section>
 <section class="band" id="lines">
 <h2>All {{ '{:,}'.format(m.count) }} general fund lines</h2>

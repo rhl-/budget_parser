@@ -256,11 +256,20 @@
   "file": "city-of-new-rochelle_2015_adopted_8188323c.pdf",
   "source": "https://www.newrochelleny.gov/DocumentCenter/View/3873",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-new-rochelle_2015_adopted_8188323c.pdf",
-  "layout": null,
+  "layout": "department-pages",
   "verified": false,
   "lines": 0,
   "problems": [
-   "no known layout"
+   "page 37: TOTAL REAL PROPERTY TAXES: printed 55,508,098 does not match the lines above it",
+   "page 37: TOTAL OTHER TAX ITEMS: printed 2,916,000 does not match the lines above it",
+   "page 37: TOTAL NON-PROPERTY TAXES: printed 28,410,000 does not match the lines above it",
+   "page 37: TOTAL INTEREST AND PENALTIES: printed 1,200,000 does not match the lines above it",
+   "page 38: TOTAL LICENSES: printed 221,000 does not match the lines above it"
+  ],
+  "totals": 23,
+  "problem_count": 23,
+  "notes": [
+   "pages 46, 50, 56, 63, 66, 69, 72, 77, 83, 86, 91, 95, 98, 101, 104, 106, 108, 114, 116, 123, 127, 131, 135, 137, 140, 148, 149, 154, 161, 162, 169, 172, 175, 177, 179, 182, 185, 186, 187, 188, 190, 193, 196, 198, 205, 207, 210, 213, 216, 219, 221, 223, 226, 227, 230, 233, 237, 240, 245, 248, 252, 253, 254, 255, 256, 258, 260, 263, 265, 269, 273, 281, 282, 287, 291, 297, 298, 301, 302, 305: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -269,11 +278,20 @@
   "file": "city-of-new-rochelle_2016_adopted_da9c1446.pdf",
   "source": "https://www.newrochelleny.gov/DocumentCenter/View/5473",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-new-rochelle_2016_adopted_da9c1446.pdf",
-  "layout": null,
+  "layout": "department-pages",
   "verified": false,
   "lines": 0,
   "problems": [
-   "no known layout"
+   "page 36: TOTAL REAL PROPERTY TAXES: printed 56,003,331 does not match the lines above it",
+   "page 36: TOTAL OTHER TAX ITEMS: printed 3,077,000 does not match the lines above it",
+   "page 36: TOTAL NON-PROPERTY TAXES: printed 29,850,000 does not match the lines above it",
+   "page 36: TOTAL INTEREST AND PENALTIES: printed 1,200,000 does not match the lines above it",
+   "page 37: TOTAL LICENSES: printed 237,500 does not match the lines above it"
+  ],
+  "totals": 23,
+  "problem_count": 23,
+  "notes": [
+   "pages 45, 49, 55, 62, 65, 68, 71, 76, 82, 85, 90, 94, 97, 100, 103, 105, 108, 113, 116, 122, 126, 130, 134, 137, 140, 147, 148, 153, 160, 161, 168, 171, 174, 176, 178, 181, 184, 185, 186, 187, 189, 192, 195, 198, 204, 206, 209, 212, 215, 218, 220, 222, 225, 226, 229, 232, 236, 239, 244, 247, 252, 253, 254, 255, 257, 259, 262, 264, 268, 272, 280, 281, 285, 286, 290, 296, 297, 300, 301, 304: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -282,11 +300,20 @@
   "file": "city-of-new-rochelle_2017_adopted_010df6d4.pdf",
   "source": "https://www.newrochelleny.gov/DocumentCenter/View/8676",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-new-rochelle_2017_adopted_010df6d4.pdf",
-  "layout": null,
+  "layout": "department-pages",
   "verified": false,
   "lines": 0,
   "problems": [
-   "no known layout"
+   "page 29: TOTAL REAL PROPERTY TAXES: printed 60,848,364 does not match the lines above it",
+   "page 29: TOTAL OTHER TAX ITEMS: printed 2,344,000 does not match the lines above it",
+   "page 29: TOTAL NON-PROPERTY TAXES: printed 30,620,000 does not match the lines above it",
+   "page 29: TOTAL INTEREST AND PENALTIES: printed 1,200,000 does not match the lines above it",
+   "page 30: TOTAL LICENSES: printed 250,267 does not match the lines above it"
+  ],
+  "totals": 22,
+  "problem_count": 23,
+  "notes": [
+   "pages 38, 42, 49, 53, 55, 58, 63, 67, 70, 72, 79, 83, 86, 89, 92, 94, 98, 101, 107, 111, 115, 119, 122, 125, 134, 135, 137, 139, 140, 142, 143, 145, 151, 152, 159, 162, 165, 167, 169, 172, 175, 176, 177, 178, 180, 183, 186, 189, 196, 198, 201, 204, 207, 210, 212, 214, 217, 218, 221, 224, 227, 230, 235, 236, 239, 243, 244, 245, 246, 248, 250, 253, 255, 259, 269, 281, 282, 283, 284, 293, 294, 299, 303, 310, 311, 315, 316, 319, 320: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -295,11 +322,20 @@
   "file": "city-of-new-rochelle_2018_adopted_980568bb.pdf",
   "source": "https://www.newrochelleny.gov/DocumentCenter/View/6691",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-new-rochelle_2018_adopted_980568bb.pdf",
-  "layout": null,
+  "layout": "department-pages",
   "verified": false,
   "lines": 0,
   "problems": [
-   "no known layout"
+   "page 49: TOTAL REAL PROPERTY TAXES: printed 62,543,496 does not match the lines above it",
+   "page 49: TOTAL OTHER TAX ITEMS: printed 2,271,333 does not match the lines above it",
+   "page 49: TOTAL NON-PROPERTY TAXES: printed 30,640,000 does not match the lines above it",
+   "page 49: TOTAL INTEREST AND PENALTIES: printed 1,400,000 does not match the lines above it",
+   "page 50: TOTAL LICENSES: printed 273,265 does not match the lines above it"
+  ],
+  "totals": 241,
+  "problem_count": 232,
+  "notes": [
+   "pages 94, 116, 123, 146, 149, 162, 163, 164, 165, 166, 167, 168, 178, 202, 215, 262, 269, 270, 271, 272, 274, 276, 280, 282, 312, 313, 314, 323, 324, 339, 344, 348: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -347,11 +383,14 @@
   "file": "city-of-new-rochelle_2021_adopted_81ee1945.pdf",
   "source": "https://www.newrochelleny.gov/DocumentCenter/View/13366/2021-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-new-rochelle_2021_adopted_81ee1945.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "department-pages",
+  "verified": true,
+  "lines": 2258,
+  "problems": [],
+  "totals": 443,
+  "problem_count": 0,
+  "notes": [
+   "pages 354, 421: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -360,25 +399,30 @@
   "file": "city-of-new-rochelle_2022_adopted_c447749f.pdf",
   "source": "https://www.newrochelleny.gov/DocumentCenter/View/15013/2022-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-new-rochelle_2022_adopted_c447749f.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "department-pages",
+  "verified": true,
+  "lines": 2414,
+  "problems": [],
+  "totals": 449,
+  "problem_count": 0,
+  "notes": [
+   "page 427: 4 CONTRACTUAL EXPENSES: printed total differs from its lines by $1",
+   "page 427: TOTAL APPROPRIATIONS:: printed total differs from its lines by $1"
   ]
  },
  {
   "place": "city-of-new-rochelle",
-  "budget_year": "2022-23",
+  "budget_year": "2023",
   "file": "city-of-new-rochelle_2022-23_adopted_6e20f71f.pdf",
   "source": "https://www.newrochelleny.gov/DocumentCenter/View/16477/2023-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-new-rochelle_2022-23_adopted_6e20f71f.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
-  ]
+  "layout": "department-pages",
+  "verified": true,
+  "lines": 2191,
+  "problems": [],
+  "totals": 454,
+  "problem_count": 0,
+  "notes": []
  },
  {
   "place": "city-of-new-rochelle",
@@ -386,11 +430,18 @@
   "file": "city-of-new-rochelle_2024_adopted_513dd688.pdf",
   "source": "https://newrochelleny.com/DocumentCenter/View/18186",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-new-rochelle_2024_adopted_513dd688.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "department-pages",
+  "verified": true,
+  "lines": 2144,
+  "problems": [],
+  "totals": 449,
+  "problem_count": 0,
+  "notes": [
+   "page 428: 4 CONTRACTUAL EXPENSES: printed total differs from its lines by $2",
+   "page 428: TOTAL APPROPRIATIONS:: printed total differs from its lines by $2",
+   "page 433: 4 CONTRACTUAL EXPENSES: printed total differs from its lines by $1",
+   "page 433: TOTAL APPROPRIATIONS:: printed total differs from its lines by $1",
+   "pages 372: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -399,11 +450,16 @@
   "file": "city-of-new-rochelle_2025_adopted_926f3edb.pdf",
   "source": "https://www.newrochelleny.com/DocumentCenter/View/20257/2025-City-of--New-Rochelle-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-new-rochelle_2025_adopted_926f3edb.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "department-pages",
+  "verified": true,
+  "lines": 2093,
+  "problems": [],
+  "totals": 452,
+  "problem_count": 0,
+  "notes": [
+   "page 446: 4 CONTRACTUAL EXPENSES: printed total differs from its lines by $1",
+   "page 446: TOTAL APPROPRIATIONS:: printed total differs from its lines by $1",
+   "page 0: general fund total in the book's summary: printed total differs from its lines by $1"
   ]
  },
  {

@@ -184,6 +184,70 @@ def adopted_column(rows, year: re.Pattern, code: re.Pattern):
     return found[0] if len(found) == 1 else None
 
 
+PAGE_TITLE = re.compile(r"(?P<year>20\d\d) BUDGET - (?P<kind>APPROPRIATIONS|REVENUES|DEPARTMENTAL REVENUES) - (?P<fund>.*)$")
+PAGE_ACCOUNT = re.compile(r"^(?:[A-Z0-9]+ - )?(?P<function>[A-Z0-9]{2,8}) - (?P<name>[A-Z].*)$")
+PAGE_LINE = re.compile(r"^(?:(?P<function>\d{4}) - (?P<object>\d{4})|(?P<long>\d{5}|\d{2}[A-Z]{3}|\d{4}(?= (?!BUDGET|ACTUAL|ADOPTED|REVISED|RVSD)[A-Z])))\b")
+OBJECT_TOTAL = re.compile(r"^\d [A-Z]")  # "1 PERSONAL SERVICES" sums the 1xxxx lines above it
+
+
+def read_department_pages(doc, year: str) -> MunicipalBudget:
+    """New Rochelle's books: each page names its fund and department, and lines carry only an object code."""
+    budget = MunicipalBudget("department-pages", year)
+    pages = [page_rows(p) for p in doc]
+    texts = [[" ".join(w[2] for w in r) for r in rows] for rows in pages]
+    titles = [next(filter(None, map(PAGE_TITLE.search, t[:5])), None) for t in texts]
+    if printed := {t["year"] for t in titles if t}:
+        budget.year = max(printed)
+    wanted = year_pattern(budget.year)
+    stack: list[tuple[Decimal, list[Line]]] = []
+    for number, (rows, text, title) in enumerate(zip(pages, texts, titles), 1):
+        if title is None:
+            continue
+        fund = "A" if title["fund"].strip() == "GENERAL FUND" else title["fund"].strip().capitalize()
+        if (title["kind"] == "DEPARTMENTAL REVENUES") == (fund == "A") and title["kind"] != "APPROPRIATIONS":
+            continue  # the general fund's repeat its revenue report; the other funds' reports use another layout
+        side = "expense" if title["kind"] == "APPROPRIATIONS" else "revenue"
+        account = next(filter(None, map(PAGE_ACCOUNT.match, text[:6])), None)
+        if account:
+            budget.names.setdefault(account["function"], account["name"])
+        column = adopted_column(rows, wanted, PAGE_LINE)
+        if column is None or (side == "expense" and account is None):
+            budget.skipped.append(number)
+            continue
+        left, right, name, start = column
+        budget.columns[name] += 1
+        for row, whole in zip(rows, text):
+            words, amounts = _trailing_amounts(row, start)
+            label = " ".join(w[2] for w in words)
+            here = [v for x, v in amounts if left < x <= right]
+            is_total = bool(TOTAL.match(label) or OBJECT_TOTAL.match(label))
+            m = PAGE_LINE.match(label)
+            if not amounts or not (is_total or m) or _is_heading(row, start):
+                continue
+            if len(here) != 1:
+                budget.unread.append((number, whole))
+            elif is_total:
+                total = Total(number, label, here[0])
+                budget.totals.append(total)
+                _collapse(stack, total)
+            else:
+                line = Line(number, fund, m["function"] or account["function"], m["object"] or m["long"],
+                            label[m.end():].strip(), here[0], "", side)
+                budget.lines.append(line)
+                stack.append((here[0], [line]))
+    budget.uncovered = [x for _, lines in stack for x in lines if None not in lines and x.amount]
+    # The front of the book states the general fund's total; the department pages must add up to it.
+    front = [parse_amount(row[-1][2]) for rows, t in zip(pages, texts) if any("SUMMARY TABLE III" in x for x in t[:4])
+             for row, x in zip(rows, t) if x.startswith("TOTAL ")]
+    spent = sum((x.amount for x in budget.lines if x.side == "expense" and x.fund == "A"), Decimal(0))
+    stated = Total(0, "general fund total in the book's summary", front[0] if front and front[0] else Decimal(-1))
+    stated.matches = stated.amount == spent
+    if not stated.matches and abs(stated.amount - spent) <= ROUNDING:
+        stated.matches, stated.off_by = True, stated.amount - spent
+    budget.totals.append(stated)
+    return budget
+
+
 def find_style(doc) -> Style | None:
     text = [" ".join(p.get_text().split()) for p in doc]
     counts = {s: sum(bool(re.search(s.sign, t)) for t in text) for s in STYLES}
@@ -192,6 +256,8 @@ def find_style(doc) -> Style | None:
 
 def read(path: str | Path, year: str) -> MunicipalBudget | None:
     with pymupdf.open(path) as doc:
+        if sum("BUDGET - APPROPRIATIONS - " in p.get_text() for p in doc) >= 5:
+            return read_department_pages(doc, year)
         style = find_style(doc)
         if style is None:
             return None
