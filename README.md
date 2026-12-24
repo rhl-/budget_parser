@@ -134,6 +134,14 @@ refuse programs. A listed raise is the general one; yearly pay steps come on top
 it is the raise in top pay. In Mount Vernon's police deal, the 2027 and 2028 raises are for officers in their fifth year and up; newer
 officers get set salaries.
 
+School boards mostly keep their records on BoardDocs, which refuses programs, so school raises come from two places.
+Districts' own contracts, where a program may open them, are read into `data/contracts/raises.csv`. For the other
+districts, `python -m westchester_budgets teacher-raises` reads the yearly tables of the Westchester Putnam School Boards
+Association, the group the county's school boards belong to, into `data/contracts/teacher_raises.csv`. **Those tables are the association's
+summary, not the contracts**, and cover teachers only. `terms` keeps the table's wording; `raise_percent` is filled only
+where one raise applies to the whole pay scale. Where both exist, use the contract. A new edition comes out each spring;
+add its address to `reference/teacher_raise_tables.csv`.
+
 The state labor board's library of contracts (perb.ny.gov/collective-bargaining-agreements) turns programs away.
 
 ## Budget documents

@@ -1,0 +1,62 @@
+"""Teacher raises by district and school year, from the tables of the Westchester Putnam School Boards Association.
+
+The association is run by the county's school boards. Its tables are a summary of the districts' contracts, not the
+contracts, so where data/contracts/raises.csv has a district's own contract, that is the better source.
+"""
+from __future__ import annotations
+
+import re
+
+import pymupdf
+
+COLUMNS = ("place", "school_year", "raise_percent", "terms", "edition", "source", "page")
+YEAR = re.compile(r"(20\d\d)\s*-\s*(20\d\d)")
+# One raise for the whole scale. Ranges tied to inflation, dollar amounts and raises for some steps are left as words.
+GENERAL = re.compile(r"(\d*\.?\d+) ?%\s*(?:$|;|plus steps?\b|\+ ?steps?\b|\+\$)", re.I)
+KIND = re.compile(r"\b(?:ufsd|csd|union free school district|central school district|city school district|school district|public schools|of the)\b|[^a-z]")
+SPELLED = {"bryamhills": "byramhills", "tarrytown": "tarrytowns", "unionfreeschooldistricttarrytowns": "tarrytowns"}
+
+
+def key(name: str) -> str:
+    short = KIND.sub("", name.lower())
+    return SPELLED.get(short, short)
+
+
+def percent(terms: str) -> float | None:
+    found = GENERAL.match(terms)
+    return float(found[1]) if found else None
+
+
+def read(body: bytes, districts: dict[str, str]) -> list[dict]:
+    """The filled cells of one edition. `districts` gives the place for each `key` of a district's name."""
+    rows = []
+    with pymupdf.open(stream=body, filetype="pdf") as pdf:
+        for number, page in enumerate(pdf, 1):
+            for table in page.find_tables().tables:
+                heading, *lines = [[re.sub(r"\s+", " ", cell or "").strip() for cell in line] for line in table.extract()]
+                years = [YEAR.fullmatch(cell) for cell in heading[1:]]
+                if heading[0] != "School District" or not all(years):
+                    raise ValueError(f"page {number}: the table's heading has changed")
+                for name, *cells in lines:
+                    place = districts.get(key(name))
+                    if place:
+                        rows += [{"place": place, "school_year": f"{year[1]}-{year[2][2:]}", "raise_percent": percent(terms),
+                                  "terms": terms, "page": number} for year, terms in zip(years, cells) if terms]
+    return rows
+
+
+def newest(editions: list[tuple[str, str, list[dict]]]) -> list[dict]:
+    """One row for each district and year, from the last edition that fills it in."""
+    kept = {}
+    for edition, source, rows in sorted(editions, key=lambda e: e[0]):
+        for row in rows:
+            kept[row["place"], row["school_year"]] = {**row, "edition": edition, "source": source}
+    return [kept[k] for k in sorted(kept)]
+
+
+def differences(rows: list[dict], contracts: list[dict]) -> list[str]:
+    """Where the table and a teachers' contract give one district different raises for the same year."""
+    given = {(r["place"], r["school_year"][:4] + "-07-01"): r["raise_percent"] for r in rows}
+    return [f"{c['place']} {c['effective']}: contract {c['raise_percent']}%, table {given[c['place'], c['effective']]}%"
+            for c in contracts if c["union"].startswith("teachers") and given.get((c["place"], c["effective"])) is not None
+            and float(c["raise_percent"]) != given[c["place"], c["effective"]]]

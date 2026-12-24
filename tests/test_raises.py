@@ -37,3 +37,21 @@ def test_other_percentages_are_left_out():
 
 def test_two_raises_for_one_date_are_not_guessed_at():
     assert short("Effective July 1, 2022, a 2% salary increase.", "Effective July 1, 2022, a 3% salary increase.")[0] == []
+
+
+def test_a_list_of_school_years():
+    assert short("The salary schedule(s) shall be revised as follows: 2023-2024 2.0% 2024-2025 1.75% 2025-2026 1.75%")[0] == [
+        ("2023-07-01", 2.0, 1), ("2024-07-01", 1.75, 1), ("2025-07-01", 1.75, 1)]
+    scanned = "WAGE INCREASE 2024/25 0.00% 2025126 1.50% (retroactive to 7/ /125) + $750 as a one-time payment 2026127 1. 75% (effective 7/1/26)"
+    assert short(scanned)[0] == [("2024-07-01", 0.0, 1), ("2025-07-01", 1.5, 1), ("2026-07-01", 1.75, 1)]
+    assert short("Members pay toward the premium for health insurance: 2023-24 9% 2024-25 10%")[0] == []
+
+
+def test_raises_given_in_turn():
+    text = "The steps of the salary schedule shall be increased by 1.79%, effective July 1, 2025; by 1.80%, effective July 1, 2026; and by 2.00%, effective July 1, 2027"
+    assert short(text)[0] == [("2025-07-01", 1.79, 1), ("2026-07-01", 1.8, 1), ("2027-07-01", 2.0, 1)]
+
+
+def test_a_date_at_the_foot_of_a_page():
+    assert short("2. For the 2026-2027 school year, effective July 1, 2026:", "24 a. 2.25% increase shall be applied to all steps of salary schedules I and II.")[0] == [
+        ("2026-07-01", 2.25, 2)]
