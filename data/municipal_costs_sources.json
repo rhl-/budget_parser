@@ -1,0 +1,20 @@
+{
+ "detailed/city.zip": {
+  "url": "https://wwe1.osc.state.ny.us/localgov/findata/level3zip/city_all_years.zip",
+  "fetched": "2026-12-24",
+  "bytes": 12566259,
+  "sha256": "a8556eec4e61b8f5dfcf9a2248e9eaa2f7894df8ce0b049fcc1d9c175b38b4bb"
+ },
+ "detailed/town.zip": {
+  "url": "https://wwe1.osc.state.ny.us/localgov/findata/level3zip/town_all_years.zip",
+  "fetched": "2026-12-24",
+  "bytes": 86332275,
+  "sha256": "0a374c45a195b199f81098b36c14a2990394e86e2531b2edaa1287d5830a2523"
+ },
+ "detailed/village.zip": {
+  "url": "https://wwe1.osc.state.ny.us/localgov/findata/level3zip/village_all_years.zip",
+  "fetched": "2026-12-24",
+  "bytes": 46698254,
+  "sha256": "ac6cd13a1fd57933ce067446d1481c5efb66805007205cb81485f9e6b3980087"
+ }
+}

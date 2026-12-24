@@ -14,7 +14,7 @@ import xlrd
 
 FIRST = 2013  # the cap began with the 2012-13 school year
 SCHEMA = {"beds_code": pl.String, "school_year": pl.String, "filed_for": pl.String, "budget": pl.Int64, "levy": pl.Int64,
-          "exclusions": pl.Int64, "limit": pl.Int64, "levy_counted": pl.Int64}
+          "exclusions": pl.Int64, "limit": pl.Int64, "levy_counted": pl.Int64, "savings": pl.Int64}
 # The heading of each column, without its year. `limit` and `levy_counted` leave the exclusions out.
 COLUMNS = {
     "budget": r"Total Proposed Spending|Budgeted Spending",
@@ -22,6 +22,7 @@ COLUMNS = {
     "exclusions": r"Permissible Exclusions",
     "limit": r"Tax Levy Limit w/o Exclusions|School Tax Levy Limit",
     "levy_counted": r"Proposed Tax Levy w/o Excl\.?|Tax Levy w/o Exclusions",
+    "savings": r"(?:FB - )?(?:Assigned Approp FB|Asgnd Approp Fund Balance)",  # money from earlier years put into the budget
 }
 YEAR = re.compile(r"(20\d\d)-(?:20)?(\d\d)")
 

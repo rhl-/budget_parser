@@ -26,10 +26,11 @@ pytest
 | `school_aid.csv` | State aid by category as enacted, 1996-97 on | data.ny.gov 9pb8-dg53 |
 | `tax_levies.csv` | Tax levies and rates for each municipality and school district pair | data.ny.gov iq85-sdzs |
 | `enrollment.csv` | Students in each district and charter school, 2015-16 on | State Education Department enrollment files |
-| `tax_cap.csv` | School budgets, tax levies and tax levy limits, 2012-13 on. Most years appear twice: as filed before the vote, and as reported a year later | State Education Department, Property Tax Report Cards |
+| `tax_cap.csv` | School budgets, tax levies and tax levy limits, 2012-13 on. Most years appear twice: as filed before the vote, and as reported a year later. `savings` is money from earlier years put into the budget | State Education Department, Property Tax Report Cards |
 | `public_health_costs.csv` | What health insurance costs state and local governments across the country for each hour worked, by quarter | Bureau of Labor Statistics, series CMU3150000000000D |
 | `offered.csv` | Which years the state's own pages offer for each school source, loaded or not |
 | `prices.csv` | Consumer price index for the New York area by month, from the Bureau of Labor Statistics |
+| `municipal_costs.csv` | What each city, town and village spends on pay, benefits, debt and purchases, 2016 on | State Comptroller, detailed files |
 | `towns.csv` | Whether each town has land outside its villages | County boundary maps |
 | `village_districts.csv` | School districts serving each village, by share of the village's area | County boundary maps |
 | `accounts/statewide.csv` | School general fund spending of every New York district by what it pays for, 2012 on | State Education Department, ST-3 |
@@ -50,6 +51,15 @@ after the weekly data refresh. The front page is the county. Every municipality
 has an overview with its whole tax bill, and each government and school district
 has its own page built from the state data, and a place with a
 verified budget in `documents.csv` also gets its budget, line by line.
+
+## The rollover estimate
+
+`rollover.py` estimates what last year's budget would cost a year later with the same staff and
+services. It splits the budget by what each account buys and raises each part by its own rate: raises
+and pay steps, pension rates, insurance premiums, debt schedules, busing contracts or inflation. Rates
+that no data file has are in `reference/rates/`, each with the page it was read from. `stated_rollovers.csv`
+there lists rollovers and gaps that districts published; the estimate is tested against them and does not use them.
+For cities, towns and villages only benefits are published, because pay and purchases failed the test.
 
 ## The data model
 

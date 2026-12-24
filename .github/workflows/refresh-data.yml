@@ -21,6 +21,8 @@ jobs:
       - run: python -m westchester_budgets headcount
         continue-on-error: true  # the federal site drops connections; the file then stays as it was
       - run: python -m westchester_budgets cap
+      - run: python -m westchester_budgets municipal-costs
+        continue-on-error: true  # three large files; the table then stays as it was
       - run: python -m westchester_budgets enrollment
       - run: python -m westchester_budgets offered
       - name: Keep the last good data if the new figures contradict each other
