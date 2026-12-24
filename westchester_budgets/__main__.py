@@ -148,6 +148,7 @@ def _read_municipal(job) -> dict:
     if budget is None:
         return {**result, "problems": ["no known layout"]}
     result["budget_year"] = budget.year  # the year printed in the book, where it differs from the link
+    left_out = budget.drop_broken_funds()
     problems = [p for b in (budget, *earlier) for p in b.problems()]
     if len(budget.lines) < MINIMUM_LINES:
         problems.append(f"only {len(budget.lines)} lines found under a heading that says adopted")
@@ -163,6 +164,7 @@ def _read_municipal(job) -> dict:
     notes += [f"page {t.page}: {t.label}: the book prints {t.amount:,}, which is not what its lines add up to; the larger total they belong to is right"
               for t in budget.misprints()]
     notes += [f"page {t.page}: {t.label}: the book prints these lines twice; counted once" for t in budget.repeated]
+    notes += [f"fund {fund} is left out, because it does not add up in the book itself ({'; '.join(why[:3])})" for fund, why in left_out.items()]
     if budget.tentative:
         notes.append(f"{budget.tentative} pages of this book are still marked \"Tentative Budget\", though its amounts are headed as adopted")
     if budget.skipped:

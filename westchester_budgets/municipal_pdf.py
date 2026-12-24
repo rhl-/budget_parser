@@ -19,6 +19,7 @@ from pathlib import Path
 
 import pymupdf
 
+OTHER_REVENUE = "Fines, interest, rent and other"
 GENERAL_FUNDS = ("A", "001", "010", "A1", "101")
 
 
@@ -28,9 +29,10 @@ def general_fund(funds) -> str | None:
     return next((f for f in GENERAL_FUNDS if f in present), None)
 
 
+CENTS = Decimal("0.05")  # the same for books that print cents
 ROUNDING = 2  # dollars a printed total may miss its lines by; reported, not hidden
 AMOUNT = re.compile(r"^(-?)\$?(\(?)(-?)\$?([1-9]\d{0,2}(?:,\d{3})+|0|[1-9]\d*)(\.\d\d)?(\)?)$")
-FILLER = re.compile(r"^(\$|\*+|%|[\d,.()-]+%|#DIV/0!|#VALUE!)$")
+FILLER = re.compile(r"^(\$|#N/A|\*+|%|[\d,.()-]+%|#DIV/0!|#VALUE!)$")
 STAGE = re.compile(r"\b(adopt|dopted|adpt|adopted|final|budget)\b", re.I)
 OTHER_STAGE = re.compile(
     r"actual|revised|request|tentative|recommend|propos|manager|prelim|amended|adjusted|"
@@ -39,6 +41,9 @@ FURNITURE = re.compile(r"Prepared|Fiscal Year:|Alt\. Sort|Report Date|FYE |FINAL
 DEPARTMENT = re.compile(r"^(?:Dept |[A-Z]{1,2} ?)(?P<function>\d{4})(?: -)? (?P<name>[A-Z].*)$")
 TOTAL = re.compile(r"\btotals?\b", re.I)
 COLUMN_NAME = re.compile(r"\b(?:actuals?|budget|adopted|revised|original)\b", re.I)
+FLAGS = re.compile(r"^([a-z]{1,2} )+(?=[A-Z])")  # small letters some books print beside the account code
+MARK = re.compile(r"\b\d{4}\.\d{3} ([RE])\b")  # revenue or expense, after the account code
+SIDE_TOTAL = re.compile(r"\b(Revenue|Expense) Total\b")
 ANY_YEAR = re.compile("")
 ADOPTED = re.compile(r"\badopted\b", re.I)
 SIDE = re.compile(r"(REVENUES?|EXPENDITURES?|APPROPRIATIONS?)$")  # a heading of its own, in the middle of a page
@@ -62,10 +67,12 @@ STYLES = (
           noise=r"^[0A]{3,4}(\.[0A]{3,4}){2,}$", skip_page=r"Account Table: 100'S", wraps=True),
     Style("munis", r"\bORG\s+OBJ\s+PROJ\b", r"^(?P<fund>[A-Z]{1,2})(?P<function>\d{3,4}[A-Z]?) (?P<object>\d{3,6})\b", inherit=r"(?P<object>\d{3}) (?=[A-Z])"),
     Style("long-numbers", r"\b\d{3}-\d{4}-\d{6}-\d{4}-\d\d\b", r"^(?P<fund>\d{3})-(?P<function>\d{4})-(?P<object>\d{6})-\d{4}-\d\d\b"),
+    Style("grouped-objects", r"\b[A-Z]\d{4} \.\d ", r"^(?P<fund>[A-Z]{1,2})(?P<function>\d{4})(?: ?\.(?P<object>\d{1,3}))?\b",
+          inherit=r"\.(?P<object>\d{3}) "),
     Style("dashed", r"\b[A-Z]\d?-\d{4}-\d{4}-\d{3}-\d\d\b", r"^(?P<fund>[A-Z]\d?)-(?P<function>\d{4})-(?P<object>\d{4})(?:-\d{3}-\d\d)?\b"),
     Style("org-object", r"\b0\d{6} [45]\d{4} ", r"^(?P<fund>\d{3})(?P<function>\d{4}) (?P<object>\d{5})\b"),
     Style("org-numbers", r"TOTAL ORG [A-Z]\d{4}", r"^(?P<fund>[A-Z]{1,2})(?P<function>\d{4}) (?P<object>\d{3})\b"),
-    Style("numbered-funds", r"\b0\d\d\.\d{4}\.\d{3}\b", r"\b(?P<fund>\d{3})\.(?P<function>\d{4})\.(?P<object>\d{3})\b"),
+    Style("numbered-funds", r"\b0\d\d\.\d{4}\.\d{3}\b", r"\b(?P<fund>\d{3})\.(?P<function>\d{4})\.(?P<object>\d{3}|xxx)\b"),
     Style("dotted-objects", r"\b[A-Z]{1,2}\d{4} \.\d{3}\b",
           r"^(?P<fund>[A-Z]{1,2})(?P<function>\d{4})(?: ?\.(?P<object>\d{3}))?\b", inherit=r"\.(?P<object>\d{3}) "),
     Style("lettered-funds", r"\b[A-Z]{1,2} ?\d{4}\.\d{3}\b",
@@ -131,13 +138,45 @@ class MunicipalBudget:
                 and any(u.matches and any(x is t.after for x in u.lines) and any(x.page < t.after.page or x.function != t.after.function for x in u.lines)
                         for u in self.totals[i + 1:])]
 
+    def drop_broken_funds(self) -> dict[str, list[str]]:
+        """Leave out a fund other than the general fund that does not add up in the book itself. Returns why, by fund."""
+        failed = [t for t in self.totals if not t.matches and not any(t is m for m in self.misprints())]
+        unmarked = {x.fund for x in self.lines if not x.side}
+        if not unmarked and not self.problems():
+            return {}
+        broken = {t.after.fund for t in failed if t.after} | {x.fund for x in self.uncovered} | unmarked
+        if (self.unread or not broken or general_fund(x.fund for x in self.lines) in broken or any(not t.after or "GRAND" in t.label.upper() for t in failed)):
+            return {}
+        why = {f: [f"page {t.page}: {t.label}: printed {t.amount:,}" for t in failed if t.after.fund == f]
+                  or ["the book does not say which lines are revenue" if f in unmarked else "some lines are in no total"] for f in broken}
+        self.lines = [x for x in self.lines if x.fund not in broken]
+        self.uncovered = [x for x in self.uncovered if x.fund not in broken]
+        self.totals = [t for t in self.totals if not any(t is f for f in failed)]
+        return why
+
     def problems(self) -> list[str]:
         misprints = {id(t) for t in self.misprints()}
         out = [f"page {p}: unread row: {t}" for p, t in self.unread]
         out += [f"page {t.page}: {t.label}: printed {t.amount:,} does not match the lines above it"
                 for t in self.totals if not t.matches and id(t) not in misprints]
         out += [f"page {x.page}: {x.fund}{x.function}.{x.object} {x.amount:,} is in no total" for x in self.uncovered]
-        return out
+        departments = {x.function for x in self.lines if x.object and re.fullmatch(r"[1-9]\d{3}", x.function)}
+        if len(departments) > 5 and not any(x.side == "expense" for x in self.lines):
+            out.append("lists departments, but no line is marked as spending")
+        return out + self._printed_twice()
+
+    def _printed_twice(self) -> list[str]:
+        """Books that print accounts once by department and again in a salary list would count that pay twice."""
+        pages, amounts = {}, {}
+        for x in self.lines:
+            if x.object and x.amount:
+                account = (x.side, x.fund, x.function, x.object)
+                pages.setdefault(account, []).append(x.page)
+                amounts[account] = amounts.get(account, 0) + abs(x.amount)
+        far = [a for a, seen in pages.items() if max(seen) - min(seen) > 1]
+        if sum(amounts[a] for a in far) > sum(amounts.values()) / 20:
+            return [f"{len(far)} accounts are printed on pages far apart, so they may be counted twice"]
+        return []
 
 
 # Some PDFs map these letters of their font to the wrong characters, so "Adopted" reads "ĚŽƉƚĞĚ", without its A.
@@ -302,6 +341,83 @@ def balanced(lines: list[Line]) -> dict[str, Decimal]:
             and abs(gap := sums[f, "revenue"] - sums[f, "expense"]) <= ROUNDING}
 
 
+ONLINE_CODE = re.compile(r"(?<![\d-])(?P<fund>\d{3})-(?P<function>\d{4})-(?P<object>\d{3})(?![\d-])")
+ONLINE_SAVINGS = re.compile(r"approp-[a-z-]+")  # savings the budget uses have no account number
+ONLINE_ROW_GAP = 7  # points between the middles of two rows
+ONLINE_COLUMNS = 5  # two years of actuals, last year's budget and forecast, the adopted budget; then the change
+ONLINE_SOURCES = {  # what the headings of these books' revenue by source hold, in the site's own groups
+    "Real Property Taxes": "Property tax", "Other Tax Items": "Other property charges", "Non-Property Taxes": "Sales and use taxes",
+    "Departmental Income": "Fees and charges", "Intergovernmental Charges": "Fees and charges",
+    "Licenses & Permits": "Fees and charges", "Use of Money & Property": OTHER_REVENUE, "Fines & Forfeitures": OTHER_REVENUE,
+    "Sale of Property & Compensation": OTHER_REVENUE, "Miscellaneous Income": OTHER_REVENUE,
+    "State Aid": "State aid", "Federal Aid": "Federal aid", "Other Financing Sources": "Transfers from other funds",
+}
+
+
+def _online_rows(page) -> list[tuple[str, str, list[Decimal]]]:
+    """Each table row as (name, account code, amounts). A long name or code is wrapped, but its lines stand closer than rows do."""
+    words = sorted(((w[1] + w[3]) / 2, w[0], w[4]) for w in page.get_text("words"))
+    rows, last = [], None
+    for middle, x, word in words:
+        if last is None or middle - last >= ONLINE_ROW_GAP:
+            rows.append([])
+        rows[-1].append((middle, x, word))
+        last = middle
+    out = []
+    for row in rows:
+        code = next(((x, word) for _, x, word in row if ONLINE_CODE.fullmatch(word) or ONLINE_SAVINGS.fullmatch(word)), None)
+        lines: dict[int, list[tuple[float, str]]] = {}  # words of one printed line can differ by a fraction of a point
+        for middle, x, word in row:
+            named = word == "-" and code is not None or parse_amount(word) is None and not FILLER.match(word)
+            if named and (code is None or x < code[0]):
+                lines.setdefault(round((middle - row[0][0]) / 3), []).append((x, word))
+        name = " ".join(word for _, line in sorted(lines.items()) for _, word in sorted(line))
+        amounts = [a for x, word in sorted((x, word) for _, x, word in row) if (code is None or x > code[0]) and (a := parse_amount(word)) is not None]
+        out.append((name, code[1] if code else "", amounts))
+    return out
+
+
+def read_online_book(doc, year: str) -> MunicipalBudget:
+    """Books made with an online budget tool. They print every account several times, by department and by type.
+
+    Each account is taken once. It must show the same amount everywhere, and together they must reach the book's totals.
+    """
+    budget = MunicipalBudget("online-book", year)
+    side = group = ""
+    found: dict[tuple[str, str], Line] = {}
+    stated: dict[str, Total] = {}
+    for number, page in enumerate(doc, 1):
+        for name, code, amounts in _online_rows(page):
+            if named := re.match(r"(Revenues?|Expenditures?) (by|Summary)\b", name):
+                side = "revenue" if named[1].startswith("Rev") else "expense"
+            group = ONLINE_SOURCES.get(name, group)
+            if named := re.fullmatch(r"Total (Revenues|Expenditures)", name):
+                kind = "revenue" if named[1] == "Revenues" else "expense"
+                if len(amounts) >= ONLINE_COLUMNS and (kind not in stated or amounts[ONLINE_COLUMNS - 1] > stated[kind].amount):
+                    stated[kind] = Total(number, name, amounts[ONLINE_COLUMNS - 1])
+            m = ONLINE_CODE.fullmatch(code)
+            if not code or m and m["fund"] not in GENERAL_FUNDS:
+                continue  # the capital fund's tables have other columns
+            if len(amounts) < ONLINE_COLUMNS or not side:
+                budget.unread.append((number, f"{name} {code}"))
+                continue
+            amount = amounts[ONLINE_COLUMNS - 1]
+            key = (side, code if m else "-".join(code.split("-")[:2]))
+            if key not in found:
+                account = (m["fund"], m["function"], m["object"]) if m else (budget.lines[0].fund, "0599", "")
+                source = "" if side == "expense" else group if m else "Savings from earlier years"
+                found[key] = Line(number, *account, name, amount, "", side, source)
+                budget.lines.append(found[key])
+            if found[key].amount != amount:
+                budget.unread.append((number, f"{name} {code}: also printed as {found[key].amount:,}"))
+    for kind in ("revenue", "expense"):
+        total = stated.get(kind) or Total(0, f"no total {kind} found", Decimal(-1))
+        total.lines = [x for x in budget.lines if x.side == kind]
+        total.matches = total.amount == sum(x.amount for x in total.lines)
+        budget.totals.append(total)
+    return budget
+
+
 def find_style(doc) -> Style | None:
     text = [" ".join(p.get_text().split()) for p in doc]
     counts = {s: sum(bool(re.search(s.sign, t)) for t in text) for s in STYLES}
@@ -312,6 +428,8 @@ def read(path: str | Path, year: str) -> MunicipalBudget | None:
     with pymupdf.open(path) as doc:
         if sum("BUDGET - APPROPRIATIONS - " in p.get_text() for p in doc) >= 5:
             return read_department_pages(doc, year)
+        if sum(len(ONLINE_CODE.findall(p.get_text())) for p in doc) >= 500:
+            return read_online_book(doc, year)
         style = find_style(doc)
         if style is None:
             return None
@@ -321,6 +439,8 @@ def read(path: str | Path, year: str) -> MunicipalBudget | None:
         heading = side = department = account_table = ""
         last = waiting = None
         after_repeat: list[Line] = []
+        # In a book with these totals, they say which side the lines above them are on.
+        named_totals = style.name == "numbered-funds" and any(SIDE_TOTAL.search(p.get_text()) for p in doc)
         for number, page in enumerate(doc, 1):
             rows = [[w for w in r if not re.search(style.noise, w[2])] for r in page_rows(page)]
             rows = [r for r in rows if r]
@@ -341,6 +461,10 @@ def read(path: str | Path, year: str) -> MunicipalBudget | None:
             above = [w for t, w in zip(text, rows) if len(COLUMN_NAME.findall(t)) >= 2][:1]
             if column is None and last and above and last[2] and _same_heading(above[0], last[2][0]):
                 column = last[1]  # too few amounts here to find the columns, but the headings have not moved
+            elif column and last and above and last[2] and _same_heading(above[0], last[2][0]) and column[1] - column[0] > last[1][1] - last[1][0] + 6 and any(
+                    sum(column[0] < x <= column[1] for x, _ in _trailing_amounts(r, column[3])[1]) > 1 for r in rows):
+                # A neighboring column was left out here for want of amounts, so this one came out holding both.
+                column = (last[1][0] + 4, *last[1][1:])
             if column is None:
                 budget.skipped.append(number)
                 continue
@@ -365,6 +489,8 @@ def read(path: str | Path, year: str) -> MunicipalBudget | None:
                 waiting = None
             account = None
             memo = False
+            # A remark may stand to the right of the amounts.
+            rows = [[w for w in r if w[0] <= right or parse_amount(w[2]) is not None or FILLER.match(w[2])] for r in rows]
             for row, whole in zip(rows, text):
                 words, amounts = _trailing_amounts(row, start)
                 label = " ".join(w[2] for w in words).removesuffix("$").strip()
@@ -372,7 +498,9 @@ def read(path: str | Path, year: str) -> MunicipalBudget | None:
                     continue
                 if m := re.match(r"Type ([RE])\b", label):
                     side = {"R": "revenue", "E": "expense"}[m[1]]
-                if not amounts and (named_side := SIDE.match(label)):
+                if named_totals:
+                    side = ""
+                elif not amounts and (named_side := SIDE.match(label)):
                     side = "revenue" if named_side[1].upper().startswith("REV") else "expense"
                 if re.search(style.skip_row, label):
                     waiting, memo = None, "Included" in label
@@ -390,13 +518,14 @@ def read(path: str | Path, year: str) -> MunicipalBudget | None:
                     label = f"{account['fund']}{account['function']}{'.' if label[0] == '.' else ' '}{part['object']} {label[part.end():]}"
                     m = code.search(label)
                 here = [v for x, v in amounts if left < x <= right]
-                kind = "total" if TOTAL.search(label) else "line" if m else None
+                coded = style.name == "numbered-funds" and m and m.start() == 0  # its lines can be named "SALARY-TOTAL"
+                kind = "total" if TOTAL.search(label) and not coded else "line" if m else None
                 if here and re.search(style.uncoded, label):
                     line = Line(number, budget.lines[-1].fund if budget.lines else "", "", "", label, here[0], heading, side)
                     budget.lines.append(line)
                     stack.append((here[0], [line]))
                     continue
-                if kind is None and waiting is None and label in ("", department) and len(amounts) >= max(usual - 1, 2):
+                if kind is None and waiting is None and not named_totals and label in ("", department) and len(amounts) >= max(usual - 1, 2):
                     kind = "total"  # some totals carry no name, or only the department's
                 if kind and not (kind == "line" and m["object"] is None and not here):
                     if waiting and waiting[0] == "line":
@@ -418,14 +547,17 @@ def read(path: str | Path, year: str) -> MunicipalBudget | None:
                     budget.unread.append((number, whole))
                     continue
                 if kind == "line":
-                    mark = re.search(r"\b\d{4}\.\d{3} ([RE])\b", label)
-                    if mark:
+                    if (mark := MARK.search(label)) and not named_totals:
                         side = {"R": "revenue", "E": "expense"}[mark[1]]
                     if style.name == "dashed":  # only revenue has no department
                         side = "revenue" if m["function"] == "0000" else "expense"
                     if not here:  # a blank cell adds nothing
                         budget.blank.append((number, whole))
                         continue
+                    if style.name == "grouped-objects" and heading and m["object"]:  # the department is the heading above
+                        budget.names.setdefault(m["function"], heading)
+                    if coded and not here[0] and re.search(r"[A-Z]\d{4}(\.\d)? ·", label):
+                        continue  # the heading of an account, not an amount
                     line = Line(number, m["fund"], m["function"], m["object"] or "",
                                 label[m.end():].strip() if m.end() < len(label) else "", here[0], heading, side)
                     budget.lines.append(line)
@@ -438,6 +570,9 @@ def read(path: str | Path, year: str) -> MunicipalBudget | None:
                         continue  # a larger total of the same repeated lines
                     budget.totals.append(total)
                     _collapse(stack, total)
+                    if named_totals and total.matches and (named := SIDE_TOTAL.search(label)):
+                        for x in total.lines:
+                            x.side = {"Revenue": "revenue", "Expense": "expense"}[named[1]]
                     if repeated := _printed_before(budget.lines, total):
                         budget.lines = [x for x in budget.lines if not any(x is y for y in repeated)]
                         budget.repeated.append(total)
@@ -465,7 +600,7 @@ def _collapse(stack, total: Total) -> None:
         gap = abs(total.amount) - abs(running)  # some revenue totals print as negatives
         if gap == 0:
             best = i
-        elif abs(gap) <= ROUNDING and total.amount > 1000 and total.amount % 1 == 0 and near is None:
+        elif near is None and (abs(gap) <= ROUNDING and total.amount > 1000 and total.amount % 1 == 0 or abs(gap) <= CENTS):
             near = (i, gap)
     if best is None and near:
         best, total.off_by = near
@@ -485,6 +620,6 @@ def table(budget: MunicipalBudget):
 
     return pl.DataFrame([{
         "side": x.side, "fund": x.fund, "function": x.function, "object": x.object,
-        "department": budget.names.get(x.function, ""), "description": re.sub(r"^(- |[RE] )", "", x.description),
+        "department": budget.names.get(x.function, ""), "description": re.sub(r"^(- |[RE] )", "", re.sub(FLAGS, "", x.description) if budget.style == "numbered-funds" else x.description),
         "amount": float(x.amount), "page": x.page, **({"group": x.group} if x.group else {}),
     } for x in budget.lines], infer_schema_length=None)

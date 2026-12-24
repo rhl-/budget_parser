@@ -85,14 +85,15 @@
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-mount-vernon_2017_adopted_84398fdb.pdf",
   "layout": "lettered-funds",
   "verified": false,
-  "lines": 460,
+  "lines": 457,
   "problems": [
-   "page 70: TOTAL: printed 2,420,294 does not match the lines above it",
-   "page 70: V5031. 2,418,084 is in no total"
+   "42 accounts are printed on pages far apart, so they may be counted twice"
   ],
-  "totals": 60,
-  "problem_count": 2,
-  "notes": []
+  "totals": 59,
+  "problem_count": 1,
+  "notes": [
+   "fund V is left out, because it does not add up in the book itself (page 70: TOTAL: printed 2,420,294)"
+  ]
  },
  {
   "place": "city-of-mount-vernon",
@@ -1255,13 +1256,13 @@
   "lines": 962,
   "problems": [
    "page 193: unread row: Total: AUTO MECHANIC IV / 8 $76,167 $76,167 1 $76,167",
-   "page 185: DEPT DEPARTMENT TITLE GRADE 1/1/2018 Anniversary SALARY TOTAL TOTALS CODE A.1355 ASSESSOR ASSESSOR MGT: printed 115,285 does not match the lines above it",
    "page 189: Total Officers: EXECUTIVE LIEUTENANT: printed 148,407 does not match the lines above it",
-   "page 190: DEPT DEPARTMENT TITLE GRADE 1/1/2018 Anniversary SALARY TOTAL TOTALS CODE PATROLMAN: printed 110,831 does not match the lines above it",
-   "page 190: Total: ASSISTANT BUILDING INSPECTOR XIA /: printed 89,884 does not match the lines above it"
+   "page 190: Total: ASSISTANT BUILDING INSPECTOR XIA /: printed 89,884 does not match the lines above it",
+   "page 192: Total: SEWER MAINTENANCE FOREMAN IV /: printed 76,167 does not match the lines above it",
+   "page 193: Total: TREE TRIMMER III /: printed 72,721 does not match the lines above it"
   ],
-  "totals": 351,
-  "problem_count": 11,
+  "totals": 348,
+  "problem_count": 9,
   "notes": []
  },
  {
@@ -1272,17 +1273,15 @@
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-mamaroneck_2019_adopted_d359070d.pdf",
   "layout": "kvs",
   "verified": false,
-  "lines": 965,
+  "lines": 919,
   "problems": [
-   "page 188: DEPT DEPARTMENT TITLE GRADE 1/1/2019 Anniversary SALARY TOTAL TOTALS CODE A.1355 ASSESSOR ASSESSOR MGT: printed 118,340 does not match the lines above it",
-   "page 189: DEPT DEPARTMENT TITLE GRADE 1/1/2019 Anniversary SALARY TOTAL TOTALS CODE A.1680 CENTRAL DATA PROCESSING I.T. DIRECTOR MGT: printed 115,000 does not match the lines above it",
-   "page 192: DEPT DEPARTMENT TITLE GRADE 1/1/2019 Anniversary SALARY TOTAL TOTALS CODE B.1680 CENTRAL DATA PROCESSING I.T. DIRECTOR MGT: printed 115,000 does not match the lines above it",
-   "page 192: Total Officers: LIEUTENANT: printed 145,965 does not match the lines above it",
-   "page 193: Total: ASSISTANT BUILDING INSPECTOR XIA /: printed 91,502 does not match the lines above it"
+   "lists departments, but no line is marked as spending"
   ],
-  "totals": 339,
-  "problem_count": 14,
-  "notes": []
+  "totals": 329,
+  "problem_count": 1,
+  "notes": [
+   "fund V is left out, because it does not add up in the book itself (page 192: Total Officers: LIEUTENANT: printed 145,965; page 193: Total: ASSISTANT BUILDING INSPECTOR XIA /: printed 91,502; page 194: Total: SEWER MAINTENANCE FOREMAN IV /: printed 77,538)"
+  ]
  },
  {
   "place": "town-of-mamaroneck",
@@ -1313,8 +1312,8 @@
    "page 165: Total Dept 5130 CENTRAL GARAGE {578,801.48) {593,176.96) (605,640.00) {605,640.00): printed -651,549.00 does not match the lines above it",
    "page 202: Total Group 4 CONTRACTUAL EXPENSE: printed 92,050.00 does not match the lines above it"
   ],
-  "totals": 15,
-  "problem_count": 43,
+  "totals": 16,
+  "problem_count": 41,
   "notes": [
    "pages 17, 176: accounts listed without a column headed as adopted for this year; not read"
   ]
@@ -1482,20 +1481,18 @@
   "source": "https://www.northsalemny.gov/DocumentCenter/View/368/2025-Adopted-Town-Budget-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-north-salem_2025_adopted_7fe95e4a.pdf",
   "layout": "numbered-funds",
-  "verified": false,
-  "lines": 388,
-  "problems": [
-   "page 8: 010.1010.100 z s A10101 \u00b7 SALARY-TOTAL Town Board - Salaries: printed 77,884.69 does not match the lines above it",
-   "page 8: Total A1010 \u00b7 TOWN BOARD: printed 126,807.12 does not match the lines above it",
-   "page 15: 010.8010.130 z s A80101 \u00b7 SALARIES-TOTAL Salaries-Total: printed 66,395.85 does not match the lines above it",
-   "page 15: Total A8010 \u00b7 ZONING: printed 75,147.35 does not match the lines above it",
-   "page 16: Total A8160 \u00b7 REFUSE & GARBAGE: printed 851,146.88 does not match the lines above it"
-  ],
-  "totals": 85,
-  "problem_count": 39,
+  "verified": true,
+  "lines": 351,
+  "problems": [],
+  "totals": 79,
+  "problem_count": 0,
   "notes": [
-   "page 17: Expense Total:: the book prints 8,289,852.40, which is not what its lines add up to; the larger total they belong to is right",
-   "page 17: : the book prints 8,289,852.40, which is not what its lines add up to; the larger total they belong to is right"
+   "page 16: Total A8160 \u00b7 REFUSE & GARBAGE: printed total differs from its lines by $0.01",
+   "page 16: Total A9000 \u00b7 EMPLOYEE BENEFITS: printed total differs from its lines by $0.01",
+   "page 19: Total DA9000 \u00b7 EMPLOYEE BENEFITS: printed total differs from its lines by $0.01",
+   "page 20: Expense Total:: printed total differs from its lines by $0.01",
+   "fund 040 is left out, because it does not add up in the book itself (the book does not say which lines are revenue)",
+   "fund 061 is left out, because it does not add up in the book itself (the book does not say which lines are revenue)"
   ]
  },
  {
@@ -1505,21 +1502,15 @@
   "source": "https://www.northsalemny.gov/DocumentCenter/View/865/2026-FINAL-North-Salem-budget-12-31-25-Budget-totals-and-detail_",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-north-salem_2026_adopted_59c6572c.pdf",
   "layout": "numbered-funds",
-  "verified": false,
-  "lines": 409,
-  "problems": [
-   "page 10: unread row: 98 Total A1355 \u00b7 ASSESSMENT $ 229,945.44 $ 229,945.44 $ 240,300.40 $ 326,003.91 $ 85,703.51 35.7%",
-   "page 14: 235 Total A7110 \u00b7 PARKS: printed 121,675.56 does not match the lines above it",
-   "page 15: 270 Total A7550 \u00b7 CELEBRATIONS: printed 19,553.36 does not match the lines above it",
-   "page 19: 411 Expense Total:: printed 3,608,386.68 does not match the lines above it",
-   "page 19: 421 Revenue Total:: printed 8,383.00 does not match the lines above it"
-  ],
+  "verified": true,
+  "lines": 366,
+  "problems": [],
   "totals": 76,
-  "problem_count": 22,
+  "problem_count": 0,
   "notes": [
-   "page 9: 79 Total A1310 \u00b7 FINANCE: the book prints 168,589.71, which is not what its lines add up to; the larger total they belong to is right",
-   "page 17: 336 Expense Total:: the book prints 8,856,767.19, which is not what its lines add up to; the larger total they belong to is right",
-   "page 17: : the book prints 8,856,767.19, which is not what its lines add up to; the larger total they belong to is right"
+   "page 19: 411 Expense Total:: printed total differs from its lines by $0.01",
+   "fund 061 is left out, because it does not add up in the book itself (the book does not say which lines are revenue)",
+   "fund 064 is left out, because it does not add up in the book itself (the book does not say which lines are revenue)"
   ]
  },
  {
@@ -1529,19 +1520,14 @@
   "source": "https://www.northsalemny.gov/DocumentCenter/View/1097/2027-FINAL-Adopted-budget-12-12-26",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-north-salem_2027_adopted_ddc79cd3.pdf",
   "layout": "numbered-funds",
-  "verified": false,
-  "lines": 437,
-  "problems": [
-   "page 7: 48 Revenue Total:: printed 9,348,180.58 does not match the lines above it",
-   "page 17: : printed 9,344,430.58 does not match the lines above it",
-   "page 20: : printed 582,067.72 does not match the lines above it",
-   "page 21: 477 Revenue Total:: printed 582,067.72 does not match the lines above it",
-   "page 6: 0100599.000 404,120.00 is in no total"
-  ],
-  "totals": 82,
-  "problem_count": 40,
+  "verified": true,
+  "lines": 413,
+  "problems": [],
+  "totals": 79,
+  "problem_count": 0,
   "notes": [
-   "page 16: 319 Total A8810 \u00b7 CEMETERY: the book prints 73,357.07, which is not what its lines add up to; the larger total they belong to is right"
+   "page 16: 319 Total A8810 \u00b7 CEMETERY: the book prints 73,357.07, which is not what its lines add up to; the larger total they belong to is right",
+   "fund 061 is left out, because it does not add up in the book itself (the book does not say which lines are revenue)"
   ]
  },
  {
@@ -3310,7 +3296,7 @@
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-ossining_2014_adopted_ef021c5b.pdf",
   "layout": "kvs",
   "verified": false,
-  "lines": 998,
+  "lines": 1025,
   "problems": [
    "page 12: unread row: 001.0001.1235 VILLAGE OF OSSINING, NY FY 2014 ADOPTED BUDGET - 12",
    "page 14: unread row: VILLAGE OF OSSINING, NY FY 2014 ADOPTED BUDGET - 14",
@@ -3318,8 +3304,8 @@
    "page 22: unread row: 001.1110.0117 VILLAGE OF OSSINING, NY FY 2014 ADOPTED BUDGET - 22",
    "page 23: unread row: 001.1130.0100 VILLAGE OF OSSINING, NY FY 2014 ADOPTED BUDGET - 23"
   ],
-  "totals": 404,
-  "problem_count": 65,
+  "totals": 406,
+  "problem_count": 83,
   "notes": [
    "pages 190: accounts listed without a column headed as adopted for this year; not read"
   ]
@@ -3332,7 +3318,7 @@
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-ossining_2015_adopted_f9eb4e71.pdf",
   "layout": "kvs",
   "verified": false,
-  "lines": 982,
+  "lines": 1010,
   "problems": [
    "page 15: unread row: Total Division 000160 VILLAGE OF OSSINING, NY FY 2015 ADOPTED BUDGET - 15",
    "page 17: unread row: DEPT. INCOME VILLAGE - HOME OF & COMMUNITY OSSINING, NY FY 2015 ADOPTED BUDGET - 17",
@@ -3340,8 +3326,8 @@
    "page 19: unread row: LICENSES & PERMITS VILLAGE OF OSSINING, NY FY 2015 ADOPTED BUDGET - 19",
    "page 21: unread row: OTHER PUBLIC VILLAGE SAFETY OF AID OSSINING, NY 1,351.00 0.00 0.00 0.00 0.00 0.00 FY 2015 0.00 ADOPTED BUDGET 0.00 - 21 0.00%"
   ],
-  "totals": 424,
-  "problem_count": 199,
+  "totals": 427,
+  "problem_count": 216,
   "notes": [
    "page 31: Total Group 4 CONTRACTUAL EXPENSE: the book prints 212,596.00, which is not what its lines add up to; the larger total they belong to is right",
    "page 31: Total Dept 1410 VILLAGE CLERK: the book prints 212,596.00, which is not what its lines add up to; the larger total they belong to is right",
@@ -3358,7 +3344,7 @@
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-ossining_2016_adopted_d8d075e6.pdf",
   "layout": "kvs",
   "verified": false,
-  "lines": 996,
+  "lines": 1028,
   "problems": [
    "page 66: unread row: Total Division 000160 VILLAGE OF OSSINING, NY FY 2016 ADOPTED BUDGET - 66",
    "page 68: unread row: DEPT. INCOME VILLAGE - HOME OF & COMMUNITY OSSINING, NY FY 2016 ADOPTED BUDGET - 68",
@@ -3366,8 +3352,8 @@
    "page 70: unread row: LICENSES & PERMITS VILLAGE OF OSSINING, NY FY 2016 ADOPTED BUDGET - 70",
    "page 75: unread row: CONTRACTUAL VILLAGE - AUDITOR OF OSSINING, NY 1,180.00 0.00 0.00 0.00 0.00 0.00 FY 2016 0.00 ADOPTED BUDGET 0.00 - 75 0.00%"
   ],
-  "totals": 419,
-  "problem_count": 211,
+  "totals": 420,
+  "problem_count": 227,
   "notes": [
    "page 78: Total Group 4 CONTRACTUAL EXPENSE: the book prints 18,744.00, which is not what its lines add up to; the larger total they belong to is right",
    "page 79: MANAGER: the book prints 367,948.00, which is not what its lines add up to; the larger total they belong to is right",
@@ -3376,6 +3362,7 @@
    "page 207: Total Group 8 EMPLOYEE BENEFITS: the book prints 138,818.00, which is not what its lines add up to; the larger total they belong to is right",
    "page 207: Total Dept 9060 HOSPITAL & MEDICAL INSURANCE: the book prints 138,818.00, which is not what its lines add up to; the larger total they belong to is right",
    "page 207: Total Division 009000 EMPLOYEE BENEFITS: the book prints 306,569.00, which is not what its lines add up to; the larger total they belong to is right",
+   "page 244: 1. HIGHWAY & SIDEWALK PROJECT TOTALS: the book prints 293,465, which is not what its lines add up to; the larger total they belong to is right",
    "pages 5, 60, 159, 191: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
@@ -3387,7 +3374,7 @@
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-ossining_2017_adopted_d4b1efb3.pdf",
   "layout": "kvs",
   "verified": false,
-  "lines": 1035,
+  "lines": 1069,
   "problems": [
    "page 19: unread row: VILLAGE OF OSSINING, NY FY 2017 ADOPTED BUDGET - 19",
    "page 21: unread row: VILLAGE OF OSSINING, NY FY 2017 ADOPTED BUDGET - 21",
@@ -3395,8 +3382,8 @@
    "page 68: unread row: 001.1230.0411 VILLAGE OF OSSINING, NY FY 2017 ADOPTED BUDGET - 68",
    "page 69: unread row: 001.1325.0104 VILLAGE OF OSSINING, NY FY 2017 ADOPTED BUDGET - 69"
   ],
-  "totals": 406,
-  "problem_count": 100,
+  "totals": 417,
+  "problem_count": 127,
   "notes": [
    "page 124: Total Group 4 CONTRACTUAL EXPENSE: the book prints 32,500.00, which is not what its lines add up to; the larger total they belong to is right",
    "page 124: Total Dept 8140 STORM SEWERS: the book prints 109,604.00, which is not what its lines add up to; the larger total they belong to is right",
@@ -3437,15 +3424,16 @@
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-ossining_2020_adopted_17985245.pdf",
   "layout": "numbered-funds",
   "verified": false,
-  "lines": 0,
+  "lines": 3,
   "problems": [
    "page 246: 2. TOTAL VEHICLES & LARGE/HEAVY EQUIPMENT: printed 2,887,926 does not match the lines above it",
+   "page 247: Comprehensive Plan Update ($300,000 total) 005 8020.200.2196: printed 300,000 does not match the lines above it",
    "page 250: 5. TOTAL WATER IMPROVEMENTS: printed 41,777,597 does not match the lines above it",
    "page 250: 6. TOTAL SEWER IMPROVEMENTS: printed 47,500 does not match the lines above it",
-   "only 0 lines found under a heading that says adopted"
+   "page 247: 0051620.200 25,000 is in no total"
   ],
-  "totals": 3,
-  "problem_count": 4,
+  "totals": 4,
+  "problem_count": 8,
   "notes": [
    "pages 244, 245: accounts listed without a column headed as adopted for this year; not read"
   ]
@@ -3635,11 +3623,20 @@
   "file": "village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf",
   "source": "https://www.pelhammanor.gov/DocumentCenter/View/562/2022-23-Adopted-Budget---VPM-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf",
-  "layout": null,
+  "layout": "grouped-objects",
   "verified": false,
-  "lines": 0,
+  "lines": 21,
   "problems": [
-   "no known layout"
+   "page 11: unread row: TotaL JZO,ZJV 347 ,000 361,400 361,400",
+   "page 15: unread row: Total 2,493,351 2,729,141 2,684,069 2,684,069",
+   "page 11: Total: printed 750 does not match the lines above it",
+   "page 12: Total: printed 92,000 does not match the lines above it",
+   "page 12: Total: printed 7,500 does not match the lines above it"
+  ],
+  "totals": 18,
+  "problem_count": 29,
+  "notes": [
+   "pages 10, 16, 17, 19, 21, 23, 24, 26, 27, 28, 29: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -3648,11 +3645,18 @@
   "file": "village-of-pelham-manor_2023-24_adopted_c43906f8.pdf",
   "source": "https://www.pelhammanor.gov/DocumentCenter/View/563/2023-24-Adopted-Budget---VPM-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pelham-manor_2023-24_adopted_c43906f8.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "grouped-objects",
+  "verified": true,
+  "lines": 105,
+  "problems": [],
+  "totals": 49,
+  "problem_count": 0,
+  "notes": [
+   "page 13: *TOTAL GENERAL GOVT*: printed total differs from its lines by $1",
+   "page 17: TOTAL TRANSPORTATION: printed total differs from its lines by $1",
+   "page 20: TOTAL COMMUNITY SVCS: printed total differs from its lines by $1",
+   "page 21: GRAND TOTAL GENERAL FUND APPROPRIATIONS: printed total differs from its lines by $1",
+   "pages 26, 27, 28, 29: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -3661,11 +3665,21 @@
   "file": "village-of-pelham-manor_2024-25_adopted_08fa704b.pdf",
   "source": "https://www.pelhammanor.gov/DocumentCenter/View/586/2024-25-Adopted-Budget---VPM-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pelham-manor_2024-25_adopted_08fa704b.pdf",
-  "layout": null,
+  "layout": "grouped-objects",
   "verified": false,
-  "lines": 0,
+  "lines": 99,
   "problems": [
-   "no known layout"
+   "page 14: *TOTAL GENERAL GOVT*: printed 1,736,342 does not match the lines above it",
+   "page 22: GRAND TOTAL GENERAL FUND APPROPRIATIONS: printed 19,544,744 does not match the lines above it",
+   "page 14: A1680.2 6,000 is in no total",
+   "page 14: A1680.4 64,750 is in no total"
+  ],
+  "totals": 49,
+  "problem_count": 4,
+  "notes": [
+   "page 18: TOTAL TRANSPORTATION: printed total differs from its lines by $1",
+   "page 21: TOTAL COMMUNITY SERVICES: printed total differs from its lines by $1",
+   "pages 28, 29, 30, 31, 32: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -3674,11 +3688,17 @@
   "file": "village-of-pelham-manor_2025-26_adopted_19112d72.pdf",
   "source": "https://www.pelhammanor.gov/DocumentCenter/View/870/2025-26-Adopted-Budget---VPM-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pelham-manor_2025-26_adopted_19112d72.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "grouped-objects",
+  "verified": true,
+  "lines": 104,
+  "problems": [],
+  "totals": 49,
+  "problem_count": 0,
+  "notes": [
+   "page 17: TOTAL TRANSPORTATION: printed total differs from its lines by $1",
+   "page 20: TOTAL COMMUNITY SERVICES: printed total differs from its lines by $1",
+   "page 21: GRAND TOTAL GENERAL FUND APPROPRIATIONS: printed total differs from its lines by $1",
+   "pages 27, 28, 29, 30, 31: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -3687,11 +3707,15 @@
   "file": "village-of-pelham-manor_2026-27_adopted_b4f40067.pdf",
   "source": "https://www.pelhammanor.gov/DocumentCenter/View/1118/2026-27-Adopted-Budget---VPM-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pelham-manor_2026-27_adopted_b4f40067.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "grouped-objects",
+  "verified": true,
+  "lines": 104,
+  "problems": [],
+  "totals": 50,
+  "problem_count": 0,
+  "notes": [
+   "page 24: GRAND TOTAL GENERAL FUND APPROPRIATIONS: printed total differs from its lines by $1",
+   "pages 30, 31, 32, 33, 34: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -3884,12 +3908,19 @@
   "file": "village-of-rye-brook_2023-24_adopted_91c55267.pdf",
   "source": "https://storage.googleapis.com/proudcity/ryebrookny/2024/04/Adopted-Budget-FY-2023-2024.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-rye-brook_2023-24_adopted_91c55267.pdf",
-  "layout": null,
+  "layout": "online-book",
   "verified": false,
   "lines": 0,
   "problems": [
-   "no known layout"
-  ]
+   "page 29: unread row:  101-1010-199",
+   "page 29: unread row:  101-1230-110",
+   "page 29: unread row:  101-1230-170",
+   "page 29: unread row:  101-1230-175",
+   "page 29: unread row:  101-1325-110"
+  ],
+  "totals": 2,
+  "problem_count": 1113,
+  "notes": []
  },
  {
   "place": "village-of-rye-brook",
@@ -3923,12 +3954,13 @@
   "file": "village-of-rye-brook_2026-27_adopted_64924eaa.pdf",
   "source": "https://storage.googleapis.com/proudcity/ryebrookny/2026/06/facfb0ff-2026-2027-adopted-budget.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-rye-brook_2026-27_adopted_64924eaa.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
-  ]
+  "layout": "online-book",
+  "verified": true,
+  "lines": 353,
+  "problems": [],
+  "totals": 2,
+  "problem_count": 0,
+  "notes": []
  },
  {
   "place": "village-of-scarsdale",
@@ -3973,19 +4005,14 @@
   "source": "https://www.tuckahoe.gov/DocumentCenter/View/250/FYE-2011-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-tuckahoe_2011_adopted_7922469c.pdf",
   "layout": "lettered-funds",
-  "verified": false,
-  "lines": 308,
-  "problems": [
-   "page 24: : printed 500,000 does not match the lines above it",
-   "page 24: L2082. 8,000 is in no total",
-   "page 24: L2410. 5,000 is in no total",
-   "page 24: L2770. 1,500 is in no total",
-   "page 24: L3840. 2,000 is in no total"
-  ],
-  "totals": 47,
-  "problem_count": 6,
+  "verified": true,
+  "lines": 278,
+  "problems": [],
+  "totals": 46,
+  "problem_count": 0,
   "notes": [
-   "page 12: : printed total differs from its lines by $1"
+   "page 12: : printed total differs from its lines by $1",
+   "fund L is left out, because it does not add up in the book itself (page 24: : printed 500,000)"
   ]
  },
  {

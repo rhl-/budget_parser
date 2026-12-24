@@ -1,0 +1,352 @@
+side,fund,function,object,department,description,amount,page,file
+expense,010,1010,100,"",A10101 · SALARY-TOTAL Town Board - Salaries,77884.69,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1010,400,"",A10104 · CONTRACTUAL Town Board - Contractual,30000.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1010,404,"",A101048 · COMMITTEE CONTRACTUAL Town Board - Committee Contr,7500.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1010,407,"",A101047 · OEM Contractual Town Board - OEM Contractual,4000.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1010,436,"",A101046 · OEM Coordinator Town Board - OEM Coordinator,7422.43,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1110,100,"",A11101 · JUSTICES (2) Justices (2),83269.36,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1110,120,"",A111011 · COURT CLERK I Court Clerk I,84826.45,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1110,121,"",A111012 · INTERIM CLERK II Interim Clerk Ii,53590.74,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1110,150,"",A111014 · TEMP CLERK Temp_Clerk,10000.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1110,151,"",A111044 · SPECIAL PROSECUTOR/POLICE V&T Prosecutor/Police V&T - V&T,18500.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1110,400,"",A11104 · CONTRACTUAL Contractual,29000.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1110,462,"",A111041 · Education Education,2000.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1220,100,"",A12201 · SUPERVISOR Supervisor,104128.4,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1220,120,"",A122011 · DEPUTY SUPERVISOR Deputy Supervisor,4000.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1220,130,"",A122012 · CONF SECRETARY Conf Secretary,87401.79,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1220,131,"",A122015 · Supervisor/HR Stipend Grant Stipend,5000.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1220,132,"",A122016 · CSC Stipend CSC Stipend,5238.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1220,140,"",A122013 · INTERIM TYPIST Interim Typist,68999.34,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1220,450,"",A12204 · CONTRACTUAL Contractual,3000.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1310,100,"","A13101 · SALARIES, Director Salaries, Bookkeeper",133970.59,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1310,406,"",A131041 · CONTRACTUAL-OTHER Contractual-Other,600.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1310,430,"",A13104 · CONTRACTUAL-ACCTG Contractual-Acctg,2000.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1320,431,"",A13204 · CONTRACTUAL Contractual,27500.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1320,432,"",GASB 75 REPORT GASB 75,4499.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1330,100,"",A13301 · RECEIVER OF TAXES Receiver of Taxes,91368.57,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1330,120,"",A133012 · DEPUTY RECEIVER Receiver,27716.16,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1330,121,"",A133011 · DEPUTY RECEIVER-STIPEND Deputy Receiver-Stipend,1000.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1330,123,"",A133013 · Part time RECEIVER,27000.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1330,450,"",A13304 · CONTRACTUAL Contractual,5500.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1355,100,"",A13551 · ASSESSOR Assessor,145307.25,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1355,120,"",A135511 · ASSESSMENT CLERK Assessment Clerk,67474.95,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1355,400,"",A13554 · CONTRACTUAL Contractual,25000.0,9,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1355,436,"",A135513 · BOARD OF REVIEW Board of Review,1318.2,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1355,462,"",A13555 · Education Education,1200.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1410,100,"",A14101 · TOWN CLERK Town Clerk,99064.03,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1410,120,"",A141012 · DEP CLERK Interm Dep Clerk,62096.81,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1410,121,"",A141011 · DEPUTY CLERK-STIPEND Deputy Clerk-Stipend,3000.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1410,400,"",A14104 · CONTRACTUAL Contractual,2000.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1420,431,"",A14204 · CONTRACTUAL-BASE FEE Contractual - Base Fee,78000.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1420,432,"",A142041 · CONTRACTUAL-SUPPLEMENTAL Spec Coun,2000.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1420,433,"",A142044 · SPEC COUNSEL Spec Counsel,25000.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1440,430,"",A14404 · CONTRACTUAL Contractual,35000.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1450,150,"",A14501 · SALARIES for CLERKS Salaries,4500.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1450,400,"",A14504 · SALARIES (County Tax) Contractual,22982.39,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1460,450,"",A14604 · CONTRACTUAL Contractual,3000.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,100,"",New Position Maintenance Director,29952.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,140,"",A16201 - Salaries Salaries,18543.2,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,150,"",New Position Seasonal Employ,9600.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,200,"",A16202 - Equipment Equipment,7000.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,400,"",A16204 · CONTRACTUAL Contractual,10000.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,405,"",A162048 . WATER Bottled water,3000.0,10,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,410,"",A162041 · PHONE Phone,0.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,411,"",A162042. LIGHT Light,32000.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,412,"",A162043. HEAT Heat,24000.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,451,"",A162044 .Contractual cleaning Contractual Cleaning,13200.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,452,"",A162046 · COPIERS Copiers,12800.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,453,"",A162047 · Maintenance Maintenance,12000.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1620,454,"",A162045 · Snow Removal Sidewalks Town Hall Water system,13000.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1660,422,"",A16604 · CONTRACTUAL Contractual,2150.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1670,403,"",Central Mailing - Other,14000.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1680,200,"",A16802 · EQUIPMENT -HARDWARE Equipment -hardware,19000.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1680,201,"",A168021 · EQUIPMENT-SOFTWARE Equipment-software,88423.04,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1680,450,"",A16804 · CONTRACTUAL Contractual Services,82764.09,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1680,451,"",New - from computer worksheet Internet,18658.68,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1680,452,"",New - from computer worksheet Phones,11892.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1900,420,"","A1910.4 · INSURANCE, UNALLOCATED Insurance, Unallocated",168572.75,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1900,425,"",A19804 · MTA PAYROLL TAX MTA PAYROLL TAX,11250.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1900,444,"",A19504 · TAXES ON TOWN PROPERTY Taxes on Town Property,25000.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1900,460,"","A19204 · DUES, MUN. ASSOC Dues, Mun. Assoc",8000.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1930,424,"",A19304 · JUDGEMENTS & CLAIMS Judgements & Claims,3000.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,1990,429,"",A19904 · CONTINGENCY Contingency,58000.0,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3120,100,"",A31201 · CHIEF OF POLICE Chief of Police,58627.82,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3120,140,"",A312012 · PATROL Patrol,559646.66,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3120,150,"",A312013 · SECY-PT Secy-PT,5953.24,11,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3120,200,"",A31202 · EQUIPMENT Equipment,27000.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3120,400,"",A31204 · CONTRACTUAL Contractual,20000.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3120,411,"",A32204.2 POLICE TELECOMMUNICATIONS Police Telecommunications,6350.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3120,413,"",A32204.3 VEHICLE MAINTENANCE Police Vehicle Maintenace,7000.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3120,481,"",A32204.1 POLICE CAR FUEL Police Car Fuel,13000.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3310,450,"",A33104 · CONTRACTUAL Contractual,300.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3510,100,"",A35101 · SALARIES-CONTROL OFF SALARIES-CONTROL OFF,2612.5,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3510,224,"",A35102 · Equipment Equipment,100.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3510,436,"",A351041 · Animal Hospital Animal Hospital,1250.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3510,450,"",A35104 · CONTRACTUAL Dog Control Contractual,2000.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3620,100,"",A36201 · BLDG INSP/ZEO Bldg Insp/ZEO,113290.18,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3620,120,"",A362014 · ASSISTANT BLDG INSPECTOR Assistant Bldg Inspector,67750.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3620,130,"",A362012 · OFFICE ASSISTANT Assistant,71425.08,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3620,141,"",A3620141 · CODE ENFORCEMENT OFFiCER Code Enforcement Officer,12000.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3620,400,"",A36204 · CONTRACTUAL Contractual,4200.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,3620,462,"",A362045 · Education Education,1000.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,4020,100,"",A402042 · REG VITAL STATS-DEATH REG VITAL STATS-DEATH,5000.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,4020,451,"",A402044 · AMBULANCE CORPS.-OPTG Ambulance Corps.-Optg,209063.83,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,4020,452,"",A402047 · ADVANCED LIFE SUPPORT-CONTROL Advanced Life Support Support,182796.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,4020,453,"",A402049 · AMBULANCE CORPS.- PER DIEM Ambulance Corps - Per Diem St,165518.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5010,100,"",A50101 · SUPERINTENDENT SUPERINTENDENT,115271.19,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5010,120,"",A501011 · DEPUTY SUPT - STIPEND Deputy Supt - Stipend,4000.0,12,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5010,130,"",A501012 · CLERK Clerk,70255.35,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5132,401,"",A51324 · CONTRACTUAL Contractual,30000.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5132,410,"",A513241 · PHONE/LIGHT/HEAT Phone,0.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5132,412,"",Electric,12500.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5132,413,"",Heat,7000.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5132,414,"",Natural Gas,4500.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5182,412,"",A51822 · MAINTENANCE Use,2750.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5182,471,"",A51824 · USE Maintenance,3000.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5650,100,"",A56501 · PERSONAL SERVICES-ENF PERSONAL SERVICES-SUPT.,8782.77,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5650,140,"",A565011 · PERSONAL SERVICES-SPT. Personal Services/Maint,18543.2,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5650,400,"",A565012 · PERSONAL SERVICES-MAINT Contractual,42120.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5650,410,"",A56504 · MAINTENANCE Maintenance,19500.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5650,412,"",A565045 · LIGHTING-CF Lighting-CF,3500.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,5650,440,"",A565041 · PAID TO NYC-LEASE Paid to NYC - Lease,48333.33,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,6772,140,"",A677211 · Delivery-Salary Salary,13659.82,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,6772,450,"",A67724 · PROG NUTRITION Program Nutrition,18500.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,6772,451,"",A677241 · Sr.Nut.Meal Del.Mile SR NUTR MEAL DELIVERY-MILEA,7500.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7110,100,"",A71101 · SALARY Salaries,14976.27,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7110,150,"",A711011 · SALARIES-MAINT Salaries-MAINT,75000.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7110,204,"",A71102 - Equipment Equipment,6000.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7110,400,"",A71104 · CONTRACTUAL Contractual,15000.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7110,433,"",A711045 - ENGINEERING Engineering,0.0,13,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7140,100,"",A71401 · SALARY-SUPT SALARY-SUPT,107635.08,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7140,120,"",A71401.4 · RECREATION ASSISTANT Recreation Assistant,64046.47,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7140,121,"",A71401.41 · RECREATION ASSISTANT II Recreation Assistant II,23420.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7140,130,"",Recreation Attendent I and II Recreation Attendent,11830.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7140,150,"",A71404.6 · Recording Secretary REC Meeting Minutes Recording Secretary REC Meeti,1500.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7140,151,"",A71404.4 · SEASONAL EMPLOY Seasonal Employ,9089.6,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7140,152,"",A71404.7 · Lighting Soundtech 3 Owens Lighting Soundtech 3 Owens,13520.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7140,225,"",A71404.2 · Equipment Equipment,3000.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7140,400,"",A71404.3 · CONTRACTUAL Contractual,52379.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7140,406,"",A71404.1 · Recreation Planning Recreation Planning,2000.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7140,436,"",A71404.5 · Programs Programs,18000.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7310,100,"",Salaries-Director,0.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7310,150,"",A731011 · SALARIES-OTHER Salaries_Other,210000.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7310,152,"",A73104 · CONTRACTUAL Seasonal Employ,112387.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7310,401,"",A731043 · MT. LAKES DAY CAMP Mt. Lakes Day Camp,0.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7310,430,"",A731045 - Summer programs other Contractual,0.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7310,435,"",A731042 · CONTRACTUAL-CLEANING Contractual-Cleaning,7000.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7410,225,"",Generator,0.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7410,451,"",A74104 · CONTRACTUAL Contractual,437750.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7510,100,"",A75101 · SALARIES Salaries,2924.83,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7510,221,"",A75102 · EQUIPMENT Equipment,600.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7510,450,"",A75104 · CONTRACTUAL Contractual,1500.0,14,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7520,404,"",A75204 · CONTRACTUAL CONTRACTUAL,2000.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7550,400,"",A75504 · CONTRACTUAL Celebrations,1200.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7550,404,"",Contractual,1200.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7620,152,"",A762011 · SALARY-PT DRIVER Pt Driver,8000.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7620,400,"",A76204 · CONTRACTUAL Contractual,4500.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7620,401,"",New Programs,18000.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,7620,402,"",New Events,2000.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8010,130,"",A80101 · SALARIES-TOTAL Salaries-Total,66395.85,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8010,141,"","A80102 - SALARIES CMTE SECRETARY Salary, CMTE Secretary",5251.5,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8010,400,"",A80104 · CONTRACTUAL Contractual,3500.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8020,100,"",A802011 · PLANNING BOARD CHAIR Planning Board Chair,2939.63,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8020,140,"",A80201 · SALARIES-SECRETARY Salaries-Secretary,72502.02,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8020,221,"",A80202 · EQUIPMENT Equipment,300.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8020,400,"",A80204 · CONTRACTUAL Contractual,1500.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8020,430,"",A802041 · CONSULTS/PLANNING Consultants/Planning,9000.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8020,431,"",A802042 · SPECIAL PROJECTS Special Projects,9000.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8020,433,"",A802044 · PLANNING-LEGAL FEES CAC Legal Fees,2999.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8090,433,"",A80914 · CONTRACTUAL Contractual,1500.0,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8160,453,"",A810645 - GARBAGE - BUSINESS Curbside/Bulk Pick Up,49196.53,15,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8160,456,"",A816041 · GARBAGE - RESIDENTIAL Garbage,590358.53,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8160,457,"",A816043 · RECYCLING and Monthly Pickup Recycling,182388.79,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8160,458,"",A816044 · CONTAINER AT HIGHWAY Container at Highway,12463.12,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8160,459,"",A816046 Bulk Pickup Bulk pick Up,16739.9,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8810,100,"",A88101 · SALARY-SUPERINT SALARY-SUPT,8725.08,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8810,130,"",A881012 · SALARY-CLERK Salary - Clerk,5191.31,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8810,140,"",A881011 · SALARY MAINTENANCE Salary - Maintenance,45000.0,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,8810,450,"",A88104 · CONTRACTUAL Contractual,5500.0,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9010,801,"",P A90108 · RETIRE.STATE Retire State,252387.17,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9010,802,"",P A90158 · RETIRE P/F Retire P/F,25018.25,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9020,801,"",SSMC A90308 · SOCIAL SECURITY Social Security,175121.0,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9020,802,"",SSMC A903085 · MEDICARE TAX Medicare Tax,40955.0,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9020,803,"",A903086 · MEDICARE Part B Health Medicare Part B Reimbursemen,46416.84,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9020,804,"",A90408 · WORK COMP Work Comp,29000.0,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9020,805,"","A90608 · INSURANCE, HEALTH Insurance, Health",656918.07,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9020,806,"","A906085 · INSURANCE, DENTAL Insurance, Dental",49000.0,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9020,807,"","A906086 · INSURANCE, OPTICAL Insurance, Optical",4500.0,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9020,808,"","A906087 · INSURANCE, PAYMENT IN LIEU Insurance, Payment in Lieu",20000.0,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9020,810,"",LB A906088 · LONGEVITY BONUS Longevity Bonus,9755.2,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9030,801,"",A90101 · COMPENSATED ABSENCES Compensated Absences,11592.0,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9710,602,"",A97406 · BOND PRINCIPAL Bond Principal,208880.0,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9710,701,"",Bond Interest,0.0,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9710,702,"",A97407 · BOND INTEREST Bond Interest,63046.48,16,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9730,601,"",A97306 - BAN Principal Ban Principal,42500.0,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9730,701,"",A97307 · BAN INTEREST Ban Interest,29089.0,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9760,701,"",A97607 · TAN INTEREST Tan Interest,5000.0,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9785,601,"",A97854 - Installed Purchase Principal Installment Purchase- Principal,58500.0,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,010,9901,901,"",9901901 Interfund Expense Interfund Expense,0.0,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,1980,400,"",19804 · MTA Payroll Tax MTA Payroll Tax,3427.2,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5110,140,"",s 51101 · SALARIES-REGULAR Salaries-Regular,832972.26,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5110,150,"",s 511013 · SALARIES-SUMMER Salaries-SUMMER,22000.0,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5110,160,"",s 511011 · SALARIES-OT Repairs Salaries-OT,9000.0,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5110,170,"",LB 511012 · LONGEVITY Longevity,20346.14,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5110,400,"",5110.4 · CONTRACTUAL Contractual,119000.0,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5110,481,"",5110.41 · FUEL Fuel - Gasoline,70000.0,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5112,200,"",51122 · ROAD IMPROVEMENTS Road Improvements,470000.0,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5120,140,"",s 51201 · SALARIES Salaries,0.0,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5120,400,"",51204 · CONTRACTUAL Contractual,0.0,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5130,140,"",s 51301 · SALARIES Salaries,107348.8,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5130,160,"",513011 · SALARIES-OT Salaries OT,1500.0,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5130,200,"",51302 · EQUIPMENT Equipment,51300.0,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5130,401,"",51304 · CONTRACTUAL Contractual,120000.0,18,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5140,150,"",s 51401 · SALARIES Salaries,37086.4,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5140,401,"",51404 · CONTRACTUAL Contractual,7000.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5140,460,"",514045 · Risk Mgt./OSHA Training Risk Mgt./OSHA Training,5500.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5142,151,"",s 51421 · SALARIES-REGULAR Salaries-REGULAR,35530.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5142,161,"",s 514211 · SALARIES-OT Salaries-OT,180001.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5142,400,"",51424 · CONTRACTUAL Contractual,182500.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5142,401,"",IS THIS WANTED? General Supplies,0.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5142,402,"",Equip Parts,6145.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5142,403,"",Salt & Sand,10474.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,5142,404,"",Water for Brining,500.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,9010,801,"",p 90108 · STATE RETIREMENT State Retirement,113391.34,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,9020,801,"",ssmc 90308 · SOCIAL SECURITY Social Security,84124.14,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,9020,802,"",ssmc 903085 · MEDICARE TAX Medicare Tax,19674.19,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,9020,803,"",h 903086 · MEDICARE Part B Health Medicare Part B Reimbursemen,28283.16,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,9020,804,"",90408 · WORKERS COMP Workers Comp,55000.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,9020,805,"",h 90608 · HEALTH INS Health Ins,399739.01,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,9020,806,"",h 906085 · DENTAL INS Dental Ins,15000.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,9020,807,"",h 906086 · OPTICAL INS Optical Ins,1500.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,9710,602,"",b 97406 · BOND PRINCIPAL Bond Principal,125670.0,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,020,9710,702,"",b 97407 · BOND INTEREST Bond Interest,41036.98,19,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,030,5182,412,"",CFLD51824 · STREET LIGHTING (NYSE&G) Street Lighting,8383.0,20,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,031,1930,425,"",Judgements & Claims,0.0,20,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,031,5182,412,"",PLD51824 · STREET LIGHTING Street Lighting,5001.0,20,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,050,8110,436,"",District Operators,94188.78,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,050,8110,451,"",Plsd Bond Costs,9062.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,050,8130,410,"",Telephone,2700.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,050,8130,411,"",Internet,2000.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,050,8130,412,"",Electricity,49000.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,050,8130,415,"",Fuel,9000.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,050,8130,421,"",Insurance,18000.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,050,8130,453,"",Testing,6111.22,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,050,8130,455,"",Contractual in Plant,73000.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,050,8130,456,"",Contractual in Distribution Syst,74000.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,050,9780,605,"",NYS EFC Bond Principal,258744.5,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8310,401,"",Supplies,400.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8310,421,"",Insurance,500.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8310,436,"",District Operators,12500.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8310,452,"",Consumer confidence reports,400.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8310,455,"",Administration Other,300.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8320,405,"",Improvements,7271.85,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8320,412,"",Electricity,5000.0,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8320,433,"",Engineer,1500.0,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8320,436,"",Nyc Rent,1400.0,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8320,451,"",Pump Service,3000.0,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8320,452,"",Improvements Distribution,35000.0,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8320,473,"",Meter Service,2700.0,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8330,407,"",Chemical Purchases,850.0,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,8330,453,"",Testing,3500.0,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,9710,602,"",Bond Principal,18440.0,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,9710,702,"",Bond Interest,11938.15,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,9730,701,"",Ban Interest,5000.0,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,060,9795,609,"",Gen Fund Loan,10000.0,23,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,062,8310,406,"",Administration-Other,350.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,062,8310,421,"",Insurance,500.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,062,8310,436,"",District Operators,12500.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,062,8310,451,"",Consumer Confidence Report,350.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,062,8320,405,"",Improvements,15000.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,062,8320,412,"",Electricity,4700.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,062,8320,451,"",Pump Service,5134.2,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,062,8320,473,"",Improvements & Repairs,4000.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,062,8330,407,"",Chemical Purchases,6783.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,062,8330,453,"",Testing,2100.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,062,9710,602,"",Bond Principal,8610.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,062,9710,702,"",Bond Interest,1282.6,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,063,8310,421,"",Insurance,500.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,063,8310,436,"",District Operators,12500.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,063,8310,451,"",Consumer Confidence Report,1000.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,063,8320,405,"",Tools and Machinery,6000.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,063,8320,412,"",Electricity,2500.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,063,8320,451,"",Pump Service,3000.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,063,8320,452,"",Improvents in Distribution Syst,10100.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,063,8330,407,"",Chemical Purchase,300.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,063,8330,453,"",Testing,4000.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,063,9710,702,"",Bond Interest,1500.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,063,9730,601,"",Ban Principal,3500.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,063,9795,609,"",Payback of MPR,5912.51,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,064,8310,401,"",Office Supplies,350.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,064,8310,421,"",Insurance,1000.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,064,8310,436,"",District Operators,12500.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,064,8310,451,"",Consumer Confidence Report,380.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,064,8320,405,"",Merge tools and amchinery into Improv. and repair Tools and Machinery,20000.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,064,8320,412,"",Electricity,6000.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,064,8320,433,"",Engineering,6000.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,064,8320,451,"",Pump Service & Repair,5690.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,064,8330,407,"",Chemical Purchases,600.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,064,8330,453,"",Testing,3000.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,064,9785,609,"",Payback of Legal Expense,5000.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+expense,064,9795,609,"",Payback of MPR,2500.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,0599,000,"",A0599 APPROPRIATED FUND BALANCE,343839.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,1001,000,"",A1001 · REAL PROPERTY TAXES,4916538.2,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,1090,000,"",A1090 · INT & PENALITIES,72919.8,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,1120,000,"",A1120 · SALES TAXES,1381615.4,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,1170,000,"",A1170 · FRANCHISE FEE,111000.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,1255,000,"",A1255 · TOWN CLERK (R),2500.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,1520,000,"",A1520 · POLICE FEES,1500.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,1550,000,"",A1550 · DOG CONTROL FEES,50.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,1560,000,"",A1560 · REGISTRAR FEES Change to 1603.000,5000.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,1720,000,"",A1720 · PARK FEE/CROTON FALLS,145000.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2001,000,"",A2001 · PARKS/RECREATION GENERAL,70000.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2002,000,"",A2001.1 · PARKS/RECREATION CAMP,339000.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2110,000,"",A2110 · ZONING BOARD FEES,6000.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2115,000,"",A2115 · PLANNING BOARD FEES,1600.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2191,000,"",A2191 · CEMETERY SERVICES,5000.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2401,000,"",A2401 · INTEREST,230000.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2544,000,"",A2544 · DOG LICENSES,2500.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2550,000,"",A2550 · WETLAND PERMITS,500.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2555,000,"",A2555 · BLDGS & ALT,260000.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2610,000,"",A2610 · FINES/FOR BAIL,191850.0,7,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2650,000,"",Street Openings,100.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2665,000,"",A2665 · SALE OF EQUIPMENT,1500.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2705,000,"",A2705 · DONATIONS,3000.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,2770,000,"",A2770 · UNCLASSIFIED,25.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,3001,000,"",A3001 · NYS REV SHARING,20315.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,3005,000,"",A3005 · MORTGAGE TAX,150000.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,3006,000,"",A3006 - COUNTY and MUNICIPAL GRANTS,0.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,010,5031,000,"",A5031· Interfund Revenue,28500.0,8,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,020,0599,000,"",DA5999 · APPROP FUND BALANCE Appop Fund Balance,276139.41,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,020,1001,000,"",DA1001 · PROPERTY TAXES Property Taxes,2560540.22,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,020,2300,000,"",DA2300 · SV OTHER GOVTS SV Other Govts,185370.0,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,020,2401,000,"",DA2401 · INTEREST Interest,2500.0,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,020,2650,000,"",DA2650 · SALE OF SCRAP & EXCESS MATERIAL Sale of Scrap & Excess Material,1500.0,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,020,2665,000,"",DA2665 · SALE OF EQUIPMENT Sale of Equipment,13000.0,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,020,2701,000,"",DA2701 · REFUND/PRIOR YEAR Refund/Prior Year,5000.0,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,020,2706,000,"",Grants from Local Government,0.0,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,020,3501,000,"",DA3501 · CHIPS State Revenue - CHIPS,131000.0,17,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,030,1001,000,"",CFLD1001 - REAL PROPERTY TAXES Real Property Taxes,8333.0,20,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,030,2401,000,"",CFLD1002 - Interest Interest,50.0,20,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,031,1001,000,"",PLD1001 - REAL PROPERTY TAXES Real Property Taxes,5000.0,20,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,031,1090,000,"",Penalty & Interest Income,0.0,20,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,031,2401,000,"",PLD1002 - Interest Interest,1.0,20,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,050,1001,000,"",Real Property Taxes,267806.5,21,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,050,1081,100,"",Dep Revenue,140000.0,21,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,050,1081,200,"",Southeast,20000.0,21,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,050,2122,000,"",Sewer Charges - O & M,158000.0,21,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,050,2401,000,"",Interest,10000.0,21,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,060,1001,000,"",Real Property Taxes,65000.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,060,2140,000,"",Water Charges,54200.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,060,2148,000,"",Penalties,100.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,060,2401,000,"",Interest,400.0,22,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,062,1001,000,"",Real Property Taxes,37291.8,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,062,2140,000,"",Water Charges,23608.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,062,2148,000,"",Penalties,10.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,062,2401,000,"",Interest,400.0,25,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,063,1001,000,"",Real Property Taxes,25462.51,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,063,2140,000,"",Water Charges,25000.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,063,2148,000,"",Penalties,50.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,063,2401,000,"",Interest Earnings,300.0,26,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,064,1001,000,"",Real Property Taxes,28000.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,064,2140,001,"",Water Charges,35000.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf
+revenue,064,2401,000,"",Interest,20.0,27,town-of-north-salem_2025_adopted_7fe95e4a.pdf

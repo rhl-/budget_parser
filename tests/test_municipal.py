@@ -136,6 +136,8 @@ def test_published_budgets_balance_or_say_why():
     # Funds whose revenue page, tax levy or use of savings is not among the lines read.
     known = {("city-of-mount-vernon", "A"), ("city-of-mount-vernon", "V"), ("village-of-pleasantville", "A"),
              ("village-of-tuckahoe", "L"), ("village-of-ossining", "011"), ("village-of-briarcliff-manor", "V"),
+             ("town-of-north-salem", "063"),  # the 2026 book's own totals differ by $693
+             ("village-of-pelham-manor", "A"),  # the levy and the use of savings are only on the summary page
              *(("town-of-bedford", f) for f in ("120", "130", "801", "802", "804", "810", "814"))}  # small special districts
     no_revenue = ("village-of-briarcliff-manor/2019-20.csv", "village-of-briarcliff-manor/2023-24.csv",
                   "village-of-tuckahoe/2013.csv")
@@ -161,7 +163,7 @@ def department_book(path, total="2,500"):
              ("TOTAL APPROPRIATIONS:", "2", "4", "2,500")]
     pages = [("SUMMARY TABLE III", [], [("TOTAL", "1", "2", total)])]
     pages += [("2025 BUDGET - APPROPRIATIONS - GENERAL FUND", ["1210 - MAYOR"], lines)]
-    pages += [("2025 BUDGET - APPROPRIATIONS - HOME FUND", ["HM25 - HOME FUND"], lines)] * 4
+    pages += [("2025 BUDGET - APPROPRIATIONS - HOME FUND", [f"HM2{i} - HOME FUND"], lines) for i in range(5, 9)]
     for title, account, rows in pages:
         page = doc.new_page(width=600, height=700)
         for y, text in enumerate([title, *account]):
@@ -175,7 +177,7 @@ def department_book(path, total="2,500"):
 def test_department_pages_take_the_fund_and_department_from_the_title(tmp_path):
     budget = m.read(department_book(tmp_path / "a.pdf"), "2024-25")
     assert budget.problems() == [] and budget.year == "2025"
-    assert {(x.fund, x.function) for x in budget.lines} == {("A", "1210"), ("Home fund", "HM25")}
+    assert {(x.fund, x.function) for x in budget.lines} == {("A", "1210"), *(("Home fund", f"HM2{i}") for i in range(5, 9))}
     assert [x.object for x in budget.lines[:2]] == ["11000", "46ARP"]
 
 
@@ -195,3 +197,77 @@ def test_site_keeps_the_general_fund_total():
             total = sum(float(r["amount"]) for r in rows if r["side"] == "expense" and r["fund"] == general)
             assert budget["total"] == pytest.approx(total)
             assert sum(l["amount"] for g in budget["groups"] for s in g["sections"] for l in s["lines"]) == pytest.approx(total)
+
+
+def paged_book(path, pages):
+    doc = pymupdf.open()
+    for rows in pages:
+        page = doc.new_page(width=700, height=700)
+        for i, row in enumerate(rows):
+            page.insert_text((30, 40 + 16 * i), row[0], fontsize=8)
+            for x, cell in zip((330, 420, 510, 600), row[1:]):
+                page.insert_text((x + 40 - pymupdf.get_text_length(cell, fontsize=8), 40 + 16 * i), cell, fontsize=8)
+    doc.save(path)
+    return path
+
+
+GROUPED = [
+    ("Schedule 1 - Appropriations", "Expended", "Budget", "Proposed", "Adopted"), ("", "2024-2025", "2025-2026", "2026-2027", "2026-2027"),
+    ("Treasurer",), ("A1325 .1 Personal Services", "10", "20", "30", "3,000"), ("A1325 .4 Contractual Exp.", "", "", "", "700"),
+    (".413 Pub Wks Contracts", "10", "20", "400"), (".418 Postage", "10", "20", "300"), ("Total", "30", "60", "3,700", "3,700"),
+]
+
+
+def test_amounts_adopted_by_group_leave_out_the_proposed_details(tmp_path):
+    pages = [[(row[0].replace("1325", f"132{i}"), *row[1:]) for row in GROUPED] for i in range(5)]
+    budget = m.read(paged_book(tmp_path / "a.pdf", pages), "2026-27")
+    assert budget.problems() == [] and [(x.object, int(x.amount)) for x in budget.lines] == [("1", 3000), ("4", 700)] * 5
+    assert budget.names["1320"] == "Treasurer"
+
+
+def online_book(path, fee="300"):
+    doc = pymupdf.open()
+    for title, rows in (
+        ("Revenues by Source", [("Real Property Taxes", "101-1001-000", "700"), ("Police Fee - SRO", "101-1520-000", "300"), ("Total Revenues", "", "1,000")]),
+        ("Expenditures by Department", [("Police Pay", "101-3120-100", "1,000"), ("Total Expenditures", "", "1,000")]),
+        ("Revenues by Department", [("Police Fee - SRO", "101-1520-000", fee)]),
+    ):
+        page = doc.new_page(width=700, height=300)
+        page.insert_text((30, 30), title, fontsize=8)
+        for i, (name, code, amount) in enumerate(rows):
+            for x, text in ((30, name), (180, code), *((280 + 70 * n, v) for n, v in enumerate(("1", "2", "3", "4", amount)))):
+                page.insert_text((x, 60 + 20 * i), text, fontsize=8)
+    doc.save(path)
+    return pymupdf.open(path)
+
+
+def test_an_online_book_counts_each_account_once(tmp_path):
+    budget = m.read_online_book(online_book(tmp_path / "a.pdf"), "2026-27")
+    assert budget.problems() == []
+    assert [(x.side, x.description, int(x.amount)) for x in budget.lines] == [
+        ("revenue", "Real Property Taxes", 700), ("revenue", "Police Fee - SRO", 300), ("expense", "Police Pay", 1000)]
+
+
+def test_an_online_book_that_prints_two_amounts_for_an_account_is_a_problem(tmp_path):
+    assert m.read_online_book(online_book(tmp_path / "a.pdf", "301"), "2026-27").problems()
+
+
+def test_accounts_printed_on_far_apart_pages_are_not_trusted():
+    lines = [m.Line(p, "A", "3120", "101", "Pay", m.Decimal(500), "", "expense") for p in (25, 39)]
+    assert "counted twice" in m.MunicipalBudget("kvs", "2027", lines=lines).problems()[-1]
+
+
+def test_a_book_that_marks_department_spending_as_revenue_is_not_trusted():
+    lines = [m.Line(1, "A", str(f), "101", "Pay", m.Decimal(500), "", "revenue") for f in range(1010, 1080, 10)]
+    assert m.MunicipalBudget("kvs", "2027", lines=lines).problems() == ["lists departments, but no line is marked as spending"]
+
+
+def test_only_a_fund_other_than_the_general_fund_can_be_left_out():
+    def book(broken):
+        budget = m.MunicipalBudget("numbered-funds", "2027", lines=[
+            m.Line(1, fund, "1010", "100", "Pay", m.Decimal(5), "", "expense") for fund in ("010", "061")])
+        budget.uncovered = [x for x in budget.lines if x.fund == broken]
+        return budget
+    small, general = book("061"), book("010")
+    assert list(small.drop_broken_funds()) == ["061"] and {x.fund for x in small.lines} == {"010"} and not small.problems()
+    assert general.drop_broken_funds() == {} and general.problems()
