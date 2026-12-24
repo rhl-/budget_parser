@@ -12,6 +12,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from .costs import BUYS, buys
+from .headcount import steady
 from .model import Model, Period
 from .prices import average, load
 from .words import listing, money
@@ -48,6 +49,10 @@ class Trends:
         self.districts = defaultdict(lambda: defaultdict(lambda: defaultdict(int)))  # the whole state, as in `general`
         for r in rows("accounts/statewide.csv"):
             self.districts[r["beds_code"]][r["cost"]][int(r["year"])] = int(r["amount"])
+        headcounts = defaultdict(dict)
+        for r in rows("school_headcount.csv"):
+            headcounts[r["beds_code"]][int(r["school_year"][:4]) + 1] = float(r["fte"])
+        self.employees = {d: steady(counts) for d, counts in headcounts.items()}
         self.public_health = load(data / "public_health_costs.csv")
         self.caps = defaultdict(lambda: defaultdict(list))  # district code: year: what each card says, oldest card first
         for r in rows("tax_cap.csv"):
@@ -278,10 +283,34 @@ class Trends:
                   for p, where_ in zip(ratio, ("here", "in the other Westchester districts", "across the state"))]
         per_pay = self.chart("healthpay", "How does health insurance compare, for every $100 of pay?",
                              f"From {first} to {last}, health insurance for every $100 of pay went from {'; '.join(spoken[:-1])}; and {spoken[-1]}.", ratio,
-                             "This is a stand-in for cost per employee, which the state does not report. Dividing by pay takes out most of the effect of having more or fewer staff. "
+                             "Dividing by pay takes out most of the effect of having more or fewer staff. "
                              "It does not adjust for pay levels: where pay is higher, the same insurance is a smaller share. "
                              f"It also rises with the number of retirees a district insures, and falls when employees pay more of the premium. {covers}")
-        return [per_pay, against, compared]
+        return [chart for chart in (per_pay, self.per_employee(beds, complete, names | {"state": f"state with {place}"}), against, compared) if chart]
+
+    def per_employee(self, beds: str, complete: list[str], names: dict[str, str]) -> dict | None:
+        """Health insurance divided by everyone employed. Each group holds the same districts every year."""
+        mine = self.employees.get(beds, {})
+        years = sorted(y for y in mine if self.districts[beds]["health"].get(y))
+        if len(years) < 5:
+            return None
+        counted = [d for d in complete if all(y in self.employees.get(d, {}) and self.districts[d]["health"].get(y) for y in years)]
+        groups = {"here": [beds], "county": [d for d in counted if d[:2] == beds[:2] and d != beds], "state": counted}
+        panels = [self.panel(name, {y: sum(self.districts[d]["health"][y] for d in groups[g]) / sum(self.employees[d][y] for d in groups[g]) for y in years},
+                             6, "$1", fact=f"healthstaff|{names[g]}")
+                  for g, name in (("here", "This district"), ("county", "Other Westchester districts"), ("state", "New York State, outside New York City"))]
+        spoken = [f"${p['first'][1]:,.0f} to ${p['last'][1]:,.0f} {where_} ({growth(p['last'][1], p['first'][1]).replace('rose', 'up').replace('fell', 'down')})"
+                  for p, where_ in zip(panels, ("here", "in the other Westchester districts", "across the state"))]
+        first, last = (Period.ending(y, 6).fy for y in (years[0], years[-1]))
+        dropped = [Period.ending(y, 6).fy for y in range(years[0], years[-1]) if y not in years]
+        left_out = f" {listing(dropped, 'and')} {'is' if len(dropped) == 1 else 'are'} left out, because the count this district filed is incomplete." if dropped else ""
+        return self.chart("healthstaff", "How does health insurance compare, for every employee?",
+                          f"From {first} to {last}, health insurance spending for each employee, counted as full-time, went from {'; '.join(spoken[:-1])}; and {spoken[-1]}.", panels,
+                          "This is not what one employee's insurance costs. The spending also covers retirees, who are not in the count of employees, and two half-time employees count as one. "
+                          f"Employees are everyone the district employs, from teachers to custodians, as filed with the federal government.{left_out} "
+                          f"The chart starts in {first} because this district's earlier counts swing too much to use. "
+                          f"The state is the {len(counted)} districts outside New York City with a usable count in every year shown, and Westchester is the other {len(groups['county'])} in the county.",
+                          measure="Health insurance for each employee")
 
     def staff(self, place: str, beds: str, pay: dict[int, float]) -> dict | None:
         teachers = self.teachers.get(beds[:6], {})

@@ -1,0 +1,50 @@
+{
+ "headcount/2018-19.zip": {
+  "url": "https://nces.ed.gov/ccd/data/zip/ccd_lea_059_1819_l_1a_091019.zip",
+  "fetched": "2026-12-24",
+  "bytes": 7921661,
+  "sha256": "d16a154683e6fe52350facb1060e309d6cc61456f4f655b6169b2cf2692da501"
+ },
+ "headcount/2019-20.zip": {
+  "url": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_059_1920_l_1a_082120.zip",
+  "fetched": "2026-12-24",
+  "bytes": 7793368,
+  "sha256": "7665ea07505e766a99b0dd62cfa3c21d1828e6d54d2b436ec6ba67f53d5e1a81"
+ },
+ "headcount/2020-21.zip": {
+  "url": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_059_2021_l_1a_080621.zip",
+  "fetched": "2026-12-24",
+  "bytes": 8007945,
+  "sha256": "983e4564670fd7f82ac6322e0f5ec9cb24dc402e4286e1d71e53a5acc1907718"
+ },
+ "headcount/2021-22.zip": {
+  "url": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_059_2122_l_1a_071722.zip",
+  "fetched": "2026-12-24",
+  "bytes": 10430635,
+  "sha256": "c10d0cb1ec816152c54a88d4b20b53e7a2394d4064703978a6bc0df64743c67e"
+ },
+ "headcount/2022-23.zip": {
+  "url": "https://nces.ed.gov/ccd/data/zip/ccd_lea_059_2223_l_1a_083023.zip",
+  "fetched": "2026-12-24",
+  "bytes": 10296810,
+  "sha256": "07594d0b9a44b9625c755125f23667c5000aa6f25a26492da1a077bcd9dfe647"
+ },
+ "headcount/2023-24.zip": {
+  "url": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_059_2324_l_1a_073124.zip",
+  "fetched": "2026-12-24",
+  "bytes": 10318990,
+  "sha256": "cbba88c3b824744119792e1a37f11f27c88e0a757e36b519a4bbbb39842de48a"
+ },
+ "headcount/2024-25.zip": {
+  "url": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_059_2425_l_1a_073025.zip",
+  "fetched": "2026-12-24",
+  "bytes": 10741735,
+  "sha256": "9016f9c871643bdd8046be72c9f8e94e5edbac79194b2cad3bcf952a9d3b09f9"
+ },
+ "headcount/2025-26.zip": {
+  "url": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_059_2526_l_1a_072926.zip",
+  "fetched": "2026-12-24",
+  "bytes": 10477163,
+  "sha256": "c061318665ed265a0fad61f073937ba377ec1292c29b83c2a16a8c21ef9edace"
+ }
+}

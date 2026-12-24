@@ -16,6 +16,7 @@ from collections import defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
 
+from .headcount import steady
 from .municipal_pdf import GENERAL_FUNDS
 
 NOT_REVENUE = {"Other Sources", "Proceeds of Debt"}  # borrowing and transfers in, which the state leaves out of its total
@@ -161,6 +162,17 @@ def expected(data: Path) -> dict[str, float]:
         for y in years:
             health, first, pay = (sum(costs.get((d, c, when), 0) for d in members) for c, when in (("health", y), ("health", years[0]), ("pay", y)))
             out[f"health100|{name}|{y}"], out[f"healthpay|{name}|{y}"] = 100 * health / first if first else 0, 100 * health / pay
+    employed = defaultdict(dict)
+    for r in _read(data / "school_headcount.csv"):
+        employed[r["beds_code"]][int(r["school_year"][:4]) + 1] = float(r["fte"])
+    employed = {d: steady(counts) for d, counts in employed.items()}
+    for d, place in staffed.items():
+        when = [y for y in employed.get(d, {}) if costs.get((d, "health", y))]
+        counted = {k for k in every if all(y in employed.get(k, {}) and costs.get((k, "health", y)) for y in when)}
+        for name, members in ((place, {d}), (f"besides {place}", (counted & westchester) - {d}), (f"state with {place}", counted)):
+            for y in when:
+                if members and d in every:
+                    out[f"healthstaff|{name}|{y}"] = sum(costs[k, "health", y] for k in members) / sum(employed[k][y] for k in members)
     hourly = {(int(r["year"]), int(r["month"])): float(r["dollars_per_hour"]) for r in _read(data / "public_health_costs.csv")}
     nation = {y: sum(hourly.get(k, 0) for k in ((y - 1, 9), (y - 1, 12), (y, 3), (y, 6))) for y in years}
     out |= {f"health100|nation|{y}": 100 * v / nation[years[0]] for y, v in nation.items()}

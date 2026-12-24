@@ -9,13 +9,14 @@ import shutil
 import sys
 import urllib.request
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+from datetime import date
 from pathlib import Path
 from urllib.error import HTTPError
 
 import polars as pl
 import pymupdf
 
-from . import boundaries, comptroller, costs, county_pdf, enrollment, finder, model, municipal_pdf, offered, opendata, places, prices, report_cards, site, st3, staff, verify, websites as directory
+from . import boundaries, comptroller, costs, county_pdf, enrollment, finder, headcount, model, municipal_pdf, offered, opendata, places, prices, report_cards, site, st3, staff, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -303,6 +304,40 @@ def school_staff(args) -> int:
     return 0
 
 
+def school_headcount(args) -> int:
+    """Add the years of federal counts of all school staff not downloaded yet, for every district with spending on file."""
+    districts = set(pl.read_csv(args.out / "accounts/statewide.csv", infer_schema=False)["beds_code"])
+    fetcher = Fetcher(args.raw)
+    target, record = args.out / "school_headcount.csv", args.out / "school_headcount_sources.json"
+    old = pl.read_csv(target, schema=headcount.SCHEMA) if target.exists() else pl.DataFrame(schema=headcount.SCHEMA)
+    sources = json.loads(record.read_text()) if record.exists() else {}
+    new = []
+    for end in range(headcount.FIRST, date.today().year + 1):
+        year = f"{end - 1}-{end % 100:02d}"
+        if year in set(old["school_year"]):
+            continue
+        try:
+            page, _ = fetcher.get(f"headcount/{year}.json", headcount.listing(end))
+        except HTTPError as error:
+            if error.code == 404:  # the survey does not list the year yet
+                continue
+            raise
+        if (url := headcount.link(page.read_text(), end)) is None:
+            if end < date.today().year - 1:
+                raise ValueError(f"no staff file found for {year}")
+            continue
+        path, _ = fetcher.get(f"headcount/{year}.zip", url)
+        sources[f"headcount/{year}.zip"] = fetcher.sources[f"headcount/{year}.zip"]
+        new += headcount.read(path, year, districts)
+    if new:
+        old = headcount.table(old.to_dicts() + new)
+        old.write_csv(target)
+        fetcher.sources = sources
+        fetcher.write_sources(record)
+    print(f"headcount: {len(old):,} rows, {old['school_year'].min()} to {old['school_year'].max()}")
+    return 0
+
+
 def tax_cap(args) -> int:
     """Load school budgets, tax levies and levy limits from every property tax report card since the cap began."""
     fetcher = Fetcher(args.raw)
@@ -473,6 +508,10 @@ def main() -> int:
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))
     p.set_defaults(run=school_staff)
+    p = commands.add_parser("headcount", help="download federal counts of all school staff")
+    p.add_argument("--raw", type=Path, default=Path("raw"))
+    p.add_argument("--out", type=Path, default=Path("data"))
+    p.set_defaults(run=school_headcount)
     p = commands.add_parser("cap", help="download school budgets, tax levies and levy limits")
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))
