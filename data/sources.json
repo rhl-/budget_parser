@@ -1,475 +1,475 @@
 {
  "comptroller/city-2011": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo11.xls",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 134144,
   "sha256": "169659fb7b94c35cf20c4ecf1a6027d1eb31a382d8524bcc5d19726776591282"
  },
  "comptroller/city-2012": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo12.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 87314,
   "sha256": "e316e65bb4f98735150c5d5309bb24272fa5608e000e863a71fbec1d2a9c5947"
  },
  "comptroller/city-2013": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo13.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 88145,
   "sha256": "bdac2d2b51e077f46f937ae75d10ab461d6110513061e61bb7378074841e7eab"
  },
  "comptroller/city-2014": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo14.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 87684,
   "sha256": "b79193c8a16af18dfc63318bc98a85a9d1c58bfcc9203b96cb73e735329f2dc0"
  },
  "comptroller/city-2015": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo15.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 81126,
   "sha256": "832f3fec3c142239f105d0d8db88e7161525276bbfa8a89ed05361a5a2214d70"
  },
  "comptroller/city-2016": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo16.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 80659,
   "sha256": "d286b146cfc9a74c3ec2ca7f051578343754f3ae892ea122a2d0185908e82aa6"
  },
  "comptroller/city-2017": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo17.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 80561,
   "sha256": "d552d9e216b26e958309a3922e9a6a2ab0bb983beedf180088ea5e4efa6ffa25"
  },
  "comptroller/city-2018": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo18.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 80054,
   "sha256": "7a2990aee30880cbfdeb9d40e661fc2f5ddd2be94799bbf43c130caa5ffd26e1"
  },
  "comptroller/city-2019": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo19.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 81530,
   "sha256": "8eeb89cd7cba79d042a84c2ceb256bfd385ac5299f249a7d06964faf706c8008"
  },
  "comptroller/city-2020": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo20.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 81588,
   "sha256": "33ccf02b414f084b2e17cc7ce0e608d466efcae27fac1153b1c0d8792d129873"
  },
  "comptroller/city-2021": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo21.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 94745,
   "sha256": "4524bd0d2739205d484b670e5f6230baae32e6fe173973e26c2906c3eaac1c32"
  },
  "comptroller/city-2022": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo22.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 94051,
   "sha256": "453df024d558539d7ef24a1c1c4a6169a63c2b6836e776316303bff03ac24865"
  },
  "comptroller/city-2023": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo23.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 94396,
   "sha256": "5f95f7ec49546689569533e63049d15422379f2b06da8fbba2185ad4d7062acb"
  },
  "comptroller/city-2024": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo24.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 94000,
   "sha256": "473ca728f3bc3de114b5ca46ffc3fa2ef09daefe359af733ae1cdeca793ccc57"
  },
  "comptroller/city-2025": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/cities/leveltwo25.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 92110,
   "sha256": "5fb875d3dfe153d04386efab4d99390f97827a8e0a80a9b69c0859effdfed0b0"
  },
  "comptroller/county-2011": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo11.xls",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 139264,
   "sha256": "bf27c08335582cd5ecfbf2fca8e1f0127390cc58205e1c49fb0743b239407405"
  },
  "comptroller/county-2012": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo12.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 93546,
   "sha256": "80a0d4fa13a1c5bb67aa0c6541326bbc42cdeb84065a935c00a412eea0ca6979"
  },
  "comptroller/county-2013": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo13.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 94674,
   "sha256": "85e2d4903473d1dd106bc5743ef70f9141539bfd543806d1a2faed3f373eefeb"
  },
  "comptroller/county-2014": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo14.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 94412,
   "sha256": "364d4949d2a2516a2fbbdf85400414dddc81d77c6b40c3adcf2d680a36b510f3"
  },
  "comptroller/county-2015": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo15.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 88069,
   "sha256": "c2300d2516d331aaf34061cdebf8140837e7ae06e143c8eaf5b23395b24f9e66"
  },
  "comptroller/county-2016": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo16.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 87623,
   "sha256": "9296653f27d8b3a08c9369399a5290553f1b8b5ca80e5994200db2a1db7bffeb"
  },
  "comptroller/county-2017": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo17.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 87885,
   "sha256": "ae3cc1309a5f9bc530328c13c77f256488e42aca6231fdb07e61f26878dcad87"
  },
  "comptroller/county-2018": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo18.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 86994,
   "sha256": "141af4212678d9236f5ff24025389f8955ab2da43fa1d18182600e2dff54cb9b"
  },
  "comptroller/county-2019": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo19.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 88409,
   "sha256": "98ab743b3e5241bedb0dc2f7d0eab7dba72282bb42208766ef6f2c02a6a855f5"
  },
  "comptroller/county-2020": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo20.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 88629,
   "sha256": "1d82832ce63d74982ce0313102f8ea105be19597782351d5cf50e4f97fd74307"
  },
  "comptroller/county-2021": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo21.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 101398,
   "sha256": "bf30e7eb88963fd97cc13ab06bc661572b915a69795c4709ae4519da46fc09ea"
  },
  "comptroller/county-2022": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo22.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 101824,
   "sha256": "580d5810087b4e66281703468774971f24035a6701414459f1b501c5fd60ddc1"
  },
  "comptroller/county-2023": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo23.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 102476,
   "sha256": "f97fbfe7eff37a05f02d9bc351179a3291eeea4b951d187985c7bd0fecefcae0"
  },
  "comptroller/county-2024": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo24.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 102482,
   "sha256": "12687cab796c439d3eb19ea82e1846d0afdd1de2f23144a3f7d525f85463ccce"
  },
  "comptroller/county-2025": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/counties/leveltwo25.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 102198,
   "sha256": "af2d1e75f67d8629c71aeba24a6ddc164fe671b71158c95561af0ff598759f5c"
  },
  "comptroller/school-2011": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo11.xls",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 896512,
   "sha256": "f1df2068c5fe3fc9a9ec92685a939e8ba9f352e39c10ea2d32da2e4900abffca"
  },
  "comptroller/school-2012": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo12.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 646232,
   "sha256": "df29774d5f180e62425608d2c1aefb95afeabc6417f79f0b0d7fec791b314bd1"
  },
  "comptroller/school-2013": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo13.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 646242,
   "sha256": "335272f74d9709c27e50ea4a312ec1764cfa8506aa4e0d2b8255d25df5b8c453"
  },
  "comptroller/school-2014": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo14.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 645927,
   "sha256": "b03bd1320522a2c86078615f6443bd5ea9d60ad6e3e3aaab7186a55f9d5f8ea9"
  },
  "comptroller/school-2015": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo15.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 602208,
   "sha256": "57ab6159915961e963afd90c2d8271153a09f660000a09cf267dd9637acd962c"
  },
  "comptroller/school-2016": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo16.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 601780,
   "sha256": "8b3f524cb6b037dd32da9debac9237d214700d9c5c2351c541f31d0f01bdf9b3"
  },
  "comptroller/school-2017": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo17.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 600170,
   "sha256": "2e4a786cdfca85506fa24e1c7ba9715ad8c0728b5bdfb36b39fd25261ccc7711"
  },
  "comptroller/school-2018": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo18.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 600676,
   "sha256": "6b083fe407e2c7d5a6996a544ac858a73f41bb30966c84a88c5350061eccb817"
  },
  "comptroller/school-2019": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo19.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 600768,
   "sha256": "64debbb5e69579d738d68d0195e68be1a74aa68fcdb1c5aff709ef149808078a"
  },
  "comptroller/school-2020": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo20.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 596699,
   "sha256": "89e028f5875ca956c383eabccdeb0e218f9beafde2a395bf0e510484a2cfc40f"
  },
  "comptroller/school-2021": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo21.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 616555,
   "sha256": "58cf2dfaecd914868fd3d4ad76c5e327ac3476f0fe4a0d864d0ce2c153e5e2fe"
  },
  "comptroller/school-2022": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo22.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 619713,
   "sha256": "c053f4e57ea3fac6e8a43200f9be4c33bf9e1266ce123104459ecc584aa5ab25"
  },
  "comptroller/school-2023": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo23.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 622036,
   "sha256": "314a845680fb48750233af8b8e41422b1b137edec451cece7616be7d071848e9"
  },
  "comptroller/school-2024": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo24.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 622507,
   "sha256": "1d69cfe1233eed52b6b12af92e82cc87d2dbb2556a9a5a0703f2ecad257155a7"
  },
  "comptroller/school-2025": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/schools/leveltwo25.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 622482,
   "sha256": "c1421cdf270a3004f22473c58af2c9ce65d4d695feef075ee7c3fa5bf6fc01de"
  },
  "comptroller/town-2011": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo11.xls",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 1217024,
   "sha256": "3b006d0ad5157a4c3360e7c8484c7f1093217921658aea76e0bd1da0b7ad404b"
  },
  "comptroller/town-2012": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo12.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 931404,
   "sha256": "8e3b552c39a5f0fe6b707cacd46fad5c49306a9fce4f7648861156cf373c600d"
  },
  "comptroller/town-2013": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo13.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 930756,
   "sha256": "150d80f4779e2534e2fb8be08465d7b6f285eb2fab3fc58175cd92ee471ef119"
  },
  "comptroller/town-2014": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo14.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 925925,
   "sha256": "3b00ddcd9ecfacbfae1456cd6f14d8c9b1e7389413d12530f8055f56edfadff9"
  },
  "comptroller/town-2015": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo15.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 869323,
   "sha256": "8f8209c9b8f56f6935b7e23ff5c0394df222d4fa7a4be56767902c8237ce7715"
  },
  "comptroller/town-2016": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo16.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 866390,
   "sha256": "fca8271afd4bcdf0a4c34cd2bb4c7f0fb35f4a4c6a0081cee6b669f75d064383"
  },
  "comptroller/town-2017": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo17.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 867587,
   "sha256": "ed0fa49893617b801b9ee5f2ba8157ac7d91d949e243415096a365d137c430b7"
  },
  "comptroller/town-2018": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo18.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 874208,
   "sha256": "ce2ec6fd629f772c1041832f5a47e52196e004a3226ce33dc5ac1d196c0b40a3"
  },
  "comptroller/town-2019": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo19.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 875846,
   "sha256": "d7ff7ed8c61d62176aefe7dfa63479b7b9a3011aba8e10e7a71bfb016727cca5"
  },
  "comptroller/town-2020": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo20.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 874565,
   "sha256": "acb79f866ab1209977b08a61dea285c2d81d89ec7e6c04919751e608afcce196"
  },
  "comptroller/town-2021": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo21.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 891753,
   "sha256": "dbf06b831f23c8ffb9a1ff3ade17a1fee246b2e2f7d723c2f5ca7422ec8f401b"
  },
  "comptroller/town-2022": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo22.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 897844,
   "sha256": "b5517e78b85d91e27126782bca4d115c679a5337cf43c8e530feeb45fb65ecde"
  },
  "comptroller/town-2023": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo23.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 900276,
   "sha256": "8ab01b033ad320f0ccee799e50b848a5cfa93125447e5000ffa563269d76dcc4"
  },
  "comptroller/town-2024": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo24.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 900209,
   "sha256": "76b2b52c47e3c40b5dd404de88ed7a73793cf019d84f795165ae6406cd55542b"
  },
  "comptroller/town-2025": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/towns/leveltwo25.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 887207,
   "sha256": "4be6701e400577adf81323424482c4ee8ea4f687e6a24839193444fdcd4c87e6"
  },
  "comptroller/village-2011": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo11.xls",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 728064,
   "sha256": "03bcc174503b433457a7d05c5b63e0e2d0d25201bf822e86077970cd68223841"
  },
  "comptroller/village-2012": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo12.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 554880,
   "sha256": "2d779fec0232a37d45f804163f26c5b69f806d441d3db26e3b184dfd4de65d6b"
  },
  "comptroller/village-2013": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo13.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 552159,
   "sha256": "d41ebff18218d25fd5f2c1c344e57979e845b58d15872d15da99af3c070eac1a"
  },
  "comptroller/village-2014": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo14.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 547335,
   "sha256": "401ce0f2523cb0802f4342321cf34496fbfcf53b39177682cfb3df3b5150a0da"
  },
  "comptroller/village-2015": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo15.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 512226,
   "sha256": "252891d34d2c9447718c4936ad932f62e3c89c2db251620245202823ee30a6d5"
  },
  "comptroller/village-2016": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo16.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 508694,
   "sha256": "f82e9c67ad3a66a57950ff6937c41c7c81f9729dee5ddb47249c2bd99bba8744"
  },
  "comptroller/village-2017": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo17.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 505800,
   "sha256": "4242e4ddc490dbd37a1424554a3e781e8a1945aff94ed76268a7db9df7855f38"
  },
  "comptroller/village-2018": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo18.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 504648,
   "sha256": "52d6e956f5d780860b527b0db28514fcc78c2d057799180d8a050881c2d6f482"
  },
  "comptroller/village-2019": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo19.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 503981,
   "sha256": "ff4e7c01bf40fee64759f77db180ece5033a92bee3af2bd4e68e0cb6a9f597b2"
  },
  "comptroller/village-2020": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo20.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 499904,
   "sha256": "411efc8b58e11c73a22a928dd7e2590708d13fdcba4255e2a450ce1f0f6d7b80"
  },
  "comptroller/village-2021": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo21.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 516315,
   "sha256": "4c437491bfdfb225ba3152d85a0e330ccdb2b4c64e49e89b072050be6639a00f"
  },
  "comptroller/village-2022": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo22.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 517582,
   "sha256": "6b05ad48ee02a5a0ef2bc8a53acbb08cb34d07fc8e53df5abfc8877c7dd98696"
  },
  "comptroller/village-2023": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo23.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 518407,
   "sha256": "d6303c4f0315968e1eef116f3dd84193f28390bcee1afb4e13decc211c3052a4"
  },
  "comptroller/village-2024": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo24.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 515755,
   "sha256": "0e85091bb7f8149d401ad079df45fc6a38142a3b135710f209f7e16ca4c8803b"
  },
  "comptroller/village-2025": {
   "url": "https://wwe1.osc.state.ny.us/localgov/findata/villages/leveltwo25.xlsx",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 508407,
   "sha256": "d6f3965d33ab547a0455c8394deaf21d3db4656ea4290c87c110c10d315c38f9"
  },
  "county/boundaries-154.json": {
   "url": "https://giswww.westchestergov.com/arcgis/rest/services/Datahub_Boundaries/MapServer/154/query?where=1%3D1&outFields=*&outSR=2263&f=geojson",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 2679407,
   "sha256": "6eb87493f04ade50137fbaed7997baa18cac722f582d09e7e8e1bd843514ca5a"
  },
  "county/boundaries-163.json": {
   "url": "https://giswww.westchestergov.com/arcgis/rest/services/Datahub_Boundaries/MapServer/163/query?where=1%3D1&outFields=*&outSR=2263&f=geojson",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 5233382,
   "sha256": "cd9c002d47bb1108b31a5f332e6e38037070cad333b37479a4409eec5f82dcb2"
  },
  "opendata/school-aid-0.json": {
   "url": "https://data.ny.gov/resource/9pb8-dg53.json?%24where=county%3D%27Westchester%27&%24order=%3Aid&%24limit=50000&%24offset=0",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 6710862,
   "sha256": "a57f2b826244effc5b69a450209306a2a4fc5bde9d453411e9889d5dad23dc8e"
  },
  "opendata/tax-levies-0.json": {
   "url": "https://data.ny.gov/resource/iq85-sdzs.json?%24where=county%3D%27Westchester%27&%24order=%3Aid&%24limit=50000&%24offset=0",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "bytes": 1035740,
   "sha256": "6aea445b0fcb790af8ff2ac87f70f8daf955bacc07bdbec68ca9d0259e17a200"
  }
