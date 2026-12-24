@@ -85,7 +85,7 @@ class Holdings:
                 ("students", "Students by grade", "State Education Department"),
                 ("staff", "Teachers and other professional staff, with average pay", "State Education Department"),
                 ("report cards", "Budget, tax levy and tax cap", "State Education Department"),
-                ("books", "Adopted budget, line by line", "School district")):
+                ("books", "Budget book, line by line", "School district")):
             held = books if key == "books" else self.held[key][place]
             offered = {} if special else self.offered[key]
             if held or offered or key == "books":

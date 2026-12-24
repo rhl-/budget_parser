@@ -217,7 +217,7 @@ def with_bars(rows: list[dict]) -> list[dict]:
 
 def school_budget(root: Path, place: str, documents: list[dict]) -> dict:
     """The newest parsed budget. Each book prints the year before beside its own, and older books add the years before that."""
-    books = [pl.read_csv(root / "budgets" / place / f"{d['budget_year']}.csv", schema_overrides=CODES) for d in documents]
+    books = [pl.read_csv(root / "budgets" / place / f"{d['budget_year']}.csv", schema_overrides={**CODES, "code": pl.String}, infer_schema_length=None) for d in documents]
     now = books[0].columns[5]
     amounts = {}  # year: amount by function; a year is taken from the newest book that prints it
     for book in books:
@@ -516,7 +516,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
     municipal = json.loads((data / "municipal/report.json").read_text())
     sources = json.loads((data / "sources.json").read_text())
     with manifest.open() as handle:
-        documents = list(csv.DictReader(handle))
+        documents = [*csv.DictReader(handle), *(r for r in reports.values() if "url" in r)]
 
     # Which districts serve each municipality, largest share of the taxes or land first.
     districts = {g.id: model.linked("serves", object_=g.id) for g in model.governments.values() if g.kind in KINDS}
@@ -554,8 +554,10 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
             pairs = [(slug_, d) for d in districts.get(slug_, [])] if place["tax_swis_prefix"] else []
         docs = []
         for doc in sorted((d for d in documents if d["place"] == slug_), key=lambda d: d["budget_year"], reverse=True):
-            name = Path(doc["path"]).name
-            if pdf_base:
+            name = Path(doc.get("path", "")).name
+            if "url" in doc:  # posted by the district, not kept in this repository
+                link = doc["url"]
+            elif pdf_base:
                 link = pdf_base + name
             else:
                 (out / "documents").mkdir(exist_ok=True)

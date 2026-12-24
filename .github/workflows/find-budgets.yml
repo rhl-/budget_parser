@@ -17,6 +17,12 @@ jobs:
       - run: pip install -e ".[test]"
       - run: python -m westchester_budgets websites
       - run: python -m westchester_budgets find
+      - name: Read the school budget books on the public file host
+        run: |
+          python -m westchester_budgets school-books && pytest tests/test_school_books.py || {
+            echo "::error::The school budget books failed their checks; keeping the last good ones"
+            git checkout -- data/budgets && git clean -fdq data/budgets
+          }
       - run: python -m westchester_budgets contracts
         continue-on-error: true  # the budget documents do not depend on it
       - run: python -m westchester_budgets contract-ends

@@ -9,6 +9,7 @@ school districts, collected and checked by code.
 pip install -e ".[test]"
 python -m westchester_budgets parse BOOK.pdf --out lines.csv   # one budget PDF
 python -m westchester_budgets budgets                          # every PDF in documents.csv
+python -m westchester_budgets school-books                     # other districts' books, from reference/school_books.csv
 python -m westchester_budgets municipal                        # the adopted municipal budgets the finder stored
 python -m westchester_budgets data                             # download the state data
 python -m westchester_budgets site                             # build the website in _site
@@ -36,7 +37,7 @@ pytest
 | `accounts/codes.csv` | The state's code dictionary, with the years each code was in use | State Education Department, ST-3 |
 | `staff.csv` | Teachers, administrators and other professional staff by job group, with average pay, 2016-17 on. Aides, custodians and office staff are not in it | State Education Department, Personnel Master File |
 | `school_headcount.csv` | Everyone each New York school district employs, counted as full-time, 2018-19 on, as filed. Some years are incomplete | National Center for Education Statistics, Common Core of Data |
-| `budgets/` | Line items parsed from budget PDFs, with `report.json` on how each checked out | the PDFs in `documents.csv` |
+| `budgets/` | Line items parsed from budget PDFs, with `report.json` on how each checked out | the PDFs in `documents.csv`, and the school budget books listed in `reference/school_books.csv` |
 | `sources.json` | Address, date and fingerprint of every download | |
 | `problems.json` | Places where a state file does not add up to its own total | |
 
@@ -87,6 +88,13 @@ then add up to every printed subtotal and to the printed grand total, and every
 row must be understood. A book that fails is not written to `data/budgets`.
 Where a book contradicts itself, the printed numbers are kept and the
 contradiction is listed in `report.json`.
+
+School budget books differ by district, so `school_pdf.py` finds the columns from their headings
+and the accounts from the state's codes. The proof is outside the book: the lines have to add up to
+the budget the district reported to the state (`tax_cap.csv`), for the book's own year and for the
+year it prints beside it. A miss of up to 0.01% is accepted, because books round, and is stated on
+the page. A book that fails stays in `data/budgets/report.json` with the reason and is not used. To
+add a book, add its address to `reference/school_books.csv`.
 
 City, town and village budgets share no template, so `municipal_pdf.py` finds the
 adopted column by its own heading and requires every printed total to equal the

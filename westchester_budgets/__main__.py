@@ -16,7 +16,7 @@ from urllib.error import HTTPError
 import polars as pl
 import pymupdf
 
-from . import boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, offered, opendata, places, prices, raises, report_cards, site, st3, staff, statements, teacher_raises as teacher_table, verify, websites as directory
+from . import boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, offered, opendata, places, prices, raises, report_cards, school_books, site, st3, staff, statements, teacher_raises as teacher_table, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -61,6 +61,8 @@ def budgets(args) -> int:
     """Parse every document listed in documents.csv."""
     root = args.manifest.parent
     results, seen, failed = [], {}, False
+    listing = args.out / "report.json"  # keeps the books that `school-books` read from other districts
+    others = [r for r in json.loads(listing.read_text()) if "url" in r] if listing.exists() else []
     with args.manifest.open() as handle:
         documents = sorted(csv.DictReader(handle), key=lambda d: (d["place"], d["budget_year"]))
     for doc in documents:
@@ -88,8 +90,43 @@ def budgets(args) -> int:
             out.mkdir(parents=True, exist_ok=True)
             budget_table(budget).write_csv(out / f"{doc['budget_year']}.csv")
     args.out.mkdir(parents=True, exist_ok=True)
-    (args.out / "report.json").write_text(json.dumps(results, indent=1) + "\n")
+    listing.write_text(json.dumps(results + others, indent=1) + "\n")
     return int(failed)
+
+
+def _read_school_book(job):
+    return school_books.read(*job)
+
+
+def read_school_books(args) -> int:
+    """Fetch and read the school budget books listed in reference/school_books.csv."""
+    listed = pl.read_csv(args.books, infer_schema=False).to_dicts()
+    listing = args.data / "documents/found.csv"
+    found = pl.read_csv(listing, infer_schema=False)
+    books, added = school_books.fetch(listed, found.to_dicts(), args.files, args.cache)
+    if added:
+        fresh = pl.DataFrame([{k: None if (v := row.get(k)) is None else str(v) for k in found.columns} for row in added], schema=found.schema)
+        order = ("place", "budget_year", "stage", "url")
+        pl.concat([found, fresh]).sort(*order, descending=[False, True, False, False], nulls_last=True).write_csv(listing)
+    codes = {p["place"]: p["beds_code"][:6] for p in pl.read_csv(args.data / "places.csv", infer_schema=False).to_dicts() if p["beds_code"]}
+    reported = school_books.reported_budgets(pl.read_csv(args.data / "tax_cap.csv", infer_schema=False).to_dicts())
+    names = {r["account"][1:5]: r["function"] for r in pl.read_csv(args.data / "accounts/codes.csv", infer_schema=False).to_dicts() if r["function"]}
+    jobs = [(b, {year: v for (code, year), v in reported.items() if code == codes[b["place"]]}) for b in books]
+    with ProcessPoolExecutor() as pool:
+        results = list(pool.map(_read_school_book, jobs))
+    report = args.out / "report.json"
+    own = [r for r in json.loads(report.read_text()) if "url" not in r]
+    for entry in (r for r in json.loads(report.read_text()) if "url" in r):
+        (args.out / entry["place"] / f"{entry['budget_year']}.csv").unlink(missing_ok=True)
+    for result, lines in results:
+        if result["verified"]:
+            rows = school_books.table(lines, result["budget_year"], names)
+            school_books.write(rows, args.out / result["place"] / f"{result['budget_year']}.csv")
+        print(f"{result['place']} {result['budget_year']}: {result['lines']} lines, {'adds up' if result['verified'] else '; '.join(result['errors'])}")
+    report.write_text(json.dumps(own + [r for r, _ in results], indent=1) + "\n")
+    return 0
+
+
 
 
 MINIMUM_LINES = 40  # fewer is a summary, not a line-item budget
@@ -674,6 +711,13 @@ def main() -> int:
     p.add_argument("--manifest", type=Path, default=Path("documents.csv"))
     p.add_argument("--out", type=Path, default=Path("data/budgets"))
     p.set_defaults(run=budgets)
+    p = commands.add_parser("school-books", help="fetch and read the budget books of other school districts")
+    p.add_argument("--books", type=Path, default=Path("reference/school_books.csv"))
+    p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--files", type=Path, default=Path("raw/documents/school"), help="where new books are saved")
+    p.add_argument("--cache", type=Path, default=Path("raw/school-books"))
+    p.add_argument("--out", type=Path, default=Path("data/budgets"))
+    p.set_defaults(run=read_school_books)
     p = commands.add_parser("data", help="download the state open data")
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))

@@ -29,8 +29,8 @@ def test_every_local_link_exists(built):
 
 def test_budget_groups_keep_the_verified_total():
     report = json.loads((ROOT / "data/budgets/report.json").read_text())
-    for document in report:
-        budget = site.school_budget(ROOT / "data", SCHOOL, [document])
+    for document in (d for d in report if d["verified"]):
+        budget = site.school_budget(ROOT / "data", document["place"], [document])
         assert budget["total"] == document["total"]
         assert sum(g["now"] for g in budget["groups"]) == document["total"]
         assert sum(s["now"] for g in budget["groups"] for s in g["sections"]) == document["total"]

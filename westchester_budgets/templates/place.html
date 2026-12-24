@@ -60,7 +60,7 @@
 <div class="title band">
 <h1>{{ page.title }}</h1>
 {% if b %}
-<p>The {{ b.year | fy }} budget is <strong data-fact="budget|{{ page.key }}|{{ b.end }}">{{ b.total | money }}</strong>, {{ moved(b.total, b.before_total) }} from {{ b.before_year | fy }}.
+<p>The {{ "proposed " if b.document.stage is defined and b.document.stage != "adopted" and not b.document.voted }}{{ b.year | fy }} budget is <strong data-fact="budget|{{ page.key }}|{{ b.end }}">{{ b.total | money }}</strong>, {{ moved(b.total, b.before_total) }} from {{ b.before_year | fy }}.
 {% if b.changes.up %}The largest increase is {{ b.changes.up[0].name | uncap }}, up {{ (b.changes.up[0].now - b.changes.up[0].before) | money }}.{% endif %}</p>
 {% elif m and page.is_county %}
 <p>The county's {{ m.year | fy }} operating budget is <strong data-fact="budget|{{ page.key }}|{{ m.end }}">{{ m.total | money }}</strong>{% if m.compare %}, {{ moved(m.total, m.before_total) }} from {{ m.before_year | fy }}{% endif %}. It pays for most day-to-day county services.</p>
@@ -88,8 +88,13 @@
 <h2>Planned: where the {{ b.year | fy }} budget goes</h2>
 {{ compare_with(b, "budget-year", "budget") }}
 {{ category_table(b, "budget", "budget|" ~ page.key ~ "|" ~ b.end, "printed|" ~ page.key) }}
-<p class="note">This budget covers {{ b.dates }}. Earlier budgets are as printed in the newest book that shows them: {{ b.before_year | fy }} is printed beside {{ b.year | fy }}. The book was adopted by the school board; this page has not checked it against the May vote or later changes. It is the newest budget read so far.</p>
-<p class="note cite">Source: {% for d in page.documents if d.verified %}<a href="{{ d.url }}">{{ d.budget_year | fy }} budget book (PDF)</a>{{ ", " if not loop.last }}{% endfor %}.</p>
+<p class="note">This budget covers {{ b.dates }}. Earlier budgets are as printed in the newest book that shows them: {{ b.before_year | fy }} is printed beside {{ b.year | fy }}. {% if "stage" not in b.document %}The book was adopted by the school board; this page has not checked it against the May vote or later changes.
+{%- elif b.document.voted %}The book is the district's {{ "approved" if b.document.stage == "adopted" else "proposed" }} budget, and its total is the same one the district reported to the state a year later.
+{%- elif b.document.stage == "adopted" %}The district calls this its approved budget.
+{%- else %}This is the budget the district proposed before the May {{ b.end - 1 }} vote; this page has not checked it against the result or later changes.
+{%- endif %} It is the newest budget read so far.</p>
+{% if "stage" in b.document %}<p class="note">A program read every line. For both years the lines add up to the budget the district reported to the state{% if b.document.off %}, except that {{ b.document.off | join("; ") }}{% endif %}.</p>{% endif %}
+<p class="note cite">Source: {% for d in page.documents if d.verified %}<a href="{{ d.url }}">{{ d.budget_year | fy }} budget book (PDF)</a>{{ ", " if not loop.last }}{% endfor %}{% if "stage" in b.document %}; totals checked against <a href="{{ sources.cap[1] }}">{{ sources.cap[0] }}</a>{% endif %}.</p>
 </section>
 
 <section class="band" id="changes">
@@ -259,7 +264,7 @@
 <h2>Documents and sources</h2>
 {% if m %}<ul><li><a href="{{ m.url }}">{{ m.year | fy }} adopted budget (PDF)</a>, from the <a href="{{ m.source }}">official website</a></li></ul>{% endif %}
 {% if page.documents %}
-<ul>{% for d in page.documents %}<li><a href="{{ d.url }}">{{ d.budget_year | fy }} budget book (PDF)</a>: {{ "every line adds up to the printed totals" if d.verified else "not yet verified" }}.
+<ul>{% for d in page.documents %}<li><a href="{{ d.url }}">{{ d.budget_year | fy }} budget book (PDF)</a>: {{ "not used, because the lines read do not add up to the budget the district reported to the state" if not d.verified and "stage" in d else "not yet verified" if not d.verified else "the lines add up to the budget the district reported to the state" if "stage" in d else "every line adds up to the printed totals" }}.
 {% if d.notes %}<details><summary>{{ d.notes | length }} notes about the book</summary><ul>{% for n in d.notes %}<li>{{ n }}</li>{% endfor %}</ul></details>{% endif %}</li>{% endfor %}</ul>
 {% endif %}
 <ul>

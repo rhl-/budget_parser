@@ -1,0 +1,168 @@
+code,function,object,section,description,2025-26,2024-25,printed_change,page
+9010,9010,,State Retirement,State Retirement,2385732,2113732,,22
+9020,9020,,Teachers' Retirement,Teachers' Retirement,7131583,7160056,,22
+9030,9030,,Social Security,Social Security,6680623,6249268,,22
+9040,9040,,Workers' Compensation,Workers' Compensation,480283,533648,,22
+9045,9045,,Life Insurance,Life Insurance,98175,98175,,22
+9046,9046,,Employer TSA Benefit,Employer TSA Benefit,112551,112551,,22
+9050,9050,,Unemployment Insurance,Vision/Dental/Welfare,1127836,1070836,,22
+9051,9051,,Unemployment Insurance,Unemployment Insurance,40000,40000,,22
+9055,9055,,Disability Insurance,Disability Insurance,32488,30608,,22
+9060,9060,,"Hospital, Medical, and Dental Insurance","Hospital, Medical",24644818,21406920,,22
+9062,9062,,Medicare Reimbursement,Medicare Reimbursement,1298700,1207068,,22
+9089,9089,,Other Employee Benefits,Other Benefits,27828,39000,,22
+1010.4,1010,400,Board of Education,Contractual and Other,29146,29296,,23
+1010.45,1010,450,Board of Education,Materials & Supplies,900,800,,23
+1040.16,1040,160,District Clerk,Classifed Salaries,19250,18581,,23
+1040.49,1040,490,District Clerk,BOCES Services,8964,3964,,23
+1060.4,1060,400,District Meeting,Contractual and Other,24647,31400,,23
+1060.45,1060,450,District Meeting,Materials & Supplies,800,800,,23
+1060.48,1060,480,District Meeting,Election Systems,24200,24200,,23
+1240.15,1240,150,Chief school administrator,Certified Salaries,347846,340296,,24
+1240.16,1240,160,Chief school administrator,Classified Salaries,110549,106708,,24
+1240.4,1240,400,Chief school administrator,Contractual and Other,25964,22416,,24
+1240.45,1240,450,Chief school administrator,Materials & Supplies,1350,1000,,24
+1240.49,1240,490,Chief school administrator,BOCES Services,350,350,,24
+1310.15,1310,150,Business Administration,Certified Salaries,292911,282774,,24
+1310.16,1310,160,Business Administration,Classified Salaries,436329,433112,,24
+1310.4,1310,400,Business Administration,Contractual and Other,72764,125385,,24
+1310.45,1310,450,Business Administration,Materials & Supplies,5200,5200,,24
+1310.49,1310,490,Business Administration,BOCES Services,5294,5373,,24
+1320.16,1320,160,Auditing,Classified Salaries,36000,36000,,25
+1320.4,1320,400,Auditing,Contractual and Other,82719,82719,,25
+1325.16,1325,160,Treasurer,Classified Salaries,130952,126368,,25
+1325.4,1325,400,Treasurer,Contractual and Other,500,500,,25
+1325.45,1325,450,Treasurer,Materials & Supplies,750,750,,25
+1345.16,1345,160,Purchasing,Classified Salaries,84927,124727,,25
+1345.4,1345,400,Purchasing,Contractual and Other,8850,6850,,25
+1345.45,1345,450,Purchasing,Materials & Supplies,100,100,,25
+1345.49,1345,490,Purchasing,BOCES Services,930,0,,25
+1420.4,1420,400,Legal,Contractual and Other,285000,278000,,26
+1430.15,1430,150,Personnel,Certified Salaries,242090,233805,,26
+1430.16,1430,160,Personnel,Classified Salaries,319339,338045,,26
+1430.4,1430,400,Personnel,Contractual and Other,194307,198214,,26
+1430.45,1430,450,Personnel,Materials & Supplies,6200,5200,,26
+1430.49,1430,490,Personnel,BOCES Services,18537,17678,,26
+1480.4,1480,400,Public Information and Services,Contractual and Other,135617,135617,,26
+1480.45,1480,450,Public Information and Services,Materials & Supplies,0,100,,26
+1620.16,1620,160,Operation of Plant,Classified Salaries,3289760,3111158,,27
+1620.4,1620,400,Operation of Plant,Contracts,123594,61710,,27
+1620.45,1620,450,Operation of Plant,"Utilities, Materials & Supplies",3186193,3047864,,27
+1620.48,1620,480,Operation of Plant,Operations - Projects,0,10000,,27
+1620.49,1620,490,Operation of Plant,BOCES Services,9125,735,,27
+1621.16,1621,160,Maintenance of Plant,Classified Salaries,1861014,1843058,,28
+1621.2,1621,200,Maintenance of Plant,Equipment,150000,160000,,28
+1621.4,1621,400,Maintenance of Plant,Contractual and Other,521968,537127,,28
+1621.45,1621,450,Maintenance of Plant,Materials & Supplies,497300,509750,,28
+1621.46,1621,460,Maintenance of Plant,Other Contracted Maintenance,70500,70500,,28
+1621.48,1621,480,Maintenance of Plant,Projects,74000,74000,,28
+1622.4,1622,400,Security of Plant,Contractual and Other,1752630,1514935,,28
+1622.45,1622,450,Security of Plant,Materials & Supplies,34000,34000,,28
+1670.45,1670,450,Central Printing and Mailing,Postage,30000,30000,,28
+1680.16,1680,160,Central Data Processing,Classified Salaries,698616,535417,,29
+1680.2,1680,200,Central Data Processing,Equipment,15000,15000,,29
+1680.4,1680,400,Central Data Processing,Contractual and Other,249243,201936,,29
+1680.45,1680,450,Central Data Processing,Materials & Supplies,30000,30000,,29
+1680.48,1680,480,Central Data Processing,Projects,30000,50000,,29
+1680.49,1680,490,Central Data Processing,BOCES Services,24651,27147,,29
+1910.4,1910,400,Unallocated Insurance,Non-Health Insurance,1027113,922010,,29
+1930.4,1930,400,Judgment and Claims,Tax Certiorari,10000,10000,,29
+1940.4,1940,400,Purchase of Land/Right of Way,Taxes - Other Districts,288894,285000,,30
+1950.4,1950,400,Assessments on School Property,Sewer Taxes,160870,154350,,30
+1981.49,1981,490,BOCES Administrative Costs,BOCES Services,224595,212320,,30
+2010.15,2010,150,Curriculum Development and Supervision,Instructional Salaries,266146,256991,,31
+2010.16,2010,160,Curriculum Development and Supervision,Noninstructional Salaries,98416,95161,,31
+2010.4,2010,400,Curriculum Development and Supervision,Contractual and Other,15000,17000,,31
+2010.45,2010,450,Curriculum Development and Supervision,Materials & Supplies,4500,7000,,31
+2010.49,2010,490,Curriculum Development and Supervision,BOCES Services,35291,36120,,31
+2020.15,2020,150,Supervision - Regular School,Instructional Salaries,4362137,3892801,,31
+2020.16,2020,160,Supervision - Regular School,Noninstructional Salaries,919412,870361,,31
+2020.2,2020,200,Supervision - Regular School,Equipment,0,0,,31
+2020.4,2020,400,Supervision - Regular School,Contractual and Other,28074,19000,,31
+2020.45,2020,450,Supervision - Regular School,Materials & Supplies,43429,49400,,31
+2060.15,2060,150,"Research, Planning, and Evaluation",Instructional Salaries,203595,196503,,32
+2060.16,2060,160,"Research, Planning, and Evaluation",Noninstructional Salaries,317250,302275,,32
+2060.4,2060,400,"Research, Planning, and Evaluation",Contractual and Other,52510,72500,,32
+2060.45,2060,450,"Research, Planning, and Evaluation",Materials & Supplies,4700,4700,,32
+2060.49,2060,490,"Research, Planning, and Evaluation",BOCES Services,193405,200085,,32
+2110.15,2110,150,Teaching - Regular School,Instructional Salaries,43792125,42603781,,32
+2110.16,2110,160,Teaching - Regular School,Noninstructional Salaries,2827116,2493521,,32
+2110.2,2110,200,Teaching - Regular School,Equipment,50000,75200,,32
+2110.4,2110,400,Teaching - Regular School,Contractual and Other,611035,458850,,32
+2110.45,2110,450,Teaching - Regular School,Materials & Supplies,667380,581131,,32
+2110.48,2110,480,Teaching - Regular School,Textbooks,406550,595250,,32
+2110.49,2110,490,Teaching - Regular School,BOCES Services,122965,135717,,32
+2250.15,2250,150,Program for Students with Disabilities - School Age-School Year,Instructional Salaries,11388323,10528360,,33
+2250.16,2250,160,Program for Students with Disabilities - School Age-School Year,Noninstructional Salaries,3887255,3124402,,33
+2250.2,2250,200,Program for Students with Disabilities - School Age-School Year,Equipment,5000,8000,,33
+2250.4,2250,400,Program for Students with Disabilities - School Age-School Year,Contractual and Other,1624351,1587347,,33
+2250.45,2250,450,Program for Students with Disabilities - School Age-School Year,Materials & Supplies,121015,133750,,33
+2250.472,2250,472,Program for Students with Disabilities - School Age-School Year,Tuition-All Other,2209501,2210626,,33
+2250.48,2250,480,Program for Students with Disabilities - School Age-School Year,Textbooks,0,1000,,33
+2250.49,2250,490,Program for Students with Disabilities - School Age-School Year,BOCES Services,1586372,1881372,,33
+2259.15,2259,150,Programs for ELL,Instructional Salaries,3289417,3208369,,33
+2259.16,2259,160,Programs for ELL,Noninstructional Salaries,35950,192832,,33
+2259.4,2259,400,Programs for ELL,Contractual and Other,20000,15000,,33
+2259.45,2259,450,Programs for ELL,Materials & Supplies,29500,35000,,33
+2259.48,2259,480,Programs for ELL,Textbooks,61000,50500,,33
+2259.49,2259,490,Programs for ELL,BOCES Services,0,6200,,33
+2280.49,2280,490,Occupational Education,BOCES Services,96925,96925,,34
+2330.15,2330,150,Teaching - Special Schools,Instructional Salaries,56300,6000,,34
+2330.4,2330,400,Teaching - Special Schools,Summer Enrichment,260000,225000,,34
+2330.48,2330,480,Teaching - Special Schools,Continuing Education,70000,70000,,34
+2610.15,2610,150,School Library and Audiovisual,Instructional Salaries,780848,790476,,34
+2610.16,2610,160,School Library and Audiovisual,Noninstructional Salaries,240445,232247,,34
+2610.45,2610,450,School Library and Audiovisual,Materials & Supplies,85360,86360,,34
+2610.49,2610,490,School Library and Audiovisual,BOCES Services,26910,23320,,34
+2611.45,2611,450,Audio Visual,Materials & Supplies,0,3000,,35
+2630.15,2630,150,Computer Assisted Instruction,Instructional Salaries,97369,93956,,35
+2630.2,2630,200,Computer Assisted Instruction,Equipment,20000,25000,,35
+2630.4,2630,400,Computer Assisted Instruction,Contractual and Other,274276,255968,,35
+2630.45,2630,450,Computer Assisted Instruction,Materials & Supplies,643300,718301,,35
+2630.48,2630,480,Computer Assisted Instruction,Special Projects,25000,35000,,35
+2630.49,2630,490,Computer Assisted Instruction,BOCES Services,9315,23352,,35
+2702.4,2702,400,Curriculum Programs,Building Bridges,12000,12000,,35
+2704.4,2704,400,Curriculum Programs,Caprice Advisory Program,10000,10000,,36
+2712.15,2712,150,Technology,Technology Staff Development,0,7500,,37
+2722.15,2722,150,Staff Development Teachers,Instructional Salaries,14000,14000,,37
+2722.4,2722,400,Staff Development Teachers,Contractual and Other,30000,30000,,37
+2723.12,2723,120,Staff Development District,Math and Reading Specialists,290370,378506,,37
+2723.15,2723,150,Staff Development District,Instructional Salaries,50000,42000,,37
+2723.4,2723,400,Staff Development District,Contractual and Other,215000,197000,,37
+2723.45,2723,450,Staff Development District,Materials & Supplies,1500,0,,37
+2723.49,2723,490,Staff Development District,BOCES Services,67914,38451,,37
+2724.4,2724,400,Contractual Admin Tuition,Contractual and Other,10000,10000,,37
+2751.15,2751,150,Curriculum Development,Instructional Salaries,200000,120000,,37
+2810.15,2810,150,Guidance - Regular School,Instructional Salaries,2650700,2528059,,37
+2810.16,2810,160,Guidance - Regular School,Noninstructional Salaries,207192,194223,,37
+2810.4,2810,400,Guidance - Regular School,Contractual and Other,138500,138500,,37
+2810.45,2810,450,Guidance - Regular School,Materials & Supplies,2350,6850,,37
+2810.49,2810,490,Guidance - Regular School,BOCES Services,0,0,,37
+2815.16,2815,160,Health Services - Regular School,Noninstructional Salaries,1165534,1120160,,38
+2815.2,2815,200,Health Services - Regular School,Equipment,4500,4500,,38
+2815.4,2815,400,Health Services - Regular School,Contractual and Other,509946,529946,,38
+2815.45,2815,450,Health Services - Regular School,Materials & Supplies,51475,51475,,38
+2820.15,2820,150,Psychological Services - Regular School,Instructional Salaries,2336334,1995834,,38
+2825.15,2825,150,Social Work Services - Regular School,Instructional Salaries,1169015,857401,,38
+2850.15,2850,150,Co-Curricular Activities - Regular School,Instructional Salaries,678551,619926,,39
+2850.4,2850,400,Co-Curricular Activities - Regular School,Contractual and Other,42750,56250,,39
+2850.45,2850,450,Co-Curricular Activities - Regular School,Materials & Supplies,21500,21500,,39
+2855.15,2855,150,Interscholastic Athletics - Regular School,Instructional Salaries,1107637,1132463,,39
+2855.16,2855,160,Interscholastic Athletics - Regular School,Noninstructional Salaries,75000,60000,,39
+2855.2,2855,200,Interscholastic Athletics - Regular School,Athletic Equiment,0,25000,,39
+2855.4,2855,400,Interscholastic Athletics - Regular School,Contractual and Other,336000,309000,,39
+2855.45,2855,450,Interscholastic Athletics - Regular School,Materials & Supplies,95500,70500,,39
+2855.49,2855,490,Interscholastic Athletics - Regular School,BOCES Services,180318,157212,,39
+5510.16,5510,160,District Transportation Services,Classified Salaries,159847,139800,,40
+5510.4,5510,400,District Transportation Services,Contractual and Other,500,0,,40
+5530.45,5530,450,Materials and Supplies,Utilities,18709,15800,,40
+5540.4,5540,400,Contract Transportation,Contracted Buses and Management,5497923,5078034,,40
+5540.45,5540,450,Contract Transportation,Contracted Bus Fuel,83063,101477,,40
+5550.4,5550,400,Public Transportation,Public Transportation,6500,13000,,40
+9710.702,9710,702,Serial Bonds - Other,Fiscal Agent Fees,2500,2500,,43
+9789.600,9789,600,Other Debt,Principal,370604,362082,,43
+9789.700,9789,700,Other Debt,Interest,823831,33000,,43
+9799.600,9799,600,Lease Debt,Principal,160000,124500,,43
+9799.700,9799,700,Lease Debt,Interest,8000,4000,,43
+9901.960,9901,960,Transfer to Debt Service Fund for Other Than School Construction,Transfer to Debt Service Fund,6854195,7209897,,43
+9901.960,9901,960,Transfer to Debt Service Fund for Other Than School Construction,Transfer to Special Aid Fund,195000,225000,,43

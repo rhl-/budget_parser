@@ -56,5 +56,243 @@
    "page 27: A 5540.412-39-0074: blank adopted",
    "2024-25 total is 347,485,714 here but 347,487,639 in that year's own book"
   ]
+ },
+ {
+  "place": "ardsley-union-free-school-district",
+  "budget_year": "2026-27",
+  "stage": "adopted",
+  "url": "https://resources.finalsite.net/images/v1780315754/ardsleyschoolsorg/t2rrxqygv1ylksjqmdec/26-27Approvedbudget.pdf",
+  "file": "ardsley-union-free-school-district_2026-27_adopted_45d59060.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 91073715,
+  "lines": 423,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2026-27 lines come to $1 less",
+   "the FY2025-26 lines come to $4 more"
+  ],
+  "voted": false
+ },
+ {
+  "place": "chappaqua-central-school-district",
+  "budget_year": "2024-25",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1714141454/chappaquak12nyus/ohewdgjpfns2e5pymp5t/BudgetBook2024-25.pdf",
+  "file": "chappaqua-central-school-district_2024-25_proposed_da7cbd38.pdf",
+  "layout": "school-book",
+  "verified": false,
+  "total": 141856244,
+  "lines": 713,
+  "errors": [
+   "2024-25: the lines add up to $141,856,244, but the district reported $140,747,738 to the state",
+   "2023-24: the lines add up to $144,439,167, but the district reported $138,296,286 to the state"
+  ],
+  "notes": [],
+  "off": [],
+  "voted": true
+ },
+ {
+  "place": "chappaqua-central-school-district",
+  "budget_year": "2026-27",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1776867930/chappaquak12nyus/ewkiabr6swih1vwayigb/BudgetBook_2026-2027.pdf",
+  "file": "chappaqua-central-school-district_2026-27_proposed_dd0431d6.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 150125517,
+  "lines": 720,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2026-27 lines come to $1 more"
+  ],
+  "voted": false
+ },
+ {
+  "place": "croton-harmon-union-free-school-district",
+  "budget_year": "2026-27",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1778611108/chufsdorg/vat2icnugtc8ja5ymbmu/_ProposedBudgetStatement2026-27.pdf",
+  "file": "croton-harmon-union-free-school-district_2026-27_proposed_69b27013.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 62762808,
+  "lines": 127,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false
+ },
+ {
+  "place": "edgemont-union-free-school-district",
+  "budget_year": "2025-26",
+  "stage": "adopted",
+  "url": "https://resources.finalsite.net/images/v1756926965/edgemontorg/leqwmeryapmm39ap8jyb/2025-2026_Budget_Book_-_Approved.pdf",
+  "file": "edgemont-union-free-school-district_2025-26_adopted_0fce7669.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 73994549,
+  "lines": 549,
+  "errors": [],
+  "notes": [
+   "2025-26: function 9045: lines add up to 12,314, printed as 15,194",
+   "2025-26: function 9712: lines add up to 817,169, printed as 2,377,577",
+   "2024-25: function 2110: lines add up to 20,105,447, printed as 19,331,165, 20,248,359",
+   "2024-25: function 2280: lines add up to 142,912, printed as 0",
+   "2024-25: function 9045: lines add up to 9,300, printed as 12,826",
+   "2024-25: function 9712: lines add up to 811,613, printed as 1,350,708"
+  ],
+  "off": [],
+  "voted": true
+ },
+ {
+  "place": "elmsford-union-free-school-district",
+  "budget_year": "2025-26",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1746184577/eufsdorg/nryi1exanelltkb6snxd/2025-2026BudgetHandbook.pdf",
+  "file": "elmsford-union-free-school-district_2025-26_proposed_4510ae26.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 47280512,
+  "lines": 443,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true
+ },
+ {
+  "place": "irvington-union-free-school-district",
+  "budget_year": "2026-27",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1776801399/irvingtonschoolsorg/bvtx8tl8ejjhy4s9ay4o/Budgetbackupsheets-BudgetAdoption4-21-26.pdf",
+  "file": "irvington-union-free-school-district_2026-27_proposed_5bb6037a.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 82471960,
+  "lines": 171,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false
+ },
+ {
+  "place": "mamaroneck-union-free-school-district",
+  "budget_year": "2025-26",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1745341847/mamkschoolsorg/ktj8ebiewtxggte4g7ag/250422SuperintendentsProposed2526BudgetBook_1.pdf",
+  "file": "mamaroneck-union-free-school-district_2025-26_proposed_ebb77a92.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 169191991,
+  "lines": 167,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2025-26 lines come to $1 less"
+  ],
+  "voted": true
+ },
+ {
+  "place": "mamaroneck-union-free-school-district",
+  "budget_year": "2026-27",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1776279761/mamkschoolsorg/rwwoqjm4l2eekzufh8ep/260415SuperintendentsProposed2627BudgetBook.pdf",
+  "file": "mamaroneck-union-free-school-district_2026-27_proposed_d2cf1dd8.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 176560406,
+  "lines": 166,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false
+ },
+ {
+  "place": "mount-vernon-school-district",
+  "budget_year": "2026-27",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1777904232/mtvernoncsdorg/mbywy0eolr8j08pt6df7/MVCSD2026-27BudgetBook.pdf",
+  "file": "mount-vernon-school-district_2026-27_proposed_60a30d76.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 276236854,
+  "lines": 349,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2026-27 lines come to $5,002 less",
+   "the FY2025-26 lines come to $1 more"
+  ],
+  "voted": false
+ },
+ {
+  "place": "pelham-union-free-school-district",
+  "budget_year": "2026-27",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1777981917/pelhamschoolsorg/ydifrblmrljzrxgrky9v/1_2026-27ProposedBudget.pdf",
+  "file": "pelham-union-free-school-district_2026-27_proposed_39e97cf2.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 98260000,
+  "lines": 214,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false
+ },
+ {
+  "place": "somers-central-school-district",
+  "budget_year": "2026-27",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1787771910/somersschoolsorg/tlrqz9oqabhlm7ehgddx/2026-2027AnnualSchoolBudget-inclNYSrptcard.pdf",
+  "file": "somers-central-school-district_2026-27_proposed_e85977ac.pdf",
+  "layout": "school-book",
+  "verified": false,
+  "total": 0,
+  "lines": 0,
+  "errors": [
+   "2026-27: no table of accounts found that adds up to the $116,007,313 the district reported to the state",
+   "2025-26: no table of accounts found that adds up to the $113,477,113 the district reported to the state"
+  ],
+  "notes": [],
+  "off": [],
+  "voted": false
+ },
+ {
+  "place": "white-plains-city-school-district",
+  "budget_year": "2025-26",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1745418788/whiteplainspublicschoolsorg/bzetqdojwvivmcnxolks/FINAL-ENG_2025-26_WPBudgetBook.pdf",
+  "file": "white-plains-city-school-district_2025-26_proposed_3a737084.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 277965501,
+  "lines": 187,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2025-26 lines come to $1 more",
+   "the FY2024-25 lines come to $1 less"
+  ],
+  "voted": true
+ },
+ {
+  "place": "white-plains-city-school-district",
+  "budget_year": "2026-27",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1777054352/whiteplainspublicschoolsorg/ps3xrnjlinvgwc8filxq/WEBrev_ENGLISH_2026-27_WPBudgetBook.pdf",
+  "file": "white-plains-city-school-district_2026-27_proposed_acc7d276.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 284932300,
+  "lines": 186,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2025-26 lines come to $1 more"
+  ],
+  "voted": false
  }
 ]
