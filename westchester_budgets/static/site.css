@@ -71,6 +71,9 @@ td.n, #tax tbody th { white-space: nowrap; }
 td.n small { white-space: normal; }
 .bars tbody td.opt:nth-child(2) { width: 34%; vertical-align: middle; }
 .bar { display: block; height: 16px; background: var(--s1); border-radius: 0 4px 4px 0; min-width: 2px; }
+.from, .from-to { white-space: nowrap; }
+.compare p { margin: 0 0 6px; }
+.compare .note { margin-bottom: 12px; }
 .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 28px 44px; align-items: start; }
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 18px 32px; margin: 20px 0; }
 .facts dt { color: var(--soft); font-size: 15px; }
@@ -112,7 +115,11 @@ footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: 15px;
   svg text { font-size: 22px; }
   svg text[text-anchor=middle]:nth-of-type(even) { display: none; }
   .section { margin-left: 10px; }
-  th, td { padding-right: 10px; }
+  th, td { padding-right: 7px; }
+  table { font-size: 15px; }
+  tbody th, tfoot th, td:first-child { overflow-wrap: anywhere; hyphens: auto; }
+  .group .n { letter-spacing: -.01em; }
+  .bars thead th, #codes thead th { font-size: 13px; }
 }
 @media print {
   .title, .top { background: none; color: #000; } .title a, .top a { color: #000; }

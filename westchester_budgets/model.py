@@ -111,12 +111,22 @@ class Rate:
     unit: str
 
 
-def comparable(now: Statement, before: Statement) -> Refusal | bool:
-    """Whether the change between two statements means anything."""
+def same_kind(now: Statement, before: Statement) -> Refusal | bool:
+    """Whether two years of one government measure the same thing, however far apart they are."""
     if now.basis != before.basis:
         return Refusal(f"{now.basis} and {before.basis} figures")
     if now.funds != before.funds:
         return Refusal(f"{now.funds} funds and {before.funds} funds")
+    if now.period.end.month != before.period.end.month:
+        return Refusal("fiscal years that end in different months")
+    return True
+
+
+def comparable(now: Statement, before: Statement) -> Refusal | bool:
+    """Whether the change between two statements is a change from one year to the next."""
+    same = same_kind(now, before)
+    if not same:
+        return same
     if not now.period.follows(before.period):
         return Refusal("not one year after the other")
     return True

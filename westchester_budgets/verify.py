@@ -13,6 +13,7 @@ import html
 import json
 import re
 from collections import defaultdict
+from html.parser import HTMLParser
 from pathlib import Path
 
 from .municipal_pdf import GENERAL_FUNDS
@@ -135,6 +136,16 @@ def expected(data: Path) -> dict[str, float]:
             out[f"each|{base}|{year}"] = total / town["population"]
     for r in json.loads((data / "budgets/report.json").read_text()):
         out[f"budget|{r['place']}|{int(r['budget_year'][:4]) + 1}"] = r["total"]
+    # Older school budgets are shown as the newest book that has them prints them.
+    for r in sorted(json.loads((data / "budgets/report.json").read_text()), key=lambda r: r["budget_year"]):
+        rows = _read(data / "budgets" / r["place"] / f"{r['budget_year']}.csv")
+        for column in list(rows[0])[5:7]:
+            out[f"printed|{r['place']}|{int(column[:4]) + 1}"] = sum(float(x[column] or 0) for x in rows)
+    beds = {p["beds_code"]: p["place"] for p in loaded["places"].values() if p["beds_code"]}
+    for r in _read(data / "accounts/spending.csv"):
+        if r["beds_code"] in beds:
+            name = f"general|{beds[r['beds_code']]}|{r['year']}"
+            out[name] = out.get(name, 0) + float(r["amount"])
     codes = {p["tax_school_code"]: p["place"] for p in loaded["places"].values() if p["tax_school_code"]}
     towns_by_code = {p["tax_swis_prefix"]: p["place"] for p in loaded["places"].values() if p["tax_swis_prefix"]}
     county = next(p["place"] for p in loaded["places"].values() if p["kind"] == "county")
@@ -160,11 +171,58 @@ def shown(text: str) -> tuple[float, float] | None:
     return float(m[2].replace(",", "")) * scale * (-1 if m[1] else 1), 0.51 * scale / 10**places
 
 
+class _Tables(HTMLParser):
+    """The amounts for every year that a table with a choice of years carries: what they are, the years, the rows and the total."""
+
+    def __init__(self):
+        super().__init__()
+        self.found, self.foot = [], False
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "table":
+            self.table = None
+            if "data-truth" in attrs:
+                self.table = {"truth": attrs["data-truth"], "ends": json.loads(attrs["data-ends"]), "rows": [], "total": []}
+                self.found.append(self.table)
+        elif tag in ("tbody", "tfoot"):
+            self.foot = tag == "tfoot"
+        elif tag == "tr" and "data-past" in attrs and self.table:
+            amounts = [int(attrs["data-now"]), *json.loads(attrs["data-past"])]
+            if self.foot:
+                self.table["total"] = amounts
+            else:
+                self.table["rows"].append(amounts)
+
+
+def check_years(text: str, truth: dict[str, float]) -> tuple[list[str], int]:
+    """Every year a reader can choose must add up, and match the data."""
+    parser, errors, count = _Tables(), [], 0
+    parser.feed(text)
+    for table in parser.found:
+        slack = 3 + len(table["rows"])  # each amount is rounded to a dollar
+        if len(table["total"]) != len(table["ends"]):
+            errors.append(f"{table['truth']}: {len(table['ends'])} years but {len(table['total'])} totals")
+            continue
+        for i, end in enumerate(table["ends"]):
+            count += 1
+            name, total = f"{table['truth']}|{end}", table["total"][i]
+            if abs(sum(row[i] for row in table["rows"]) - total) > slack:
+                errors.append(f"{name}: the rows add to {sum(row[i] for row in table['rows']):,}, the total is {total:,}")
+            if truth.get(name) is None or abs(truth[name] - total) > slack:
+                errors.append(f"{name}: the page has {total:,}, the data says {truth.get(name)}")
+    return errors, count
+
+
 def check_pages(data: Path, pages: Path) -> tuple[list[str], int]:
     truth, errors, count = expected(data), [], 0
     levies = defaultdict(lambda: defaultdict(set))
     for path in sorted(pages.glob("*.html")):
-        for name, text in FACT.findall(path.read_text()):
+        page = path.read_text()
+        wrong, years = check_years(page, truth)
+        errors += [f"{path.name}: {w}" for w in wrong]
+        count += years
+        for name, text in FACT.findall(page):
             name, text = html.unescape(name), html.unescape(text)
             count += 1
             if name.startswith("levy|"):

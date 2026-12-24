@@ -90,6 +90,67 @@
     });
   }
 
+  // Tables that show a change: the reader picks the year to compare with, and tables of the same kind follow.
+  const money = n => {
+    const size = Math.abs(n), mark = n < 0 ? "-" : "";
+    return mark + (size >= 999950 ? "$" + (size / 1e6).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + "M" : dollars(size));
+  };
+  const signed = n => (n > 0 ? "+" : "") + money(n);
+  const percent = (now, before) => {
+    if (!before) return now ? "new" : "";
+    const change = (now / before - 1) * 100;
+    return (change < 0 ? "" : "+") + change.toFixed(1) + "%";
+  };
+  const chooser = [...document.querySelectorAll(".compare")];
+  const compare = (kind, end) => {
+    for (const box of chooser.filter(b => b.dataset.kind === kind)) {
+      const at = JSON.parse(box.dataset.years).findIndex(y => y.end === end);
+      if (at < 0) continue;  // this section has no figures for that year
+      const year = JSON.parse(box.dataset.years)[at];
+      box.querySelector("select").value = end;
+      box.querySelector(".dates").textContent = year.dates;
+      const section = box.closest("section");
+      const parts = [section, ...(section.id === "budget" && document.getElementById("changes") ? [document.getElementById("changes")] : [])];
+      for (const part of parts) for (const name of part.querySelectorAll(".from")) name.textContent = "FY" + year.label;
+      for (const row of section.querySelectorAll("tr[data-past]")) {
+        const now = Number(row.dataset.now), before = JSON.parse(row.dataset.past)[at];
+        row.hidden = !now && !before;
+        const set = (name, text) => { const cell = row.querySelector(name); if (cell) cell.textContent = text; };
+        set(".change", signed(now - before));
+        set(".percent", percent(now, before));
+        set(".before", (before < 0 ? "-" : "") + dollars(Math.abs(before)));
+      }
+      for (const group of section.querySelectorAll("details tbody")) {
+        const rows = [...group.querySelectorAll("tr[data-past]")];
+        if (rows.length) group.hidden = rows.every(row => row.hidden);
+      }
+      for (const pair of parts.slice(1).map(part => part.querySelector("[data-sections]"))) {
+        const moves = JSON.parse(pair.dataset.sections).map(([name, now, past]) => [name, now, now - past[at]]);
+        [...pair.querySelectorAll("tbody")].forEach((body, down) => {
+          const ranked = moves.filter(m => down ? m[2] < 0 : m[2] > 0).sort((a, b) => down ? a[2] - b[2] : b[2] - a[2]).slice(0, 6);
+          body.replaceChildren(...ranked.map(([name, now, change]) => {
+            const row = document.createElement("tr"), title = document.createElement("th");
+            title.scope = "row";
+            title.textContent = name;
+            row.append(title, ...[money(now), signed(change)].map(text => {
+              const cell = document.createElement("td");
+              cell.className = "n";
+              cell.textContent = text;
+              return cell;
+            }));
+            return row;
+          }));
+        });
+      }
+    }
+  };
+  for (const box of chooser) {
+    const select = box.querySelector("select");
+    select.disabled = false;
+    select.value = select.options[0].value;  // a browser can restore an earlier choice without telling the page
+    select.addEventListener("change", () => compare(box.dataset.kind, Number(select.value)));
+  }
+
   for (const chart of document.querySelectorAll(".chart")) {
     const points = JSON.parse(chart.dataset.points);
     const svg = chart.querySelector("svg"), cross = chart.querySelector(".cross"), tip = chart.querySelector(".tip");

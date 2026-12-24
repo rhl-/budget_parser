@@ -11,7 +11,7 @@ from pathlib import Path
 import jinja2
 import polars as pl
 
-from .model import PROPERTY_TAX, Model, Period, comparable
+from .model import PROPERTY_TAX, Model, Period, same_kind
 from .municipal_pdf import GENERAL_FUNDS
 from .places import slug
 
@@ -207,35 +207,41 @@ def with_bars(rows: list[dict]) -> list[dict]:
     return [{**r, "bar": max(r["now"], 0) / peak * 100} for r in rows]
 
 
-def school_budget(root: Path, place: str, document: dict) -> dict:
-    """The newest parsed budget, compared with the year before as printed in the same book."""
-    frame = pl.read_csv(root / "budgets" / place / f"{document['budget_year']}.csv",
-                        schema_overrides=CODES)
-    now, before = frame.columns[5], frame.columns[6]
-    lines = frame.rename({now: "now", before: "before"}).with_columns(
-        pl.col("now", "before").fill_null(0)).to_dicts()
-    sections: dict[str, dict] = {}
-    for line in lines:
-        code = line["function"]
-        section = sections.setdefault(code, {
-            "code": code, "name": function_name(code, line["section"]), "category": category(code),
-            "now": 0, "before": 0, "lines": []})
-        section["now"] += line["now"]
-        section["before"] += line["before"]
-        section["lines"].append(line)
+def school_budget(root: Path, place: str, documents: list[dict]) -> dict:
+    """The newest parsed budget. Each book prints the year before beside its own, and older books add the years before that."""
+    books = [pl.read_csv(root / "budgets" / place / f"{d['budget_year']}.csv", schema_overrides=CODES) for d in documents]
+    now = books[0].columns[5]
+    amounts = {}  # year: amount by function; a year is taken from the newest book that prints it
+    for book in books:
+        for column in book.columns[5:7]:
+            if column not in amounts:
+                amounts[column] = dict(book.group_by("function").agg(pl.col(column).fill_null(0).sum()).rows())
+    past = sorted((y for y in amounts if y < now), reverse=True)
+    titles = {code: section for book in reversed(books) for code, section in book.select("function", "section").rows()}
+    lines = defaultdict(list)
+    for line in books[0].rename({now: "now", past[0]: "before"}).with_columns(pl.col("now", "before").fill_null(0)).to_dicts():
+        lines[line["function"]].append(line)
+    sections = []
+    for code, title in titles.items():
+        older = [amounts[y].get(code, 0) for y in past]
+        sections.append({"code": code, "name": function_name(code, title), "category": category(code),
+                         "now": amounts[now].get(code, 0), "past": older, "before": older[0], "lines": lines[code]})
     groups: dict[str, dict] = {}
-    for section in sections.values():
-        group = groups.setdefault(section["category"], {"name": section["category"], "now": 0, "before": 0, "sections": []})
+    for section in sections:
+        group = groups.setdefault(section["category"], {"name": section["category"], "now": 0, "past": [0] * len(past), "sections": []})
         group["now"] += section["now"]
-        group["before"] += section["before"]
-        group["sections"].append(section)
+        group["past"] = [a + b for a, b in zip(group["past"], section["past"])]
+        if section["lines"]:
+            group["sections"].append(section)
     for group in groups.values():
+        group["before"] = group["past"][0]
         group["sections"].sort(key=lambda s: -s["now"])
+    totals = [sum(amounts[y].values()) for y in (now, *past)]
+    period, *earlier = (Period.ending(int(y[:4]) + 1, 6) for y in (now, *past))
     return {
-        "year": now, "dates": Period.ending(int(now[:4]) + 1, 6).dates, "end": int(now[:4]) + 1, "before_year": before, "document": document,
-        "total": sum(l["now"] for l in lines), "before_total": sum(l["before"] for l in lines),
-        "groups": with_bars(sorted(groups.values(), key=lambda g: -g["now"])),
-        "changes": changes(list(sections.values()), 6), "count": len(lines),
+        **_compared(period, earlier), "document": documents[0], "total": totals[0], "past_total": totals[1:], "before_total": totals[1],
+        "groups": with_bars(sorted(groups.values(), key=lambda g: -g["now"])), "sections": sections,
+        "changes": changes(sections, 6), "count": len(books[0]),
     }
 
 
@@ -252,57 +258,48 @@ def municipal_category(function: str, object_: str) -> str:
 def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) -> dict | None:
     """The newest adopted budget that adds up: the general fund by department, and the other funds' totals."""
     periods = {model.budget_period(place, p.stem): p.stem for p in (root / "municipal" / place).glob("*.csv")}
-    years = sorted(periods)
-    if not years:
+    if not periods:
         return None
-
-    def everything(year):
-        return pl.read_csv(root / "municipal" / place / f"{periods[year]}.csv", schema_overrides={"fund": pl.String, "function": pl.String, "object": pl.String}).fill_null("")
-
-    def spending(year):
-        return everything(year).filter(pl.col("side") == "expense")
-
-    year = years[-1]
-    earlier = next((y for y in years if year.follows(y)), None)
-    lines = spending(year)
-    old = spending(earlier) if earlier else None
+    period, *earlier = sorted(periods, reverse=True)
+    earlier = [p for p in earlier if p.end.month == period.end.month]
+    books = [pl.read_csv(root / "municipal" / place / f"{periods[p]}.csv", schema_overrides={"fund": pl.String, "function": pl.String, "object": pl.String}).fill_null("")
+             for p in (period, *earlier)]
     general = pl.col("fund").is_in(GENERAL_FUNDS)
-
-    def by_function(frame):
-        sums = Counter()
+    spending = [b.filter(pl.col("side") == "expense") for b in books]
+    lines = spending[0]
+    sums = []
+    for frame in spending:
+        year = Counter()
         for r in frame.filter(general).iter_rows(named=True):
-            sums[r["function"], municipal_category(r["function"], r["object"])] += r["amount"]
-        return sums
-
-    before = by_function(old) if old is not None else {}
+            year[r["function"], municipal_category(r["function"], r["object"])] += r["amount"]
+        sums.append(year)
     names = {}
-    for frame in (old, lines):
-        if frame is not None:
-            names |= {r["function"]: r["department"] for r in frame.iter_rows(named=True) if r["department"]}
+    for frame in reversed(spending):
+        names |= {r["function"]: r["department"] for r in frame.iter_rows(named=True) if r["department"]}
     groups: dict[str, dict] = {}
-    now = by_function(lines)
-    for code, name in sorted(set(now) | set(before)):
-        group = groups.setdefault(name, {"name": name, "now": 0, "before": 0, "sections": []})
+    for code, name in sorted(set().union(*sums)):
+        amounts = [year.get((code, name), 0) for year in sums]
+        if not any(amounts):
+            continue
+        group = groups.setdefault(name, {"name": name, "now": 0, "past": [0] * len(earlier), "sections": []})
+        group["now"] += amounts[0]
+        group["past"] = [a + b for a, b in zip(group["past"], amounts[1:])]
         rows = [r for r in lines.filter(general & (pl.col("function") == code)).to_dicts()
-                if municipal_category(code, r["object"]) == name]
-        title = names.get(code) or (rows[0]["description"] if len(rows) == 1 else "") or f"Function {code}"
-        section = {"code": code, "name": title.capitalize() if title.isupper() else title,
-                   "now": now.get((code, name), 0), "before": before.get((code, name), 0),
-                   "lines": [r for r in rows if r["amount"]]}
-        if section["now"] or section["before"]:
-            group["now"] += section["now"]
-            group["before"] += section["before"]
-            group["sections"].append(section)
-    ordered = sorted((g for g in groups.values() if g["sections"]), key=lambda g: -g["now"])
+                if municipal_category(code, r["object"]) == name and r["amount"]]
+        if rows:
+            title = names.get(code) or (rows[0]["description"] if len(rows) == 1 else "") or f"Function {code}"
+            group["sections"].append({"code": code, "name": title.capitalize() if title.isupper() else title, "now": amounts[0], "lines": rows})
+    ordered = sorted(groups.values(), key=lambda g: -g["now"])
     for group in ordered:
+        group["before"] = group["past"][0] if earlier else 0
         group["sections"].sort(key=lambda s: -s["now"])
-    others = lines.filter(~general)["amount"].sum()
+    totals = [sum(year.values()) for year in sums]
     files = {r["file"]: r for r in reports if r["place"] == place and r["verified"]}
     used = lines["file"].unique().to_list()
-    return {"year": year.label, "dates": year.dates, "end": year.end.year, "before_year": earlier and earlier.label, "compare": old is not None,
-            "total": sum(g["now"] for g in ordered), "before_total": sum(before.values()),
-            "others": others, "groups": with_bars(ordered), "count": sum(len(s["lines"]) for g in ordered for s in g["sections"]),
-            "revenue": budgeted_revenue(everything(year), everything(earlier) if earlier else None),
+    return {**_compared(period, earlier), "total": totals[0], "past_total": totals[1:], "before_total": totals[1] if earlier else 0,
+            "others": lines.filter(~general)["amount"].sum(), "groups": with_bars(ordered),
+            "count": sum(len(s["lines"]) for g in ordered for s in g["sections"]),
+            "revenue": budgeted_revenue(books[0], list(zip(earlier, books[1:])), period),
             "url": files[used[0]]["copy"], "source": files[used[0]]["source"]}
 
 
@@ -313,26 +310,40 @@ def revenue_group(line: dict) -> str | None:
             or next((name for prefix, name in REVENUE_CODES if code.startswith(prefix)), None))
 
 
-def _sources(now: list[tuple[str, str, float]], before: list[tuple[str, str, float]]) -> list[dict]:
-    """Rows of (group, line, amount) for two years, as groups with their lines, the largest first."""
-    sums = [defaultdict(float), defaultdict(float)]
-    for year, rows in zip(sums, (now, before)):
+def _compared(period: Period, earlier: list[Period]) -> dict:
+    """The year a table shows and every earlier year a reader can compare it with, the newest first."""
+    past = [{"label": p.label, "dates": p.dates, "end": p.end.year} for p in earlier]
+    return {"year": period.label, "dates": period.dates, "end": period.end.year, "past": past, "compare": bool(past),
+            "before_year": past[0]["label"] if past else None}
+
+
+def _groups(years: list[list[tuple]]) -> dict:
+    """Rows of (group, line, amount) for the year shown and each earlier year, as groups with their lines, the largest first.
+
+    A line that only an earlier year has is kept, because a reader can choose that year.
+    """
+    def row(name, amounts):
+        return {"name": name, "now": amounts[0], "past": amounts[1:], "before": amounts[1] if len(amounts) > 1 else 0}
+
+    sums = defaultdict(lambda: [0.0] * len(years))
+    for i, rows in enumerate(years):
         for group, line, amount in rows:
-            year[group, line] += amount
-    groups = {}
-    for key in sorted(sums[0].keys() | sums[1].keys()):
-        group = groups.setdefault(key[0], {"name": key[0], "now": 0, "before": 0, "lines": []})
-        new, old = sums[0].get(key, 0), sums[1].get(key, 0)
-        if new or old:
-            group["now"] += new
-            group["before"] += old
-            group["lines"].append({"name": key[1], "now": new, "before": old})
-    for group in groups.values():
-        group["lines"].sort(key=lambda l: -l["now"])
-    return with_bars(sorted((g for g in groups.values() if g["lines"]), key=lambda g: -g["now"]))
+            sums[group, line][i] += amount
+    lines = defaultdict(list)
+    for (group, line), amounts in sorted(sums.items()):
+        if any(amounts):
+            lines[group].append(row(line, amounts))
+
+    def added(rows):
+        return [sum(r["now"] for r in rows)] + [sum(r["past"][i] for r in rows) for i in range(len(years) - 1)]
+
+    groups = [{**row(name, added(rows)), "lines": sorted(rows, key=lambda r: -r["now"])} for name, rows in lines.items()]
+    total = row("Total", added(groups))
+    return {"groups": with_bars(sorted(groups, key=lambda g: (-g["now"], -max(g["past"], default=0)))),
+            "total": total["now"], "past_total": total["past"], "before_total": total["before"]}
 
 
-def budgeted_revenue(frame: pl.DataFrame, old: pl.DataFrame | None) -> dict | None:
+def budgeted_revenue(frame: pl.DataFrame, earlier: list[tuple[Period, pl.DataFrame]] = (), period: Period | None = None) -> dict | None:
     """Where a general fund budget's money comes from, when the lines read pay for all of its spending."""
     def rows(f):
         f = f.filter(pl.col("fund").is_in(GENERAL_FUNDS))
@@ -345,48 +356,44 @@ def budgeted_revenue(frame: pl.DataFrame, old: pl.DataFrame | None) -> dict | No
     now = rows(frame)
     if now is None:
         return None
-    before = rows(old) if old is not None else None
-    return {"compare": before is not None, "groups": _sources(now, before or []), "total": sum(r[2] for r in now),
-            "before_total": sum(r[2] for r in before or [])}
+    past = [(p, r) for p, f in earlier if (r := rows(f)) is not None]
+    return _groups([now, *(r for _, r in past)]) | (_compared(period, [p for p, _ in past]) if period else {})
 
 
 def actual_revenue(model: Model, government: str) -> dict | None:
-    """The newest year of actual revenue by source, next to the year before. Borrowing and transfers in are not revenue."""
+    """The newest year of actual revenue by source, and the years before. Borrowing and transfers in are not revenue."""
     now, *earlier = reversed(model.history(government))
     if not now.revenue:
         return None
-    before = earlier[0] if earlier and earlier[0].revenue and comparable(now, earlier[0]) else None
+    earlier = [s for s in earlier if s.revenue and same_kind(now, s)]
 
     def rows(statement, flow="own"):
         return [("Property tax" if (l["category"], l["description"]) in PROPERTY_TAX else REVENUE_GROUPS.get(l["category"], ""),
                  l["description"], l["amount"])
-                for l in (model.lines[statement.id] if statement else ()) if l["side"] == "revenue" and l["flow"] == flow]
+                for l in model.lines[statement.id] if l["side"] == "revenue" and l["flow"] == flow]
 
-    lines = rows(now)
-    vague = sum(amount for _, name, amount in lines if name == "Miscellaneous Revenues")
-    return {"year": now.period.label, "dates": now.period.dates, "compare": before is not None, "groups": _sources(lines, rows(before)),
-            "before_year": before and before.period.label, "total": sum(r[2] for r in lines), "before_total": sum(r[2] for r in rows(before)),
+    def whole(statement):
+        """Every source, and whatever part of the reported total the state's file does not list."""
+        listed = rows(statement)
+        missing = statement.revenue - sum(r[2] for r in listed)
+        return listed + ([("Not listed by source", "Rest of the reported total", missing)] if abs(missing) > 2 else [])
+
+    vague = sum(amount for _, name, amount in rows(now) if name == "Miscellaneous Revenues")
+    return {**_compared(now.period, [s.period for s in earlier]), **_groups([whole(s) for s in (now, *earlier)]),
             "tax": model.property_tax_percent(now), "vague": vague if vague > 0.05 * now.revenue else 0,
             "borrowed": sum(r[2] for r in rows(now, "borrowing"))}
 
 
 def actual_spending(model: Model, government: str) -> dict:
-    """The newest year of actual spending by category, next to the year before; transfers between funds are left out."""
+    """The newest year of actual spending by category, and the years before; transfers between funds are left out."""
     now, *earlier = reversed(model.history(government))
-    before = earlier[0] if earlier and comparable(now, earlier[0]) else None
+    earlier = [s for s in earlier if same_kind(now, s)]
 
-    def by_category(statement):
-        sums = Counter()
-        for line in model.lines[statement.id] if statement else ():
-            if line["side"] == "spending" and line["flow"] == "own":
-                sums[line["category"]] += line["amount"]
-        return sums
+    def rows(statement):
+        return [(l["category"].capitalize(), l["description"], l["amount"]) for l in model.lines[statement.id]
+                if l["side"] == "spending" and l["flow"] == "own"]
 
-    new, old = by_category(now), by_category(before)
-    groups = [{"name": g.capitalize(), "now": new[g], "before": old[g]} for g in sorted(new.keys() | old.keys())]
-    groups.sort(key=lambda g: -g["now"])
-    return {"year": now.period.label, "dates": now.period.dates, "before_year": before and before.period.label, "groups": with_bars(groups), "compare": before is not None,
-            "total": sum(g["now"] for g in groups), "before_total": sum(g["before"] for g in groups)}
+    return {**_compared(now.period, [s.period for s in earlier]), **_groups([rows(s) for s in (now, *earlier)])}
 
 
 def foundation_aid(aid: pl.DataFrame, beds: str) -> dict | None:
@@ -398,12 +405,14 @@ def foundation_aid(aid: pl.DataFrame, beds: str) -> dict | None:
 
 
 def account_spending(spending: pl.DataFrame, codes: pl.DataFrame, beds: str) -> dict | None:
-    """The newest two years of a district's general fund, by state function code."""
+    """Every year of a district's general fund, by state function code."""
     rows = spending.filter(pl.col("beds_code") == beds)
     if rows.is_empty():
         return None
     year = rows["year"].max()
-    names = dict(codes.filter(pl.col("function").is_not_null()).select(
+    # A function with no name of its own in the dictionary goes by the description of its account.
+    names = dict(codes.select(pl.col("account").str.extract(r"^(AL?\d+)"), pl.col("description").str.split(" - ").list.last()).rows())
+    names |= dict(codes.filter(pl.col("function").is_not_null()).select(
         pl.col("account").str.extract(r"^(AL?\d+)"), "function").rows()) | FUNCTIONS
     sums = dict(((code, y), v) for code, y, v in rows.group_by(
         pl.col("account").str.extract(r"^(AL?\d+)").alias("code"), "year").agg(pl.col("amount").sum()).rows())
@@ -412,9 +421,13 @@ def account_spending(spending: pl.DataFrame, codes: pl.DataFrame, beds: str) -> 
     first = began["first_year"].min()
     added = [{"name": names[code], "year": Period.ending(y, 6).label} for code, y in began.sort("code").rows()
              if y > first and any(c == code for c, _ in sums)]
-    lines = [{"code": code, "name": names[code], "now": sums.get((code, year), 0), "before": sums.get((code, year - 1), 0)}
-             for code in sorted({c for c, y in sums if y >= year - 1})]
-    return {"year": Period.ending(year, 6).label, "dates": Period.ending(year, 6).dates, "before_year": Period.ending(year - 1, 6).label, "added": added, "lines": lines, "total": sum(r["now"] for r in lines), "before_total": sum(r["before"] for r in lines)}
+    years = sorted({y for _, y in sums}, reverse=True)
+    amounts = {code: [sums.get((code, y), 0) for y in years] for code in sorted({c for c, _ in sums})}
+    lines = [{"code": code, "name": names[code], "now": a[0], "past": a[1:], "before": a[1] if a[1:] else 0} for code, a in amounts.items()]
+    totals = [sum(a[i] for a in amounts.values()) for i in range(len(years))]
+    now, *earlier = (Period.ending(y, 6) for y in years)
+    return {**_compared(now, earlier), "added": added, "lines": lines, "total": totals[0], "past_total": totals[1:],
+            "before_total": totals[1] if earlier else 0}
 
 
 def base_name(name: str) -> str:
@@ -482,7 +495,8 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
     model.export(out / "data")
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(HERE / "templates"), autoescape=True,
                              trim_blocks=True, lstrip_blocks=True, undefined=jinja2.StrictUndefined)
-    env.filters.update(money=money, short=short, uncap=lambda t: t[:1].lower() + t[1:],
+    env.filters.update(money=money, short=short, fy=lambda label: f"FY{label}", sections=lambda rows: [[r["name"], round(r["now"]), [round(p) for p in r["past"]]] for r in rows],
+                       whole=lambda amounts: json.dumps([round(a) for a in amounts]), uncap=lambda t: t[:1].lower() + t[1:],
                        dollars=lambda v: "not reported" if v is None else f"{'-' if v < 0 else ''}${abs(v):,.0f}")
     entries = menu(model, districts)
     listed = {s["place"] for e in entries for s in e["schools"]}
@@ -523,9 +537,10 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
                         if slug_ in [x["place"] for x in e["governments"] + e["schools"]]],
             "overviews": [e for e in entries if slug_ in [x["place"] for x in e["governments"] + e["schools"]]],
             "tax": tax_bills(model, pairs, "school" if is_school else "municipal"), "documents": docs,
-            "budget": school_budget(data, slug_, read[0]) if read and is_school else None,
+            "budget": school_budget(data, slug_, read) if read and is_school else None,
             "adopted": None if is_school else municipal_budget(model, data, slug_, municipal),
             "actual": actual_spending(model, slug_), "revenue": actual_revenue(model, slug_),
+            "category_notes": [note for (g, _, figure), note in model.issues.items() if (g, figure) == (slug_, "categories")],
             "accounts": account_spending(spending, dictionary, place["beds_code"]) if place["beds_code"] else None,
             "history": years, "first": years[0], "last": years[-1],
             "chart": line_chart(years, [("total_expenditures", "Spending"), ("total_revenues", "Revenue")]),

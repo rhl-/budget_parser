@@ -1,3 +1,4 @@
+import html
 import json
 import re
 from pathlib import Path
@@ -6,7 +7,8 @@ from urllib.error import HTTPError
 import pytest
 
 from westchester_budgets import __main__ as commands
-from westchester_budgets import comptroller, site
+from westchester_budgets import comptroller, site, verify
+from westchester_budgets.model import Model
 
 ROOT = Path(__file__).parent.parent
 SCHOOL = "new-rochelle-city-school-district"
@@ -28,7 +30,7 @@ def test_every_local_link_exists(built):
 def test_budget_groups_keep_the_verified_total():
     report = json.loads((ROOT / "data/budgets/report.json").read_text())
     for document in report:
-        budget = site.school_budget(ROOT / "data", SCHOOL, document)
+        budget = site.school_budget(ROOT / "data", SCHOOL, [document])
         assert budget["total"] == document["total"]
         assert sum(g["now"] for g in budget["groups"]) == document["total"]
         assert sum(s["now"] for g in budget["groups"] for s in g["sections"]) == document["total"]
@@ -150,6 +152,38 @@ def test_revenue_that_does_not_pay_for_the_spending_is_not_shown():
     import polars as pl
     rows = [{"fund": "A", "side": "expense", "function": "1010", "object": "1", "description": "PAY", "amount": 100.0},
             {"fund": "A", "side": "revenue", "function": "", "object": "1001", "description": "TAX", "amount": 99.0}]
-    assert site.budgeted_revenue(pl.DataFrame(rows), None)["groups"][0]["name"] == "Property tax"
+    assert site.budgeted_revenue(pl.DataFrame(rows))["groups"][0]["name"] == "Property tax"
     rows[1]["amount"] = 90.0
-    assert site.budgeted_revenue(pl.DataFrame(rows), None) is None
+    assert site.budgeted_revenue(pl.DataFrame(rows)) is None
+
+
+def test_every_change_names_the_year_it_is_measured_from(built):
+    for path in built.glob("*.html"):
+        text = path.read_text()
+        assert not re.search(r"<th[^>]*>(Change|Percent)</th>", text), path.name
+        for years in re.findall(r'data-years="([^"]+)"', text):
+            years = json.loads(html.unescape(years))
+            assert [y["end"] for y in years] == sorted({y["end"] for y in years}, reverse=True), path.name
+    school = (built / f"{SCHOOL}.html").read_text()
+    assert 'Change from <span class="from">FY2024-25</span>' in school
+    city = (built / "city-of-new-rochelle.html").read_text()
+    assert 'Percent change from <span class="from">FY2024</span>' in city
+    assert '<option value="2011">FY2011</option>' in city
+
+
+def test_a_wrong_amount_in_an_earlier_year_is_caught(built):
+    truth = verify.expected(ROOT / "data")
+    text = (built / "city-of-new-rochelle.html").read_text()
+    errors, count = verify.check_years(text, truth)
+    assert not errors and count > 30
+    total = f"{round(truth['spending|city-of-new-rochelle|2015'])}"
+    assert verify.check_years(text.replace(total, "5"), truth)[0]
+
+
+def test_part_of_a_total_the_state_does_not_itemize_is_shown():
+    model = Model(ROOT / "data", ROOT / "reference")
+    revenue = site.actual_revenue(model, "city-of-new-rochelle")
+    at = [y["end"] for y in revenue["past"]].index(2018)
+    reported = next(s.revenue for s in model.history("city-of-new-rochelle") if s.period.end.year == 2018)
+    assert revenue["past_total"][at] == pytest.approx(reported)
+    assert any(g["name"] == "Not listed by source" and g["past"][at] for g in revenue["groups"])
