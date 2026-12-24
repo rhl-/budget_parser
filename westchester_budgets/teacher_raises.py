@@ -49,20 +49,22 @@ def _years(heading: list[str]) -> list[str]:
     return [f"{y}-{(y + 1) % 100:02}" for y in years]
 
 
-def read(body: bytes, districts: dict[str, str], column: str = "raise_percent", number_in=percent) -> list[dict]:
+def read(body: bytes, districts: dict[str, str], value: str = "raise_percent", number_in=percent) -> list[dict]:
     """The filled cells of one edition. `districts` gives the place for each `key` of a district's name."""
     rows = []
     with pymupdf.open(stream=body, filetype="pdf") as pdf:
         for number, page in enumerate(pdf, 1):
             for table in page.find_tables().tables:
-                heading, *lines = [[re.sub(r"\s+", " ", cell or "").strip() for cell in line] for line in table.extract()]
+                grid = [[re.sub(r"\s+", " ", cell or "").strip() for cell in line] for line in table.extract()]
+                columns = [column for column in zip(*grid) if any(column)]  # doubled rules can leave an empty column between two
+                heading, *lines = [list(line) for line in zip(*columns)]
                 if heading[0] != "School District":
                     raise ValueError(f"the table's heading has changed: {heading[0]!r}")
                 years = _years(heading[1:])
                 for name, *cells in lines:
                     place = districts.get(key(name))
                     if place:
-                        rows += [{"place": place, "school_year": year, column: number_in(terms),
+                        rows += [{"place": place, "school_year": year, value: number_in(terms),
                                   "terms": terms, "page": number} for year, terms in zip(years, cells) if terms]
     return rows
 
