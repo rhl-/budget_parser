@@ -13,6 +13,7 @@ import jinja2
 import polars as pl
 
 from . import prices
+from .cites import SOURCES
 from .holdings import Holdings
 from .model import PROPERTY_TAX, Model, Period, same_kind
 from .trends import Trends
@@ -536,14 +537,12 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
               if p["kind"] == "school" and p["place"] not in listed]
     histories = {slug_: history(model, slug_) for slug_ in places}
     most = Counter(rows[-1]["year"] for rows in histories.values()).most_common(1)[0][0]
-    env.globals.update(census=model.census, percent=percent, moved=moved, most=most,
+    env.globals.update(census=model.census, percent=percent, moved=moved, sources=SOURCES, most=most,
                        fetched=f"{date.fromisoformat(max(s['fetched'] for s in sources.values())):%B %-d, %Y}",
                        menu=entries, others=others, url=lambda slug_: "index.html" if slug_ == county["place"] else f"{slug_}.html")
 
     holdings = Holdings(data, model)
     trends = Trends(data, model, prices.load(data / "prices.csv"))
-    with (data.parent / "reference/over_time.csv").open() as handle:
-        over_time = {r["page"] for r in csv.DictReader(handle)}  # pages whose data has been read closely enough
     pages = {}
     for slug_, place in places.items():
         is_school = place["kind"] == "school"
@@ -590,7 +589,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
             "late": years[-1]["year"] < most,
             "comparison": comparison(model) if place is county else None,
         }
-        page["trends"] = trends.school(slug_, page["revenue"]) if slug_ in over_time and is_school else trends.municipality(slug_, page["actual"], page["revenue"]) if slug_ in over_time else None
+        page["trends"] = (trends.school if is_school else trends.municipality)(slug_, page["actual"], page["revenue"])
         pages[slug_] = page
         (out / env.globals["url"](slug_)).write_text(env.get_template("place.html").render(page=page))
 
@@ -612,5 +611,5 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
                 for name, members in groups if members]
         page = {"slug": entry["slug"], "title": entry["label"], "entries": [entry["label"]], "overviews": [entry], "school_taxes": [places[d] for d in schools], "charges_none": False, "choices": len(towns) > 1 or len(schools) > 1 or bool(villages),
                 "place": places[own[0]],                 "is_school": False, "is_special": False, "is_county": False, "tax": tax_bills(model, pairs), "groups": rows,
-                "trends": trends.overview(entry["label"], [(g, own[0]) for g in [*schools, *own, county["place"]]]) if entry["slug"] in over_time else None}
+                "trends": trends.overview(entry["label"], [(g, own[0]) for g in [*schools, *own, county["place"]]])}
         (out / env.globals["url"](entry["slug"])).write_text(env.get_template("overview.html").render(page=page))

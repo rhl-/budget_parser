@@ -45,6 +45,7 @@
 {% if not c.same %}<p class="note">Each chart has its own scale.</p>{% elif c.heads | length > 1 %}<p class="note">All charts here share one scale.</p>{% endif %}
 {% endif %}
 <p class="note">{{ c.note }}</p>
+<p class="note cite">Source{{ "s" if c.cites | length > 1 }}: {% for text, link in c.cites %}<a href="{{ link }}">{{ text }}</a>{{ "; " if not loop.last }}{% endfor %}.</p>
 {% if c.elsewhere is not defined %}<details><summary>Every figure in this chart</summary>
 <div class="wide" tabindex="0" role="region" aria-label="Table: {{ c.title }}">
 <table>

@@ -42,6 +42,7 @@
 {{ category_table(r, "actual", "revenue|" ~ page.key ~ "|" ~ page.last.year, "revenue|" ~ page.key) }}
 {{ every_line(r, "actual", "Every source", "Source") }}
 <p class="note">Actual revenue of all funds from {{ r.dates }}, as reported to the State Comptroller.{% if r.tax >= 0.5 %} Property tax here is what was collected, in all funds, and includes what the state pays for homeowners through STAR, its school tax break.{% if page.tax %} It will not match the amount in the state's tax table above{% if page.adopted and page.adopted.revenue %} or the amount planned for the general fund in the budget{% endif %}.{% endif %}{% endif %} Other property charges are payments made in place of property tax, late-payment penalties and special assessments.{% if r.borrowed %} Another {{ r.borrowed | money }} was borrowed, which is not counted as revenue.{% endif %}{% if r.vague %} The state's file does not say where {{ r.vague | money }} came from: it is listed only as miscellaneous revenues.{% endif %}{% if r.misfiled %} {{ r.misfiled }}{% endif %}</p>
+<p class="note cite">Source: <a href="{{ sources.comptroller[1] }}">{{ sources.comptroller[0] }}</a>.</p>
 </section>
 {% endif %}{% endmacro %}
 {% macro spending_section(page) %}{% set a = page.actual %}{% set plan = page.budget or page.adopted %}
@@ -51,6 +52,7 @@
 {{ category_table(a, "actual", "spending|" ~ page.key ~ "|" ~ page.last.year, "spending|" ~ page.key) }}
 {{ every_line(a, "actual", "Every item", "Item") }}
 <p class="note">{% if plan %}This is actual spending from every fund in {{ a.year | fy }}, {{ a.dates }}, as reported to the State Comptroller. The budget above is planned general fund spending for {{ plan.year | fy }}.{% if page.is_county %} The two are not the same measure: this one also counts building projects, the sewer and refuse districts and all of the community college.{% endif %}{% else %}Actual spending from {{ a.dates }}, as reported to the State Comptroller, including building projects and grants. The adopted budget is not on this site yet.{% endif %}{% if a.passed_on %} General government includes {{ a.passed_on | money }} of sales tax passed on to other local governments.{% endif %}{% for n in page.category_notes %} {{ n }}{% endfor %}</p>
+<p class="note cite">Source: <a href="{{ sources.comptroller[1] }}">{{ sources.comptroller[0] }}</a>.</p>
 </section>
 {% endmacro %}
 {% block body %}
@@ -87,6 +89,7 @@
 {{ compare_with(b, "budget-year", "budget") }}
 {{ category_table(b, "budget", "budget|" ~ page.key ~ "|" ~ b.end, "printed|" ~ page.key) }}
 <p class="note">This budget covers {{ b.dates }}. Earlier budgets are as printed in the newest book that shows them: {{ b.before_year | fy }} is printed beside {{ b.year | fy }}. The book was adopted by the school board; this page has not checked it against the May vote or later changes. It is the newest budget read so far.</p>
+<p class="note cite">Source: {% for d in page.documents if d.verified %}<a href="{{ d.url }}">{{ d.budget_year | fy }} budget book (PDF)</a>{{ ", " if not loop.last }}{% endfor %}.</p>
 </section>
 
 <section class="band" id="changes">
@@ -132,6 +135,7 @@
 {{ category_table(r, "budget", "budget|" ~ page.key ~ "|" ~ m.end, "budget|" ~ page.key) }}
 {{ every_line(r, "budget", "Every source", "Source") }}
 <p class="note">What the general fund expected to collect when the budget was adopted, for {{ m.dates }}. It adds up to the budgeted spending below, within a few dollars of rounding.{% if r.groups | selectattr("name", "equalto", "Savings from earlier years") | list %} Savings from earlier years are money left over from past budgets, not new revenue.{% endif %}</p>
+<p class="note cite">Source: <a href="{{ m.url }}">{{ m.year | fy }} adopted budget (PDF)</a>.</p>
 </section>
 {% endif %}
 <section class="band" id="budget">
@@ -139,6 +143,7 @@
 {{ compare_with(m, "budget-year", "budget") }}
 {{ category_table(m, "budget", "budget|" ~ page.key ~ "|" ~ m.end, "budget|" ~ page.key) }}
 <p class="note">The general fund, as adopted, for {{ m.dates }}.{% if m.others %} Other funds, such as {% if page.place.kind == "city" %}building projects, parking or debt{% else %}water, sewer or library{% endif %} funds, spend {{ m.others | money }} more. Transfers between funds are counted in both.{% endif %} It is the newest budget read so far, and leaves out changes made after it was adopted.{% if page.is_county %} Sales tax shared with local governments is money the county collects and passes on. The groups are ours; the lines are the county's.{% if m.compare %} The {{ m.before_year | fy }} amounts are as printed in the {{ m.year | fy }} book.{% endif %}{% endif %}</p>
+<p class="note cite">Source: <a href="{{ m.url }}">{{ m.year | fy }} adopted budget (PDF)</a>.</p>
 </section>
 <section class="band" id="lines">
 <h2>All {{ '{:,}'.format(m.count) }} general fund lines</h2>
@@ -198,6 +203,7 @@
 {% for r in page.history | reverse %}<tr><th scope="row">{{ r.label | fy }}</th><td class="n" data-fact="spending|{{ page.key }}|{{ r.year }}">{{ r.total_expenditures | dollars }}</td><td class="n" data-fact="revenue|{{ page.key }}|{{ r.year }}">{{ r.total_revenues | dollars }}</td><td class="n opt" data-fact="debt|{{ page.key }}|{{ r.year }}">{{ r.debt_outstanding | dollars }}</td></tr>
 {% endfor %}</tbody></table></details>
 <p class="note">From reports to the State Comptroller. They cover every fund, including grants and building projects. A yearly budget's general fund is only one of them.{% if page.unreported %} The state's files have no report for {{ page.unreported }}.{% endif %} Spending can be higher than revenue when projects are paid for with borrowed money, because borrowing is not counted as revenue.</p>
+<p class="note cite">Source: <a href="{{ sources.comptroller[1] }}">{{ sources.comptroller[0] }}</a>.</p>
 </section>
 
 {% if page.accounts %}{% set g = page.accounts %}
@@ -213,6 +219,7 @@
 <tfoot><tr data-now="{{ g.total | round | int }}" data-past="{{ g.past_total | whole }}"><th scope="row">Total</th><td class="n">{{ g.total | short }}</td>{{ change_cells(g.total, g.before_total, g.before_year) }}</tr></tfoot>
 </table></details>
 <p class="note">The codes change over time, and districts do not always start using a new one in the same year. {% if g.added %}The state added {% for x in g.added %}{{ x.name }} in {{ x.year | fy }}{{ ", " if not loop.last }}{% endfor %}.{% endif %} A jump in one code can be a change in bookkeeping, so check the codes near it.</p>
+<p class="note cite">Source: <a href="{{ sources.accounts[1] }}">{{ sources.accounts[0] }}</a>.</p>
 </section>
 {% endif %}
 
@@ -229,6 +236,7 @@
 {% endfor %}</tbody>
 </table></details>
 {% endfor %}
+<p class="note cite">Source: <a href="{{ sources.comptroller[1] }}">{{ sources.comptroller[0] }}</a>.</p>
 </section>
 {% endif %}
 

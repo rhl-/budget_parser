@@ -30,6 +30,7 @@
 </table>
 {% endif %}
 <p class="note">An estimate before exemptions such as STAR, the state's school tax break for homeowners. It uses the state's full-value tax rates, which are rates for each $1,000 of market value{% if one and page.is_school %}, for {{ t.school_dates }}{% elif one %}, for {{ t.dates }}{% else %}: {{ t.school_dates }} for schools, {{ t.dates }} for the local government, and {{ t.county_dates }} for the county{% endif %}. Your bill uses the value on the assessment roll. {% if one %}Other property taxes are not included.{% if page.whole_bill | length == 1 %} See <a href="{{ url(page.whole_bill[0].slug) }}">the whole tax bill</a>.{% endif %}{% else %}Special districts, such as fire or water, are not included.{% endif %}{% if t.outside %} Homes in a village may also pay a different town rate.{% endif %}</p>
+<p class="note cite">Source: <a href="{{ sources.levies[1] }}">{{ sources.levies[0] }}</a>.</p>
 </section>
 {% elif page.is_special %}
 <section class="band"><h2>Who pays</h2><p>This special district levies no property tax. Nearly all of its money is tuition paid by the districts and agencies that send students here, so its spending per student cannot be compared with a regular district.</p></section>
