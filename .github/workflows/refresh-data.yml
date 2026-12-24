@@ -18,7 +18,6 @@ jobs:
       - run: python -m westchester_budgets accounts
       - run: python -m westchester_budgets staff
       - run: python -m westchester_budgets enrollment
-      - run: python -m westchester_budgets payroll
       - name: Keep the last good data if the new figures contradict each other
         run: python -m westchester_budgets verify
       - name: Commit what changed

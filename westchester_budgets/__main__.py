@@ -7,16 +7,14 @@ import hashlib
 import json
 import shutil
 import sys
-import urllib.error
 import urllib.request
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
-from datetime import date
 from pathlib import Path
 from urllib.error import HTTPError
 
 import polars as pl
 
-from . import boundaries, comptroller, enrollment, finder, model, municipal_pdf, payroll, opendata, places, site, st3, staff, verify, websites as directory
+from . import boundaries, comptroller, enrollment, finder, model, municipal_pdf, opendata, places, site, st3, staff, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -321,45 +319,6 @@ def students(args) -> int:
     return 0
 
 
-def pay(args) -> int:
-    """Download how many people each government pays, and their average pay. Years already read are kept."""
-    fetcher = Fetcher(args.raw)
-    listing = args.out / "payroll.csv"
-    have = pl.read_csv(listing, schema=payroll.SCHEMA) if listing.exists() else pl.DataFrame(schema=payroll.SCHEMA)
-    places = model.read_csv(args.out / "places.csv")
-    rows = have.to_dicts()
-    for year in range(payroll.FIRST, date.today().year + 1):
-        if year in have["year"]:
-            continue
-        try:
-            page = fetcher.get(f"payroll/{year}.html", payroll.address(year))[0].read_text(errors="replace")
-        except urllib.error.HTTPError as error:
-            if error.code != 404:
-                raise
-            print(f"{year}: no report")
-            continue
-        table = payroll.rows(page)
-        if table is None and (chart := payroll.CHART.search(page)):
-            try:
-                chart_file = fetcher.get(f"payroll/{year}.csv", chart[1] + "dataset.csv")[0]
-            except urllib.error.URLError as error:
-                print(f"{year}: the chart's data could not be downloaded ({error}); it will be tried again next time")
-                continue
-            rows += payroll.read_chart(payroll.chart_rows(chart_file.read_text()), year, places)
-            continue
-        if table is None:
-            print(f"{year}: the report has no table of employers")
-            continue
-        rows += payroll.read(table, year, places)
-    payroll.table(rows).write_csv(listing)
-    old = args.out / "payroll_sources.json"
-    kept = json.loads(old.read_text()) if old.exists() else {}
-    fetcher.sources = kept | fetcher.sources
-    fetcher.write_sources(old)
-    print(f"payroll: {len(rows):,} rows")
-    return 0
-
-
 def export_model(args) -> int:
     for name, rows in model.Model(args.data, args.reference).export(args.out).items():
         print(f"{name}: {rows:,} rows")
@@ -469,10 +428,6 @@ def main() -> int:
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))
     p.set_defaults(run=students)
-    p = commands.add_parser("payroll", help="download staff counts and average pay for each government")
-    p.add_argument("--raw", type=Path, default=Path("raw"))
-    p.add_argument("--out", type=Path, default=Path("data"))
-    p.set_defaults(run=pay)
     p = commands.add_parser("model", help="write the governments, links, counts, statements and figures as tables")
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--reference", type=Path, default=Path("reference"))
