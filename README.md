@@ -99,6 +99,19 @@ A new school document style needs a `Layout` in `westchester_budgets/budget_pdf.
 `budget_parser.py`, `pilot.py` and `assesment_history.py` are the original
 scripts. They are unchanged and are not used by the package.
 
+## Union contracts
+
+`python -m westchester_budgets contracts` visits the same websites, and the union sites in
+`reference/union_sites.csv`, and lists the contracts they post in `data/contracts/found.csv` with
+each one's dates and address. It keeps links, not copies.
+
+- `reference/contract_pages.csv` lists contract pages found by web search on sites that refuse programs.
+- `reference/contract_expirations.csv` lists when each union's contract runs out, as governments
+  told bond buyers in their official statements. That is the best source for the cities, which mostly do
+  not post contracts.
+
+The state labor board's library of contracts (perb.ny.gov/collective-bargaining-agreements) turns programs away.
+
 ## Budget documents
 
 `python -m westchester_budgets websites` lists each place's official website, and

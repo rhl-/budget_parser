@@ -460,7 +460,7 @@ def find(args) -> int:
 
 
 def union_contracts(args) -> int:
-    """List the union contracts on each website and in the state labor board's library."""
+    """List the union contracts posted on each website."""
     places = pl.read_csv(args.data / "places.csv", infer_schema=False).to_dicts()
     kinds = {p["place"]: p["kind"] for p in places}
     sites = pl.read_csv(args.data / "websites.csv", infer_schema=False).to_dicts()
@@ -469,6 +469,8 @@ def union_contracts(args) -> int:
     if args.place:
         places = [p for p in places if p["place"] in args.place]
         sites = [s for s in sites if s["place"] in args.place]
+    with args.unions.open() as handle:  # unions that post the contract themselves
+        sites += [s for s in csv.DictReader(handle) if s["place"] in {p["place"] for p in places}]
 
     def visit(site):
         browser = finder.Browser()
@@ -478,21 +480,17 @@ def union_contracts(args) -> int:
 
     with ThreadPoolExecutor(24) as pool:
         results = list(pool.map(visit, sites))
-    library, note = contracts.library(places, finder.Browser())
-    if note:
-        print("note:", note)
-    rows = {"website": [d for docs, _ in results for d in docs], "library": library}
-    visits = [report for _, report in results]
+    found, visits = [d for docs, _ in results for d in docs], [report for _, report in results]
+    # A site that did not answer this time keeps what was found before.
+    listing = args.out / "found.csv"
+    before = list(csv.DictReader(listing.open())) if listing.exists() else []
+    answered = {(v["place"], finder.site_of(v["website"])) for v in visits if v["status"] == "ok"}
+    answered |= {(d["place"], finder.site_of(d["page"])) for d in found}
+    kept = [r for r in before if (r["place"], finder.site_of(r["page"])) not in answered]
     args.out.mkdir(parents=True, exist_ok=True)
-    for name, found in rows.items():
-        listing = args.out / f"{name}.csv"
-        answered = {v["place"] for v in visits if v["status"] == "ok"} if name == "website" else set() if note else {p["place"] for p in places}
-        # A place that did not answer this time keeps what was found before.
-        kept = [r for r in csv.DictReader(listing.open()) if r["place"] not in answered] if listing.exists() else []
-        table = pl.DataFrame([{k: str(r.get(k) or "") for k in contracts.COLUMNS} for r in kept + found],
-                             schema={k: pl.String for k in contracts.COLUMNS})
-        table.sort("place", "union", "ends", "url").write_csv(listing)
-        print(f"{name}: {len(found)} contracts for {len({r['place'] for r in found})} places, {len(kept)} kept from before")
+    pl.DataFrame([{k: str(r.get(k) or "") for k in contracts.COLUMNS} for r in kept + found],
+                 schema={k: pl.String for k in contracts.COLUMNS}).sort("place", "union", "ends", "url").write_csv(listing)
+    print(f"{len(found)} contracts for {len({r['place'] for r in found})} places, {len(kept)} kept from before")
     if not args.place:
         pl.DataFrame(visits).write_csv(args.out / "visits.csv")
     return 0
@@ -582,9 +580,10 @@ def main() -> int:
     p.add_argument("--out", type=Path, default=Path("data/documents"))
     p.add_argument("--files", type=Path, default=Path("raw/documents"))
     p.set_defaults(run=find)
-    p = commands.add_parser("contracts", help="list union contracts posted by each place or held by the state labor board")
+    p = commands.add_parser("contracts", help="list the union contracts each place or union posts")
     p.add_argument("place", nargs="*", help="only these places")
     p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--unions", type=Path, default=Path("reference/union_sites.csv"))
     p.add_argument("--out", type=Path, default=Path("data/contracts"))
     p.set_defaults(run=union_contracts)
     p = commands.add_parser("site", help="build the website from the data directory")

@@ -207,7 +207,7 @@ def page_score(url: str, text: str, page_words=PAGE_WORDS) -> int:
     return sum(points for pattern, points in page_words if re.search(pattern, words, re.I))
 
 
-def wants_budget(text: str, link: str, on_page: bool) -> bool:
+def wants_budget(text: str, link: str, on_page: bool, heading: str) -> bool:
     return names_budget(text, link) or (on_page and names_budget(f"budget {text}", link) and bool(budget_year(text, link))
                                         and stage(f"{text} {link}") != "unlabeled")
 
@@ -227,7 +227,7 @@ class Subject:
     page: re.Pattern  # names a page that is all about it
     page_words: tuple  # points for links likely to lead there
     document: re.Pattern  # addresses that are documents, not pages
-    wants: Callable[[str, str, bool], bool]  # (words, address, on such a page)
+    wants: Callable[[str, str, bool, str], bool]  # (words, address, on such a page, heading above it)
     describe: Callable[[str, str, str], dict]  # (words, address, heading)
 
 
@@ -262,7 +262,7 @@ def explore(home: str, browser: Browser, start: str | None = None, max_pages=MAX
         on_page = bool(subject.page.search(f"{final} {url}"))
         for link, text, heading in read_links(final, body.decode("utf-8", "replace")):
             if subject.document.search(link):
-                if subject.wants(text, link, on_page):
+                if subject.wants(text, link, on_page, heading):
                     documents.setdefault(link, {"url": link, "text": text[:200], "page": final, **subject.describe(text, link, heading)})
             elif link not in seen and site_of(link) in sites and not SKIP_PAGE.search(link):
                 bonus = 3 if on_page else 0
