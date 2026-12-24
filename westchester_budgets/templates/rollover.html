@@ -35,7 +35,7 @@
 <div class="wide" tabindex="0" role="region" aria-label="Table: rollover estimates by year">
 <table>
 <thead><tr><th>Fiscal year</th><th class="n">Last year's budget</th><th class="n">Rollover, low to high</th><th class="n">Money without savings</th><th class="n">Gap, low to high</th><th class="n">The district's budget</th><th class="n">Actually spent</th></tr></thead>
-<tbody>{% for y in r.years %}<tr><th scope="row">{{ y.year }}</th><td class="n"><span data-fact="cap-budget|{{ page.key }}|{{ y.end - 1 }}">{{ y.estimate.base | short }}</span></td><td class="n">{{ span(y.estimate.low, y.estimate.high) }}</td><td class="n">{{ y.gap.available | short if y.gap else "no figure" }}</td><td class="n">{{ span(y.gap.low, y.gap.high) if y.gap else "no figure" }}</td><td class="n"><span data-fact="cap-budget|{{ page.key }}|{{ y.end }}">{{ y.budget | short }}</span></td><td class="n">{% if y.spent %}<span data-fact="general|{{ page.key }}|{{ y.end }}">{{ y.spent | short }}</span>{% else %}not reported yet{% endif %}</td></tr>
+<tbody>{% for y in r.years %}<tr><th scope="row">{{ y.year }}</th><td class="n"><span data-fact="cap-budget|{{ page.key }}|{{ y.end - 1 }}">{{ y.estimate.base | short }}</span></td><td class="n">{{ span(y.estimate.low, y.estimate.high) }}</td><td class="n">{{ y.gap.available | short if y.gap else "no figure" }}</td><td class="n">{{ span(y.gap.low, y.gap.high) if y.gap else "no figure" }}</td><td class="n"><span data-fact="cap-budget|{{ page.key }}|{{ y.end }}">{{ y.budget | short }}</span></td><td class="n">{% if y.spent %}<span data-fact="general|{{ page.key }}|{{ y.end }}">{{ y.spent | short }}</span>{% else %}<span class="wrap">not reported yet</span>{% endif %}</td></tr>
 {% endfor %}</tbody>
 </table>
 </div>
@@ -60,7 +60,7 @@
 <h3>Earlier estimates, and what benefits cost</h3>
 <table>
 <thead><tr><th>Fiscal year</th><th class="n">Year before</th><th class="n">Estimate, low to high</th><th class="n">Actually spent</th></tr></thead>
-<tbody>{% for y in r.years %}<tr><th scope="row">{{ y.year }}</th><td class="n"><span data-fact="benefits|{{ page.key }}|{{ y.before_end }}">{{ y.base | short }}</span></td><td class="n">{{ span(y.low, y.high) }}</td><td class="n">{% if y.spent %}<span data-fact="benefits|{{ page.key }}|{{ y.before_end + 1 }}">{{ y.spent | short }}</span>{% else %}not reported yet{% endif %}</td></tr>
+<tbody>{% for y in r.years %}<tr><th scope="row">{{ y.year }}</th><td class="n"><span data-fact="benefits|{{ page.key }}|{{ y.before_end }}">{{ y.base | short }}</span></td><td class="n">{{ span(y.low, y.high) }}</td><td class="n">{% if y.spent %}<span data-fact="benefits|{{ page.key }}|{{ y.before_end + 1 }}">{{ y.spent | short }}</span>{% else %}<span class="wrap">not reported yet</span>{% endif %}</td></tr>
 {% endfor %}</tbody>
 </table>
 <p class="note">Actual spending also moves when staff are hired or leave, which the estimate does not try to predict. It starts from actual spending, not from a budget, and uses only rates known when each budget was being written.</p>

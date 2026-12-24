@@ -74,6 +74,7 @@ td.n small { white-space: normal; }
 .bars tbody td.opt:nth-child(2) { width: 34%; vertical-align: middle; }
 .bar { display: block; height: 16px; background: var(--s1); border-radius: 0 4px 4px 0; min-width: 2px; }
 .from, .from-to, .since-year { white-space: nowrap; }
+td.n .wrap { white-space: normal; }
 .compare p { margin: 0 0 6px; }
 .compare .note { margin-bottom: 12px; }
 .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 28px 44px; align-items: start; }
