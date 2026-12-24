@@ -11,31 +11,13 @@ import statistics
 from collections import defaultdict
 from pathlib import Path
 
+from .costs import BUYS, buys
 from .model import Model, Period
-from .prices import average
+from .prices import average, load
 from .words import listing, money
 
+NEW_YORK_CITY = "300000"  # so large that it would hide every other district in a state total
 SHOWN = 7  # groups that get a chart of their own; the rest are added together
-# What school spending buys, from the state's account code: the function before the dot, the object after it.
-BUYS = {"pay": "Pay", "health": "Health insurance", "busing": "Busing, besides staff pay", "pensions": "Pensions",
-        "tuition": "BOCES and tuition", "benefits": "Social Security and other benefits", "debt": "Debt payments",
-        "transfers": "Moved to other funds, such as building projects", "other": "Supplies, contracts and the rest"}
-
-
-def buys(account: str) -> str:
-    function, _, object_ = account.partition(".")
-    number = int("".join(c for c in function if c.isdigit()))
-    if 9000 <= number < 9700:
-        return {9060: "health", 9010: "pensions", 9020: "pensions"}.get(number, "benefits")
-    if 9700 <= number < 9900:
-        return "debt"
-    if number >= 9900:
-        return "transfers"
-    if object_[:2] in ("12", "13", "14", "15", "16"):
-        return "pay"
-    if 5500 <= number < 5600:
-        return "busing"
-    return "tuition" if object_[:2] in ("47", "49") else "other"
 
 
 def growth(new: float, old: float) -> str:
@@ -63,6 +45,10 @@ class Trends:
             if r["group"] == "Classroom Teachers" and r["fte"]:
                 self.teachers[r["beds_code"]][int(r["school_year"][:4]) + 1] = (float(r["fte"]), float(r["average_pay_per_fte"]))
 
+        self.districts = defaultdict(lambda: defaultdict(lambda: defaultdict(int)))  # the whole state, as in `general`
+        for r in rows("accounts/statewide.csv"):
+            self.districts[r["beds_code"]][r["cost"]][int(r["year"])] = int(r["amount"])
+        self.public_health = load(data / "public_health_costs.csv")
         self.caps = defaultdict(lambda: defaultdict(list))  # district code: year: what each card says, oldest card first
         for r in rows("tax_cap.csv"):
             self.caps[r["beds_code"]][int(r["school_year"][:4]) + 1].append(
@@ -94,7 +80,7 @@ class Trends:
                                     for c, p in zip(cells, panels)]})
         shown = [{k: p[k] for k in ("title", "unit", "years")} for p in panels]
         return {"id": id_, "title": title, "lead": lead, "note": note, "same": same, "heads": [p["title"] for p in panels], "table": table,
-                "priced": any("prices" in p["years"][0] for p in panels), "data": json.dumps({"same": same, "panels": shown}), **more}
+                "measure": "Actual dollars", "priced": any("prices" in p["years"][0] for p in panels), "data": json.dumps({"same": same, "panels": shown}), **more}
 
     def grew(self, p: dict) -> str:
         return growth(p["last"][1], p["first"][1])
@@ -205,7 +191,7 @@ class Trends:
                             note="Accounts are grouped by what they pay for, not by department, so a cost that moves between departments stays in one group. "
                                  "The grouping is this project's, made from the state's account codes.")
         charts = [self.tax(where(self.model.governments[t].title), [(place, t)]) for t in towns[:1] if len(towns) == 1]
-        return [c for c in (*charts, self.cap(place, beds), self.money_in(place, revenue), bought, self.staff(place, beds, values["pay"]), self.peers(place)) if c]
+        return [c for c in (*charts, self.cap(place, beds), self.money_in(place, revenue), bought, *self.elsewhere(place, beds), self.staff(place, beds, values["pay"]), self.peers(place)) if c]
 
     def cap(self, place: str, beds: str) -> dict | None:
         """How the levy and the budget moved each year, beside the most the tax cap allowed the levy to move."""
@@ -243,6 +229,57 @@ class Trends:
                 "note": "The tax cap limits the levy, which is the total property tax a district raises, and not its budget. The most it allows is worked out for each district "
                         "and year, with some costs left out, so it is not always 2%. A levy over the cap needs 60% of the vote. "
                         "These are the figures the district reported to the State Education Department."}
+
+    def elsewhere(self, place: str, beds: str) -> list[dict]:
+        """How each cost grew here, in the other Westchester districts and across the state, and health insurance more closely."""
+        beds = beds[:6]
+        own = self.districts.get(beds)
+        if not own:
+            return []
+        years = sorted(own["pay"])
+        a, b = years[0], years[-1]
+        first, last = (Period.ending(y, 6).label for y in (a, b))
+        complete = [d for d, costs in self.districts.items() if d != NEW_YORK_CITY and all(costs["pay"].get(y) for y in years)]
+        groups = {"here": [beds], "county": [d for d in complete if d[:2] == beds[:2] and d != beds], "state": complete}
+        names = {"here": place, "county": f"besides {place}", "state": "state"}
+        added = {g: {c: {y: sum(self.districts[d][c].get(y, 0) for d in members) for y in years} for c in BUYS} for g, members in groups.items()}
+        rise = lambda g, c: (added[g][c][b] / added[g][c][a] - 1) * 100
+        rows = [{"name": BUYS[c], "cost": c, **{g: rise(g, c) for g in groups}} for c in BUYS if c != "transfers" and all(added[g][c][a] > 0 for g in groups)]
+        rows.sort(key=lambda r: -r["here"])
+        low, high = min(0, *(r[g] for r in rows for g in groups)), max(r[g] for r in rows for g in groups) * 1.05
+        for r in rows:
+            r["at"] = {g: (r[g] - low) / (high - low) * 100 for g in groups}
+        health = next(r for r in rows if r["cost"] == "health")
+        ahead = sum(added["here"]["health"][b] / added["here"]["health"][a] < self.districts[d]["health"][b] / self.districts[d]["health"][a]
+                    for d in groups["county"] if self.districts[d]["health"].get(a))
+        lead = (f"From {first} to {last}, health insurance {growth(100 + health['here'], 100)} here, compared with {health['county']:.0f}% in the other Westchester districts "
+                f"and {health['state']:.0f}% across the state. Here it was the {ordinal(ahead + 1) + ' ' if ahead else ''}largest increase of the "
+                f"{len(groups['county']) + 1} Westchester districts.")
+        covers = (f"The state is the {len(complete)} districts outside New York City that reported every year, added together. Westchester is the other "
+                  f"{len(groups['county'])} districts in the county.")
+        compared = {"id": "elsewhere", "title": "Did costs rise faster here than in other districts?", "lead": lead, "elsewhere": rows, "zero": -low / (high - low) * 100,
+                    "span": f"{first} to {last}", "place": place,
+                    "note": f"General fund spending in total, so more staff or students also raises it. {covers} Transfers to other funds are left out, because one building project can multiply them."}
+        hundred = [self.panel(name, {y: v / added[g]["health"][a] * 100 for y, v in added[g]["health"].items()}, 6, "$1", fact=f"health100|{names[g]}")
+                   for g, name in (("here", "This district"), ("county", "Other Westchester districts"), ("state", "New York State, outside New York City"))]
+        nation = {y: average(self.public_health, (p := Period.ending(y, 6)).start, p.end, quarters=True) for y in years}
+        if all(nation.values()):
+            hundred.append(self.panel("State and local governments nationwide, for each hour worked", {y: v / nation[a] * 100 for y, v in nation.items()}, 6, "$1", fact="health100|nation"))
+        ends = [f"${p['last'][1]:,.0f} {where_}" for p, where_ in zip(hundred, ("here", "in the other Westchester districts", "across the state", "for state and local governments nationwide"))]
+        against = self.chart("health", "How does health insurance compare with the state and the country?",
+                             f"For every $100 spent on health insurance in {first}, the cost in {last} was {listing(ends, 'and')}. "
+                             f"Keeping up with inflation (CPI, New York area) would have made it ${100 * self.inflation(hundred[0]['first'][0], hundred[0]['last'][0]):,.0f}.",
+                             hundred, f"{covers} District figures are total spending, so they also rise when more people are covered. "
+                                      "The national figure is what state and local governments, schools included, pay for each hour worked, "
+                                      "from the Bureau of Labor Statistics, so it does not rise with the number of staff. The two are not the same measure.", measure=f"What $100 in {first} became")
+        ratio = [self.panel(name, {y: added[g]["health"][y] / added[g]["pay"][y] * 100 for y in years}, 6, "$1", False, f"healthpay|{names[g]}")
+                 for g, name in (("here", "This district"), ("county", "Other Westchester districts"), ("state", "New York State, outside New York City"))]
+        spoken = [f"${p['first'][1]:.0f} to ${p['last'][1]:.0f} {where_}" for p, where_ in zip(ratio, ("here", "in the other Westchester districts", "across the state"))]
+        per_pay = self.chart("healthpay", "How much is health insurance for every $100 of pay?",
+                             f"From {first} to {last} it went from {listing(spoken, 'and')}.", ratio,
+                             "Setting health insurance against pay takes out most of the effect of having more or fewer staff. "
+                             "It still depends on how much of the premium employees pay themselves, on part-time staff, and on how many retirees are covered.")
+        return [compared, against, per_pay]
 
     def staff(self, place: str, beds: str, pay: dict[int, float]) -> dict | None:
         teachers = self.teachers.get(beds[:6], {})

@@ -120,6 +120,9 @@ circle { stroke: var(--bg); stroke-width: 2; }
 footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: 15px; }
 [hidden] { display: none; }
 @media (max-width: 860px) {
+  #trend-elsewhere thead th { width: 18%; }
+  #trend-elsewhere thead th:first-child { width: 36%; }
+  #trend-elsewhere thead th:nth-child(2) { width: 28%; }
   .panels:not(.single) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 16px; }
   .page { display: block; }
   #menu-button { display: block; font: 600 16px system-ui, sans-serif; color: #fff; background: none; border: 1px solid #fff; border-radius: 6px; padding: 9px 14px; cursor: pointer; }
@@ -182,10 +185,15 @@ footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: 15px;
 .key.dot-key::before { width: 11px; height: 11px; border: 2px solid var(--s2); border-radius: 50%; vertical-align: -1px; }
 .capped { max-width: 860px; }
 .capped thead th { font-size: 14px; }
-.capped th { width: auto; white-space: nowrap; }
+.capped th { width: auto; }
 .capped .track { width: 42%; }
 .capped b { position: absolute; top: 50%; width: 13px; height: 13px; margin: -6.5px 0 0 -6.5px; border: 3px solid var(--s2); border-radius: 50%; background: var(--bg); }
-.capped td.n:last-child { width: 8.5em; }
+#trend-cap th { white-space: nowrap; }
+#trend-cap td.n:last-child { width: 8.5em; }
+#trend-elsewhere table { table-layout: fixed; }
+#trend-elsewhere thead th { width: 14%; }
+#trend-elsewhere thead th:first-child { width: 26%; }
+#trend-elsewhere thead th:nth-child(2) { width: 32%; }
 .added .n { width: 6em; }
 .wide { overflow-x: auto; }
 .wide tbody th { white-space: nowrap; }

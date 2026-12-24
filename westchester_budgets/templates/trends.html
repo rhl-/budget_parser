@@ -18,6 +18,14 @@
 </table>
 {% if c.pending %}<p class="note">{{ c.pending }} is as the district filed it before the vote. Earlier years are as reported a year later.</p>{% endif %}
 {% for text in c.changed %}<p class="note">{{ text }}</p>{% endfor %}
+{% elif c.elsewhere is defined %}
+<p class="keys"><span class="key bar-key">This district</span><span class="key mark-key">State, outside New York City</span><span class="key dot-key">Other Westchester districts</span></p>
+<h4 id="rises">Change, {{ c.span }}</h4>
+<table class="added capped" aria-labelledby="rises">
+<thead><tr><th>What it pays for</th><th><span class="hide">Chart</span></th><th class="n">This district</th><th class="n opt">Westchester</th><th class="n">State</th></tr></thead>
+<tbody>{% for r in c.elsewhere %}<tr><th scope="row">{{ r.name }}</th><td class="track" aria-hidden="true"><i style="margin-left:{{ "%.1f" | format([r["at"].here, c.zero] | min) }}%;width:{{ "%.1f" | format((r["at"].here - c.zero) | abs) }}%"></i><u style="left:{{ "%.1f" | format(r["at"].state) }}%"></u><b style="left:{{ "%.1f" | format(r["at"].county) }}%"></b></td>{% for g in ("here", "county", "state") %}<td class="n{{ " opt" if g == "county" }}">{{ "%+.0f%%" | format(r[g]) }}</td>{% endfor %}</tr>
+{% endfor %}</tbody>
+</table>
 {% elif c.peers is defined %}
 <p class="keys"><span class="key own">This district</span><span class="key middle">Middle district</span><span class="key other">Other districts</span></p>
 <div class="peers" data-peers="{{ c.data }}" role="group" tabindex="0" aria-label="Line chart: {{ c.title }} The table below has every figure. Use the arrow keys to read each year."><p class="reading" aria-live="polite"></p><svg aria-hidden="true"></svg></div>
@@ -32,12 +40,12 @@
 </table>
 <h4>Year by year</h4>
 {% endif %}
-{% if c.priced %}<p class="keys"><span class="key own">Actual dollars</span><span class="key middle">If it had only kept up with inflation (CPI, New York area)</span></p>{% endif %}
+{% if c.priced %}<p class="keys"><span class="key own">{{ c.measure }}</span><span class="key middle">If it had only kept up with inflation (CPI, New York area)</span></p>{% endif %}
 <div class="panels{% if c.heads | length == 1 %} single{% endif %}" data-trend="{{ c.data }}" role="group" tabindex="0" aria-label="Charts: {{ c.title }} The table below has every figure. Use the arrow keys to read each year."></div>
 {% if not c.same %}<p class="note">Each chart has its own scale.</p>{% elif c.heads | length > 1 %}<p class="note">All charts here share one scale.</p>{% endif %}
 {% endif %}
 <p class="note">{{ c.note }}</p>
-<details><summary>Every figure in this chart</summary>
+{% if c.elsewhere is not defined %}<details><summary>Every figure in this chart</summary>
 <div class="wide" tabindex="0" role="region" aria-label="Table: {{ c.title }}">
 <table>
 {% if c.cap is defined %}
@@ -56,7 +64,7 @@
 {% endif %}
 </table>
 </div>
-</details>
+</details>{% endif %}
 </div>
 {% endfor %}
 <p class="note">The CPI used is <a href="https://data.bls.gov/timeseries/CUURS12ASA0">series CUURS12ASA0</a>: all items, all urban consumers, for New York, Newark and Jersey City, not seasonally adjusted. It is averaged over the months of each fiscal year.</p>

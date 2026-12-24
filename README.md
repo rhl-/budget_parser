@@ -26,10 +26,12 @@ pytest
 | `tax_levies.csv` | Tax levies and rates for each municipality and school district pair | data.ny.gov iq85-sdzs |
 | `enrollment.csv` | Students in each district and charter school, 2015-16 on | State Education Department enrollment files |
 | `tax_cap.csv` | School budgets, tax levies and tax levy limits, 2012-13 on. Most years appear twice: as filed before the vote, and as reported a year later | State Education Department, Property Tax Report Cards |
+| `public_health_costs.csv` | What health insurance costs state and local governments across the country for each hour worked, by quarter | Bureau of Labor Statistics, series CMU3150000000000D |
 | `offered.csv` | Which years the state's own pages offer for each school source, loaded or not |
 | `prices.csv` | Consumer price index for the New York area by month, from the Bureau of Labor Statistics |
 | `towns.csv` | Whether each town has land outside its villages | County boundary maps |
 | `village_districts.csv` | School districts serving each village, by share of the village's area | County boundary maps |
+| `accounts/statewide.csv` | School general fund spending of every New York district by what it pays for, 2012 on | State Education Department, ST-3 |
 | `accounts/spending.csv` | School general fund spending by state account code, 2012 on | State Education Department, ST-3 |
 | `accounts/codes.csv` | The state's code dictionary, with the years each code was in use | State Education Department, ST-3 |
 | `staff.csv` | Teachers, administrators and other professional staff by job group, with average pay, 2016-17 on. Aides, custodians and office staff are not in it | State Education Department, Personnel Master File |

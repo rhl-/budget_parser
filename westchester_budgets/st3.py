@@ -68,15 +68,29 @@ def is_subtotal(account: str) -> bool:
     return account.startswith("AT") or account.endswith(".0")
 
 
-def read(data: Path, codes: dict[int, tuple[str, str]], year: int, districts: set[str]):
-    """Return (spending rows, problems)."""
+def _lines(data: Path) -> list[list[str]]:
     with zipfile.ZipFile(data) as archive:
         name = next(n for n in archive.namelist() if n.lower().endswith(".txt"))
         lines = archive.read(name).decode("latin1").splitlines()
+    return [parts for line in lines if len(parts := [p.strip() for p in line.split(",")]) == 4]
+
+
+def reporting(data: Path) -> set[str]:
+    """Every district in the file."""
+    return {parts[0][:6] for parts in _lines(data) if parts[0][:6].isdigit()}
+
+
+def totals(data: Path, codes: dict[int, tuple[str, str]]) -> dict[str, int]:
+    """Each district's own total of general fund spending."""
+    items = {str(i) for i, (account, _) in codes.items() if account == TOTAL}
+    return {p[0][:6]: round(float(p[3])) for p in _lines(data) if p[1].lstrip("0") == SPENDING and p[2].isdigit() and str(int(p[2])) in items and p[3]}
+
+
+def read(data: Path, codes: dict[int, tuple[str, str]], year: int, districts: set[str]):
+    """Return (spending rows, problems)."""
     rows, totals = [], {}
-    for line in lines:
-        parts = [p.strip() for p in line.split(",")]
-        if len(parts) != 4 or parts[0][:6] not in districts or parts[1].lstrip("0") != SPENDING:
+    for parts in _lines(data):
+        if parts[0][:6] not in districts or parts[1].lstrip("0") != SPENDING:
             continue
         item = int(parts[2]) if parts[2].isdigit() else PROJECTED
         if item >= PROJECTED or not parts[3] or item not in codes:

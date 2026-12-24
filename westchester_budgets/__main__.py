@@ -14,7 +14,7 @@ from urllib.error import HTTPError
 
 import polars as pl
 
-from . import boundaries, comptroller, enrollment, finder, model, municipal_pdf, offered, opendata, places, prices, report_cards, site, st3, staff, verify, websites as directory
+from . import boundaries, comptroller, costs, enrollment, finder, model, municipal_pdf, offered, opendata, places, prices, report_cards, site, st3, staff, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -235,7 +235,7 @@ def data(args) -> int:
 def _read_accounts(job):
     year, data, book, districts = job
     codes = st3.dictionary(book)
-    return year, codes, *st3.read(data, codes, year, districts)
+    return year, codes, *st3.read(data, codes, year, districts), *costs.statewide(data, codes, year)
 
 
 def accounts(args) -> int:
@@ -251,16 +251,18 @@ def accounts(args) -> int:
     years = sorted({int(Path(name).name[:4]) for name in paths})
     jobs = [(y, *(next(p for n, p in paths.items() if n.startswith(f"st3/{y}-{k}")) for k in ("data", "dictionary")), districts)
             for y in years]
-    books, rows, problems = {}, [], []
+    books, rows, problems, everywhere = {}, [], [], []
     with ProcessPoolExecutor() as pool:
-        for year, codes, r, p in pool.map(_read_accounts, jobs):
+        for year, codes, r, p, statewide, left_out in pool.map(_read_accounts, jobs):
             books[year] = codes
             rows += r
-            problems += p
+            problems += p + left_out
+            everywhere += statewide
     out = args.out / "accounts"
     out.mkdir(parents=True, exist_ok=True)
     spending = pl.DataFrame(rows, schema=st3.SCHEMA).sort("beds_code", "year", "item")
     spending.write_csv(out / "spending.csv")
+    pl.DataFrame(everywhere, schema=costs.SCHEMA).sort("beds_code", "year", "cost").write_csv(out / "statewide.csv")
     st3.code_table(books).write_csv(out / "codes.csv")
     (out / "problems.json").write_text(json.dumps(problems, indent=1) + "\n")
     fetcher.write_sources(out / "sources.json")
@@ -356,6 +358,8 @@ def price_index(args) -> int:
         print("note: no new prices,", reason)
         return 0 if path.exists() else 1
     print(f"prices: {len(months)} months, {min(months)} to {max(months)}")
+    quarters = prices.fetch(args.out / "public_health_costs.csv", prices.PUBLIC_HEALTH)
+    print(f"public health insurance costs: {len(quarters)} quarters, {min(quarters)} to {max(quarters)}")
     return 0
 
 

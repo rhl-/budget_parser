@@ -151,6 +151,19 @@ def expected(data: Path) -> dict[str, float]:
         if r["group"] == "Classroom Teachers" and r["fte"]:
             for name, key in (("teachers", "fte"), ("teacherpay", "average_pay_per_fte")):
                 out[f"{name}|{staffed.get(r['beds_code'])}|{int(r['school_year'][:4]) + 1}"] = float(r[key])
+    # Health insurance here, in the rest of the county and across the state: $100 in the first year, and for every $100 of pay.
+    costs: dict[tuple[str, str, int], int] = {(r["beds_code"], r["cost"], int(r["year"])): int(r["amount"]) for r in _read(data / "accounts/statewide.csv")}
+    years = sorted({y for _, _, y in costs})
+    every = {d for d, _, _ in costs if d != "300000" and all((d, "pay", y) in costs for y in years)}
+    westchester = {d for d in every if d[:2] == "66"}
+    for name, members in [("state", every), *((place, {d}) for d, place in staffed.items() if d in every),
+                          *((f"besides {place}", westchester - {d}) for d, place in staffed.items() if d in every)]:
+        for y in years:
+            health, first, pay = (sum(costs.get((d, c, when), 0) for d in members) for c, when in (("health", y), ("health", years[0]), ("pay", y)))
+            out[f"health100|{name}|{y}"], out[f"healthpay|{name}|{y}"] = 100 * health / first if first else 0, 100 * health / pay
+    hourly = {(int(r["year"]), int(r["month"])): float(r["dollars_per_hour"]) for r in _read(data / "public_health_costs.csv")}
+    nation = {y: sum(hourly.get(k, 0) for k in ((y - 1, 9), (y - 1, 12), (y, 3), (y, 6))) for y in years}
+    out |= {f"health100|nation|{y}": 100 * v / nation[years[0]] for y, v in nation.items()}
     # Each year's cap figures come from the last report card that has the year.
     for r in sorted(_read(data / "tax_cap.csv"), key=lambda r: r["filed_for"]):
         name = f"{staffed.get(r['beds_code'])}|{int(r['school_year'][:4]) + 1}"
