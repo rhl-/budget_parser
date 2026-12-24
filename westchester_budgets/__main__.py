@@ -14,7 +14,7 @@ from urllib.error import HTTPError
 
 import polars as pl
 
-from . import boundaries, comptroller, enrollment, finder, model, municipal_pdf, offered, opendata, places, site, st3, staff, verify, websites as directory
+from . import boundaries, comptroller, enrollment, finder, model, municipal_pdf, offered, opendata, places, prices, site, st3, staff, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -327,6 +327,18 @@ def offered_years(args) -> int:
     return 0
 
 
+def price_index(args) -> int:
+    """Add the newest months of the consumer price index. A refusal leaves the file as it is, since old months do not change."""
+    path = args.out / "prices.csv"
+    try:
+        months = prices.fetch(path)
+    except prices.Refused as reason:
+        print("note: no new prices,", reason)
+        return 0 if path.exists() else 1
+    print(f"prices: {len(months)} months, {min(months)} to {max(months)}")
+    return 0
+
+
 def export_model(args) -> int:
     for name, rows in model.Model(args.data, args.reference).export(args.out).items():
         print(f"{name}: {rows:,} rows")
@@ -440,6 +452,9 @@ def main() -> int:
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))
     p.set_defaults(run=offered_years)
+    p = commands.add_parser("prices", help="download the consumer price index")
+    p.add_argument("--out", type=Path, default=Path("data"))
+    p.set_defaults(run=price_index)
     p = commands.add_parser("model", help="write the governments, links, counts, statements and figures as tables")
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--reference", type=Path, default=Path("reference"))
