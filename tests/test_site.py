@@ -122,3 +122,34 @@ def test_the_tax_split_and_total_spending_are_told_apart(built):
     spending = page.split('id="bodies"')[1]
     assert "property tax pays only part of them" in spending
     assert len(re.findall(r'data-fact="taxpart', spending)) == 3
+
+
+def test_every_page_says_where_the_money_came_from(built):
+    for path in built.glob("*.html"):
+        text = path.read_text()
+        if 'id="history"' in text:  # a government's or district's own page
+            assert 'id="revenue"' in text, path.name
+    city = (built / "city-of-new-rochelle.html").read_text()
+    assert city.index('id="budget-revenue"') < city.index('id="budget"') < city.index('id="revenue"') < city.index('id="spending"')
+    # The lines read from this book leave out the tax levy, so its revenue is not shown as the budget's.
+    assert 'id="budget-revenue"' not in (built / "city-of-mount-vernon.html").read_text()
+    assert "listed only as miscellaneous revenues" in (built / "index.html").read_text()
+
+
+@pytest.mark.parametrize("function, object_, description, group", [
+    ("1330", "1001", "PROP TAXES-CURR", "Property tax"), ("0000", "1002", "APPR FUND BALANCE", "Savings from earlier years"),
+    ("1310", "9998", "APPROPRIATED FB", "Savings from earlier years"), ("1235", "", "SALES TAX", "Sales and use taxes"),
+    ("1255", "5", "Passport Application Fee", "Fees and charges"), ("1310", "3005", "STATE AID-MTG TAX", "State aid"),
+    ("1310", "9000", "UNKNOWN", None),
+])
+def test_revenue_groups(function, object_, description, group):
+    assert site.revenue_group({"function": function, "object": object_, "description": description}) == group
+
+
+def test_revenue_that_does_not_pay_for_the_spending_is_not_shown():
+    import polars as pl
+    rows = [{"fund": "A", "side": "expense", "function": "1010", "object": "1", "description": "PAY", "amount": 100.0},
+            {"fund": "A", "side": "revenue", "function": "", "object": "1001", "description": "TAX", "amount": 99.0}]
+    assert site.budgeted_revenue(pl.DataFrame(rows), None)["groups"][0]["name"] == "Property tax"
+    rows[1]["amount"] = 90.0
+    assert site.budgeted_revenue(pl.DataFrame(rows), None) is None

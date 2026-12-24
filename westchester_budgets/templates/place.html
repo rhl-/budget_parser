@@ -14,6 +14,24 @@
 <tfoot><tr><th scope="row">Total</th><td class="opt"></td><td class="n"{% if fact %} data-fact="{{ fact }}"{% endif %}>{{ spending.total | short }}</td>{% if compare %}{{ change_cell(spending.total, spending.before_total) }}{% endif %}</tr></tfoot>
 </table>
 {% endmacro %}
+{% macro source_lines(groups, r) %}
+<details class="group"><summary>Every source</summary>
+<table>
+<thead><tr><th>Source, as named in the records</th><th class="n">{{ r.year }}</th>{% if r.compare %}<th class="n opt">{{ r.before_year }}</th>{% endif %}</tr></thead>
+{% for g in groups %}<tbody><tr><th scope="rowgroup" colspan="{{ 3 if r.compare else 2 }}">{{ g.name }}</th></tr>
+{% for l in g.lines %}<tr><td>{{ l.name }}</td><td class="n">{{ l.now | dollars }}</td>{% if r.compare %}<td class="n opt">{{ l.before | dollars }}</td>{% endif %}</tr>
+{% endfor %}</tbody>
+{% endfor %}</table></details>
+{% endmacro %}
+{% macro revenue_section(page) %}{% set r = page.revenue %}{% if r %}
+<section class="band" id="revenue">
+<h2>Where the money came from in {{ r.year }}</h2>
+<p>{% if r.tax >= 0.5 %}Property tax was <span data-fact="taxpart|{{ page.key }}|{{ page.last.year }}">{{ '%.0f' | format(r.tax) }}%</span> of actual revenue.{% else %}None of the actual revenue was property tax.{% endif %} Revenue was {{ r.total | money }} and spending was {{ page.last.total_expenditures | money }}.{% if page.last.total_expenditures > r.total %} Spending can be higher than revenue when a government uses borrowed money or savings.{% endif %}</p>
+{{ category_table(r.groups, r, r.compare, "revenue|" ~ page.key ~ "|" ~ page.last.year) }}
+{{ source_lines(r.groups, r) }}
+<p class="note">Actual revenue of all funds from {{ r.dates }}, as reported to the State Comptroller. Property tax includes what the state pays for homeowners through STAR. Other property charges are payments made in place of property tax, late-payment penalties and special assessments.{% if r.borrowed %} Another {{ r.borrowed | money }} was borrowed, which is not counted as revenue.{% endif %}{% if r.vague %} The state's file does not say where {{ r.vague | money }} came from: it is listed only as miscellaneous revenues.{% endif %}</p>
+</section>
+{% endif %}{% endmacro %}
 {% block body %}
 {% set b = page.budget %}{% set m = page.adopted %}{% set a = page.actual %}{% set t = page.tax %}
 <div class="title band">
@@ -77,8 +95,18 @@
 </details>
 {% endfor %}
 </section>
+{{ revenue_section(page) }}
 {% else %}
 {% if m %}
+{% if m.revenue %}{% set r = m.revenue %}
+<section class="band" id="budget-revenue">
+<h2>Where the {{ m.year }} budget's money comes from</h2>
+{% set heading = {"year": m.year, "before_year": m.before_year, "compare": r.compare, "total": r.total, "before_total": r.before_total} %}
+{{ category_table(r.groups, heading, r.compare, "budget|" ~ page.key ~ "|" ~ m.end) }}
+{{ source_lines(r.groups, heading) }}
+<p class="note">What the general fund expected to collect when the budget was adopted, for {{ m.dates }}. It adds up to the budgeted spending below, within a few dollars of rounding.{% if r.groups | selectattr("name", "equalto", "Savings from earlier years") | list %} Savings from earlier years are money left over from past budgets, not new revenue.{% endif %}</p>
+</section>
+{% endif %}
 <section class="band" id="budget">
 <h2>Where the {{ m.year }} budget goes</h2>
 {{ category_table(m.groups, m, m.compare, "budget|" ~ page.key ~ "|" ~ m.end) }}
@@ -103,6 +131,7 @@
 <p class="note">Page numbers count from the start of the <a href="{{ m.url }}">budget PDF</a>. Every line was read by a program and adds up to the totals printed in the book.</p>
 </section>
 {% endif %}
+{{ revenue_section(page) }}
 <section class="band" id="spending">
 <h2>Where the money went in {{ a.year }}</h2>
 {{ category_table(a.groups, a, a.compare, "spending|" ~ page.key ~ "|" ~ page.last.year) }}

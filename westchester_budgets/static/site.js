@@ -65,7 +65,7 @@
   const search = document.getElementById("line-search");
   if (search) {
     const count = document.getElementById("line-count");
-    const groups = [...document.querySelectorAll("details.group")];
+    const groups = [...document.querySelectorAll("#lines details.group")];
     const rows = [...document.querySelectorAll("#lines tbody tr")].map(row => {
       const section = row.closest(".section");
       const title = section.querySelector("summary").textContent;

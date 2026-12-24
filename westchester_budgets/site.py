@@ -5,13 +5,13 @@ import csv
 import json
 import re
 import shutil
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 import jinja2
 import polars as pl
 
-from .model import Model, Period, comparable
+from .model import PROPERTY_TAX, Model, Period, comparable
 from .municipal_pdf import GENERAL_FUNDS
 from .places import slug
 
@@ -46,6 +46,23 @@ MUNICIPAL_CATEGORIES = (
     ("8", "Community services"), ("90", "Employee benefits"), ("97", "Debt service"),
     ("9999", "Other shared costs"), ("99", "Transfers to other funds"), ("", "Not coded to a department"),
 )
+# Plain groups for where money comes from: the comptroller's categories, then the state revenue codes that budgets use.
+OTHER_REVENUE = "Fines, interest, rent and other"
+REVENUE_GROUPS = {
+    "Real Property Taxes and Assessments": "Other property charges", "Other Real Property Tax Items": "Other property charges",
+    "Sales and Use Tax": "Sales and use taxes", "Other Non Property Taxes": "Other taxes", "State Aid": "State aid", "Federal Aid": "Federal aid",
+    "Charges for Services": "Fees and charges", "Charges to Other Governments": "Fees and charges",
+    "Use and Sale of Property": OTHER_REVENUE, "Other Local Revenues": OTHER_REVENUE,
+}
+REVENUE_CODES = (
+    ("1001", "Property tax"), ("1002", "Property tax"), ("1003", "Property tax"), ("10", "Other property charges"),
+    ("117", "Other taxes"), ("118", "Other taxes"), ("119", "Other taxes"), ("11", "Sales and use taxes"), ("1", "Fees and charges"),
+    ("20", "Fees and charges"), ("21", "Fees and charges"), ("22", "Fees and charges"), ("23", "Fees and charges"),
+    ("25", "Fees and charges"), ("2", OTHER_REVENUE), ("3", "State aid"), ("4", "Federal aid"), ("50", "Transfers from other funds"), ("5", OTHER_REVENUE),
+)
+# Some books give these their own codes, so their names decide.
+REVENUE_NAMES = ((re.compile(r"\bFUND BAL|\bAPPROPRIATED FB\b", re.I), "Savings from earlier years"),
+                 (re.compile(r"^(SALES TAX|HOTEL OCC)", re.I), "Sales and use taxes"))
 # Plain names for the functions whose printed titles are abbreviated.
 FUNCTION_NAMES = {
     "1240": "Superintendent's office", "1380": "Fiscal agent fee", "1622": "School security",
@@ -239,9 +256,11 @@ def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) 
     if not years:
         return None
 
+    def everything(year):
+        return pl.read_csv(root / "municipal" / place / f"{periods[year]}.csv", schema_overrides={"fund": pl.String, "function": pl.String, "object": pl.String}).fill_null("")
+
     def spending(year):
-        frame = pl.read_csv(root / "municipal" / place / f"{periods[year]}.csv", schema_overrides={"fund": pl.String, "function": pl.String, "object": pl.String})
-        return frame.filter(pl.col("side") == "expense").fill_null("")
+        return everything(year).filter(pl.col("side") == "expense")
 
     year = years[-1]
     earlier = next((y for y in years if year.follows(y)), None)
@@ -283,7 +302,72 @@ def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) 
     return {"year": year.label, "dates": year.dates, "end": year.end.year, "before_year": earlier and earlier.label, "compare": old is not None,
             "total": sum(g["now"] for g in ordered), "before_total": sum(before.values()),
             "others": others, "groups": with_bars(ordered), "count": sum(len(s["lines"]) for g in ordered for s in g["sections"]),
+            "revenue": budgeted_revenue(everything(year), everything(earlier) if earlier else None),
             "url": files[used[0]]["copy"], "source": files[used[0]]["source"]}
+
+
+def revenue_group(line: dict) -> str | None:
+    """The group a budget's revenue line belongs to, or None for a code this does not know."""
+    code = next((c for c in (line["object"], line["function"]) if re.match(r"[1-9]\d{3}", c)), "")
+    return (next((name for pattern, name in REVENUE_NAMES if pattern.search(line["description"])), None)
+            or next((name for prefix, name in REVENUE_CODES if code.startswith(prefix)), None))
+
+
+def _sources(now: list[tuple[str, str, float]], before: list[tuple[str, str, float]]) -> list[dict]:
+    """Rows of (group, line, amount) for two years, as groups with their lines, the largest first."""
+    sums = [defaultdict(float), defaultdict(float)]
+    for year, rows in zip(sums, (now, before)):
+        for group, line, amount in rows:
+            year[group, line] += amount
+    groups = {}
+    for key in sorted(sums[0].keys() | sums[1].keys()):
+        group = groups.setdefault(key[0], {"name": key[0], "now": 0, "before": 0, "lines": []})
+        new, old = sums[0].get(key, 0), sums[1].get(key, 0)
+        if new or old:
+            group["now"] += new
+            group["before"] += old
+            group["lines"].append({"name": key[1], "now": new, "before": old})
+    for group in groups.values():
+        group["lines"].sort(key=lambda l: -l["now"])
+    return with_bars(sorted((g for g in groups.values() if g["lines"]), key=lambda g: -g["now"]))
+
+
+def budgeted_revenue(frame: pl.DataFrame, old: pl.DataFrame | None) -> dict | None:
+    """Where a general fund budget's money comes from, when the lines read pay for all of its spending."""
+    def rows(f):
+        f = f.filter(pl.col("fund").is_in(GENERAL_FUNDS))
+        out = [(revenue_group(r), r["description"], r["amount"])
+               for r in f.filter(pl.col("side") == "revenue").to_dicts() if r["amount"]]
+        spent = f.filter(pl.col("side") == "expense")["amount"].sum()
+        balanced = abs(sum(r[2] for r in out) - spent) <= 2  # books round each line
+        return out if out and balanced and all(r[0] for r in out) else None
+
+    now = rows(frame)
+    if now is None:
+        return None
+    before = rows(old) if old is not None else None
+    return {"compare": before is not None, "groups": _sources(now, before or []), "total": sum(r[2] for r in now),
+            "before_total": sum(r[2] for r in before or [])}
+
+
+def actual_revenue(model: Model, government: str) -> dict | None:
+    """The newest year of actual revenue by source, next to the year before. Borrowing and transfers in are not revenue."""
+    now, *earlier = reversed(model.history(government))
+    if not now.revenue:
+        return None
+    before = earlier[0] if earlier and earlier[0].revenue and comparable(now, earlier[0]) else None
+
+    def rows(statement, flow="own"):
+        return [("Property tax" if (l["category"], l["description"]) in PROPERTY_TAX else REVENUE_GROUPS.get(l["category"], ""),
+                 l["description"], l["amount"])
+                for l in (model.lines[statement.id] if statement else ()) if l["side"] == "revenue" and l["flow"] == flow]
+
+    lines = rows(now)
+    vague = sum(amount for _, name, amount in lines if name == "Miscellaneous Revenues")
+    return {"year": now.period.label, "dates": now.period.dates, "compare": before is not None, "groups": _sources(lines, rows(before)),
+            "before_year": before and before.period.label, "total": sum(r[2] for r in lines), "before_total": sum(r[2] for r in rows(before)),
+            "tax": model.property_tax_percent(now), "vague": vague if vague > 0.05 * now.revenue else 0,
+            "borrowed": sum(r[2] for r in rows(now, "borrowing"))}
 
 
 def actual_spending(model: Model, government: str) -> dict:
@@ -441,7 +525,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
             "tax": tax_bills(model, pairs, "school" if is_school else "municipal"), "documents": docs,
             "budget": school_budget(data, slug_, read[0]) if read and is_school else None,
             "adopted": None if is_school else municipal_budget(model, data, slug_, municipal),
-            "actual": actual_spending(model, slug_),
+            "actual": actual_spending(model, slug_), "revenue": actual_revenue(model, slug_),
             "accounts": account_spending(spending, dictionary, place["beds_code"]) if place["beds_code"] else None,
             "history": years, "first": years[0], "last": years[-1],
             "chart": line_chart(years, [("total_expenditures", "Spending"), ("total_revenues", "Revenue")]),
