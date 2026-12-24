@@ -122,6 +122,14 @@ scale on each date in `data/contracts/raises.csv`, with the contract's own words
 with Tesseract. Yearly steps and longevity come on top of these raises. `data/contracts/unread_contracts.csv`
 lists the contracts whose raises it could not read. Contracts on sites that refuse programs are not opened.
 
+Few cities post contracts, but their councils approve each new deal in public. `reference/council_deals.csv`
+lists those deals, with the agenda or minutes and the pages to read, and `python -m westchester_budgets council-raises`
+reads each one's raises into `data/contracts/council_raises.csv`. `data/contracts/unread_council_deals.csv` lists deals
+whose raises the council's papers leave out, which is all of Peekskill's. The deals were found by searching the council
+records of White Plains, New Rochelle, Mount Vernon and Peekskill. Yonkers and Rye keep theirs on sites that refuse
+programs. In Mount Vernon's police deal, the 2027 and 2028 raises are for officers in their fifth year and up; newer
+officers get set salaries.
+
 The state labor board's library of contracts (perb.ny.gov/collective-bargaining-agreements) turns programs away.
 
 ## Budget documents

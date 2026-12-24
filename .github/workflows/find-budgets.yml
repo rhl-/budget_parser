@@ -25,6 +25,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
           python -m westchester_budgets raises
+          python -m westchester_budgets council-raises
         continue-on-error: true
       - name: Store new PDFs in releases
         env: {GH_TOKEN: "${{ github.token }}"}

@@ -16,7 +16,7 @@ from urllib.error import HTTPError
 import polars as pl
 import pymupdf
 
-from . import boundaries, comptroller, contracts, costs, county_pdf, enrollment, finder, headcount, model, municipal_pdf, offered, opendata, places, prices, raises, report_cards, site, st3, staff, statements, verify, websites as directory
+from . import boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, offered, opendata, places, prices, raises, report_cards, site, st3, staff, statements, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -542,6 +542,36 @@ def contract_raises(args) -> int:
     return 0
 
 
+def council_raises(args) -> int:
+    """List the pay raises in the labor deals councils approved."""
+    listing, unread = args.out / "council_raises.csv", args.out / "unread_council_deals.csv"
+    rows, problems = ([dict(r) for r in csv.DictReader(p.open())] if p.exists() else [] for p in (listing, unread))
+    known = {(r["place"], r["union"], r["starts"]) for r in rows + problems}
+    browser, bodies = finder.Browser(), {}
+    with args.deals.open() as handle:
+        deals = [d for d in csv.DictReader(handle) if (d["place"], d["union"], d["starts"]) not in known]
+    for deal in deals:
+        url = deal["url"]
+        try:
+            bodies[url] = bodies.get(url) or browser.get(url, contracts.MAX_BYTES)[2]
+            texts = council.pages(bodies[url], int(deal["first_page"]), int(deal["last_page"]))
+        except (finder.Refused, OSError, ValueError, RuntimeError) as error:
+            print(f"not opened: {url}: {str(error)[:100]}")  # tried again next time
+            continue
+        found, problem = council.raises(texts, deal["starts"], deal["ends"])
+        about = {k: deal[k] for k in ("place", "union", "starts", "ends", "approved")} | {"source": url}
+        rows += [about | row for row in found]
+        if problem:
+            problems.append(about | {"problem": problem})
+    keys = ("place", "union", "starts", "ends", "approved")
+    for path, listed, columns in ((listing, rows, (*keys, "effective", "raise_percent", "words", "source", "page")),
+                                  (unread, problems, (*keys, "source", "problem"))):
+        pl.DataFrame([{k: str(r[k]) for k in columns} for r in listed],
+                     schema={k: pl.String for k in columns}).sort("place", "union", "starts", columns[5]).write_csv(path)
+    print(f"{len(rows)} raises, {len(problems)} deals without readable raises")
+    return 0
+
+
 def website(args) -> int:
     site.build(args.data, args.manifest, args.out, args.pdf_base)
     print(f"built {args.out}/index.html")
@@ -640,6 +670,10 @@ def main() -> int:
     p.add_argument("--pages", type=Path, default=Path("reference/contract_pages.csv"))
     p.add_argument("--out", type=Path, default=Path("data/contracts"))
     p.set_defaults(run=contract_raises)
+    p = commands.add_parser("council-raises", help="list the pay raises in the labor deals councils approved")
+    p.add_argument("--deals", type=Path, default=Path("reference/council_deals.csv"))
+    p.add_argument("--out", type=Path, default=Path("data/contracts"))
+    p.set_defaults(run=council_raises)
     p = commands.add_parser("site", help="build the website from the data directory")
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--manifest", type=Path, default=Path("documents.csv"))
