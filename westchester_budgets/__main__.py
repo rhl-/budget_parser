@@ -14,7 +14,7 @@ from urllib.error import HTTPError
 
 import polars as pl
 
-from . import boundaries, comptroller, enrollment, finder, model, municipal_pdf, opendata, places, site, st3, staff, verify, websites as directory
+from . import boundaries, comptroller, enrollment, finder, model, municipal_pdf, offered, opendata, places, site, st3, staff, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -319,6 +319,14 @@ def students(args) -> int:
     return 0
 
 
+def offered_years(args) -> int:
+    """List the years the state's own pages offer, so the site can show which ones are not loaded."""
+    table = offered.fetch(Fetcher(args.raw))
+    table.write_csv(args.out / "offered.csv")
+    print(f"offered: {len(table)} years from {table['source'].n_unique()} sources")
+    return 0
+
+
 def export_model(args) -> int:
     for name, rows in model.Model(args.data, args.reference).export(args.out).items():
         print(f"{name}: {rows:,} rows")
@@ -428,6 +436,10 @@ def main() -> int:
     p.add_argument("--raw", type=Path, default=Path("raw"))
     p.add_argument("--out", type=Path, default=Path("data"))
     p.set_defaults(run=students)
+    p = commands.add_parser("offered", help="list the years the state offers for each source")
+    p.add_argument("--raw", type=Path, default=Path("raw"))
+    p.add_argument("--out", type=Path, default=Path("data"))
+    p.set_defaults(run=offered_years)
     p = commands.add_parser("model", help="write the governments, links, counts, statements and figures as tables")
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--reference", type=Path, default=Path("reference"))

@@ -11,6 +11,7 @@ from pathlib import Path
 import jinja2
 import polars as pl
 
+from .holdings import Holdings
 from .model import PROPERTY_TAX, Model, Period, same_kind
 from .municipal_pdf import GENERAL_FUNDS
 from .places import slug
@@ -496,7 +497,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(HERE / "templates"), autoescape=True,
                              trim_blocks=True, lstrip_blocks=True, undefined=jinja2.StrictUndefined)
     env.filters.update(money=money, short=short, fy=lambda label: f"FY{label}", sections=lambda rows: [[r["name"], round(r["now"]), [round(p) for p in r["past"]]] for r in rows],
-                       whole=lambda amounts: json.dumps([round(a) for a in amounts]), uncap=lambda t: t[:1].lower() + t[1:],
+                       whole=lambda amounts: json.dumps([round(a) for a in amounts]), uncap=lambda t: t[:1].lower() + t[1:], capitalize_first=lambda t: t[:1].upper() + t[1:],
                        dollars=lambda v: "not reported" if v is None else f"{'-' if v < 0 else ''}${abs(v):,.0f}")
     entries = menu(model, districts)
     listed = {s["place"] for e in entries for s in e["schools"]}
@@ -507,6 +508,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
     env.globals.update(census=model.census, percent=percent, moved=moved, fetched=max(s["fetched"] for s in sources.values()),
                        menu=entries, others=others, url=lambda slug_: "index.html" if slug_ == county["place"] else f"{slug_}.html")
 
+    holdings = Holdings(data, model)
     pages = {}
     for slug_, place in places.items():
         is_school = place["kind"] == "school"
@@ -540,6 +542,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
             "budget": school_budget(data, slug_, read) if read and is_school else None,
             "adopted": None if is_school else municipal_budget(model, data, slug_, municipal),
             "actual": actual_spending(model, slug_), "revenue": actual_revenue(model, slug_),
+            "holdings": holdings.table(slug_, docs) if is_school else None,
             "category_notes": [note for (g, _, figure), note in model.issues.items() if (g, figure) == (slug_, "categories")],
             "accounts": account_spending(spending, dictionary, place["beds_code"]) if place["beds_code"] else None,
             "history": years, "first": years[0], "last": years[-1],

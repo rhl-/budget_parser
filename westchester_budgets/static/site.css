@@ -79,6 +79,21 @@ td.n small { white-space: normal; }
 .facts dt { color: var(--soft); font-size: 15px; }
 .facts dd { margin: 0; color: var(--soft); font-size: 14px; }
 .facts dt + dd { color: var(--ink); font-size: 28px; font-weight: 650; line-height: 1.25; }
+h3 { font-size: 17px; margin: 0; }
+h3 small { display: inline; font-weight: 400; margin-left: 6px; }
+.source { display: grid; grid-template-columns: 1fr auto; gap: 2px 20px; padding: 10px 0; border-top: 1px solid var(--rule); }
+.source p { margin: 0; color: var(--soft); font-size: 14px; }
+.years { grid-column: 1 / -1; display: flex; gap: 2px; list-style: none; margin: 4px 0 0; padding: 0; }
+.years > * { flex: 1 1 0; }
+.years a, .years b { display: block; height: 26px; border-radius: 3px; overflow: hidden; color: transparent; font-size: 1px; }
+.key { flex-wrap: wrap; gap: 6px 20px; font-size: 15px; }
+#holdings .key i { height: 14px; width: 14px; vertical-align: -2px; }
+#holdings .held { background: var(--s1); }
+#holdings .saved { background: linear-gradient(135deg, var(--s1) 50%, transparent 50%); border: 1px solid var(--s1); }
+#holdings .offered { border: 1.5px dashed var(--soft); }
+#holdings .none { background: linear-gradient(var(--rule), var(--rule)) center / 100% 3px no-repeat; }
+.years a:hover { filter: brightness(1.25); }
+.ticks { font-size: 13px; color: var(--soft); white-space: nowrap; border-top: 1px solid var(--rule); padding-top: 4px; }
 summary { cursor: pointer; padding: 11px 0; }
 #lines summary { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; }
 #lines summary::before { content: "\25B8"; }
@@ -116,6 +131,14 @@ footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: 15px;
   svg text[text-anchor=middle]:nth-of-type(even) { display: none; }
   .section { margin-left: 10px; }
   th, td { padding-right: 7px; }
+  .source { display: block; }
+  .years { flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+  .years > li { flex: 0 0 62px; }
+  .years a, .years b { height: 34px; font: 600 13px/32px system-ui, sans-serif; text-align: center; text-decoration: none; color: var(--ink); }
+  #holdings .held { color: #fff; }
+  #holdings .years .none { color: var(--soft); font-weight: 400; text-decoration: line-through; background: none; }
+  #holdings .years .saved { background: none; border-width: 2px; }
+  .ticks, .years .outside { display: none; }
   table { font-size: 15px; }
   tbody th, tfoot th, td:first-child { overflow-wrap: anywhere; hyphens: auto; }
   .group .n { letter-spacing: -.01em; }

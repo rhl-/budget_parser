@@ -220,6 +220,20 @@
 </section>
 {% endif %}
 
+{% if page.holdings %}
+<section class="band" id="holdings">
+<h2>What data we have</h2>
+<p>Each square is a school year. Choose one to open the original source.</p>
+<p class="legend key">{% for state, text in page.holdings.key %}<span><i class="{{ state }}"></i>{{ text | capitalize_first }}</span>{% endfor %}</p>
+{% for r in page.holdings.rows %}
+<div class="source"><h3>{{ r.name }} <small>{{ r.agency }}</small></h3><p>{{ r.held }}</p>
+<ul class="years">{% for c in r.cells %}<li{% if c.outside %} class="outside"{% endif %}>{% if c.url %}<a class="{{ c.state }}" href="{{ c.url }}" title="{{ c.year }}: {{ c.says }}"><span>{{ c.year }}<span class="hide">: {{ c.says }}</span></span></a>{% else %}<b class="none" title="{{ c.year }}: {{ c.says }}"><span>{{ c.year }}<span class="hide">: {{ c.says }}</span></span></b>{% endif %}</li>{% endfor %}</ul></div>
+{% endfor %}
+<div class="years ticks" aria-hidden="true">{% for c in page.holdings.rows[0].cells %}<span>{{ c.year if c.tick }}</span>{% endfor %}</div>
+<p class="note">The pages do not show every year of every source yet.</p>
+</section>
+{% endif %}
+
 <section class="band" id="documents">
 <h2>Documents and sources</h2>
 {% if m %}<ul><li><a href="{{ m.url }}">{{ m.year }} adopted budget (PDF)</a>, from the <a href="{{ m.source }}">official website</a></li></ul>{% endif %}
