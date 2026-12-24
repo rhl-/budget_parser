@@ -41,10 +41,10 @@ def pages(body: bytes) -> list[str]:
             return texts
         images = (page.get_pixmap(dpi=200, colorspace=pymupdf.csGRAY).tobytes("png") for page in pdf)
         with ThreadPoolExecutor(os.cpu_count()) as pool:
-            return list(pool.map(_recognize, images))
+            return list(pool.map(recognize, images))
 
 
-def _recognize(image: bytes) -> str:
+def recognize(image: bytes) -> str:
     done = subprocess.run(["tesseract", "-", "-", "--psm", "6"], input=image, capture_output=True,
                           env={**os.environ, "OMP_THREAD_LIMIT": "1"}, check=True)
     return done.stdout.decode(errors="replace")
