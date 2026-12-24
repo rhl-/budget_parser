@@ -24,6 +24,7 @@ COMPARED = (("city", "Cities", "resident"), ("town", "Towns", "resident"), ("vil
 # Codes that cover several lines with names of their own.
 FUNCTIONS = {"A1710": "Administration", "A9785": "Installment Purchase Debt", "A9788": "Leases",
              "A9901": "Transfers to Other Funds", "A9950": "Transfers to Capital Funds"}
+PAY_GROUPS = {"General Employee": "General employees", "Police/Fire": "Police and fire", "Police": "Police", "Fire": "Fire"}
 HOME_VALUE = 700_000
 
 # First match wins, by the start of the state function code.
@@ -304,6 +305,20 @@ def actual_spending(model: Model, government: str) -> dict:
             "total": sum(g["now"] for g in groups), "before_total": sum(g["before"] for g in groups)}
 
 
+def staffing(model: Model, government: str) -> dict | None:
+    """The newest year of staff counts and average pay, next to the year before when it is on file and grouped the same way."""
+    rows = model.staff(government)
+    if not rows:
+        return None
+    now = [r for r in rows if r["period"] == rows[0]["period"]]
+    before = {r["group"]: r for r in rows if now[0]["period"].follows(r["period"])}
+    compare = before.keys() == {r["group"] for r in now}
+    return {"dates": now[0]["period"].dates, "end": now[0]["period"].end.year, "employer": now[0]["employer"],
+            "shared": now[0]["employer"] != government, "before_dates": compare and next(iter(before.values()))["period"].dates,
+            "groups": [{"name": PAY_GROUPS[r["group"]], "group": r["group"], "employees": r["employees"], "average_pay": r["average_pay"],
+                        "before": before[r["group"]] if compare else None} for r in now]}
+
+
 def foundation_aid(aid: pl.DataFrame, beds: str) -> dict | None:
     row = aid.filter((pl.col("beds_code") == beds) & (pl.col("aid_category") == "Foundation Aid")).sort("school_year").tail(1)
     if row.is_empty():
@@ -442,6 +457,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
             "adopted": None if is_school else municipal_budget(model, data, slug_, municipal),
             "actual": actual_spending(model, slug_),
             "accounts": account_spending(spending, dictionary, place["beds_code"]) if place["beds_code"] else None,
+            "staff": None if is_school else staffing(model, slug_),
             "history": years, "first": years[0], "last": years[-1],
             "chart": line_chart(years, [("total_expenditures", "Spending"), ("total_revenues", "Revenue")]),
             "aid": foundation_aid(aid, place["beds_code"]) if place["beds_code"] else None,

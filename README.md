@@ -25,6 +25,7 @@ pytest
 | `school_aid.csv` | State aid by category as enacted, 1996-97 on | data.ny.gov 9pb8-dg53 |
 | `tax_levies.csv` | Tax levies and rates for each municipality and school district pair | data.ny.gov iq85-sdzs |
 | `enrollment.csv` | Students in each district and charter school, 2015-16 on | State Education Department enrollment files |
+| `payroll.csv` | People paid and average pay for each government except schools, for years ending March 31: 2020 and 2023 on, no names | Empire Center reports, from state pension system records |
 | `towns.csv` | Whether each town has land outside its villages | County boundary maps |
 | `village_districts.csv` | School districts serving each village, by share of the village's area | County boundary maps |
 | `accounts/spending.csv` | School general fund spending by state account code, 2012 on | State Education Department, ST-3 |

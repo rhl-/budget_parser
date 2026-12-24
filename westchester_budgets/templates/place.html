@@ -146,6 +146,20 @@
 <p class="note">From reports to the State Comptroller. {% if page.is_school %}They include grants and building projects, so they are larger than the yearly budget.{% endif %} Spending can be higher than revenue when projects are paid for with borrowed money, because borrowing is not counted as revenue.</p>
 </section>
 
+{% if page.staff %}{% set w = page.staff %}
+<section class="band" id="staff">
+<h2>Who is on the payroll</h2>
+<table>
+<thead><tr><th>Group</th><th class="n">People paid</th><th class="n">Average pay</th></tr></thead>
+<tbody>
+{% for r in w.groups %}<tr><th scope="row">{{ r.name }}</th><td class="n"><span data-fact="people|{{ w.employer }}|{{ w.end }}|{{ r.group }}">{{ '{:,}'.format(r.employees) }}</span>{% if r.before %}<small>{{ '{:,}'.format(r.before.employees) }} the year before</small>{% endif %}</td><td class="n"><span data-fact="pay|{{ w.employer }}|{{ w.end }}|{{ r.group }}">{{ r.average_pay | dollars }}</span>{% if r.before %}<small>{{ r.before.average_pay | dollars }} the year before</small>{% endif %}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+<p class="note">Pay from {{ w.dates }}, the state pension system's year, which is not this government's fiscal year. It counts full-time and part-time workers in the pension system and includes overtime, but not health insurance or pension costs.{% if w.shared %} The report has one entry for {{ page.place.base }}, so these figures may cover both the town and the village.{% endif %}</p>
+</section>
+{% endif %}
+
 {% if page.accounts %}{% set g = page.accounts %}
 <section class="band" id="codes">
 <h2>General fund by state code</h2>
@@ -189,6 +203,7 @@
 {% if page.accounts %}<li>General fund by state code: <a href="https://stateaid.nysed.gov/st3/st3data.htm">State Education Department</a></li>{% endif %}
 <li>Actual spending, revenue and debt: <a href="https://wwe1.osc.state.ny.us/localgov/findata/financial-data-for-local-governments.cfm">State Comptroller</a></li>
 <li>Every figure on this site, as tables: <a href="data/governments.csv">governments</a>, <a href="data/links.csv">links between them</a>, <a href="data/counts.csv">residents and students</a>, <a href="data/statements.csv">totals by year</a>, <a href="data/figures.csv">all lines</a>, <a href="data/taxes.csv">taxes</a></li>
+{% if page.staff %}<li>Staff counts and average pay: <a href="https://www.empirecenter.org/publications/">Empire Center</a>, from state pension system records</li>{% endif %}
 {% if page.aid %}<li>State aid: <a href="https://data.ny.gov/d/9pb8-dg53">Open NY</a></li>{% endif %}
 </ul>
 </section>

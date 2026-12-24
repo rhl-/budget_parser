@@ -1,0 +1,359 @@
+government,year,group,employees,average_pay
+city-of-mount-vernon,2020,Fire,127,107460.0
+city-of-mount-vernon,2020,General Employee,384,55809.0
+city-of-mount-vernon,2020,Police,218,90729.0
+city-of-mount-vernon,2023,General Employee,432,63747.0
+city-of-mount-vernon,2023,Police/Fire,377,102271.0
+city-of-mount-vernon,2024,General Employee,439,64437.0
+city-of-mount-vernon,2024,Police/Fire,334,116393.0
+city-of-mount-vernon,2025,General Employee,449,87345.0
+city-of-mount-vernon,2025,Police/Fire,355,119280.0
+city-of-new-rochelle,2020,Fire,143,123148.0
+city-of-new-rochelle,2020,General Employee,318,71219.0
+city-of-new-rochelle,2020,Police,170,127762.0
+city-of-new-rochelle,2023,General Employee,331,75324.0
+city-of-new-rochelle,2023,Police/Fire,336,126913.0
+city-of-new-rochelle,2024,General Employee,338,77191.0
+city-of-new-rochelle,2024,Police/Fire,346,147808.0
+city-of-new-rochelle,2025,General Employee,348,81903.0
+city-of-new-rochelle,2025,Police/Fire,346,148130.0
+city-of-peekskill,2020,Fire,24,113289.0
+city-of-peekskill,2020,General Employee,138,65685.0
+city-of-peekskill,2020,Police,53,109345.0
+city-of-peekskill,2023,General Employee,135,79818.0
+city-of-peekskill,2023,Police/Fire,79,138470.0
+city-of-peekskill,2024,General Employee,132,82205.0
+city-of-peekskill,2024,Police/Fire,91,126325.0
+city-of-peekskill,2025,General Employee,126,87111.0
+city-of-peekskill,2025,Police/Fire,95,132831.0
+city-of-rye,2020,Fire,18,149423.0
+city-of-rye,2020,General Employee,104,80234.0
+city-of-rye,2020,Police,36,132960.0
+city-of-rye,2023,General Employee,96,89750.0
+city-of-rye,2023,Police/Fire,57,152561.0
+city-of-rye,2024,General Employee,101,87269.0
+city-of-rye,2024,Police/Fire,58,147335.0
+city-of-rye,2025,General Employee,113,88531.0
+city-of-rye,2025,Police/Fire,59,161735.0
+city-of-white-plains,2020,Fire,145,111017.0
+city-of-white-plains,2020,General Employee,704,54065.0
+city-of-white-plains,2020,Police,209,104864.0
+city-of-white-plains,2023,General Employee,674,60525.0
+city-of-white-plains,2023,Police/Fire,371,115047.0
+city-of-white-plains,2024,General Employee,694,57939.0
+city-of-white-plains,2024,Police/Fire,351,120165.0
+city-of-white-plains,2025,General Employee,689,58303.0
+city-of-white-plains,2025,Police/Fire,366,121646.0
+city-of-yonkers,2020,Fire,414,141431.0
+city-of-yonkers,2020,General Employee,1133,81172.0
+city-of-yonkers,2020,Police,623,134334.0
+city-of-yonkers,2023,General Employee,1157,93158.0
+city-of-yonkers,2023,Police/Fire,1077,145753.0
+city-of-yonkers,2024,General Employee,1159,92218.0
+city-of-yonkers,2024,Police/Fire,1095,167048.0
+city-of-yonkers,2025,General Employee,1186,88832.0
+city-of-yonkers,2025,Police/Fire,1107,153059.0
+county-of-westchester,2020,General Employee,4768,82082.0
+county-of-westchester,2020,Police,283,162281.0
+county-of-westchester,2023,General Employee,4621,85641.0
+county-of-westchester,2023,Police/Fire,289,186466.0
+county-of-westchester,2024,General Employee,4647,89421.0
+county-of-westchester,2024,Police/Fire,288,184277.0
+county-of-westchester,2025,General Employee,4778,96872.0
+county-of-westchester,2025,Police/Fire,290,171090.0
+town-of-bedford,2020,General Employee,99,71651.0
+town-of-bedford,2020,Police,39,139280.0
+town-of-bedford,2023,General Employee,109,72563.0
+town-of-bedford,2023,Police/Fire,36,146003.0
+town-of-bedford,2024,General Employee,123,63863.0
+town-of-bedford,2024,Police/Fire,36,143965.0
+town-of-bedford,2025,General Employee,134,65308.0
+town-of-bedford,2025,Police/Fire,37,157575.0
+town-of-cortlandt,2020,General Employee,210,54440.0
+town-of-cortlandt,2023,General Employee,208,63524.0
+town-of-cortlandt,2024,General Employee,217,61963.0
+town-of-cortlandt,2025,General Employee,232,60821.0
+town-of-eastchester,2020,General Employee,131,51295.0
+town-of-eastchester,2020,Police,56,111773.0
+town-of-eastchester,2023,General Employee,135,55790.0
+town-of-eastchester,2023,Police/Fire,50,126845.0
+town-of-eastchester,2024,General Employee,138,55699.0
+town-of-eastchester,2024,Police/Fire,51,142183.0
+town-of-eastchester,2025,General Employee,134,60286.0
+town-of-eastchester,2025,Police/Fire,52,145429.0
+town-of-greenburgh,2020,General Employee,379,65245.0
+town-of-greenburgh,2020,Police,112,137864.0
+town-of-greenburgh,2023,General Employee,377,65294.0
+town-of-greenburgh,2023,Police/Fire,113,156253.0
+town-of-greenburgh,2024,General Employee,398,63847.0
+town-of-greenburgh,2024,Police/Fire,108,153613.0
+town-of-greenburgh,2025,General Employee,427,68837.0
+town-of-greenburgh,2025,Police/Fire,117,153816.0
+town-of-harrison,2020,Fire,13,143108.0
+town-of-harrison,2020,General Employee,202,73156.0
+town-of-harrison,2020,Police,68,130965.0
+town-of-harrison,2023,General Employee,194,79649.0
+town-of-harrison,2023,Police/Fire,86,152343.0
+town-of-harrison,2024,General Employee,212,74479.0
+town-of-harrison,2024,Police/Fire,87,144875.0
+town-of-harrison,2025,General Employee,218,78627.0
+town-of-harrison,2025,Police/Fire,89,146818.0
+town-of-lewisboro,2020,General Employee,65,48214.0
+town-of-lewisboro,2020,Police,7,65838.0
+town-of-lewisboro,2023,General Employee,56,59414.0
+town-of-lewisboro,2023,Police/Fire,5,81521.0
+town-of-lewisboro,2024,General Employee,78,44324.0
+town-of-lewisboro,2024,Police/Fire,5,88239.0
+town-of-lewisboro,2025,General Employee,90,41447.0
+town-of-lewisboro,2025,Police/Fire,6,104415.0
+town-of-mamaroneck,2020,Fire,14,109082.0
+town-of-mamaroneck,2020,General Employee,152,44789.0
+town-of-mamaroneck,2020,Police,37,131925.0
+town-of-mamaroneck,2023,General Employee,163,45994.0
+town-of-mamaroneck,2023,Police/Fire,51,151505.0
+town-of-mamaroneck,2024,General Employee,165,45512.0
+town-of-mamaroneck,2024,Police/Fire,50,157399.0
+town-of-mamaroneck,2025,General Employee,159,48552.0
+town-of-mamaroneck,2025,Police/Fire,52,162890.0
+town-of-mount-kisco,2020,General Employee,117,48520.0
+town-of-mount-kisco,2023,General Employee,126,45597.0
+town-of-mount-kisco,2024,General Employee,126,46843.0
+town-of-mount-kisco,2025,General Employee,121,50517.0
+town-of-mount-pleasant,2020,General Employee,214,45111.0
+town-of-mount-pleasant,2020,Police,47,127162.0
+town-of-mount-pleasant,2023,General Employee,220,53499.0
+town-of-mount-pleasant,2023,Police/Fire,50,135185.0
+town-of-mount-pleasant,2024,General Employee,241,51089.0
+town-of-mount-pleasant,2024,Police/Fire,52,145611.0
+town-of-mount-pleasant,2025,General Employee,252,51020.0
+town-of-mount-pleasant,2025,Police/Fire,53,147921.0
+town-of-new-castle,2020,General Employee,99,69706.0
+town-of-new-castle,2020,Police,37,121492.0
+town-of-new-castle,2023,General Employee,104,73585.0
+town-of-new-castle,2023,Police/Fire,37,139666.0
+town-of-new-castle,2024,General Employee,113,70872.0
+town-of-new-castle,2024,Police/Fire,40,133966.0
+town-of-new-castle,2025,General Employee,109,71858.0
+town-of-new-castle,2025,Police/Fire,40,141628.0
+town-of-north-castle,2020,General Employee,105,64225.0
+town-of-north-castle,2020,Police,33,134302.0
+town-of-north-castle,2023,General Employee,105,61436.0
+town-of-north-castle,2023,Police/Fire,32,154927.0
+town-of-north-castle,2024,General Employee,94,72081.0
+town-of-north-castle,2024,Police/Fire,32,160600.0
+town-of-north-castle,2025,General Employee,107,72698.0
+town-of-north-castle,2025,Police/Fire,34,172371.0
+town-of-north-salem,2020,General Employee,80,29851.0
+town-of-north-salem,2020,Police,4,35804.0
+town-of-north-salem,2023,General Employee,62,43702.0
+town-of-north-salem,2023,Police/Fire,4,33644.0
+town-of-north-salem,2024,General Employee,57,51815.0
+town-of-north-salem,2024,Police/Fire,3,43911.0
+town-of-north-salem,2025,General Employee,66,48876.0
+town-of-north-salem,2025,Police/Fire,1,81801.0
+town-of-ossining,2020,General Employee,55,53589.0
+town-of-ossining,2023,General Employee,56,55032.0
+town-of-ossining,2024,General Employee,55,61490.0
+town-of-ossining,2025,General Employee,59,62376.0
+town-of-pelham,2020,General Employee,41,32458.0
+town-of-pelham,2023,General Employee,37,38744.0
+town-of-pelham,2024,General Employee,39,41728.0
+town-of-pelham,2025,General Employee,40,44834.0
+town-of-pound-ridge,2020,General Employee,35,59595.0
+town-of-pound-ridge,2020,Police,9,50782.0
+town-of-pound-ridge,2023,General Employee,39,55101.0
+town-of-pound-ridge,2023,Police/Fire,7,30425.0
+town-of-pound-ridge,2024,General Employee,39,68792.0
+town-of-pound-ridge,2024,Police/Fire,7,45148.0
+town-of-pound-ridge,2025,General Employee,40,72746.0
+town-of-pound-ridge,2025,Police/Fire,6,46350.0
+town-of-rye,2020,General Employee,31,40128.0
+town-of-rye,2023,General Employee,58,38207.0
+town-of-rye,2024,General Employee,56,41426.0
+town-of-rye,2025,General Employee,53,43579.0
+town-of-scarsdale,2020,Fire,46,130480.0
+town-of-scarsdale,2020,General Employee,222,60558.0
+town-of-scarsdale,2020,Police,40,135118.0
+town-of-scarsdale,2023,General Employee,257,55787.0
+town-of-scarsdale,2023,Police/Fire,93,135322.0
+town-of-scarsdale,2024,General Employee,255,61146.0
+town-of-scarsdale,2024,Police/Fire,95,137941.0
+town-of-scarsdale,2025,General Employee,272,58829.0
+town-of-scarsdale,2025,Police/Fire,88,142899.0
+town-of-somers,2020,General Employee,89,46852.0
+town-of-somers,2020,Police,3,36842.0
+town-of-somers,2023,General Employee,110,48974.0
+town-of-somers,2024,General Employee,116,47750.0
+town-of-somers,2025,General Employee,118,50289.0
+town-of-yorktown,2020,General Employee,234,53182.0
+town-of-yorktown,2020,Police,58,127456.0
+town-of-yorktown,2023,General Employee,237,56806.0
+town-of-yorktown,2023,Police/Fire,59,129117.0
+town-of-yorktown,2024,General Employee,273,50018.0
+town-of-yorktown,2024,Police/Fire,59,139881.0
+town-of-yorktown,2025,General Employee,265,56656.0
+town-of-yorktown,2025,Police/Fire,61,143891.0
+village-of-ardsley,2020,General Employee,40,62816.0
+village-of-ardsley,2020,Police,19,160090.0
+village-of-ardsley,2023,General Employee,36,82025.0
+village-of-ardsley,2023,Police/Fire,20,129131.0
+village-of-ardsley,2024,General Employee,38,73300.0
+village-of-ardsley,2024,Police/Fire,19,156353.0
+village-of-ardsley,2025,General Employee,37,83727.0
+village-of-ardsley,2025,Police/Fire,21,153860.0
+village-of-briarcliff-manor,2020,General Employee,77,61126.0
+village-of-briarcliff-manor,2020,Police,21,138369.0
+village-of-briarcliff-manor,2023,General Employee,71,64514.0
+village-of-briarcliff-manor,2023,Police/Fire,20,136969.0
+village-of-briarcliff-manor,2024,General Employee,75,58979.0
+village-of-briarcliff-manor,2024,Police/Fire,20,149836.0
+village-of-briarcliff-manor,2025,General Employee,92,54916.0
+village-of-briarcliff-manor,2025,Police/Fire,20,162892.0
+village-of-bronxville,2020,General Employee,57,59666.0
+village-of-bronxville,2020,Police,21,160016.0
+village-of-bronxville,2023,General Employee,60,66658.0
+village-of-bronxville,2023,Police/Fire,25,151178.0
+village-of-bronxville,2024,General Employee,57,65053.0
+village-of-bronxville,2024,Police/Fire,22,143650.0
+village-of-bronxville,2025,General Employee,62,60587.0
+village-of-bronxville,2025,Police/Fire,27,129240.0
+village-of-buchanan,2020,General Employee,36,35768.0
+village-of-buchanan,2020,Police,6,126809.0
+village-of-buchanan,2023,General Employee,34,33944.0
+village-of-buchanan,2023,Police/Fire,6,146650.0
+village-of-buchanan,2024,General Employee,37,36549.0
+village-of-buchanan,2024,Police/Fire,6,167318.0
+village-of-buchanan,2025,General Employee,36,41608.0
+village-of-buchanan,2025,Police/Fire,6,168750.0
+village-of-croton-on-hudson,2020,General Employee,91,53932.0
+village-of-croton-on-hudson,2020,Police,21,140253.0
+village-of-croton-on-hudson,2023,General Employee,72,67281.0
+village-of-croton-on-hudson,2023,Police/Fire,21,150081.0
+village-of-croton-on-hudson,2024,General Employee,83,63418.0
+village-of-croton-on-hudson,2024,Police/Fire,21,163542.0
+village-of-croton-on-hudson,2025,General Employee,83,66857.0
+village-of-croton-on-hudson,2025,Police/Fire,24,143659.0
+village-of-dobbs-ferry,2020,General Employee,50,71991.0
+village-of-dobbs-ferry,2020,Police,27,131426.0
+village-of-dobbs-ferry,2023,General Employee,53,76438.0
+village-of-dobbs-ferry,2023,Police/Fire,26,164637.0
+village-of-dobbs-ferry,2024,General Employee,57,78249.0
+village-of-dobbs-ferry,2024,Police/Fire,24,176773.0
+village-of-dobbs-ferry,2025,General Employee,66,71824.0
+village-of-dobbs-ferry,2025,Police/Fire,26,164863.0
+village-of-elmsford,2020,General Employee,49,58339.0
+village-of-elmsford,2020,Police,21,131746.0
+village-of-elmsford,2023,General Employee,59,53547.0
+village-of-elmsford,2023,Police/Fire,22,144330.0
+village-of-elmsford,2024,General Employee,56,59011.0
+village-of-elmsford,2024,Police/Fire,23,134290.0
+village-of-elmsford,2025,General Employee,55,63096.0
+village-of-elmsford,2025,Police/Fire,23,137284.0
+village-of-hastings-on-hudson,2020,General Employee,70,41434.0
+village-of-hastings-on-hudson,2020,Police,19,108856.0
+village-of-hastings-on-hudson,2023,General Employee,72,46949.0
+village-of-hastings-on-hudson,2023,Police/Fire,21,128400.0
+village-of-hastings-on-hudson,2024,General Employee,71,44881.0
+village-of-hastings-on-hudson,2024,Police/Fire,19,146968.0
+village-of-hastings-on-hudson,2025,General Employee,76,44825.0
+village-of-hastings-on-hudson,2025,Police/Fire,20,152466.0
+village-of-irvington,2020,General Employee,97,41244.0
+village-of-irvington,2020,Police,22,161706.0
+village-of-irvington,2023,General Employee,94,43596.0
+village-of-irvington,2023,Police/Fire,23,170862.0
+village-of-irvington,2024,General Employee,98,46748.0
+village-of-irvington,2024,Police/Fire,23,148918.0
+village-of-irvington,2025,General Employee,111,41934.0
+village-of-irvington,2025,Police/Fire,24,158471.0
+village-of-larchmont,2020,Fire,17,140111.0
+village-of-larchmont,2020,General Employee,75,47478.0
+village-of-larchmont,2020,Police,25,124512.0
+village-of-larchmont,2023,General Employee,76,52179.0
+village-of-larchmont,2023,Police/Fire,40,130308.0
+village-of-larchmont,2024,General Employee,71,54723.0
+village-of-larchmont,2024,Police/Fire,40,153411.0
+village-of-larchmont,2025,General Employee,69,58417.0
+village-of-larchmont,2025,Police/Fire,41,154085.0
+village-of-mamaroneck,2020,General Employee,130,61750.0
+village-of-mamaroneck,2020,Police,50,136165.0
+village-of-mamaroneck,2023,General Employee,137,61303.0
+village-of-mamaroneck,2023,Police/Fire,52,153003.0
+village-of-mamaroneck,2024,General Employee,144,61885.0
+village-of-mamaroneck,2024,Police/Fire,49,148267.0
+village-of-mamaroneck,2025,General Employee,148,58122.0
+village-of-mamaroneck,2025,Police/Fire,51,145463.0
+village-of-ossining,2020,General Employee,134,70382.0
+village-of-ossining,2020,Police,59,142574.0
+village-of-ossining,2023,General Employee,145,73072.0
+village-of-ossining,2023,Police/Fire,58,136060.0
+village-of-ossining,2024,General Employee,154,70700.0
+village-of-ossining,2024,Police/Fire,70,129166.0
+village-of-ossining,2025,General Employee,168,67927.0
+village-of-ossining,2025,Police/Fire,60,138618.0
+village-of-pelham,2020,Fire,19,111870.0
+village-of-pelham,2020,General Employee,28,56521.0
+village-of-pelham,2020,Police,25,135440.0
+village-of-pelham,2023,General Employee,32,54365.0
+village-of-pelham,2023,Police/Fire,43,145172.0
+village-of-pelham,2024,General Employee,36,53637.0
+village-of-pelham,2024,Police/Fire,39,133371.0
+village-of-pelham,2025,General Employee,35,60441.0
+village-of-pelham,2025,Police/Fire,46,119351.0
+village-of-pelham-manor,2020,Fire,17,135811.0
+village-of-pelham-manor,2020,General Employee,23,57513.0
+village-of-pelham-manor,2020,Police,24,141329.0
+village-of-pelham-manor,2023,General Employee,23,55179.0
+village-of-pelham-manor,2023,Police/Fire,42,167945.0
+village-of-pelham-manor,2024,General Employee,21,78496.0
+village-of-pelham-manor,2024,Police/Fire,43,140411.0
+village-of-pelham-manor,2025,General Employee,24,76329.0
+village-of-pelham-manor,2025,Police/Fire,43,154929.0
+village-of-pleasantville,2020,General Employee,87,45167.0
+village-of-pleasantville,2020,Police,21,148427.0
+village-of-pleasantville,2023,General Employee,88,46449.0
+village-of-pleasantville,2023,Police/Fire,23,139650.0
+village-of-pleasantville,2024,General Employee,98,43358.0
+village-of-pleasantville,2024,Police/Fire,24,144851.0
+village-of-pleasantville,2025,General Employee,106,42510.0
+village-of-pleasantville,2025,Police/Fire,21,151451.0
+village-of-port-chester,2020,General Employee,136,62192.0
+village-of-port-chester,2020,Police,59,139682.0
+village-of-port-chester,2023,General Employee,110,65497.0
+village-of-port-chester,2023,Police/Fire,59,143750.0
+village-of-port-chester,2024,General Employee,111,72042.0
+village-of-port-chester,2024,Police/Fire,62,146246.0
+village-of-port-chester,2025,General Employee,115,72569.0
+village-of-port-chester,2025,Police/Fire,60,148857.0
+village-of-rye-brook,2020,Fire,12,105059.0
+village-of-rye-brook,2020,General Employee,41,72675.0
+village-of-rye-brook,2020,Police,26,133364.0
+village-of-rye-brook,2023,General Employee,38,84303.0
+village-of-rye-brook,2023,Police/Fire,37,131568.0
+village-of-rye-brook,2024,General Employee,40,82588.0
+village-of-rye-brook,2024,Police/Fire,37,140663.0
+village-of-rye-brook,2025,General Employee,40,89045.0
+village-of-rye-brook,2025,Police/Fire,37,142487.0
+village-of-sleepy-hollow,2020,General Employee,60,70956.0
+village-of-sleepy-hollow,2020,Police,26,135545.0
+village-of-sleepy-hollow,2023,General Employee,61,78499.0
+village-of-sleepy-hollow,2023,Police/Fire,29,157504.0
+village-of-sleepy-hollow,2024,General Employee,66,76186.0
+village-of-sleepy-hollow,2024,Police/Fire,28,161423.0
+village-of-sleepy-hollow,2025,General Employee,66,82702.0
+village-of-sleepy-hollow,2025,Police/Fire,28,159214.0
+village-of-tarrytown,2020,General Employee,80,63058.0
+village-of-tarrytown,2020,Police,33,143372.0
+village-of-tarrytown,2023,General Employee,85,69111.0
+village-of-tarrytown,2023,Police/Fire,34,168237.0
+village-of-tarrytown,2024,General Employee,88,69039.0
+village-of-tarrytown,2024,Police/Fire,32,174894.0
+village-of-tarrytown,2025,General Employee,104,63509.0
+village-of-tarrytown,2025,Police/Fire,34,173947.0
+village-of-tuckahoe,2020,General Employee,43,59339.0
+village-of-tuckahoe,2020,Police,23,139900.0
+village-of-tuckahoe,2023,General Employee,51,56790.0
+village-of-tuckahoe,2023,Police/Fire,23,150512.0
+village-of-tuckahoe,2024,General Employee,51,58121.0
+village-of-tuckahoe,2024,Police/Fire,22,142850.0
+village-of-tuckahoe,2025,General Employee,51,59224.0
+village-of-tuckahoe,2025,Police/Fire,24,139070.0
