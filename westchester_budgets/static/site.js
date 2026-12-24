@@ -283,8 +283,9 @@
           make("line", { class: "grid", x1: left, x2: width, y1: y(value), y2: y(value) }, svg);
           make("text", { x: left - 6, y: y(value) + 4, "text-anchor": "end" }, svg).textContent = tick(value, unit);
         }
-        make("text", { x: x(day(years[0].start)), y: height - 4 }, svg).textContent = years[0].label;
-        make("text", { x: width - 2, y: height - 4, "text-anchor": "end" }, svg).textContent = years.at(-1).label;
+        const axis = (label) => width < 220 ? label.replace("FY", "") : label; // both ends must fit side by side
+        make("text", { x: x(day(years[0].start)), y: height - 4 }, svg).textContent = axis(years[0].label);
+        make("text", { x: width - 2, y: height - 4, "text-anchor": "end" }, svg).textContent = axis(years.at(-1).label);
         view.now = make("rect", { class: "now", y: 10, height: floor - 10 }, svg);
         // Years that follow each other make one stepped line. A missing year starts a new one.
         const runs = [];
