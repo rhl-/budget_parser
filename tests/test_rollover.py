@@ -106,3 +106,9 @@ def test_a_district_figure_our_range_missed_is_said_to_be_outside_it(model):
 def test_every_bus_contract_names_a_real_place_and_its_source(model):
     assert set(model.bus_contracts) <= set(model.by_code.values())
     assert all(r["source"].startswith("https://") and r["said"] for r in model.bus_contracts.values())
+
+
+def test_a_one_time_transfer_is_not_called_overspending(model):
+    # New Rochelle moved $10.5 million to its capital fund in 2024-25, against $250,000 in the budget.
+    assert model.school_page("new-rochelle-city-school-district")["over"] is None
+    assert model.school_page("mount-vernon-school-district")["over"]["more"] > 5_000_000
