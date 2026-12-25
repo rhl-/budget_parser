@@ -65,6 +65,7 @@ class Style:
     uncoded: str = r"(?!)"  # lines printed with no account code
     inherit: str = r"(?!)"  # an object, such as ".110 Stipend", that belongs to the account code printed above it
     adopted: str = r"(?!)"  # the heading of the adopted column on pages where it does not name the budget year; it stands where it did on the page before
+    called: str = ""  # what stands over the adopted column beside its year, where that is not "adopted", "final" or "budget" alone
 
 
 STYLES = (
@@ -649,6 +650,7 @@ def read(path: str | Path | bytes, year: str, style: Style | None = None) -> Mun
         budget = MunicipalBudget(style.name, year, scanned=doc.metadata.get("producer") == scans.PRODUCER,
                                  looked_twice=doc.metadata.get("subject") == scans.TWICE)
         wanted, code = year_pattern(year), re.compile(style.code)
+        called = re.compile(style.called) if style.called else None
         stack: list[tuple[Decimal, list[Line]]] = []
         heading = side = department = account_table = ""
         last = waiting = None
@@ -663,7 +665,7 @@ def read(path: str | Path | bytes, year: str, style: Style | None = None) -> Mun
                 continue
             titled = re.search(r"\bFiscal Year (20\d\d)\b", " ".join(text[:12])) or next(
                 filter(None, (re.fullmatch(r"(20\d\d)( BUDGET)?", t) for t in text[:6])), None)
-            column = adopted_column(rows, wanted, code)
+            column = adopted_column(rows, wanted, code, called)
             if column is None and any(re.search(r"\badopted budget\b", t, re.I) for t in text[-2:]):
                 column = adopted_column(rows, wanted, code, PRELIMINARY)  # adopted unchanged, with the old heading left in
                 budget.preliminary += column is not None
