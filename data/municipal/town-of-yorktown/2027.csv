@@ -629,6 +629,18 @@ expense,A,9901,0905,TRANSFERS TO OTHER FUNDS,TRANSFER TO WATER,0.0,77,town-of-yo
 expense,A,9901,0906,TRANSFERS TO OTHER FUNDS,TRANSFER TO LIBRARY,0.0,77,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,A,9901,0907,TRANSFERS TO OTHER FUNDS,TRANSFER TO SR,0.0,77,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,A,9950,0900,TRNSFR TO CAPITAL PROJECTS FND,TRANSFER TO CAPITAL,0.0,77,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,AP,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,0.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,AP,7180,0401,BEACH & POOL FACILITIES,SUPPLIES,1250.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,AP,7180,0407,BEACH & POOL FACILITIES,ELECTRIC,350.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,AP,7180,0412,BEACH & POOL FACILITIES,POSTAGE,100.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,AP,7180,0416,BEACH & POOL FACILITIES,PROPERTY,4500.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,AP,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,250.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,AP,7180,0454,BEACH & POOL FACILITIES,PROPERTY,0.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,AP,7180,0460,BEACH & POOL FACILITIES,MAINT & REPAIR,1500.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,AP,7180,0497,BEACH & POOL FACILITIES,TAXES,1250.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,AP,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,0.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,AP,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,3500.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,BA,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,3000.0,163,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,D,5110,0101,STREET MAINTENANCE,SALARIES,2140000.0,80,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,D,5110,0105,STREET MAINTENANCE,OVERTIME,25000.0,80,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,D,5110,0106,STREET MAINTENANCE,LONGEVITY,27350.0,80,town-of-yorktown_2027_adopted_6446c5ec.pdf
@@ -694,6 +706,94 @@ expense,D,9000,0813,EMPLOYEE BENEFITS,WORKERS,73000.0,82,town-of-yorktown_2027_a
 expense,D,9000,0815,EMPLOYEE BENEFITS,EMPLOYEE ASSIST,1000.0,82,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,D,9901,0900,TRANSFERS TO OTHER FUNDS,TRANSFER TO,0.0,83,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,D,9950,0900,TRNSFR TO CAPITAL PROJECTS FND,TRANSFER TO CAPITAL,0.0,83,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,EE,8410,0401,ELECTRIC AND POWER - CONTRACTUAL,SUPPLIES,250.0,193,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,EE,8410,0407,ELECTRIC AND POWER - CONTRACTUAL,ELECTRICITY,24000.0,193,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,EE,8410,0418,ELECTRIC AND POWER - CONTRACTUAL,EQUIPMENT,1435.0,193,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GA,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,105,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,8130,0407,SEWAGE TREATMENT,ELECTRICITY,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,8130,0409,SEWAGE TREATMENT,PROPANE,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,8130,0416,SEWAGE TREATMENT,BUILDING,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,8130,0421,SEWAGE TREATMENT,ALARM MAINTENANCE,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,8130,0462,SEWAGE TREATMENT,MAINT&REPAIR,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,9700,0710,DEBT SERVICES,INTEREST EXPENSE,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,9710,0610.0003,SERIAL BONDS,2003 EFC BOND,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,9710,0610.0004,SERIAL BONDS,2004B BOND,129120.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,9710,0710.0003,SERIAL BONDS,2003C EFC BOND,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,9710,0710.0004,SERIAL BONDS,2004B EFC BOND,6946.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GB,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,8130,0407,SEWAGE TREATMENT,ELECTRICITY,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,8130,0409,SEWAGE TREATMENT,PROPANE,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,8130,0416,SEWAGE TREATMENT,BUILDING,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,8130,0421,SEWAGE TREATMENT,ALARM MAINTENANCE,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,8130,0462,SEWAGE TREATMENT,MNT&RPR PUMP,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,8130,0467,SEWAGE TREATMENT,INSURANCE,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,9710,0610.0002,SERIAL BONDS,2002A BOND,75000.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,9710,0610.0003,SERIAL BONDS,2003C EFC BOND,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,9710,0710.0002,SERIAL BONDS,2002A BOND INTEREST..,2500.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,9710,0710.0003,SERIAL BONDS,2003C EFC BOND,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GC,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,8130,0105,SEWAGE TREATMENT,OVERTIME,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,8130,0407,SEWAGE TREATMENT,ELECTRIC,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,8130,0416,SEWAGE TREATMENT,PROP MAINT/IMP,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,8130,0420,SEWAGE TREATMENT,FEES,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,8130,0421,SEWAGE TREATMENT,ALARM MONITORING,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,8130,0450,SEWAGE TREATMENT,WATER PURCHASE,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,8130,0459,SEWAGE TREATMENT,HUNTERBROOK,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,8130,0461,SEWAGE TREATMENT,MAINT REP ROAD,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,8130,0462,SEWAGE TREATMENT,MNT&RPR PUMP,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,8130,0470.0001,SEWAGE TREATMENT,DIESEL,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,8130,0491,SEWAGE TREATMENT,EASEMENT AND TAX,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,9710,0610.0003,SERIAL BONDS,2003C EFC BOND,165000.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,9710,0710.0003,SERIAL BONDS,2003C EFC BOND,10000.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GD,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GE,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,114,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GF,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,116,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GF,9710,0610.0004,SERIAL BONDS,2004B EFC BOND,59280.0,116,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GF,9710,0710.0004,SERIAL BONDS,2004B EFC BOND,3189.0,116,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GF,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,116,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GG,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,118,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GG,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,65000.0,118,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GG,9730,0710,BOND ANTICIPATION NOTES,INTEREST,16080.0,118,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GG,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,118,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GH,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,120,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GH,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,111500.0,120,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GH,9730,0710,BOND ANTICIPATION NOTES,INTEREST,12720.0,120,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GH,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,120,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GI,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,122,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GI,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,53250.0,122,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GI,9730,0710,BOND ANTICIPATION NOTES,INTEREST,4860.0,122,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GI,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,122,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GJ,8130,0421,SEWAGE TREATMENT,ALARM MAINTENANCE,0.0,124,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GJ,8130,0459,SEWAGE TREATMENT,HUNTERBROOK,0.0,124,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GJ,8130,0462,SEWAGE TREATMENT,MNT&RPR PUMP,0.0,124,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,GJ,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,124,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,8500.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0401,BEACH & POOL FACILITIES,OFFICE SUPPLIES,135.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0407,BEACH & POOL FACILITIES,ELECTRICITY,15500.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0411,BEACH & POOL FACILITIES,PRINTING,200.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0412,BEACH & POOL FACILITIES,POSTAGE,1155.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0416,BEACH & POOL FACILITIES,MAINTENANCE,225.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0418,BEACH & POOL FACILITIES,EQUIP MAINT,1300.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0423,BEACH & POOL FACILITIES,TRAINING,4000.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0428,BEACH & POOL FACILITIES,DUES,1325.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0467,BEACH & POOL FACILITIES,INSURANCE,200.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0470,BEACH & POOL FACILITIES,GAS AND OIL,150.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0475,BEACH & POOL FACILITIES,AERSYS MAINT,12500.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0479,BEACH & POOL FACILITIES,SPECIAL PROJECTS,18170.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0480.0002,BEACH & POOL FACILITIES,SPECIAL PROJECTS,20000.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0490,BEACH & POOL FACILITIES,SERVICES,5500.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0497,BEACH & POOL FACILITIES,TAXES,0.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0498,BEACH & POOL FACILITIES,TAX REFUNDS,200.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,7180,0818,BEACH & POOL FACILITIES,UNEMPLOYMENT,100.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,655.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,9000,0801,EMPLOYEE BENEFITS,MTA TAX,0.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,ID,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,7000.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,L,7410,0101,LIBRARY,SALARIES,1367000.0,86,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,L,7410,0105,LIBRARY,OVERTIME,5000.0,86,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,L,7410,0106,LIBRARY,LONGEVITY,6900.0,86,town-of-yorktown_2027_adopted_6446c5ec.pdf
@@ -747,6 +847,145 @@ expense,L,9000,0813,EMPLOYEE BENEFITS,WORKERS COMP,10000.0,88,town-of-yorktown_2
 expense,L,9000,0815,EMPLOYEE BENEFITS,EMPLOYEE ASSIST,750.0,88,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,L,9000,0818,EMPLOYEE BENEFITS,UNEMPLOYMENT,0.0,88,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,L,9950,0900,TRNSFR TO CAPITAL PROJECTS FND,TRANSFER,0.0,88,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,28000.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,7180,0401,BEACH & POOL FACILITIES,SUPPLIES,750.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,7180,0402,BEACH & POOL FACILITIES,DEPT SUPPLIES,500.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,7180,0407,BEACH & POOL FACILITIES,ELECTRIC,500.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,7180,0411,BEACH & POOL FACILITIES,PRINTING,500.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,7180,0412,BEACH & POOL FACILITIES,POSTAGE,500.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,7180,0416,BEACH & POOL FACILITIES,MAINT AND REPAIR,34000.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,7180,0447,BEACH & POOL FACILITIES,COMMUNITY,4680.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,350.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,7180,0483,BEACH & POOL FACILITIES,CAPITAL PROJECTS,0.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,7180,0497,BEACH & POOL FACILITIES,TAXES,1400.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,4100.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,9000,0801,EMPLOYEE BENEFITS,MTA TAX,0.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,9000,0811,EMPLOYEE BENEFITS,STATE RETIREMENT,2000.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MB,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,5500.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,8000.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,7180,0401,BEACH & POOL FACILITIES,BEACH SUPPLIES,1500.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,7180,0407,BEACH & POOL FACILITIES,ELECTRIC,500.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,7180,0411,BEACH & POOL FACILITIES,PRINTING,100.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,7180,0412,BEACH & POOL FACILITIES,POSTAGE,150.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,7180,0416,BEACH & POOL FACILITIES,MAINT & REPAIR,8350.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,7180,0423,BEACH & POOL FACILITIES,TRAINING,250.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,7180,0430,BEACH & POOL FACILITIES,SPECIAL EVENTS,750.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,50.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,7180,0467,BEACH & POOL FACILITIES,INSURANCE,0.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,7180,0487,BEACH & POOL FACILITIES,TAXES,9000.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,1000.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,9000,0801,EMPLOYEE BENEFITS,MTA TAX,0.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,MH,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,3000.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0200,SEWAGE TREATMENT,EQUIPMENT,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0407,SEWAGE TREATMENT,ELECTRICITY,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0407.0002,SEWAGE TREATMENT,NATURAL GAS,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0408,SEWAGE TREATMENT,FUEL OIL - PUMP,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0409,SEWAGE TREATMENT,PROPANE,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0416,SEWAGE TREATMENT,BUILDING,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0421,SEWAGE TREATMENT,ALARM SERV,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0450,SEWAGE TREATMENT,WATER USAGE,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0459,SEWAGE TREATMENT,INFIL CONT,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0461,SEWAGE TREATMENT,MAIN REP ROAD,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0462,SEWAGE TREATMENT,MNT&RPR PUMP,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,8130,0467,SEWAGE TREATMENT,INSURANCE,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,OS,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0105,SEWAGE TREATMENT,OVERTIME,3750.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0200,SEWAGE TREATMENT,EQUIPMENT,1250.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS,2300.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0407,SEWAGE TREATMENT,ELECTRICITY,63000.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0407.0002,SEWAGE TREATMENT,NATURAL GAS,500.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0408,SEWAGE TREATMENT,FUEL OIL - PUMP,500.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0409,SEWAGE TREATMENT,PROPANE,3950.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0416,SEWAGE TREATMENT,BUILDING,14500.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0421,SEWAGE TREATMENT,ALARM SERVICE,4850.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0450,SEWAGE TREATMENT,WATER USAGE,450.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0459,SEWAGE TREATMENT,INFIL CONTROL,10000.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0461,SEWAGE TREATMENT,MAINT REP ROAD,12150.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0462,SEWAGE TREATMENT,MAINT&REPAIR PUMP,100000.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0470.0001,SEWAGE TREATMENT,DIESEL,1500.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0490,SEWAGE TREATMENT,PROFESSIONAL,8331.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,8130,0491,SEWAGE TREATMENT,EASEMENT AND TAX,3036.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,PS,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,316156.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,0.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,7180,0402,BEACH & POOL FACILITIES,DEPT SUPPLIES,1000.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,7180,0405,BEACH & POOL FACILITIES,COMMUNITY EVENTS,450.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,7180,0407,BEACH & POOL FACILITIES,ELECTRICITY,1500.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,7180,0411,BEACH & POOL FACILITIES,PRINTING,500.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,7180,0412,BEACH & POOL FACILITIES,POSTAGE,500.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,7180,0416,BEACH & POOL FACILITIES,MAINTENANCE,21000.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,7180,0441,BEACH & POOL FACILITIES,PROFESSIONAL,20000.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,7180,0454,BEACH & POOL FACILITIES,PROPERTY,8000.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,7180,0477,BEACH & POOL FACILITIES,WEED CONTROL,8500.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,7180,0479,BEACH & POOL FACILITIES,SPECIAL PROJECTS,0.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,7180,0497,BEACH & POOL FACILITIES,TAXES,300.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,0.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SC,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,5000.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SL,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,0.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SL,7180,0401,BEACH & POOL FACILITIES,SUPPLIES,1000.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SL,7180,0411,BEACH & POOL FACILITIES,PRINTING,500.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SL,7180,0412,BEACH & POOL FACILITIES,POSTAGE,500.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SL,7180,0416,BEACH & POOL FACILITIES,MAINT AND REPAIR,15000.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SL,7180,0430,BEACH & POOL FACILITIES,PROGRAM EXPENSE,1000.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SL,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,0.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SL,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,0.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SL,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,2750.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SM,4540,0425,EMERGENCY MEDICAL SERVICES ALS,PARAMEDIC CONTRACT,1354865.0,179,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SM,4540,0430,EMERGENCY MEDICAL SERVICES ALS,YVAC: PARAMEDIC,15141.0,179,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SM,4540,0440,EMERGENCY MEDICAL SERVICES ALS,AUDIT FEE,1200.0,179,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SM,4540,0498,EMERGENCY MEDICAL SERVICES ALS,TAX REFUNDS,1000.0,179,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SM,9700,0710,DEBT SERVICES,INTEREST EXPENSE,250.0,179,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0101,DEC,SALARIES,1060000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0105,DEC,OVERTIME,9000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0106,DEC,LONGEVITY,14250.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0108,DEC,LUMP SUM PAYMENTS,0.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0110,DEC,SEASONAL SALARIES,0.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0132,DEC,STIPEND-,900.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0200,DEC,EQUIPMENT,48000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0202,DEC,COMPUTER HARDWARE,1000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0401,DEC,SUPPLIES,1500.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0401.0001,DEC,SUPPLIES.INK & TONER,500.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0402,DEC,DEPT SUPPLIES,250.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0404,DEC,MILEAGE&TOLLS,300.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0406,DEC,TELECOMMUNICATIONS,3500.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0406.0001,DEC,CELLULAR TELEPHONE..,750.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0406.0002,DEC,TELEPHONE &,0.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0407,DEC,ELECTRIC,7000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0411,DEC,PRINTING,4250.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0412,DEC,POSTAGE,4000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0416,DEC,BUILDING,2000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0416.0001,DEC,BLDG MAINT.RESTROOM,400.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0417,DEC,COPIER MAINTENANCE,400.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0418,DEC,EQUIP MAINT,500.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0420,DEC,VEHICLE MAINTENANCE,70000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0421.0001,DEC,COMPUTER,7200.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0423,DEC,TRAINING,200.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0434,DEC,UNIFORMS,4500.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0442,DEC,LEGAL NOTICES,4000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0450,DEC,DEC WATER,750.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0467,DEC,INSURANCE,78000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0470,DEC,GAS AND OIL,5500.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0470.0001,DEC,DIESEL FUEL..,35000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0473,DEC,MISC SERV,500.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0484,DEC,RECYCLING,35000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0486,DEC,DUMPING FEES,5000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0496,DEC,COMPOST EXPENSES,12000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0810,DEC,MEDICAL INSURANCE,275000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0811,DEC,DENTAL INSURANCE,18000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,7210,0812,DEC,VISION INSURANCE,4300.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,8160,0425,REFUSE & GARBAGE COLLECT,OUTSIDE CONTRACTOR,3805074.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,8160,0450,REFUSE & GARBAGE COLLECT,DUMPING FEES,725000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,8160,0452,REFUSE & GARBAGE COLLECT,INTERMUNICIPAL,10500.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,9000,0108,EMPLOYEE BENEFITS,MEDICAL LUMP SUM,15750.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,86500.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,9000,0801,EMPLOYEE BENEFITS,MTA TAX,0.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,9000,0810,EMPLOYEE BENEFITS,RETIREE MEDICAL,110750.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,9000,0811,EMPLOYEE BENEFITS,STATE RETIREMENT,178000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,9000,0813,EMPLOYEE BENEFITS,WORKERS COMP,60000.0,102,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,9000,0815,EMPLOYEE BENEFITS,EMPLOYEE ASSIST,360.0,102,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,9901,0900,TRANSFERS TO OTHER FUNDS,TRANSFER TO,0.0,102,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,9901,0902,TRANSFERS TO OTHER FUNDS,TRANSFER TO HIGHWAY,70000.0,102,town-of-yorktown_2027_adopted_6446c5ec.pdf
+expense,SR,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,307750.0,102,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,SW,8310,0101,WATER ADMINISTRATION,SALARIES,320000.0,91,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,SW,8310,0105,WATER ADMINISTRATION,OVERTIME,0.0,91,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,SW,8310,0106,WATER ADMINISTRATION,LONGEVITY,4900.0,91,town-of-yorktown_2027_adopted_6446c5ec.pdf
@@ -831,152 +1070,6 @@ expense,SW2,8320,0450,WATER SUPPLY,WATER PURCHASE,35000.0,97,town-of-yorktown_20
 expense,SW2,8320,0491,WATER SUPPLY,EASEMENT AND TAX,350.0,97,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,SW2,8330,0449,WATER PURIFICATION,ANALYSIS,250.0,97,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,SW2,8340,0419,WATER TRANSMISSION,MAINT/METERS,6500.0,97,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0101,DEC,SALARIES,1060000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0105,DEC,OVERTIME,9000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0106,DEC,LONGEVITY,14250.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0108,DEC,LUMP SUM PAYMENTS,0.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0110,DEC,SEASONAL SALARIES,0.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0132,DEC,STIPEND-,900.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0200,DEC,EQUIPMENT,48000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0202,DEC,COMPUTER HARDWARE,1000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0401,DEC,SUPPLIES,1500.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0401.0001,DEC,SUPPLIES.INK & TONER,500.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0402,DEC,DEPT SUPPLIES,250.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0404,DEC,MILEAGE&TOLLS,300.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0406,DEC,TELECOMMUNICATIONS,3500.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0406.0001,DEC,CELLULAR TELEPHONE..,750.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0406.0002,DEC,TELEPHONE &,0.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0407,DEC,ELECTRIC,7000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0411,DEC,PRINTING,4250.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0412,DEC,POSTAGE,4000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0416,DEC,BUILDING,2000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0416.0001,DEC,BLDG MAINT.RESTROOM,400.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0417,DEC,COPIER MAINTENANCE,400.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0418,DEC,EQUIP MAINT,500.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0420,DEC,VEHICLE MAINTENANCE,70000.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0421.0001,DEC,COMPUTER,7200.0,100,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0423,DEC,TRAINING,200.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0434,DEC,UNIFORMS,4500.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0442,DEC,LEGAL NOTICES,4000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0450,DEC,DEC WATER,750.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0467,DEC,INSURANCE,78000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0470,DEC,GAS AND OIL,5500.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0470.0001,DEC,DIESEL FUEL..,35000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0473,DEC,MISC SERV,500.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0484,DEC,RECYCLING,35000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0486,DEC,DUMPING FEES,5000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0496,DEC,COMPOST EXPENSES,12000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0810,DEC,MEDICAL INSURANCE,275000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0811,DEC,DENTAL INSURANCE,18000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,7210,0812,DEC,VISION INSURANCE,4300.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,8160,0425,REFUSE & GARBAGE COLLECT,OUTSIDE CONTRACTOR,3805074.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,8160,0450,REFUSE & GARBAGE COLLECT,DUMPING FEES,725000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,8160,0452,REFUSE & GARBAGE COLLECT,INTERMUNICIPAL,10500.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,9000,0108,EMPLOYEE BENEFITS,MEDICAL LUMP SUM,15750.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,86500.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,9000,0801,EMPLOYEE BENEFITS,MTA TAX,0.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,9000,0810,EMPLOYEE BENEFITS,RETIREE MEDICAL,110750.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,9000,0811,EMPLOYEE BENEFITS,STATE RETIREMENT,178000.0,101,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,9000,0813,EMPLOYEE BENEFITS,WORKERS COMP,60000.0,102,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,9000,0815,EMPLOYEE BENEFITS,EMPLOYEE ASSIST,360.0,102,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,9901,0900,TRANSFERS TO OTHER FUNDS,TRANSFER TO,0.0,102,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,9901,0902,TRANSFERS TO OTHER FUNDS,TRANSFER TO HIGHWAY,70000.0,102,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SR,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,307750.0,102,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GA,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,105,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,8130,0407,SEWAGE TREATMENT,ELECTRICITY,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,8130,0409,SEWAGE TREATMENT,PROPANE,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,8130,0416,SEWAGE TREATMENT,BUILDING,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,8130,0421,SEWAGE TREATMENT,ALARM MAINTENANCE,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,8130,0462,SEWAGE TREATMENT,MAINT&REPAIR,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,9700,0710,DEBT SERVICES,INTEREST EXPENSE,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,9710,0610.0003,SERIAL BONDS,2003 EFC BOND,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,9710,0610.0004,SERIAL BONDS,2004B BOND,129120.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,9710,0710.0003,SERIAL BONDS,2003C EFC BOND,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,9710,0710.0004,SERIAL BONDS,2004B EFC BOND,6946.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GB,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,107,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,8130,0407,SEWAGE TREATMENT,ELECTRICITY,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,8130,0409,SEWAGE TREATMENT,PROPANE,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,8130,0416,SEWAGE TREATMENT,BUILDING,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,8130,0421,SEWAGE TREATMENT,ALARM MAINTENANCE,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,8130,0462,SEWAGE TREATMENT,MNT&RPR PUMP,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,8130,0467,SEWAGE TREATMENT,INSURANCE,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,9710,0610.0002,SERIAL BONDS,2002A BOND,75000.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,9710,0610.0003,SERIAL BONDS,2003C EFC BOND,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,9710,0710.0002,SERIAL BONDS,2002A BOND INTEREST..,2500.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,9710,0710.0003,SERIAL BONDS,2003C EFC BOND,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GC,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,109,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,8130,0105,SEWAGE TREATMENT,OVERTIME,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,8130,0407,SEWAGE TREATMENT,ELECTRIC,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,8130,0416,SEWAGE TREATMENT,PROP MAINT/IMP,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,8130,0420,SEWAGE TREATMENT,FEES,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,8130,0421,SEWAGE TREATMENT,ALARM MONITORING,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,8130,0450,SEWAGE TREATMENT,WATER PURCHASE,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,8130,0459,SEWAGE TREATMENT,HUNTERBROOK,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,8130,0461,SEWAGE TREATMENT,MAINT REP ROAD,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,8130,0462,SEWAGE TREATMENT,MNT&RPR PUMP,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,8130,0470.0001,SEWAGE TREATMENT,DIESEL,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,8130,0491,SEWAGE TREATMENT,EASEMENT AND TAX,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,9710,0610.0003,SERIAL BONDS,2003C EFC BOND,165000.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,9710,0710.0003,SERIAL BONDS,2003C EFC BOND,10000.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GD,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,111,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GE,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,114,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GF,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,116,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GF,9710,0610.0004,SERIAL BONDS,2004B EFC BOND,59280.0,116,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GF,9710,0710.0004,SERIAL BONDS,2004B EFC BOND,3189.0,116,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GF,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,116,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GG,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,118,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GG,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,65000.0,118,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GG,9730,0710,BOND ANTICIPATION NOTES,INTEREST,16080.0,118,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GG,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,118,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GH,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,120,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GH,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,111500.0,120,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GH,9730,0710,BOND ANTICIPATION NOTES,INTEREST,12720.0,120,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GH,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,120,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GI,9700,0490,DEBT SERVICES,PROF SERVICES,0.0,122,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GI,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,53250.0,122,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GI,9730,0710,BOND ANTICIPATION NOTES,INTEREST,4860.0,122,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GI,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,122,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GJ,8130,0421,SEWAGE TREATMENT,ALARM MAINTENANCE,0.0,124,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GJ,8130,0459,SEWAGE TREATMENT,HUNTERBROOK,0.0,124,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GJ,8130,0462,SEWAGE TREATMENT,MNT&RPR PUMP,0.0,124,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,GJ,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,124,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0200,SEWAGE TREATMENT,EQUIPMENT,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0407,SEWAGE TREATMENT,ELECTRICITY,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0407.0002,SEWAGE TREATMENT,NATURAL GAS,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0408,SEWAGE TREATMENT,FUEL OIL - PUMP,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0409,SEWAGE TREATMENT,PROPANE,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0416,SEWAGE TREATMENT,BUILDING,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0421,SEWAGE TREATMENT,ALARM SERV,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0450,SEWAGE TREATMENT,WATER USAGE,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0459,SEWAGE TREATMENT,INFIL CONT,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0461,SEWAGE TREATMENT,MAIN REP ROAD,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0462,SEWAGE TREATMENT,MNT&RPR PUMP,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,8130,0467,SEWAGE TREATMENT,INSURANCE,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,OS,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,0.0,126,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0105,SEWAGE TREATMENT,OVERTIME,3750.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0200,SEWAGE TREATMENT,EQUIPMENT,1250.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS,2300.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0407,SEWAGE TREATMENT,ELECTRICITY,63000.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0407.0002,SEWAGE TREATMENT,NATURAL GAS,500.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0408,SEWAGE TREATMENT,FUEL OIL - PUMP,500.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0409,SEWAGE TREATMENT,PROPANE,3950.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0416,SEWAGE TREATMENT,BUILDING,14500.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0421,SEWAGE TREATMENT,ALARM SERVICE,4850.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0450,SEWAGE TREATMENT,WATER USAGE,450.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0459,SEWAGE TREATMENT,INFIL CONTROL,10000.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0461,SEWAGE TREATMENT,MAINT REP ROAD,12150.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0462,SEWAGE TREATMENT,MAINT&REPAIR PUMP,100000.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0470.0001,SEWAGE TREATMENT,DIESEL,1500.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0490,SEWAGE TREATMENT,PROFESSIONAL,8331.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,8130,0491,SEWAGE TREATMENT,EASEMENT AND TAX,3036.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,PS,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,316156.0,128,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,YS,8130,0101,SEWAGE TREATMENT,SALARIES,967000.0,130,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,YS,8130,0105,SEWAGE TREATMENT,OVERTIME,130000.0,130,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,YS,8130,0105.0001,SEWAGE TREATMENT,OVERTIME.OT DEP,25000.0,130,town-of-yorktown_2027_adopted_6446c5ec.pdf
@@ -1051,99 +1144,6 @@ expense,YS,9901,0900,TRANSFERS TO OTHER FUNDS,TRANSFER TO,0.0,133,town-of-yorkto
 expense,YS,9901,0902,TRANSFERS TO OTHER FUNDS,TRANSFER TO HIGHWAY,11750.0,133,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,YS,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,677750.0,133,town-of-yorktown_2027_adopted_6446c5ec.pdf
 expense,YS,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO OTHER,0.0,133,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,AP,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,0.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,AP,7180,0401,BEACH & POOL FACILITIES,SUPPLIES,1250.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,AP,7180,0407,BEACH & POOL FACILITIES,ELECTRIC,350.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,AP,7180,0412,BEACH & POOL FACILITIES,POSTAGE,100.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,AP,7180,0416,BEACH & POOL FACILITIES,PROPERTY,4500.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,AP,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,250.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,AP,7180,0454,BEACH & POOL FACILITIES,PROPERTY,0.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,AP,7180,0460,BEACH & POOL FACILITIES,MAINT & REPAIR,1500.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,AP,7180,0497,BEACH & POOL FACILITIES,TAXES,1250.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,AP,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,0.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,AP,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,3500.0,161,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,BA,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,3000.0,163,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,8500.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0401,BEACH & POOL FACILITIES,OFFICE SUPPLIES,135.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0407,BEACH & POOL FACILITIES,ELECTRICITY,15500.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0411,BEACH & POOL FACILITIES,PRINTING,200.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0412,BEACH & POOL FACILITIES,POSTAGE,1155.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0416,BEACH & POOL FACILITIES,MAINTENANCE,225.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0418,BEACH & POOL FACILITIES,EQUIP MAINT,1300.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0423,BEACH & POOL FACILITIES,TRAINING,4000.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0428,BEACH & POOL FACILITIES,DUES,1325.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0467,BEACH & POOL FACILITIES,INSURANCE,200.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0470,BEACH & POOL FACILITIES,GAS AND OIL,150.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0475,BEACH & POOL FACILITIES,AERSYS MAINT,12500.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0479,BEACH & POOL FACILITIES,SPECIAL PROJECTS,18170.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0480.0002,BEACH & POOL FACILITIES,SPECIAL PROJECTS,20000.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0490,BEACH & POOL FACILITIES,SERVICES,5500.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0497,BEACH & POOL FACILITIES,TAXES,0.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0498,BEACH & POOL FACILITIES,TAX REFUNDS,200.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,7180,0818,BEACH & POOL FACILITIES,UNEMPLOYMENT,100.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,655.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,9000,0801,EMPLOYEE BENEFITS,MTA TAX,0.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,ID,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,7000.0,165,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,28000.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,7180,0401,BEACH & POOL FACILITIES,SUPPLIES,750.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,7180,0402,BEACH & POOL FACILITIES,DEPT SUPPLIES,500.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,7180,0407,BEACH & POOL FACILITIES,ELECTRIC,500.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,7180,0411,BEACH & POOL FACILITIES,PRINTING,500.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,7180,0412,BEACH & POOL FACILITIES,POSTAGE,500.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,7180,0416,BEACH & POOL FACILITIES,MAINT AND REPAIR,34000.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,7180,0447,BEACH & POOL FACILITIES,COMMUNITY,4680.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,350.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,7180,0483,BEACH & POOL FACILITIES,CAPITAL PROJECTS,0.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,7180,0497,BEACH & POOL FACILITIES,TAXES,1400.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,4100.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,9000,0801,EMPLOYEE BENEFITS,MTA TAX,0.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,9000,0811,EMPLOYEE BENEFITS,STATE RETIREMENT,2000.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MB,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,5500.0,168,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,8000.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,7180,0401,BEACH & POOL FACILITIES,BEACH SUPPLIES,1500.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,7180,0407,BEACH & POOL FACILITIES,ELECTRIC,500.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,7180,0411,BEACH & POOL FACILITIES,PRINTING,100.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,7180,0412,BEACH & POOL FACILITIES,POSTAGE,150.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,7180,0416,BEACH & POOL FACILITIES,MAINT & REPAIR,8350.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,7180,0423,BEACH & POOL FACILITIES,TRAINING,250.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,7180,0430,BEACH & POOL FACILITIES,SPECIAL EVENTS,750.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,50.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,7180,0467,BEACH & POOL FACILITIES,INSURANCE,0.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,7180,0487,BEACH & POOL FACILITIES,TAXES,9000.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,1000.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,9000,0801,EMPLOYEE BENEFITS,MTA TAX,0.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,MH,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,3000.0,170,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,0.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,7180,0402,BEACH & POOL FACILITIES,DEPT SUPPLIES,1000.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,7180,0405,BEACH & POOL FACILITIES,COMMUNITY EVENTS,450.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,7180,0407,BEACH & POOL FACILITIES,ELECTRICITY,1500.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,7180,0411,BEACH & POOL FACILITIES,PRINTING,500.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,7180,0412,BEACH & POOL FACILITIES,POSTAGE,500.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,7180,0416,BEACH & POOL FACILITIES,MAINTENANCE,21000.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,7180,0441,BEACH & POOL FACILITIES,PROFESSIONAL,20000.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,7180,0454,BEACH & POOL FACILITIES,PROPERTY,8000.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,7180,0477,BEACH & POOL FACILITIES,WEED CONTROL,8500.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,7180,0479,BEACH & POOL FACILITIES,SPECIAL PROJECTS,0.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,7180,0497,BEACH & POOL FACILITIES,TAXES,300.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,0.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SC,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,5000.0,172,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SL,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,0.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SL,7180,0401,BEACH & POOL FACILITIES,SUPPLIES,1000.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SL,7180,0411,BEACH & POOL FACILITIES,PRINTING,500.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SL,7180,0412,BEACH & POOL FACILITIES,POSTAGE,500.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SL,7180,0416,BEACH & POOL FACILITIES,MAINT AND REPAIR,15000.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SL,7180,0430,BEACH & POOL FACILITIES,PROGRAM EXPENSE,1000.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SL,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,0.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SL,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,0.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SL,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,2750.0,174,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SM,4540,0425,EMERGENCY MEDICAL SERVICES ALS,PARAMEDIC CONTRACT,1354865.0,179,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SM,4540,0430,EMERGENCY MEDICAL SERVICES ALS,YVAC: PARAMEDIC,15141.0,179,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SM,4540,0440,EMERGENCY MEDICAL SERVICES ALS,AUDIT FEE,1200.0,179,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SM,4540,0498,EMERGENCY MEDICAL SERVICES ALS,TAX REFUNDS,1000.0,179,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,SM,9700,0710,DEBT SERVICES,INTEREST EXPENSE,250.0,179,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,EE,8410,0401,ELECTRIC AND POWER - CONTRACTUAL,SUPPLIES,250.0,193,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,EE,8410,0407,ELECTRIC AND POWER - CONTRACTUAL,ELECTRICITY,24000.0,193,town-of-yorktown_2027_adopted_6446c5ec.pdf
-expense,EE,8410,0418,ELECTRIC AND POWER - CONTRACTUAL,EQUIPMENT,1435.0,193,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,A,0000,1001,"",REAL PROPERTY TAXES,14635214.0,45,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,A,0000,1002,"",APPR FUND BALANCE,1462000.0,45,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,A,0000,1002.0008,"",APPR FUND BAL RES,0.0,45,town-of-yorktown_2027_adopted_6446c5ec.pdf
@@ -1228,6 +1228,11 @@ revenue,A,0000,5031.0001,"",TRANSER IN FROM,683500.0,48,town-of-yorktown_2027_ad
 revenue,A,0000,5031.0002,"",TRANSFER IN FROM,677750.0,48,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,A,0000,5031.0003,"",TRANSFER IN FROM,307750.0,48,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,A,0000,5031.0004,"",TRANSFER IN FROM,29750.0,48,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,AP,0000,1001,"",TAXES,11950.0,160,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,AP,0000,1002,"",APPR FUND BALANCE,0.0,160,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,AP,0000,2401,"",INTEREST EARNINGS,750.0,160,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,BA,0000,1001,"",TAXES,2990.0,162,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,BA,0000,2401,"",INTEREST EARNINGS,10.0,162,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,D,0000,1001,"",TAXES,6912250.0,79,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,D,0000,1002,"",APPR FUND BALANCE,50000.0,79,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,D,0000,1002.0008,"",APPR FUND BAL.RES,0.0,79,town-of-yorktown_2027_adopted_6446c5ec.pdf
@@ -1247,52 +1252,7 @@ revenue,D,0000,5031,"",TRANSFER IN FROM,23500.0,79,town-of-yorktown_2027_adopted
 revenue,D,0000,5031.0001,"",TRANSFER IN FROM,82250.0,79,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,D,0000,5031.0002,"",TRANSFER IN FROM,11750.0,79,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,D,0000,5031.0003,"",TRANSFER IN FROM,70000.0,79,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,L,0000,1001,"",TAXES,2608765.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,L,0000,1002,"",APPR FUND BALANCE,118000.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,L,0000,1002.0008,"",APPR FUND BAL RES,0.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,L,0000,1289,"",PASSPORT FEES,7500.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,L,0000,2082,"",FINES,9500.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,L,0000,2360,"",CORTLANDT LIBRARY,441000.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,L,0000,2401,"",INTEREST EARNINGS,75000.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,L,0000,2760,"",LIBRARY SYSTEM,0.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,L,0000,2770,"",MISCELLANEOUS,1000.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,L,0000,3840,"",STATE AID,10000.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,L,0000,5031,"",TRANSFER IN,0.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,1001,"",TAXES,2128746.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,1002,"",APPROPRIATED FUND,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,1002.0008,"",APPROPRIATED FUND,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,1081,"",PAYMENTS IN LIEU OF,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,2140,"",METERED WATER,8600000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,2141,"",MANUAL BILLINGS,6500.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,2144,"",NEW TAPS,20000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,2146,"",BACKFLOW,1500.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,2148,"",PENALTY ON WATER,350000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,2401,"",INTEREST EARNINGS,85000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,2650,"",SALE OF SCRAP,15000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,2655,"",MINOR SALES,55000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,2665,"",SALE OF EQUIPMENT,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,2680,"",INSURANCE,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,2701,"",REFUND PRIOR YEARS,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,2770,"",MISCELLANEOUS,2000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,5031,"",TRANSFER IN FROM,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW,0000,5031.0006,"",TRANSFER IN FROM,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW2,0000,1001,"",REAL PROPERTY TAXES,7850.0,96,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW2,0000,2140,"",METERED WATER,35000.0,96,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW2,0000,2148,"",PENALTY ON,750.0,96,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SW2,0000,2401,"",INTEREST EARNINGS,3500.0,96,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,1001,"",TAXES,6939126.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,1002,"",APPROPRIATED FUND,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,1002.0008,"",APPROPRIATED FUND,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,1081,"",PAYMENTS IN LIEU OF,28508.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,2130,"",REFUSE AND GARBAGE,3000.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,2401,"",INTEREST EARNINGS,65000.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,2650,"",RECYCLING FEES,40000.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,2650.0001,"",TEXTILE RECOVERY,7500.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,2655,"",COMPOST PERMITS,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,2665,"",SALE OF EQUIPMENT,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,2680,"",INSURANCE RECOVERY,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,2770,"",MISCELLANEOUS,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SR,0000,5031,"",TRANSFER IN,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,EE,0000,2150,"",SALE OF ELECTRICAL,25685.0,192,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,GA,0000,1001,"",TAXES,0.0,104,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,GA,0000,2401,"",INTEREST EARNED,0.0,104,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,GB,0000,1001,"",TAXES,136066.0,106,town-of-yorktown_2027_adopted_6446c5ec.pdf
@@ -1329,6 +1289,28 @@ revenue,GJ,0000,1001,"",REAL PROPERTY TAXES,0.0,123,town-of-yorktown_2027_adopte
 revenue,GJ,0000,1002,"",APPR FUND BALANCE,0.0,123,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,GJ,0000,2401,"",INTEREST EARNINGS,0.0,123,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,GJ,0000,5031,"",TRANSFER IN,0.0,123,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,ID,0000,1001,"",TAXES,77540.0,164,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,ID,0000,1002,"",APPR FUND BALANCE,0.0,164,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,ID,0000,2300,"",CORTLANDT TAXES,15848.0,164,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,ID,0000,2401,"",INTEREST EARNINGS,3427.0,164,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,ID,0000,3089,"",STATE AID:OTHER,0.0,164,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,L,0000,1001,"",TAXES,2608765.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,L,0000,1002,"",APPR FUND BALANCE,118000.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,L,0000,1002.0008,"",APPR FUND BAL RES,0.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,L,0000,1289,"",PASSPORT FEES,7500.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,L,0000,2082,"",FINES,9500.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,L,0000,2360,"",CORTLANDT LIBRARY,441000.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,L,0000,2401,"",INTEREST EARNINGS,75000.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,L,0000,2760,"",LIBRARY SYSTEM,0.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,L,0000,2770,"",MISCELLANEOUS,1000.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,L,0000,3840,"",STATE AID,10000.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,L,0000,5031,"",TRANSFER IN,0.0,85,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,MB,0000,1001,"",TAXES,57830.0,167,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,MB,0000,1002,"",APPROPRIATED FUND,22950.0,167,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,MB,0000,2401,"",INTEREST EARNINGS,2000.0,167,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,MB,0000,2770,"",MISCELLANEOUS,0.0,167,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,MH,0000,1001,"",TAXES,32400.0,169,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,MH,0000,2401,"",INTEREST EARNINGS,250.0,169,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,OS,0000,1001,"",TAXES,0.0,125,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,OS,0000,1002,"",APPROPRIATED FUND,0.0,125,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,OS,0000,2401,"",INTEREST EARNINGS,0.0,125,town-of-yorktown_2027_adopted_6446c5ec.pdf
@@ -1337,6 +1319,51 @@ revenue,PS,0000,2120,"",SEWER RENTS,511548.0,127,town-of-yorktown_2027_adopted_6
 revenue,PS,0000,2148,"",PENALTY ON,7425.0,127,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,PS,0000,2401,"",INTEREST EARNINGS,26750.0,127,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,PS,0000,2401.0001,"",INTEREST,500.0,127,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SC,0000,1001,"",PROPERTY TAXES,64250.0,171,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SC,0000,2401,"",INTEREST EARNINGS,2500.0,171,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SL,0000,1001,"",TAXES,17750.0,173,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SL,0000,1002,"",APPROPRIATED FUND,0.0,173,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SL,0000,2401,"",INTEREST EARNINGS,3000.0,173,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SM,0000,1001,"",REAL PROPERTY TAXES,1367456.0,178,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SM,0000,1002,"",APPROPRIATED FUND,0.0,178,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SM,0000,1081,"",PAYMENTS IN LIEU OF,0.0,178,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SM,0000,1625,"",PATIENT BILLING,0.0,178,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SM,0000,2401,"",INTEREST EARNINGS,5000.0,178,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,1001,"",TAXES,6939126.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,1002,"",APPROPRIATED FUND,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,1002.0008,"",APPROPRIATED FUND,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,1081,"",PAYMENTS IN LIEU OF,28508.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,2130,"",REFUSE AND GARBAGE,3000.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,2401,"",INTEREST EARNINGS,65000.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,2650,"",RECYCLING FEES,40000.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,2650.0001,"",TEXTILE RECOVERY,7500.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,2655,"",COMPOST PERMITS,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,2665,"",SALE OF EQUIPMENT,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,2680,"",INSURANCE RECOVERY,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,2770,"",MISCELLANEOUS,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SR,0000,5031,"",TRANSFER IN,0.0,99,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,1001,"",TAXES,2128746.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,1002,"",APPROPRIATED FUND,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,1002.0008,"",APPROPRIATED FUND,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,1081,"",PAYMENTS IN LIEU OF,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,2140,"",METERED WATER,8600000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,2141,"",MANUAL BILLINGS,6500.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,2144,"",NEW TAPS,20000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,2146,"",BACKFLOW,1500.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,2148,"",PENALTY ON WATER,350000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,2401,"",INTEREST EARNINGS,85000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,2650,"",SALE OF SCRAP,15000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,2655,"",MINOR SALES,55000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,2665,"",SALE OF EQUIPMENT,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,2680,"",INSURANCE,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,2701,"",REFUND PRIOR YEARS,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,2770,"",MISCELLANEOUS,2000.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,5031,"",TRANSFER IN FROM,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW,0000,5031.0006,"",TRANSFER IN FROM,0.0,90,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW2,0000,1001,"",REAL PROPERTY TAXES,7850.0,96,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW2,0000,2140,"",METERED WATER,35000.0,96,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW2,0000,2148,"",PENALTY ON,750.0,96,town-of-yorktown_2027_adopted_6446c5ec.pdf
+revenue,SW2,0000,2401,"",INTEREST EARNINGS,3500.0,96,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,YS,0000,1001,"",TAXES,3976639.0,129,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,YS,0000,1002,"",APPROPRIATED FUND,0.0,129,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,YS,0000,1002.0008,"",APPROPRIATED FUND,0.0,129,town-of-yorktown_2027_adopted_6446c5ec.pdf
@@ -1354,30 +1381,3 @@ revenue,YS,0000,3510,"",FEMA STATE AID,0.0,129,town-of-yorktown_2027_adopted_644
 revenue,YS,0000,4510,"",FEMA FEDERAL AID,0.0,129,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,YS,0000,5031,"",TRANSFER,316156.0,129,town-of-yorktown_2027_adopted_6446c5ec.pdf
 revenue,YS,0000,5031.0005,"",TRANSFER IN FROM,0.0,129,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,AP,0000,1001,"",TAXES,11950.0,160,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,AP,0000,1002,"",APPR FUND BALANCE,0.0,160,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,AP,0000,2401,"",INTEREST EARNINGS,750.0,160,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,BA,0000,1001,"",TAXES,2990.0,162,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,BA,0000,2401,"",INTEREST EARNINGS,10.0,162,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,ID,0000,1001,"",TAXES,77540.0,164,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,ID,0000,1002,"",APPR FUND BALANCE,0.0,164,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,ID,0000,2300,"",CORTLANDT TAXES,15848.0,164,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,ID,0000,2401,"",INTEREST EARNINGS,3427.0,164,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,ID,0000,3089,"",STATE AID:OTHER,0.0,164,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,MB,0000,1001,"",TAXES,57830.0,167,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,MB,0000,1002,"",APPROPRIATED FUND,22950.0,167,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,MB,0000,2401,"",INTEREST EARNINGS,2000.0,167,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,MB,0000,2770,"",MISCELLANEOUS,0.0,167,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,MH,0000,1001,"",TAXES,32400.0,169,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,MH,0000,2401,"",INTEREST EARNINGS,250.0,169,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SC,0000,1001,"",PROPERTY TAXES,64250.0,171,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SC,0000,2401,"",INTEREST EARNINGS,2500.0,171,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SL,0000,1001,"",TAXES,17750.0,173,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SL,0000,1002,"",APPROPRIATED FUND,0.0,173,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SL,0000,2401,"",INTEREST EARNINGS,3000.0,173,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SM,0000,1001,"",REAL PROPERTY TAXES,1367456.0,178,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SM,0000,1002,"",APPROPRIATED FUND,0.0,178,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SM,0000,1081,"",PAYMENTS IN LIEU OF,0.0,178,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SM,0000,1625,"",PATIENT BILLING,0.0,178,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,SM,0000,2401,"",INTEREST EARNINGS,5000.0,178,town-of-yorktown_2027_adopted_6446c5ec.pdf
-revenue,EE,0000,2150,"",SALE OF ELECTRICAL,25685.0,192,town-of-yorktown_2027_adopted_6446c5ec.pdf

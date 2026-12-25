@@ -1,0 +1,296 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,A,1100,1.000,COMMON COUNCIL,Salaries and Wages,227890.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1100,2.000,COMMON COUNCIL,Employee Benefits,106161.0,131,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1100,3.000,COMMON COUNCIL,Materials and Supplies,6700.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1100,4.000,COMMON COUNCIL,Direct Costs,55500.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1100,5.000,COMMON COUNCIL,Equipment,0.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1100,9.990,COMMON COUNCIL,Reserve for Financing,4463710.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1200,2.000,CITY COURT,Employee Benefits,2500.0,131,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1200,3.000,CITY COURT,Materials and Supplies,17500.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1200,4.000,CITY COURT,Direct Costs,5500.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1300,1.000,BOARD OF ASSESSMENT REVIEW,Salaries and Wages,15900.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1300,2.000,BOARD OF ASSESSMENT REVIEW,Employee Benefits,2031.0,131,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1300,3.000,BOARD OF ASSESSMENT REVIEW,Materials and Supplies,500.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1300,4.000,BOARD OF ASSESSMENT REVIEW,Direct Costs,300.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1400,1.000,ZONING BOARD OF APPEALS,Salaries and Wages,2100.0,131,Community services,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1400,2.000,ZONING BOARD OF APPEALS,Employee Benefits,362.0,131,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1400,3.000,ZONING BOARD OF APPEALS,Materials and Supplies,630.0,131,Community services,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1500,3.000,REAL ESTATE COMMITTEE,Materials and Supplies,500.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1500,4.000,REAL ESTATE COMMITTEE,Direct Costs,2500.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1800,4.000,BOARD OF ETHICS,Direct Costs,300.0,131,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1900,1.000,WHITE PLAINS HOUSING AUTHORITY BOARD,Salaries and Wages,9500.0,131,Economic development,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1900,2.000,WHITE PLAINS HOUSING AUTHORITY BOARD,Employee Benefits,1038.0,131,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,1900,9.000,WHITE PLAINS HOUSING AUTHORITY BOARD,Other Financial Uses,0.0,131,Transfers to other funds,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2100,1.000,OFFICE OF THE MAYOR,Salaries and Wages,610258.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2100,2.000,OFFICE OF THE MAYOR,Employee Benefits,292679.0,132,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2100,3.000,OFFICE OF THE MAYOR,Materials and Supplies,15800.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2100,4.000,OFFICE OF THE MAYOR,Direct Costs,76000.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2100,5.000,OFFICE OF THE MAYOR,Equipment,5000.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2200,1.000,CITY CLERK,Salaries and Wages,406160.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2200,2.000,CITY CLERK,Employee Benefits,185201.0,132,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2200,3.000,CITY CLERK,Materials and Supplies,18030.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2200,4.000,CITY CLERK,Direct Costs,98300.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2300,1.000,LAW,Salaries and Wages,1578976.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2300,2.000,LAW,Employee Benefits,537709.0,132,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2300,3.000,LAW,Materials and Supplies,50100.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2300,4.000,LAW,Direct Costs,876000.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2300,5.000,LAW,Equipment,7000.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2400,1.000,ASSESSOR,Salaries and Wages,456313.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2400,2.000,ASSESSOR,Employee Benefits,206279.0,132,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2400,3.000,ASSESSOR,Materials and Supplies,22935.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2400,4.000,ASSESSOR,Direct Costs,2950.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2400,5.000,ASSESSOR,Equipment,1600.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2500,1.000,FINANCE DEPARTMENT,Salaries and Wages,1564233.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2500,2.000,FINANCE DEPARTMENT,Employee Benefits,13407245.0,132,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2500,3.000,FINANCE DEPARTMENT,Materials and Supplies,60850.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2500,4.000,FINANCE DEPARTMENT,Direct Costs,8164040.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2500,5.000,FINANCE DEPARTMENT,Equipment,0.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2500,9.000,FINANCE DEPARTMENT,Other Financial Uses,9140273.0,132,Transfers to other funds,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2520,1.000,BUDGET DEPARTMENT,Salaries and Wages,394055.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2520,2.000,BUDGET DEPARTMENT,Employee Benefits,142086.0,132,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2520,3.000,BUDGET DEPARTMENT,Materials and Supplies,9400.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2520,4.000,BUDGET DEPARTMENT,Direct Costs,600.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2520,5.000,BUDGET DEPARTMENT,Equipment,0.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2530,1.000,INFORMATION TECHNOLOGY,Salaries and Wages,754013.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2530,2.000,INFORMATION TECHNOLOGY,Employee Benefits,312924.0,132,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2530,3.000,INFORMATION TECHNOLOGY,Materials and Supplies,305964.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2530,4.000,INFORMATION TECHNOLOGY,Direct Costs,214700.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2530,5.000,INFORMATION TECHNOLOGY,Equipment,11000.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2590,1.000,PURCHASE DEPARTMENT,Salaries and Wages,343999.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2590,2.000,PURCHASE DEPARTMENT,Employee Benefits,145842.0,132,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2590,3.000,PURCHASE DEPARTMENT,Materials and Supplies,11700.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2590,5.000,PURCHASE DEPARTMENT,Equipment,600.0,132,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2600,1.000,PLANNING DEPARTMENT,Salaries and Wages,764365.0,132,Community services,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2600,2.000,PLANNING DEPARTMENT,Employee Benefits,307979.0,132,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2600,3.000,PLANNING DEPARTMENT,Materials and Supplies,12445.0,132,Community services,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2600,4.000,PLANNING DEPARTMENT,Direct Costs,108000.0,132,Community services,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2600,5.000,PLANNING DEPARTMENT,Equipment,1700.0,132,Community services,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2700,1.000,BUILDING DEPARTMENT,Salaries and Wages,1930862.0,133,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2700,2.000,BUILDING DEPARTMENT,Employee Benefits,886281.0,133,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2700,3.000,BUILDING DEPARTMENT,Materials and Supplies,43080.0,133,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2700,4.000,BUILDING DEPARTMENT,Direct Costs,22000.0,133,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2700,5.000,BUILDING DEPARTMENT,Equipment/Rolling Stock,46653.0,133,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2900,1.000,PERSONNEL DEPARTMENT,Salaries and Wages,591222.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2900,2.000,PERSONNEL DEPARTMENT,Employee Benefits,268080.0,133,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2900,3.000,PERSONNEL DEPARTMENT,Materials and Supplies,17650.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2900,4.000,PERSONNEL DEPARTMENT,Direct Costs,84073.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,2900,5.000,PERSONNEL DEPARTMENT,Equipment,0.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3010,1.000,PUBLIC WORKS ADMINISTRATION,Salaries and Wages,1166694.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3010,2.000,PUBLIC WORKS ADMINISTRATION,Employee Benefits,463129.0,133,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3010,3.000,PUBLIC WORKS ADMINISTRATION,Materials and Supplies,41436.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3010,4.000,PUBLIC WORKS ADMINISTRATION,Direct Costs,36195.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3010,5.000,PUBLIC WORKS ADMINISTRATION,Equipment,950.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3100,1.000,BUREAU OF ENGINEERING,Salaries and Wages,1934068.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3100,2.000,BUREAU OF ENGINEERING,Employee Benefits,973095.0,133,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3100,3.000,BUREAU OF ENGINEERING,Materials and Supplies,23485.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3100,4.000,BUREAU OF ENGINEERING,Direct Costs,6925.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3100,5.000,BUREAU OF ENGINEERING,Equipment,44000.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3200,1.000,BUREAU OF BUILDING MAINTENANCE,Salaries and Wages,1239295.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3200,2.000,BUREAU OF BUILDING MAINTENANCE,Employee Benefits,581783.0,133,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3200,3.000,BUREAU OF BUILDING MAINTENANCE,Materials and Supplies,1234908.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3200,4.000,BUREAU OF BUILDING MAINTENANCE,Direct Costs,858912.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3200,5.000,BUREAU OF BUILDING MAINTENANCE,Equipment,17290.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3300,1.000,BUREAU OF GARAGE AND SHOP,Salaries and Wages,1484463.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3300,2.000,BUREAU OF GARAGE AND SHOP,Employee Benefits,756232.0,133,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3300,3.000,BUREAU OF GARAGE AND SHOP,Materials and Supplies,148208.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3300,4.000,BUREAU OF GARAGE AND SHOP,Direct Costs,6225.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3300,5.000,BUREAU OF GARAGE AND SHOP,Equipment/Rolling Stock,49476.0,133,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3500,1.000,BUREAU OF STORM WATER,Salaries and Wages,53001.0,133,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3500,2.000,BUREAU OF STORM WATER,Employee Benefits,14985.0,133,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3500,3.000,BUREAU OF STORM WATER,Materials and Supplies,13000.0,133,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3500,4.000,BUREAU OF STORM WATER,Direct Costs,0.0,133,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3600,1.000,BUREAU OF HIGHWAYS,Salaries and Wages,4314777.0,133,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3600,2.000,BUREAU OF HIGHWAYS,Employee Benefits,2233839.0,133,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3600,3.000,BUREAU OF HIGHWAYS,Materials and Supplies,2775533.0,133,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3600,4.000,BUREAU OF HIGHWAYS,Direct Costs,271962.0,133,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3600,5.000,BUREAU OF HIGHWAYS,Equipment,810.0,133,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3601,1.000,BUREAU OF PARKS MAINTENANCE,Salaries and Wages,962738.0,134,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3601,2.000,BUREAU OF PARKS MAINTENANCE,Employee Benefits,462861.0,134,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3601,3.000,BUREAU OF PARKS MAINTENANCE,Materials and Supplies,455171.0,134,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3601,4.000,BUREAU OF PARKS MAINTENANCE,Direct Costs,93788.0,134,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3601,5.000,BUREAU OF PARKS MAINTENANCE,Equipment,72500.0,134,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3800,1.000,BUREAU OF SANITATION,Salaries and Wages,4315414.0,134,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3800,2.000,BUREAU OF SANITATION,Employee Benefits,2472292.0,134,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3800,3.000,BUREAU OF SANITATION,Materials and Supplies,342970.0,134,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3800,4.000,BUREAU OF SANITATION,Direct Costs,916099.0,134,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3800,5.000,BUREAU OF SANITATION,Equipment,810.0,134,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3900,1.000,PARKING DEPARTMENT GENERAL OPERATIONS,Salaries and Wages,2151007.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3900,2.000,PARKING DEPARTMENT GENERAL OPERATIONS,Employee Benefits,1098308.0,134,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3900,3.000,PARKING DEPARTMENT GENERAL OPERATIONS,Materials and Supplies,349200.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3900,4.000,PARKING DEPARTMENT GENERAL OPERATIONS,Direct Costs,684386.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3900,5.000,PARKING DEPARTMENT GENERAL OPERATIONS,Equipment/Rolling Stock,29000.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3900,9.000,PARKING DEPARTMENT GENERAL OPERATIONS,Other Financial Uses,4438261.0,134,Transfers to other funds,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3920,1.000,GARAGES,Salaries and Wages,721021.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3920,2.000,GARAGES,Employee Benefits,380252.0,134,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3920,3.000,GARAGES,Materials and Supplies,557539.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3920,4.000,GARAGES,Direct Costs,369082.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3930,3.000,PARKING LOTS,Materials and Supplies,175565.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3930,4.000,PARKING LOTS,Direct Costs,57296.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3950,1.000,VIOLATIONS BUREAU,Salaries and Wages,384036.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3950,2.000,VIOLATIONS BUREAU,Employee Benefits,172685.0,134,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3950,3.000,VIOLATIONS BUREAU,Materials and Supplies,73810.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3950,4.000,VIOLATIONS BUREAU,Direct Costs,1137893.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3960,1.000,ENFORCEMENT GENERAL PARKING,Salaries and Wages,1877115.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3960,2.000,ENFORCEMENT GENERAL PARKING,Employee Benefits,852831.0,134,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3960,3.000,ENFORCEMENT GENERAL PARKING,Materials and Supplies,5100.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3960,5.000,ENFORCEMENT GENERAL PARKING,Equipment,4000.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3970,1.000,CITY CENTER ENFORCEMENT,Salaries and Wages,204306.0,134,Transportation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3970,2.000,CITY CENTER ENFORCEMENT,Employee Benefits,91237.0,134,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3980,1.000,TRAFFIC,Salaries and Wages,871015.0,134,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3980,2.000,TRAFFIC,Employee Benefits,459857.0,134,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3980,3.000,TRAFFIC,Materials and Supplies,233973.0,134,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3980,4.000,TRAFFIC,Direct Costs,34450.0,134,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,3980,5.000,TRAFFIC,Equipment,12000.0,134,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4100,1.000,PUBLIC SAFETY ADMINISTRATION,Salaries and Wages,626841.0,135,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4100,2.000,PUBLIC SAFETY ADMINISTRATION,Employee Benefits,205703.0,135,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4100,3.000,PUBLIC SAFETY ADMINISTRATION,Materials and Supplies,298940.0,135,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4100,4.000,PUBLIC SAFETY ADMINISTRATION,Direct Costs,751494.0,135,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4200,1.000,FIRE DEPARTMENT,Salaries and Wages,18015695.0,135,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4200,2.000,FIRE DEPARTMENT,Employee Benefits,10722186.0,135,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4200,3.000,FIRE DEPARTMENT,Materials and Supplies,269145.0,135,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4200,4.000,FIRE DEPARTMENT,Direct Costs,81993.0,135,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4200,5.000,FIRE DEPARTMENT,Equipment,146900.0,135,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4300,1.000,POLICE DEPARTMENT,Salaries and Wages,26178706.0,135,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4300,2.000,POLICE DEPARTMENT,Employee Benefits,13817461.0,135,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4300,3.000,POLICE DEPARTMENT,Materials and Supplies,703940.0,135,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4300,4.000,POLICE DEPARTMENT,Direct Costs,211367.0,135,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4300,5.000,POLICE DEPARTMENT,Equipment/Rolling Stock,607500.0,135,Public safety,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,4300,9.200,POLICE DEPARTMENT,To Special Revenue Fund,22500.0,135,Transfers to other funds,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,5100,9.000,PUBLIC LIBRARY,Contribution to Library Fund,6580300.0,135,Transfers to other funds,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,5200,1.000,RECREATION AND PARKS DEPARTMENT,Salaries and Wages,1834337.0,135,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,5200,2.000,RECREATION AND PARKS DEPARTMENT,Employee Benefits,639398.0,135,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,5200,3.000,RECREATION AND PARKS DEPARTMENT,Materials and Supplies,544900.0,135,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,5200,4.000,RECREATION AND PARKS DEPARTMENT,Direct Costs,623200.0,135,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,5200,5.000,RECREATION AND PARKS DEPARTMENT,Equipment/Rolling Stock,18500.0,135,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,5500,1.000,YOUTH BUREAU,Salaries and Wages,2111445.0,135,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,5500,2.000,YOUTH BUREAU,Employee Benefits,678796.0,135,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,5500,3.000,YOUTH BUREAU,Materials and Supplies,73130.0,135,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,A,5500,4.000,YOUTH BUREAU,Direct Costs,105475.0,135,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Debt service,400,6.100,DEBT SERVICE FUND,Principal Payments,11627053.0,157,Debt service,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Debt service,400,6.200,DEBT SERVICE FUND,Interest Payments and Fiscal Charges,4087137.0,157,Debt service,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Library,5100,1.000,PUBLIC LIBRARY,Salaries and Wages,3087043.0,139,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Library,5100,2.000,PUBLIC LIBRARY,Employee Benefits,1656316.0,139,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Library,5100,3.000,PUBLIC LIBRARY,Materials and Supplies,789630.0,139,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Library,5100,4.000,PUBLIC LIBRARY,Direct Costs,383356.0,139,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Library,5100,5.000,PUBLIC LIBRARY,Equipment,0.0,139,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Library,5100,9.300,PUBLIC LIBRARY,Transfer to Debt Service Fund,702569.0,139,Transfers to other funds,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Library,5100,9.990,PUBLIC LIBRARY,Reserve for Financing,18426.0,139,Culture and recreation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Self insurance,6600,1.000,SELF INSURANCE,Salaries and Wages,18000.0,141,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Self insurance,6600,2.000,SELF INSURANCE,Employee Benefits,18439.0,141,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Self insurance,6600,3.000,SELF INSURANCE,Materials and Supplies,100.0,141,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Self insurance,6600,4.000,SELF INSURANCE,Liability Insurance,1025000.0,141,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Self insurance,6600,4.000,SELF INSURANCE,Workers' Compensation,2648828.0,141,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Self insurance,6600,4.000,SELF INSURANCE,Unemployment,40254.0,141,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Self insurance,6600,4.000,SELF INSURANCE,Contractual Services and Premiums,1277547.0,141,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Self insurance,6600,9.990,SELF INSURANCE,Reserve for Financing,95000.0,141,General government,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Sewer rent,6350,1.000,SEWER RENT FUND,Salaries and Wages,525683.0,143,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Sewer rent,6350,2.000,SEWER RENT FUND,Employee Benefits,363302.0,143,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Sewer rent,6350,3.000,SEWER RENT FUND,Materials and Supplies,187385.0,143,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Sewer rent,6350,4.000,SEWER RENT FUND,Direct Costs,945408.0,143,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Sewer rent,6350,5.000,SEWER RENT FUND,Equipment/Rolling Stock,0.0,143,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Sewer rent,6350,6.000,SEWER RENT FUND,Debt Service - Interest,145307.0,143,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Sewer rent,6350,7.000,SEWER RENT FUND,Depreciation,953637.0,143,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Sewer rent,6350,8.000,SEWER RENT FUND,Capital Outlay,525000.0,143,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Sewer rent,6350,9.990,SEWER RENT FUND,Reserve for Financing,47006.0,143,Sanitation,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Water,6000,1.000,WATER FUND,Salaries and Wages,2424921.0,145,Utilities,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Water,6000,2.000,WATER FUND,Employee Benefits,1445019.0,145,Employee benefits,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Water,6000,3.000,WATER FUND,Materials and Supplies,7489712.0,145,Utilities,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Water,6000,4.000,WATER FUND,Direct Costs,1895259.0,145,Utilities,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Water,6000,5.000,WATER FUND,Equipment/Rolling Stock,61640.0,145,Utilities,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Water,6000,6.000,WATER FUND,Debt Service - Interest,1887071.0,145,Utilities,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Water,6000,7.000,WATER FUND,Depreciation,1927407.0,145,Utilities,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Water,6000,8.000,WATER FUND,Capital Outlay,900000.0,145,Utilities,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+expense,Water,6000,9.990,WATER FUND,Reserve for Financing,164819.0,145,Utilities,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Property Tax Levy,65451692.0,56,Property tax,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Interest-Penalty,350000.0,56,Other property charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Pr Yr Property Tax Collection,200385.0,56,Property tax,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Payments in Lieu of Taxes,1093803.0,56,Other property charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Allowance for Uncollected Taxes,-22000.0,56,Property tax,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Property Tax Interest-Penalty,120000.0,56,Other property charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",BID Assessments,700000.0,56,Other property charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Sales & Use Tax - Unrestricted,41700000.0,56,Sales and use taxes,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Sales & Use Tax - Restricted,0.0,56,Sales and use taxes,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Hotel Occupancy Tax,505250.0,56,Sales and use taxes,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Utility Gross Receipts,1176000.0,56,Sales and use taxes,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Federal Relief Aid,10990000.0,56,Federal aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Senior Citizens T-IIIB,21000.0,56,Federal aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Dept. of Justice Vest Partnership,18400.0,56,Federal aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Nutrition Title-IIIC,35200.0,56,Federal aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Federal: other,6200.0,56,Federal aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",AIM,5463256.0,56,State aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Arterial Highway Maintenance,28050.0,56,State aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Mental Health,35000.0,56,State aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",NYS Unified Court System,60000.0,56,State aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",NYS Criminal Justice Service,4000.0,56,State aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Youth Program,30519.0,56,State aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",State: other,47930.0,56,State aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Mortgage Tax,2000000.0,56,State aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Stop DWI/SEAS Program,8400.0,56,State aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Community Development,86250.0,56,Federal aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Building Code Enforcement Fees,115000.0,56,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Civil Service Exam Fees,14700.0,56,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Community Development,38200.0,56,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Sewer Fund,795477.0,56,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Water Fund,1466455.0,56,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",White Plains URA,8250.0,56,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",WP School District,60000.0,56,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",General: other,4550.0,56,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",City Clerk,120600.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Parking Department,12234119.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Public Safety,2242262.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Public Works,241571.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Recreation & Parks,1193000.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Youth Services,859903.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Building Department,6252550.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",City Clerk,16000.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",City Franchise Fees,931211.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Office of Mayor,80000.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Planning,6000.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Public Safety,1174977.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Public Works,1074750.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Recreation & Parks,3000.0,57,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Alarm Ordinance,100000.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Fines & Bail Court,600000.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Forfeited Deposits,300.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Overtime Parking Notices,85733.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Parking Fines,6100000.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Red Light Fines,1145362.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Sale of Property,181000.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Insurance Recovery,107500.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Contributions-Developer,1875000.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Contributions- Miscellaneous,15500.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Tenant Emergency Protection,98000.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Rents - Commissions,1754178.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Senior Citizens,40000.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Miscellaneous: other,1709314.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Interest,122475.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Transfer from Capital Projects Fund,0.0,57,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Prior Year Encumbrances,0.0,57,Savings from earlier years,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Apprtd. Open Space Reserve,120000.0,57,Savings from earlier years,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Apprtd. Tax Certiorari Reserve,1800000.0,57,Savings from earlier years,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Apprtd. Tax Stabilization Reserve,4924450.0,57,Savings from earlier years,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,A,"","","",Apprtd. Fund Balance,4750000.0,57,Savings from earlier years,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Debt service,"",02273,"",NYS Environmental Facilities Corporation,133087.0,157,State aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Debt service,"",09910,"",General Fund Contribution,13578534.0,157,Transfers from other funds,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Debt service,"",09921,"",Library Fund Contribution,702569.0,157,Transfers from other funds,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Debt service,"","","",Appropriation of Fund Balance,1300000.0,157,Savings from earlier years,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Library,"",02200,"",Intergovernmental,11650.0,139,State aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Library,"",03600,"",Charges for Services,2000.0,139,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Library,"",06600,"",Miscellaneous,0.0,139,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Library,"",09910,"",General Fund Contribution,6580300.0,139,Transfers from other funds,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Library,"","","",Appropriation of Fund Balance,43390.0,139,Savings from earlier years,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Self insurance,"",03330,"",SIF Services Administration,491086.0,141,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Self insurance,"",03331,"",SIF Services Liability,1687000.0,141,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Self insurance,"",03332,"",SIF Services Workers Compensation,2904828.0,141,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Self insurance,"",03333,"",SIF Services Unemployment,40254.0,141,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Sewer rent,"",03300,"",Charges for Services,3183000.0,143,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Sewer rent,"",06500,"",Miscellaneous,250.0,143,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Sewer rent,"",07000,"",Interest,10000.0,143,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Sewer rent,"",09000,"",Appropriated Net Position,499478.0,143,Savings from earlier years,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Water,"",02200,"",Intergovernmental,123381.0,145,State aid,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Water,"",03300,"",Charges for Services,17806500.0,145,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Water,"",04400,"",Licenses and Permits,2500.0,145,Fees and charges,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Water,"",05500,"",Fines and Forfeitures,0.0,145,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Water,"",06600,"",Miscellaneous Revenues,31600.0,145,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Water,"",07700,"",Interest Earnings,40000.0,145,"Fines, interest, rent and other",city-of-white-plains_2021-22_adopted_aeec2d5f.pdf
+revenue,Water,"",09000,"",Appropriated Net Position,191867.0,145,Savings from earlier years,city-of-white-plains_2021-22_adopted_aeec2d5f.pdf

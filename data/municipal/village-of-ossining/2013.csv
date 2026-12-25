@@ -1,0 +1,986 @@
+side,fund,function,object,department,description,amount,page,file
+expense,001,1010,0100,LEGISLATIVE BOARD,PERS SVCE-REGULAR,20800.0,20,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1010,0106,LEGISLATIVE BOARD,HEALTH STIPEND,2000.0,20,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1010,0400,LEGISLATIVE BOARD,CONTRACTUAL,0.0,20,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1010,0406,LEGISLATIVE BOARD,OFFICE & MISC. EXPENSES,1500.0,20,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1010,0409,LEGISLATIVE BOARD,CONFERENCE & BUSINESS MEETINGS,9250.0,20,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0100,VILLAGE JUSTICE,PERS SVCE-REGULAR,5000.0,20,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0101,VILLAGE JUSTICE,PERS SVCE-OVERTIME,0.0,20,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0102,VILLAGE JUSTICE,LONGEVITY,0.0,20,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0103,VILLAGE JUSTICE,OUT OF TITLE PAY,0.0,21,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0104,VILLAGE JUSTICE,SICK PAY INCENTIVE,0.0,21,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0110,VILLAGE JUSTICE,HELP P/T,0.0,21,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0117,VILLAGE JUSTICE,STIPENDS,0.0,21,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0122,VILLAGE JUSTICE,IN LIEU OF VACATION,0.0,21,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0211,VILLAGE JUSTICE,EQUIPMENT COMPUTER,0.0,21,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0400,VILLAGE JUSTICE,CONTRACTUAL-TEMP. HELP SERVICE,0.0,21,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0402,VILLAGE JUSTICE,TELEPHONE CHARGES,0.0,21,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0405,VILLAGE JUSTICE,PRINTING & POSTAGE,0.0,21,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0406,VILLAGE JUSTICE,OFFICE & MISC. EXPENSES,0.0,21,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0407,VILLAGE JUSTICE,MAINTENANCE OF OFFICE EQUIP./LEASE,0.0,22,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0409,VILLAGE JUSTICE,CONFERENCE & BUSINESS MEETINGS,0.0,22,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0413,VILLAGE JUSTICE,MATERIALS AND SUPPLIES,0.0,22,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0450,VILLAGE JUSTICE,CONTRACTUAL - AUDITOR,2600.0,22,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1110,0453,VILLAGE JUSTICE,STENOGRAPHER SERVICES,0.0,22,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1130,0100,TRAFFIC VIOLATION BUREAU,PERS SVCE-REGULAR,0.0,22,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1130,0101,TRAFFIC VIOLATION BUREAU,PERS SVCE-OVERTIME,0.0,22,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1130,0106,TRAFFIC VIOLATION BUREAU,HEALTH STIPEND,0.0,22,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1130,0400,TRAFFIC VIOLATION BUREAU,CONTRACTUAL,0.0,23,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1130,0405,TRAFFIC VIOLATION BUREAU,PRINTING & POSTAGE,0.0,23,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1130,0406,TRAFFIC VIOLATION BUREAU,OFFICE & MISC. EXPENSES,0.0,23,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1130,0454,TRAFFIC VIOLATION BUREAU,CONTRACTURAL - PARKING VIOLATIONS,227904.0,23,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1210,0100,MAYOR,PERS SVCE-REGULAR,7800.0,23,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1210,0405,MAYOR,PRINTING & POSTAGE,250.0,23,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1210,0406,MAYOR,OFFICE & MISC. EXPENSES,200.0,23,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1210,0409,MAYOR,CONFERENCE & BUSINESS MEETINGS,1500.0,23,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0100,MANAGER,PERS SVCE-REGULAR,289253.0,24,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0102,MANAGER,LONGEVITY,3150.0,24,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0104,MANAGER,SICK PAY INCENTIVE,4110.0,24,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0110,MANAGER,HELP P/T,8628.0,24,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0122,MANAGER,IN LIEU OF VACATION,0.0,24,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0201,MANAGER,EQUIPMENT,0.0,24,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0211,MANAGER,EQUIPMENT COMPUTER,0.0,24,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0402,MANAGER,TELEPHONE CHARGES,6700.0,25,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0405,MANAGER,PRINTING & POSTAGE,750.0,25,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0406,MANAGER,OFFICE & MISC. EXPENSES,4000.0,25,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0407,MANAGER,MAINTENANCE OF OFFICE EQUIP./LEASE,2700.0,25,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0409,MANAGER,CONFERENCE & BUSINESS MEETINGS,2750.0,25,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0410,MANAGER,VEHICLE OPERATING EXPENSE,250.0,25,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0411,MANAGER,UNLEADED/DIESEL FUEL,250.0,25,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0444,MANAGER,LEASING,0.0,25,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1230,0455,MANAGER,REPAIRS TO AUTOMOTIVE EQUIP.,250.0,25,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1310,0450,AUDITOR,CONTRACTUAL - AUDITOR,41500.0,25,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0100,COLLECTOR TREASURER,PERS SVCE-REGULAR,126606.0,26,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0101,COLLECTOR TREASURER,PERS SVCE-OVERTIME,1680.0,26,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0102,COLLECTOR TREASURER,LONGEVITY,1300.0,26,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0104,COLLECTOR TREASURER,SICK PAY INCENTIVE,2100.0,26,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0122,COLLECTOR TREASURER,IN LIEU OF VACATION,1632.0,26,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0201,COLLECTOR TREASURER,EQUIPMENT,0.0,26,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0211,COLLECTOR TREASURER,EQUIPMENT COMPUTER,0.0,26,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0402,COLLECTOR TREASURER,TELEPHONE CHARGES,3100.0,27,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0405,COLLECTOR TREASURER,PRINTING & POSTAGE,6500.0,27,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0406,COLLECTOR TREASURER,OFFICE & MISC. EXPENSES,3000.0,27,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0407,COLLECTOR TREASURER,MAINTENANCE OF OFFICE EQUIP./LEASE,2280.0,27,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0409,COLLECTOR TREASURER,CONFERENCE & BUSINESS MEETINGS,1600.0,27,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0417,COLLECTOR TREASURER,BOND & NOTE EXPENSE,4000.0,27,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0446,COLLECTOR TREASURER,ACTUARIAL CONSULTING SERVICES,8453.0,27,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0452,COLLECTOR TREASURER,TUITION REIMBURSEMENT,0.0,27,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1325,0536,COLLECTOR TREASURER,TUITION REIMBURSEMENT,0.0,27,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1340,0406,BUDGET,OFFICE & MISC. EXPENSES,1200.0,27,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1360,0427,ASSESSMENT,LIEN & REDEMPTION FEES,0.0,28,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1410,0400,VILLAGE CLERK,CONTRACTUAL,5000.0,28,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1410,0401,VILLAGE CLERK,PUBLICATION OF LEGAL NOTICES,6000.0,28,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1410,0405,VILLAGE CLERK,PRINTING & POSTAGE,1300.0,28,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1410,0406,VILLAGE CLERK,OFFICE & MISC. EXPENSES,3350.0,28,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1410,0454,VILLAGE CLERK,IMA - VIL. CLERK,189771.0,28,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1420,0100,LAW,PERS SVCE-REGULAR,115753.0,29,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1420,0102,LAW,LONGEVITY,550.0,29,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1420,0104,LAW,SICK PAY INCENTIVE,2318.0,29,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1420,0201,LAW,EQUIPMENT,500.0,29,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1420,0211,LAW,EQUIPMENT COMPUTER,0.0,29,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1420,0400,LAW,CONTRACTUAL-LEXIS,5120.0,29,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1420,0405,LAW,PRINTING & POSTAGE,250.0,29,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1420,0406,LAW,OFFICE & MISC. EXPENSES,500.0,29,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1420,0409,LAW,PROFESSIONAL DUES & MEETINGS,1400.0,30,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1420,0452,LAW,TRAINING SCHOOL,0.0,30,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1420,0457,LAW,GOV'T SERVICES OPTIONS LEGAL,0.0,30,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1420,0458,LAW,SPECIAL LEGAL SERVICES,75000.0,30,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0100,PERSONNEL,PERS SVCE-REGULAR,145127.0,30,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0101,PERSONNEL,PERS SVCE-OVERTIME,0.0,30,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0102,PERSONNEL,LONGEVITY,1300.0,30,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0104,PERSONNEL,SICK PAY INCENTIVE,1970.0,30,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0110,PERSONNEL,HELP P/T,1292.0,30,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0122,PERSONNEL,IN LIEU OF VACATION,2430.0,30,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0211,PERSONNEL,EQUIPMENT COMPUTER,1400.0,31,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0402,PERSONNEL,TELEPHONE CHARGES,3000.0,31,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0405,PERSONNEL,PRINTING & POSTAGE,500.0,31,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0406,PERSONNEL,OFFICE & MISC. EXPENSES,1250.0,31,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0407,PERSONNEL,MAINTENANCE OF OFFICE EQUIP./LEASE,1500.0,31,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0409,PERSONNEL,PROFESSIONAL DUES & MEETINGS,250.0,31,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1430,0452,PERSONNEL,TRAINING SCHOOL,2000.0,31,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1431,0100,SAFETY DIRECTOR,PERS SVCE-REGULAR,15223.0,32,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1431,0122,SAFETY DIRECTOR,IN LIEU OF VACATION,0.0,32,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1431,0402,SAFETY DIRECTOR,TELEPHONE CHARGES,500.0,32,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1431,0406,SAFETY DIRECTOR,OFFICE & MISC. EXPENSES,1200.0,32,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1431,0435,SAFETY DIRECTOR,UNIFORMS,7000.0,32,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1431,0452,SAFETY DIRECTOR,TRAINING,3000.0,32,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1431,0498,SAFETY DIRECTOR,NIMS/EMERGENCY MANAGEMENT,2000.0,32,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1431,0518,SAFETY DIRECTOR,OSHA COMPLIANCE,3000.0,32,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1440,0100,ENGINEER,PERS SVCE-REGULAR,36521.0,33,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1440,0122,ENGINEER,IN LIEU OF VACATION,0.0,33,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1440,0459,ENGINEER,CONTRACTUAL - ENGINEER,5000.0,33,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0100,MUNICIPAL BUILDING,PERS SVCE-REGULAR,97579.0,33,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0101,MUNICIPAL BUILDING,PERS SVCE-OVERTIME,2055.0,33,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0102,MUNICIPAL BUILDING,LONGEVITY,1450.0,33,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0103,MUNICIPAL BUILDING,OUT OF TITLE PAY,514.0,33,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0104,MUNICIPAL BUILDING,SICK PAY INCENTIVE,2312.0,33,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0201,MUNICIPAL BUILDING,EQUIPMENT,2000.0,34,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0400,MUNICIPAL BUILDING,CONTRACTUAL,0.0,34,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0402,MUNICIPAL BUILDING,TELEPHONE CHARGES,3000.0,34,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0403,MUNICIPAL BUILDING,ELECTRICITY (LIGHT & POWER),19000.0,34,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0404,MUNICIPAL BUILDING,HEAT,15000.0,34,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0410,MUNICIPAL BUILDING,VEHICLE OPERATING EXPENSE,750.0,34,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0411,MUNICIPAL BUILDING,UNLEADED/DIESEL FUEL,5000.0,34,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0413,MUNICIPAL BUILDING,MATERIALS AND SUPPLIES,7500.0,34,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0432,MUNICIPAL BUILDING,MAINT. & REPAIR TO BLDGS. & GR,17500.0,34,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0435,MUNICIPAL BUILDING,UNIFORMS,1200.0,34,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1620,0460,MUNICIPAL BUILDING,MISCELLANEOUS,500.0,34,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1630,0100,RODRIGUES OPERATIONS CENTER,PERS SVCE-REGULAR,56106.0,35,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1630,0101,RODRIGUES OPERATIONS CENTER,PERS SVCE-OVERTIME,2055.0,35,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1630,0103,RODRIGUES OPERATIONS CENTER,OUT OF TITLE PAY,500.0,35,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1630,0104,RODRIGUES OPERATIONS CENTER,SICK PAY INCENTIVE,874.0,35,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1630,0106,RODRIGUES OPERATIONS CENTER,HEALTH STIPEND,1000.0,35,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1630,0201,RODRIGUES OPERATIONS CENTER,EQUIPMENT,500.0,35,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1630,0402,RODRIGUES OPERATIONS CENTER,TELEPHONE CHARGES,1600.0,35,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1630,0403,RODRIGUES OPERATIONS CENTER,ELECTRICITY (LIGHT & POWER),38000.0,36,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1630,0404,RODRIGUES OPERATIONS CENTER,HEAT,28816.0,36,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1630,0413,RODRIGUES OPERATIONS CENTER,MATERIALS AND SUPPLIES,7800.0,36,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1630,0432,RODRIGUES OPERATIONS CENTER,MAINT. & REPAIR TO BLDGS. & GR,15000.0,36,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0100,CENTRAL GARAGE,PERS SVCE-REGULAR,153107.0,36,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0101,CENTRAL GARAGE,PERS SVCE-OVERTIME,10275.0,36,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0102,CENTRAL GARAGE,LONGEVITY,550.0,36,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0103,CENTRAL GARAGE,OUT OF TITLE PAY,1028.0,36,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0104,CENTRAL GARAGE,SICK PAY INCENTIVE,1850.0,36,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0122,CENTRAL GARAGE,IN LIEU OF VACATION,0.0,36,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0201,CENTRAL GARAGE,EQUIPMENT,10000.0,37,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0413,CENTRAL GARAGE,MATERIALS AND SUPPLIES,35000.0,37,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0432,CENTRAL GARAGE,MAINT. & REPAIR TO BLDGS. & GR,1500.0,37,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0456,CENTRAL GARAGE,REPAIRS & MAINT. OF EQUIP.,0.0,37,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0461,CENTRAL GARAGE,STREET MAINTENANCE-VEHCL-PARTS,35000.0,37,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0462,CENTRAL GARAGE,SNOW REMOVAL-VEHICLE PARTS,15000.0,37,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0463,CENTRAL GARAGE,STREET LIGHT-VEHICLE PARTS,1500.0,37,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0465,CENTRAL GARAGE,SANITARY SEWER-VEHICLE PARTS,0.0,37,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0466,CENTRAL GARAGE,REFUSE-VEHICLE PARTS,16500.0,37,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0467,CENTRAL GARAGE,STREET CLEANING-VEHICLE PARTS,4500.0,37,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0469,CENTRAL GARAGE,STORM SEWER,1000.0,37,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0490,CENTRAL GARAGE,BUILDING INSPECTOR-VEHCL PARTS,2500.0,37,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0491,CENTRAL GARAGE,POLICE-VEHICLE PARTS,16000.0,38,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0492,CENTRAL GARAGE,FIRE-VEHICLE PARTS .,2700.0,38,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0493,CENTRAL GARAGE,REC. AND PARKS-VEHICLE PARTS,6000.0,38,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0494,CENTRAL GARAGE,MAINTENANCE-VEHICLE PARTS,1500.0,38,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0495,CENTRAL GARAGE,SAFETY-VEHICLE PARTS,750.0,38,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1640,0497,CENTRAL GARAGE,VILLAGE MANAGER-VEHICLE PARTS,500.0,38,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1650,0203,COMMUNICATION SYSTEM,EQUIPT-GOV'T ACCESS CABLE,30000.0,38,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1650,0211,COMMUNICATION SYSTEM,EQUIPMENT COMPUTER,22500.0,38,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1650,0400,COMMUNICATION SYSTEM,CONTRACTUAL-GOV'T ACCESS,16000.0,39,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1650,0402,COMMUNICATION SYSTEM,TELEPHONE CHARGES,3000.0,39,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1650,0413,COMMUNICATION SYSTEM,COMPUTER COMPONENTS FOR REPAIR,4000.0,39,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1650,0446,COMMUNICATION SYSTEM,CONSULTING SERVICES,10000.0,39,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1650,0460,COMMUNICATION SYSTEM,MISCELLANEOUS,1255.0,39,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1650,0553,COMMUNICATION SYSTEM,COMPUTER SOFTWARE,23000.0,39,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0100,ELECTRONIC DATA PROCESSING,PERS SVCE-REGULAR,196133.0,39,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0101,ELECTRONIC DATA PROCESSING,PERS SVCE-OVERTIME,6720.0,39,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0102,ELECTRONIC DATA PROCESSING,LONGEVITY,3025.0,39,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0104,ELECTRONIC DATA PROCESSING,SICK PAY INCENTIVE,3494.0,39,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0106,ELECTRONIC DATA PROCESSING,HEALTH STIPEND,0.0,39,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0110,ELECTRONIC DATA PROCESSING,HELP P/T,822.0,40,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0122,ELECTRONIC DATA PROCESSING,IN LIEU OF VACATION,2448.0,40,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0201,ELECTRONIC DATA PROCESSING,EQUIPMENT,0.0,40,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0211,ELECTRONIC DATA PROCESSING,EQUIPMENT COMPUTER,1500.0,40,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0402,ELECTRONIC DATA PROCESSING,TELEPHONE CHARGES,1500.0,40,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0405,ELECTRONIC DATA PROCESSING,PRINTING & POSTAGE,7000.0,40,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0406,ELECTRONIC DATA PROCESSING,OFFICE & MISC. EXPENSES,3000.0,40,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0407,ELECTRONIC DATA PROCESSING,MAINTENANCE OF OFFICE EQUIP./LEASE,2680.0,40,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0409,ELECTRONIC DATA PROCESSING,PROFESSIONAL DUES & MEETINGS,1500.0,40,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0452,ELECTRONIC DATA PROCESSING,TUITION REIMBURSEMENT,0.0,40,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0536,ELECTRONIC DATA PROCESSING,TUITION REIMBURSEMENT,0.0,41,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0553,ELECTRONIC DATA PROCESSING,COMPUTER SOFTWARE,21969.0,41,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1680,0554,ELECTRONIC DATA PROCESSING,CUSTOMER SUPPORT,6927.0,41,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1910,0400,UNALLOCATED INS. & BLANKET POL,CONTRACTUAL,404467.0,41,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1910,0458,UNALLOCATED INS. & BLANKET POL,SPECIAL LEGAL SERVICES,75000.0,41,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1920,0400,MUNICIPAL ASSOCIATION DUES,CONTRACTUAL,13400.0,41,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1930,0400,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,100000.0,42,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1950,0400,TOWN TAX,CONTRACTUAL,70.0,42,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1964,0400,CERTIORARI,CONTRACTUAL,450000.0,42,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1980,0400,MTA EMPLOYER PAYROLL TAX,MTA PAYROLL TAX-CONTRACTUAL,45952.0,43,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,1990,0400,CONTINGENCY ACCOUNT,CONTRACTUAL,289000.0,43,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0100,POLICE,PERS SVCE-REGULAR,5324037.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0101,POLICE,PERS SVCE-OVERTIME,675000.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0102,POLICE,LONGEVITY,51000.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0103,POLICE,OUT OF TITLE PAY,4100.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0104,POLICE,SICK PAY INCENTIVE,28150.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0106,POLICE,HEALTH STIPEND,14936.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0107,POLICE,HOLIDAY PAY,267814.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0108,POLICE,SUPER HOLIDAY PAY,37250.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0122,POLICE,IN LIEU OF VACATION,0.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0156,POLICE,COLLEGE CREDITS STIPEND-POLICE,1500.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0160,POLICE,LANGUAGE STIPEND,6000.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0201,POLICE,EQUIPMENT,14800.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0207,POLICE,VEHICLES,0.0,44,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0211,POLICE,EQUIPMENT COMPUTER,7500.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0260,POLICE,MISC. EQUIPMENT,5000.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0402,POLICE,TELEPHONE CHARGES,34297.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0403,POLICE,ELECTRICITY (LIGHT & POWER),0.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0404,POLICE,HEAT,0.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0405,POLICE,PRINTING & POSTAGE,6000.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0406,POLICE,OFFICE & MISC. EXPENSES,23000.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0407,POLICE,MAINTENANCE OF OFFICE EQUIP./LEASE,17390.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0409,POLICE,PROFESSIONAL DUES & MEETINGS,1750.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0410,POLICE,VEHICLE OPERATING EXPENSE,10000.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0411,POLICE,UNLEADED/DIESEL FUEL,82500.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0412,POLICE,RADIO REPAIRS,7000.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0432,POLICE,MAINT. & REPAIR TO BLDGS. & GR,0.0,45,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0438,POLICE,AUX. POLICE,3000.0,46,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0442,POLICE,CAR WASHING AND CLEANING,1500.0,46,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0443,POLICE,PHOTO SUPPLIES,500.0,46,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0445,POLICE,TOWING,1000.0,46,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0451,POLICE,IN SERVICE TRAINING,7500.0,46,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0452,POLICE,OUTSIDE TRAINING/TUITION,7500.0,46,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0454,POLICE,CONTRACTURAL - CLERICAL,1500.0,46,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0455,POLICE,REPAIRS TO AUTOMOTIVE EQUIP.,10000.0,46,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0518,POLICE,OSHA COMPLIANCE,250.0,46,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0553,POLICE,COMPUTER SERVICE/MAINT.,58180.0,46,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0555,POLICE,UNIFORM CLEANING,30800.0,46,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3120,0556,POLICE,UNIFORMS,45000.0,46,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3121,0100,POLICE CIVILIAN,PERS SVCE-REGULAR,369447.0,47,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3121,0101,POLICE CIVILIAN,PERS SVCE-OVERTIME,30825.0,47,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3121,0102,POLICE CIVILIAN,LONGEVITY,3450.0,47,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3121,0104,POLICE CIVILIAN,SICK PAY INCENTIVE,1500.0,47,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3121,0106,POLICE CIVILIAN,HEALTH STIPEND,1000.0,47,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3121,0110,POLICE CIVILIAN,HELP P/T,102750.0,47,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3121,0555,POLICE CIVILIAN,UNIFORM CLEANING,1000.0,47,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3122,0100,POLICE BUILDING,PERS SVCE-REGULAR,84159.0,47,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3122,0101,POLICE BUILDING,PERS SVCE-OVERTIME,3000.0,48,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3122,0102,POLICE BUILDING,LONGEVITY,750.0,48,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3122,0104,POLICE BUILDING,SICK PAY INCENTIVE,865.0,48,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3122,0403,POLICE BUILDING,ELECTRICITY (LIGHT & POWER),33000.0,48,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3122,0404,POLICE BUILDING,HEAT,6500.0,48,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3122,0432,POLICE BUILDING,MAINT. & REPAIR TO BLDGS. & GR,30000.0,48,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3150,0440,JAIL,MEALS FOR PRISONERS,4000.0,48,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3310,0100,TRAFFIC CONTROL,PERS SVCE-REGULAR,35369.0,49,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3310,0102,TRAFFIC CONTROL,LONGEVITY,900.0,49,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3310,0104,TRAFFIC CONTROL,SICK PAY INCENTIVE,863.0,49,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3310,0403,TRAFFIC CONTROL,ELECTRICITY (LIGHT & POWER),13000.0,49,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3310,0413,TRAFFIC CONTROL,MATERIALS AND SUPPLIES,13000.0,49,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3310,0435,TRAFFIC CONTROL,UNIFORMS,0.0,49,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3310,0456,TRAFFIC CONTROL,REPAIRS & MAINT. OF EQUIP.,500.0,49,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3310,0549,TRAFFIC CONTROL,TRAFFIC LIGHT MAINT.,5000.0,49,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3320,0101,PARKING - METERED,PERS SVCE-OVERTIME,2500.0,50,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3320,0200,PARKING - METERED,EQUIPMENT,2000.0,50,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3320,0413,PARKING - METERED,MATERIALS AND SUPPLIES,1500.0,50,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3320,0456,PARKING - METERED,REPAIRS & MAINT. OF EQUIP.,1000.0,50,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3389,0260,RESCUE & ENFORCEMENT PUBLIC SAFETY BOAT,MISC. EQUIPMENT,5000.0,50,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3389,0410,RESCUE & ENFORCEMENT PUBLIC SAFETY BOAT,BOAT OPERATING EXPENSE,5500.0,51,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3389,0411,RESCUE & ENFORCEMENT PUBLIC SAFETY BOAT,UNLEADED/DIESEL FUEL,4000.0,51,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3389,0452,RESCUE & ENFORCEMENT PUBLIC SAFETY BOAT,TRAINING SCHOOL,2500.0,51,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0100,FIRE DEPARTMENT,PERS SVCE-REGULAR,56099.0,51,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0200,FIRE DEPARTMENT,EQUIPMENT,12000.0,51,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0202,FIRE DEPARTMENT,"POLES,PIKES ETC.",0.0,51,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0211,FIRE DEPARTMENT,EQUIPMENT COMPUTER,2500.0,51,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0223,FIRE DEPARTMENT,"COATS,BOOTS,HELMETS",27000.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0224,FIRE DEPARTMENT,HOSE,10000.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0260,FIRE DEPARTMENT,MISC. EQUIPMENT,50000.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0261,FIRE DEPARTMENT,CONFINED SPACE EQUIPEMENT,10000.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0402,FIRE DEPARTMENT,TELEPHONE CHARGES,10000.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0403,FIRE DEPARTMENT,ELECTRICITY (LIGHT & POWER),46000.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0404,FIRE DEPARTMENT,HEAT,72000.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0406,FIRE DEPARTMENT,OFFICE & MISC. EXPENSES,5000.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0409,FIRE DEPARTMENT,PROFESSIONAL DUES & MEETINGS,860.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0410,FIRE DEPARTMENT,VEHICLE OPERATING EXPENSE,2500.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0411,FIRE DEPARTMENT,UNLEADED/DIESEL FUEL,35500.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0412,FIRE DEPARTMENT,RADIO SUPPLIES & REPAIRS,25000.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0413,FIRE DEPARTMENT,MATERIALS AND SUPPLIES,12000.0,52,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0416,FIRE DEPARTMENT,MAINTENANCE OF FIRE ALARM,1500.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0419,FIRE DEPARTMENT,FOAMITE - CHEMICALS,3000.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0420,FIRE DEPARTMENT,STANDBY,2500.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0423,FIRE DEPARTMENT,SHARE OF TOWN CONTRACT,122000.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0424,FIRE DEPARTMENT,PHYSICIANS FEES,6000.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0426,FIRE DEPARTMENT,INSPECTION,11000.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0431,FIRE DEPARTMENT,RENTAL OF PROPERTY/BLDG.,29358.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0432,FIRE DEPARTMENT,MAINT. & REPAIR TO BLDGS. & GR,65000.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0435,FIRE DEPARTMENT,UNIFORMS,1000.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0452,FIRE DEPARTMENT,TRAINING SCHOOL,9500.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0454,FIRE DEPARTMENT,CONTRACTURAL - CLERICAL,3600.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0455,FIRE DEPARTMENT,REPAIRS-FIRE APPARATUS,57500.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0456,FIRE DEPARTMENT,REPAIRS & MAINT. OF EQUIP.,25000.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0511,FIRE DEPARTMENT,FIRE PREVENTION EXPENSE,9000.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3410,0518,FIRE DEPARTMENT,OSHA COMPLIANCE (PHYSICALS),20000.0,53,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3510,0100,CONTROL OF ANIMALS,PERS SVCE-REGULAR,65055.0,54,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3510,0101,CONTROL OF ANIMALS,PERS SVCE-OVERTIME,10275.0,54,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3510,0102,CONTROL OF ANIMALS,LONGEVITY,900.0,54,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3510,0104,CONTROL OF ANIMALS,SICK PAY INCENTIVE,1000.0,54,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3510,0406,CONTROL OF ANIMALS,OFFICE & MISC. EXPENSES,495.0,54,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3510,0430,CONTROL OF ANIMALS,S.P.C.A. FEES,32696.0,54,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3510,0435,CONTROL OF ANIMALS,UNIFORMS,550.0,54,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3510,0451,CONTROL OF ANIMALS,IN SERVICE TRAINING,200.0,54,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3510,0555,CONTROL OF ANIMALS,UNIFORM CLEANING,250.0,55,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0100,SAFETY INSPECTION,PERS SVCE-REGULAR,429681.0,55,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0101,SAFETY INSPECTION,PERS SVCE-OVERTIME,8000.0,55,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0102,SAFETY INSPECTION,LONGEVITY,550.0,55,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0103,SAFETY INSPECTION,OUT OF TITLE PAY,600.0,55,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0104,SAFETY INSPECTION,SICK PAY INCENTIVE,3816.0,55,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0106,SAFETY INSPECTION,HEALTH STIPEND,2000.0,55,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0110,SAFETY INSPECTION,HELP P/T,44996.0,55,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0201,SAFETY INSPECTION,EQUIPMENT,500.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0211,SAFETY INSPECTION,EQUIPMENT COMPUTER,0.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0400,SAFETY INSPECTION,CONTRACTUAL,2500.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0402,SAFETY INSPECTION,TELEPHONE CHARGES,6500.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0405,SAFETY INSPECTION,PRINTING & POSTAGE,5000.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0406,SAFETY INSPECTION,OFFICE & MISC. EXPENSES,7000.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0407,SAFETY INSPECTION,MAINTENANCE OF OFFICE EQUIP./LEASE,4200.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0408,SAFETY INSPECTION,CONSTABLE SERVICES,7000.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0409,SAFETY INSPECTION,PROFESSIONAL DUES & MEETINGS,1800.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0410,SAFETY INSPECTION,VEHICLE OPERATING EXPENSE,500.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0411,SAFETY INSPECTION,UNLEADED/DIESEL FUEL,6500.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0422,SAFETY INSPECTION,EMERGENCY REPAIRS,0.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0452,SAFETY INSPECTION,TRAINING SCHOOL,1500.0,56,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0455,SAFETY INSPECTION,REPAIRS TO AUTOMOTIVE EQUIP.,1000.0,57,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0536,SAFETY INSPECTION,TUITION REIMBURSEMENT,1000.0,57,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3620,0553,SAFETY INSPECTION,COMPUTER SOFTWARE,2300.0,57,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,3650,0460,DEMOLITION,MISCELLANEOUS,500.0,57,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,4980,0400,WEED & GRASS CONTROL,CONTRACTUAL (RECREATION DEPT.),2500.0,58,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,4980,0460,WEED & GRASS CONTROL,MISCELLANEOUS (BUILDING & CODES,500.0,58,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0100,STREET ADMINISTRATION,PERS SVCE-REGULAR,229946.0,59,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0101,STREET ADMINISTRATION,PERS SVCE-OVERTIME,22605.0,59,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0102,STREET ADMINISTRATION,LONGEVITY,2000.0,59,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0103,STREET ADMINISTRATION,OUT OF TITLE PAY,360.0,59,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0104,STREET ADMINISTRATION,SICK PAY INCENTIVE,4316.0,59,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0122,STREET ADMINISTRATION,IN LIEU OF VACATION,723.0,59,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0201,STREET ADMINISTRATION,EQUIPMENT,500.0,59,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0211,STREET ADMINISTRATION,EQUIPMENT COMPUTER,2000.0,59,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0402,STREET ADMINISTRATION,TELEPHONE CHARGES,11000.0,59,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0405,STREET ADMINISTRATION,PRINTING & POSTAGE,3000.0,59,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0406,STREET ADMINISTRATION,OFFICE & MISC. EXPENSES,9000.0,60,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0407,STREET ADMINISTRATION,MAINTENANCE OF OFFICE EQUIP./LEASE,3000.0,60,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0409,STREET ADMINISTRATION,DUES & BUSINESS MEETING,1500.0,60,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0410,STREET ADMINISTRATION,VEHICLE OPERATING EXPENSE,500.0,60,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0435,STREET ADMINISTRATION,UNIFORMS,10800.0,60,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0452,STREET ADMINISTRATION,TRAINING SCHOOL,3000.0,60,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5010,0553,STREET ADMINISTRATION,COMPUTER SOFTWARE,1000.0,60,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0100,STREET MAINTENANCE,PERS SVCE-REGULAR,940535.0,60,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0101,STREET MAINTENANCE,PERS SVCE-OVERTIME,61650.0,60,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0102,STREET MAINTENANCE,LONGEVITY,8775.0,60,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0103,STREET MAINTENANCE,OUT OF TITLE PAY,4625.0,60,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0104,STREET MAINTENANCE,SICK PAY INCENTIVE,3596.0,61,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0110,STREET MAINTENANCE,HELP P/T,9600.0,61,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0112,STREET MAINTENANCE,STANDBY,7133.0,61,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0122,STREET MAINTENANCE,IN LIEU OF VACATION,11133.0,61,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0200,STREET MAINTENANCE,EQUIPMENT,10700.0,61,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0404,STREET MAINTENANCE,HEAT,50000.0,61,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0410,STREET MAINTENANCE,VEHICLE OPERATING EXPENSE,25000.0,61,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0411,STREET MAINTENANCE,UNLEADED/DIESEL FUEL,52500.0,61,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0413,STREET MAINTENANCE,MATERIALS AND SUPPLIES,90000.0,61,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0432,STREET MAINTENANCE,MAINT. & REPAIR TO BLDGS. & GR,25000.0,61,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0433,STREET MAINTENANCE,EQUIP. OR TRUCK RENTAL,8000.0,62,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0435,STREET MAINTENANCE,UNIFORMS,0.0,62,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0437,STREET MAINTENANCE,STREET SIGNS,1500.0,62,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0439,STREET MAINTENANCE,ROAD MATERIAL & MAINT.,60000.0,62,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5110,0456,STREET MAINTENANCE,REPAIRS & MAINT. OF EQUIP.,7500.0,62,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0100,SNOW REMOVAL,PERS SVCE-REGULAR,34559.0,62,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0101,SNOW REMOVAL,PERS SVCE-OVERTIME,125000.0,62,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0102,SNOW REMOVAL,LONGEVITY,900.0,62,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0103,SNOW REMOVAL,OUT OF TITLE PAY,150.0,62,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0122,SNOW REMOVAL,IN LIEU OF VACATION,665.0,62,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0201,SNOW REMOVAL,EQUIPMENT,17500.0,63,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0410,SNOW REMOVAL,VEHICLE OPERATING EXPENSE,5000.0,63,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0411,SNOW REMOVAL,UNLEADED/DIESEL FUEL,12000.0,63,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0413,SNOW REMOVAL,MATERIALS AND SUPPLIES,6500.0,63,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0415,SNOW REMOVAL,ABRASIVES & CHEMICALS,130000.0,63,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0433,SNOW REMOVAL,EQUIP. OR TRUCK RENTAL,7500.0,63,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0435,SNOW REMOVAL,UNIFORMS,0.0,63,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5142,0456,SNOW REMOVAL,REPAIRS & MAINT. OF EQUIP.,5000.0,63,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5182,0100,STREET LIGHTING,PERS SVCE-REGULAR,42443.0,64,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5182,0101,STREET LIGHTING,PERS SVCE-OVERTIME,1030.0,64,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5182,0403,STREET LIGHTING,ELECTRICITY (LIGHT & POWER),139000.0,64,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5182,0410,STREET LIGHTING,VEHICLE OPERATING EXPENSE,2750.0,64,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5182,0411,STREET LIGHTING,UNLEADED/DIESEL FUEL,3500.0,64,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5182,0413,STREET LIGHTING,MATERIALS AND SUPPLIES,17000.0,64,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5182,0435,STREET LIGHTING,UNIFORMS,0.0,64,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5182,0456,STREET LIGHTING,REPAIRS & MAINT. OF EQUIP.,250.0,64,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5410,0436,SIDEWALKS,REPAIR TO VILLAGE SIDEWALKS,2000.0,65,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5650,0100,OFF STREET PARKING,PERS SVCE-REGULAR,31309.0,65,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5650,0101,OFF STREET PARKING,PERS SVCE-OVERTIME,0.0,65,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5650,0102,OFF STREET PARKING,LONGEVITY,550.0,65,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5650,0104,OFF STREET PARKING,SICK PAY INCENTIVE,0.0,65,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,5650,0413,OFF STREET PARKING,MATERIALS AND SUPPLIES,0.0,65,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6420,0100,DOWNTOWN DEVELOPMENT,PERS SVCE-REGULAR,0.0,67,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6420,0110,DOWNTOWN DEVELOPMENT,HELP P/T,51375.0,67,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6420,0405,DOWNTOWN DEVELOPMENT,PRINTING & POSTAGE,1000.0,67,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6420,0409,DOWNTOWN DEVELOPMENT,PROFESSIONAL DUES & MEETINGS,1300.0,67,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6420,0460,DOWNTOWN DEVELOPMENT,MILEAGE,250.0,67,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6420,0496,DOWNTOWN DEVELOPMENT,BUSINESS EVENTS,1000.0,67,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6420,0497,DOWNTOWN DEVELOPMENT,COMMUNITY EVENTS,3000.0,67,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6989,0100,ECONOMIC OPPORTUNITY AND DEVELOPMENT,PERS SVCE-REGULAR,20776.0,67,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6989,0101,ECONOMIC OPPORTUNITY AND DEVELOPMENT,PERS SVCE-OVERTIME,2570.0,68,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6989,0104,ECONOMIC OPPORTUNITY AND DEVELOPMENT,SICK PAY INCENTIVE,0.0,68,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6989,0400,ECONOMIC OPPORTUNITY AND DEVELOPMENT,CONTRACTUAL-GIS,0.0,68,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6989,0401,ECONOMIC OPPORTUNITY AND DEVELOPMENT,PUBLICATION OF LEGAL NOTICES,300.0,68,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6989,0402,ECONOMIC OPPORTUNITY AND DEVELOPMENT,TELEPHONE CHARGES,900.0,68,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6989,0405,ECONOMIC OPPORTUNITY AND DEVELOPMENT,PRINTING & POSTAGE,2500.0,68,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6989,0406,ECONOMIC OPPORTUNITY AND DEVELOPMENT,OFFICE & MISC. EXPENSES,500.0,68,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6989,0407,ECONOMIC OPPORTUNITY AND DEVELOPMENT,MAINTENANCE OF OFFICE EQUIP./LEASE,1282.0,68,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6989,0409,ECONOMIC OPPORTUNITY AND DEVELOPMENT,PROFESSIONAL DUES & MEETINGS,350.0,68,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6989,0452,ECONOMIC OPPORTUNITY AND DEVELOPMENT,TRAINING SCHOOL,250.0,68,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,6989,0553,ECONOMIC OPPORTUNITY AND DEVELOPMENT,COMPUTER SOFTWARE,200.0,68,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0100,PARKS,PERS SVCE-REGULAR,428515.0,70,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0101,PARKS,PERS SVCE-OVERTIME,30000.0,70,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0102,PARKS,LONGEVITY,2875.0,70,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0103,PARKS,OUT OF TITLE PAY,800.0,70,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0104,PARKS,SICK PAY INCENTIVE,3624.0,70,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0110,PARKS,HELP P/T,30000.0,70,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0111,PARKS,PARK RANGER,5000.0,70,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0122,PARKS,IN LIEU OF VACATION,2971.0,70,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0260,PARKS,MISC. EQUIPMENT,15000.0,70,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0403,PARKS,ELECTRICITY (LIGHT & POWER),25000.0,70,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0404,PARKS,HEAT,7200.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0409,PARKS,PROFESSIONAL DUES & MEETINGS,400.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0410,PARKS,VEHICLE OPERATING EXPENSE,1500.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0411,PARKS,UNLEADED/DIESEL FUEL,26500.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0432,PARKS,MAINT. & REPAIR TO BLDGS. & GR,11900.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0435,PARKS,UNIFORMS,4000.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0444,PARKS,LEASING/RENTAL,1000.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0455,PARKS,REPAIRS TO AUTOMOTIVE EQUIP.,6000.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0456,PARKS,REPAIRS & MAINT. OF EQUIP.,6500.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0484,PARKS,MAINT. OF BALL FIELDS,4000.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0485,PARKS,REPAIR/MAINT OF PARK FACIL.,20000.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0486,PARKS,VILLAGE BEAUTIFICATION,17500.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7110,0488,PARKS,MAINT. OF TENNIS COURTS,5000.0,71,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0100,RECREATION,PERS SVCE-REGULAR,416983.0,72,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0101,RECREATION,PERS SVCE-OVERTIME,22500.0,72,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0102,RECREATION,LONGEVITY,3500.0,72,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0103,RECREATION,OUT OF TITLE PAY,2487.0,72,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0104,RECREATION,SICK PAY INCENTIVE,5250.0,72,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0110,RECREATION,HELP P/T,275400.0,72,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0122,RECREATION,IN LIEU OF VACATION,5802.0,72,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0201,RECREATION,EQUIPMENT,0.0,72,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0211,RECREATION,EQUIPMENT COMPUTER,1500.0,72,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0400,RECREATION,CONTRACTUAL-ACTIVE SOLUTIONS,8000.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0402,RECREATION,TELEPHONE CHARGES,7000.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0403,RECREATION,ELECTRICITY (LIGHT & POWER),36000.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0404,RECREATION,HEAT,13000.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0405,RECREATION,PRINTING & POSTAGE,2000.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0406,RECREATION,OFFICE & MISC. EXPENSES,3000.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0407,RECREATION,MAINTENANCE OF OFFICE EQUIP./LEASE,4000.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0408,RECREATION,TRANSPORTATION,1675.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0409,RECREATION,PROFESSIONAL DUES & MEETINGS,1500.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0410,RECREATION,VEHICLE OPERATING EXPENSE,1500.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0413,RECREATION,MATERIALS AND SUPPLIES,55000.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0432,RECREATION,MAINT. & REPAIR TO BLDGS. & GR,25000.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0447,RECREATION,SPECIAL RECREATION PROGRAMS,36000.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0448,RECREATION,RECREATION ACTIVITIES & TRIPS,0.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0452,RECREATION,STAFF TRAINING & TUITION,600.0,73,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0454,RECREATION,INSTRUCTORS-REC PROGRAMS,79000.0,74,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0455,RECREATION,REPAIRS TO AUTOMOTIVE EQUIP.,500.0,74,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7140,0491,RECREATION,CONTRACTUAL USA SWIM PROGRAM,2500.0,74,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0100,POOL,PERS SVCE-REGULAR,281061.0,74,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0101,POOL,PERS SVCE-OVERTIME,8220.0,74,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0102,POOL,LONGEVITY,1025.0,74,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0104,POOL,SICK PAY INCENTIVE,1500.0,74,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0110,POOL,HELP P/T,132600.0,74,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0122,POOL,IN LIEU OF VACATION,2721.0,74,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0201,POOL,EQUIPMENT,1000.0,75,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0211,POOL,EQUIPMENT COMPUTER,735.0,75,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0402,POOL,TELEPHONE CHARGES,500.0,75,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0403,POOL,ELECTRICITY (LIGHT & POWER),36000.0,75,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0404,POOL,HEAT,45000.0,75,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0406,POOL,OFFICE & MISC. EXPENSES,100.0,75,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0407,POOL,MAINTENANCE OF OFFICE EQUIP./LEASE,350.0,75,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0413,POOL,MATERIALS AND SUPPLIES,7000.0,75,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0415,POOL,ABRASIVES & CHEMICALS,9000.0,75,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0432,POOL,MAINT. & REPAIR TO BLDGS. & GR,14000.0,75,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0454,POOL,CONTRACTURAL,0.0,75,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7141,0487,POOL,POOL OPERATING EXPENSE,8000.0,75,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7310,0100,YOUTH,PERS SVCE-REGULAR,72861.0,76,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7310,0101,YOUTH,PERS SVCE-OVERTIME,1500.0,76,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7310,0122,YOUTH,IN LIEU OF VACATION,0.0,76,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7450,0100,HERITAGE AREA,PERS SVCE-REGULAR,13694.0,76,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7450,0122,HERITAGE AREA,IN LIEU OF VACATION,0.0,76,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7450,0402,HERITAGE AREA,TELEPHONE CHARGES,1100.0,77,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7450,0405,HERITAGE AREA,PRINTING & POSTAGE,750.0,77,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7450,0460,HERITAGE AREA,MISCELLANEOUS,0.0,77,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7550,0460,CELEBRATIONS,CELEBRATIONS-RECREATION,28000.0,77,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7550,0497,CELEBRATIONS,OTHER THAN RECREATION,37500.0,77,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7620,0408,SENIOR CITIZENS-RECREATION,TRANSPORTATION,2000.0,77,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7620,0413,SENIOR CITIZENS-RECREATION,MATERIALS AND SUPPLIES,2000.0,78,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7620,0454,SENIOR CITIZENS-RECREATION,CONTRACTUAL - ENTERTAINMENT,500.0,78,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,7620,0491,SENIOR CITIZENS-RECREATION,SENIOR ACTIVITIES,1500.0,78,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8015,0100,ZONING,PERS SVCE-REGULAR,59406.0,79,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8015,0101,ZONING,PERS SVCE-OVERTIME,2570.0,79,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8015,0401,ZONING,PUBLICATION OF LEGAL NOTICES,2000.0,79,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8015,0402,ZONING,TELEPHONE CHARGES,850.0,79,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8015,0405,ZONING,PRINTING & POSTAGE,750.0,79,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8015,0406,ZONING,OFFICE & MISC. EXPENSES,500.0,79,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8015,0407,ZONING,MAINTENANCE OF OFFICE EQUIP./LEASE,1282.0,79,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8015,0409,ZONING,PROFESSIONAL DUES & MEETINGS,100.0,79,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8015,0452,ZONING,TRAINING SCHOOL,500.0,79,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8015,0553,ZONING,COMPUTER SOFTWARE,200.0,79,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8020,0100,PLANNING,PERS SVCE-REGULAR,59407.0,80,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8020,0101,PLANNING,PERS SVCE-OVERTIME,3083.0,80,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8020,0104,PLANNING,SICK PAY INCENTIVE,810.0,80,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8020,0400,PLANNING,CONTRACTUAL-STORM WATER,5250.0,80,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8020,0401,PLANNING,PUBLICATION OF LEGAL NOTICES,3000.0,80,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8020,0402,PLANNING,TELEPHONE CHARGES,1500.0,80,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8020,0405,PLANNING,PRINTING & POSTAGE,2500.0,80,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8020,0406,PLANNING,OFFICE & MISC. EXPENSES,3000.0,80,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8020,0407,PLANNING,MAINTENANCE OF OFFICE EQUIP./LEASE,1282.0,80,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8020,0409,PLANNING,PROFESSIONAL DUES & MEETINGS,1000.0,80,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8020,0452,PLANNING,TRAINING SCHOOL,1500.0,80,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8020,0553,PLANNING,COMPUTER SOFTWARE,2750.0,80,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8140,0100,STORM SEWERS,PERS SVCE-REGULAR,69117.0,81,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8140,0101,STORM SEWERS,PERS SVCE-OVERTIME,1540.0,81,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8140,0413,STORM SEWERS,MATERIALS AND SUPPLIES,7500.0,81,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8140,0433,STORM SEWERS,EQUIP. OR TRUCK RENTAL,20000.0,81,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8140,0435,STORM SEWERS,UNIFORMS,0.0,81,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0100,REFUSE COLLECTION & DISPOSAL,PERS SVCE-REGULAR,571803.0,82,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0101,REFUSE COLLECTION & DISPOSAL,PERS SVCE-OVERTIME,32000.0,82,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0102,REFUSE COLLECTION & DISPOSAL,LONGEVITY,4050.0,82,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0103,REFUSE COLLECTION & DISPOSAL,OUT OF TITLE PAY,2055.0,82,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0104,REFUSE COLLECTION & DISPOSAL,SICK PAY INCENTIVE,750.0,82,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0122,REFUSE COLLECTION & DISPOSAL,IN LIEU OF VACATION,9039.0,82,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0201,REFUSE COLLECTION & DISPOSAL,EQUIPMENT,0.0,82,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0405,REFUSE COLLECTION & DISPOSAL,PRINTING & POSTAGE,8000.0,82,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0410,REFUSE COLLECTION & DISPOSAL,VEHICLE OPERATING EXPENSE,50000.0,82,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0411,REFUSE COLLECTION & DISPOSAL,UNLEADED/DIESEL FUEL,60000.0,82,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0413,REFUSE COLLECTION & DISPOSAL,MATERIALS AND SUPPLIES,2500.0,83,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0428,REFUSE COLLECTION & DISPOSAL,DUMPING,228000.0,83,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0433,REFUSE COLLECTION & DISPOSAL,EQUIP. OR TRUCK RENTAL,0.0,83,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0435,REFUSE COLLECTION & DISPOSAL,UNIFORMS,4000.0,83,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8160,0456,REFUSE COLLECTION & DISPOSAL,REPAIRS & MAINT. OF EQUIP.,1250.0,83,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8161,0100,REFUSE COLLECTION-DUMPSTERS,PERS SVCE-REGULAR,209801.0,83,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8161,0101,REFUSE COLLECTION-DUMPSTERS,PERS SVCE-OVERTIME,7450.0,83,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8161,0102,REFUSE COLLECTION-DUMPSTERS,LONGEVITY,1850.0,83,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8161,0104,REFUSE COLLECTION-DUMPSTERS,SICK PAY INCENTIVE,617.0,83,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8161,0122,REFUSE COLLECTION-DUMPSTERS,IN LIEU OF VACATION,3002.0,83,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8161,0410,REFUSE COLLECTION-DUMPSTERS,VEHICLE OPERATING EXPENSE,1500.0,84,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8161,0411,REFUSE COLLECTION-DUMPSTERS,UNLEADED/DIESEL FUEL,16500.0,84,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8161,0413,REFUSE COLLECTION-DUMPSTERS,MATERIALS AND SUPPLIES,800.0,84,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8161,0428,REFUSE COLLECTION-DUMPSTERS,DUMPING,65000.0,84,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8161,0435,REFUSE COLLECTION-DUMPSTERS,UNIFORMS,1200.0,84,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8161,0456,REFUSE COLLECTION-DUMPSTERS,REPAIRS & MAINT. OF EQUIP.,250.0,84,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8170,0100,STREET CLEANING,PERS SVCE-REGULAR,70738.0,84,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8170,0101,STREET CLEANING,PERS SVCE-OVERTIME,2570.0,84,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8170,0102,STREET CLEANING,LONGEVITY,1025.0,84,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8170,0104,STREET CLEANING,SICK PAY INCENTIVE,1182.0,85,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8170,0122,STREET CLEANING,IN LIEU OF VACATION,2721.0,85,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8170,0410,STREET CLEANING,VEHICLE OPERATING EXPENSE,1500.0,85,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8170,0411,STREET CLEANING,UNLEADED/DIESEL FUEL,9500.0,85,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8170,0414,STREET CLEANING,BROOMS (FIBER & STEEL),5000.0,85,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8170,0435,STREET CLEANING,UNIFORMS,0.0,85,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8170,0456,STREET CLEANING,REPAIRS & MAINT. OF EQUIP.,500.0,85,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8560,0201,SHADE TREES,EQUIPMENT,750.0,85,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8560,0413,SHADE TREES,MATERIALS AND SUPPLIES,1000.0,86,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8560,0498,SHADE TREES,TREE SERVICE,90000.0,86,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8560,0499,SHADE TREES,TREE PLANTING & MAINTENANCE,1500.0,86,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8615,0100,HOUSING (SECTION 8),PERS SVCE-REGULAR,0.0,86,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8988,0454,LANDLORD TENANT RELATIONS COUNCIL,CONTRACTURAL - CLERICAL,250.0,86,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8989,0101,HISTORIC REVIEW COMMISSION,PERS SVCE-OVERTIME,2570.0,87,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8989,0401,HISTORIC REVIEW COMMISSION,PUBLICATION OF LEGAL NOTICES,500.0,87,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,8989,0452,HISTORIC REVIEW COMMISSION,TRAINING SCHOOL,500.0,87,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9010,0800,EMPLOYEES RETIREMENT SYSTEM,STATE RETIREMENT,1322061.0,88,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9020,0825,FIRE & POLICE RETIREMENT,POLICE RETIREMENT,1755618.0,88,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9030,0802,SOCIAL SECURITY,SOCIAL SECURITY,838302.0,88,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9030,0808,SOCIAL SECURITY,MEDICARE,196054.0,88,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9040,0803,WORKERS COMPENSATION,WORKERS COMPENSATION,975708.0,89,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9050,0805,UNEMPLOYMENT INSURANCE,UNEMPLOYMENT INSURANCE,20000.0,89,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9060,0807,HOSPITAL & MEDICAL INSURANCE,DENTAL & MEDICAL INS. PREM,4548969.0,89,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9730,0600,BOND ANTICIPATION NOTES,DEBT SERVICE - PRINCIPAL,153541.0,91,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9730,0700,BOND ANTICIPATION NOTES,DEBT SERVICE - INTEREST,1543.0,91,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9785,0600,INSTALLMENT PURCHASE DEBT,DEBT SERVICE - PRINCIPAL,0.0,91,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9785,0601,INSTALLMENT PURCHASE DEBT,INSTALLMENT PURCHASE LOAN,24721.0,91,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9785,0700,INSTALLMENT PURCHASE DEBT,DEBT SERIAL - INTEREST,0.0,91,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9785,0701,INSTALLMENT PURCHASE DEBT,INSTALLMENT PURCHASE LOAN,11463.0,91,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9508,0938,TRANSFER OUT TO SECTION 8,TRANSFER OUT TO SECTION 8 FUND,84039.0,93,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9550,0850,TRANSFER TO CAPITAL FUND,TRANSFERS TO CAPITAL FUND,0.0,93,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0600,INTERFUND TRANSFERS,ADVANCED REFUND.BOND PRINC93/6,564312.0,93,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0604,INTERFUND TRANSFERS,2004 SERIAL BOND-PRINCIPAL,46876.0,93,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0607,INTERFUND TRANSFERS,2007 DEBT SERVICE PRINCIPAL,122000.0,93,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0608,INTERFUND TRANSFERS,2009A ADV REFND SERIAL BOND,151608.0,93,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0609,INTERFUND TRANSFERS,2009B ADV REFND SERIAL BOND,18555.0,94,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0610,INTERFUND TRANSFERS,2010 SERIAL BOND PRINCIPAL,111934.0,94,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0611,INTERFUND TRANSFERS,2011 SERIAL BOND,40164.0,94,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0612,INTERFUND TRANSFERS,2012 SERIAL BOND,97000.0,94,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0697,INTERFUND TRANSFERS,1997 SERIAL BOND PRINCIPAL,0.0,94,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0700,INTERFUND TRANSFERS,ADVANCED REFUND.BOND INT.(93/6,184449.0,94,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0704,INTERFUND TRANSFERS,2004 SERIAL BONDS- INTEREST,6897.0,94,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0707,INTERFUND TRANSFERS,2007 DEBT SERVICE INTEREST,42807.0,94,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0708,INTERFUND TRANSFERS,2009A ADV RFND SERIAL BOND,36878.0,94,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0709,INTERFUND TRANSFERS,2009B ADV REFND SERIAL BOND,6641.0,94,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0710,INTERFUND TRANSFERS,2010 SERIAL BOND INTEREST,95701.0,94,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0711,INTERFUND TRANSFERS,2011 SERIAL BOND,24367.0,94,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0712,INTERFUND TRANSFERS,2012 SERIAL BOND,23513.0,95,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,001,9901,0797,INTERFUND TRANSFERS,1997 SERIAL BOND INTEREST,0.0,95,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1431,0435,SAFETY DIRECTOR,UNIFORMS,5000.0,105,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1431,0451,SAFETY DIRECTOR,SAFETY/CONFINED SPACE/TRENCHING,0.0,105,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1431,0452,SAFETY DIRECTOR,TRAINING SCHOOL,9000.0,105,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1431,0498,SAFETY DIRECTOR,NIMS/EMERGENCY MANAGEMENT,2000.0,105,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1431,0518,SAFETY DIRECTOR,OSHA COMPLIANCE,4000.0,105,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1440,0400,ENGINEER,CONTRACTUAL,80500.0,105,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1650,0211,COMMUNICATION SYSTEM,EQUIPMENT COMPUTER,4000.0,106,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1650,0446,COMMUNICATION SYSTEM,CONSULTING SERVICES,12000.0,106,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1650,0553,COMMUNICATION SYSTEM,COMPUTER SOFTWARE,3000.0,106,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1680,0201,ELECTRONIC DATA PROCESSING,EQUIPMENT,0.0,106,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1680,0211,ELECTRONIC DATA PROCESSING,EQUIPMENT COMPUTER,2000.0,106,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1680,0406,ELECTRONIC DATA PROCESSING,OFFICE & MISC. EXPENSES,500.0,106,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1680,0407,ELECTRONIC DATA PROCESSING,MAINTENANCE OF OFFICE EQUIP./LEASE,1980.0,107,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1680,0409,ELECTRONIC DATA PROCESSING,PROFESSIONAL DUES & MEETINGS,400.0,107,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1680,0452,ELECTRONIC DATA PROCESSING,TUITION REIMBURSEMENT,0.0,107,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1680,0536,ELECTRONIC DATA PROCESSING,TUITION REIMBURSEMENT,0.0,107,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1680,0553,ELECTRONIC DATA PROCESSING,COMPUTER SOFTWARE,12485.0,107,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1680,0554,ELECTRONIC DATA PROCESSING,CUSTOMER SUPPORT,3465.0,107,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1910,0400,UNALLOCATED INS. & BLANKET POL,CONTRACTUAL,73554.0,107,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1910,0458,UNALLOCATED INS. & BLANKET POL,SPECIAL LEGAL SERVICES,0.0,107,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1950,0400,TOWN TAX,CONTRACTUAL,220000.0,108,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1980,0400,MTA EMPLOYER PAYROLL TAX,MTA PAYROLL TAX .CONTRACTUAL,7521.0,108,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,1990,0400,CONTINGENCY ACCOUNT,CONTRACTUAL,49500.0,108,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0100,ADMIN. WATER DEPT.,PERS SVCE-REGULAR,143683.0,110,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0101,ADMIN. WATER DEPT.,PERS SVCE-OVERTIME,0.0,110,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0102,ADMIN. WATER DEPT.,LONGEVITY,550.0,110,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0104,ADMIN. WATER DEPT.,SICK PAY INCENTIVE,1742.0,110,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0109,ADMIN. WATER DEPT.,PERSONNEL OTHER FUNDS,780150.0,110,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0122,ADMIN. WATER DEPT.,IN LIEU OF VACATION,4493.0,110,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0211,ADMIN. WATER DEPT.,EQUIPMENT COMPUTER,2500.0,110,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0401,ADMIN. WATER DEPT.,PUBLICATION OF LEGAL NOTICES,500.0,110,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0402,ADMIN. WATER DEPT.,TELEPHONE CHARGES,16000.0,110,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0405,ADMIN. WATER DEPT.,PRINTING & POSTAGE,25000.0,110,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0406,ADMIN. WATER DEPT.,OFFICE & MISC. EXPENSES,5500.0,111,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0407,ADMIN. WATER DEPT.,MAINTENANCE OF OFFICE EQUIP./LEASE,3960.0,111,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0409,ADMIN. WATER DEPT.,PROFESSIONAL DUES & MEETINGS,2000.0,111,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0417,ADMIN. WATER DEPT.,BOND & NOTE EXPENSE,3000.0,111,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0431,ADMIN. WATER DEPT.,RENTAL OF PROPERTY/BLDG.,106502.0,111,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0435,ADMIN. WATER DEPT.,UNIFORMS,5200.0,111,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0446,ADMIN. WATER DEPT.,ACTUARIAL CONSULTING SERVICES,3019.0,111,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0450,ADMIN. WATER DEPT.,CONTRACTUAL - AUDITOR,22500.0,111,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0452,ADMIN. WATER DEPT.,TRAINING SCHOOL,7000.0,111,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0458,ADMIN. WATER DEPT.,SPECIAL LEGAL SERVICES,5000.0,111,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8319,0460,ADMIN. WATER DEPT.,MISCELLANEOUS,12400.0,111,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0100,SOURCE OF SPLY PWR & PUMPING,PERS SVCE-REGULAR,86417.0,112,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0101,SOURCE OF SPLY PWR & PUMPING,PERS SVCE-OVERTIME,67815.0,112,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0201,SOURCE OF SPLY PWR & PUMPING,EQUIPMENT,10000.0,112,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0400,SOURCE OF SPLY PWR & PUMPING,CONTRACTUAL,4500.0,112,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0410,SOURCE OF SPLY PWR & PUMPING,VEHICLE OPERATING EXPENSE,450.0,112,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0413,SOURCE OF SPLY PWR & PUMPING,MATERIALS AND SUPPLIES,1500.0,112,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0418,SOURCE OF SPLY PWR & PUMPING,ALARM MONITORING,225295.0,112,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0456,SOURCE OF SPLY PWR & PUMPING,REPAIRS & MAINT. OF EQUIP.,35000.0,112,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0470,SOURCE OF SPLY PWR & PUMPING,HAVEL ST PUMPING STATION,29000.0,112,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0471,SOURCE OF SPLY PWR & PUMPING,INDIAN BROOK PUMP. STA.,300000.0,112,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0474,SOURCE OF SPLY PWR & PUMPING,PLEASANTVILLE RD PUMP STA.,46000.0,113,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0475,SOURCE OF SPLY PWR & PUMPING,H.W.TERRY MEM. SHAFT 4-,21000.0,113,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0478,SOURCE OF SPLY PWR & PUMPING,TORBANK TANK ELECTRICITY,300.0,113,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0479,SOURCE OF SPLY PWR & PUMPING,WATSON TANK ELECTRICITY,200.0,113,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0480,SOURCE OF SPLY PWR & PUMPING,PLEASANTVILLE RD TANK ELECTRICITY,500.0,113,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0481,SOURCE OF SPLY PWR & PUMPING,LAKEVILLE RD TANK ELECTRICITY,200.0,113,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0482,SOURCE OF SPLY PWR & PUMPING,PURCHASE OF WATER - NEW CASTLE,500000.0,113,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8320,0512,SOURCE OF SPLY PWR & PUMPING,PURCHASE OF WATER - NYC,1372839.0,113,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0100,PURIFICATION,PERS SVCE-REGULAR,411732.0,113,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0101,PURIFICATION,PERS SVCE-OVERTIME,62680.0,113,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0102,PURIFICATION,LONGEVITY,2050.0,114,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0103,PURIFICATION,OUT OF TITLE PAY,2620.0,114,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0104,PURIFICATION,SICK PAY INCENTIVE,3920.0,114,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0105,PURIFICATION,SHIFT DIFFERENTIAL,0.0,114,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0201,PURIFICATION,EQUIPMENT,30000.0,114,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0400,PURIFICATION,CONTRACTUAL,1000.0,114,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0410,PURIFICATION,VEHICLE OPERATING EXPENSE,2500.0,114,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0413,PURIFICATION,MATERIALS AND SUPPLIES,120000.0,114,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0414,PURIFICATION,ALUMN WASTE REMOVAL,160000.0,114,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0415,PURIFICATION,CHEMICALS,220000.0,114,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0418,PURIFICATION,ALARM MONITORING,64370.0,115,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0432,PURIFICATION,MAINT. & REPAIR TO BLDGS. & GR,30000.0,115,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0435,PURIFICATION,UNIFORMS,0.0,115,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0456,PURIFICATION,REPAIRS & MAINT. OF EQUIP.,40000.0,115,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8330,0513,PURIFICATION,LABORATORY-CHEM. & MATERIALS,50000.0,115,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0100,TRANSMISSION AND DISTRIBUTION,PERS SVCE-REGULAR,496194.0,115,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0101,TRANSMISSION AND DISTRIBUTION,PERS SVCE-OVERTIME,100695.0,115,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0102,TRANSMISSION AND DISTRIBUTION,LONGEVITY,3850.0,115,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0103,TRANSMISSION AND DISTRIBUTION,OUT OF TITLE PAY,5138.0,115,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0104,TRANSMISSION AND DISTRIBUTION,SICK PAY INCENTIVE,7193.0,115,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0110,TRANSMISSION AND DISTRIBUTION,HELP P/T,9600.0,115,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0112,TRANSMISSION AND DISTRIBUTION,STANDBY,14265.0,116,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0122,TRANSMISSION AND DISTRIBUTION,IN LIEU OF VACATION,0.0,116,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0201,TRANSMISSION AND DISTRIBUTION,EQUIPMENT,15000.0,116,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0207,TRANSMISSION AND DISTRIBUTION,VEHICLES,40000.0,116,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0410,TRANSMISSION AND DISTRIBUTION,VEHICLE OPERATING EXPENSE,17000.0,116,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0411,TRANSMISSION AND DISTRIBUTION,UNLEADED/DIESEL FUEL,34000.0,116,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0413,TRANSMISSION AND DISTRIBUTION,MATERIALS AND SUPPLIES,80000.0,116,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0414,TRANSMISSION AND DISTRIBUTION,WATER METERS,100000.0,116,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0431,TRANSMISSION AND DISTRIBUTION,RENTAL OF PROPERTY/BLDG.,221918.0,116,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0433,TRANSMISSION AND DISTRIBUTION,EQUIP. OR TRUCK RENTAL,20000.0,116,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0435,TRANSMISSION AND DISTRIBUTION,UNIFORMS,0.0,117,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0456,TRANSMISSION AND DISTRIBUTION,REPAIRS & MAINT. OF EQUIP.,35000.0,117,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,8340,0514,TRANSMISSION AND DISTRIBUTION,DISTRIBUTION SHOP,0.0,117,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9010,0800,EMPLOYEES RETIREMENT SYSTEM,STATE RETIREMENT,443345.0,118,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9030,0802,SOCIAL SECURITY,SOCIAL SECURITY,137373.0,118,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9030,0808,SOCIAL SECURITY,MEDICARE,32127.0,118,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9040,0803,WORKERS COMPENSATION,WORKERS COMPENSATION,163879.0,118,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9050,0805,UNEMPLOYMENT INSURANCE,UNEMPLOYMENT INSURANCE,2000.0,119,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9060,0807,HOSPITAL & MEDICAL INSURANCE,HOSPITAL & MEDICAL INSURANCE,350894.0,119,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9730,0600,BOND ANTICIPATION NOTES,DEBT SERVICE - PRINCIPAL,97500.0,120,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9730,0700,BOND ANTICIPATION NOTES,DEBT SERIAL - INTEREST,7217.0,120,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9785,0601,INSTALLMENT PURCHASE DEBT,INSTALLMENT PURCHASE LOAN,34069.0,120,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9785,0701,INSTALLMENT PURCHASE DEBT,INSTALLMENT PURCHASE LOAN,16217.0,120,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9550,0851,TRANSFER TO CAPITAL FUND,TRANSFER TO CAPITAL FUND,0.0,122,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0600,INTERFUND TRANSFERS,ADVANCED REFUNDING BOND,5231.0,122,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0604,INTERFUND TRANSFERS,2004 SERIAL BOND PRINCIPAL,276251.0,122,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0607,INTERFUND TRANSFERS,2007 DEBT SERVICE PRINCIPAL,168000.0,122,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0608,INTERFUND TRANSFERS,2009A ADV REFND SERIAL BOND,118393.0,122,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0609,INTERFUND TRANSFERS,2009B ADV REFND SERIAL BOND,191446.0,122,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0610,INTERFUND TRANSFERS,2010 SERIAL BOND PRINCIPAL,118067.0,122,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0611,INTERFUND TRANSFERS,2011 SERIAL BOND PRINCIPAL,64837.0,122,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0612,INTERFUND TRANSFERS,2012 SERIAL BOND,125000.0,122,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0685,INTERFUND TRANSFERS,1985 SERIAL BOND PRINCIPAL,0.0,122,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0697,INTERFUND TRANSFERS,1997 SERIAL BOND PRINCIPAL,0.0,123,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0700,INTERFUND TRANSFERS,ADVANCED REFUNDING BOND INTEREST,1714.0,123,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0704,INTERFUND TRANSFERS,2004 SERIAL BOND-INTEREST,18178.0,123,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0707,INTERFUND TRANSFERS,2007 DEBT SERVICE INTEREST,116469.0,123,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0708,INTERFUND TRANSFERS,2009A ADV RFND SERIAL BOND,28798.0,123,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0709,INTERFUND TRANSFERS,2009B ADV REFND SERIAL BOND,68522.0,123,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0710,INTERFUND TRANSFERS,2010 SERIAL BOND INTEREST,100944.0,123,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0711,INTERFUND TRANSFERS,2011 SERIAL BOND INTEREST,39334.0,123,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0712,INTERFUND TRANSFERS,2012 SERIAL BOND,51767.0,123,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0785,INTERFUND TRANSFERS,1985 SERIAL BOND INTEREST,0.0,123,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9901,0797,INTERFUND TRANSFERS,1997 SERIAL BOND INTEREST,0.0,123,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,002,9902,0900,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL FUND,0.0,124,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1310,0450,AUDITOR,CONTRACTUAL - AUDITOR,8320.0,133,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1431,0406,SAFETY DIRECTOR,OFFICE & MISC. EXPENSES,0.0,133,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1431,0435,SAFETY DIRECTOR,UNIFORMS,5000.0,133,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1431,0451,SAFETY DIRECTOR,SAFETY/CONFINED SPACE/TRENCHING,0.0,133,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1431,0452,SAFETY DIRECTOR,TRAINING SCHOOL,6000.0,133,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1431,0498,SAFETY DIRECTOR,NIMS/EMERGENCY MANAGEMENT,400.0,133,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1431,0518,SAFETY DIRECTOR,OSHA COMPLIANCE,3000.0,133,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1440,0400,ENGINEER,CONTRACTUAL,10000.0,134,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1650,0211,COMMUNICATION SYSTEM,EQUIPMENT COMPUTER,2000.0,134,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1650,0446,COMMUNICATION SYSTEM,CONSULTING SERVICES,4000.0,134,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1680,0406,ELECTRONIC DATA PROCESSING,OFFICE & MISC. EXPENSES,250.0,134,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1680,0452,ELECTRONIC DATA PROCESSING,TUITION REIMBURSEMENT,0.0,135,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1680,0536,ELECTRONIC DATA PROCESSING,TUITION REIMBURSEMENT,0.0,135,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1680,0553,ELECTRONIC DATA PROCESSING,COMPUTER SOFTWARE,4162.0,135,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1680,0554,ELECTRONIC DATA PROCESSING,CUSTOMER SUPPORT,1155.0,135,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1910,0400,UNALLOCATED INS. & BLANKET POL,CONTRACTUAL,24519.0,135,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1910,0458,UNALLOCATED INS. & BLANKET POL,SPECIAL LEGAL SERVICES,0.0,135,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1950,0400,TOWN TAX,CONTRACTUAL,45000.0,136,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1980,0400,MTA EMPLOYER PAYROLL TAX,MTA PAYROLL CONTRACTUAL,1207.0,136,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,1990,0400,CONTINGENCY ACCOUNT,CONTRACTUAL,102100.0,136,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0101,SEWER ADMINISTRATION,PERS SVCE-OVERTIME,0.0,138,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0109,SEWER ADMINISTRATION,PERSONNEL OTHER FUNDS,267230.0,138,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0112,SEWER ADMINISTRATION,STANDBY - PERSONNEL,7133.0,138,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0122,SEWER ADMINISTRATION,IN LIEU OF VACATION,2445.0,138,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0211,SEWER ADMINISTRATION,EQUIPMENT COMPUTER,100.0,138,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0402,SEWER ADMINISTRATION,TELEPHONE CHARGES,750.0,138,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0405,SEWER ADMINISTRATION,PRINTING & POSTAGE,250.0,138,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0406,SEWER ADMINISTRATION,OFFICE & MISC. EXPENSES,500.0,138,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0407,SEWER ADMINISTRATION,MAINTENANCE OF OFFICE EQUIP./LEASE,200.0,138,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0409,SEWER ADMINISTRATION,PROFESSIONAL DUES & MEETINGS,500.0,138,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0431,SEWER ADMINISTRATION,RENTAL OF PROPERTY/BLDG.,24908.0,139,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0446,SEWER ADMINISTRATION,ACTUARIAL CONSULTING SERVICES,604.0,139,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8110,0460,SEWER ADMINISTRATION,MISCELLANEOUS,500.0,139,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8120,0100,SANI SEWER SYSTEM,PERS SVCE-REGULAR,62617.0,139,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8120,0101,SANI SEWER SYSTEM,PERS SVCE-OVERTIME,10000.0,139,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8120,0102,SANI SEWER SYSTEM,LONGEVITY,565.0,139,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8120,0103,SANI SEWER SYSTEM,OUT OF TITLE PAY,2055.0,139,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8120,0104,SANI SEWER SYSTEM,SICK PAY INCENTIVE,257.0,139,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8120,0122,SANI SEWER SYSTEM,IN LIEU OF VACATION,0.0,139,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8120,0410,SANI SEWER SYSTEM,VEHICLE OPERATING EXPENSE,3500.0,140,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8120,0413,SANI SEWER SYSTEM,MATERIALS AND SUPPLIES,7000.0,140,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8120,0431,SANI SEWER SYSTEM,RENTAL OF PROPERTY/BLDG.,107100.0,140,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8120,0435,SANI SEWER SYSTEM,UNIFORMS,0.0,140,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8120,0456,SANI SEWER SYSTEM,SYSTEM REPAIRS & MAINTENANCE,20000.0,140,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8130,0101,SEWAGE PUMPING,PERS SVCE-OVERTIME,771.0,140,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8130,0201,SEWAGE PUMPING,EQUIPMENT,2500.0,140,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8130,0402,SEWAGE PUMPING,TELEPHONE,550.0,141,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8130,0403,SEWAGE PUMPING,ELECTRICITY (LIGHT & POWER),4500.0,141,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8130,0404,SEWAGE PUMPING,HEAT,500.0,141,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8130,0410,SEWAGE PUMPING,VEHICLE OPERATING EXPENSE,250.0,141,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8130,0411,SEWAGE PUMPING,UNLEADED/DIESEL FUEL,1500.0,141,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8130,0413,SEWAGE PUMPING,MATERIALS AND SUPPLIES,1200.0,141,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8130,0418,SEWAGE PUMPING,ALARM MONITORING,32185.0,141,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8130,0506,SEWAGE PUMPING,PARKER BALE LIFT STATION-TOWN,30000.0,141,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,8130,0517,SEWAGE PUMPING,REPAIRS TO WATER ST. PUMPS,20000.0,141,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,9010,0800,EMPLOYEES RETIREMENT SYSTEM,STATE RETIREMENT,71320.0,142,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,9030,0802,SOCIAL SECURITY,SOCIAL SECURITY,22051.0,142,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,9030,0808,SOCIAL SECURITY,MEDICARE,5157.0,142,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,9040,0803,WORKERS COMPENSATION,WORKERS COMPENSATION,47532.0,142,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,9060,0807,HOSPITAL & MEDICAL INSURANCE,HOSPITAL & MEDICAL INSURANCE,125320.0,143,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,9550,0850,TRANSFER TO CAPITAL FUND,TRANSFERS TO CAPITAL FUND,25000.0,144,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,9901,0600,INTERFUND TRANSFERS,ADVANCED REFUNDING BOND,10461.0,144,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,9901,0604,INTERFUND TRANSFERS,2004 SERIAL BOND PRINCIPAL,9751.0,144,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,9901,0700,INTERFUND TRANSFERS,ADVANCED REFUNDING BOND INTEREST,3426.0,144,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,9901,0704,INTERFUND TRANSFERS,2004 SERIAL BOND INTEREST,1435.0,144,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,007,9902,0900,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,0.0,145,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,1980,0400,MTA EMPLOYER PAYROLL TAX,CONTRACTUAL,520.0,153,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,1990,0400,CONTINGENCY ACCOUNT,CONTRACTUAL,2500.0,153,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0100,HOUSING (SECTION 8),PERS SVCE-REGULAR,132909.0,154,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0101,HOUSING (SECTION 8),PERS SVCE-OVERTIME,5000.0,154,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0102,HOUSING (SECTION 8),LONGEVITY,0.0,154,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0104,HOUSING (SECTION 8),SICK PAY INCENTIVE,900.0,154,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0106,HOUSING (SECTION 8),HEALTH STIPEND,1000.0,154,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0110,HOUSING (SECTION 8),SEASONAL HELP P/T,12823.0,154,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0122,HOUSING (SECTION 8),IN LIEU OF VACATION,0.0,154,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0211,HOUSING (SECTION 8),EQUIPMENT COMPUTER,2000.0,154,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0400,HOUSING (SECTION 8),CONTRACTUAL-BLDG DEPT,14000.0,154,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0401,HOUSING (SECTION 8),PUBLICATION OF LEGAL NOTICES,250.0,154,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0402,HOUSING (SECTION 8),TELEPHONE CHARGES,4500.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0405,HOUSING (SECTION 8),PRINTING & POSTAGE,4700.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0406,HOUSING (SECTION 8),OFFICE & MISC. EXPENSES,4000.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0407,HOUSING (SECTION 8),MAINTENANCE OF OFFICE EQUIP./LEASE,5818.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0409,HOUSING (SECTION 8),PROFESSIONAL DUES & MEETINGS,2000.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0431,HOUSING (SECTION 8),RENTAL OF PROPERTY/BLDG.,18000.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0450,HOUSING (SECTION 8),CONTRACTUAL - AUDITOR,12000.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0451,HOUSING (SECTION 8),IN SERVICE TRAINING,2000.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0452,HOUSING (SECTION 8),TUITION REIMBURSEMENT,6000.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0532,HOUSING (SECTION 8),PYMT TO LANDLORD-PORT INS,11648.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0533,HOUSING (SECTION 8),PYMT TO LANDLORDS-VOUCHER,2933848.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0533.0053,HOUSING (SECTION 8),PYMT TO H.A.-VOUCHER PRGM PORT-,7131.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,8615,0553,HOUSING (SECTION 8),COMPUTER SOFTWARE,10000.0,155,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,9010,0800,EMPLOYEES RETIREMENT SYSTEM,STATE RETIREMENT,28133.0,157,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,9030,0802,SOCIAL SECURITY,SOCIAL SECURITY,9463.0,157,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,9030,0808,SOCIAL SECURITY,MEDICARE,2213.0,157,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,9040,0803,WORKERS COMPENSATION,WORKERS COMPENSATION PREMIUM,2747.0,157,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,008,9060,0807,HOSPITAL & MEDICAL INSURANCE,DENTAL & MEDICAL INS. PREM,32616.0,158,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,011,9710,0600,SERIAL BOND,DEBT SERVICE - PRINCIPAL,2297010.0,165,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,011,9710,0700,SERIAL BOND,DEBT SERVICE - INTEREST,865830.0,165,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,011,9730,0600,BOND ANTICIPATION NOTES,DEBT SERVICE - PRINCIPAL,0.0,165,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,011,9730,0700,BOND ANTICIPATION NOTES,DEBT SERIAL - INTEREST,11215.0,165,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,011,9901,0900,INTERFUND TRANSFERS,TRANSFER TO GENERAL FUND,75000.0,166,village-of-ossining_2013_adopted_bd1565ad.pdf
+expense,011,9901,0902,INTERFUND TRANSFERS,TRANSFER TO WATER FUND,75000.0,166,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1001,"",REAL PROPERTY TAXES,20203703.0,9,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1001.0001,"",REAL PROPERTY TAX OVERLAY,-100000.0,9,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1082,"",PINES AT NARRAGANSETT PILOT,10153.0,9,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1083,"",SNOWDEN HOUSE PILOT,13076.0,9,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1086,"",MAPLE HOUSE PILOT,10880.0,9,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1090,"",INTEREST & PENALTIES ON TAXES,150000.0,9,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1100,"",REVENUE SIDEWALKS & CURBS,0.0,9,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1110,"",SALES TAX REVENUE,3250000.0,9,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1130,"",GROSS UTILITIES TAX,275000.0,9,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1170,"",CABLE T.V. FRANCHISE FEES,370000.0,9,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1235,"",CHARGES-TAX ADVERTISING & EXP,2000.0,10,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1255,"",CLERK FEES-FIRE BADGES,1100.0,10,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1256,"",DOG LICENSES,0.0,10,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1258,"",DOG CONTROL,0.0,10,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1260,"",TRANS OF PRISONERS-COUNTY,50000.0,10,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1289,"",PEG ACCESS,30000.0,10,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1710,"",PUBLIC WORKS SERVICES,7300.0,10,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1520,"",POLICE FEES-PHOTO COPIES,500.0,10,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1521,"",POLICE FEES-PHOTOGRAPHS,100.0,10,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1523,"",POLICE FEES:INSPECTION TAXICAB,250.0,10,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1550,"",FALSE ALARM FINES,2000.0,10,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1560,"",SAFETY INSPECTION FEES,34000.0,10,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1589,"",OTH.PUBLIC SAFETY DEPT.INCOME,0.0,11,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1601,"",PUBLIC HEALTH FEES,0.0,11,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1720,"",PARKING REVENUE-STATION TAGS,265000.0,11,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1721,"",PARKING REVENUE-OFF STREET TAG,45000.0,11,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1725,"",PARKING METERS,96600.0,11,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1726,"",PARKING METERS; ECONOMIC,0.0,11,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1760,"",ADMIN FEES-OVERNIGHT PARKING,35000.0,11,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,1770,"",NON CRIMINAL FINGER PRINT FEES,3000.0,11,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2001,"",PARK AND RECREATION CHARGES,30000.0,11,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2002,"",TENNIS FEES,6000.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2003,"",DAY CAMP FEES,205000.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2005,"",CHILDRENS RECREATION,136000.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2006,"",ADULT RECREATION,28000.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2021,"",LAP SWIM,25000.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2022,"",OPEN SWIMMING PERMIT FEES,3750.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2023,"",B'DAY PARTIES-POOL,2500.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2024,"",SPARTAN SWIM,105000.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2025,"",SPECIALTY SWIM PROGRAMS,27500.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2026,"",ADULT SWIM CLASSES,2500.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2027,"",YOUTH SWIM CLASSES,60000.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2028,"",SENIOR SWIM LESSONS,1500.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2029,"",POOL RENTAL- SWIM,0.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2030,"",USA SWIM PROGRAM,0.0,12,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2110,"",ZONING FEES,5000.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2112,"",HISTORIC PRESERVATION COMMISSION,300.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2115,"",PLANNING BOARD FEES,8000.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2130,"",GREENWASTE FEES,8500.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2131,"",REFUSE & GARBAGE-DUMPSTERS,370000.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2227,"",ENGINEERING IMA SERVICES - TOWN,70000.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2228,"",DATA PROCESSINING CHGS-TOWN,371888.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2262,"",CORP.COUNSEL - TOWN IMA SERVICES,23782.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2263,"",STREET LIGHTING-TOWN,5000.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2264,"",FIRE PROTECTION SERVICES-TOWN,455601.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2265,"",MISCELLANEOUS SERVICES,0.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2267,"",VET PARK LIGHTING-TOWN,22000.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2268,"",SNOW REMOVAL-COUNTY & STATE,34000.0,13,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2352,"",RECREATIONAL SERVICES-TOWN,397337.0,14,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2415,"",LEASE OF VEHICLE- TOWN OF OSSINING,0.0,14,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2401,"",INTEREST AND EARNINGS,30000.0,14,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2405,"",INTEREST EARNED REC SITE,0.0,14,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2406,"",INTEREST EARNED FIRE EQUP RSRV,0.0,14,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2408,"",INTEREST EARNED LAW ENFRC RSRV,0.0,14,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2409,"",INTEREST EARNED PEG CAPITAL CABLE,0.0,14,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2410,"","RENTAL OF PROPERTY, INDIVIDUAL",77044.0,14,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2411,"",RENTAL OF PROPERTY-INTER-FUND,460428.0,14,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2412,"",RENTAL-OTHER GOVERNMENTS,172732.0,14,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2501,"",BUSINESS LICENSES,30000.0,14,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2555,"",FILMING PERMITS,0.0,15,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2556,"",SPECIAL PERMIT,0.0,15,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2590,"",BUILDING PERMITS,100000.0,15,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2591,"",STREET OPENING PERMITS,14000.0,15,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2592,"",TREE REMOVAL PERMIT,2000.0,15,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2593,"",PUBLIC SAFETY PERMITS,38000.0,15,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2595,"",SIGN & AWNING FEES,1000.0,15,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2597,"",FIRE ALARM FEE,5000.0,15,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2610,"",FINES AND FORFEITURES,565000.0,15,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2620,"",FORFEITURE OF DEPOSITS,1000.0,15,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2626,"",SEIZED PROPERTY-CRIME PROCEEDS,0.0,15,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2655,"",MINOR SALES/RECYCLABLES,10000.0,16,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2665,"",SALE OF SURPLUS EQUIPMENT,0.0,16,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2680,"",INSURANCE RECOVERIES,10000.0,16,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2681,"",OTHER RECOVERIES,0.0,16,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2700,"",REIMBURSEMENT MEDICARE PART D,65000.0,16,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2701,"",REFUNDS OF PRIOR YEARS EXPEND.,2000.0,16,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2705,"",GIFTS AND DONATIONS,0.0,16,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2770,"",UNCLASSIFIED REVENUES,3000.0,16,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2801,"",INTERFUND REVENUE-GENERAL FUND,22256.0,16,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,2802,"",INTERFUND REVENUE-ALARM,321850.0,16,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,3001,"",STATE AID PER CAPITA,202408.0,17,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,3005,"",STATE AID MORTG. TAX,150000.0,17,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,3089,"",OTHER GENERAL GOVERNMENT,0.0,17,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,3389,"",OTHER PUBLIC SAFETY,15000.0,17,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,3820,"",STATE AID - YOUTH PROGRAMS,5200.0,17,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,3960,"",STATE EMERGENCY DISASTER ASST.,0.0,17,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,4089,"",OTHER GENERAL GOVERNMENT,0.0,17,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,4389,"",OTHER PUBLIC SAFETY AID,0.0,17,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,4960,"",FEDERAL EMERGNCY DISASTER ASST,0.0,17,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,5030,"",INTERFUND TRANSFER SPECIAL,57925.0,17,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,5032,"",INTERFUND TRANSFER FROM WATER,0.0,18,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,5034,"",INTERFUND TFR FROM DEBT SERVICE,75000.0,18,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,5036,"",INTERFUND TFR - CAPITAL PROJECTS,0.0,18,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,5037,"",INTERFUND TRANSFER FROM SEWER,0.0,18,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,5710.1964,"",SERIAL BONDS - TAX CERTIORARI,500000.0,18,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,001,0001,6000,"",ERRP REIMBURSEMENT RESERVE,0.0,18,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,2140,"",METERED WATER SALES,7023539.0,101,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,2141,"",TOWN OUTSIDE METERED WATER,1749378.0,101,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,2142,"",UNMETERED WATER SALES,15000.0,101,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,2144,"",WATER SERVICE CHARGES,25000.0,101,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,2148,"",PENALTIES/WATER RENTS,120000.0,101,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,2149,"",BRIARCLIFF WATER CAP RESERVE,0.0,101,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,2401,"",INTEREST AND EARNINGS,3000.0,101,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,2403,"",INTEREST EARNED-BRCLF WC RSRV,0.0,101,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,2680,"",INSURANCE RECOVERIES,0.0,101,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,2700,"",REIMBURSEMENT MEDICARE PART D,4000.0,102,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,2701,"",REFUNDS OF PRIOR YEARS EXPEND.,0.0,102,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,2770,"",UNCLASSIFIED REVENUES,6000.0,102,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,3960,"",EMERGENCY DISASTER ASSISTANCE,0.0,102,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,4089,"",OTHER GENERAL GOVERNMENT,0.0,102,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,4960,"",EMERGENCY DISASTER ASSISTANCE,0.0,102,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,5034,"",INTERFUND TFR DEBT SERVICE,75000.0,102,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,002,0002,6000,"",ERRP REIMBURSEMENT RESERVE,0.0,103,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,007,0007,2120,"",SEWER RENTS,999236.0,130,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,007,0007,2128,"",PENALTIES/SEWER RENTS,12000.0,130,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,007,0007,2374,"",SEWER SERVICES-TOWN OF OSSINING,135000.0,130,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,007,0007,2401,"",INTEREST AND EARNINGS,3000.0,130,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,007,0007,2680,"",INSURANCE RECOVERIES,0.0,130,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,007,0007,2700,"",REIMBURSEMENT MEDICARE PART D,1500.0,130,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,007,0007,2701,"",REFUNDS OF PRIOR YEARS EXPEND.,0.0,130,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,007,0007,2770,"",UNCLASSIFIED REVENUES,0.0,131,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,007,0007,4089,"",OTHER GENERAL GOVERNMENT,0.0,131,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,007,0007,5036,"",INTERFUND TFR FROM CAPITAL,0.0,131,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,007,0007,6000,"",ERRP REIMBURSEMENT RESERVE,0.0,131,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,008,0008,1287,"",SECTION 8 ADMIN INCOME PORT-INS,1440.0,150,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,008,0008,1289,"",OTHER GENERAL DEPT. INCOME,240336.0,150,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,008,0008,2187,"",OTHER INCOME-FRAUD RECOVERY HAP,8372.0,150,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,008,0008,2189,"",OTH.HOME & COMMTY-FRAUD,8372.0,150,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,008,0008,2401,"",INTEREST AND EARNINGS,190.0,150,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,008,0008,2770,"",UNCLASSIFIED REVENUES,0.0,150,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,008,0008,4432,"",SECTION 8 - HAP PORT IN REVENUE,11648.0,150,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,008,0008,4437,"",SECTION 8 VOUCHER REVENUE,2895000.0,150,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,008,0008,5031,"",INTERFUND TRANSFER - GENERAL FUND,84039.0,151,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,011,0011,2401,"",INTEREST - GENERAL FUND,3500.0,163,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,011,0011,2402,"",INTEREST - WATER FUND,6000.0,163,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,011,0011,2402.0006,"",CERTIORARI BOND INTEREST,0.0,163,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,011,0011,2407,"",INTEREST - SEWER FUND,50.0,163,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,011,0011,2411,"",INTEREST INCOME POST OFC/PD,600.0,163,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,011,0011,2710,"",PREM/INT ACCRUED ON OBLIGATION,0.0,163,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,011,0011,5031,"",INTERFUND TRANSFER FROM GENERAL,1573702.0,163,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,011,0011,5032,"",INTERFUND TRANSFER FROM WATER,1492951.0,163,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,011,0011,5036,"",INTERFUND TFR - CAPITAL PROJECTS,0.0,163,village-of-ossining_2013_adopted_bd1565ad.pdf
+revenue,011,0011,5037,"",INTERFUND TRANSFER FROM SEWER,25073.0,163,village-of-ossining_2013_adopted_bd1565ad.pdf

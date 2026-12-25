@@ -1,0 +1,498 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,100,TOWN BOARD,Personal Services,63324.0,25,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1010,401,TOWN BOARD,Materials & Supplies,3000.0,25,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1010,402,TOWN BOARD,Assoc. Dues & Meetings,1400.0,25,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1010,465,TOWN BOARD,Printing & Advertising,800.0,25,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1110,100,JUSTICE,Personal Services,260906.0,26,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1110,102,JUSTICE,PT Salaries /Seasonal,55785.0,26,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1110,103,JUSTICE,Overtime,36442.0,26,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1110,203,JUSTICE,Small Equipment,0.0,26,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1110,401,JUSTICE,Materials & Supplies,3000.0,26,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1110,402,JUSTICE,Assoc. Dues & Meetings,650.0,26,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1110,414,JUSTICE,Maint. & Repairs,1000.0,26,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1110,450,JUSTICE,Contractual Services,85000.0,26,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1110,469,JUSTICE,Stenographic Services,18000.0,26,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1220,100,SUPERVISOR,Personal Services,207021.0,27,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1220,102,SUPERVISOR,Salaries - P.T./Seasonal,0.0,27,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1220,401,SUPERVISOR,Materials & Supplies,5000.0,27,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1315,100,COMPTROLLER,Personal Services,149121.0,28,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1315,401,COMPTROLLER,Materials & Supplies,1250.0,28,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1315,402,COMPTROLLER,Assoc. Dues & Meetings,1500.0,28,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1315,450,COMPTROLLER,Contractual Services,18000.0,28,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1315,480,COMPTROLLER,Auditor,65200.0,28,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1325,401,PRINTING,Materials & Supplies,18000.0,29,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1325,414,PRINTING,Maint. & Repairs,550.0,29,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1325,420,PRINTING,Postage,45000.0,29,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1330,100,RECEIVER OF TAXES,Personal Services,158281.0,30,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1330,401,RECEIVER OF TAXES,Materials & Supplies,12500.0,30,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1330,402,RECEIVER OF TAXES,Assoc. Dues & Meetings,500.0,30,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1330,450,RECEIVER OF TAXES,Contractual Services,9000.0,30,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1345,100,COMPUTER,Personal Services,84616.0,31,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1345,203,COMPUTER,Small Equipment,50000.0,31,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1345,401,COMPUTER,Materials & Supplies,7000.0,31,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1345,402,COMPUTER,Assoc. Dues & Meetings,1500.0,31,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1345,414,COMPUTER,Maint. & Repairs,54000.0,31,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1345,450,COMPUTER,Contractual Services,48000.0,31,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1355,100,ASSESSOR,Personal Services,166019.0,32,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1355,102,ASSESSOR,Salaries - P.T./Seasonal,18228.0,32,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1355,401,ASSESSOR,Materials & Supplies,800.0,32,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1355,402,ASSESSOR,Assoc. Dues & Meetings,300.0,32,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1355,430,ASSESSOR,Training,1000.0,32,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1355,450,ASSESSOR,Contractual Services,15000.0,32,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1355,452,ASSESSOR,Bd. of Assessment Rev.,5100.0,32,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1410,100,TOWN CLERK,Personal Services,129618.0,33,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1410,401,TOWN CLERK,Materials & Supplies,1100.0,33,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1410,402,TOWN CLERK,Assoc. Dues & Meetings,850.0,33,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1410,432,TOWN CLERK,Travel & Auto,100.0,33,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1410,450,TOWN CLERK,Contractual Services,3927.0,33,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1410,465,TOWN CLERK,Printing & Advertising,6000.0,33,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1410,495,TOWN CLERK,Records Management Prog.,1000.0,33,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1420,100,LAW,Personal Services,233759.0,34,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1420,401,LAW,Materials & Supplies,13500.0,34,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1420,426,LAW,Tax Lien Foreclosure,500.0,34,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1420,455,LAW,Certiorari Proceedings,36000.0,34,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1420,462,LAW,Legal Expense,80000.0,34,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1450,102,ELECTIONS,Salaries - P.T./Seasonal,4600.0,35,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1450,450,ELECTIONS,Contractual Services,19000.0,35,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1450,463,ELECTIONS,Moving & Storage,11280.0,35,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1650,428,CENTRAL TELEPHONE,Telecommunications,48000.0,36,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,301,SPECIAL ITEMS,Judgements & Claims,0.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,418,SPECIAL ITEMS,Municipal Assoc. Dues,2150.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,423,SPECIAL ITEMS,Interfund Charges,110000.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,427,SPECIAL ITEMS,Taxes on Town Properties,89000.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,450,SPECIAL ITEMS,Contractual Services,5000.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,461,SPECIAL ITEMS,Labor Negotiations,70000.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,484,SPECIAL ITEMS,C.A.P. Allocation,15852.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,494,SPECIAL ITEMS,EVAC Subsidy,15000.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,502,SPECIAL ITEMS,Unallocated Liability Ins,114661.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,601,SPECIAL ITEMS,Debt Service - Principal,354360.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,603,SPECIAL ITEMS,BAN Principal Expense,68895.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,701,SPECIAL ITEMS,Debt Service - Interest,63155.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,702,SPECIAL ITEMS,TAN INTEREST,40000.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1900,703,SPECIAL ITEMS,BAN Interest Expense,7045.0,37,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,1980,400,MTA TAX,MTA TAX,14750.0,38,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3310,100,TRAFFIC CONTROL,Personal Services,136226.0,39,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3310,103,TRAFFIC CONTROL,Overtime,0.0,39,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3310,414,TRAFFIC CONTROL,Maint. & Repairs,14500.0,39,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3310,460,TRAFFIC CONTROL,Signs,18000.0,39,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3320,100,PARKING,Personal Services,0.0,40,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3320,102,PARKING,PT Salaries /Seasonal,35000.0,40,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3320,103,PARKING,Overtime,1000.0,40,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3320,401,PARKING,Materials & Supplies,5000.0,40,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3320,408,PARKING,Gasoline and Diesel,20000.0,40,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3320,414,PARKING,Maint. & Repairs,10500.0,40,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3325,100,GRAYROCK COMMUTER LOT,Personal Services,52099.0,41,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3325,401,GRAYROCK COMMUTER LOT,Materials & Supplies,500.0,41,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3325,406,GRAYROCK COMMUTER LOT,Electricity,3650.0,41,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3325,423,GRAYROCK COMMUTER LOT,Rent,25500.0,41,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3640,401,EMERGENCY CONTROL,Materials & Supplies,3500.0,42,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3640,414,EMERGENCY CONTROL,Maint. & Repairs,5500.0,42,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3640,432,EMERGENCY CONTROL,Travel & Auto,3000.0,42,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,3640,434,EMERGENCY CONTROL,Uniforms & Accessories,6000.0,42,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,5010,100,HIGHWAY SUPERINTENDENT,Personal Services,186113.0,43,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6770,100,SENIOR PROGRAMS,Personal Services,274836.0,44,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6770,102,SENIOR PROGRAMS,Salaries - P.T./Seasonal,23000.0,44,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6770,201,SENIOR PROGRAMS,Equipment,0.0,44,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6770,401,SENIOR PROGRAMS,Materials & Supplies,3000.0,44,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6770,402,SENIOR PROGRAMS,Assoc. Dues & Meetings,100.0,44,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6770,414,SENIOR PROGRAMS,Maint. & Repairs,4750.0,44,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6770,423,SENIOR PROGRAMS,Rent,6000.0,44,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6770,428,SENIOR PROGRAMS,Telecommunications,2550.0,44,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6770,432,SENIOR PROGRAMS,Travel & Auto,7500.0,44,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6770,456,SENIOR PROGRAMS,Taxi Program for Seniors,6000.0,44,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6770,466,SENIOR PROGRAMS,Recreational Services,11350.0,44,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6872,100,SENIOR NUTRITION PROGRAM,Personal Services,62278.0,45,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6872,102,SENIOR NUTRITION PROGRAM,Salaries - P.T./Seasonal,85000.0,45,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6872,401,SENIOR NUTRITION PROGRAM,Materials & Supplies,6000.0,45,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6872,407,SENIOR NUTRITION PROGRAM,Food (subcontracts),165000.0,45,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6872,428,SENIOR NUTRITION PROGRAM,Telecommunications,2400.0,45,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6910,102,COMMUNITY FUND-SR PROGRAMS,Salaries - P.T./Seasonal,45000.0,46,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6910,457,COMMUNITY FUND-SR PROGRAMS,Community Affairs,13250.0,46,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,6910,800,COMMUNITY FUND-SR PROGRAMS,Employee Benefits,5000.0,46,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7140,100,RECREATION,Personal Services,253310.0,47,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7140,102,RECREATION,Salaries - P.T./Seasonal,34500.0,47,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7140,103C,RECREATION,OVERTIME-CARNIVAL,0.0,47,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7140,401,RECREATION,Materials & Supplies,34000.0,47,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7140,431,RECREATION,Transportation,2250.0,47,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7140,432,RECREATION,Travel & Auto,1200.0,47,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7140,450,RECREATION,Contractual Services,67000.0,47,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7140,459,RECREATION,Custodial Services,1050.0,47,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7140,482,RECREATION,Bronxville Vil. Subsidies,2750.0,47,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7140,488,RECREATION,Program for Disabled,28586.0,47,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7140,491,RECREATION,Misc Events,15000.0,47,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7140,493,RECREATION,Tuckahoe Prog/Community Sub.,36098.0,47,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7141,102,RECREATION -DAY CAMPS,Salaries - P.T./Seasonal,290000.0,48,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7141,401,RECREATION -DAY CAMPS,Materials & Supplies,22500.0,48,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7141,431,RECREATION -DAY CAMPS,Transportation,58000.0,48,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7141,450,RECREATION -DAY CAMPS,Contractual Services,133000.0,48,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7142,102,RECREATION TEEN SCENE,PT Salaries /Seasonal,12000.0,49,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7142,401,RECREATION TEEN SCENE,Materials & Supplies,7200.0,49,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7142,431,RECREATION TEEN SCENE,Transportation,6100.0,49,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7142,450,RECREATION TEEN SCENE,Contractual Services,15600.0,49,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7150,100,PARKS & BUILDING MAINT.,Personal Services,485986.0,50,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7150,102,PARKS & BUILDING MAINT.,Salaries - P.T./Seasonal,20000.0,50,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7150,103,PARKS & BUILDING MAINT.,Overtime,20000.0,50,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7150,401,PARKS & BUILDING MAINT.,Materials & Supplies,64000.0,50,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7150,414,PARKS & BUILDING MAINT.,Maint. & Repairs,275000.0,50,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7150,432,PARKS & BUILDING MAINT.,Travel & Auto,18000.0,50,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7150,435,PARKS & BUILDING MAINT.,Utilities,190000.0,50,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7310,102,YOUTH SERVICES,Salaries - P.T./Seasonal,8950.0,51,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7310,422,YOUTH SERVICES,Programing Materials,0.0,51,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,7310,450,YOUTH SERVICES,Contractual Services,13950.0,51,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,8686,100,COMMUNITY DEVELOPMENT,Personal Services,135025.0,52,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,8686,203,COMMUNITY DEVELOPMENT,Small Equipment,0.0,52,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,8686,401,COMMUNITY DEVELOPMENT,Materials & Supplies,1500.0,52,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,8686,402,COMMUNITY DEVELOPMENT,Assoc. Dues & Meetings,0.0,52,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,8686,450,COMMUNITY DEVELOPMENT,Contractual Services,37000.0,52,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,8686,800,COMMUNITY DEVELOPMENT,Employee Benefits,50000.0,52,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,9000,801,EMPLOYEE BENEFITS,State Retirement,589000.0,53,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,9000,803,EMPLOYEE BENEFITS,Social Security,310000.0,53,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,9000,804,EMPLOYEE BENEFITS,Workers' Compensation,143960.0,53,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,9000,805,EMPLOYEE BENEFITS,Unemployment Insurance,15000.0,53,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,A,9000,806,EMPLOYEE BENEFITS,Health & Dental Insurance,920000.0,53,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,1900,301,SPECIAL ITEMS,Judgements & Claims,10000.0,55,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,1900,489,SPECIAL ITEMS,Housing ETPA,5000.0,55,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,1900,502,SPECIAL ITEMS,Unallocated Liability Ins,188636.0,55,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,1900,601,SPECIAL ITEMS,Debt Service - Principal,181525.0,55,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,1900,603,SPECIAL ITEMS,BAN Principal Expense,104355.0,55,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,1900,701,SPECIAL ITEMS,Debt Service - Interest,27575.0,55,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,1900,703,SPECIAL ITEMS,BAN Interest Expense,6525.0,55,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,1980,400,MTA TAX,MTA TAX,19500.0,56,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,2989,422,EDUCATION - D.A.R.E.,Programing Materials,6000.0,57,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,100,POLICE,Personal Services,5017360.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,103,POLICE,Overtime,50000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,103G,POLICE,Police O/T 1.5 Grant,0.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,103P,POLICE,Overtime Private Pay,0.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,103S,POLICE,Overtime -Straight,0.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,104,POLICE,Police Holiday Pay,240986.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,201,POLICE,Equipment,133000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,203,POLICE,Small Equipment,41000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,401,POLICE,Materials & Supplies,28000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,402,POLICE,Assoc. Dues & Meetings,3200.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,408,POLICE,Gasoline,80000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,412,POLICE,Investigations,2500.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,415,POLICE,Maint. & Repairs - Auto,36000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,416,POLICE,Maint. & Repairs - Radio,10000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,423,POLICE,Interfund Charges/Rent,24391.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,428,POLICE,Telecommunications,53000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,429,POLICE,Towing,35000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,430,POLICE,Training,35000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,434,POLICE,Uniforms & Accessories,36000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,434E,POLICE,UNIFORM-ERU,1800.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,471,POLICE,Canine Unit,0.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,472,POLICE,Child Seat Program Supplies,4000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3120,498,POLICE,Miscellaneous,32000.0,58,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3121,100,POLICE CIVILIAN,Personal Services,50655.0,59,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3121,102,POLICE CIVILIAN,PT Salaries /Seasonal,50000.0,59,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3510,450,ANIMAL CONTROL,Contractual Services,11800.0,60,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3620,100,SAFETY INSPECTION,Personal Services,193523.0,61,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3620,102,SAFETY INSPECTION,Salaries - P.T./Seasonal,0.0,61,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3620,203,SAFETY INSPECTION,Small Equipment,0.0,61,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3620,401,SAFETY INSPECTION,Materials & Supplies,1200.0,61,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3620,402,SAFETY INSPECTION,Assoc. Dues & Meetings,800.0,61,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3620,414,SAFETY INSPECTION,Maint. & Repairs,3000.0,61,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3620,423,SAFETY INSPECTION,Interfund Charge/ Rent,18212.0,61,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3620,428,SAFETY INSPECTION,Telecommunications,1500.0,61,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3620,432,SAFETY INSPECTION,Travel & Auto,450.0,61,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3620,458,SAFETY INSPECTION,Consulting Services,134000.0,61,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3640,423,EMERGENCY CONTROL,Interfund Charge/Rent,7674.0,62,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,3640,502,EMERGENCY CONTROL,Liability Insurance,7398.0,62,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,6410,102,CABLE TELEVISION,Salaries - P.T./Seasonal,34000.0,63,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,6410,401,CABLE TELEVISION,Materials & Supplies,1000.0,63,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,6410,450,CABLE TELEVISION,Contractual Services,2000.0,63,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,8010,100,ZONING BOARD OF APPEALS,Personal Services,68459.0,64,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,8010,401,ZONING BOARD OF APPEALS,Materials & Supplies,1200.0,64,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,8010,402,ZONING BOARD OF APPEALS,Assoc. Dues & Meetings,500.0,64,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,8010,423,ZONING BOARD OF APPEALS,Interfund Charge/Rent,2529.0,64,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,8010,467,ZONING BOARD OF APPEALS,Secretarial Services,4500.0,64,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,8020,100,PLANNING BOARD,Personal Services,102689.0,65,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,8020,401,PLANNING BOARD,Materials & Supplies,1200.0,65,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,8020,402,PLANNING BOARD,Assoc. Dues & Meetings,2500.0,65,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,8020,423,PLANNING BOARD,Interfund Charge/Rent,2529.0,65,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,8020,450,PLANNING BOARD,Contractual Services,5000.0,65,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,8020,458,PLANNING BOARD,Consulting Services,2000.0,65,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,8020,467,PLANNING BOARD,Secretarial Services,9000.0,65,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,9000,801,EMPLOYEE BENEFITS,State Retirement,1400000.0,66,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,9000,803,EMPLOYEE BENEFITS,Social Security,450000.0,66,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,9000,804,EMPLOYEE BENEFITS,Workers' Compensation,242934.0,66,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,9000,805,EMPLOYEE BENEFITS,Unemployment Insurance,10000.0,66,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,9000,806,EMPLOYEE BENEFITS,Health & Dental Insurance,1753300.0,66,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,9000,807,EMPLOYEE BENEFITS,Welfare Plan,58500.0,66,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,B,9000,808,EMPLOYEE BENEFITS,Police Pension (Town),1800.0,66,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,100,HIGHWAY - GENERAL REPAIRS,Personal Services,1396589.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,102,HIGHWAY - GENERAL REPAIRS,Salaries - P.T./Seasonal,50000.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,103,HIGHWAY - GENERAL REPAIRS,Overtime,95000.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,401,HIGHWAY - GENERAL REPAIRS,Materials & Supplies,60000.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,408,HIGHWAY - GENERAL REPAIRS,Gasoline and Diesel,85000.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,414,HIGHWAY - GENERAL REPAIRS,Maint. & Repairs,15000.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,423,HIGHWAY - GENERAL REPAIRS,Interfund Charge/Rent,7719.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,425,HIGHWAY - GENERAL REPAIRS,Storm Emergencies,50000.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,428,HIGHWAY - GENERAL REPAIRS,Telecommunications,5000.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,432,HIGHWAY - GENERAL REPAIRS,Travel & Auto,1500.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,434,HIGHWAY - GENERAL REPAIRS,Uniforms & Accessories,5750.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,436,HIGHWAY - GENERAL REPAIRS,Utilities & Heating Fuel,75000.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,438,HIGHWAY - GENERAL REPAIRS,Winter Abrasives,145000.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,439,HIGHWAY - GENERAL REPAIRS,CDL License Cost,200.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,450,HIGHWAY - GENERAL REPAIRS,FUEL STATION,11300.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5110,502,HIGHWAY - GENERAL REPAIRS,Liability Insurance,192335.0,68,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5112,401,HIGHWAY - PERM. IMPRVMTS.,Materials & Supplies,32000.0,69,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5112,450,HIGHWAY - PERM. IMPRVMTS.,Contractual Services,16500.0,69,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5130,203,HIGHWAY - MACHINERY,Small Equipment,5000.0,70,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5130,414,HIGHWAY - MACHINERY,Maint. & Repairs,75000.0,70,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5130,451,HIGHWAY - MACHINERY,Tires,10000.0,70,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,5140,433,HIGHWAY - BRUSH & WEEDS,Tree Purchase & Removal,20000.0,71,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,9000,801,EMPLOYEE BENEFITS,State Retirement,290000.0,72,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,9000,803,EMPLOYEE BENEFITS,Social Security,150000.0,72,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,9000,804,EMPLOYEE BENEFITS,Workers' Compensation,233935.0,72,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,9000,805,EMPLOYEE BENEFITS,Unemployment Insurance,5000.0,72,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,9000,806,EMPLOYEE BENEFITS,Health & Dental Insurance,650000.0,72,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,9700,601,HIGHWAY - DEBT SERVICE,Debt Service - Principal,1215165.0,73,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,9700,603,HIGHWAY - DEBT SERVICE,BAN Principal Expense,67000.0,73,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,9700,701,HIGHWAY - DEBT SERVICE,Debt Service - Interest,183985.0,73,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,9700,703,HIGHWAY - DEBT SERVICE,BAN Interest Expense,11750.0,73,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,DB,1980,400,MTA TAX,MTA TAX,7000.0,74,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,1980,400,MTA TAX,MTA TAX,3000.0,76,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3150,102,LOCKER ROOM,Salaries - P.T./Seasonal,37500.0,77,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3150,401,LOCKER ROOM,Materials & Supplies,6250.0,77,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3150,450,LOCKER ROOM,Contractual Services,500.0,77,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3250,100,BUILDINGS AND MAINTENANCE,Personal Services,0.0,78,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3250,103,BUILDINGS AND MAINTENANCE,Overtime,0.0,78,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3250,201,BUILDINGS AND MAINTENANCE,Equipment,6500.0,78,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3250,203,BUILDINGS AND MAINTENANCE,Small Equipment,3000.0,78,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3250,401,BUILDINGS AND MAINTENANCE,Materials & Supplies,29000.0,78,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3250,450,BUILDINGS AND MAINTENANCE,Contractual Services,76500.0,78,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3300,102,POOL OPERATIONS,Salaries - P.T./Seasonal,358125.0,79,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3300,203,POOL OPERATIONS,Small Equipment,12800.0,79,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3300,401,POOL OPERATIONS,Materials & Supplies,112000.0,79,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3300,450,POOL OPERATIONS,Contractual Services,94340.0,79,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3400,102,TENNIS OPERATIONS,Salaries - P.T./Seasonal,0.0,80,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3400,401,TENNIS OPERATIONS,Materials & Supplies,1500.0,80,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3400,450,TENNIS OPERATIONS,Contractual Services,4000.0,80,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3515,401,GOLF COURSE ADMIN.,Materials & Supplies,15000.0,81,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3515,450,GOLF COURSE ADMIN.,Contractual Services,305536.0,81,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3520,100,GOLF COURSE MAINTENANCE,Personal Services,0.0,82,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3520,103,GOLF COURSE MAINTENANCE,Overtime,0.0,82,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3520,203,GOLF COURSE MAINTENANCE,Small Equipment,0.0,82,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3520,401,GOLF COURSE MAINTENANCE,Materials & Supplies,21750.0,82,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3520,450,GOLF COURSE MAINTENANCE,Contractual Services,934672.0,82,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,100,ADMINISTRATION,Personal Services,107903.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,102,ADMINISTRATION,Salaries - P.T./Seasonal,83000.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,203,ADMINISTRATION,Small Equipment,13100.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,299,ADMINISTRATION,Depreciation Expense,0.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,301,ADMINISTRATION,Judgements & Claims,5000.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,401,ADMINISTRATION,Materials & Supplies,39500.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,423,ADMINISTRATION,Interfund Charge/Rent,28839.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,428,ADMINISTRATION,Telecommunications,8500.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,435,ADMINISTRATION,Utilities,215000.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,450,ADMINISTRATION,Contractual Services,567375.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,462,ADMINISTRATION,Legal Expense,10000.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,480,ADMINISTRATION,Auditor,8400.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,499,ADMINISTRATION,Contingencies,266369.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,502,ADMINISTRATION,Liability Insurance,110963.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,601,ADMINISTRATION,Principal-Debt Service,127285.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,701,ADMINISTRATION,Interest-Debt Service,21805.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,803,ADMINISTRATION,Social Security,60000.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,804,ADMINISTRATION,Workers' Compensation Ins,44988.0,83,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,805,ADMINISTRATION,Unemployment Insurance,65000.0,84,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,E,3600,806,ADMINISTRATION,Health & Dental Insurance,0.0,84,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,1980,400,MTA TAX,MTA TAX,4000.0,86,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,100,LIBRARY,Personal Services,821167.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,102,LIBRARY,Salaries - P.T./Seasonal,54000.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,103,LIBRARY,Overtime,2750.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,401,LIBRARY,Materials & Supplies,16000.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,402,LIBRARY,Assoc. Dues & Meetings,1500.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,403,LIBRARY,Digital Collection,5314.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,404,LIBRARY,Bldg. Maint. Supplies,19000.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,406,LIBRARY,Electricity,27200.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,409,LIBRARY,Grounds Impmts - Planting,1500.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,411,LIBRARY,Heating Fuel,21000.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,413,LIBRARY,Library Materials,66000.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,419,LIBRARY,Audio /Visual Materials,15000.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,421,LIBRARY,Printing & Supplies,500.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,422,LIBRARY,Programing Materials,5000.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,423,LIBRARY,Interfund Charge/Rent,7719.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,428,LIBRARY,Telecommunications,5000.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,437,LIBRARY,Water,2000.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,445,LIBRARY,Copy Machine Services,150.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,446,LIBRARY,Automated System Services,61500.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,468,LIBRARY,Service Contracts,15000.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,7410,502,LIBRARY,Liability Insurance,36988.0,87,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,9000,801,EMPLOYEE BENEFITS,State Retirement,165000.0,88,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,9000,803,EMPLOYEE BENEFITS,Social Security,80000.0,88,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,9000,804,EMPLOYEE BENEFITS,Workers' Compensation,35990.0,88,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,9000,805,EMPLOYEE BENEFITS,Unemployment Insurance,5000.0,88,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,9000,806,EMPLOYEE BENEFITS,Health & Dental Insurance,275000.0,88,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,9700,601,HIGHWAY - DEBT SERVICE,Debt Service - Principal,5750.0,89,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,L,9700,701,HIGHWAY - DEBT SERVICE,Debt Service - Interest,970.0,89,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,MG,1935,305,GEN. LIABILITY INSURANCE,Insurance Claims,300000.0,91,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,MG,1935,450,GEN. LIABILITY INSURANCE,Contractual Services,15000.0,91,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,MG,1935,462,GEN. LIABILITY INSURANCE,Legal Expense,200000.0,91,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,MG,1935,502,GEN. LIABILITY INSURANCE,Liability Insurance,225000.0,91,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,MW,1930,304,WORKERS' COMPENSATION,Workers' Comp. Claims,550000.0,93,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,MW,1930,450,WORKERS' COMPENSATION,Contractual Services,170000.0,93,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,MW,1930,462,WORKERS' COMPENSATION,Legal Expense,5000.0,93,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,MW,1930,804,WORKERS' COMPENSATION,Workers' Compensation Ins,175000.0,93,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SL,5182,406,STREET LIGHTING,Electricity,255000.0,95,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SL,5182,414,STREET LIGHTING,Maint. & Repairs,19000.0,95,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8160,100,REFUSE AND GARBAGE,Personal Services,986216.0,97,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8160,103,REFUSE AND GARBAGE,Overtime,10000.0,97,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8160,401,REFUSE AND GARBAGE,Materials & Supplies,15000.0,97,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8160,408,REFUSE AND GARBAGE,Gasoline and Diesel,95000.0,97,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8160,410,REFUSE AND GARBAGE,Hauling & Dumping Fees,300000.0,97,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8160,414,REFUSE AND GARBAGE,Maint. & Repairs,64500.0,97,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8160,423,REFUSE AND GARBAGE,Interfund Charge/Rent,8069.0,97,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8160,434,REFUSE AND GARBAGE,Uniforms & Accessories,4000.0,97,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8160,439,REFUSE AND GARBAGE,CDL License Cost,100.0,97,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8160,451,REFUSE AND GARBAGE,Tires,27000.0,97,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8160,502,REFUSE AND GARBAGE,Liability Insurance,73975.0,97,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8165,414,RECYCLING,Maint. & Repairs,12000.0,98,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,8165,465,RECYCLING,Printing & Advertising,3500.0,98,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,9000,801,EMPLOYEE BENEFITS,State Retirement,225000.0,99,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,9000,803,EMPLOYEE BENEFITS,Social Security,90000.0,99,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,9000,804,EMPLOYEE BENEFITS,Workers' Compensation,179950.0,99,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,9000,806,EMPLOYEE BENEFITS,Health & Dental Insurance,350000.0,99,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,9700,601,HIGHWAY - DEBT SERVICE,Debt Service - Principal,119245.0,100,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,9700,603,HIGHWAY - DEBT SERVICE,BAN Principal Expense,13400.0,100,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,9700,701,HIGHWAY - DEBT SERVICE,Debt Service - Interest,18780.0,100,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,9700,703,HIGHWAY - DEBT SERVICE,BAN Interest Expense,2515.0,100,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SR,1980,400,MTA TAX,MTA TAX,4000.0,101,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,8120,100,SANITARY SEWER,Personal Services,130606.0,103,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,8120,103,SANITARY SEWER,Overtime,12000.0,103,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,8120,401,SANITARY SEWER,Materials & Supplies,14000.0,103,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,8120,414,SANITARY SEWER,Maint. & Repairs,40000.0,103,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,8120,423,SANITARY SEWER,Interfund Charge/Rent,1000.0,103,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,8120,502,SANITARY SEWER,Liability Insurance,14795.0,103,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,9000,801,EMPLOYEE BENEFITS,State Retirement,80000.0,104,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,9000,803,EMPLOYEE BENEFITS,Social Security,15000.0,104,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,9000,804,EMPLOYEE BENEFITS,Workers' Compensation,17995.0,104,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,9000,806,EMPLOYEE BENEFITS,Health & Dental Insurance,35000.0,104,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,9700,601,HIGHWAY - DEBT SERVICE,Debt Service - Principal,24930.0,105,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,9700,701,HIGHWAY - DEBT SERVICE,DEBT SERVICE - INTEREST,3075.0,105,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SS,1980,400,MTA TAX,MTA TAX,750.0,106,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,ST,5650,100,GARTH ROAD PARKING DIST.,Personal Services,77377.0,108,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,ST,5650,301,GARTH ROAD PARKING DIST.,Judgements & Claims,5000.0,108,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,ST,5650,401,GARTH ROAD PARKING DIST.,Materials & Supplies,3750.0,108,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,ST,5650,406,GARTH ROAD PARKING DIST.,Electricity,3000.0,108,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,ST,5650,420,GARTH ROAD PARKING DIST.,Postage,1110.0,108,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,ST,5650,423,GARTH ROAD PARKING DIST.,Rent,31320.0,108,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,ST,5650,601,GARTH ROAD PARKING DIST.,Debt Service - Principal,6760.0,108,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,ST,5650,603,GARTH ROAD PARKING DIST.,BAN Principal Expense,1200.0,108,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,ST,5650,701,GARTH ROAD PARKING DIST.,Debt Service - Interest,1010.0,108,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,ST,5650,703,GARTH ROAD PARKING DIST.,BAN Interest Expense,75.0,108,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+expense,SW,8320,437,WATER DISTRICT,Water,420000.0,110,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,0599,"","",Appropriated Fund Balance,1100000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,1001,"","",Real Property Taxes,3567903.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,1081,"","",Paymts. in Lieu of Taxes,0.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,1090,"","",Tax Penalities & Interest,275000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,1255,"","",Town Clerk Fees,200000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,1258,"","",Nutrition-Particpnt. Ctrb,55000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,1720,"","",Parking Fees,525000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,1740,"","",Parking Fees - Lots,0.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,1745,"","",Parking Fees-Grayrock Lot,70000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2000,"","",Recreation Fees - Seniors,3500.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2001,"","",Recreation Fees - General,133000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2002,"","",Recreation Fees - Camps,550000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2003,"","",Recreation Fees- Teen,25000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2401,"","",Interest Earnings,10000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2410,"","",Rental of Town Hall,99614.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2411,"","",Rental of Incinerator,8069.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2610,"","",Justice Court Revenues,1000000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2611,"","",Forfeited Bail,0.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2700,"","",Medicare D Reimbursement,0.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2701,"","",Refund of Prior Yr. Exp.,0.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2703,"","",Westchester Cty Election Reimb,19000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2705,"","",Gifts and Donations,0.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2770,"","",Miscellaneous Income,0.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2775,"","",Housekeeping Fees - Aging,12000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2776,"","",Sr Taxi Program Fees,4000.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,2989,"",EDUCATION - D.A.R.E.,Other Education,0.0,113,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,3005,"","",State Aid - Mortgage Tax,725000.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,3785,"","",State Aid - Aging (C/S),29860.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,3786,"","",State Aid - Aging (SNAP),37914.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,3790,"","",Community Fund (Aging),43250.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,3820,"","",State Aid for Youth,0.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,3845,"","",State Aid - Recreation,0.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,3960,"","",State Aid,0.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,3961,"","",State Aid Misc.,0.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,4772,"","",Federal Aid-Aging (IIIB),8052.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,4782,"","",Federal Aid-Aging (Nutr),60529.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,4783,"","",Federal Aid-Aging NSIP,35821.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,4785,"","",Federal Disaster Asst.,0.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,4910,"","",Fed. Aid Comm. Developmt.,200000.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,A,5710,"","",Serial Bond Proceeds,0.0,114,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,0599,"","",Appropriated Fund Balance,1500000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,1001,"","",Real Property Taxes,6363705.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,1120,"","",Sales Tax Distribution,2000000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,1170,"","",Franchise Fees,375000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,1521,"","",Police Fees,20000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,1522,"","",Police Tow & Impound Fees,35000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,1523,"","",Police-Outside Services Fee,60000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,1560,"","",Safety Inspection Fees,475000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,2115,"","",Planning Board Fees,3000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,2116,"","",Zoning Board Fees,3500.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,2117,"","",Architect Review Board Fees,0.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,2401,"","",Interest Earnings,15000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,2402,"","",Interest DARE Reserve,0.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,2700,"","",Medicare D Reimbursement,0.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,2704,"","",Donations - D.A.R.E.,6000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,2705,"","",Gifts and Donations,2000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,2770,"","",Miscellaneous Income,0.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,2772,"","",ETPA,5000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,3001,"","",State Revenue Sharing,160000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,3389,"","",State Aid-Public Safety,25000.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,3960,"","",State Aid,0.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,4785,"","",Federal Disaster Asst.,0.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,B,5710,"","",Serial Bond Proceeds,0.0,115,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,DB,0599,"","",Appropriated Fund Balance,350000.0,116,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,DB,1001,"","",Real Property Taxes,4697322.0,116,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,DB,2301,"","",Snow Removal,19406.0,116,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,DB,2401,"","",Interest Earnings,5000.0,116,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,DB,2675,"","",Gain on Sale of Assets,0.0,116,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,DB,2700,"","",Medicare D Reimbursement,0.0,116,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,DB,2770,"","",Miscellaneous Income,4000.0,116,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,DB,3501,"","",State Aid - CHIPS,92000.0,116,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,DB,3960,"","",State Aid,0.0,116,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,DB,4785,"","",Federal Disaster Asst.,0.0,116,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,E,2006,"","",Seasonal Permits,2405000.0,117,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,E,2007,"","",Daily Fees,400000.0,117,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,E,2008,"","",Golf Cart Rentals,350000.0,117,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,E,2009,"","",Restaurant Concession,324000.0,117,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,E,2010,"","",Tennis Bubble,326000.0,117,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,E,2012,"","",Tennis Lesson Fees,0.0,117,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,E,2401,"","",Interest Earnings,0.0,117,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,E,2700,"","",Medicare D Reimbursement,0.0,117,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,E,2770,"","",Miscellaneous Income,0.0,117,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,E,4785,"","",Federal Disaster Asst.,0.0,117,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,L,0599,"","",Appropriated Fund Balance,75000.0,118,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,L,1001,"","",Real Property Taxes,1646998.0,118,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,L,2082,"","",Library Fines & Fees,25000.0,118,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,L,2401,"","",Interest Earnings,3000.0,118,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,L,2700,"","",Medicare D Reimbursement,0.0,118,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,L,2770,"","",Miscellaneous Income,2000.0,118,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,L,3840,"","",State Aid - Library,4000.0,118,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,MG,1270,"","",Shared Services-Insurance,739750.0,119,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,MG,2401,"","",Interest Income,250.0,119,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,MG,2680,"","",Insurance Recoveries,0.0,119,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,MW,1270,"","",Shared Services-Insurance,899750.0,120,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,MW,2401,"","",Interest Income,250.0,120,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,MW,2680,"","",Insurance Recoveries,0.0,120,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SL,0599,"","",Appropriated Fund Balance,0.0,121,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SL,1001,"","",Real Property Taxes,273750.0,121,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SL,2401,"","",Interest Earnings,250.0,121,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SR,0599,"","",Appropriated Fund Balance,200000.0,122,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SR,1001,"","",Real Property Taxes,2217750.0,122,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SR,2130,"","",Refuse & Garbage Fees,35000.0,122,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SR,2376,"","",Recycling Charge-Villages,37000.0,122,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SR,2401,"","",Interest Earnings,2500.0,122,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SR,2410,"","",Interfund Revenue,110000.0,122,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SR,2700,"","",Medicare D Reimbursement,0.0,122,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SS,0599,"","",Appropriated Fund Balance,75000.0,123,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SS,1001,"","",Real Property Taxes,313401.0,123,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SS,2401,"","",Interest Earnings,750.0,123,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SS,4785,"","",Federal Disaster Asst.,0.0,123,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,ST,0599,"","",Appropriated Fund Balance,20000.0,124,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,ST,1001,"","",Real Property Taxes,110502.0,124,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,ST,2401,"","",Interest Earnings,100.0,124,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,ST,5710,"","",Serial Bond Proceeds,0.0,124,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SW,1001,"","",Real Property Taxes,419800.0,125,town-of-eastchester_2015_adopted_c74b9d3c.pdf
+revenue,SW,2401,"","",Interest Earnings,200.0,125,town-of-eastchester_2015_adopted_c74b9d3c.pdf

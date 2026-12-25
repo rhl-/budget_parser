@@ -277,7 +277,7 @@ class Model:
         return Period.ending(year, self.governments[government].year_ends)
 
     def _read_adopted(self):
-        books = {r["file"]: r["budget_year"] for r in json.loads((self.data / "municipal/report.json").read_text())}
+        books = {f: r["budget_year"] for r in json.loads((self.data / "municipal/report.json").read_text()) for f in (*r.get("parts", {}), r["file"])}
         for path in sorted((self.data / "municipal").glob("*/*.csv")):
             place, period = path.parent.name, self.budget_period(path.parent.name, path.stem)
             by_funds = defaultdict(list)

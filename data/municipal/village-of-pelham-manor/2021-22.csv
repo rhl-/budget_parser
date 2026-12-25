@@ -1,0 +1,181 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,4,Board of Trustees,Contractual Exp.,900.0,10,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1230,1,Manager,Personal Services,215000.0,10,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1230,203,Manager,Office Equipment,1000.0,10,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1230,401,Manager,Vehicle Repair,300.0,10,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1230,402,Manager,Radio Repair,100.0,10,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1230,403,Manager,Gas Oil,2250.0,10,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1230,422,Manager,Travel Meetings,3000.0,10,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1320,4,Auditor,Contractual Exp.,36000.0,10,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1325,1,Treasurer (Manager),Personal Services,138196.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1325,413,Treasurer (Manager),Pub Wks Contracts,37500.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1325,418,Treasurer (Manager),Postage,6500.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1325,421,Treasurer (Manager),Professional Svcs,14000.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1325,422,Treasurer (Manager),Travel Meetings,550.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1325,423,Treasurer (Manager),Printing,900.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1355,423,Assessment (Manager),Printing,750.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1410,1,Clerk (Manager),Personal Services,308600.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1410,203,Clerk (Manager),Office Equipment,1000.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1410,404,Clerk (Manager),Telecommunication,11500.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1410,407,Clerk (Manager),Supplies,9000.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1410,408,Clerk (Manager),Equipment Repair,500.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1410,418,Clerk (Manager),Postage,3850.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1410,420,Clerk (Manager),Legal Ads,2100.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1410,423,Clerk (Manager),Printing,1000.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1410,424,Clerk (Manager),Publications,9000.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1410,429,Clerk (Manager),Training Expense,450.0,11,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1420,421,Law (Village Attorney),Professional Svcs,97500.0,12,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1430,421,Personnel (Manager),Professional Svcs,75000.0,12,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1450,4,Elections (Manager),Contractual Exp.,7500.0,12,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1620,1,Buildings (Manager),Personal Services,224.0,12,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1620,204,Buildings (Manager),Operational Equip,2500.0,12,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1620,404,Buildings (Manager),Telecommunication,14000.0,12,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1620,407,Buildings (Manager),Supplies,2500.0,12,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1620,409,Buildings (Manager),Bldg Maintenance,37500.0,12,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1620,410,Buildings (Manager),Heat Utilities,45000.0,12,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1620,415,Buildings (Manager),Bldg Renovations,25000.0,12,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1620,427,Buildings (Manager),Equipment Rental,6000.0,12,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1640,1,Central Garage (DPW),Personal Services,11528.0,13,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1640,403,Central Garage (DPW),"Gasoline, Town Sch.",10000.0,13,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1640,404,Central Garage (DPW),Telephone,1500.0,13,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1640,407,Central Garage (DPW),Supplies,6100.0,13,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1640,408,Central Garage (DPW),Equipment Repair,1650.0,13,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1640,409,Central Garage (DPW),Bldg Maintenance,4500.0,13,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1640,410,Central Garage (DPW),Heat Utilities,7250.0,13,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1910,4,Special Items,Insurance,397500.0,13,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1920,4,Special Items,Municipal Dues,7700.0,13,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1930,4,Special Items,Judgments; Claims,55000.0,13,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1950,4,Special Items,Taxes,6000.0,13,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,1990,4,Special Items,Contingencies,60000.0,13,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,1,Police,Personal Services,4230056.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,201,Police,Vehicles,96000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,202,Police,Radio,81000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,203,Police,Office Equipment,6500.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,204,Police,Operational Equip,70000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,401,Police,Vehicle Repair,18000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,402,Police,Radio Repair,2500.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,403,Police,Gas Oil,30000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,404,Police,Telecommunication,49000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,406,Police,Ammunition,13500.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,407,Police,Supplies,15000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,408,Police,Equipment Repair,37000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,418,Police,Postage,1000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,419,Police,Training Aids,4000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,422,Police,Travel Meetings,1500.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,423,Police,Printing,15000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,424,Police,Publications,1000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,425,Police,Uniforms,64000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3120,428,Police,Educational Exp.,10000.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3150,1,Jail,Personal Services,2500.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3150,4,Jail,Contractual Exp.,300.0,14,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,1,Fire,Personal Services,2503241.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,202,Fire,Radio,137000.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,203,Fire,Office Equipment,2000.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,204,Fire,Operational Equip,8500.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,401,Fire,Vehicle Repair,16500.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,402,Fire,Radio Repair,2000.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,403,Fire,Gas Oil,6960.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,404,Fire,Telephone,1000.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,407,Fire,Supplies,10000.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,408,Fire,Equipment Repair,4000.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,419,Fire,Training Aids,5000.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,422,Fire,Travel Meetings,620.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,424,Fire,Publications,500.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,425,Fire,Uniforms,19520.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,426,Fire,Annual Inspection,6800.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,428,Fire,Educational Exp,2500.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3410,429,Fire,Training Expense,3000.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,3510,413,Control of Animals,Pub Wks Contracts,12500.0,15,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5110,1,Street Maintenance,Personal Services,149202.0,16,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5110,401,Street Maintenance,Vehicle Repair,9000.0,16,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5110,402,Street Maintenance,Radio Repair,700.0,16,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5110,407,Street Maintenance,Supplies,6000.0,16,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5110,413,Street Maintenance,Pub Wks Contracts,435000.0,16,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5110,425,Street Maintenance,Uniforms,4500.0,16,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5110,429,Street Maintenance,Training Expense,450.0,16,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5120,1,Traffic Control (DPW),Personal Services,2800.0,16,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5120,405,Traffic Control (DPW),Traffic Signs,5250.0,16,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5120,407,Traffic Control (DPW),Supplies,2500.0,16,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5120,408,Traffic Control (DPW),Equipment Repair,2000.0,16,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5120,414,Traffic Control (DPW),Electricity,3750.0,16,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5142,1,Snow Removal,Personal Services,22559.0,17,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5142,407,Snow Removal,Supplies,55000.0,17,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5142,408,Snow Removal,Equipment Repair,22000.0,17,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5182,1,Street Lighting,Personal Services,14531.0,17,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5182,407,Street Lighting,Supplies,1500.0,17,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5182,414,Street Lighting,Electricity,31000.0,17,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5410,1,Sidewalk Replacement,Personal Services,195.0,17,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,5410,413,Sidewalk Replacement,Pub Wks Contracts,50000.0,17,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,7110,1,Parks,Personal Services,281423.0,18,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,7110,407,Parks,Supplies,5250.0,18,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,7110,408,Parks,Equipment Repair,3000.0,18,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,7110,410,Parks,Heat Utilities,20000.0,18,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,7110,413,Parks,Pub Wks Contracts,10000.0,18,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,7550,4,Celebrations,Contractual Exp.,2000.0,18,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8010,4,Zoning (Manager),Contractual Exp.,5000.0,18,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8020,1,Code Enforcement (Manager),Personal Services,25000.0,18,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8020,4,Code Enforcement (Manager),Contractual Exp.,2000.0,18,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8120,1,Sanitary Sewers,Personal Services,4497.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8120,204,Sanitary Sewers,Operational Equip,60000.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8120,408,Sanitary Sewers,Equipment Repair,700.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8120,413,Sanitary Sewers,Pub Wks Contracts,130000.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8140,1,Storm Sewers,Personal Services,1458.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8140,407,Storm Sewers,Supplies,2000.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8140,413,Storm Sewers,Pub Wks Contracts,30000.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8160,1,Refuse Collection,Personal Services,473446.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8160,401,Refuse Collection,Vehicle Repair,25000.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8160,402,Refuse Collection,Radio Repair,200.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8160,403,Refuse Collection,Gas Oil,10000.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8160,407,Refuse Collection,Supplies,1500.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8160,425,Refuse Collection,Uniforms,3500.0,19,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8161,416,Refuse Disposal,Disposal,65000.0,20,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8170,1,Street Cleaning,Personal Services,72718.0,20,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8170,403,Street Cleaning,Gas Oil,11500.0,20,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8170,407,Street Cleaning,Supplies,700.0,20,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8170,408,Street Cleaning,Equipment Repair,7500.0,20,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8170,413,Street Cleaning,Pub Wks Contracts,20000.0,20,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8560,1,Shade Trees,Personal Services,14341.0,20,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8560,407,Shade Trees,Supplies,1250.0,20,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8560,408,Shade Trees,Equipment Repair,500.0,20,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,8560,413,Shade Trees,Pub Wks Contracts,32000.0,20,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,9010,8,EMPLOYEE BENEFITS,Emp Retirement,218686.0,21,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,9015,8,EMPLOYEE BENEFITS,P F Retirement,1775543.0,21,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,9030,8,EMPLOYEE BENEFITS,FICA,588033.0,21,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,9040,8,EMPLOYEE BENEFITS,Workers Comp.,430000.0,21,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,9045,8,EMPLOYEE BENEFITS,Life Insurance,34500.0,21,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,9050,8,EMPLOYEE BENEFITS,Unemployment Ins.,1000.0,21,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,9060,8,EMPLOYEE BENEFITS,Health Insurance,2429061.0,21,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,9188,8,EMPLOYEE BENEFITS,Vision Care,13500.0,21,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,9189,8,EMPLOYEE BENEFITS,Dental Plan,99500.0,21,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,9901,9,TRANSFERS,Insurance Reserve,4000.0,21,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+expense,A,9902,9,TRANSFERS,Equip. Repair Res.,2500.0,21,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,1090,"","",Penalties,15000.0,22,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,1110,"","",Sales Use Tax,1050000.0,22,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,1130,"","",Utility receipts tax,145000.0,22,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,1170,"","",CATV franchise fee,130000.0,22,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,1255,"","",Clerk fees,37500.0,22,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,1520,"","",Police fees,35000.0,22,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,1540,"","",Fire fees,4000.0,22,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,1601,"","",Registrars fees,1000.0,22,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2122,"","",Sewer charges,18000.0,22,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2260,"","",Police protection,6000.0,22,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2302,"","",Snow services,8000.0,22,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2304,"","",Gasoline (Town School),10000.0,22,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2401,"","",Interest earnings,5000.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2410,"","",Rental of Real Property,277500.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2450,"","",Commissions,10.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2501,"","",Business licenses,250000.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2525,"","",Building permits,256000.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2544,"","",Dog licenses,4000.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2590,"","",Permits (DPW),28500.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2610,"","",Fines forfeitures,50000.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2620,"","",Deposit forfeitures,50.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2650,"","",Scrap excess,5000.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2655,"","",Other minor sales,300.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2680,"","",Insurance recoveries,5000.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2690,"","",Other compensation,100.0,23,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2701,"","","Refunds, prior years",2000.0,24,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2570,"","",Aim Related Payment,60000.0,24,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,2770,"","",Other revenue,100.0,24,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,3005,"","",Mortgage tax,200000.0,24,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf
+revenue,A,3501,"","",Highway aid,123000.0,24,village-of-pelham-manor_2022-23_adopted_4b7e5cc3.pdf

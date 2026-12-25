@@ -1,0 +1,185 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,4,Board of Trustees,Contractual Exp.,900.0,3,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1230,1,Manager,Personal Services,188700.0,3,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1230,203,Manager,Office Equipment,1000.0,3,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1230,401,Manager,Vehicle Repair,300.0,3,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1230,402,Manager,Radio Repair,100.0,3,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1230,403,Manager,Gas Oil,3750.0,3,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1230,422,Manager,Travel Meetings,3000.0,3,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1320,4,Auditor,Contractual Exp.,14500.0,3,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1325,1,Treasurer (Manager),Personal Services,124880.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1325,413,Treasurer (Manager),Pub Wks Contracts,32000.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1325,418,Treasurer (Manager),Postage,4500.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1325,421,Treasurer (Manager),Professional Svcs,12500.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1325,423,Treasurer (Manager),Printing,400.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1325,429,Treasurer (Manager),Training Expense,550.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1355,423,Assessment (Manager),Printing,750.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1410,1,Clerk (Manager),Personal Services,266175.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1410,203,Clerk (Manager),Office Equipment,1000.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1410,404,Clerk (Manager),Telephone,8500.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1410,407,Clerk (Manager),Supplies,6000.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1410,408,Clerk (Manager),Equipment Repair,500.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1410,418,Clerk (Manager),Postage,3750.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1410,420,Clerk (Manager),Legal Ads,950.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1410,423,Clerk (Manager),Printing,1750.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1410,424,Clerk (Manager),Publications,10000.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1410,429,Clerk (Manager),Training Expense,450.0,4,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1420,421,Law (Village Attorney),Professional Svcs,50000.0,5,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1430,421,Personnel (Manager),Professional Svcs,50000.0,5,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1450,4,Elections (Manager),Contractual Exp.,7500.0,5,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1620,1,Buildings (Manager),Personal Services,2584.0,5,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1620,204,Buildings (Manager),Operational Equip,2500.0,5,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1620,404,Buildings (Manager),Telephone,13250.0,5,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1620,407,Buildings (Manager),Supplies,2500.0,5,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1620,409,Buildings (Manager),Bidg Maintenance,35000.0,5,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1620,410,Buildings (Manager),Heat Utilities,36500.0,5,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1620,415,Buildings (Manager),Bldg Renovations,10000.0,5,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1620,427,Buildings (Manager),Equipment Rental,6000.0,5,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1640,1,Central Garage (DPW),Personal Services,18482.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1640,204,Central Garage (DPW),Operational Equip,35000.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1640,403,Central Garage (DPW),"Gasoline, Town Sch.",10000.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1640,404,Central Garage (DPW),Telephone,1500.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1640,407,Central Garage (DPW),Supplies,5750.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1640,408,Central Garage (DPW),Equipment Repair,2150.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1640,409,Central Garage (DPW),Bldg Maintenance,4500.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1640,410,Central Garage (DPW),Heat Utilities,6500.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1910,4,Special Items,insurance,301875.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1920,4,Special Items,Municipal Dues,7700.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1930,4,Special Items,Judgments; Claims,75000.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1950,4,Special Items,Taxes,6000.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,1990,4,Special Items,Contingencies,70000.0,6,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,1,Police,Personal Services,3496595.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,201,Police,Vehicles,76000.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,202,Police,Radio,11500.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,203,Police,Office Equipment,2000.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,204,Police,Operational Equip,3000.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,401,Police,Vehicle Repair,16500.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,402,Police,Radio Repair,4000.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,403,Police,Gas Oil,36500.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,404,Police,Telephone,13750.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,406,Police,Ammunition,10000.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,407,Police,Supplies,9000.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,408,Police,Equipment Repair,3000.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,418,Police,Postage,1000.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,419,Police,Training Aids,1700.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,422,Police,Travel Meetings,1500.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,423,Police,Printing,20000.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,424,Police,Publications,600.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,425,Police,Uniforms,37500.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3120,428,Police,Educational Exp.,7500.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3150,1,Jail,Personal Services,2500.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3150,4,Jail,Contractual Exp.,300.0,7,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,1,Fire,Personal Services,2234622.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,202,Fire,Radio,6000.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,203,Fire,Office Equipment,1000.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,204,Fire,Operational Equip,5500.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,401,Fire,Vehicle Repair,18000.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,402,Fire,Radio Repair,3500.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,403,Fire,Gas Oil,7500.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,404,Fire,Telephone,2500.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,407,Fire,Supplies,7890.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,408,Fire,Equipment Repair,3000.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,419,Fire,Training Aids,3000.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,422,Fire,Travel Meetings,620.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,424,Fire,Publications,500.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,425,Fire,Uniforms,16960.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,426,Fire,Annual Inspection,7800.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,428,Fire,Educational Exp,2500.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3410,429,Fire,Training Expense,3000.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,3510,413,Control of Animals,Pub Wks Contracts,12000.0,8,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5110,1,Street Maintenance,Personal Services,66778.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5110,204,Street Maintenance,Operational Equip,75000.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5110,401,Street Maintenance,Vehicle Repair,10500.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5110,402,Street Maintenance,Radio Repair,700.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5110,407,Street Maintenance,Supplies,6500.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5110,413,Street Maintenance,Pub Wks Contracts,173000.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5110,425,Street Maintenance,Uniforms,3500.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5110,429,Street Maintenance,Training Expense,450.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5120,1,Traffic Control (DPW),Personal Services,6180.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5120,405,Traffic Control (DPW),Traffic Signs,2500.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5120,407,Traffic Control (DPW),Supplies,3750.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5120,408,Traffic Control (DPW),Equipment Repair,1800.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5120,414,Traffic Control (DPW),Electricity,3750.0,9,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5142,1,Snow Removal,Personal Services,37274.0,10,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5142,407,Snow Removal,Supplies,55000.0,10,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5142,408,Snow Removal,Equipment Repair,22000.0,10,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5182,1,Street Lighting,Personal Services,8765.0,10,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5182,204,Street Lighting,Operational Equip,15000.0,10,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5182,407,Street Lighting,Supplies,6500.0,10,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5182,414,Street Lighting,Electricity,43750.0,10,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5410,1,Sidewalk Replacement,Personal Services,284.0,10,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,5410,413,Sidewalk Replacement,Pub Wks Contracts,25000.0,10,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,7110,1,Parks,Personal Services,259158.0,11,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,7110,407,Parks,Supplies,5250.0,11,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,7110,408,Parks,Equipment Repair,4500.0,11,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,7110,410,Parks,Heat Utilities,16000.0,11,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,7110,413,Parks,Pub Wks Contracts,10000.0,11,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,7550,4,Celebrations,Contractual Exp.,1000.0,11,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8010,4,Zoning (Manager),Contractual Exp.,15000.0,11,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8020,1,Code Enforcement (Manager),Personal Services,46413.0,11,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8020,4,Code Enforcement (Manager),Contractual Exp.,2500.0,11,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8120,1,Sanitary Sewers,Personal Services,502.0,12,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8120,408,Sanitary Sewers,Equipment Repair,700.0,12,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8120,413,Sanitary Sewers,Pub Wks Contracts,122500.0,12,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8140,1,Storm Sewers,Personal Services,502.0,12,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8140,407,Storm Sewers,Supplies,2000.0,12,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8140,413,Storm Sewers,Pub Wks Contracts,22500.0,12,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8160,1,Refuse Collection,Personal Services,411463.0,12,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8160,401,Refuse Collection,Vehicle Repair,20000.0,12,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8160,402,Refuse Collection,Radio Repair,200.0,12,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8160,403,Refuse Collection,Gas Oil,10500.0,12,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8160,407,Refuse Collection,Supplies,1500.0,12,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8160,425,Refuse Collection,Uniforms,3500.0,12,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8161,416,Refuse Disposal,Disposal,67500.0,13,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8170,1,Street Cleaning,Personal Services,70480.0,13,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8170,403,Street Cleaning,Gas Oil,20000.0,13,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8170,407,Street Cleaning,Supplies,1700.0,13,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8170,408,Street Cleaning,Equipment Repair,10250.0,13,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8170,413,Street Cleaning,Pub Wks Contracts,32500.0,13,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8560,1,Shade Trees,Personal Services,7997.0,13,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8560,407,Shade Trees,Supplies,1250.0,13,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8560,408,Shade Trees,Equipment Repair,500.0,13,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,8560,413,Shade Trees,Pub Wks Contracts,22500.0,13,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,9010,8,EMPLOYEE BENEFITS,Emp Retirement,211800.0,14,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,9015,8,EMPLOYEE BENEFITS,P &F Retirement,1181000.0,14,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,9030,8,EMPLOYEE BENEFITS,FICA,545612.0,14,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,9040,8,EMPLOYEE BENEFITS,Workers Comp.,675000.0,14,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,9045,8,EMPLOYEE BENEFITS,Life Insurance,30500.0,14,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,9050,8,EMPLOYEE BENEFITS,Unemployment Ins.,1000.0,14,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,9060,8,EMPLOYEE BENEFITS,Health Insurance,2096346.0,14,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,9085,8,EMPLOYEE BENEFITS,Disabled Firefighters,60000.0,14,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,9188,8,EMPLOYEE BENEFITS,Vision Care,12750.0,14,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,9189,8,EMPLOYEE BENEFITS,Dental Plan,89500.0,14,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,9901,9,TRANSFERS,Insurance Reserve,5000.0,14,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+expense,A,9902,9,TRANSFERS,Equip. Repair Res.,2500.0,14,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,1090,"","",Penalties,15000.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,1110,"","",Sales Use Tax,787500.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,1130,"","",Utility receipts tax,131000.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,1170,"","",CATV franchise fee,130000.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,1235,"","",Tax advertising,25.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,1255,"","",Clerk fees,8000.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,1520,"","",Police fees,7500.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,1540,"","",Fire fees,4000.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,1601,"","",Registrars fees,1000.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,1710,"","",Public Works services,500.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2122,"","",Sewer charges,18000.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2260,"","",Police protection,6000.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2302,"","",Snow services,6000.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2304,"","",Gasoline (Town School),10000.0,15,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2401,"","",Interest earnings,10000.0,16,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2450,"","",Commissions,10.0,16,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2501,"","",Business permits,125000.0,16,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2525,"","",Building permits,175000.0,16,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2544,"","",Dog licenses,4000.0,16,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2590,"","",Permits,1000.0,16,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2610,"","",Fines forfeitures,50000.0,16,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2620,"","",Deposit forfeitures,50.0,16,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2650,"","",Scrap excess,5000.0,16,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2655,"","",Other minor sales,300.0,16,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2680,"","",Insurance recoveries,5000.0,16,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2690,"","",Other compensation,100.0,16,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2701,"","","Refunds, prior years",2000.0,17,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,2770,"","",Other revenue,120000.0,17,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,3001,"","",State revenue sharing,58000.0,17,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,3005,"","",Morigage tax,180000.0,17,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf
+revenue,A,3501,"","",Highway aid,103000.0,17,village-of-pelham-manor_2017-18_adopted_18ddc538.pdf

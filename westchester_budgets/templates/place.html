@@ -149,7 +149,7 @@
 {{ compare_with(m, "budget-year", "budget") }}
 {{ category_table(m, "budget", "budget|" ~ page.key ~ "|" ~ m.end, "budget|" ~ page.key) }}
 <p class="note">The general fund, as adopted, for {{ m.dates }}.{% if m.others %} Other funds, such as {% if page.place.kind == "city" %}building projects, parking or debt{% else %}water, sewer or library{% endif %} funds, spend {{ m.others | money }} more. Transfers between funds are counted in both.{% endif %} It is the newest budget read so far, and leaves out changes made after it was adopted.{% if page.is_county %} Sales tax shared with local governments is money the county collects and passes on. The groups are ours; the lines are the county's.{% if m.compare %} The {{ m.before_year | fy }} amounts are as printed in the {{ m.year | fy }} book.{% endif %}{% endif %}</p>
-<p class="note cite">Source: <a href="{{ m.url }}">{{ m.year | fy }} adopted budget (PDF)</a>.</p>
+<p class="note cite">Source: <a href="{{ m.url }}">{{ m.year | fy }} adopted budget (PDF)</a>{% for p in m.parts %}, <a href="{{ p }}">part {{ loop.index + 1 }}</a>{% endfor %}.</p>
 </section>
 <section class="band" id="lines">
 <h2>All {{ '{:,}'.format(m.count) }} general fund lines</h2>
@@ -161,13 +161,13 @@
 <table>
 <thead><tr><th>Line, as printed</th><th class="n">{{ m.year | fy }}</th><th class="n">PDF page</th></tr></thead>
 <tbody>
-{% for l in s.lines %}<tr><td>{{ l.description or s.name }}<small>{{ l.fund }}{{ l.function }}{{ "." ~ l.object if l.object }}</small></td><td class="n">{{ l.amount | dollars }}</td><td class="n">{{ l.page }}</td></tr>
+{% for l in s.lines %}<tr><td>{{ l.description or s.name }}<small>{{ l.fund }}{{ l.function }}{{ "." ~ l.object if l.object }}</small></td><td class="n">{{ l.amount | dollars }}</td><td class="n">{% if l.get("url") %}<a href="{{ l.url }}">p. {{ l.page }}</a>{% else %}{{ l.page }}{% endif %}</td></tr>
 {% endfor %}
 </tbody></table></details>
 {% endfor %}
 </details>
 {% endfor %}
-<p class="note">Page numbers count from the start of the <a href="{{ m.url }}">budget PDF</a>. Every line was read by a program and adds up to the totals printed in the book.</p>
+<p class="note">Page numbers count from the start of the <a href="{{ m.url }}">budget PDF</a>. Every line was read by a program and adds up to the totals printed in the book.{% if m.detail == "department" %} The book gives some or all of its amounts by department only, not by account, so there are fewer lines than in other budgets.{% endif %}</p>
 </section>
 {% endif %}
 {{ revenue_section(page) }}

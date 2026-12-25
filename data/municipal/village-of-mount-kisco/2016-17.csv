@@ -1,0 +1,1104 @@
+side,fund,function,object,department,description,amount,page,file
+expense,001,1010,0100,BOARD OF TRUSTEES,PERS SERVICE CONTRACTED,13500.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1010,0110,BOARD OF TRUSTEES,PERS SERVICES PARTTIME,2100.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1010,0120,BOARD OF TRUSTEES,PERS SERVICES OVERTIME,0.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1010,0410,BOARD OF TRUSTEES,DEVELOPMENT & CONFERENCE,200.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1010,0417,BOARD OF TRUSTEES,OUTSIDE CONTRACTS - ASCAP,0.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1010,0440,BOARD OF TRUSTEES,OFFICE SUPPLIES,400.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1010,0450,BOARD OF TRUSTEES,MATERIALS & SUPPLIES,500.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1010,0496,BOARD OF TRUSTEES,FILMING,7000.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1210,0100,MAYOR,PERS SERVICES CONTRACTED,0.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1210,0110,MAYOR,PERS SERVICES PARTTIME,4400.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1210,0410,MAYOR,DEVELOPMENT & CONFERENCE,500.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1210,0422,MAYOR,PHONE/CABLE/DATA,2500.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1210,0427,MAYOR,PRINTING & PUBLICATIONS,0.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1210,0440,MAYOR,OFFICE SUPPLIES,100.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1210,0480,MAYOR,AUTO ALLOWANCE,1040.0,14,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0100,VILLAGE MANAGER,PERS SERVICES CONTRACTED,75359.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0120,VILLAGE MANAGER,PERS SERVICES OVERTIME,1220.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0150,VILLAGE MANAGER,LONGEVITY,1830.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0151,VILLAGE MANAGER,SICK INCENTIVE,3715.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0154,VILLAGE MANAGER,VACATION BUY BACK,4101.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0170,VILLAGE MANAGER,RETRO 2009/2010 PS,0.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0171,VILLAGE MANAGER,RETRO 2010/2011 PS,0.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0172,VILLAGE MANAGER,RETRO 2011/2012 PS,0.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0173,VILLAGE MANAGER,RETRO 2012/2013 PS,0.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0174,VILLAGE MANAGER,GEN FUND VILLAGE MGR - RETRO,0.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0175,VILLAGE MANAGER,VILLAGE MANAGER - RETRO 2014/2015,0.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0195,VILLAGE MANAGER,PERS SRV VLG MGR HURC. SANDY,0.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0199,VILLAGE MANAGER,SEPARATION PAYOUT,0.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0200,VILLAGE MANAGER,EQUIPMENT,1500.0,15,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0410,VILLAGE MANAGER,DEVELOPMENT & CONFERENCE,1000.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0415,VILLAGE MANAGER,DUES & MEMBERSHIP,2000.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0417,VILLAGE MANAGER,OUTSIDE CONTRACTS,2500.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0422,VILLAGE MANAGER,PHONE/CABLE/DATA,540.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0440,VILLAGE MANAGER,OFFICE SUPPLIES,1000.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0442,VILLAGE MANAGER,POSTAGE,0.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0448,VILLAGE MANAGER,EDUCATE & TECH MATERIALS,300.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0480,VILLAGE MANAGER,AUTO ALLOWANCE,1260.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0495,VILLAGE MANAGER,CONTRACTL VLG MGR HURC SANDY,0.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1230,0499,VILLAGE MANAGER,CABLE TV PROGRAMMING,0.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0100,VILLAGE TREASURER,PERS SERVICES CONTRACTED,132674.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0110,VILLAGE TREASURER,PERS SERVICES PARTTIME,7833.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0120,VILLAGE TREASURER,PERS SERVICES OVERTIME,10000.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0150,VILLAGE TREASURER,LONGEVITY,4690.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0151,VILLAGE TREASURER,SICK INCENTIVE,2400.0,16,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0154,VILLAGE TREASURER,VACATION BUY BACK,4093.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0170,VILLAGE TREASURER,RETRO 2009/2010 PS,0.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0171,VILLAGE TREASURER,RETRO 2010/2011 PS,0.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0172,VILLAGE TREASURER,RETRO 2011/2012 PS,0.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0173,VILLAGE TREASURER,RETRO 2012/2013 PS,0.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0174,VILLAGE TREASURER,VILLAGE TREASURER - RETRO 2013/2014,0.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0175,VILLAGE TREASURER,VILLAGE TREASURER - RETRO 2014/2015,0.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0195,VILLAGE TREASURER,PERS SRV TREAS. HURRIC. SANDY,0.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0199,VILLAGE TREASURER,SEPARATION PAYOUT,0.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0200,VILLAGE TREASURER,EQUIPMENT,5000.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0410,VILLAGE TREASURER,DEVELOPMENT & CONFERENCE,5500.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0413,VILLAGE TREASURER,AUDITING FEES,50000.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0415,VILLAGE TREASURER,DUES & MEMBERSHIP,850.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0417,VILLAGE TREASURER,OUTSIDE CONTRACTS,16817.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0427,VILLAGE TREASURER,PRINTING & PUBLICATION,3750.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1325,0440,VILLAGE TREASURER,OFFICE SUPPLIES,2750.0,17,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1355,0427,VILLAGE ASSESSMENT,PRINTING & PUBLICATIONS,100.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1355,0450,VILLAGE ASSESSMENT,MATERIALS & SUPPLIES,100.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1355,0456,VILLAGE ASSESSMENT,PERMITS & LICENSES,1400.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1410,0200,VILLAGE CLERK,EQUIPMENT,1300.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1410,0415,VILLAGE CLERK,DUES & MEMBERSHIP,0.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1410,0417,VILLAGE CLERK,OUTSIDE CONTRACTS,2500.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1410,0422,VILLAGE CLERK,PHONE/CABLE/DATA,16000.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1410,0427,VILLAGE CLERK,PRINTING & PUBLICATIONS,7250.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1410,0430,VILLAGE CLERK,LEASE OF OFFICE EQUIP,7000.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1410,0437,VILLAGE CLERK,OFFICE EQUIPMENT MAINT,500.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1410,0440,VILLAGE CLERK,OFFICE SUPPLIES,3250.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1410,0442,VILLAGE CLERK,POSTAGE,1300.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1410,0452,VILLAGE CLERK,MILEAGE REIMBURSEMENT,100.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1410,0490,VILLAGE CLERK,RECORDS MANAGEMENT,200.0,18,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1420,0412,VILLAGE ATTORNEY,LEGAL FEES - VILLAGE ATTY,100000.0,19,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1420,0415,VILLAGE ATTORNEY,LEGAL-ARBITRATION,10000.0,19,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1420,0416,VILLAGE ATTORNEY,LEGAL FEES -DEP VILLAGE ATTY,40000.0,19,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1420,0417,VILLAGE ATTORNEY,LEGAL FEES - LABOR ATTY,22500.0,19,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1420,0419,VILLAGE ATTORNEY,LEGAL FEES - OTHER LEGAL,7500.0,19,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1420,0420,VILLAGE ATTORNEY,LEGAL FEES - BLDG/CODE ENFORCE,0.0,19,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1420,0450,VILLAGE ATTORNEY,MATERIALS & SUPPLIES,0.0,19,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1440,0417,VILLAGE ENGINEER,OUTSIDE CONTRACTS,12500.0,19,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1440,0440,VILLAGE ENGINEER,OFFICE SUPPLIES,0.0,19,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1490,0440,PUBLIC WORKS,OFFICE SUPPLIES,250.0,19,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0100,MUNICIPAL BUILDING,PERS SERVICES CONTRACTED,43668.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0120,MUNICIPAL BUILDING,PERS SERVICES OVERTIME,1275.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0130,MUNICIPAL BUILDING,PERS SERVICES DOUBLETIME,425.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0150,MUNICIPAL BUILDING,LONGEVITY,1855.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0151,MUNICIPAL BUILDING,SICK INCENTIVE,800.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0154,MUNICIPAL BUILDING,VACATION BUY BACK,1024.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0174,MUNICIPAL BUILDING,MUNIC BLDG RETRO 2013/2014,0.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0200,MUNICIPAL BUILDING,EQUIPMENT,2500.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0203,MUNICIPAL BUILDING,VEHICLES - MUNICIPAL BUILDING,0.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0417,MUNICIPAL BUILDING,OUTSIDE CONTRACTS,20000.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0420,MUNICIPAL BUILDING,HEAT,15000.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0421,MUNICIPAL BUILDING,LIGHT & POWER,23440.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0422,MUNICIPAL BUILDING,PHONE/CABLE/DATA,0.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0423,MUNICIPAL BUILDING,PASS THRU-OLD POST OFFICE-UTIITIES,0.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0424,MUNICIPAL BUILDING,PASS THRU-MARIO'S PIZZA-UTILITIES,0.0,20,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0425,MUNICIPAL BUILDING,GEN MAINT & UPKEEP,17500.0,21,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0426,MUNICIPAL BUILDING,UTILITIES-PASS THRU-SINGLETON,0.0,21,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0450,MUNICIPAL BUILDING,MATERIALS & SUPPLIES,5500.0,21,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0454,MUNICIPAL BUILDING,UNIFORMS,650.0,21,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1620,0456,MUNICIPAL BUILDING,PERMITS.FUEL TANKS,500.0,21,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1621,0420,MUNICIPAL BLDS-55 MAPLE AVE,55 MAPLE AVE-HEAT,2500.0,21,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1621,0421,MUNICIPAL BLDS-55 MAPLE AVE,LIGHT & POWER,1375.0,21,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1621,0425,MUNICIPAL BLDS-55 MAPLE AVE,GEN MAINT & UPKEEP,2200.0,21,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1621,0450,MUNICIPAL BLDS-55 MAPLE AVE,MATERIALS & SUPPLIES,2500.0,21,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1622,0417,MUNICIPAL LOT-KISCO AVE,KISCO AVE-OUTSIDE CONTRACTS,0.0,21,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1623,0425,"",GEN MAINT & UPKEEP-HISTORICAL,1500.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0100,CENTRAL GARAGE,PERS SERVICES CONTRACTED,105501.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0120,CENTRAL GARAGE,PERS SERVICES OVERTIME,2166.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0130,CENTRAL GARAGE,PERS SERVICES DOUBLETIME,866.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0150,CENTRAL GARAGE,LONGEVITY,1855.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0151,CENTRAL GARAGE,SICK INCENTIVE,2000.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0154,CENTRAL GARAGE,VACATION BUY BACK,3138.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0174,CENTRAL GARAGE,CENTRAL GARG RETRO 2013/2014,0.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0200,CENTRAL GARAGE,EQUIPMENT,3500.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0417,CENTRAL GARAGE,OUTSIDE CONTRACTS,6000.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0420,CENTRAL GARAGE,HEAT,15000.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0421,CENTRAL GARAGE,LIGHT & POWER,7950.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0422,CENTRAL GARAGE,PHONE/CABLE/DATA,500.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0425,CENTRAL GARAGE,GEN MAINT & UPKEEP,500.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0433,CENTRAL GARAGE,VEHICLE & EQUIP PARTS,4000.0,22,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0434,CENTRAL GARAGE,GAS & DIESEL FUEL,112500.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0440,CENTRAL GARAGE,CENTRAL GARAGE - OFFICE SUPPLIES,500.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0450,CENTRAL GARAGE,MATERIALS & SUPPLIES,30000.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0452,CENTRAL GARAGE,MILEAGE REIMBURSEMENT,100.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0454,CENTRAL GARAGE,UNIFORMS,3000.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0456,CENTRAL GARAGE,PERMITS,1000.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,0495,CENTRAL GARAGE,CONTRACTL HURRIC SANDY 10/30/2012,0.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4171,CENTRAL GARAGE,OUT CONTR VEHICLE - VILL. HALL,500.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4173,CENTRAL GARAGE,OUT CONTR VEH - POLICE/PARKING,2500.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4174,CENTRAL GARAGE,OUT CONTR VEHICLE - SNOW,6500.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4175,CENTRAL GARAGE,OUT CONTR VEHICLE - STREETS,7500.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4176,CENTRAL GARAGE,OUT CONTR VEHICLE - SR.NUTR.,2000.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4177,CENTRAL GARAGE,OUT CONTR VEHICLE - RECREATION,500.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4178,CENTRAL GARAGE,OUT CONTR VEHICLE - SANITATION,22500.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4331,CENTRAL GARAGE,"VEH/EQUIP PARTS - VILL, HALL",2500.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4333,CENTRAL GARAGE,"VEH/EQUIP PARTS-POLICE,PARKING",3000.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4334,CENTRAL GARAGE,VEH/EQUIP PARTS - SNOW REMOVAL,25000.0,23,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4335,CENTRAL GARAGE,VEH/EQUIP PARTS - STREETS,22500.0,24,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4336,CENTRAL GARAGE,VEH/EQUIP PARTS - SR NUTR,3000.0,24,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4337,CENTRAL GARAGE,VEH/EQUIP PARTS - PARKS/REC.,1000.0,24,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1640,4338,CENTRAL GARAGE,VEH/EQUIP PARTS - SANITATION,47500.0,24,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1680,0200,CENTRAL DATA PROCESSING,EQUIPMENT,1500.0,24,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1680,0417,CENTRAL DATA PROCESSING,OUTSIDE CONTRACTS,48473.0,24,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1680,0442,CENTRAL DATA PROCESSING,DATA PROCESSING POSTAGE,2600.0,24,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1680,0499,CENTRAL DATA PROCESSING,WEB SITE MAINT.,5000.0,24,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1910,0400,UNALLOCATED INSURANCE,CONTRACTUAL EXPENSE,175000.0,24,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1920,0400,MUNICIPAL DUES,CONTRACTUAL EXPENSE,6650.0,24,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1930,0400,JUDGEMENT & CLAIMS,CONTRACTUAL EXPENSE,135000.0,25,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1950,0400,TAXES & ASSESSMENT,CONTRACTUAL EXPENSE,0.0,25,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1980,0400,PAYMENT OF MTA PAYROLL TAX,CONTRACTUAL EXP -MTA PAYROLL TAX,14691.0,25,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1990,0400,CONTINGENCY,CONTRACTUAL EXP - CONTINGENCY,173773.0,25,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1990,0401,CONTINGENCY,CONTR - UNSETTLED CONTRACTS,118424.0,25,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,1990,0402,CONTINGENCY,CONTR - UNPAID SICK/VAC.LEAVE,50000.0,25,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0100,POLICE DEPARTMENT,PERS SERVICES CONTRACTED,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0110,POLICE DEPARTMENT,PERS SERVICES PARTTIME,30000.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0120,POLICE DEPARTMENT,PERS SERVICES OVERTIME,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0122,POLICE DEPARTMENT,PERS. SRVC O/T KENNEDY TRIAL,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0124,POLICE DEPARTMENT,PERS SVCE OT - GENERAL POLICE,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0125,POLICE DEPARTMENT,PERS SVCE OT - COURT APPEAR,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0126,POLICE DEPARTMENT,PERS SVCE OT - SHORT SHIFTS,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0127,POLICE DEPARTMENT,PERS SVCE OT - SPECIAL EVENTS,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0128,POLICE DEPARTMENT,PERS SVCE OT - REIMBURSED DUTY,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0129,POLICE DEPARTMENT,PERS SVCE OT - OTHER,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0130,POLICE DEPARTMENT,PERS SERVICES-OT STARZ,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0150,POLICE DEPARTMENT,LONGEVITY,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0151,POLICE DEPARTMENT,SICK INCENTIVE,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0153,POLICE DEPARTMENT,HOLIDAY PAY OUT -PD,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0170,POLICE DEPARTMENT,RETRO 2009/2010 PS,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0171,POLICE DEPARTMENT,RETRO 2010/2011 PS,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0172,POLICE DEPARTMENT,RETRO 2011/2012 PS,0.0,26,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0173,POLICE DEPARTMENT,RETRO 2012/2013 PS,0.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0174,POLICE DEPARTMENT,POLICE DEPT - RETRO 2013/2014,0.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0175,POLICE DEPARTMENT,POLICE DEPT - RETRO 2014/2015,0.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0178,POLICE DEPARTMENT,RETRO 2007/2008 PS,0.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0179,POLICE DEPARTMENT,RETRO 2008/2009 PS,0.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0195,POLICE DEPARTMENT,POLICE PERS SRV HURRIC. SANDY,0.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0199,POLICE DEPARTMENT,SEPARATION PAYOUT,0.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0200,POLICE DEPARTMENT,EQUIPMENT,3000.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0202,POLICE DEPARTMENT,VESTS,500.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0203,POLICE DEPARTMENT,VEHICLES,0.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0410,POLICE DEPARTMENT,DEVELOPMENT & TRAINING,2000.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0411,POLICE DEPARTMENT,DEVELOPMENT - TUITION/BOOKS,0.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0415,POLICE DEPARTMENT,DUES & MEMBERSHIP,1500.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0417,POLICE DEPARTMENT,OUTSIDE CONTRACTS,16000.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0417.0003,POLICE DEPARTMENT,OUTSIDE CONTRACTS,0.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0418,POLICE DEPARTMENT,SPECIAL INVESTIGATIONS,0.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0420,POLICE DEPARTMENT,HEAT,6500.0,27,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0421,POLICE DEPARTMENT,LIGHT & POWER,24000.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0422,POLICE DEPARTMENT,PHONE/CABLE/DATA,24000.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0425,POLICE DEPARTMENT,GEN MAINT & UPKEEP,27500.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0427,POLICE DEPARTMENT,PRINTING & PUBLICATIONS,1200.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0431,POLICE DEPARTMENT,RADIO MAINTENANCE,0.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0435,POLICE DEPARTMENT,RENTAL OUTSIDE EQUIPMENT,0.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0437,POLICE DEPARTMENT,OFFICE EQUIPMENT MAINT,11500.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0440,POLICE DEPARTMENT,OFFICE SUPPLIES,2500.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0442,POLICE DEPARTMENT,POSTAGE,800.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0446,POLICE DEPARTMENT,CLEAN &HOUSEKEEP SUPPLIES,500.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0450,POLICE DEPARTMENT,MATERIALS & SUPPLIES,1875.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0452,POLICE DEPARTMENT,MILEAGE REIMBURSEMENT,500.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0454,POLICE DEPARTMENT,UNIFORMS,0.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,0495,POLICE DEPARTMENT,POLICE CONTRACTL HURRIC SANDY,0.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,4171,POLICE DEPARTMENT,OUTSIDE CONTR-VEHICLES,0.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,4172,POLICE DEPARTMENT,OUTSIDE CONTRACTS-WESTCH CTY,6173357.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3120,4173,POLICE DEPARTMENT,POLICE DEPT - GENERATOR MAINT.,750.0,28,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3121,0100,POLICE DEPT - CIVIL STAFF,PERS SERVICES CONTRACTED,60009.0,29,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3121,0110,POLICE DEPT - CIVIL STAFF,SERVICES PARTTIME-CROSSING,80000.0,29,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3121,0120,POLICE DEPT - CIVIL STAFF,PERS SERVICES OVERTIME,1500.0,29,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3121,0150,POLICE DEPT - CIVIL STAFF,LONGEVITY,1830.0,29,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3121,0151,POLICE DEPT - CIVIL STAFF,SICK INCENTIVE,600.0,29,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3121,0170,POLICE DEPT - CIVIL STAFF,RETRO 2009/2010 PS,0.0,29,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3121,0171,POLICE DEPT - CIVIL STAFF,RETRO 2010/2011 PS,0.0,29,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3121,0172,POLICE DEPT - CIVIL STAFF,RETRO 2011/2012 PS,0.0,29,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3121,0173,POLICE DEPT - CIVIL STAFF,RETRO 2012/2013 PS,0.0,29,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3121,0174,POLICE DEPT - CIVIL STAFF,CIVIL STAFF - RETRO 2013/2014,0.0,29,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3121,0175,POLICE DEPT - CIVIL STAFF,CIVIL STAFF - RETRO 2014/2015,0.0,29,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3150,0450,JAIL,MATERIALS & SUPPLIES,500.0,29,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0100,PARKING LOTS/ENFORCEMENT,PERS SERVICES CONTRACTED,76000.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0110,PARKING LOTS/ENFORCEMENT,PERS SERVICES PARTTIME,75000.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0120,PARKING LOTS/ENFORCEMENT,PERS SERVICES OVERTIME,5000.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0150,PARKING LOTS/ENFORCEMENT,LONGEVITY,0.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0151,PARKING LOTS/ENFORCEMENT,SICK INCENTIVE,1200.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0174,PARKING LOTS/ENFORCEMENT,PARKING LOTS/ENFORC - RETRO,0.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0200,PARKING LOTS/ENFORCEMENT,EQUIPMENT,1000.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0401,PARKING LOTS/ENFORCEMENT,COMPLUS SERVICES,57500.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0402,PARKING LOTS/ENFORCEMENT,PARKING LOT - PAYSTATIO CREDIT,5000.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0410,PARKING LOTS/ENFORCEMENT,DEVELOPMENT & CONFERENCE,100.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0413,PARKING LOTS/ENFORCEMENT,AUDITING FEES,4250.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0417,PARKING LOTS/ENFORCEMENT,OUTSIDE CONTRACTS-SHOPPERS PK.,32000.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0421,PARKING LOTS/ENFORCEMENT,LIGHT & POWER,8564.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0422,PARKING LOTS/ENFORCEMENT,PHONE/CABLE/DATA,8000.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0425,PARKING LOTS/ENFORCEMENT,GEN MAINT & UPKEEP,2000.0,30,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0427,PARKING LOTS/ENFORCEMENT,PRINTING & PUBLICATIONS,10000.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0431,PARKING LOTS/ENFORCEMENT,RADIO MAINTENANCE,500.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0440,PARKING LOTS/ENFORCEMENT,OFFICE SUPPLIES,1000.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0442,PARKING LOTS/ENFORCEMENT,POSTAGE,250.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0450,PARKING LOTS/ENFORCEMENT,MATERIALS & SUPPLIES,7500.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0454,PARKING LOTS/ENFORCEMENT,UNIFORMS,3500.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,0495,PARKING LOTS/ENFORCEMENT,PARKING-CONTRCTL RURRIC SANDY,0.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3320,4171,PARKING LOTS/ENFORCEMENT,OUTSIDE CONTRACTS-MONITORING,8000.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0200,FIRE DEPARTMENT,EQUIPMENT & CAPITAL OUTLAY,30000.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0400,FIRE DEPARTMENT,CONTRACTUAL EXP - CONTINGENCY,42645.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0410,FIRE DEPARTMENT,DEVELOPMENT & CONFERENCE,2500.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0415,FIRE DEPARTMENT,DUES & MEMBERSHIP,600.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0417,FIRE DEPARTMENT,OUTSIDE CONTR-SERVICE AWARD,7250.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0422,FIRE DEPARTMENT,PHONE/CABLE/DATA,12000.0,31,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0423,FIRE DEPARTMENT,WATER/SEWER,0.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0425,FIRE DEPARTMENT,GEN MAINT & UPKEEP,30000.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0429,FIRE DEPARTMENT,ALARM/RADIO MAINTENENACE,2000.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0434,FIRE DEPARTMENT,GAS & DIESEL FUEL,20000.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0450,FIRE DEPARTMENT,MATERIALS & SUPPLIES,2500.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0451,FIRE DEPARTMENT,MATERIALS - HAZ-MAT,2500.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0495,FIRE DEPARTMENT,CONTRACTL HURRIC SANDY 10/30/2012,0.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,0800,FIRE DEPARTMENT,BENEFITS-LOSAP,285000.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4171,FIRE DEPARTMENT,OUTSIDE CONTRACT - MUTUAL FIRE,140803.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4172,FIRE DEPARTMENT,OUTSIDE CONTRACT - UNION HOOK,152365.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4173,FIRE DEPARTMENT,OUTSIDE CONTRACT - INDEPENDENT,152365.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4174,FIRE DEPARTMENT,OUTSIDE CONTRACT - RESCUE FIRE,152365.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4175,FIRE DEPARTMENT,OUTSIDE CONTRACTS-MEMBERSHIP,8000.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4176,FIRE DEPARTMENT,NEW MEMBER RE!MBURS.,4000.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4177,FIRE DEPARTMENT,SPECIAL EVENTS - FIRE DEPARTMENT,6000.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4201,FIRE DEPARTMENT,HEAT - MUTUAL FIREHOUSE,10000.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4202,FIRE DEPARTMENT,HEAT - GREEN ST FIREHOUSE,7500.0,32,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4203,FIRE DEPARTMENT,HEAT - INDEPENDENT FIREHOUSE,7000.0,33,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4211,FIRE DEPARTMENT,LIGHT & POWER - MUTUAL,8626.0,33,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4212,FIRE DEPARTMENT,LIGHT & POWER - GREEN ST FIRE,7651.0,33,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4213,FIRE DEPARTMENT,LIGHT & POWER - INDEPENDENT,7982.0,33,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3410,4251,FIRE DEPARTMENT,FIREHOUSE CLEANING,7000.0,33,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3510,0100,CONTROL OF ANIMALS,PERS SERVICES CONTRACTED,6000.0,33,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3510,0120,CONTROL OF ANIMALS,PERS SERVICES OVERTIME,1000.0,33,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3510,0151,CONTROL OF ANIMALS,SICK INCENTIVE,0.0,33,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3510,0417,CONTROL OF ANIMALS,OUTSIDE CONTRACTS,6750.0,33,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3510,0450,CONTROL OF ANIMALS,MATERIALS & SUPPLIES,250.0,33,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3520,0450,DOGS (PREVIOUSLY RECORDED AT STATE LEVEL,MATERIALS & SUPPLIES,100.0,33,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0100,SAFETY INSPECTIONS,PERS SERVICES CONTRACTED,409133.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0110,SAFETY INSPECTIONS,PERS SERVICES PARTTIME,85000.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0120,SAFETY INSPECTIONS,PERS SERVICES OVERTIME,6500.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0150,SAFETY INSPECTIONS,LONGEVITY,1830.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0151,SAFETY INSPECTIONS,SICK INCENTIVE,6750.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0154,SAFETY INSPECTIONS,VACATION BUY BACK,2500.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0170,SAFETY INSPECTIONS,RETRO 2009/2010 PS,0.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0171,SAFETY INSPECTIONS,RETRO 2010/2011 PS,0.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0172,SAFETY INSPECTIONS,RETRO 201 1/2012 PS,0.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0173,SAFETY INSPECTIONS,RETRO 2012/2013 PS,0.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0174,SAFETY INSPECTIONS,SAFETY INSPECTIONS - RETRO,0.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0175,SAFETY INSPECTIONS,SAFETY INSPECTIONS - RETRO,0.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0199,SAFETY INSPECTIONS,SEPARATION PAYOUT,0.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0200,SAFETY INSPECTIONS,EQUIPMENT,5000.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0410,SAFETY INSPECTIONS,DEVELOPMENT & CONFERENCE,2500.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0415,SAFETY INSPECTIONS,DUES & MEMBERSHIP,1500.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0417,SAFETY INSPECTIONS,OUTSIDE CONTRACTS,12500.0,34,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0418,SAFETY INSPECTIONS,SPECIAL INVESTIGATIONS,7500.0,35,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0422,SAFETY INSPECTIONS,PHONE/CABLE/DATA,3801.0,35,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0427,SAFETY INSPECTIONS,PRINTING & PUBLICATIONS,5000.0,35,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0440,SAFETY INSPECTIONS,OFFICE SUPPLIES,2500.0,35,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0442,SAFETY INSPECTIONS,POSTAGE,2500.0,35,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0448,SAFETY INSPECTIONS,EDUCATE & TECH MATERIALS,1500.0,35,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0450,SAFETY INSPECTIONS,MATERIALS & SUPPLIES,750.0,35,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0452,SAFETY INSPECTIONS,MILEAGE REIMBURSEMENT,100.0,35,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0454,SAFETY INSPECTIONS,UNIFORMS,500.0,35,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,0480,SAFETY INSPECTIONS,AUTO ALLOWANCE,0.0,35,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3620,4171,SAFETY INSPECTIONS,OUTSIDE CONTR-BLDG/CODES,0.0,35,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3640,0450,CIVIL DEFENSE,MATERIALS & SUPPLIES,0.0,35,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,3650,0417,DEMOLITION OF UNSAFE BUILDINGS,OUTSIDE CONTRACTS,0.0,36,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4020,0100,VITAL STATISTICS,PERS SERVICES CONTRACTED,41000.0,36,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4020,0110,VITAL STATISTICS,PERS SERVICES PARTTIME,0.0,36,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4020,0120,VITAL STATISTICS,PERS SERVICES OVERTIME,750.0,36,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4020,0151,VITAL STATISTICS,SICK INCENTIVE,600.0,36,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4020,0174,VITAL STATISTICS,VITAL STATISTICS - RETRO 2013/2014,0.0,36,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4020,0200,VITAL STATISTICS,EQUIPMENT,500.0,36,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4020,0410,VITAL STATISTICS,DEVELOPMENT & CONFERENCE,250.0,36,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4020,0417,VITAL STATISTICS,OUTSIDE CONTRACTS,1223.0,36,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4020,0440,VITAL STATISTICS,OFFICE SUPPLIES,2050.0,36,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4020,0442,VITAL STATISTICS,POSTAGE,1400.0,36,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4210,0110,DRUG & ALCOHOL ABUSE,PERS SERVICES PARTTIME,2000.0,36,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4210,0410,DRUG & ALCOHOL ABUSE,DEVELOPMENT & CONFERENCE,0.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4210,0417,DRUG & ALCOHOL ABUSE,OUTSIDE CONTRACTS,2000.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4210,0422,DRUG & ALCOHOL ABUSE,PHONE/CABLE/DATA,1000.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4210,0427,DRUG & ALCOHOL ABUSE,PRINTING & PUBLICATIONS,250.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4210,0440,DRUG & ALCOHOL ABUSE,OFFICE SUPPLIES,350.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4210,0442,DRUG & ALCOHOL ABUSE,POSTAGE,100.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4210,0450,DRUG & ALCOHOL ABUSE,MATERIALS & SUPPLIES,500.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4210,4135,DRUG & ALCOHOL ABUSE,DRUG FREE COMMUNITIES GRANT,0.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4540,0417,AMBULANCE,OUTSIDE CONTRACTS-BLS,30000.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4540,0418,AMBULANCE,AMBULANCE - BLDG CONTRIBUTION,37520.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4540,0420,AMBULANCE,HEAT,3400.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4540,0421,AMBULANCE,LIGHT & POWER,10981.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4540,0422,AMBULANCE,PHONE/CABLE/DATA,1250.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4540,0423,AMBULANCE,WATER/SEWER,1000.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4540,0425,AMBULANCE,GEN MAINT & UPKEEP,750.0,37,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4540,0431,AMBULANCE,RADIO MAINTENANCE,0.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4540,0434,AMBULANCE,GAS & DIESEL FUEL,4500.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4540,0800,AMBULANCE,AMBULANCE-LOSAP,60000.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,4540,4171,AMBULANCE,OUTSIDE CONTRACTS-ALS,173130.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0100,STREET MAINTENANCE,PERS SERVICES CONTRACTED,430624.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0110,STREET MAINTENANCE,PERS SERVICES PARTTIME,5000.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0120,STREET MAINTENANCE,PERS SERVICES OVERTIME,25002.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0130,STREET MAINTENANCE,PERS SERVICES DOUBLETIME,2600.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0150,STREET MAINTENANCE,LONGEVITY,11105.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0151,STREET MAINTENANCE,SICK INCENTIVE,7800.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0154,STREET MAINTENANCE,VACATION BUY BACK,21686.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0174,STREET MAINTENANCE,STREET MAINT. RETRO 2013/2014,0.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0175,STREET MAINTENANCE,STREET MAINTENANCE - RETRO,0.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0194,STREET MAINTENANCE,HURRICANE SANDY 10/30/12 STRAIGHT,0.0,38,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0195,STREET MAINTENANCE,PERS SRV HURRIC.SANDY 10/30/2012,0.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0200,STREET MAINTENANCE,EQUIPMENT,9000.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0410,STREET MAINTENANCE,DEVELOPMENT & TRAINING,750.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0415,STREET MAINTENANCE,DUES & MEMBERSHIP,200.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0417,STREET MAINTENANCE,OUTSIDE CONTRACTS,10000.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0422,STREET MAINTENANCE,PHONE/CABLE/DATA,4500.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0425,STREET MAINTENANCE,STREET MAINT. - GEN MAINT & UPKEEP,4000.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0433,STREET MAINTENANCE,VEHICLE & EQUIP PARTS,0.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0435,STREET MAINTENANCE,RENTAL OUTSIDE EQUIPMENT,5000.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0440,STREET MAINTENANCE,OFFICE SUPPLIES,750.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0450,STREET MAINTENANCE,MATERIALS & SUPPLIES,60000.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0452,STREET MAINTENANCE,MILEAGE REIMBURSEMENT,0.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0454,STREET MAINTENANCE,UNIFORMS,4750.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0480,STREET MAINTENANCE,AUTO ALLOWANCE- STREET,696.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5110,0495,STREET MAINTENANCE,CONTRACTL HURRIC SANDY 10/30/2012,0.0,39,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5142,0110,SNOW REMOVAL,PERS SERVICES PARTTIME,0.0,40,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5142,0120,SNOW REMOVAL,PERS SERVICES OVERTIME,85000.0,40,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5142,0130,SNOW REMOVAL,PERS SERVICES DOUBLETIME,35000.0,40,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5142,0174,SNOW REMOVAL,SNOW REMOVAL - RETRO 2013/2014,0.0,40,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5142,0200,SNOW REMOVAL,EQUIPMENT,5000.0,40,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5142,0417,SNOW REMOVAL,OUTSIDE CONTRACTS,1500.0,40,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5142,0435,SNOW REMOVAL,RENTAL OUTSIDE EQUIPMENT,2500.0,40,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5142,0450,SNOW REMOVAL,MATERIALS & SUPPLIES,105000.0,40,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5182,0417,STREET LIGHTING,OUTSIDE CONTRACTS,0.0,40,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5182,0421,STREET LIGHTING,LIGHT & POWER,140000.0,40,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5182,0425,STREET LIGHTING,GEN MAINT & UPKEEP,35000.0,40,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,5182,0450,STREET LIGHTING,MATERIALS & SUPPLIES,5000.0,40,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0100,SENIOR NUTRITION,PERS SERVICES CONTRACTED,111014.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0110,SENIOR NUTRITION,PERS SERVICES PARTTIME,65733.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0120,SENIOR NUTRITION,PERS SERVICES OVERTIME,400.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0151,SENIOR NUTRITION,SICK INCENTIVE,600.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0174,SENIOR NUTRITION,SENIOR NUTRITION RETRO 2013/2014,0.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0175,SENIOR NUTRITION,SENIOR NUTRITION RETRO 2014/2015,0.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0200,SENIOR NUTRITION,EQUIPMENT,1200.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0417,SENIOR NUTRITION,OUTSIDE CONTRACTS,8500.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0419,SENIOR NUTRITION,FOOD,72500.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0420,SENIOR NUTRITION,HEAT,3500.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0421,SENIOR NUTRITION,LIGHT & POWER,9789.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0422,SENIOR NUTRITION,PHONE/CABLE/DATA,2400.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0425,SENIOR NUTRITION,GEN MAINT & UPKEEP,6500.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0427,SENIOR NUTRITION,PRINTING & PUBLICATIONS,200.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0440,SENIOR NUTRITION,OFFICE SUPPLIES,1000.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0441,SENIOR NUTRITION,FOOD SUPPLIES,8000.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0442,SENIOR NUTRITION,POSTAGE,750.0,41,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0446,SENIOR NUTRITION,CLEAN & HOUSEKEEP SUPPLIES,200.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0450,SENIOR NUTRITION,MATERIALS & SUPPLIES,500.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,6772,0452,SENIOR NUTRITION,MILEAGE REIMBURSEMENT,100.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0100,RECREATN-PARKS/PLAYGROUND,PERS SERVICES CONTRACTED,139738.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0110,RECREATN-PARKS/PLAYGROUND,PERS SERVICES PARTTIME,15000.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0111,RECREATN-PARKS/PLAYGROUND,PERS SVCE P/T - PARK PATROL,5500.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0120,RECREATN-PARKS/PLAYGROUND,PERS SERVICES OVERTIME,6500.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0130,RECREATN-PARKS/PLAYGROUND,PERS SERVICES DOUBLETIME,4000.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0150,RECREATN-PARKS/PLAYGROUND,LONGEVITY,1855.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0151,RECREATN-PARKS/PLAYGROUND,SICK INCENTIVE,1600.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0154,RECREATN-PARKS/PLAYGROUND,VACATION BUY BACK,2687.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0174,RECREATN-PARKS/PLAYGROUND,RETRO 2013/2014,0.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0194,RECREATN-PARKS/PLAYGROUND,HURRICANE SANDY 10/30/12 STRAIGHT,0.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0195,RECREATN-PARKS/PLAYGROUND,PERS SRV HURRIC. SANDY 10/30/2012,0.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0200,RECREATN-PARKS/PLAYGROUND,EQUIPMENT,3500.0,42,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0417,RECREATN-PARKS/PLAYGROUND,OUTSIDE CONTRACTS,10000.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0420,RECREATN-PARKS/PLAYGROUND,HEAT,2500.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0421,RECREATN-PARKS/PLAYGROUND,LIGHT & POWER,3925.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0422,RECREATN-PARKS/PLAYGROUND,PHONE/CABLE/DATA,200.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0425,RECREATN-PARKS/PLAYGROUND,GEN MAINT & UPKEEP,11000.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0450,RECREATN-PARKS/PLAYGROUND,MATERIALS & SUPPLIES,13000.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0454,RECREATN-PARKS/PLAYGROUND,UNIFORMS,1300.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7141,0495,RECREATN-PARKS/PLAYGROUND,CONTRACTL HURRIC SANDY 10/30/2012,0.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7142,0110,RECREATION-MEMORIAL POOL,PERS SERVICES PARTTIME,122500.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7142,0200,RECREATION-MEMORIAL POOL,EQUIPMENT,5200.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7142,0411,RECREATION-MEMORIAL POOL,LIFEGUARD TRAINING CRS REIMB,0.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7142,0417,RECREATION-MEMORIAL POOL,OUTSIDE CONTRACTS,5600.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7142,0420,RECREATION-MEMORIAL POOL,HEAT,2500.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7142,0421,RECREATION-MEMORIAL POOL,LIGHT & POWER,16710.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7142,0425,RECREATION-MEMORIAL POOL,GEN MAINT & UPKEEP,8000.0,43,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7142,0450,RECREATION-MEMORIAL POOL,MATERIALS & SUPPLIES,25000.0,44,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7142,0456,RECREATION-MEMORIAL POOL,COUNTY PERMIT,1385.0,44,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7143,0200,RECREATION-SNACK BAR,EQUIPMENT,0.0,44,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7143,0417,RECREATION-SNACK BAR,OUTSIDE CONTRACTS,1700.0,44,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7143,0450,RECREATION-SNACK BAR,MATERIALS & SUPPLIES,700.0,44,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0100,REGREATION-ADMINISTRATION,PERS SERVICES CONTRACTED,144642.0,44,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0110,REGREATION-ADMINISTRATION,PERS SERVICES PARTTIME,6000.0,44,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0150,REGREATION-ADMINISTRATION,LONGEVITY,1830.0,44,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0151,REGREATION-ADMINISTRATION,SICK INCENTIVE,1200.0,44,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0154,REGREATION-ADMINISTRATION,VACATION BUY BACK,1827.0,44,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0174,REGREATION-ADMINISTRATION,RECREATION ADMIN RETRO 2013/2014,0.0,44,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0175,REGREATION-ADMINISTRATION,RECREATION ADMIN -RETRO 2014/2015,0.0,44,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0194,REGREATION-ADMINISTRATION,HURRICANE SANDY 10/30/42 STRAIGHT,0.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0199,REGREATION-ADMINISTRATION,SEPARATION PAYOUT,0.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0200,REGREATION-ADMINISTRATION,EQUIPMENT,1500.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0410,REGREATION-ADMINISTRATION,DEVELOPMENT & CONFERENCE,1000.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0415,REGREATION-ADMINISTRATION,DUES & MEMBERSHIP,550.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0417,REGREATION-ADMINISTRATION,OUTSIDE CONTRACTS,4500.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0422,REGREATION-ADMINISTRATION,PHONE/CABLE/DATA,4000.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0427,REGREATION-ADMINISTRATION,PRINTING & PUBLICATIONS,8000.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0440,REGREATION-ADMINISTRATION,OFFICE SUPPLIES,3750.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0442,REGREATION-ADMINISTRATION,POSTAGE,3400.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0452,REGREATION-ADMINISTRATION,MILEAGE REIMBURSEMENT,2000.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7144,0456,REGREATION-ADMINISTRATION,PERMITS,335.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,0100,RECREATION-YOUTH SERVICES,PERS SERVICES CONTRACTED,66034.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,0110,RECREATION-YOUTH SERVICES,PERS SVCE PT-YOUTH SVCE,155000.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,0120,RECREATION-YOUTH SERVICES,PERS SERVICES OVERTIME,0.0,45,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,0150,RECREATION-YOUTH SERVICES,LONGEVITY,1830.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,0151,RECREATION-YOUTH SERVICES,SICK INCENTIVE,600.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,0174,RECREATION-YOUTH SERVICES,RECREATION YOUTH SRVC RETRO,0.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,0175,RECREATION-YOUTH SERVICES,YOUTH SERVICES - RETRO 2014/2015,0.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,0409,RECREATION-YOUTH SERVICES,TRANSPORTATION,12950.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,0417,RECREATION-YOUTH SERVICES,OUTSIDE CONTRACTS,40000.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,0422,RECREATION-YOUTH SERVICES,PHONE/CABLE/DATA,0.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,0450,RECREATION-YOUTH SERVICES,MATERIALS & SUPPLIES,25000.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,0452,RECREATION-YOUTH SERVICES,MILEAGE REIMBURSEMENT,500.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,4175,RECREATION-YOUTH SERVICES,CONCERTS,2500.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7145,4176,RECREATION-YOUTH SERVICES,SPECIAL RECREATION,15409.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7149,0100,REG. MULTI-PURPOSE FACILITY,PERS SERVICES CONTRACTED,40997.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7149,0110,REG. MULTI-PURPOSE FACILITY,PERS SERVICES PARTTIME,2500.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7149,0150,REG. MULTI-PURPOSE FACILITY,LONGEVITY,1630.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7149,0151,REG. MULTI-PURPOSE FACILITY,SICK INCENTIVE,600.0,46,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7149,0174,REG. MULTI-PURPOSE FACILITY,REC. MUTLI-PURPOSE RETRO 2013/2014,0.0,47,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7149,0175,REG. MULTI-PURPOSE FACILITY,REC. MULTI-PURPOSE -RETRO 2014/2015,0.0,47,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7149,0200,REG. MULTI-PURPOSE FACILITY,EQUIPMENT,3000.0,47,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7149,0417,REG. MULTI-PURPOSE FACILITY,OUTSIDE CONTRACTS,30000.0,47,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7149,0420,REG. MULTI-PURPOSE FACILITY,HEAT,10000.0,47,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7149,0421,REG. MULTI-PURPOSE FACILITY,LIGHT & POWER,9432.0,47,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7149,0425,REG. MULTI-PURPOSE FACILITY,GEN MAINT & UPKEEP,2250.0,47,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7149,0450,REG. MULTI-PURPOSE FACILITY,MATERIALS & SUPPLIES,2500.0,47,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7510,0417,HISTORICAL GOMMITTEE,OUTSIDE CONTRACTS,1250.0,47,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7510,0422,HISTORICAL GOMMITTEE,HISTORICAL COMMITEE,1200.0,47,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7550,0491,CELEBRATIONS,MEMORIAL DAY,3000.0,47,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7550,0494,CELEBRATIONS,HOLIDAY DECORATIONS,5500.0,47,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0100,PROGRAMS FOR THE AGING,PERS SERVICES CONTRACTED,71154.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0110,PROGRAMS FOR THE AGING,PERS SERVICES PARTTIME,12416.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0150,PROGRAMS FOR THE AGING,LONGEVITY,1630.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0151,PROGRAMS FOR THE AGING,SiCK INCENTIVE,600.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0174,PROGRAMS FOR THE AGING,PROGRAMS FOR AGING RETRO,0.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0175,PROGRAMS FOR THE AGING,PROGRAMS FOR AGING - RETRO,0.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0200,PROGRAMS FOR THE AGING,EQUIPMENT,1000.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0409,PROGRAMS FOR THE AGING,TRANSPORTATION,1500.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0410,PROGRAMS FOR THE AGING,DEVELOPMENT & CONFERENCE,200.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0417,PROGRAMS FOR THE AGING,OUTSIDE CONTRACTS,15800.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0420,PROGRAMS FOR THE AGING,HEAT,3250.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0421,PROGRAMS FOR THE AGING,LIGHT & POWER,9789.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0422,PROGRAMS FOR THE AGING,PHONE/CABLE/DATA,2250.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0425,PROGRAMS FOR THE AGING,GEN MAINT & UPKEEP,4000.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0437,PROGRAMS FOR THE AGING,OFFICE EQUIPMENT MAINT,500.0,48,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0442,PROGRAMS FOR THE AGING,POSTAGE,800.0,49,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7610,0450,PROGRAMS FOR THE AGING,MATERIALS & SUPPLIES,6000.0,49,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7620,0417,ADULT RECREATION,OUTSIDE CONTRACTS,10000.0,49,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,7620,0450,ADULT RECREATION,MATERIALS & SUPPLIES,2250.0,49,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8010,0120,ZONING BOARD OF APPEALS,PERS SERVICES OVERTIME,1750.0,49,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8010,0402,ZONING BOARD OF APPEALS,OUTSIDE STENO SERVICES,0.0,49,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8010,0410,ZONING BOARD OF APPEALS,DEVELOPMENT & CONFERENCE,70.0,49,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8010,0412,ZONING BOARD OF APPEALS,LEGAL FEES,4000.0,49,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8010,0415,ZONING BOARD OF APPEALS,ZONING BOARD OF APPEAL-DUES,80.0,49,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8010,0417,ZONING BOARD OF APPEALS,OUTSIDE CONTRACTS,0.0,49,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8015,0120,ARCHITECTURAL REVIEW BD,PERS SERVICES OVERTIME,750.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8015,0402,ARCHITECTURAL REVIEW BD,OUTSIDE STENO SERVICES,0.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8015,0450,ARCHITECTURAL REVIEW BD,MATERIALS & SUPPLIES,100.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0100,PLANNING,PERS SERVICES CONTRACTED,53000.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0110,PLANNING,PERS SERVICES PARTTIME,0.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0120,PLANNING,PERS SERVICES OVERTIME,750.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0150,PLANNING,LONGEVITY,0.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0151,PLANNING,SICK INCENTIVE,600.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0174,PLANNING,RETRO 2013/2014,0.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0175,PLANNING,RETRO 2014/2015,0.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0199,PLANNING,SEPARATION PAYOUT,0.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0402,PLANNING,OUTSIDE STENO SERVICES,275.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0405,PLANNING,CONSULTING SERVICES,15000.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0410,PLANNING,DEVELOPMENT & CONFERENCE,130.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0412,PLANNING,LEGAL FEES,34000.0,50,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0415,PLANNING,DUES & MEMBERSHIP,395.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0417,PLANNING,OUTSIDE CONTRACTS,1000.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0427,PLANNING,PRINTING & PUBLICATIONS,100.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0440,PLANNING,OFFICE SUPPLIES,500.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0442,PLANNING,POSTAGE,200.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,0450,PLANNING,MATERIALS & SUPPLIES,0.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8020,4171,PLANNING,CONTRACTUAL-PLANNER,22500.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0100,REFUSE,PERS SERVICES CONTRACTED,760799.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0110,REFUSE,PERS SERVICES PARTTIME,13600.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0120,REFUSE,PERS SERVICES OVERTIME,5000.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0130,REFUSE,PERS SERVICES DOUBLETIME,1000.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0150,REFUSE,LONGEVITY,14495.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0151,REFUSE,SICK INCENTIVE,9600.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0154,REFUSE,VACATION BUY BACK,6982.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0174,REFUSE,REFUSE - RETRO 2013/2014,0.0,51,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0194,REFUSE,OM CANE SANDY 10/30/12 STRAIGHT,0.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0199,REFUSE,REFUSE - SEPARATION PAYOUT,0.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0200,REFUSE,EQUIPMENT,5000.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0410,REFUSE,DEVELOPMENT & TRAINING,500.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,0422,REFUSE,PHONE/CABLE/DATA,250.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,4042,REFUSE,SOLID WASTE & DISPOSAL SERVICE,110000.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,4043,REFUSE,ORGANIC WASTE DISPOSAL,15000.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,4172,REFUSE,OUTSIDE CONTRACTS - DISPOSAL,4000.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,4174,REFUSE,CONTRACTS-LANDFILL MONITORING,12100.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,4501,REFUSE,MATERIALS/SUPPLIES -COLLECTION,6000.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,4502,REFUSE,MATERIALS/SUPPLIES - DISPOSAL,1400.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,4503,REFUSE,MATERIALS/SUPPLIES - RECYCLING,0.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8160,4541,REFUSE,UNIFORMS - COLLECTION,5250.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8510,0417,BEAUTIFICATION COMMITTEE,OUTSIDE CONTRACTS,0.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8510,0450,BEAUTIFICATION COMMITTEE,MAT'LS & SUPPL - BEAUTIF.CMMT.,2500.0,52,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8510,4171,BEAUTIFICATION COMMITTEE,LITTER PATROL CONTRACTUAL,6000.0,53,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8510,4501,BEAUTIFICATION COMMITTEE,MATERIALS & SUPPLIES - OTHER,4500.0,53,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8540,0417,DRAINAGE,OUTSIDE CONTRACTS,0.0,53,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8560,0417,SHADE TREES,OUTSIDE CONTRACTS,50000.0,53,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8560,0425,SHADE TREES,GEN MAINT & UPKEEP,0.0,53,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8560,0450,SHADE TREES,MAT'L/SUPP - PURCHASE TREES,5000.0,53,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8611,0417,EMERGENCY TENENT PROTECT,OUTSIDE CONTRACTS,740.0,53,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8710,0410,CONSERVATION ADVISORY,DEVELOPMENT & CONFERENCE,1875.0,53,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8710,0417,CONSERVATION ADVISORY,OUTSIDE CONTRACTS,2000.0,54,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8710,0450,CONSERVATION ADVISORY,MATERIALS & SUPPLIES,150.0,54,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8909,0100,TOWN SUPERVISOR,PERS SERVICES CONTRACTED,0.0,54,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8909,0110,TOWN SUPERVISOR,PERS SERVICES PARTTIME,1100.0,54,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8909,0480,TOWN SUPERVISOR,AUTO ALLOWANCE- TOWN SUPERVISOR,260.0,54,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0100,TOWN JUSTICE,PERS SERVICES CONTRACTED,171022.0,54,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0110,TOWN JUSTICE,PERS SERVICES PARTTIME,80552.0,54,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0112,TOWN JUSTICE,TOWN JUSTICE - COURT OFFICER-PT,41790.0,54,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0120,TOWN JUSTICE,PERS SERVICES OVERTIME,9000.0,54,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0150,TOWN JUSTICE,LONGEVITY,4690.0,54,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0151,TOWN JUSTICE,SICK INCENTIVE,1800.0,54,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0154,TOWN JUSTICE,VACATION BUY BACK,0.0,54,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0170,TOWN JUSTICE,RETRO 2009/2010 PS,0.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0171,TOWN JUSTICE,RETRO 2010/2011 PS,0.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0172,TOWN JUSTICE,RETRO 2011/2012 PS,0.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0173,TOWN JUSTICE,RETRO 2012/2013 PS,0.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0174,TOWN JUSTICE,TOWN JUSTICE RETRO 2013/2014,0.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0175,TOWN JUSTICE,TOWN JUSTICE - RETRO 2014/2015,0.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0199,TOWN JUSTICE,TOWN JUSTICE - SEPARATION PAYOUT,0.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0200,TOWN JUSTICE,EQUIPMENT,2000.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0402,TOWN JUSTICE,OUTSIDE STENO SERVICES,10000.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0406,TOWN JUSTICE,INTERPRETER,8000.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0410,TOWN JUSTICE,DEVELOPMENT & CONFERENCE,1970.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0413,TOWN JUSTICE,AUDITING FEES,4000.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0415,TOWN JUSTICE,DUES & MEMBERSHIP,550.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0417,TOWN JUSTICE,OUTSIDE CONTRACTS,6500.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0420,TOWN JUSTICE,HEAT,6000.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0421,TOWN JUSTICE,LIGHT & POWER,7250.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0422,TOWN JUSTICE,PHONE/CABLE/DATA,3800.0,55,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0425,TOWN JUSTICE,GEN MAINT & UPKEEP,8750.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0427,TOWN JUSTICE,PRINTING & PUBLICATIONS,12000.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0435,TOWN JUSTICE,RENTAL OUTSIDE EQUIPMENT,1680.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0437,TOWN JUSTICE,OFFICE EQUIPMENT MAINT,2500.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0440,TOWN JUSTICE,OFFICE SUPPLIES,2250.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0442,TOWN JUSTICE,POSTAGE,2750.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0448,TOWN JUSTICE,EDUCATE & TECH MATERIALS,250.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0450,TOWN JUSTICE,MATERIALS & SUPPLIES,650.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8910,0452,TOWN JUSTICE,MILEAGE REIMBURSEMENT,440.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8911,0100,TOWN MANAGER,PERS SERVICES CONTRACTED,19193.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8911,0120,TOWN MANAGER,PERS SERVICES OVERTIME,321.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8911,0170,TOWN MANAGER,RETRO 2009/2010 PS,0.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8911,0171,TOWN MANAGER,RETRO 2010/2011 PS,0.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8911,0172,TOWN MANAGER,RETRO 2011/2012 PS,0.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8911,0173,TOWN MANAGER,RETRO 2012/2013 PS,0.0,56,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8911,0174,TOWN MANAGER,TOWN MANAGER RETRO 2013/2014,0.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8911,0175,TOWN MANAGER,TOWN MANAGER - RETRO 2014/2015,0.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8911,0199,TOWN MANAGER,TOWN MGR SEPARATION PAYOUT,0.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8911,0480,TOWN MANAGER,AUTO ALLOWANCE-TOWN MANAGER,720.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0100,RECEIVER OF TAXES,PERS SERVICES CONTRACTED,64858.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0120,RECEIVER OF TAXES,PERS SERVICES OVERTIME,1800.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0150,RECEIVER OF TAXES,LONGEVITY,1830.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0151,RECEIVER OF TAXES,SICK INCENTIVE,1200.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0154,RECEIVER OF TAXES,VACATION BUY BACK,1270.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0170,RECEIVER OF TAXES,RETRO 2009/2010 PS,0.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0171,RECEIVER OF TAXES,RETRO 2010/2011 PS,0.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0172,RECEIVER OF TAXES,RETRO 2011/2012 PS,0.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0173,RECEIVER OF TAXES,RETRO 2012/2013 PS,0.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0174,RECEIVER OF TAXES,RECEIVER OF TAXES RETRO 2013/2014,0.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0175,RECEIVER OF TAXES,RECEIVER OF TAXES - RETRO 2014/2015,0.0,57,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0199,RECEIVER OF TAXES,SEPARATION PAYOUT,0.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0200,RECEIVER OF TAXES,EQUIPMENT,2000.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0410,RECEIVER OF TAXES,DEVELOPMENT & CONFERENCE,480.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0415,RECEIVER OF TAXES,DUES & MEMBERSHIP,300.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0417,RECEIVER OF TAXES,OUTSIDE CONTRACTS,2513.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0427,RECEIVER OF TAXES,PRINTING & PUBLICATIONS,5000.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0440,RECEIVER OF TAXES,OFFICE SUPPLIES,1250.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0442,RECEIVER OF TAXES,TAX RECEIVER POSTAGE,3750.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0448,RECEIVER OF TAXES,EDUCATE & TECH MATERIALS,0.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8913,0449,RECEIVER OF TAXES,TAX LIEN REDEMTION & FILING,1250.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0100,TOWN ASSESSMENT,PERS SERVICES CONTRACTED,54049.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0110,TOWN ASSESSMENT,PERS SERVICES PARTTIME,55000.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0120,TOWN ASSESSMENT,PERS SERVICES OVERTIME,250.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0150,TOWN ASSESSMENT,LONGEVITY,1830.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0151,TOWN ASSESSMENT,SICK INCENTIVE,600.0,58,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0170,TOWN ASSESSMENT,RETRO 2009/2010 PS,0.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0171,TOWN ASSESSMENT,RETRO 2010/2011 PS,0.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0172,TOWN ASSESSMENT,RETRO 2011/2012 PS,0.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0173,TOWN ASSESSMENT,RETRO 2012/2013 PS,0.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0174,TOWN ASSESSMENT,TOWN ASSESSMENT RETRO 2013/2014,0.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0175,TOWN ASSESSMENT,TOWN ASSESSMENT - RETRO 2014/2015,0.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0200,TOWN ASSESSMENT,EQUIPMENT,1000.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0410,TOWN ASSESSMENT,DEVELOPMENT & CONFERENCE,500.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0412,TOWN ASSESSMENT,LEGAL FEES,2000.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0415,TOWN ASSESSMENT,DUES & MEMBERSHIP,400.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0417,TOWN ASSESSMENT,OUTSIDE CONTRACTS,3500.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0422,TOWN ASSESSMENT,PHONE/CABLE/DATA,100.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0427,TOWN ASSESSMENT,PRINTING & PUBLICATIONS,750.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0440,TOWN ASSESSMENT,OFFICE SUPPLIES,1000.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0442,TOWN ASSESSMENT,POSTAGE,750.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0448,TOWN ASSESSMENT,EDUCATE & TECH MATERIALS,0.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0450,TOWN ASSESSMENT,MATERIALS & SUPPLIES,200.0,59,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,0456,TOWN ASSESSMENT,PERMITS & LICENSES,1400.0,60,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8914,4171,TOWN ASSESSMENT,TAX MAP MAINTENANCE,0.0,60,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8916,0100,TOWN ELECTIONS,PERS SERVICES CONTRACTED,1408.0,60,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8916,0110,TOWN ELECTIONS,PERS SERVICES PARTTIME,455.0,60,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8916,0120,TOWN ELECTIONS,PERS SERVICES OVERTIME,465.0,60,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8916,0174,TOWN ELECTIONS,TOWN ELECTIONS RETRO 2013/2014,0.0,60,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8916,0175,TOWN ELECTIONS,TOWN ELECTIONS - RETRO 2014/2015,0.0,60,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8916,0403,TOWN ELECTIONS,LEGAL ADVERTISING,50.0,60,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8916,0409,TOWN ELECTIONS,TRANSPORTATION,500.0,60,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8916,0417,TOWN ELECTIONS,OUTSIDE CONTRACTS,25750.0,60,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8916,0421,TOWN ELECTIONS,LIGHT & POWER,713.0,60,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8916,0450,TOWN ELECTIONS,MATERIALS & SUPPLIES,300.0,60,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8917,0417,BOARD ASSESSMENT REVIEW,OUTSIDE CONTRACTS,0.0,61,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8917,0440,BOARD ASSESSMENT REVIEW,OFFICE SUPPLIES,0.0,61,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,8917,0450,BOARD ASSESSMENT REVIEW,MATERIALS & SUPPLIES,100.0,61,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9010,0800,STATE RETIREMENT,EMPLOYEE BENEFITS,484283.0,61,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9015,0800,POLICE RETIREMENT,EMPIOVEL Gb RENEELITS Fi,425000.0,61,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9030,0800,SOCIAL SECURITY,EMPLOYEE BENEFITS,330551.0,61,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9040,0800,WORKERS COMPENSATION,EMPLOYEE BENEFITS,725000.0,61,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9040,0801,WORKERS COMPENSATION,EMPL BEN-GENERAL,0.0,61,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9040,0803,WORKERS COMPENSATION,EMPL BEN-POLICE,0.0,62,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9040,0805,WORKERS COMPENSATION,EMPL BEN-TRANSPORT,0.0,62,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9040,0806,WORKERS COMPENSATION,EMPL BEN-SR NUTR,0.0,62,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9040,0807,WORKERS COMPENSATION,EMPL BEN-PARK & REC,0.0,62,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9040,0808,WORKERS COMPENSATION,EMPL BEN-HOME & COMM,0.0,62,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9040,0809,WORKERS COMPENSATION,EMPL BEN-TOWN FUNCTION,0.0,62,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9040,8031,WORKERS COMPENSATION,EMPL BEN-PUB SAFETY,0.0,62,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9040,8032,WORKERS COMPENSATION,EMPLY BEN - FIRE DEPT,0.0,62,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9050,0806,UNEMPLOYMENT INSURANCE,EMPL BEN-SR NUTR,0.0,62,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9050,0807,UNEMPLOYMENT INSURANCE,EMPL BEN-PARK & REC,6375.0,62,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9050,8031,UNEMPLOYMENT INSURANCE,EMPL BEN-PUB SAFETY,5000.0,62,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9060,0800,HEALTH INSURANCE,EMPLOYEE BENEFITS,0.0,62,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9060,0801,HEALTH INSURANCE,EMPL BEN-GENERAL,82900.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9060,0803,HEALTH INSURANCE,EMPL BEN-POLICE,0.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9060,0804,HEALTH INSURANCE,EMPL BEN-HEALTH,9047.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9060,0805,HEALTH INSURANCE,EMPL BEN-TRANSPORT,131404.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9060,0806,HEALTH INSURANCE,EMPL BEN-SR NUTR,18526.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9060,0807,HEALTH INSURANCE,EMPL BEN-PARK & REC,101708.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9060,0808,HEALTH INSURANCE,EMPL BEN-HOME & COMM,273975.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9060,0809,HEALTH INSURANCE,EMPL BEN-TOWN FUNCTION,77044.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9060,8031,HEALTH INSURANCE,EMPL BEN-PUB SAFETY,98898.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9061,0800,HEALTH INSURANCE-RETIREES,EMPLOYEE BENEFITS,0.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9061,0801,HEALTH INSURANCE-RETIREES,EMPL BEN-GENERAL,36339.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9061,0803,HEALTH INSURANCE-RETIREES,EMPL BEN-POLICE,655238.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9061,0804,HEALTH INSURANCE-RETIREES,EMPL BEN-HEALTH,0.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9061,0805,HEALTH INSURANCE-RETIREES,EMPL BEN-TRANSPORT,131143.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9061,0806,HEALTH INSURANCE-RETIREES,EMPL BEN-SR NUTR,5531.0,63,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9061,0807,HEALTH INSURANCE-RETIREES,EMPL BEN-PARK & REC,31107.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9061,0808,HEALTH INSURANCE-RETIREES,EMPL BEN-HOME & COMM,12063.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9061,0809,HEALTH INSURANCE-RETIREES,EMPL BEN-TOWN FUNCTION,30298.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9061,8031,HEALTH INSURANCE-RETIREES,EMPL BEN-PUB SAFETY,6790.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9062,0801,DENTAL INSURANCE,EMPL BEN-GENERAL,7710.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9062,0803,DENTAL INSURANCE,EMPL BEN-POLICE,0.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9062,0804,DENTAL INSURANCE,EMPL BEN-HEALTH,1812.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9062,0805,DENTAL INSURANCE,EMPL BEN-TRANSPORT,9316.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9062,0806,DENTAL INSURANCE,EMPL BEN-SR NUTR,1813.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9062,0807,DENTAL INSURANCE,EMPL BEN-PARK & REC,9113.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9062,0808,DENTAL INSURANCE,EMPL BEN-HOME & COMM,20867.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9062,0809,DENTAL INSURANCE,EMPL BEN-TOWN FUNCTION,9392.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9062,8031,DENTAL INSURANCE,EMPL BEN-PUB SAFETY,14550.0,64,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9063,0801,LIFE INSURANCE,EMPL BEN-GENERAL,698.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9063,0803,LIFE INSURANCE,EMPL BEN-POLICE,144.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9063,0804,LIFE INSURANCE,EMPL BEN-HEALTH,144.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9063,0805,LIFE INSURANCE,EMPL BEN-TRANSPORT,840.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9063,0806,LIFE INSURANCE,EMPL BEN-SR NUTR,144.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9063,0807,LIFE INSURANCE,EMPL BEN-PARK & REC,1008.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9063,0808,LIFE INSURANCE,EMPL BEN-HOME & COMM,1872.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9063,0809,LIFE INSURANCE,EMPL BEN-TOWN FUNCTION,626.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9063,8031,LIFE INSURANCE,EMPL BEN-PUB SAFETY,1066.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9901,0604,TRANSFER TO OTHER FUNDS,04 SERIAL BOND PRINCIPAL,0.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9901,0610,TRANSFER TO OTHER FUNDS,SERIAL BOND PRINCIPAL,333830.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9901,0615,TRANSFER TO OTHER FUNDS,SERIAL BOND PRINCIPAL,13095.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9901,0704,TRANSFER TO OTHER FUNDS,2004 SERIAL BOND INTEREST,0.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9901,0710,TRANSFER TO OTHER FUNDS,SERIAL BOND INTEREST,24707.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9901,0715,TRANSFER TO OTHER FUNDS,SERIAL BOND INTEREST,6354.0,65,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9901,0900,TRANSFER TO OTHER FUNDS,INTERFUND TRANSFER,22000.0,66,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9912,0900,TRANSFER TO LIBRARY FUND,INTERFUND TRANSFER,1774020.0,66,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,001,9950,0900,TRANSFER TO CAPITAL FUND,INTERFUND TRANSFER,0.0,66,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,1380,0400,FISCAL AGENT FEES,CONTRACTUAL EXPENSE,10000.0,72,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,1910,0400,UNALLOCATED INSURANCE,CONTRACTUAL EXPENSE,130000.0,72,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,1930,0400,JUDGEMENT & CLAIMS,CONTRACTUAL EXPENSE,3500.0,72,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,1950,0400,TAXES & ASSESSMENT,CONTRACTUAL EXPENSE,200000.0,72,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,1980,0400,PAYMENT OF MTA PAYROLL TAX,CONTRACTUAL EXP - CONTINGENCY,2497.0,72,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,1990,0400,CONTINGENCY,CONTRACTUAL EXP - CONTINGENCY,155582.0,73,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,1990,0401,CONTINGENCY,CONTR - UNSETTLED CONTRACTS,22638.0,73,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,1990,0402,CONTINGENCY,ISSUANCE COST REFUNDED BONDS,0.0,73,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,1994,0400,DEPRECIATION EXPENSE,DEPRECIATION EXPENSE,0.0,73,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0100,WATER ADMINISTRATION,PERS SERVICES CONTRACTED,0.0,73,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0109,WATER ADMINISTRATION,ADMINISTRATION SALARY,496326.0,73,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0120,WATER ADMINISTRATION,PERS SERVICES OVERTIME,0.0,73,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0150,WATER ADMINISTRATION,LONGEVITY,0.0,73,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0170,WATER ADMINISTRATION,RETRO 2009/2010 PS,0.0,73,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0171,WATER ADMINISTRATION,RETRO 2010/2011 PS,0.0,73,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0172,WATER ADMINISTRATION,RETRO 2011/2012 PS,0.0,73,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0173,WATER ADMINISTRATION,RETRO 2012/2013 PS,0.0,73,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0174,WATER ADMINISTRATION,RETRO 2013/2014,0.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0175,WATER ADMINISTRATION,WATER ADMINISTATION - RETRO,0.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0194,WATER ADMINISTRATION,A CANE SANDY 10/30/12 STRAIGHT,0.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0199,WATER ADMINISTRATION,SEPARATION PAYOUT,0.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0200,WATER ADMINISTRATION,EQUIPMENT,2000.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0410,WATER ADMINISTRATION,DEVELOPMENT & TRAINING,1000.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0412,WATER ADMINISTRATION,LEGAL FEES,1500.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0413,WATER ADMINISTRATION,AUDITING FEES,19000.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0415,WATER ADMINISTRATION,DUES & MEMBERSHIP,150.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0417,WATER ADMINISTRATION,OUTSIDE CONTRACTS,11216.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0422,WATER ADMINISTRATION,PHONE/CABLE/DATA,3000.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0427,WATER ADMINISTRATION,PRINTING & PUBLICATIONS,4250.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0430,WATER ADMINISTRATION,RENTAL OF OFFICE SPACE,20000.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0434,WATER ADMINISTRATION,GAS & DIESEL FUEL,10000.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0440,WATER ADMINISTRATION,OFFICE SUPPLIES,1500.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0442,WATER ADMINISTRATION,POSTAGE,5500.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0452,WATER ADMINISTRATION,MILEAGE REIMBURSEMENT,0.0,74,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0456,WATER ADMINISTRATION,PERMITS,500.0,75,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,0480,WATER ADMINISTRATION,LEASED VEHICLE,0.0,75,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8310,4171,WATER ADMINISTRATION,OUTSIDE CONTR-ENGINEER,1500.0,75,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8320,0200,SOURCE OF SUPPLY - BYRAM LAKE,EQUIPMENT,15000.0,75,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8320,0417,SOURCE OF SUPPLY - BYRAM LAKE,OUTSIDE CONTRACTS,30000.0,75,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8320,0420,SOURCE OF SUPPLY - BYRAM LAKE,HEAT,0.0,75,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8320,0421,SOURCE OF SUPPLY - BYRAM LAKE,LIGHT & POWER,55000.0,75,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8320,0422,SOURCE OF SUPPLY - BYRAM LAKE,PHONE/CABLE/DATA,2500.0,75,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8320,0425,SOURCE OF SUPPLY - BYRAM LAKE,GEN MAINT & UPKEEP,1000.0,75,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8320,0450,SOURCE OF SUPPLY - BYRAM LAKE,MATERIALS & SUPPLIES,5000.0,75,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8320,4173,SOURCE OF SUPPLY - BYRAM LAKE,GENERATOR MAINT.,2000.0,75,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8321,0200,SOURCE OF SUPPLY - L.P. WELLS,EQUIPMENT,7500.0,75,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8321,0417,SOURCE OF SUPPLY - L.P. WELLS,L.P. WELLS - OUTSIDE CONTRACTS,0.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8321,0421,SOURCE OF SUPPLY - L.P. WELLS,LIGHT & POWER,32500.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8321,0425,SOURCE OF SUPPLY - L.P. WELLS,GEN MAINT & UPKEEP,1000.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8321,4173,SOURCE OF SUPPLY - L.P. WELLS,GENERATOR MAINTENANCE,2000.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0200,PURIFICATION / FILTRATION,EQUIPMENT,4100.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0201,PURIFICATION / FILTRATION,SAFETY EQUIPMENT,500.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0202,PURIFICATION / FILTRATION,LABORATORY EQUIPMENT,2000.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0417,PURIFICATION / FILTRATION,OUTSIDE CONTRACTS,25000.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0418,PURIFICATION / FILTRATION,WATER TEST,18000.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0420,PURIFICATION / FILTRATION,HEAT - DIESEL FUEL,25000.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0421,PURIFICATION / FILTRATION,LIGHT & POWER,42500.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0422,PURIFICATION / FILTRATION,PHONE/CABLE/DATA,6000.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0423,PURIFICATION / FILTRATION,SLUDGE HAULING,35000.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0425,PURIFICATION / FILTRATION,GEN MAINT & UPKEEP,1500.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0429,PURIFICATION / FILTRATION,TELEMETERING SCADA,12500.0,76,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0430,PURIFICATION / FILTRATION,RENTAL OF OFFICE EQUIP,0.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0437,PURIFICATION / FILTRATION,FILTRATION EQUIPMENT MAINT,15000.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0440,PURIFICATION / FILTRATION,OFFICE SUPPLIES,0.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0450,PURIFICATION / FILTRATION,MATERIALS & SUPPLIES,20000.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,0460,PURIFICATION / FILTRATION,CHEMICALS,82500.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,4171,PURIFICATION / FILTRATION,OUTSIDE CONTR-AQUARION,420000.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,4173,PURIFICATION / FILTRATION,GENERATOR MAINT.& PERMITS,2000.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,4174,PURIFICATION / FILTRATION,OUTSIDE CONTRACTS-HVAC/BOILER,2000.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8330,4501,PURIFICATION / FILTRATION,MAT'LISUPPL-INSTRUMENTATION,5000.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0100,TRANSMISSN & DISTRIBUTN,PERS SERVICES CONTRACTED,181831.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0110,TRANSMISSN & DISTRIBUTN,PERS SERVICES PARTTIME,5000.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0120,TRANSMISSN & DISTRIBUTN,PERS SERVICES OVERTIME,32500.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0130,TRANSMISSN & DISTRIBUTN,PERS SERVICES DOUBLETIME,10000.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0150,TRANSMISSN & DISTRIBUTN,LONGEVITY,3310.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0151,TRANSMISSN & DISTRIBUTN,SICK INCENTIVE,2400.0,77,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0154,TRANSMISSN & DISTRIBUTN,VACATION BUY BACK,2914.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0174,TRANSMISSN & DISTRIBUTN,RETRO 2013/2044,0.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0195,TRANSMISSN & DISTRIBUTN,PERS SRV HURRIC. SANDY 10/30/2012,0.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0200,TRANSMISSN & DISTRIBUTN,EQUIPMENT,7500.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0417,TRANSMISSN & DISTRIBUTN,OUTSIDE CONTRACTS,20000.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0420,TRANSMISSN & DISTRIBUTN,HEAT,7500.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0421,TRANSMISSN & DISTRIBUTN,LIGHT & POWER,25000.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0422,TRANSMISSN & DISTRIBUTN,PHONE/CABLE/DATA,4000.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0425,TRANSMISSN & DISTRIBUTN,GEN MAINT & UPKEEP,2000.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0433,TRANSMISSN & DISTRIBUTN,VEHICLE & EQUIP PARTS,15000.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0440,TRANSMISSN & DISTRIBUTN,OFFICE SUPPLIES,750.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0450,TRANSMISSN & DISTRIBUTN,MATERIALS & SUPPLIES,10000.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0454,TRANSMISSN & DISTRIBUTN,UNIFORMS,2000.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0480,TRANSMISSN & DISTRIBUTN,AUTO ALLOWANCE-WATER,2464.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,0495,TRANSMISSN & DISTRIBUTN,CONTRACTL HURRIC SANDY 10/30/2012,0.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,2049,TRANSMISSN & DISTRIBUTN,WATERMAIN REPLACE-04/05,0.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,2132,TRANSMISSN & DISTRIBUTN,INFRASTRUCTURE REPAIRS-VLG WIDE,0.0,78,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,2133,TRANSMISSN & DISTRIBUTN,BYRAM DAM ASSESSMENT WORK-12/13,0.0,79,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,4173,TRANSMISSN & DISTRIBUTN,GENERATOR MAINT.,2500.0,79,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,4501,TRANSMISSN & DISTRIBUTN,MAT'L/SUPPL-HYDRANTS,15000.0,79,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,4502,TRANSMISSN & DISTRIBUTN,"MAT'L/SUPPL-METERS,REMOTE READ",25000.0,79,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,4503,TRANSMISSN & DISTRIBUTN,MAT'L/SUPPL-PIPE SUPPLIES,7000.0,79,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,4504,TRANSMISSN & DISTRIBUTN,MAT'L/SUPPL-MISC FITTINGS,10000.0,79,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,4505,TRANSMISSN & DISTRIBUTN,"MAT'L/SUPPL-DISTR TOOLS ,PUMP",3000.0,79,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,4506,TRANSMISSN & DISTRIBUTN,MAT'L/SUPPL-PAINT,1000.0,79,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,4507,TRANSMISSN & DISTRIBUTN,MAT'L/SUPPL-PUMP STA.EQ.PARTS,3000.0,79,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,8340,4508,TRANSMISSN & DISTRIBUTN,MAT'L/SUPPL-BACKFILL MATERIAL,5000.0,79,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9010,0800,STATE RETIREMENT,EMPLOYEE BENEFITS,115520.0,79,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9030,0800,SOCIAL SECURITY,EMPLOYEE BENEFITS,56173.0,79,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9040,0800,WORKERS COMPENSATION,EMPLOYEE BENEFITS,36700.0,80,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9040,0808,WORKERS COMPENSATION,EMPL BEN-TRANS & DIST,0.0,80,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9050,0801,UNEMPLOYMENT INSURANCE,EMPL BEN-WATER ADMIN,0.0,80,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9060,0800,HEALTH INSURANCE,EMPLOYEE BENEFITS,0.0,80,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9060,0801,HEALTH INSURANCE,EMPL BEN-WATER ADMIN,115376.0,80,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9060,0808,HEALTH INSURANCE,EMPL BEN-TRANS & DIST,54187.0,80,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9061,0800,HEALTH INSURANCE-RETIREES,EMPLOYEE BENEFITS,0.0,80,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9061,0801,HEALTH INSURANCE-RETIREES,EMPL BEN-WATER ADMIN,5531.0,80,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9061,0808,HEALTH INSURANCE-RETIREES,EMPL BEN-TRANS & DIST,79469.0,80,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9062,0800,DENTAL INSURANCE,EMPLOYEE BENEFITS,0.0,81,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9062,0801,DENTAL INSURANCE,EMPL BEN-WATER ADMIN,10468.0,81,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9062,0808,DENTAL INSURANCE,EMPL BEN-TRANS & DIST,3995.0,81,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9063,0801,LIFE INSURANCE,EMPL BEN-WATER ADMIN,739.0,81,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9063,0808,LIFE INSURANCE,EMPL BEN-TRANS & DIST,393.0,81,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9064,0800,OPEB,EMPLOYEE BENEFITS,0.0,81,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9710,0604,SERIAL BONDS,04 SERIAL BOND PRINCIPAL,0.0,81,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9710,0605,SERIAL BONDS,2005 BOND PRINC.,0.0,81,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9710,0610,SERIAL BONDS,SERIAL BOND PRINCIPAL REFUNDING,155000.0,82,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9710,0611,SERIAL BONDS,2014 REFUNDED-NYS EFC-PRINGIPAL,970000.0,82,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9710,0615,SERIAL BONDS,SERIAL BOND PRINCIPAL,306905.0,82,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9710,0704,SERIAL BONDS,2004 SERIAL BOND INTEREST,0.0,82,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9710,0705,SERIAL BONDS,2005 BOND INT.,0.0,82,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9710,0710,SERIAL BONDS,SERIAL BOND INTEREST REFUNDING,1550.0,82,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9710,0711,SERIAL BONDS,2011 REFUNDED-NYS EFC-INTEREST,208964.0,82,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9710,0715,SERIAL BONDS,SERIAL BOND INTEREST,151310.0,82,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,002,9901,0900,TRANSFER TO OTHER FUNDS,INTERFUND TRANSFER,0.0,82,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,1380,0400,FISCAL AGENT FEES,FISCAL AGENT FEES CONTRACTUAL EXP,0.0,88,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,1910,0400,UNALLOCATED INSURANCE,CONTRACTUAL EXPENSE,27000.0,88,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,1930,0400,JUDGEMENT & CLAIMS,CONTRACTUAL EXPENSE,1750.0,88,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,1980,0400,PAYMENT OF MTA PAYROLL TAX,CONTRACTUAL EXP - CONTINGENCY,1280.0,88,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,1990,0400,CONTINGENCY,CONTRACTUAL EXP - CONTINGENCY,29033.0,88,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,1990,0401,CONTINGENCY,CONTR - UNSETTLED CONTRACTS,8523.0,88,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,1994,0400,DEPRECIATION EXPENSE,DEPRECIATION EXPENSE,0.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0100,SANITARY SEWERS,PERS SERVICES CONTRACTED,0.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0109,SANITARY SEWERS,ADMINISTRATION SALARY,353048.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0110,SANITARY SEWERS,PERS SERVICES PARTTIME,0.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0120,SANITARY SEWERS,PERS SERVICES OVERTIME,16000.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0130,SANITARY SEWERS,PERS SERVICES DOUBLETIME,7500.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0170,SANITARY SEWERS,RETRO 2009/2010 PS,0.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0171,SANITARY SEWERS,RETRO 2010/2014 PS,0.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0172,SANITARY SEWERS,RETRO 2011/2012 PS,0.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0173,SANITARY SEWERS,RETRO 2012/2013 PS,0.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0174,SANITARY SEWERS,SANITARY SWR - RETRO 2013/2014,0.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0175,SANITARY SEWERS,SEWER FUND - RETRO 2074/2015,0.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0194,SANITARY SEWERS,HURRICANE SANDY 10/30/42 STRAIGHT,0.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0195,SANITARY SEWERS,PERS SRV HURRIC. SANDY 10/30/2012,0.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0199,SANITARY SEWERS,SANITATION SEWERS SEPARATION,0.0,89,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0200,SANITARY SEWERS,EQUIPMENT,2500.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0410,SANITARY SEWERS,DEVELOPMENT & TRAINING,250.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0412,SANITARY SEWERS,LEGAL FEES,0.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0413,SANITARY SEWERS,AUDITING FEES,6750.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0417,SANITARY SEWERS,OUTSIDE CONTRACTS,15045.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0420,SANITARY SEWERS,HEAT,0.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0421,SANITARY SEWERS,LIGHT & POWER,0.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0422,SANITARY SEWERS,PHONE/CABLE/DATA,2200.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0427,SANITARY SEWERS,PRINTING & PUBLICATIONS,500.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0434,SANITARY SEWERS,GAS & DIESEL FUEL,4000.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0440,SANITARY SEWERS,OFFICE SUPPLIES,150.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0442,SANITARY SEWERS,POSTAGE,1000.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0450,SANITARY SEWERS,MATERIALS & SUPPLIES,5000.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,0480,SANITARY SEWERS,AUTO ALLOWANCE,1498.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,2134,SANITARY SEWERS,SEWER RELINING VILLAGE WIDE-12-13,0.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,4171,SANITARY SEWERS,OUTSIDE CONTR-ENGINEER,5000.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8120,4173,SANITARY SEWERS,SANITARY SEWER REPAIRS,5000.0,90,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8121,0200,SAW MILL PUMP STATION,EQUIPMENT/PARTS,19000.0,91,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8121,0417,SAW MILL PUMP STATION,OUTSIDE CONTRACTS -SMRPS,50000.0,91,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8121,0420,SAW MILL PUMP STATION,HEAT,2000.0,91,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8121,0421,SAW MILL PUMP STATION,LIGHT & POWER,37500.0,91,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8121,0450,SAW MILL PUMP STATION,MATERIALS & SUPPLIES,2000.0,91,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8121,4173,SAW MILL PUMP STATION,GENERATOR MAINT. - SAW MILL PUMP,2500.0,91,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8122,0417,COLD SPRING PUMP STATION,OUTSIDE CONTRACTS - COLD SPRING,9000.0,91,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8122,0421,COLD SPRING PUMP STATION,LIGHT & POWER - COLD SPRING PS,2250.0,91,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8122,0450,COLD SPRING PUMP STATION,MATERIALS & SUPPLIES- COLD SPRING,500.0,91,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8122,4173,COLD SPRING PUMP STATION,GENERATOR MAINT. - COLD SPRING,500.0,91,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8123,0417,STRATFORD PUMP STATION,OUTSIDE CONTRACTS - STRATFORD PS,500.0,92,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8123,0421,STRATFORD PUMP STATION,LIGHT & POWER - STRATFORD PS,6000.0,92,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8123,0450,STRATFORD PUMP STATION,MATERIALS & SUPPLIES - STRATFORD,500.0,92,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8123,4173,STRATFORD PUMP STATION,GENERATOR MAINT.- STRATFORD PS,500.0,92,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8124,0417,RADIC CIRCLE PUMP STATION,OUTSIDE CONTRACTS - RADIO CIRCLE,2000.0,92,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8124,0421,RADIC CIRCLE PUMP STATION,LIGHT & POWER - RADIO CIRCLE PS,2500.0,92,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8124,0450,RADIC CIRCLE PUMP STATION,MATERIALS & SUPPLIES - RADIO CIRCLE,500.0,92,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,8124,4173,RADIC CIRCLE PUMP STATION,GENERATOR MAINT. - RADIO CIRCLE PS,750.0,92,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9010,0800,STATE RETIREMENT,EMPLOYEE BENEFITS,57760.0,92,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9030,0800,SOCIAL SECURITY,EMPLOYEE BENEFITS,28806.0,93,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9040,0800,WORKERS COMPENSATION,EMPLOYEE BENEFITS,3000.0,93,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9040,0808,WORKERS COMPENSATION,EMPL BEN-SEWER,0.0,93,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9060,0800,HEALTH INSURANCE,EMPLOYEE BENEFITS,0.0,93,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9060,0801,HEALTH INSURANCE,EMPL BEN-ADMIN,83953.0,93,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9062,0800,DENTAL INSURANCE,EMPLOYEE BENEFITS,3447.0,93,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9062,0801,DENTAL INSURANCE,EMPL BEN-ADMIN,2087.0,93,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9062,0808,DENTAL INSURANCE,EMPL BEN-SEWER,1447.0,93,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9063,0801,LIFE INSURANCE,EMPL BEN-ADMIN,549.0,94,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9063,0808,LIFE INSURANCE,EMPL BEN-SEWER,0.0,94,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9064,0800,OPEB,EMPLOYEE BENEFITS,0.0,94,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9720,0613,BOND ANTICIPATION NOTE,2013 PRINCIPAL - SEWER LINING,60000.0,94,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9720,0713,BOND ANTICIPATION NOTE,2013 INTEREST - SEWER LINING,11880.0,94,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,003,9950,0900,TRANSFER TO CAPITAL FUND,INTERFUND TRANSFER,0.0,94,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,1910,0400,UNALLOCATED INSURANCE,CONTRACTUAL EXPENSE,17000.0,100,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,1980,0400,PAYMENT OF MTA PAYROLL TAX,CONTRACTUAL EXP -MTA PAYROLL TAX.,0.0,100,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,1990,0400,CONTINGENCY,CONTRACTUAL EXP - CONTINGENCY,17870.0,100,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0100,LIBRARY OPERATING,PERS SERVICES CONTRACTED,346205.0,100,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0109,LIBRARY OPERATING,ADMINISTRATION SALARY,33659.0,100,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0110,LIBRARY OPERATING,PERS SERVICES PARTTIME,207740.0,100,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0120,LIBRARY OPERATING,PERS SERVICES OVERTIME,0.0,100,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0150,LIBRARY OPERATING,LONGEVITY,8150.0,100,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0170,LIBRARY OPERATING,RETRO 2009/2010 PS,0.0,100,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0171,LIBRARY OPERATING,RETRO 2010/2011 PS,0.0,100,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0172,LIBRARY OPERATING,RETRO 2041/2012 PS,0.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0173,LIBRARY OPERATING,RETRO 2012/2013 PS,0.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0174,LIBRARY OPERATING,LIBRARY - RETRO 2013/2014,0.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0175,LIBRARY OPERATING,LIBRARY - RETRO 2014/2015,0.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0199,LIBRARY OPERATING,SEPARATION PAYOUT,0.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0200,LIBRARY OPERATING,EQUIPMENT,5000.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0410,LIBRARY OPERATING,DEVELOPMENT & CONFERENCE,2000.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0413,LIBRARY OPERATING,AUDITING FEES,4750.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0415,LIBRARY OPERATING,DUES & MEMBERSHIP,500.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0417,LIBRARY OPERATING,OUTSIDE CONTRACTS,69081.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0421,LIBRARY OPERATING,LIGHT & POWER,50984.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0422,LIBRARY OPERATING,PHONE/CABLE/DATA,3800.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0425,LIBRARY OPERATING,GEN MAINT & UPKEEP,36425.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0427,LIBRARY OPERATING,PRINTING & PUBLICATIONS,2000.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0437,LIBRARY OPERATING,OFFICE EQUIPMENT MAINT,500.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0438,LIBRARY OPERATING,BOOK BINDING,0.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0440,LIBRARY OPERATING,OFFIGE SUPPLIES,6250.0,101,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0442,LIBRARY OPERATING,POSTAGE,250.0,102,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0443,LIBRARY OPERATING,BOOKS,43500.0,102,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0444,LIBRARY OPERATING,RECORDINGS,16000.0,102,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0445,LIBRARY OPERATING,ITEMIZED NON BOOK,0.0,102,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0446,LIBRARY OPERATING,CLEAN &HOUSEKEEP SUPPLIES,2000.0,102,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0452,LIBRARY OPERATING,MILEAGE REIMBURSEMENT,750.0,102,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0462,LIBRARY OPERATING,PERIODICALS NON MFM,4500.0,102,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0464,LIBRARY OPERATING,SERIALS NON MFM,6000.0,102,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,7410,0480,LIBRARY OPERATING,LIBRARY - AUTO ALLOWANCE,310.0,102,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9010,0800,STATE RETIREMENT,EMPLOYEE BENEFITS,64980.0,102,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9030,0800,SOCIAL SECURITY,EMPLOYEE BENEFITS,45575.0,102,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9040,0800,WORKERS COMPENSATION,EMPLOYEE BENEFITS,7000.0,103,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9060,0800,HEALTH INSURANCE,EMPLOYEE BENEFITS,92272.0,103,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9061,0800,HEALTH INSURANCE-RETIREES,EMPLOYEE BENEFITS,30423.0,103,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9062,0800,DENTAL INSURANCE,EMPLOYEE BENEFITS,6685.0,103,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9063,0800,LIFE INSURANCE,EMPLOYEE BENEFITS,828.0,103,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9901,0607,TRANSFER TO OTHER FUNDS,07 SERIAL BOND PRINCIPAL,395000.0,104,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9901,0612,TRANSFER TO OTHER FUNDS,LIBRARY FUND -2012 SERIAL BOND,45000.0,104,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9901,0615,TRANSFER TO OTHER FUNDS,SERIAL BOND PRINCIPAL,5000.0,104,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9901,0707,TRANSFER TO OTHER FUNDS,07 SERIAL BOND INTEREST,16788.0,104,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9901,0712,TRANSFER TO OTHER FUNDS,LIBRARY FUND 2012 - SERIAL BOND,15638.0,104,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,006,9901,0715,TRANSFER TO OTHER FUNDS,SERIAL BOND INTEREST,204101.0,104,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,009,1380,0400,FISCAL AGENT FEES,CONTRACTUAL EXPENSE,1075.0,140,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,009,9710,0600,SERIAL BONDS,PRINCIPAL.GENERAL/LIBRARY,791925.0,140,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,009,9710,0601,SERIAL BONDS,SERIAL BOND PRINCIPAL.DEBT SERVICE,51170.0,140,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,009,9710,0700,SERIAL BONDS,INTEREST. GENERAL/LIBRARY,267586.0,140,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,009,9710,0701,SERIAL BONDS,SERIAL BOND INTEREST.DEBT SERVICE,512.0,140,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+expense,009,9912,0900,TRANSFER TO LIBRARY FUND,INTERFUND TRANSFER,19994.0,140,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1001,"",REAL PROPERTY TAXES,14669625.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1003,"",PRIOR YEAR TAXES - RESTORED,0.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1030,"",SPECIAL ASSESSMENT-SHOP.PARK,20000.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1080,"",PAYMENTS IN LIEU OF TAXES,155000.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1081,"",NON FOR PROFIT - REFUSE,21500.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1090,"",INTEREST & PENALTY,160000.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1120,"",SALES TAX DISTRIBUTION,1510000.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1130,"",UTILITIES GROSS RECPT TAX,220000.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1170,"",FRANCHISES,235000.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1235,"","TREASURER FEES,TAX ADV CHARGE",5000.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1255,"",CLERK FEES,500.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1256,"",CLERK FEES - BUILDING DEPT,12500.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1520,"",POLICE FEES,1000.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1540,"",FIRE INSPECTION FEES,60000.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1560,"",SAFETY INSPECTIONS,225000.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1570,"",LANDLORD REGISTRY FEE,3500.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1601,"",HEALTH FEES,40000.0,8,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1720,"",OFF STREET PERMITS,345000.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1741,"",ON STREET METERS,200000.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,1760,"",OFF STREET METERS,287500.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2001,"",PARK & RECREATION CHARGES-CAMP,250000.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2002,"",OTHER RECREATION PROGRAMS,106000.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2003,"",ADULT PROGRAMS,22000.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2012,"",CONCESSIONS,4200.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2025,"",MEMORIAL POOL FEES,145000.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2089,"",RENT-TEAHOUSE,1500.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2110,"",ZONING FEES,2000.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2115,"",PLANNING BOARD FEES/PERMITS,15000.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2117,"",ARCH. REVIEW BOARD FEES,4000.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2130,"",REFUSE CHARGES,0.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2165,"",ET PACHARGES,750.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2260,"",PUBLIC SAFETY SERVICES,0.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2262,"",FIRE PROTECTION SERVICES,612500.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2302,"",SNOW REMOVAL SERVICES-STATE,35000.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2303,"",PROGRAMS FOR THE AGING,36000.0,9,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2389,"",ELECTION SERVICES CHARGEBACK,3000.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2401,"",INTEREST & EARNINGS,15000.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2410,"",RENTAL PROPERTY-CELL TOWERS,156095.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2411,"",RENT PROP-RESTRICTED-OPENSPACE,103060.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2412,"",RNTL OF REAL PROP-GOVTS,20000.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2413,"",RENTAL OF REAL PROPERTY,85543.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2504,"",TAXI LICENSE/PERMITS- POLICE,27500.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2543,"",DOG IMPOUNDMENT FEES,0.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2544,"",DOG LICENSE FEE,1500.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2545,"",MARRIAGE LICENSE FEES,2000.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2592,"",PERMIT FEES - BUILDING,18000.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2593,"",PERMIT FEES - GENERAL,2500.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2593.0001,"",PERMIT FEES - ST. OPENING,7500.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2593.0002,"",PERMIT FEES - CROSS CONNECTION,2500.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2594,"",ALARM FEE-PERMIT/FALSE-POLICE,32500.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2610,"",FORFEITED BAIL - UNCLAIMED FUNDS,0.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2611,"",INS TICKETS - TOWN,360000.0,10,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2612,"",FINES - TOWN,63000.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2613,"",FINES - VILLAGE,25000.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2650,"",SALES OF SCRAP/EXCESS MAT,3200.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2655,"",MINOR SALES,5500.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2660,"",SALE OF REAL PROPERTY,0.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2665,"",SALES OF EQUIPMENT,5000.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2666,"",SALE OF POLICE EQUIPMENT,0.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2680,"",INSURANCE RECOVERIES,0.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2681,"",WORKR COMP INSUR RECOVERY,0.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2690,"",OTHER COMP FOR LOSS,0.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2700,"",REIMBURSE-MEDICARE PART D EXP.,0.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2701,"",REFUND PRIOR YR EXPENSE,0.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2705,"",GIFTS & DONATIONS-SENIOR NUTRI,32500.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2770,"",UNCLASSIFIED-TRAFFIC CNTL,20000.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2771,"",UNCLASSIFIED-OTHER,0.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,2801,"",INTERFUND REV.-SECTION 8,46544.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,3001,"",PER CAPITA,79898.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,3005,"",MORTGAGE TAX,250000.0,11,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,3021,"",COURT GRANT,0.0,12,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,3195,"",SEMO-OCT 2012 HURRICANE SANDY,0.0,12,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,3820,"",YOUTH PROGRAMS,1170.0,12,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,3988,"",BUS SHELTER REVENUE,3000.0,12,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,4195,"",FEMA-OCT 2012 HURRICANE SANDY,0.0,12,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,4486,"",DRUG & ALCOHOL ABUSE DFC GRANT,0.0,12,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,4720,"",POLICE GRANT,0.0,12,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,4772,"",PROGRAMS FOR THE AGING-SR. NUTR.,70000.0,12,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,4960,"",EMERGENCY DISASTER ASSISTANCE,0.0,12,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,5016,"",TRANSFER FROM WATER FUND,0.0,12,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,5998,"",APPROP.RESERVES/FUND BALANCE,64502.0,12,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,001,0000,5999,"",APPROPRIATED FUND BALANCE,102834.0,12,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,002,0000,2140,"",METERED WATER SALES,4235554.0,70,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,002,0000,2144,"",WATER SERVICE CHARGES,150000.0,70,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,002,0000,2148,"",INTEREST & PENALTIES,40000.0,70,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,002,0000,2400,"",INTEREST - 2000 WATER FILTRATN,69654.0,70,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,002,0000,2401,"",INTEREST & EARNINGS,2500.0,70,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,002,0000,2590,"",FISHING & BOATING PERMITS,4000.0,70,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,002,0000,2700,"",REIMBURSE-MEDICARE PART D EXP.,0.0,70,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,002,0000,2701,"",REFUNDS PRIOR YEARS,0.0,70,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,002,0000,2770,"",UNCLASSIFIED,0.0,70,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,002,0000,3195,"",SEMO-OCT 2012 HURRICANE SANDY,0.0,70,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,002,0000,4195,"",FEMA-OCT 2012 HURRICANE SANDY,0.0,70,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,002,0000,5999,"",APPROPRIATED FUND BALANCE,150000.0,70,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,003,0000,2120,"",METERED SEWER SALES,878956.0,86,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,003,0000,2122,"",SEWER SERVICE CHARGES,0.0,86,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,003,0000,2128,"",INTEREST & PENALTY,5000.0,86,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,003,0000,2401,"",INTEREST & EARNINGS,500.0,86,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,003,0000,2700,"",REIMBURSE-MEDICARE PART D EXP.,0.0,86,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,003,0000,2701,"",REFUNDS PRIOR YEARS,0.0,86,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,003,0000,2770,"",UNCLASSIFIED-REIMBURSMNTS,0.0,86,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,003,0000,3195,"",SEMO-OCT 2012 HURRICANE SANDY,0.0,86,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,003,0000,4195,"",FEMA-OCT 2012 HURRICANE SANDY,0.0,86,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,2082,"",LIBRARY CHARGES - FINES & FEES,3000.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,2401,"",INTEREST & EARNINGS,250.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,2410,"",RENTAL OF REAL PROPERTY,2500.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,2680,"",INSURANCE RECOVERIES,0.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,2700,"",REIMBURSE-MEDICARE PART D EXP.,0.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,2701,"",REFUND PRIOR YR EXPENSE,0.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,2705,"",GIFTS & DONATIONS,250.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,2771,"",MISCELLANEOUS,0.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,2774,"",SECURITY SERVICE FEE - ROOM RENTAL,12000.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,3021,"",LIBRARY GRANT,0.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,3840,"",LIBRARY AID,2500.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,5001,"",TRANSFER FROM GENERAL FND,1774020.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,006,0000,5018,"",INTERFUND TRANSFERS-DEBT,19994.0,98,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,009,0000,1001,"",REAL PROPERTY TAXES,51682.0,138,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,009,0000,2401,"",INTEREST & EARNINGS,1331.0,138,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,009,0000,2401.0097,"",LANDFILL CLOSURE,3341.0,138,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,009,0000,5001,"",TRANSFER FROM GENERAL FND,377986.0,138,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,009,0000,5012,"",TRANSFER FROM LIBRARY,681527.0,138,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,009,0000,5050,"",TRANSFER FROM CAPITAL FND,0.0,138,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,009,0000,5990,"",OTHER FINANCING SOURCES,0.0,138,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf
+revenue,009,0000,5999,"",APPROPRIATED FUND BALANCE,16395.0,138,village-of-mount-kisco_2016-17_adopted_355c93ae.pdf

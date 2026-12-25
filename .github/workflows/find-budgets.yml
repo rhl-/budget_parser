@@ -9,7 +9,7 @@ concurrency: find-budgets
 jobs:
   find:
     runs-on: ubuntu-latest
-    timeout-minutes: 240  # the first run after a change to scans.py reads about 10,000 scanned pages
+    timeout-minutes: 350  # the first run after a change to scans.py reads about 10,000 scanned pages
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

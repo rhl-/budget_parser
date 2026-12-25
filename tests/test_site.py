@@ -39,7 +39,7 @@ def test_budget_groups_keep_the_verified_total():
 def test_pages_say_which_budget_they_show(built):
     assert re.search(r"The proposed FY2026-27 budget is <strong[^>]*>\$370\.4 million</strong>", (built / f"{SCHOOL}.html").read_text())
     assert "$181.9 million" in (built / "city-of-new-rochelle.html").read_text()
-    assert "The adopted budget is not on this site yet" in (built / "city-of-white-plains.html").read_text()
+    assert "The adopted budget is not on this site yet" in (built / "village-of-ardsley.html").read_text()
 
 
 def test_per_resident_figures_say_whose_spending_it_is(built):

@@ -1,0 +1,859 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,A,1110,ADMIN-ADMIN-100 1,Village Court,Personal Services,338235.0,26,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-ADMIN-100 12,Village Court,Personal Services O/T,45100.0,26,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-ADMIN-100 13,Village Court,Personal Services P/T,45000.0,26,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-ADMIN-400 412,Village Court,Office Supplies,4500.0,26,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-ADMIN-400 425,Village Court,Books & Periodicals,1500.0,26,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-ADMIN-400 469,Village Court,Printing & Forms,1000.0,26,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-ADMIN-400 496,Village Court,Professional Development,1000.0,26,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-ADMIN-400 499,Village Court,Contractual Expense,50000.0,26,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-JUDIC-100 1,Village Court,Personal Services,0.0,26,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-JUDIC-100 13,Village Court,Personal Services P/T,0.0,26,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-JUDIC-200 20,Village Court,Equipment,0.0,26,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-JUDIC-400 412,Village Court,Office Supplies,0.0,27,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-JUDIC-400 469,Village Court,Printing & Forms,0.0,27,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-JUDIC-400 496,Village Court,Professional Development,0.0,27,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1110,ADMIN-JUDIC-400 499,Village Court,Contractual Expense,0.0,27,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,ADMIN-ADMIN-100 1,Village Manager,Administration: Personal Services,689858.0,29,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,ADMIN-ADMIN-100 12,Village Manager,Administration: Personal Services OT,3000.0,29,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,ADMIN-ADMIN-100 13,Village Manager,Administration: Personal Services PT,0.0,29,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,ADMIN-ADMIN-200 20,Village Manager,Administration: Equipment,15000.0,29,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,ADMIN-ADMIN-400 412,Village Manager,Administration: Office Supplies,5500.0,29,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,ADMIN-ADMIN-400 435,Village Manager,Administration: Prof Business Exp,0.0,29,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,ADMIN-ADMIN-400 454,Village Manager,Administration: Travel,5150.0,29,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,ADMIN-ADMIN-400 458,Village Manager,Administration: Supplemental Services,10000.0,29,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,ADMIN-ADMIN-400 480,Village Manager,Administration: Dues and Subscriptions,8535.0,29,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,ADMIN-ADMIN-400 485,Village Manager,Administration: Postage,1500.0,29,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,ADMIN-ADMIN-400 496,Village Manager,Administration: Professional Development,9050.0,29,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,ADMIN-ADMIN-400 499,Village Manager,Administration: Contractual Expense,112762.0,29,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,PRKG-FACIL-400 411,Village Manager,"Parking Facilities: Fuel, Light & Power",40000.0,30,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,PRKG-FACIL-400 461,Village Manager,Parking Facilities: Maintenance/Repair,45000.0,30,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,PRKG-FACIL-400 499,Village Manager,Parking Facilities: Contractual Expense,12000.0,30,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,PRKG-MTRP-100 13,Village Manager,Parking Metered: Personal Services P/T,24440.0,30,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,PRKG-MTRP-400 422,Village Manager,Parking Metered: Meter & Parking Maint,0.0,30,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1230,PRKG-MTRP-400 499,Village Manager,Parking Metered: Contractual Expense,40000.0,30,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-A/P-400 469,Treasurer,Accounts Payable: Printing & Forms,0.0,32,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-ADMIN-100 1,Treasurer,Administration: Personal Services,402629.0,32,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-ADMIN-100 12,Treasurer,Administration: Personal Services O/T,0.0,32,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-ADMIN-100 13,Treasurer,Administration: Personal Services P/T,25000.0,32,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-ADMIN-200 20,Treasurer,Administration: Equipment,0.0,32,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-ADMIN-400 412,Treasurer,Administration: Office Supplies,10000.0,32,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-ADMIN-400 435,Treasurer,Administration: Prof Business Exp,2000.0,32,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-ADMIN-400 454,Treasurer,Administration: Travel,1500.0,32,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-ADMIN-400 469,Treasurer,Administration: Printing & Forms,0.0,32,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-ADMIN-400 496,Treasurer,Administration: Professional Development,5000.0,32,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-ADMIN-400 499,Treasurer,Administration: Contractual Expense,30000.0,32,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-AUDIT-400 477,Treasurer,Administration: Independent Audit,87000.0,32,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-PAYRL-100 1,Treasurer,Payroll: Personal Services,87781.0,34,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-PAYRL-400 412,Treasurer,Payroll: Office Supplies,0.0,34,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-PAYRL-400 469,Treasurer,Payroll: Printing & Forms,0.0,34,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-TAX-100 1,Treasurer,Tax: Personal Services,55786.0,34,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-TAX-100 13,Treasurer,Tax: Personal Part Time,0.0,34,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-TAX-400 469,Treasurer,Tax: Printing & Forms,6000.0,34,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-TAX-400 485,Treasurer,Tax: Postage,5000.0,34,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-TAX-400 499,Treasurer,Tax: Contractual Expense,5000.0,34,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-WATER-100 1,Treasurer,Water: Personal Services,84326.0,35,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-WATER-100 12,Treasurer,Water: Personal Services O/T,0.0,35,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1325,ADMIN-WATER-400 499,Treasurer,Water: Contractual Expense,0.0,35,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1355,ADMIN-ADMIN-100 1,Assessor,Personal Services,441329.0,37,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1355,ADMIN-ADMIN-100 12,Assessor,Personal Services O/T,1000.0,37,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1355,ADMIN-ADMIN-100 13,Assessor,Personal Services P/T,25000.0,37,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1355,ADMIN-ADMIN-200 20,Assessor,Equipment,0.0,37,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1355,ADMIN-ADMIN-400 412,Assessor,Office Supplies,7000.0,37,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1355,ADMIN-ADMIN-400 454,Assessor,Travel,2000.0,37,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1355,ADMIN-ADMIN-400 457,Assessor,Legal Advertising,0.0,37,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1355,ADMIN-ADMIN-400 459,Assessor,Program Expenses,50000.0,37,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1355,ADMIN-ADMIN-400 480,Assessor,Dues & Subscriptions,3000.0,37,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1355,ADMIN-ADMIN-400 496,Assessor,Professional Development,5000.0,37,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1355,ADMIN-ADMIN-400 499,Assessor,Contractual Expense,90500.0,37,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1410,ADMIN-ADMIN-100 1,Village Clerk,Administration: Personal Services,173226.0,39,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1410,ADMIN-ADMIN-100 12,Village Clerk,Administration: Personal Services P/T,4900.0,39,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1410,ADMIN-ADMIN-200 20,Village Clerk,Administration: Equipment,0.0,39,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1410,ADMIN-ADMIN-400 405,Village Clerk,Administration: Village Code Update,15000.0,39,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1410,ADMIN-ADMIN-400 412,Village Clerk,Administration: Office Supplies,4000.0,39,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1410,ADMIN-ADMIN-400 435,Village Clerk,Administration: Prof Business Exp,9000.0,39,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1410,ADMIN-ADMIN-400 454,Village Clerk,Administration: Travel,1000.0,39,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1410,ADMIN-ADMIN-400 457,Village Clerk,Administration: Legal Advertising,10000.0,39,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1410,ADMIN-ADMIN-400 486,Village Clerk,Administration: Village Election,10000.0,39,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1410,ADMIN-ADMIN-400 496,Village Clerk,Administration: Professional Development,2500.0,39,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1410,ADMIN-ADMIN-400 499,Village Clerk,Administration: Contractual Expense,30000.0,39,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1410,ADMIN-ADMIN-400 488,Village Clerk,General Election,22000.0,40,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1420,ADMIN-ADMIN-400 412,Village Attorney,Office Supplies,0.0,41,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1420,ADMIN-ADMIN-400 458,Village Attorney,Supplemental Services,735520.0,41,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1420,ADMIN-ADMIN-400 458-.2,Village Attorney,Freightway Redevel Legal Exp,0.0,41,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1430,PRSNL-ADMIN-100 1,Human Resources,Personnel: Personal Services,339279.0,43,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1430,PRSNL-ADMIN-100 12,Human Resources,Personnel: Personal Services OT,0.0,43,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1430,PRSNL-ADMIN-100 13,Human Resources,Personnel: Personal Services PT,35000.0,43,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1430,PRSNL-ADMIN-400 412,Human Resources,Personnel: Office Supplies,2000.0,43,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1430,PRSNL-ADMIN-400 435,Human Resources,Personnel: Prof Business Exp,500.0,43,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1430,PRSNL-ADMIN-400 454,Human Resources,Personnel: Travel,1100.0,43,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1430,PRSNL-ADMIN-400 458,Human Resources,Personnel: Supplemental Services,0.0,43,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1430,PRSNL-ADMIN-400 472,Human Resources,Personnel: Wellness Program,5000.0,43,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1430,PRSNL-ADMIN-400 496,Human Resources,Personnel: Professional Development,2500.0,43,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1430,PRSNL-ADMIN-400 499,Human Resources,Personnel: Contractual Expense,45000.0,43,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-ADMIN-100 1,Information Technology,Administration: Personal Services,20000.0,45,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-ADMIN-100 13,Information Technology,Administration: Personal Services - P/T,17500.0,45,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-ADMIN-400 412,Information Technology,Administration: Office Supplies,1500.0,45,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-ADMIN-400 496,Information Technology,Administration: Professional Development,2000.0,45,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-HDWSP-100 1,Information Technology,Hardware: Personal Services,40000.0,45,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-HDWSP-200 20,Information Technology,Hardware: Equipment,58500.0,45,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-HDWSP-400 408,Information Technology,Hardware: Computer Supplies,10000.0,46,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-HDWSP-400 450,Information Technology,Hardware: Data Lines,138500.0,46,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-HDWSP-400 499,Information Technology,Hardware: Contractual Expense,125000.0,46,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-SFTSP-100 1,Information Technology,Software: Personal Services,40000.0,46,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-SFTSP-100 13,Information Technology,Software: Personal Services P/T,17500.0,46,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-SFTSP-400 409,Information Technology,Software: Personal Comp Software,0.0,46,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1680,MIS-SFTSP-400 499,Information Technology,Software: Contractual Expense,785660.0,46,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,8020,ADMIN-ADMIN-100 1,Planning,Personal Services,229201.0,47,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,8020,ADMIN-ADMIN-100 12,Planning,Personal Services O/T,5000.0,47,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,8020,ADMIN-ADMIN-400 412,Planning,Office Supplies,1200.0,47,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,8020,ADMIN-ADMIN-400 454,Planning,Travel,2000.0,47,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,8020,ADMIN-ADMIN-400 458,Planning,Supplemental Services,25000.0,47,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,8020,ADMIN-ADMIN-400 480,Planning,Dues & Subscriptions,1200.0,47,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,8020,ADMIN-ADMIN-400 496,Planning,Professional Development,2000.0,47,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,8020,ADMIN-ADMIN-400 499,Planning,Contractual Expense,4000.0,47,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ADMIN-ADMIN-100 1,Public Works,Administration: Personal Services,463973.0,49,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ADMIN-ADMIN-100 12,Public Works,Administration: Personal Services O/T,10000.0,49,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ADMIN-ADMIN-100 13,Public Works,Administration: Personal Services P/T,10000.0,49,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ADMIN-ADMIN-200 20,Public Works,Administration: Equipment,1234260.0,49,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ADMIN-ADMIN-400 412,Public Works,Administration: Office Supplies,15000.0,49,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ADMIN-ADMIN-400 431,Public Works,Administration: Food Supplies,4000.0,49,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ADMIN-ADMIN-400 435,Public Works,Administration: Prof Business Exp,0.0,49,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ADMIN-ADMIN-400 454,Public Works,Administration: Travel,2800.0,49,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ADMIN-ADMIN-400 469,Public Works,Administration: Printing & Forms,0.0,49,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ADMIN-ADMIN-400 480,Public Works,Administration: Dues & Subscriptions,2000.0,49,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ADMIN-ADMIN-400 496,Public Works,Administration: Professional Development,4500.0,49,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ADMIN-ADMIN-400 499,Public Works,Administration: Contractual Expense,14000.0,49,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-ADMIN-100 1,Public Works,Engineering: Personal Services,395602.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-ADMIN-100 12,Public Works,Engineering: Personal Services O/T,8000.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-ADMIN-100 13,Public Works,Engineering: Personal Services P/T,81800.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-CONTR-100 1,Public Works,Engineering: Personal - Contr,0.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-P&I-100 1,Public Works,Engineering: Personal - P&I,0.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-PLBD-100 1,Public Works,Engineering: Personal - Planning Bd,0.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-PRJDV-100 1,Public Works,Engineering: Personal - Prjdv,0.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-PVMNT-100 1,Public Works,Engineering: Personal - Pvmnt,0.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-ADMIN-200 20,Public Works,Engineering: Equipment,2500.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-ADMIN-400 412,Public Works,Engineering: Office Supplies,1000.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-ADMIN-400 454,Public Works,Engineering: Travel,1000.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-ADMIN-400 469,Public Works,Engineering: Printing & Forms,1000.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-ADMIN-400 480,Public Works,Engineering: Dues & Subscriptions,1000.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-ADMIN-400 496,Public Works,Engineering: Professional Development,2400.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,ENGR-ADMIN-400 499,Public Works,Engineering: Contractual Expense,116000.0,50,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-ADMIN-200 21,Public Works,Facilities - Administration: Office Equipment,1000.0,51,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-ADMIN-200 22,Public Works,Facilities - Administration: Furniture & Fixtures,1000.0,51,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-ADMIN-400 411,Public Works,"Facilities - Administration: Fuel, Light & Power",340000.0,51,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-ADMIN-400 412,Public Works,Facilities - Administration: Office Supplies,0.0,51,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-ADMIN-400 438,Public Works,"Facilities - Administration: Fuel, Heating",12000.0,51,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-ADMIN-400 456,Public Works,Facilities - Administration: Equipment Rental,12000.0,51,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-ADMIN-400 485,Public Works,Facilities - Administration: Postage,20000.0,51,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-ADMIN-400 499,Public Works,Facilities - Administration: Contractual Expense,27500.0,51,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-NEW-100 1,Public Works,Facilities - New: Personal Services,1015512.0,51,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-NEW-100 12,Public Works,Facilities - New: Personal Services O/T,0.0,51,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-NEW-400 446,Public Works,Facilities - New: Construction Supplies,120000.0,51,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-RPR-100 1,Public Works,Facilities - RPR: Personal Services,0.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-RPR-100 12,Public Works,Facilities - RPR: Personal Services O/T,0.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-RPR-400 414,Public Works,Facilities - RPR: Maint Supplies,9000.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-RPR-400 419,Public Works,Facilities - RPR: Tools & Hardware,3000.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-RPR-400 443,Public Works,Facilities - RPR: Electrical Supplies,0.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-RPR-400 446,Public Works,Facilities - RPR: Construction Supplies,0.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-RPR-400 461,Public Works,Facilities - RPR: Repairs to Buildings,95000.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-RPR-400 495,Public Works,Facilities - RPR: HVAC System Maint,35000.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-RPR-400 499,Public Works,Facilities - RPR: Contractual Expense,3500.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-SPRTC-100 1,Public Works,Facilities - Custodial Support: Personal Services,0.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-SPRTC-100 12,Public Works,Facilities - Custodial Support: Personal Services O/T,75000.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-SPRTC-400 414,Public Works,Facilities - Custodial Support: Supplies,0.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-SPRTF-100 1,Public Works,Facilities - Support: Personal Services,0.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-SPRTF-100 12,Public Works,Facilities - Support: Personal Services O/T,26000.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-SPRTF-100 13,Public Works,Facilities - Support: Personal Services P/T,6000.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,FAC-SPRTF-400 499,Public Works,Facilities - Support: Contractual Expense,125000.0,52,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-ADMIN-100 1,Public Works,Highway - Administration: Personal Services,0.0,53,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-ADMIN-100 12,Public Works,Highway - Administration: Personal Services O/T,44000.0,53,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-ADMIN-400 412,Public Works,Highway - Administration: Office Supplies,0.0,53,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-ADMIN-400 419,Public Works,Highway - Administration: Tools & Hardware,2500.0,53,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-ADMIN-400 421,Public Works,Highway - Administration: Uniforms,2400.0,53,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-ADMIN-400 499,Public Works,Highway - Administration: Contractual Expense,11400.0,53,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-LFCOL-100 1,Public Works,Highway Leaf Collection: Personal Services,0.0,53,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-LFCOL-100 12,Public Works,Highway Leaf Collection: Personal Services O/T,115001.0,53,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-LFCOL-100 13,Public Works,Highway Leaf Collection: Personal Services P/T,100000.0,53,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-LFCOL-200 20,Public Works,Highway Leaf Collection: Equipment,36000.0,53,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-LFCOL-400 419,Public Works,Highway Leaf Collection: Tools & Hardware,5000.0,54,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-LFCOL-400 458,Public Works,Highway Leaf Collection: Supplemental Services,150000.0,54,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-LFCOL-400 462,Public Works,Highway Leaf Collection: Equipment Supplies,55000.0,54,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-PARKS-100 1,Public Works,Highway - Parks Maintenance: Personal Services,0.0,54,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-PARKS-100 12,Public Works,Highway - Parks Maintenance: Personal Services O/T,5500.0,54,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-PARKS-100 13,Public Works,Highway - Parks Maintenance: Personal Services P/T,50000.0,54,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-PARKS-200 20,Public Works,Highway - Parks Maintenance: Equipment,2000.0,54,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-PARKS-400 444,Public Works,"Highway - Parks Maintenance: Seed, Fertilizer",3000.0,54,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-PARKS-400 483-2,Public Works,Highway - Parks Maintenance: American Legion Property Maint,5000.0,54,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-PARKS-400 499,Public Works,Highway - Parks Maintenance: Contractual Expense,96000.0,54,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SANSW-100 1,Public Works,Highway - Sanitary Sewers: Personal Services,0.0,55,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SANSW-100 12,Public Works,Highway - Sanitary Sewers: Personal Services O/T,5500.0,55,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SANSW-400 446,Public Works,Highway - Sanitary Sewers: Construction Supplies,10000.0,55,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SHDTR-100 1,Public Works,Highway - Shade Tree: Personal Services,0.0,55,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SHDTR-100 12,Public Works,Highway - Shade Tree: Personal Services O/T,21000.0,55,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SHDTR-400 419,Public Works,Highway - Shade Tree: Tools & Hardware,8000.0,55,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SHDTR-400 445,Public Works,Highway - Shade Tree: Shrubs & Trees,50000.0,55,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SHDTR-400 458,Public Works,Highway - Shade Tree: Supplemental Services,15000.0,55,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SHDTR-400 483-1,Public Works,Highway - Shade Tree: Care of Trees,65000.0,55,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SNOW-100 1,Public Works,Highway - Snow: Personal Services,0.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SNOW-100 12,Public Works,Highway - Snow: Personal Services O/T,100000.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SNOW-200 20,Public Works,Highway - Snow: Equipment,22000.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-SNOW-400 430,Public Works,Highway - Snow: Street Maint Supplies,282000.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STCLN-100 1,Public Works,Highway - Other: Personal Services,0.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STDRN-100 1,Public Works,Highway - Other: Personal Services,0.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STDRN-100 12,Public Works,Highway - Other: Personal Services O/T,0.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STDRN-400 446,Public Works,Highway - Other: Construction Supplies,10000.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STDRN-400 499,Public Works,Highway - Other: Contractual Expense,45000.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STLTS-100 1,Public Works,Highway - Other: Personal Services,0.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STLTS-100 12,Public Works,Highway - Other: Personal Services O/T,1200.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STLTS-400 411,Public Works,"Highway - Other: Fuel, Light & Power",105000.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STLTS-400 443,Public Works,Highway - Other: Electrical Supplies,10000.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STMNT-100 1,Public Works,Highway - Other: Personal Services,1933459.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STMNT-100 12,Public Works,Highway - Other: Personal Services O/T,20000.0,56,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STMNT-400 430,Public Works,Highway - Other: Street Maint Supplies,100000.0,57,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STMNT-400 462,Public Works,Highway - Other: Equipment Supplies,0.0,57,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STMNT-400 468,Public Works,Highway - Other: Street Signs & Materials,20000.0,57,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,HWY-STMNT-400 499,Public Works,Highway - Other: Contractual Expense,30000.0,57,Transportation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-ADMIN-100 1,Public Works,Sanitation - Administration: Personal Services,0.0,57,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-ADMIN-100 13,Public Works,Sanitation - Administration: Personal Services PT,0.0,57,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-ADMIN-400 412,Public Works,Sanitation - Administration: Office Supplies,1000.0,57,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-ADMIN-400 454,Public Works,Sanitation - Administration: Travel,0.0,57,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-ADMIN-400 458,Public Works,Sanitation - Administration: Supplemental Services,1500.0,57,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-FOOD-400 431-1,Public Works,Sanitation - Food Waste: Food Scrap Bags & Containers,25000.0,57,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-FOOD-400 431-2,Public Works,Sanitation - Food Waste: Food Scrap Disposal Waste,3000.0,57,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-GARB-100 1,Public Works,Sanitation - Garbage: Personal Services,2426763.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-GARB-100 12,Public Works,Sanitation - Garbage: Personal Services O/T,100000.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-GARB-100 13,Public Works,Sanitation - Garbage: Personal Services P/T,35000.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-GARB-400 419,Public Works,Sanitation - Garbage: Tools & Hardware,14000.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-GARB-400 448,Public Works,Sanitation - Garbage: Waste Disposal Fees,337500.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-GARB-400 458,Public Works,Sanitation - Garbage: Supplemental Services,3000.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-GARB-400 462,Public Works,Sanitation - Garbage: Equipment Supplies,7200.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-GARB-400 499,Public Works,Sanitation - Garbage: Contractual Expense,0.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-RCYCL-100 1,Public Works,Sanitation - Recycling: Personal Services,0.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-RCYCL-100 12,Public Works,Sanitation - Recycling: Personal Services O/T,10000.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-RCYCL-400 458,Public Works,Sanitation - Recycling: Supplemental Services,0.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-RCYCL-400 497,Public Works,Sanitation - Recycling: Recycling,174000.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-RCYCL-400 499,Public Works,Sanitation - Recycling: Contractual Expense,53000.0,58,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-SPEC-100 1,Public Works,Sanitation - Special: Personal Services,0.0,59,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-SPEC-400 460,Public Works,Sanitation - Special: Repairs to Equipment,5000.0,59,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-SPEC-400 461,Public Works,Sanitation - Special: Repairs to Buildings,0.0,59,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-SPRT-100 1,Public Works,Sanitation - Special: Personal Services,0.0,59,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-SPRT-100 12,Public Works,Sanitation - Special: Personal Services O/T,0.0,59,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1490,SANIT-SPRT-100 13,Public Works,Sanitation - Special: Personal Services D/T,0.0,59,Sanitation,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-CHIEF-100 1,Police,Administration - Chief: Personal Services,220716.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-CHIEF-400 435,Police,Administration - Chief: Prof Business Exp,3000.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-CHIEF-400 454,Police,Administration - Chief: Travel,10000.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-CHIEF-400 496,Police,Administration - Chief: Professional Development,3500.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-MAINT-100 13,Police,Administration - Maintenance: Personal Services P/T,25500.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-MAINT-400 414,Police,Administration - Maintenance: Maint Supplies,6500.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-MAINT-400 499,Police,Administration - Maintenance: Contractual Expense,20000.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-RCDS-100 1,Police,Administration - Records: Personal Services,142953.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-RCDS-100 12,Police,Administration - Records: Personal Services O/T,2500.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-RCDS-100 13,Police,Administration - Records: Personal Services P/T,22500.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-RCDS-200 21,Police,Administration - Records: Office Equipment,2000.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-RCDS-400 412,Police,Administration - Records: Office Supplies,5500.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-RCDS-400 426,Police,Administration - Records: Special Dept Supplies,1000.0,61,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-RCDS-400 456,Police,Administration - Records: Equipment Rental,0.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-RCDS-400 461,Police,Administration - Records: Repairs to Buildings,10000.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-RCDS-400 469,Police,Administration - Records: Printing & Forms,6000.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-RCDS-400 474,Police,Administration - Records: Traffic Signals,7000.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,ADMIN-RCDS-400 499,Police,Administration - Records: Contractual Expense,2500.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-INVST-100 1,Police,Investigation: Personal Services,483308.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-INVST-100 12,Police,Investigation: Personal Services O/T,35000.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-INVST-200 21,Police,Investigation: Office Equipment,1000.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-INVST-200 22,Police,Investigation: Furniture & Fixtures,0.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-INVST-200 24,Police,Investigation: Photo Equipment,5000.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-INVST-400 435,Police,Investigation: Prof Business Exp,1000.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-INVST-400 473,Police,Investigation: Cell Tower Tracking / Search,2000.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-INVST-400 496,Police,Investigation: Professional Development,3750.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-INVST-400 499,Police,Investigation: Contractual Expense,3600.0,62,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-YTHAD-100 1,Police,Investigation - Youth: Personal Services,145425.0,63,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-YTHAD-100 12,Police,Investigation - Youth: Personal Services O/T,6000.0,63,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-YTHAD-400 435,Police,Investigation - Youth: Prof Business Exp,0.0,63,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,INVST-YTHAD-400 496,Police,Investigation - Youth: Professional Development,0.0,63,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-AIDES-100 1,Police,Patrol - Aides: Personal Services,0.0,63,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-AIDES-100 13,Police,Patrol - Aides: Personal Services P/T,40000.0,63,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-AIDES-400 421,Police,Patrol - Aides: Uniforms,0.0,63,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-BIKE-100 1,Police,Patrol - Bike: Personal Services,136548.0,63,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-BIKE-100 12,Police,Patrol - Bike: Personal Services O/T,6500.0,63,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-BIKE-200 24,Police,Patrol - Bike: Photo Equipment,0.0,63,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-BIKE-400 421,Police,Patrol - Bike: Uniforms,0.0,63,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-BIKE-400 460,Police,Patrol - Bike: Repairs to Equipment,3000.0,63,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-COMM-100 1,Police,Patrol - Comm: Personal Services,66700.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-COMM-200 22,Police,Patrol - Comm: Furniture & Fixtures,4000.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-COMM-400 499,Police,Patrol - Comm: Contractual Expense,20000.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,Patrol - Comm,Police,"Patrol - Comm: In the book's total, but not in its list of accounts",1000.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PKGAC-100 1,Police,Patrol - Parking: Personal Services,70340.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PKGAC-100 12,Police,Patrol - Parking: Personal Services O/T,2500.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PKGAC-100 13,Police,Patrol - Parking: Personal Services P/T,21800.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PKGAC-400 421,Police,Patrol - Parking: Uniforms,1000.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PKGAC-400 469,Police,Patrol - Parking: Printing & Forms,5000.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PKGAC-400 499,Police,Patrol - Parking: Contractual Expense,9000.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-100 1,Police,Patrol: Personal Services,5267676.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-100 12,Police,Patrol: Personal Services O/T,700000.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-100 14,Police,Patrol: Reimbursable Overtime,150000.0,64,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-200 20,Police,Patrol: Equipment,250000.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-200 22,Police,Patrol: Furniture & Fixtures,0.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-200 24,Police,Patrol: Photo Equipment,35000.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-400 421,Police,Patrol: Uniforms,20000.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-400 426,Police,Patrol: Special Dept Supplies,15000.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-400 435,Police,Patrol: Prof Business Exp,0.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-400 436,Police,Patrol: Radio Repairs,3000.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-400 460,Police,Patrol: Repairs to Equipment,0.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-400 469,Police,Patrol: Printing & Forms,3500.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-400 496,Police,Patrol: Professional Development,2500.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-PTRL-400 499,Police,Patrol: Contractual Expense,30000.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-TEO-100 1,Police,Patrol - Traffic Enforcement: Personal Services,191616.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-TEO-100 12,Police,Patrol - Traffic Enforcement: Personal Services O/T,2100.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-TEO-400 421,Police,Patrol - Traffic Enforcement: Uniforms,3000.0,65,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-XGDS-100 1,Police,Patrol - Crossing Guards: Personal Services,258000.0,66,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-XGDS-100 12,Police,Patrol - Crossing Guards: Personal Services O/T,0.0,66,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-XGDS-400 421,Police,Patrol - Crossing Guards: Uniforms,1500.0,66,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,PTRL-XGDS-400 492,Police,Patrol - Crossing Guards: Sch Guards Car Allow,12000.0,66,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-ACCRD-100 1,Police,Support - Accreditation: Personal Services,86083.0,66,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-ACCRD-100 12,Police,Support - Accreditation: Personal Services O/T,10000.0,66,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-ACCRD-400 435,Police,Support - Accreditation: Prof Business Exp,0.0,66,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-ACCRD-400 496,Police,Support - Accreditation: Professional Development,0.0,66,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-ACCRD-400 499,Police,Support - Accreditation: Contractual Expense,20000.0,66,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-MIS-100 1,Police,Support - Information Technology: Personal Services,145425.0,67,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-MIS-100 12,Police,Support - Information Technology: Personal Services O/T,10000.0,67,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-MIS-200 21,Police,Support - Information Technology: Office Equipment,4000.0,67,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-MIS-400 460,Police,Support - Information Technology: Repairs to Equipment,0.0,67,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-MIS-400 496,Police,Support - Information Technology: Professional Development,0.0,67,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-MIS-400 499,Police,Support - Information Technology: Contractual Expense,75000.0,67,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-TRAIN-100 1,Police,Support - Training: Personal Services,77833.0,67,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-TRAIN-100 12,Police,Support - Training: Personal Services O/T,20000.0,67,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-TRAIN-400 426,Police,Support - Training: Special Dept Supplies,30000.0,67,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3120,SPRT-TRAIN-400 496,Police,Support - Training: Professional Development,3000.0,67,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-ADMIN-100 1,Fire,Administration: Personal Services,297430.0,69,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-ADMIN-100 12,Fire,Administration: Personal Services O/T,28000.0,69,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-ADMIN-100 13,Fire,Administration: Personal Services O/T,0.0,69,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-ADMIN-200 21,Fire,Administration: Office Equipment,3000.0,69,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-ADMIN-400 412,Fire,Administration: Office Supplies,1000.0,69,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-ADMIN-400 435,Fire,Administration: Prof Business Exp,2500.0,69,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-ADMIN-400 449,Fire,Administration: Miscellaneous Supplies,1500.0,69,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-ADMIN-400 454,Fire,Administration: Travel,1000.0,69,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-ADMIN-400 461,Fire,Administration: Repairs to Buildings,0.0,69,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-ADMIN-400 469,Fire,Administration: Printing & Forms,0.0,69,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-ADMIN-400 496,Fire,Administration: Professional Development,3500.0,69,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-ADMIN-400 499,Fire,Administration: Contractual Expense,5000.0,69,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-RCDS-100 1,Fire,Records: Personal Services,75189.0,70,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-RCDS-100 12,Fire,Records: Personal Services O/T,2000.0,70,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-RCDS-200 21,Fire,Records: Office Equipment,0.0,70,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-RCDS-400 412,Fire,Records: Office Supplies,0.0,70,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-RCDS-400 496,Fire,Records: Professional Development,0.0,70,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-SCHED-100 1,Fire,Scheduling: Personal Services,145873.0,70,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-SCHED-100 12,Fire,Scheduling: Personal Services O/T,5000.0,70,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-SCHED-200 21,Fire,Scheduling: Office Equipment,0.0,70,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,ADMIN-SCHED-400 412,Fire,Scheduling: Office Supplies,0.0,70,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-100 1,Fire,Suppression: Personal Services,5368897.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-100 12,Fire,Suppression: Personal Services O/T,640000.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-200 21,Fire,Suppression: Office Equipment,0.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-200 22,Fire,Suppression: Furniture & Fixtures,68500.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-200 25,Fire,Suppression: Fire Equipment,125000.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 412,Fire,Suppression: Office Supplies,1000.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 413,Fire,Suppression: Auto Supplies,2000.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 420,Fire,Suppression: Hose & Tools,20000.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 421,Fire,Suppression: Uniforms,30000.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 421-0,Fire,Suppression: Personal Protective Equipment,50000.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 435,Fire,Suppression: Prof Business Exp,2000.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 436,Fire,Suppression: Radio Repairs,15000.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 449,Fire,Suppression: Miscellaneous Supplies,12500.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 452,Fire,Suppression: Painting,2500.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 454,Fire,Suppression: Travel,2000.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 460,Fire,Suppression: Repairs to Equipment,20000.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 460-0,Fire,Suppression: Repairs to Apparatus,20000.0,71,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 461,Fire,Suppression: Repairs to Buildings,35000.0,72,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 496,Fire,Suppression: Professional Development,15000.0,72,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,SUPP-SUPP-400 499,Fire,Suppression: Contractual Expense,70660.0,72,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-CARER-100 1,Fire,Training: Personal Services,145873.0,72,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-CARER-100 12,Fire,Training: Personal Services O/T,125000.0,72,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-CARER-200 25,Fire,Training: Fire Equipment,10000.0,72,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-CARER-400 412,Fire,Training: Office Supplies,1000.0,72,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-CARER-400 413,Fire,Training: Auto Supplies,500.0,72,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-CARER-400 449,Fire,Training: Miscellaneous Supplies,1000.0,72,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-CARER-400 461,Fire,Training: Repairs to Buildings,5000.0,72,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-CARER-400 469,Fire,Training: Printing & Forms,250.0,72,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-CARER-400 496,Fire,Training: Professional Development,2500.0,72,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-VOL-100 100,Fire,Personal Services O/T,30000.0,73,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-VOL-200 200,Fire,Fire Equipment,5000.0,73,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-VOL-400 400,Fire,Equip/Train Exp Vol Co #1,0.0,73,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-VOL-400 400,Fire,Equip/Train Exp Vol Co #2,0.0,73,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-VOL-400 400,Fire,Equip/Train Exp Vol Co #3,0.0,73,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-VOL-400 400,Fire,Radio Repairs,5000.0,73,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-VOL-400 400,Fire,Miscellaneous Supplies,6500.0,73,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-VOL-400 400,Fire,Professional Development,2500.0,73,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3410,TRAIN-VOL-400 400,Fire,Contractual Expense,17000.0,73,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-ADMIN-100 1,Building and Safety Inspections,Administration: Personal Services,211489.0,75,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-ADMIN-100 12,Building and Safety Inspections,Administration: Personal Services,0.0,75,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-ADMIN-100 13,Building and Safety Inspections,Administration: Personal Services,0.0,75,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-ADMIN-200 20,Building and Safety Inspections,Administration: Equipment,0.0,75,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-ADMIN-400 412,Building and Safety Inspections,Administration: Office Supplies,2000.0,75,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-ADMIN-400 458,Building and Safety Inspections,Administration: Supplemental Services,10000.0,75,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-ADMIN-400 469,Building and Safety Inspections,Administration: Printing & Forms,2500.0,75,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-ADMIN-400 496,Building and Safety Inspections,Administration: Professional Development,2500.0,75,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-ADMIN-400 499,Building and Safety Inspections,Administration: Contractual Expense,5000.0,75,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-BAR-100 1,Building and Safety Inspections,BAR: Personal Services,72629.0,76,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-BAR-100 12,Building and Safety Inspections,BAR: Personal Services O/T,30000.0,76,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-BDAPL-100 1,Building and Safety Inspections,Board: Personal Services,22398.0,76,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-INSP-100 1,Building and Safety Inspections,Inspections: Personal Services,244565.0,76,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-INSP-100 12,Building and Safety Inspections,Inspections: Personal Services,0.0,76,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-INSP-100 13,Building and Safety Inspections,Inspections: Personal Services P/T,22799.0,76,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-PLRVW-100 1,Building and Safety Inspections,PLRVW: Personal Services,111162.0,76,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-PRMT-100 1,Building and Safety Inspections,Permit: Personal Services,135555.0,77,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,3620,ADMIN-PRMT-100 12,Building and Safety Inspections,Permit: Personal Services,0.0,77,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-100 1,"Parks, Recreation and Conservation",Administration: Personal Services,615609.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-100 12,"Parks, Recreation and Conservation",Administration: Personal Services O/T,25000.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-100 13,"Parks, Recreation and Conservation",Administration: Personal Services P/T,25000.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-200 20,"Parks, Recreation and Conservation",Administration: Equipment,2500.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-400 412,"Parks, Recreation and Conservation",Administration: Office Supplies,5000.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-400 435,"Parks, Recreation and Conservation",Administration: Prof Business Exp,1000.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-400 451,"Parks, Recreation and Conservation",Administration: Insurance,40000.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-400 453,"Parks, Recreation and Conservation",Administration: Telephone,5400.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-400 469,"Parks, Recreation and Conservation",Administration: Printing & Forms,3000.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-400 479,"Parks, Recreation and Conservation",Administration: Transaction Fees,70000.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-400 480,"Parks, Recreation and Conservation",Administration: Dues & Subscriptions,1000.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-400 485,"Parks, Recreation and Conservation",Administration: Postage,1000.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-400 496,"Parks, Recreation and Conservation",Administration: Professional Development,1500.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,ADMIN-ADMIN-400 499,"Parks, Recreation and Conservation",Administration: Contractual Expense,40000.0,79,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-DAY-100 13,"Parks, Recreation and Conservation",Day Camp: Personal Services P/T,595000.0,80,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-DAY-200 20,"Parks, Recreation and Conservation",Day Camp: Equipment,2500.0,80,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-DAY-400 412,"Parks, Recreation and Conservation",Day Camp: Office Supplies,1500.0,80,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-DAY-400 415,"Parks, Recreation and Conservation",Day Camp: Athletic Supplies,5000.0,80,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-DAY-400 417,"Parks, Recreation and Conservation",Day Camp: Arts & Crafts Supplies,3500.0,80,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-DAY-400 421,"Parks, Recreation and Conservation",Day Camp: Uniforms,10000.0,80,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-DAY-400 431,"Parks, Recreation and Conservation",Day Camp: Food Supplies,7000.0,80,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-DAY-400 432,"Parks, Recreation and Conservation",Day Camp: First Aid Supplies,1500.0,80,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-DAY-400 449,"Parks, Recreation and Conservation",Day Camp: Miscellaneous Supplies,2000.0,80,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-DAY-400 499,"Parks, Recreation and Conservation",Day Camp: Contractual Expense,120000.0,80,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-SOCCR-400 499,"Parks, Recreation and Conservation",Soccer Camp: Contractual Expense,18000.0,80,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-SPORT-400 499,"Parks, Recreation and Conservation",Sports Camp: Contractual Expense,20000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-TRAVL-100 13,"Parks, Recreation and Conservation",Travel Camp: Personal Services P/T,65000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-TRAVL-400 421,"Parks, Recreation and Conservation",Travel Camp: Uniforms,12000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-TRAVL-400 432,"Parks, Recreation and Conservation",Travel Camp: First Aid Supplies,1000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-TRAVL-400 449,"Parks, Recreation and Conservation",Travel Camp: Miscellaneous Supplies,2000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-TRAVL-400 463,"Parks, Recreation and Conservation",Travel Camp: Buses/Trips,100000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,CAMPS-TRAVL-400 499,"Parks, Recreation and Conservation",Travel Camp: Contractual Expense,120000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-MAINT-400 411,"Parks, Recreation and Conservation","Nature Center Maintenance: Fuel, Light & Power",14000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-MAINT-400 414,"Parks, Recreation and Conservation",Nature Center Maintenance: Maint Supplies,1000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-MAINT-400 460,"Parks, Recreation and Conservation",Nature Center Maintenance: Repairs to Equipment,1000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-MAINT-400 461,"Parks, Recreation and Conservation",Nature Center Maintenance: Repairs to Buildings,10000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-MAINT-400 483,"Parks, Recreation and Conservation",Nature Center Maintenance: Care of Grounds,3000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-MAINT-400 499,"Parks, Recreation and Conservation",Nature Center Maintenance: Contractual Expense,4000.0,81,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-PROG-100 1,"Parks, Recreation and Conservation",Nature Center Program: Personal Services,68825.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-PROG-100 12,"Parks, Recreation and Conservation",Nature Center Program: Personal Services O/T,3500.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-PROG-100 13,"Parks, Recreation and Conservation",Nature Center Program: Personal Services P/T,72890.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-PROG-400 412,"Parks, Recreation and Conservation",Nature Center Program: Office Supplies,500.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-PROG-400 417,"Parks, Recreation and Conservation",Nature Center Program: Arts & Crafts Supplies,1500.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-PROG-400 426,"Parks, Recreation and Conservation",Nature Center Program: Special Dept Supplies,3000.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-PROG-400 431,"Parks, Recreation and Conservation",Nature Center Program: Food Supplies,6000.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-PROG-400 449,"Parks, Recreation and Conservation",Nature Center Program: Miscellaneous Supplies,28575.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-PROG-400 451,"Parks, Recreation and Conservation",Nature Center Program: Insurance,4000.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,NATUR-PROG-400 499,"Parks, Recreation and Conservation",Nature Center Program: Contractual Expense,13700.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,PLGRD-MAINT-100 1,"Parks, Recreation and Conservation",Playground Maintenance: Personal Services,284059.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,PLGRD-MAINT-100 12,"Parks, Recreation and Conservation",Playground Maintenance: Personal Services O/T,50000.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,PLGRD-MAINT-100 13,"Parks, Recreation and Conservation",Playground Maintenance: Personal Services P/T,50000.0,82,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,PLGRD-MAINT-200 20,"Parks, Recreation and Conservation",Playground Maintenance: Equipment,250000.0,83,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,PLGRD-MAINT-400 411,"Parks, Recreation and Conservation","Playground Maintenance: Fuel, Light & Power",20000.0,83,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,PLGRD-MAINT-400 414,"Parks, Recreation and Conservation",Playground Maintenance: Maint Supplies,3000.0,83,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,PLGRD-MAINT-400 449,"Parks, Recreation and Conservation",Playground Maintenance: Miscellaneous Supplies,5500.0,83,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,PLGRD-MAINT-400 460,"Parks, Recreation and Conservation",Playground Maintenance: Repairs to Equipment,5000.0,83,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,PLGRD-MAINT-400 461,"Parks, Recreation and Conservation",Playground Maintenance: Repairs to Buildings,18000.0,83,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,PLGRD-MAINT-400 483,"Parks, Recreation and Conservation",Playground Maintenance: Care of Grounds,62500.0,83,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,PLGRD-MAINT-400 483-1,"Parks, Recreation and Conservation",Playground Maintenance: Care of Trees,12500.0,83,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,PLGRD-MAINT-400 499,"Parks, Recreation and Conservation",Playground Maintenance: Contractual Expense,245000.0,83,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-ATHL-100 12,"Parks, Recreation and Conservation",Athletic: Personal Services O/T,3500.0,83,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-ATHL-100 13,"Parks, Recreation and Conservation",Athletic: Personal Services P/T,59000.0,83,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-ATHL-200 20,"Parks, Recreation and Conservation",Athletic: Equipment,0.0,83,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-ATHL-400 415,"Parks, Recreation and Conservation",Athletic: Athletic Supplies,36760.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-ATHL-400 421,"Parks, Recreation and Conservation",Athletic: Uniforms,32450.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-ATHL-400 427,"Parks, Recreation and Conservation",Athletic: Trophies,945.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-ATHL-400 449,"Parks, Recreation and Conservation",Athletic: Miscellaneous Supplies,1500.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-ATHL-400 499,"Parks, Recreation and Conservation",Athletic: Contractual Expense,317195.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-CULT-100 12,"Parks, Recreation and Conservation",Culture: Personal Services O/T,8000.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-CULT-400 499,"Parks, Recreation and Conservation",Culture: Contractual Expense,25000.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-DISAB-400 499,"Parks, Recreation and Conservation",Contractual Expense - Disability,17580.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-OTHER-100 13,"Parks, Recreation and Conservation",Personal Services P/T,0.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-OTHER-400 499,"Parks, Recreation and Conservation",Contractual Expense,23200.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-PLTN-100 13,"Parks, Recreation and Conservation",Personal Services P/T,0.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-PLTN-400 411,"Parks, Recreation and Conservation","Fuel, Light & Power",0.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-PLTN-400 461,"Parks, Recreation and Conservation",Repairs to Buildings,0.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-PLTN-400 499,"Parks, Recreation and Conservation",Contractual Expense,0.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-PICK-400 449,"Parks, Recreation and Conservation",Miscellaneous Supplies,0.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-PICK-400 461,"Parks, Recreation and Conservation",Repairs to Buildings,0.0,84,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-PICK-400 499,"Parks, Recreation and Conservation",Contractual Expense,0.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-SPEC-100 12,"Parks, Recreation and Conservation",Personal Services O/T,15700.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-SPEC-100 13,"Parks, Recreation and Conservation",Personal Services P/T,6225.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-SPEC-400 427,"Parks, Recreation and Conservation",Trophies,1100.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-SPEC-400 449,"Parks, Recreation and Conservation",Miscellaneous Supplies,12100.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-SPEC-400 469,"Parks, Recreation and Conservation",Printing & Forms,625.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,REC-SPEC-400 499,"Parks, Recreation and Conservation",Contractual Expense,74775.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,SRS-PROG-100 1,"Parks, Recreation and Conservation",Seniors: Personal Services,0.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,SRS-PROG-100 13,"Parks, Recreation and Conservation",Seniors: Personal Services P/T,42000.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,SRS-CTR-400 417,"Parks, Recreation and Conservation",Seniors: Arts & Crafts Supplies,0.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,SRS-CTR-400 431,"Parks, Recreation and Conservation",Seniors: Food Supplies,0.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,SRS-CTR-400 449,"Parks, Recreation and Conservation",Seniors: Miscellaneous Supplies,0.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,SRS-CTR-400 463,"Parks, Recreation and Conservation",Seniors: Buses/Trips,0.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,SRS-PROG-400 431,"Parks, Recreation and Conservation",Seniors: Food Supplies,2300.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,SRS-PROG-400 449,"Parks, Recreation and Conservation",Seniors: Miscellaneous Supplies,1600.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,SRS-PROG-400 463,"Parks, Recreation and Conservation",Seniors: Buses/Trips,3000.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,SRS-PROG-400 485,"Parks, Recreation and Conservation",Seniors: Postage,500.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,SRS-PROG-400 499,"Parks, Recreation and Conservation",Seniors: Contractual Expense,32000.0,85,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,TNIS-TNIS-100 12,"Parks, Recreation and Conservation",Racquet Sports: Personal Services O/T,22000.0,86,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,TNIS-TNIS-100 13,"Parks, Recreation and Conservation",Racquet Sports: Personal Services P/T,320000.0,86,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,TNIS-TNIS-200 20,"Parks, Recreation and Conservation",Racquet Sports: Equipment,5000.0,86,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,TNIS-TNIS-400 411,"Parks, Recreation and Conservation","Racquet Sports: Fuel, Light & Power",35500.0,86,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,TNIS-TNIS-400 414,"Parks, Recreation and Conservation",Racquet Sports: Maint Supplies,2500.0,86,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,TNIS-TNIS-400 415,"Parks, Recreation and Conservation",Racquet Sports: Athletic Supplies,2500.0,86,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,TNIS-TNIS-400 421,"Parks, Recreation and Conservation",Racquet Sports: Uniforms,3000.0,86,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,TNIS-TNIS-400 449,"Parks, Recreation and Conservation",Racquet Sports: Miscellaneous Supplies,6700.0,86,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,TNIS-TNIS-400 461,"Parks, Recreation and Conservation",Racquet Sports: Repairs to Buildings,13500.0,86,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,TNIS-TNIS-400 483,"Parks, Recreation and Conservation",Racquet Sports: Care of Grounds,25000.0,86,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,7020,TNIS-TNIS-400 499,"Parks, Recreation and Conservation",Racquet Sports: Contractual Expense,246000.0,86,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9990,HUMSV-ADULT-400 490,Non Departmental,Human Services: Senior Outreach - Adult,63467.0,88,Community services,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9990,HUMSV-MEALS-400 493,Non Departmental,Human Services: Meals on Wheels,12000.0,88,Community services,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9990,HUMSV-SVAC-400 411,Non Departmental,"Human Services: Fuel, Light & Power",32000.0,88,Community services,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9990,HUMSV-SVAC-400 453,Non Departmental,Human Services: Telephone,2700.0,88,Community services,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9990,HUMSV-SVAC-400 483,Non Departmental,Human Services: Care of Grounds,5000.0,88,Community services,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9990,HUMSV-SVAC-400 499,Non Departmental,Human Services: Contractual Expense,50000.0,88,Community services,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9990,HUMSV-YOUTH-400 499,Non Departmental,Human Services: Contractual Expense - Youth,325837.0,88,Community services,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9010,800,"",State Retirement ERS,1800000.0,88,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9015,800,"",State Ret Pol/Fire,4500000.0,88,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9030,800,"",Social Security,2261097.0,88,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9040,800,"",Workers Compensation,475000.0,88,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9040,800-.1,"",Workers Compensation Claims,425000.0,88,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9045,800,"",Life Insurance,25000.0,88,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9050,800,"",Unemployment Insurance,30000.0,88,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9055,800,"",Dental Insurance,235000.0,88,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9060,800,"",Health Insurance,10980000.0,88,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9990,SPCL-CELB-400 499,Non Departmental,Employee Benefits: Contractual Expense,15000.0,88,General government,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9710,600,"",Serial Bonds,882381.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9720,600,"",EFC Bond,70000.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9711,700,"",Interest on Serial Bonds,299927.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9721,700,"",EFC Interest,17243.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9990,SPCL-SPCL-400 451,Non Departmental,Other Expenses: Insurance,595000.0,89,General government,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9990,SPCL-SPCL-400 453,Non Departmental,Other Expenses: Telephone,50000.0,89,General government,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1920,500,"",Municipal Assoc Dues,5000.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1921,500,"",Unallocated,40000.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1924,500,"",Community Events,20000.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1930,500,"",Judgements and Claims,100000.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1950,500,"",Taxes on Village Property,135000.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1964,500,"",Refund Real Property Tax,100000.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1980,500,"",Reserve for Uncoll Tax,150000.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1980,500-.4,"",Pymt MTA Payroll Tax,95000.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1990,500,"",Contingent Account,0.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,1991,500,"",Contingent Account,0.0,89,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9512,950,"",To Library Fund,5008000.0,90,Transfers to other funds,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9514,950,"",To Central Gararage Fund,2256750.0,90,Transfers to other funds,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,A,9550,950,"",To Capital Fund,2877166.0,90,Transfers to other funds,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-100 1,"",Personal Services,97967.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-200 20-1,"",DPW Vehicle and Equipment,0.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-200 20-2,"",Police Vehicle and Equipment,0.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-200 20-3,"",Fire Vehicle and Equipment,0.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-200 20-4,"",Recreation Vehicle and Equipment,0.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-400 411,"","Fuel, Light & Power",80000.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-400 412,"",Office Supplies,6000.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-400 421,"",Uniforms,4000.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-400 454,"",Travel,3000.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-400 461,"",Repairs to Buildings,10000.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-400 469,"",Printing & Forms,2000.0,112,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-400 496,"",Professional Development,3500.0,112,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Administration,ADMIN-ADMIN-400 499,"",Contractual Expense,28000.0,112,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Employee Benefits,ADMIN-BENEF-800 800,"",State Retirement ERS,200000.0,112,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Employee Benefits,ADMIN-BENEF-800 800,"",Social Security,90364.0,112,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Employee Benefits,ADMIN-BENEF-800 800,"",Workers Compensation,125000.0,112,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Employee Benefits,ADMIN-BENEF-800 800,"",Dental Insurance,24000.0,112,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Employee Benefits,ADMIN-BENEF-800 800,"",Health Insurance,530000.0,112,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Employee Benefits,ADMIN-BENEF-800 800,"",OPEB Expense,0.0,112,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Fuel,ADMIN-FUEL-400 439,"","Fuel, Gasoline",375000.0,112,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Fuel,ADMIN-FUEL-400 440,"","Fuel, Diesel",300000.0,112,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Non Departmental Expenses,ADMIN-SPCL-400 451,"",Insurance,68000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,1980,500-.4,"",Pymt MTA Payroll Tax,4750.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,1994,500,"",Depreciation Expense,0.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,1990,500,"",Contingent Account,0.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-EQPT-200 20,"",Equipment,15000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-PM-400 413,"",Auto Supplies,125000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-PM-400 414,"",Maint Supplies,34000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-PM-400 442,"","Oil, Lubricants",36000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-PM-400 462,"",Equipment Supplies,20000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-RPR-100 1,"",Personal Services,1115603.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-RPR-100 12,"",Personal Services O/T,110000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-RPR-100 13,"",Personal Services P/T,18167.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-RPR-400 413,"",Auto Supplies,360000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-RPR-400 436,"",Radio Repairs,6000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-RPR-400 441,"",Tires & Repairs,125000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-RPR-400 460,"",Repairs to Equipment,35000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-RPR-400 460-0,"",Repairs to Apparatus,45000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-RPR-400 462,"",Equipment Supplies,30000.0,113,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-RPR-400 464,"","Repairs to Cars, Trucks",120000.0,114,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-SPRT-100 1,"",Personal Services,0.0,114,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Central garage fund,Operations,OPS-SPRT-100 12,"",Personal Services O/T,0.0,114,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Administration,ADMIN-ADMIN-100 1,"",Personal Services,478871.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Administration,ADMIN-ADMIN-100 13,"",Personal Services P/T,31000.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Administration,ADMIN-ADMIN-200 20,"",Equipment,20000.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Administration,ADMIN-ADMIN-400 412,"",Office Supplies,7000.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Administration,ADMIN-ADMIN-400 434,"",Library Supplies,21000.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Administration,ADMIN-ADMIN-400 435,"",Prof Business Exp,8000.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Administration,ADMIN-ADMIN-400 449,"",Supplies,8400.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Administration,ADMIN-ADMIN-400 454,"",Travel,5000.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Administration,ADMIN-ADMIN-400 471,"",Marketing Expenses,1600.0,121,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Administration,ADMIN-ADMIN-400 485,"",Postage,1000.0,121,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Administration,ADMIN-ADMIN-400 499,"",Contractual Expense,60000.0,121,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,9010,800,"",State Retirement ERS,310000.0,121,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,9030,800,"",Social Security,200020.0,121,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,9040,800,"",Workers Compensation,29000.0,121,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,9055,800,"",Dental Insurance,35000.0,121,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,9060,800,"",Health Insurance,730000.0,121,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Maker Space,ADMIN-MAKER-100 13,"",Personal Services P/T,30500.0,121,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Maker Space,ADMIN-MAKER-400 449,"",Miscellaneous Supplies,4000.0,121,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,1980,500-.4,"",Pymt MTA Payroll Tax,9000.0,122,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,9550,950-.2,"",Transfer to Library Capital,0.0,122,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Adult,ADULT-PROG-400 459,"",Program Expenses,22000.0,122,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Adult,ADULT-REF-100 1,"",Personal Services,598450.0,122,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Adult,ADULT-REF-100 12,"",Personal Services O/T,10000.0,122,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Adult,ADULT-REF-100 13,"",Personal Services P/T,208000.0,122,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Adult,ADULT-REF-400 425,"",Books & Periodicals,215000.0,122,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Adult,ADULT-REF-400 434,"",Library Supplies,0.0,122,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Adult,ADULT-REF-400 482,"",Binding,0.0,122,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Teen,TEEN-PROG-400 459,"",Program Expenses,7500.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Teen,TEEN-REF 1,"",Personal Services,188987.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Teen,TEEN-REF 12,"",Personal Services O/T,5000.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Teen,TEEN-REF 13,"",Personal Services P/T,52000.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Teen,TEEN-REF-400 425,"",Books & Periodicals,20000.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Children,CHILD-PROG-400 459,"",Program Expenses,20000.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Children,CHILD-REF-100 1,"",Personal Services,402636.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Children,CHILD-REF-100 12,"",Personal Services O/T,5000.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Children,CHILD-REF-100 13,"",Personal Services P/T,100000.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Children,CHILD-REF-400 425,"",Books & Periodicals,80000.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Circulation,CIRC-INV-100 13,"",Personal Services P/T,52000.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Circulation,CIRC-MTRLS-100 1,"",Personal Services,451006.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Circulation,CIRC-MTRLS-100 12,"",Personal Services O/T,5000.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Circulation,CIRC-MTRLS-100 13,"",Personal Services P/T,112000.0,123,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Facilities,FAC-BLDG-100 1,"",Personal Services,125030.0,124,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Facilities,FAC-BLDG-100 12,"",Personal Services O/T,10000.0,124,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Facilities,FAC-BLDG-400 411,"","Fuel, Light & Power",100000.0,124,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Facilities,FAC-BLDG-400 414,"",Maint Supplies,15000.0,124,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Facilities,FAC-BLDG-400 451,"",Insurance,20000.0,124,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Facilities,FAC-BLDG-400 460,"",Repairs to Equipment,20000.0,124,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Facilities,FAC-BLDG-400 461,"",Repairs to Buildings,20000.0,124,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Facilities,FAC-BLDG-400 484,"",System Maint Westlynx,112000.0,124,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Facilities,FAC-BLDG-400 499,"",Contractual Expense,85000.0,124,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Facilities,FAC-CLNG-100 13,"",Personal Services P/T,10000.0,124,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Library fund,Facilities,FAC-GRNDS-400 483,"",Care of Grounds,5000.0,124,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Personnel,POOL-100 1,"",Personal Services,75700.0,94,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Personnel,POOL-100 12,"",Personal Services O/T,25000.0,94,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Personnel,POOL-100 13,"",Personal Services P/T,775000.0,94,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Equipment,POOL-200 20,"",Equipment,2500.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 411,"","Fuel, Light & Power",75000.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 412,"",Office Supplies,2000.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 414,"",Maint Supplies,3500.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 415,"",Athletic Supplies,2950.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 421,"",Uniforms,0.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 427,"",Trophies,750.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 428,"",Cleaning & Sanitary Suppl,4500.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 429,"",Purchase of Water,0.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 432,"",First Aid Supplies,2500.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 433,"",Chemicals,0.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 449,"",Miscellaneous Supplies,26000.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 451,"",Insurance,65000.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 453,"",Telephone,1000.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 460,"",Repairs to Equipment,20000.0,95,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 461,"",Repairs to Buildings,20000.0,96,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 479,"",Transaction Fees,55000.0,96,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 483,"",Care of Grounds,25000.0,96,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 496,"",Professional Development,500.0,96,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Operating Expenses,POOL-400 499,"",Contractual Expense,174000.0,96,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,Capital Expenses,POOL-500 50,"",Capital,0.0,96,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,1950,500,"",Taxes on Village Property,10000.0,96,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,1994,500,"",Depreciation Expense,0.0,96,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,1980,500-.4,"",Pymt MTA Payroll Tax,2700.0,96,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,9030,800,"",Social Security,55000.0,97,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Pool fund,9040,800,"",Workers Compensation,20000.0,97,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-ADMIN-100 1,"",Personal Services,503881.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-ADMIN-100 13,"",Personal Services P/T,12000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-ADMIN-400 412,"",Office Supplies,5000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-ADMIN-400 431,"",Food Supplies,1000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-ADMIN-400 435,"",Prof Business Exp,3000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-ADMIN-400 453,"",Telephone,10000.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-ADMIN-400 458,"",Supplemental Services,40000.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-ADMIN-400 485,"",Postage,0.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-ADMIN-400 496,"",Professional Development,1000.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-ADMIN-400 499,"",Contractual Expense,3000.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-BILL-400 475,"",Bank Fees,0.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-BILL-400 485,"",Postage,12000.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-BILL-400 499,"",Contractual Expense,9000.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Operations,ADMIN-MTRS-400 499,"",Contractual Expense,0.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,9010,800,"",State Retirement ERS,178052.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,9030,800,"",Social Security,76603.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,9040,800,"",Workers Compensation,110000.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,9055,800,"",Dental Insurance,19000.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,9060,800,"",Health Insurance,480000.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,9089,800,"",OPEB Expense,0.0,103,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,9710,600,"",Serial Bonds,377619.0,104,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,9711,700,"",Interest on Serial Bonds,96244.0,104,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,9731,700,"",Interest on BANS,0.0,104,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Fund Level Expenses,ADMIN-SPCL-400 451,"",Insurance,260000.0,104,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,1950,500,"",Taxes on Village Property,45000.0,104,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,1980,500-.4,"",Pymt MTA Payroll Tax,4200.0,104,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,1994,500,"",Depreciation Expense,0.0,104,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,1990,500,"",Contingent Account,75000.0,104,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,9514,950-.1,"",To Internal Svce Central Garage Fund,110000.0,104,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,9550,950-.0,"",Trans to Capital Fund,0.0,104,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,9901,950,"",Municipal Svc Chg General Fund,500000.0,104,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-CAPTL-500 50,"",Capital Improvements,3270000.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-CAPTL-500 52,"",RNWSS Capital,150000.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-CAPTL-500 53,"",Boniface Tank,0.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-EQPT-400 460,"",Repairs to Equipment,0.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-EXCAV-400 416,"",Restoration Supplies,150000.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-FACIL-400 461,"",Repairs to Buildings,8500.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-FACIL-400 499,"",Contractual Expense,6000.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-OP/MT-100 1,"",Personal Services,546001.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-OP/MT-100 12,"",Personal Services O/T,51500.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-OP/MT-100 13,"",Personal Services P/T,10000.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-OP/MT-400 414,"",Maint Supplies,25000.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-OP/MT-400 423,"",Pipe & Fittings,100000.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-OP/MT-400 424,"",Meters & Meter Maint,240000.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Distribution,DSTRB-OP/MT-400 499,"",Contractual Expense,26400.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-CAPTL-500 50,"",Capital Improvements,385000.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-OP/MT-100 12,"",Personal Services O/T,135000.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-OP/MT-200 20,"",Equipment,0.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-OP/MT-400 410,"",Elec Power For Pumping,210000.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-OP/MT-400 438,"","Fuel, Heating",0.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-OP/MT-400 446,"",Construction Supplies,0.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-OP/MT-400 453,"",Telephone,0.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-OP/MT-400 461,"",Repairs to Buildings,10000.0,105,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-OP/MT-400 499,"",Contractual Expense,60000.0,106,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-PURIF-400 433,"",Chemicals,60000.0,106,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-PURIF-400 446,"",Construction Supplies,0.0,106,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-PURIF-400 499,"",Contractual Expense,40000.0,106,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-WATER-400 466,"",Purchase of Entitlement Water NYC ARPS,150000.0,106,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-WATER-400 467,"",Purchase of Entitlement - WC RNWSS,2500000.0,106,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+expense,Water fund,Pumping,PUMP-WATER-400 468-0,"",Purchase of Excess Water - NYC,1500000.0,106,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1001,0,"",Real Property Taxes,50733000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1028,0,"",Special Assessments,0.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1050,0,"",Reserve for Delinq Tax,50000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1081,0,"",Payments in Lieu of Taxes,0.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1090,0,"",Int/Pen on Taxes - Village,100000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1090,1,"",Int/Pen on Taxes - Town,250000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1110,0,Village Court,Sales Tax Distribution,4650000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1130,01,"",Public Utility Tax Elec,400000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1130,03,"",Public Utility Tax Phone,15000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1170,0,"",Cable TV Franchise Fees,375000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1255,02,"",Clerks Fees Notary Fees,0.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1255,03,"",Clerks Fees Transcripts,5000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1520,0,"",Police Department Fees,20000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1540,0,"",Fire Department Fees,15000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1560,0,"",Safety Inspect Fees COs,90000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1710,0,"",Public Works Fees,15000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1720,01,"",Parking Permits - Christie Place,420000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1720,02,"",Parking Permits - Freightway,460000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1720,03,"",Parking Permits - Open Lots,160000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1740,01,"",Pkg Meter Fees - Street,650000.0,15,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,1740,05,"",Valet Parking,150000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,01,"",Rec Fees Tennis,665000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,02,"",Rec Fees Day Camp,1022230.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,03,"",Rec Fees Special Events,24000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,04,"",Rec Fees Cultural Arts,0.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,05,"",Rec Fees Platform Tennis,0.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,06,"",Rec Fees Athletics,625530.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,08,"",Teen Travel Camp,374000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,09,"",Rec Fees Nature Center,157500.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,10,"",Rec Fees ISO Field Usage,85000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,11,"",Rec Fees Seniors,13000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,13,"",Rec Fees Pickleball,0.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,14,"",Rec Transaction Fees,0.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2009,0,"",Banner Application,1000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2001,12,"",Rec Fees Other Programs,29800.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2110,0,"","Zoning, Appeals Bd Fees",35000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2115,0,"",Planning Board Fees,40000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2130,0,"",Disposal Site Fees,40000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2188,0,"",Land Use Notification,20000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2189,0,"",Bd Arch Review Fees,15000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2148,0,"",Penalties on Arrears,1000.0,16,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2302,01,"",Snow Removal Chgs Govts,35000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2401,0,"",Interest Earnings,2500000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2401,11,"",Int Earnings Bond Proceed,0.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2410,0,"",Rental of Real Property,670000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2410,1,"",Rental - 307 Mamk Rd Prop,50000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2450,01,"",GASB 87 - Lease Payments,0.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2501,01,"",Occupational Lic Plumber,0.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2501,04,"",Occupational Lic Peddler,2000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2501,05,"",Occupational Lic Taxi,500.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2544,0,"",Dog Licenses,8000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2545,0,"",Marriage Licenses,0.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2545,1,"",Marriage Licenses,0.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2555,0,"",Building Permits,1550000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2555,01,"",Stormwater Permits,125000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2560,0,"",Street Opening Permits,100000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2565,0,"",Plumbing Permits,100000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2590,0,"",Alarm User Permits,230000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2590,01,"",Blasting Permits,0.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2590,02,"",Oil Burner Permits,9000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2590,03,"",Special Highway Permits,15000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2590,04,"",Tree Removal Permit,50000.0,17,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2590,05,"",Electrical Permits,85000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2610,0,"",Fines Justice Court,650000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2610,02,"",False Alarm Fines,15000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2651,02,"",Sale Recycle Alum,10000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2655,0,"",Minor Sales,20000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2665,0,"",Sale Equipt Truck & Cars,0.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2680,0,"",Worker's Comp Ins Recovry,0.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2680,01,"",Other Insurance Recoveries,0.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2690,0,"",Reimb Damage to Village Prop,0.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2701,01,"",Refund Prior Yr Appr Exp,0.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2770,0,"",Other Unclassified,200000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2770,01,"",Health Insurance-Reimb,0.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2770,02,"",Health Ins-Retiree/Cobra,0.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2798,0,"",Police O/T Reimb,300000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2799,0,"",Fire O/T Reimb,5000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2801,03,"",Interfund Rev Water,500000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,3001,0,"",St Aid Rev Sharing Vill,138000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,3001,1,"",St Aid Rev Sharing Town,48000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,3005,0,"",St Aid Mortgage Tax Vill,784000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,3005,1,"",St Aid Mortgage Tax Town,784000.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,3089,0,"",St Aid Other,0.0,18,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,3089,3,"",St Aid LISWC-C/Enfor-Grnt,5000.0,19,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,3389,1,"",St Aid CrmnlJustice Grant,0.0,19,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,3785,0,"",Disaster Assist State,0.0,19,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,3820,0,"",St Aid Youth Programs,0.0,19,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,4089,0,"","Federal Aid, Other",0.0,19,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,4785,0,"","Federal Aid, Disaster",0.0,19,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2810,11,"",Transfer from Town,0.0,19,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,2838,08,"",Trans From Agency Fund,190000.0,19,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,5031,11,"",Transfer in Town,0.0,19,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,A,9999,"","",Surplus Used,1850000.0,19,Savings from earlier years,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Central garage fund,2401,0,"",Interest Earnings,5000.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Central garage fund,2770,0,"",Other Unclassified,0.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Central garage fund,2801,03,"",Interfund Rev Water,110000.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Central garage fund,2801,01,"",Interfund Rev General,2256750.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Central garage fund,2801,09,"",Trans From Board of Ed,1774600.0,111,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Library fund,2082,0,"",Library Charges & Fines,1000.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Library fund,2401,0,"",Interest Earnings,15000.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Library fund,2410,0,"",Rental of Real Property,30000.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Library fund,2838,"","",Trans From Gift Fund,0.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Library fund,2770,0,"",Other Unclassified,4000.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Library fund,2760,01,"",West Lib Sys State Aid,8000.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Library fund,3503,0,"",State Grants,0.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Library fund,2810,0,"",Trans From General Fund,5008000.0,120,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Library fund,9999,"","",Surplus Used,0.0,120,Savings from earlier years,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Pool fund,2025,02,"",Daily Pool Admissions,90000.0,94,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Pool fund,2025,03,"",Pool Snack Bar Concess,17000.0,94,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Pool fund,2025,04,"",Misc Pool Fees Spec Pgms,210000.0,94,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Pool fund,2025,05,"",Pool Permits,1400000.0,94,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Pool fund,2025,07,"",Other,5000.0,94,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Pool fund,2025,08,"",Pool Transaction Fees,0.0,94,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Pool fund,2401,0,"",Interest Earnings,5000.0,94,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Pool fund,2770,0,"",Other Unclassified,0.0,94,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,2140,0,"",Metered Sales - Resident,120000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,2140,01,"",Metered Sales - Resident,9765000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,2140,02,"",Metered Sales - Commercl,510000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,2142,01,"",Metered Sale - Pub Auth,500000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,2450,01,"",Ready to Serve Fees - Scarsdale,550000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,2701,01,"",Ready to Serve Fees - Mamaroneck,5000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,2760,02,"",Penalties on Arrears,110000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,4840,0,"",Interest Earnings,5000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,2650,0,"",Sale Scrap Excess Mtls,0.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,2655,0,"",Minor Sales,30000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,2770,0,"",Other Unclassified,20000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,3540,0,"",St Aid Public Health,0.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf
+revenue,Water fund,2810,03,"",Trans From EWE#1,950000.0,102,,village-of-scarsdale_2026-27_adopted_415297a3.pdf

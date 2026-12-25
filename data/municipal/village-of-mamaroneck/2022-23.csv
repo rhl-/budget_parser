@@ -1,0 +1,698 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,A,1010,0120,BOARD OF TRUSTEES,PART-TIME SALARIES,28144.0,99,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1010,0403,BOARD OF TRUSTEES,PRINTING STATIONERY,300.0,99,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1010,0404,BOARD OF TRUSTEES,POSTAGE,200.0,99,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1010,0406,BOARD OF TRUSTEES,TRAINING&CONFERENCE,2700.0,99,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1010,0410,BOARD OF TRUSTEES,SUPPLIES,900.0,99,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1010,0421,BOARD OF TRUSTEES,CONTRACT SERVICES,15000.0,99,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1010,0423,BOARD OF TRUSTEES,PUBLIC LEGAL NOTICE,2300.0,99,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1010,0431,BOARD OF TRUSTEES,MEALS,3600.0,99,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1010,0450,BOARD OF TRUSTEES,MISC.AWARDS EVENT,5000.0,99,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1010,0480,BOARD OF TRUSTEES,MILEAGE REIMB.,800.0,99,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1210,0120,MAYOR,PART-TIME SALARY,9742.0,100,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1210,0403,MAYOR,PRINTING STATIONERY,200.0,100,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1210,0404,MAYOR,POSTAGE,50.0,100,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1210,0406,MAYOR,TRAINING&CONFERENCE,3200.0,100,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1210,0410,MAYOR,SUPPLIES,500.0,100,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1210,0421,MAYOR,CONTRACT SERVICES,950.0,100,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1210,0431,MAYOR,MEALS,400.0,100,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1210,0480,MAYOR,MILEAGE REIMB.,300.0,100,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1110,0110,VILLAGE JUSTICE,PERM.REG PERSONNEL,288260.0,105,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1110,0120,VILLAGE JUSTICE,PART-TIME SALARIES,148638.0,105,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1110,0140,VILLAGE JUSTICE,VILLAGE JUSTICE.OVERTIME,2500.0,105,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1110,0220,VILLAGE JUSTICE,OFFICE EQUIPMENT,500.0,105,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1110,0403,VILLAGE JUSTICE,PRINTING STATIONERY,1250.0,105,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1110,0404,VILLAGE JUSTICE,POSTAGE,4500.0,105,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1110,0405,VILLAGE JUSTICE,MUNI DUES SUBSCRIP,1100.0,105,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1110,0406,VILLAGE JUSTICE,TRAINING&CONFERENCE,750.0,105,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1110,0410,VILLAGE JUSTICE,SUPPLIES,3500.0,105,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1110,0421,VILLAGE JUSTICE,CONTRACT SERVICES,49200.0,105,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1130,0403,TRAFFIC VIOLATIONS BUREAU,PRINTING STATIONERY,100.0,106,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1130,0404,TRAFFIC VIOLATIONS BUREAU,POSTAGE,150.0,106,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1130,0410,TRAFFIC VIOLATIONS BUREAU,SUPPLIES,200.0,106,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1130,0421,TRAFFIC VIOLATIONS BUREAU,CONTRACT SERVICES,70000.0,106,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1230,0110,VILLAGE MANAGER,PERM.REG PERSONNEL,429305.0,111,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1230,0120,VILLAGE MANAGER,PART-TIME CLERICAL,30483.0,111,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1230,0220,VILLAGE MANAGER,OFFICE EQUIPMENT,1000.0,111,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1230,0403,VILLAGE MANAGER,PRINTING STATIONERY,3000.0,111,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1230,0404,VILLAGE MANAGER,POSTAGE,2000.0,111,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1230,0405,VILLAGE MANAGER,MUNI DUES SUBSCRIP,6500.0,111,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1230,0406,VILLAGE MANAGER,TRAINING&CONFERENCE,3750.0,111,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1230,0408,VILLAGE MANAGER,"FUEL, OIL LUBRICANTS",1800.0,111,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1230,0410,VILLAGE MANAGER,SUPPLIES,1500.0,111,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1230,0421,VILLAGE MANAGER,CONTRACT SERVICES,219125.0,111,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1230,0422,VILLAGE MANAGER,FEES,4000.0,111,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1230,0423,VILLAGE MANAGER,PUBLIC LEGAL NOTICE,3250.0,111,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0110,CLERK-TREASURER,PERM.REG PERSONNEL,626009.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0120,CLERK-TREASURER,PART-TIME SALARIES,21175.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0140,CLERK-TREASURER,OVERTIME,6000.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0220,CLERK-TREASURER,OFFICE EQUIPMENT,2000.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0403,CLERK-TREASURER,PRINTING STATIONERY,6000.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0404,CLERK-TREASURER,POSTAGE,7000.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0405,CLERK-TREASURER,MUNI DUES SUBSCRIP,1715.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0406,CLERK-TREASURER,TRAINING&CONFERENCE,3610.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0410,CLERK-TREASURER,SUPPLIES,4500.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0421,CLERK-TREASURER,CONTRACT SERVICES,70560.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0423,CLERK-TREASURER,PUBLIC LEGAL NOTICE,1650.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0441,CLERK-TREASURER,BOND ISSUE&NOTE EXP,74500.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1325,0442,CLERK-TREASURER,CODE SUPPLEMENT,3500.0,117,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1420,0110,LAW,PERM.REG PERSONNEL,0.0,123,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1420,0120,LAW,PART-TIME SALARIES,0.0,123,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1420,0220,LAW,OFFICE EQUIPMENT,1000.0,123,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1420,0401,LAW,LAW.UNINSUREDLEGAL EXP,5000.0,123,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1420,0403,LAW,PRINTING STATIONERY,500.0,123,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1420,0404,LAW,POSTAGE,300.0,123,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1420,0406,LAW,TRAINING&CONFERENCE,200.0,123,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1420,0410,LAW,SUPPLIES,1000.0,123,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1420,0421,LAW,CONTRACT SERVICES,782000.0,123,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1420,0422,LAW,LEGAL FILING FEES,0.0,123,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1430,0110,PERSONNEL,PERM. REGULAR PERSONNEL,215600.0,129,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1430,0120,PERSONNEL,PERSONNEL.PART-TIME SALARIES,19240.0,129,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1430,0140,PERSONNEL,OVERTIME,0.0,129,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1430,0220,PERSONNEL,OFFICE EQUIPMENT,500.0,129,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1430,0403,PERSONNEL,PRINTING STATIONERY,750.0,129,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1430,0404,PERSONNEL,POSTAGE,500.0,129,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1430,0405,PERSONNEL,MUNICIPAL DUES SUBSCRIP,290.0,129,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1430,0406,PERSONNEL,TRAINING CONFERENCE,6750.0,129,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1430,0408,PERSONNEL,MILEAGE,750.0,129,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1430,0410,PERSONNEL,SUPPLIES,750.0,129,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1430,0421,PERSONNEL,CONTRACT SERVICES,43000.0,129,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1440,0110,ENGINEER,PERM.REG PERSONNEL,130000.0,135,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1440,0120,ENGINEER,ENGINEER.PART-TIME SALARIES,0.0,135,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1440,0210,ENGINEER,ENGINEER.OFFICE FURNITURE,1000.0,135,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1440,0260,ENGINEER,"MISC, EQUIPMENT",1000.0,135,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1440,0403,ENGINEER,ENGINEER PRINTING STATIONERY,500.0,135,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1440,0404,ENGINEER,ENGINEER POSTAGE,500.0,135,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1440,0405,ENGINEER,ENGINEER - DUES SUBSCRIP,600.0,135,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1440,0406,ENGINEER,ENGINEER TRAINING CONFERENCE,2000.0,135,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1440,0407,ENGINEER,ENGINEER.- AUTOMOTIVE REPAIRS,1500.0,135,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1440,0410,ENGINEER,ENGINEER SUPPLIES,500.0,135,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1440,0421,ENGINEER,CONTRACT SERVICES,155720.0,135,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1460,0410,RECORDS MANAGEMENT,SUPPLIES MATERIALS,0.0,136,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1460,0421,RECORDS MANAGEMENT,CONTRACT SERVICES,2500.0,136,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1460,0424,RECORDS MANAGEMENT,LEASE-RECORD STORAG,23780.0,136,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0110,PUBLIC WORKS ADMIN.,PERM.REG PERSONNEL,282880.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0130,PUBLIC WORKS ADMIN.,SEASONAL LABOR,70000.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0140,PUBLIC WORKS ADMIN.,OVERTIME,3900.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0210,PUBLIC WORKS ADMIN.,OFFICE FURNITURE,600.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0220,PUBLIC WORKS ADMIN.,OFFICE EQUIPMENT,700.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0250,PUBLIC WORKS ADMIN.,UNIFORMS,2800.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0403,PUBLIC WORKS ADMIN.,PRINTING STATIONERY,200.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0404,PUBLIC WORKS ADMIN.,POSTAGE,200.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0405,PUBLIC WORKS ADMIN.,MUNI DUES SUBSCRIP,845.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0406,PUBLIC WORKS ADMIN.,TRAINING&CONFERENCE,1200.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0407,PUBLIC WORKS ADMIN.,AUTOMOTIVE REPAIRS,2200.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0408,PUBLIC WORKS ADMIN.,"FUEL, OIL LUBRICANTS",2160.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0409,PUBLIC WORKS ADMIN.,BUILDING IMPROV.,2500.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0410,PUBLIC WORKS ADMIN.,SUPPLIES,2500.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0421,PUBLIC WORKS ADMIN.,CONTRACT SERVICES,44750.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1490,0450,PUBLIC WORKS ADMIN.,MISCELLANEOUS,2000.0,141,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1620,0260,PUBLIC SAFETY BUILDING,"MISC, EQUIPMENT",1000.0,147,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1620,0409,PUBLIC SAFETY BUILDING,BUILDING IMPROV.,10000.0,147,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1620,0410,PUBLIC SAFETY BUILDING,SUPPLIES,1300.0,147,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1620,0415,PUBLIC SAFETY BUILDING,UTILITIES WATER,2500.0,147,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1620,0416,PUBLIC SAFETY BUILDING,UTILITIES- ELECTRIC,40000.0,147,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1620,0420,PUBLIC SAFETY BUILDING,BUILDING MAINTENANCE,8000.0,147,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1620,0421,PUBLIC SAFETY BUILDING,CONTRACT SERVICES,22100.0,147,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1621,0406,ADMINISTRATIVE OFFICES,EDUCATION& TRAINING,600.0,148,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1621,0409,ADMINISTRATIVE OFFICES,BUILDING IMPROV.,2000.0,148,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1621,0410,ADMINISTRATIVE OFFICES,SUPPLIES,3000.0,148,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1621,0416,ADMINISTRATIVE OFFICES,UTILITIES- ELECTRIC,12500.0,148,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1621,0420,ADMINISTRATIVE OFFICES,BUILDING MAINTENANCE,1200.0,148,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1621,0421,ADMINISTRATIVE OFFICES,CONTRACT SERVICES,108340.0,148,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1622,0120,OPERATION OF BUILDINGS,OPERATION OF BUILDINGS.PART-TIME SALARIES,0.0,149,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1622,0230,OPERATION OF BUILDINGS,EQUIPMENT TOOLS,0.0,149,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1622,0250,OPERATION OF BUILDINGS,UNIFORMS,0.0,149,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1622,0407,OPERATION OF BUILDINGS,AUTOMOTIVE REPAIRS,0.0,149,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1622,0410,OPERATION OF BUILDINGS,SUPPLIES,0.0,149,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1622,0421,OPERATION OF BUILDINGS,CONTRACT SERVICES,0.0,149,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0110,CENTRAL GARAGE,PERM.REG PERSONNEL,307701.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0140,CENTRAL GARAGE,OVERTIME,1500.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0250,CENTRAL GARAGE,CENTRAL GARAGE UNIFORMS,4000.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0260,CENTRAL GARAGE,CENTRAL GARAGE MISC. EQUIPMENT,8000.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0406,CENTRAL GARAGE,TRAINING&CONFERENCE,500.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0407,CENTRAL GARAGE,AUTOMOTIVE REPAIRS,2700.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0408,CENTRAL GARAGE,"FUEL, OIL LUBRICANTS",1920.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0409,CENTRAL GARAGE,BUILDING IMPROV.,5000.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0410,CENTRAL GARAGE,CENTRAL GARAGE SUPPLIES,19000.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0415,CENTRAL GARAGE,UTILITIES WATER,4000.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0416,CENTRAL GARAGE,UTILITIES- ELECTRIC,42000.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0420,CENTRAL GARAGE,BUILDING MAINTENANCE,9000.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1640,0421,CENTRAL GARAGE,CONTRACT SERVICES,11100.0,150,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1650,0419,CENTRAL COMMUNICATION SYS,UTILITIES TELEPHONE,189000.0,152,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1650,0421,CENTRAL COMMUNICATION SYS,CONTRACT SERVICES,120000.0,152,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1670,0410,CENTRAL PRINT. MAILING,SUPPLIES,4500.0,153,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1670,0421,CENTRAL PRINT. MAILING,CONTRACT SERVICES,33512.0,153,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1680,0110,CENTRAL DATA PROCESSING,PERM.REG PERSONNEL,206855.0,159,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1680,0120,CENTRAL DATA PROCESSING,PART-TIME SALARIES,10200.0,159,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1680,0140,CENTRAL DATA PROCESSING,OVERTIME,5000.0,159,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1680,0260,CENTRAL DATA PROCESSING,MISC. EQUIPMENT,50782.0,159,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1680,0403,CENTRAL DATA PROCESSING,PRINTING STATIONERY,50.0,159,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1680,0405,CENTRAL DATA PROCESSING,MUNI DUES SUBSCRIP,250.0,159,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1680,0406,CENTRAL DATA PROCESSING,TRAINING&CONFERENCE,1500.0,159,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1680,0410,CENTRAL DATA PROCESSING,SUPPLIES,2000.0,159,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1680,0421,CENTRAL DATA PROCESSING,CONTRACT SERVICES,224195.0,159,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1910,0401,UNALLOCATED INSURANCE,UNALLOCATED INSURANCE EXPENSES,1378171.0,160,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1920,0405,MUNICIPAL ASSOC. DUES,MUNI DUES SUBSCRIP,8500.0,161,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1950,0449,TAXES VILLAGE PROPERTY,TAXES ASSESSMENTS,71810.0,162,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1964,0499,REFUND ON REAL PROP. TAX,REFUND ON REAL PROP. TAX,350000.0,163,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,1990,0999,CONTINGENT ACCOUNT,CONTINGENT ACCOUNT,150000.0,164,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0110,POLICE DEPT,PERM.REG PERSONNEL,6368712.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0111,POLICE DEPT,PERM ADMINISTRATIVE,221457.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0112,POLICE DEPT,SICK LEAVE INC. PROG,90000.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0120,POLICE DEPT,PART-TIME CLERICAL,0.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0130,POLICE DEPT,SCHOOL CROSS GUARD,230640.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0131,POLICE DEPT,HARBOR PATROL,98848.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0132,POLICE DEPT,WATCH PERSONS,32635.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0140,POLICE DEPT,OVERTIME,650000.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0141,POLICE DEPT,HOLIDAY PAY,285000.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0210,POLICE DEPT,OFFICE FURNITURE,3000.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0220,POLICE DEPT,POLICE EQUIPMENT,29650.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0221,POLICE DEPT,POLICE BIKES&ACCES.,2000.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0222,POLICE DEPT,POLICE PATROL CARS,0.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0250,POLICE DEPT,UNIFORMS,89700.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0252,POLICE DEPT,UNIFORMS SCHOOL GUARDS,1500.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0256,POLICE DEPT,RADIO EQUIPMENT,8100.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0260,POLICE DEPT,UNIFORM ACCESSORIES,1500.0,171,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0403,POLICE DEPT,PRINTING STATIONERY,2250.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0404,POLICE DEPT,POSTAGE,1500.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0405,POLICE DEPT,MUNI DUES SUBSCRIP,2440.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0406,POLICE DEPT,TRAINING&CONFERENCE,5000.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0407,POLICE DEPT,AUTOMOTIVE REPAIRS,25000.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0408,POLICE DEPT,"FUEL, OIL LUBRICANTS",54000.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0410,POLICE DEPT,SUPPLIES,29000.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0421,POLICE DEPT,CONTRACT SERVICES,450450.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0422,POLICE DEPT,FEES,6375.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0432,POLICE DEPT,AMMUNITION FIREARMS,13400.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0443,POLICE DEPT,TRAINING PROGRAM,20550.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0444,POLICE DEPT,NAVIGATION LAW ENFORCE,26200.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3120,0450,POLICE DEPT,CRIME INTERVENTION,4400.0,172,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3150,0120,JAIL,PART - TIME MATRON,1020.0,173,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3150,0431,JAIL,MEALS PRISONERS,2250.0,173,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3310,0110,TRAFFIC CONTROL,PERM.REG PERSONNEL,81121.0,174,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3310,0140,TRAFFIC CONTROL,OVERTIME,2000.0,174,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3310,0250,TRAFFIC CONTROL,UNIFORMS,1000.0,174,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3310,0253,TRAFFIC CONTROL,TRAFFIC CONTROL,32250.0,174,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3310,0260,TRAFFIC CONTROL,MISC. EQUIPMENT,2000.0,174,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3310,0407,TRAFFIC CONTROL,AUTOMOTIVE REPAIRS,1600.0,174,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3310,0408,TRAFFIC CONTROL,"FUEL, OIL LUBRICANTS",2760.0,174,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3310,0410,TRAFFIC CONTROL,SUPPLIES,8000.0,174,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3310,0411,TRAFFIC CONTROL,MATERIALS,7000.0,174,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3310,0418,TRAFFIC CONTROL,TRAFFIC LIGHTING,16000.0,174,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3310,0421,TRAFFIC CONTROL,CONTRACT SERVICES,20000.0,174,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3310,0433,TRAFFIC CONTROL,TRAFFIC CONTROL.0433,2000.0,174,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3320,0110,ON STREET PARKING,PERM.REG PERSONNEL,305404.0,175,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3320,0140,ON STREET PARKING,OVERTIME,30500.0,175,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3320,0250,ON STREET PARKING,UNIFORMS,2900.0,175,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3320,0407,ON STREET PARKING,AUTOMOTIVE REPAIRS,1000.0,175,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3320,0408,ON STREET PARKING,"FUEL, OIL LUBRICANTS",2400.0,175,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3321,0110,ON STREET METER REPAIR,ON STREET METER REPAIR.PERM. REGULAR PERSONNEL,0.0,176,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3321,0120,ON STREET METER REPAIR,ON STREET METER REPAIR.PART- TIME SALARIES,54740.0,176,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3321,0250,ON STREET METER REPAIR,UNIFORMS,300.0,176,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3321,0260,ON STREET METER REPAIR,"MISC, EQUIPMENT",2500.0,176,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3321,0410,ON STREET METER REPAIR,ON STREET METER REPAIR.SUPPLIES,5000.0,176,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3321,0421,ON STREET METER REPAIR,ON STREET METER REPAIR.CONTRACT SERVICES,6000.0,176,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3321,0421.0001,ON STREET METER REPAIR,CALLE MULTIPACE METERS MONTHLY FEE,15000.0,176,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0120,FIRE DEPARTMENT,PART-TIME CLEANERS,60050.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0220,FIRE DEPARTMENT,OFFICE EQUIPMENT,3000.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0250,FIRE DEPARTMENT,UNIFORMS,95400.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0256,FIRE DEPARTMENT,RADIO EQUIPMENT,25000.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0257,FIRE DEPARTMENT,FIRE HOSE,10000.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0258,FIRE DEPARTMENT,SCOTT PAKS,19750.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0260,FIRE DEPARTMENT,"MISC, EQUIPMENT",55000.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0404,FIRE DEPARTMENT,POSTAGE,600.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0405,FIRE DEPARTMENT,MUNI DUES SUBSCRIP,2500.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0406,FIRE DEPARTMENT,TRAINING&CONFERENCE,15000.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0407,FIRE DEPARTMENT,AUTOMOBILE REPAIRS,120000.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0408,FIRE DEPARTMENT,"FUEL, OIL LUBRICANTS",33600.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0409,FIRE DEPARTMENT,BUILDING IMPROV.,40000.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0410,FIRE DEPARTMENT,SUPPLIES,25000.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0414,FIRE DEPARTMENT,UTILITIES HEATING,30000.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0415,FIRE DEPARTMENT,UTILITIES WATER,6000.0,181,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0416,FIRE DEPARTMENT,UTILITIES- ELECTRIC,70000.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0419,FIRE DEPARTMENT,UTILITIES TELEPHONE,30000.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0420,FIRE DEPARTMENT,BUILDING MAINTENANCE,35850.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0421,FIRE DEPARTMENT,CONTRACT SERVICES,102500.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0422,FIRE DEPARTMENT,FEES/PHYSICALS,50000.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0426,FIRE DEPARTMENT,FIRE COUNCIL EXPENSES,500.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0429,FIRE DEPARTMENT,FIRE ALARM SYSTEM,6000.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0430,FIRE DEPARTMENT,FIRE CHIEF'S EMERG PLAN,2500.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0435,FIRE DEPARTMENT,MARINE REPAIR STORAGE,6500.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0444,FIRE DEPARTMENT,EXPLORER POST 444 EXP.,2500.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0447,FIRE DEPARTMENT,TRAINING PHOTOGRAPHY,500.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0448,FIRE DEPARTMENT,TRAINING EDUCATION AIDS,2000.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3410,0450,FIRE DEPARTMENT,CHIEF OPERATING EXP,25000.0,182,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3510,0421,CONTROL OF ANIMALS,CONTRACT SERVICES,39000.0,183,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0110,SAFETY INSP.-BLDG.,PERM.REG PERSONNEL,736503.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0120,SAFETY INSP.-BLDG.,PART-TIME SALARIES,33579.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0140,SAFETY INSP.-BLDG.,OVERTIME,7500.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0210,SAFETY INSP.-BLDG.,OFFICE FURNITURE,1200.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0220,SAFETY INSP.-BLDG.,OFFICE EQUIPMENT,1440.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0250,SAFETY INSP.-BLDG.,UNIFORMS,1125.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0403,SAFETY INSP.-BLDG.,PRINTING STATIONERY,1400.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0404,SAFETY INSP.-BLDG.,POSTAGE,2000.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0405,SAFETY INSP.-BLDG.,MUNI DUES SUBSCRIP,4000.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0406,SAFETY INSP.-BLDG.,TRAINING&CONFERENCE,2560.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0407,SAFETY INSP.-BLDG.,AUTOMOTIVE REPAIRS,1800.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0408,SAFETY INSP.-BLDG.,"FUEL, OIL LUBRICANTS",600.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0410,SAFETY INSP.-BLDG.,SUPPLIES,1500.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3620,0421,SAFETY INSP.-BLDG.,CONTRACT SERVICES,49162.0,184,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3621,0110,ELECTRICAL DEPARTMENT,PERM.REG PERSONNEL,95442.0,186,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3621,0250,ELECTRICAL DEPARTMENT,UNIFORMS,1000.0,186,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3621,0260,ELECTRICAL DEPARTMENT,MISC. EQUIPMENT,850.0,186,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3621,0407,ELECTRICAL DEPARTMENT,AUTOMOTIVE REPAIRS,1000.0,186,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3621,0408,ELECTRICAL DEPARTMENT,"FUEL, OIL LUBRICANTS",2400.0,186,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3621,0410,ELECTRICAL DEPARTMENT,SUPPLIES,1550.0,186,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3621,0414,ELECTRICAL DEPARTMENT,UTILITIES HEATING,1700.0,186,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3621,0416,ELECTRICAL DEPARTMENT,UTILITIES- ELECTRIC,2000.0,186,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3630,0251,SAFETY COMMITTEE,SAFETY SUPPLIES EQUIP.,500.0,187,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3630,0410,SAFETY COMMITTEE,SUPPLIES,500.0,187,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3630,0422,SAFETY COMMITTEE,MEDICAL OTHER SAFETY FEES,0.0,187,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,3630,0443,SAFETY COMMITTEE,SAFETY AIDS,2000.0,187,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,4020,0120,VITAL STATISTICS,REGISTRAR SALARIES,3500.0,188,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,4086,0130,INSECT CONTROL,SEASONAL LABOR,12000.0,189,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,4086,0410,INSECT CONTROL,SUPPLIES,8000.0,189,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,4086,0421,INSECT CONTROL,INSECT CONTROL.CONTRACT SERVICES,1250.0,189,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,4210,0409,COMMUNITY COUNSELING CTR,COMMUNITY COUNSELING CTR.BUILDING IMPROVEMENTS,6000.0,190,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,4210,0421,COMMUNITY COUNSELING CTR,COMMUNITY COUNSELING CTR.CONTRACT SERVICES,42500.0,190,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,4540,0409,AMBULANCE SERVICE,BUILDING IMPROV.,10000.0,191,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,4540,0421,AMBULANCE SERVICE,CONTRACT SERVICES,155000.0,191,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5110,0110,STREET MAINTENANCE,PERM.REG PERSONNEL,1019632.0,192,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5110,0140,STREET MAINTENANCE,OVERTIME,10000.0,192,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5110,0141,STREET MAINTENANCE,OVERTIME - LEAF REMOVAL,30000.0,192,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5110,0250,STREET MAINTENANCE,UNIFORMS,16700.0,192,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5110,0260,STREET MAINTENANCE,MISC. EQUIPMENT,5000.0,192,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5110,0406,STREET MAINTENANCE,TRAINING&CONFERENCE,600.0,192,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5110,0407,STREET MAINTENANCE,AUTOMOTIVE REPAIRS,49295.0,192,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5110,0408,STREET MAINTENANCE,"FUEL, OIL LUBRICANTS",27600.0,192,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5110,0410,STREET MAINTENANCE,SUPPLIES,18000.0,192,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5110,0411,STREET MAINTENANCE,MATERIALS,55000.0,192,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5110,0421,STREET MAINTENANCE,STREET MAINTENANCE.CONTRACT SERVICES,8000.0,192,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5112,0220,CHIPS HIGHWAY ASSIST.PROG,PERMANENT IMPROVEMENTS,301000.0,193,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5142,0130,SNOW REMOVAL,SEASONAL LABOR,100000.0,194,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5142,0407,SNOW REMOVAL,AUTOMOTIVE REPAIRS,33000.0,194,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5142,0408,SNOW REMOVAL,"FUEL, OIL LUBRICANTS",17400.0,194,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5142,0411,SNOW REMOVAL,MATERIALS,100000.0,194,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5142,0421,SNOW REMOVAL,SNOW REMOVAL.CONTRACT SERVICES,15000.0,194,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5182,0411,STREET LIGHTING,MATERIALS,21000.0,195,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5182,0417,STREET LIGHTING,UTILITIES STREET LIGHTS,150000.0,195,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5182,0421,STREET LIGHTING,STREET LIGHTING.CONTRACT SERVICES,12000.0,195,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5650,0403,OFF STREET PARKING,PRINTING STATIONERY,3500.0,196,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5650,0409,OFF STREET PARKING,PARKING LOT IMPROV.,2500.0,196,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5650,0411,OFF STREET PARKING,MATERIALS,500.0,196,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,5650,0416,OFF STREET PARKING,UTILITIES- ELECTRIC,10400.0,196,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,6410,0416,PUBLICITY,UTILITIES- ELECTRIC,3000.0,197,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7010,0403,ARTS COUNCIL,PRINTING STATIONERY,1500.0,198,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7010,0404,ARTS COUNCIL,POSTAGE,200.0,198,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7010,0410,ARTS COUNCIL,SUPPLIES,2000.0,198,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7010,0421,ARTS COUNCIL,CONTRACT SERVICES,18130.0,198,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7010,0422,ARTS COUNCIL,FEES,1250.0,198,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0110,PARKS DEPARTMENT,PERM.REG PERSONNEL,686587.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0130,PARKS DEPARTMENT,PARKS DEPARTMENT.SEASONAL,48000.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0131,PARKS DEPARTMENT,PARKS DEPT WEEKEND STAFF,9200.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0140,PARKS DEPARTMENT,OVERTIME,40000.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0230,PARKS DEPARTMENT,EQUIPMENT TOOLS,10200.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0250,PARKS DEPARTMENT,UNIFORMS,12700.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0406,PARKS DEPARTMENT,TRAINING&CONFERENCE,1200.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0407,PARKS DEPARTMENT,AUTOMOTIVE REPAIRS,29000.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0408,PARKS DEPARTMENT,"FUEL, OIL LUBRICANTS",18000.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0409,PARKS DEPARTMENT,BLDG. PARK IMPROV.,43000.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0410,PARKS DEPARTMENT,SUPPLIES,17000.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0411,PARKS DEPARTMENT,MATERIALS,39000.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0414,PARKS DEPARTMENT,UTILITIES HEATING,15000.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0415,PARKS DEPARTMENT,UTILITIES WATER,17000.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0416,PARKS DEPARTMENT,UTILITIES- ELECTRIC,53000.0,203,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0420,PARKS DEPARTMENT,PARKS DEPT BUILDING MAINTENANCE,12000.0,204,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7110,0421,PARKS DEPARTMENT,CONTRACT SERVICES,41000.0,204,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7140,0110,RECREATION ADMINISTRATION,PERM.REG PERSONNEL,373873.0,209,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7140,0120,RECREATION ADMINISTRATION,PART - TIME CLERICAL,26000.0,209,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7140,0140,RECREATION ADMINISTRATION,OVERTIME,25000.0,209,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7140,0220,RECREATION ADMINISTRATION,OFFICE EQUIPMENT,1350.0,209,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7140,0403,RECREATION ADMINISTRATION,PRINTING STATIONERY,10800.0,209,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7140,0404,RECREATION ADMINISTRATION,POSTAGE,2700.0,209,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7140,0405,RECREATION ADMINISTRATION,MUNI DUES SUBSCRIP,517.0,209,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7140,0406,RECREATION ADMINISTRATION,TRAINING&CONFERENCE,2880.0,209,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7140,0408,RECREATION ADMINISTRATION,AUTO MILEAGE ALLOWANCE,350.0,209,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7140,0410,RECREATION ADMINISTRATION,RECREATION SUPPLIES,10800.0,209,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7140,0421,RECREATION ADMINISTRATION,CONTRACT SERVICES,31140.0,209,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0130,COMMUNITY RECREATION PROGRAMS,SEASONAL,0.0,210,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0410,COMMUNITY RECREATION PROGRAMS,SUPPLIES,0.0,210,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0421,COMMUNITY RECREATION PROGRAMS,CONTRACT SERVICES,4400.0,210,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0422,COMMUNITY RECREATION PROGRAMS,SOUTH EAST CONSORTIUM,6800.0,210,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0424.0110,COMMUNITY RECREATION PROGRAMS,SPRING SOFTBALL REGULAR PERSONNEL,16500.0,210,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0424.0220,COMMUNITY RECREATION PROGRAMS,SPRING SOFTBALL EQUIPMENT CAPITAL OUTLAY,1000.0,210,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0424.0421,COMMUNITY RECREATION PROGRAMS,SPRING SOFTBALL CONTRACTUAL EXPENSES,15400.0,210,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0425.0110,COMMUNITY RECREATION PROGRAMS,FALL SOFTBALL REGULAR PERSONNEL,7200.0,210,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0425.0220,COMMUNITY RECREATION PROGRAMS,FALL SOFTBALL EQUIPMENT CAPITAL OUTLAY,1000.0,210,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0425.0421,COMMUNITY RECREATION PROGRAMS,FALL SOFTBALL CONTRACTUAL EPXENSE,8500.0,210,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0427.0110,COMMUNITY RECREATION PROGRAMS,CAMP OUT REGULAR PERSONNEL,400.0,210,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0427.0220,COMMUNITY RECREATION PROGRAMS,CAMP OUT EQUIPMENT CAPITAL OUTLAY,800.0,210,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0427.0421,COMMUNITY RECREATION PROGRAMS,CAMP OUT CONTRACTUAL EXPENSES,1500.0,211,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0428.0110,COMMUNITY RECREATION PROGRAMS,OUTDOOR MOVIES REGULAR PERSONNEL,500.0,211,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0428.0220,COMMUNITY RECREATION PROGRAMS,OUTDOOR MOVIES EQUIPMENT CAPITAL OUTLAY,1000.0,211,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0428.0421,COMMUNITY RECREATION PROGRAMS,OUTDOOR MOVIES CONTRACTUAL EXPENSE,3500.0,211,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0430.0110,COMMUNITY RECREATION PROGRAMS,TURKEY TROT REGULAR PERSONNEL,600.0,211,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0430.0220,COMMUNITY RECREATION PROGRAMS,TURKEY TROT EQUIPMENT CAPITAL OUTLAY,8400.0,211,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0430.0421,COMMUNITY RECREATION PROGRAMS,TURKEY TROT CONTRACTUAL EXPENSES,6000.0,211,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0431.0110,COMMUNITY RECREATION PROGRAMS,TREE LIGHTING SOCIAL REGULAR PERSONNEL,500.0,211,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0431.0220,COMMUNITY RECREATION PROGRAMS,TREE LIGHTING SOCIAL EQUIPMENT CAPITAL OUTLAY,2000.0,211,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0431.0421,COMMUNITY RECREATION PROGRAMS,TREE LIGHTING SOCIAL CONTRACTUAL EXPENSES,1000.0,211,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0433.0110,COMMUNITY RECREATION PROGRAMS,BEACH TIKI EVENT REGULAR PERSONNEL,1000.0,211,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0433.0220,COMMUNITY RECREATION PROGRAMS,BEACH TIKI EVENT EQUIPEMENT CAPITAL OUTLAY,1000.0,212,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0433.0421,COMMUNITY RECREATION PROGRAMS,BEACH TIKi EVENT CONTRACTUAL EXPENSES,1500.0,212,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0434.0110,COMMUNITY RECREATION PROGRAMS,KAYAKING REGULAR PERSONNEL,4000.0,212,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0434.0220,COMMUNITY RECREATION PROGRAMS,KAYAKING EQUIPMENT CAPITAL OUTLAY,1000.0,212,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0435.0110,COMMUNITY RECREATION PROGRAMS,PADDLEBOARD REGULAR PERSONNEL,3000.0,212,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0435.0220,COMMUNITY RECREATION PROGRAMS,PADDLEBOARD EQUIPMENT CAPITAL OUTLAY,1000.0,212,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0436.0110,COMMUNITY RECREATION PROGRAMS,ADULT FITNESS CLASS - REGULAR PERSONNEL,4200.0,212,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0436.0220,COMMUNITY RECREATION PROGRAMS,ADULT FITNESS CLASS EQUIPMENT CAPITAL OUTLAY,500.0,212,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0438.0110,COMMUNITY RECREATION PROGRAMS,STEM PROGRAM REGULAR PERSONNEL,1000.0,212,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0438.0220,COMMUNITY RECREATION PROGRAMS,STEM PROGRAM EQUIPMENT CAPITAL OUTLAY,1000.0,212,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0438.0421,COMMUNITY RECREATION PROGRAMS,STEM PROGRAM CONTRACTUAL EXPENSES,1000.0,212,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0439.0110,COMMUNITY RECREATION PROGRAMS,ART PROGRAM REGULAR PERSONNEL,500.0,212,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0439.0220,COMMUNITY RECREATION PROGRAMS,ART PROGRAM EQUIPMENT CAPITAL OUTLAY,2000.0,213,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0441.0110,COMMUNITY RECREATION PROGRAMS,SCHOOL BREAK PROGRAMMING REGULAR PERSONNEL,1000.0,213,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0441.0220,COMMUNITY RECREATION PROGRAMS,SCHOOL BREAK PROGRAMMING EQUIPMENT CAPITAL OUTLAY,1000.0,213,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7141,0441.0421,COMMUNITY RECREATION PROGRAMS,SCHOOL BREAK PROGRAMMING CAPITAL EXPENSES,1000.0,213,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7142,0130,LEAGUES BEACH,SEASONAL SALARIES,67000.0,214,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7142,0131,LEAGUES BEACH,SPRING SOFTBALL,0.0,214,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7142,0220,LEAGUES BEACH,BEACH.EQUIPMENT,0.0,214,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7142,0403,LEAGUES BEACH,BEACH.PRINTINGSTATIONERY,950.0,214,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7142,0409,LEAGUES BEACH,BEACH.BUILDINGIMPROVEMENTS,5000.0,214,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7142,0410,LEAGUES BEACH,BEACH SUPPLIES,6500.0,214,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7142,0411,LEAGUES BEACH,MATERIALS,2000.0,214,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7142,0415,LEAGUES BEACH,UTILITIES WATER,40000.0,214,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7142,0416,LEAGUES BEACH,LANZA FIELD LIGHTS,0.0,214,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7142,0420,LEAGUES BEACH,BUILDING MAINTENANCE,6000.0,214,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7142,0421,LEAGUES BEACH,CONTRACT SERVICES,9750.0,214,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7142,0422,LEAGUES BEACH,FEES,400.0,214,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7143,0130,SPECIAL EVENTS CAMP,SEASONAL,150000.0,215,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7143,0131,SPECIAL EVENTS CAMP,DAY CAMP WATERFRONT,43000.0,215,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7143,0406,SPECIAL EVENTS CAMP,TRAINING CONFERENCE,4000.0,215,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7143,0410,SPECIAL EVENTS CAMP,SUPPLIES,13500.0,215,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7143,0421,SPECIAL EVENTS CAMP,CONTRACT SERVICES,0.0,215,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7143,0422,SPECIAL EVENTS CAMP,FEES,70000.0,215,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7143,0423,SPECIAL EVENTS CAMP,ACSAP FEES,0.0,215,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7144,0120,PARKING BOOTHS,PART-TIME SALARIES,0.0,216,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7144,0403,PARKING BOOTHS,PRINTING STATIONERY,0.0,216,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7144,0410,PARKING BOOTHS,SUPPLIES,0.0,216,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7145,0421,JOINT REC. CONSORTIUM,CONTRACT SERVICES,0.0,217,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7146,0110,MARINE EDUCATION CENTER,MARINE EDUCATION CENTER.PERM. REGULAR PERSONNEL,58224.0,218,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7146,0120,MARINE EDUCATION CENTER,MARINE EDUCATION CENTER.PART- TIME SALARIES,23200.0,218,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7146,0140,MARINE EDUCATION CENTER,MARINE EDUCATION CENTER.OVERTIME,3000.0,218,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7146,0220,MARINE EDUCATION CENTER,MARINE EDUCATION CENTER.OFFICEEQUIPMENT,3500.0,218,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7146,0403,MARINE EDUCATION CENTER,MARINE EDUCATION CENTER.PRINTING STATIONERY,1000.0,218,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7146,0408,MARINE EDUCATION CENTER,"FUEL, OIL LUBRICANTS",960.0,218,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7146,0410,MARINE EDUCATION CENTER,MARINE EDUCATION CENTER.SUPPLIEs,8000.0,218,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7146,0421,MARINE EDUCATION CENTER,MARINE EDUCATION CENTER.CONTRACT SERVICES,14700.0,218,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7180,0130,BEACH,SEASONAL SALARIES BEACH,0.0,220,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7180,0131,BEACH,SEASONAL SALARIES KAYAK LESSONS,0.0,220,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7180,0260,BEACH,FACILITY EQUIPMENT,0.0,220,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7180,0403,BEACH,PRINTING STATIONERY,0.0,220,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7180,0409,BEACH,BUILDING IMPROV.,0.0,220,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7180,0410,BEACH,SUPPLIES,0.0,220,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7180,0411,BEACH,MATERIALS,0.0,220,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7180,0415,BEACH,UTILITIES WATER,0.0,220,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7180,0420,BEACH,BEACH BUILDING MAINTENANCE,0.0,220,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7180,0421,BEACH,CONTRACT SERVICES,0.0,220,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7180,0422,BEACH,FEES,0.0,220,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0110,MARINA DOCKS,PERM.REG PERSONNEL,222571.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0120,MARINA DOCKS,PART - TIME SALARIES,0.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0130,MARINA DOCKS,SEASONAL LABOR,10000.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0140,MARINA DOCKS,MARINA DOCKS.OVERTIME,3000.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0220,MARINA DOCKS,OFFICE EQUIPMENT,600.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0230,MARINA DOCKS,EQUIPMENT TOOLS,5300.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0250,MARINA DOCKS,UNIFORMS,1500.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0256,MARINA DOCKS,RADIO EQUIPMENT,300.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0403,MARINA DOCKS,PRINTING STATIONERY,3000.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0404,MARINA DOCKS,POSTAGE,400.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0405,MARINA DOCKS,MUNI DUES SUBSCRIP,800.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0406,MARINA DOCKS,TRAINING&CONFERENCE,350.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0407,MARINA DOCKS,AUTOMOTIVE REPAIRS,3000.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0408,MARINA DOCKS,"FUEL, OIL LUBRICANTS",1800.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0409,MARINA DOCKS,BUILDING IMPROV.,2200.0,225,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0410,MARINA DOCKS,SUPPLIES,4000.0,226,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0412,MARINA DOCKS,MAPS PRINTS,300.0,226,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0414,MARINA DOCKS,UTILITIES HEATING,4000.0,226,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0415,MARINA DOCKS,UTILITIES WATER,14000.0,226,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0420,MARINA DOCKS,BUILDING MAINTENANCE,1200.0,226,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0421,MARINA DOCKS,CONTRACT SERVICES,9525.0,226,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0435,MARINA DOCKS,MARINE REPAIR STORAGE,6000.0,226,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7230,0437,MARINA DOCKS,FLOATS,8000.0,226,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7317,0130,"YOUTH PROG, - DAY CAMP",DAY CAMP SEASONAL SALARIES,0.0,227,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7317,0131,"YOUTH PROG, - DAY CAMP",DAY CAMP WATERFRONT,0.0,227,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7317,0406,"YOUTH PROG, - DAY CAMP",TRAINING&CONFERENCE,0.0,227,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7317,0410,"YOUTH PROG, - DAY CAMP",SUPPLIES,0.0,227,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7317,0422,"YOUTH PROG, - DAY CAMP",FEES,0.0,227,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7318,0130,YOUTH PROG. - CO-OP CAMP,SEASONAL SALARIES,19000.0,228,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7318,0421,YOUTH PROG. - CO-OP CAMP,YOUTH PROG. CO-OP CAMP.CONTRACTSERVICES,10000.0,228,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7410,0422,EMELIN THEATRE,ANNUAL FEE,14700.0,229,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7510,0210,HISTORIAN,OFFICE FURNITURE,250.0,230,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7510,0406,HISTORIAN,TRAINING&CONFERENCE,350.0,230,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7510,0410,HISTORIAN,SUPPLIES,500.0,230,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7510,0421,HISTORIAN,CONTRACT SERVICES,18000.0,230,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7550,0140,CELEBRATIONS,CELEBRATIONS.OVERTIME,32000.0,231,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7550,0420,CELEBRATIONS,END OF YEAR HOLIDAY PARTY,5000.0,231,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7550,0421,CELEBRATIONS,FIRE INSPECTION DINNER,14000.0,231,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7550,0422,CELEBRATIONS,COLUMBUS DAY,200.0,231,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7550,0423,CELEBRATIONS,MEMORIAL DAY,9375.0,231,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7550,0424,CELEBRATIONS,JULY 4TH FIRE WORKS,60000.0,231,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7550,0425,CELEBRATIONS,PARADES,3000.0,231,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7550,0426,CELEBRATIONS,FLAGS,1800.0,231,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7550,0427,CELEBRATIONS,HOLIDAY DECORATIONS,3500.0,231,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7550,0428,CELEBRATIONS,VETERANS DAY,950.0,231,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,7550,0430,CELEBRATIONS,SUMMER ON THE AVENUE,0.0,231,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8010,0403,BOARD OF APPEALS,PRINTING STATIONERY,750.0,232,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8010,0404,BOARD OF APPEALS,POSTAGE,250.0,232,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8010,0406,BOARD OF APPEALS,TRAINING&CONFERENCE,600.0,232,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8010,0410,BOARD OF APPEALS,SUPPLIES,150.0,232,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8010,0421,BOARD OF APPEALS,CONTRACT SERVICES,2000.0,232,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8010,0423,BOARD OF APPEALS,PUBLIC LEGAL NOTICE,2500.0,232,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8020,0110,PLANNING,PLANNING.PERM.REGULAR PERSONNEL,173491.0,235,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8020,0120,PLANNING,PLANNING.PART-TIME SALARIES,0.0,235,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8020,0140,PLANNING,PLANNING.OVERTIME,5000.0,235,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8020,0210,PLANNING,OFFICE FURNITURE,500.0,235,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8020,0220,PLANNING,OFFICE EQUIPMENT,500.0,235,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8020,0403,PLANNING,PRINTING STATIONERY,500.0,235,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8020,0404,PLANNING,POSTAGE,800.0,235,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8020,0405,PLANNING,MUNI DUES SUBSCRIP,6890.0,235,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8020,0406,PLANNING,TRAINING&CONFERENCE,3840.0,235,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8020,0410,PLANNING,SUPPLIES,700.0,235,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8020,0421,PLANNING,CONTRACT SERVICES,19240.0,235,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8020,0423,PLANNING,PUBLIC LEGAL NOTICE,1200.0,235,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8030,0421,COASTAL ZONE MGT. COMM.,CONTRACT SERVICES,1000.0,236,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8030,0450,COASTAL ZONE MGT. COMM.,MISCELLANEOUS,400.0,236,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8140,0260,STORM WATER MGMT,STORM WATER MGMT.MISCELLANEOUS EQUIPMENT,1000.0,237,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8140,0411,STORM WATER MGMT,STORM WATER MGMT.MATERIALS,2500.0,237,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8140,0421,STORM WATER MGMT,STORM WATER MGMT.CONTRACTSERVICES,40000.0,237,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8160,0110,SANITATION/WASTE COLLECTION,PERM.REG PERSONNEL,1253767.0,238,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8160,0140,SANITATION/WASTE COLLECTION,OVERTIME,119560.0,238,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8160,0250,SANITATION/WASTE COLLECTION,UNIFORMS,15650.0,238,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8160,0260,SANITATION/WASTE COLLECTION,MISC. EQUIPMENT,900.0,238,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8160,0407,SANITATION/WASTE COLLECTION,AUTOMOTIVE REPAIRS,71000.0,238,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8160,0408,SANITATION/WASTE COLLECTION,"FUEL, OIL LUBRICANTS",78000.0,238,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8160,0410,SANITATION/WASTE COLLECTION,SUPPLIES,25300.0,238,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8160,0416,SANITATION/WASTE COLLECTION,UTILITIES- ELECTRIC,2850.0,238,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8160,0420,SANITATION/WASTE COLLECTION,BUILDING MAINTENANCE,1500.0,238,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8160,0421,SANITATION/WASTE COLLECTION,CONTRACT SERVICES,309825.0,238,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8160,0446,SANITATION/WASTE COLLECTION,RECYCLING EXPENSES,103500.0,238,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8170,0110,STREET CLEANING,PERM.REG PERSONNEL,124326.0,239,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8170,0140,STREET CLEANING,OVERTIME,2000.0,239,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8170,0250,STREET CLEANING,UNIFORMS,2000.0,239,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8170,0407,STREET CLEANING,AUTOMOTIVE REPAIRS,14000.0,239,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8170,0408,STREET CLEANING,"FUEL, OIL LUBRICANTS",4800.0,239,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8170,0421,STREET CLEANING,CONTRACT SERVICES,2000.0,239,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8510,0410,COMMUNITY BEAUTIFICATION,COMMITTEE FOR THE ENVIRONMENT,2000.0,240,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8560,0413,SHADE TREES,TREE REFORESTATION,60000.0,241,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8560,0421,SHADE TREES,CONTRACT SERVICES,132000.0,241,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8611,0421,EMERGENCY TENANTS PROTECT,CONTRACT SERVICES,9400.0,242,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8745,0110,STORM FLOOD EMERGENCY RESPONSE,STORM FLOOD EMERGENCY RESPONSE - REG PERSONNEL,52000.0,243,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8745,0260,STORM FLOOD EMERGENCY RESPONSE,MISC. EQUIPMENT,3000.0,243,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8745,0406,STORM FLOOD EMERGENCY RESPONSE,TRAINING CONFERENCE,3000.0,243,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,8745,0421,STORM FLOOD EMERGENCY RESPONSE,CONTRACT SERVICES,0.0,243,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9010,0800,NYS EMPLOYYES RETIREMENT,NYS EMPLOYEES PENSION CONTRIB.,964246.0,244,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9015,0800,POLICE FIRE RETIREMENT,POLICE RETIREMENT CONTRIBUTION,1924597.0,245,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9030,0801,SOCIAL SECURITY,F.LC.A. MEDICARE,1324304.0,246,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9035,0800,MTA TAX,MTA PAYROLL TAX,56000.0,247,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9040,0801,WORKERS' COMPENSATION,WORKERS COMPENSATION.WOKRERS COMPENSATION,35000.0,248,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9040,0803,WORKERS' COMPENSATION,WORKERS COMPENSATION,1172144.0,248,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9045,0805,LIFE INSURANCE,GROUP LIFE INSURANCE,10000.0,249,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9050,0806,UNEMPLOYMENT INSURANCE,UNEMPLOYMENT INSURANCE,51578.0,250,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9055,0803,DISABILITY INSURANCE,DISABILITY INSURANCE,2779.0,251,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9060,0804,HOSPITAL MEDICAL INS.,HOSPITAL MEDICAL INSURANCE,5557500.0,252,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9060,0804.0001,HOSPITAL MEDICAL INS.,MEDICARE REIMBURSEMENT,280000.0,252,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9060,0804.0003,HOSPITAL MEDICAL INS.,PAYMENTS IN- LIEU OF HEALTH INSURANCE,215000.0,252,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9070,0807,DENTAL INSURANCE,DENTAL INSURANCE,128000.0,253,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9075,0808,OPTICAL INSURANCE,OPTICAL INSURANCE,35200.0,254,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9080,0112,OTHER BENEFITS,SICK LEAVE INC. PROGRAM,146000.0,255,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9080,0115,OTHER BENEFITS,VACATION BUYOUT,25000.0,255,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9080,0808,OTHER BENEFITS,OPTICAL/WELFARE FUND,94350.0,255,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9710,0600,SERIAL BONDS,SERIAL BONDS.PRINCIPAL,2350691.0,256,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9710,0700,SERIAL BONDS,SERIAL BONDS. INTEREST,906186.0,256,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9730,0600,BOND ANTICIPATION NOTES,PRINCIPAL,0.0,257,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9730,0700,BOND ANTICIPATION NOTES,INTEREST,0.0,257,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9950,0904,INTERFUND TRANSFERS,TRANSFER CAPITAL FUND,0.0,258,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,A,9950,0930,INTERFUND TRANSFERS,TRANSFER SEWER FUND,0.0,258,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,F,1990,0499,CONTINGENT ACCOUNT,CONTINGENT ACCOUNT,115265.0,275,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,F,8340,0428,HOME COMMUNITY SERVICES,HYDRANT RENTALS,96000.0,275,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,F,9710,0600,SERIAL BONDS,SERIAL BOND PRINCIPAL,684081.0,275,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,F,9710,0700,SERIAL BONDS,INTEREST,255654.0,275,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,F,9730,0600,BOND ANTICIPATION NOTES,PRINCIPAL,0.0,275,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,F,9730,0700,BOND ANTICIPATION NOTES,INTEREST,0.0,276,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,F,9950,0900,INTERFUND TRANSFERS,TRANSFER GENERAL FUND,100000.0,276,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,8120,0110,"",PERM. REGULAR PERSONNEL,225399.0,281,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,8120,0140,"",OVERTIME,0.0,281,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,8120,0250,"",UNIFORMS,2000.0,281,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,8120,0260,"",MISCELLANEOUS EQUIPMENT,4000.0,281,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,8120,0407,"",AUTOMOTIVE REPAIRS,8000.0,281,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,8120,0408,"","FUEL, OIL LUBRICANTS",5000.0,281,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,8120,0411,"",MATERIALS,10000.0,281,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,8120,0416,"",UTILITIES ELECTRIC,275.0,282,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,8120,0421,"",CONTRACT SERVICES,157600.0,282,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,8120,0422,"",PROCESSING FEES,5500.0,282,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,9710,0600,SERIAL BONDS,SERIAL BOND PRINCIPAL,241228.0,282,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,9730,0600,BOND ANTICIPATION NOTES,PRINCIPAL,0.0,282,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,9710,0700,SERIAL BONDS,INTEREST,102687.0,283,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,G,9730,0700,BOND ANTICIPATION NOTES,INTEREST,0.0,283,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+expense,V,9950,0900,INTERFUND TRANSFERS,TRANSFER GENERAL FUND,400000.0,287,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0100,1050,OTHER TAX ITEMS,PRIOR YEARS UNCOLL TAXES,9000.0,261,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0100,1081,OTHER TAX ITEMS,PAYMENTS IN LIEU OF TAXES,49230.0,261,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0100,1090,OTHER TAX ITEMS,INT PENALTIES PROP TAX,216700.0,261,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0110,1113,NON-PROPERTY TAXES,TAX ON HOTEL ROOM OCCUPANCY,25000.0,261,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0110,1120,NON-PROPERTY TAXES,SALES TAX DISTRIBUTION,4400000.0,261,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0110,1131,NON-PROPERTY TAXES,UTILITIES GROSS RECPT TAX,340000.0,261,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0120,1231,DEPARTMENTAL INCOME,CLERK TREASURERS FEES,2600.0,261,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0120,1240,DEPARTMENTAL INCOME,PROJECT ENGINEERING FEES,0.0,261,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0120,1250,DEPARTMENTAL INCOME,BUILDING DEPT MISC FEES,25000.0,261,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0150,1520,PUBLIC SAFETY,POLICE FEES,1000.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0150,1570,PUBLIC SAFETY,ALARM PERMIT FEES,70000.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0150,1590,PUBLIC SAFETY,POLICE TRAFFIC DETAIL REIMBURSEMENT,490000.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0160,1603,HEALTH,VITAL STATISTICS FEES,10200.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1721,TRANSPORTATION,"RR""RESIDENT COMMUTER PERMITS- RESIDENT",190290.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1722,TRANSPORTATION,"NRR""NON- RESIDENT COMMUTER PARKING",62775.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1723,TRANSPORTATION,"GP""OFF-STREETPARKING PERMITS",96670.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1724,TRANSPORTATION,"GPON"" PARKING",0.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1725,TRANSPORTATION,"ON""OVERNIGHTRESIDENT PARKING PERMITS",0.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1726,TRANSPORTATION,"GPI""GENERAL PARKING INDUSTRIAL AREA",0.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1727,TRANSPORTATION,"CV""CONTINENTAL VIEW PARKING",0.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1728,TRANSPORTATION,"RP"" REGATTA AFFORDABLE UNIT PERMITS",0.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1729.0010,TRANSPORTATION,PARKING DAILY,120000.0,262,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1729.0012,TRANSPORTATION,PARKING PERMIT - NON RESIDENT,10000.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1729.0014,TRANSPORTATION,PARKING PERMIT - RESIDENT,12000.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1729.0020,TRANSPORTATION,PARKING SEASONAL PERMIT,24000.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1740,TRANSPORTATION,ON-STREET METER FEES,730000.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1741,TRANSPORTATION,ON-STREET METER KEYS,0.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0170,1742,TRANSPORTATION,PARKING SPOT DINING,20000.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0008,CULTURE RECREATION,BLOCK PARTIES AND OTHER EVENTS,5500.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0010,CULTURE RECREATION,AEROBICS CLASSES,4200.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0020,CULTURE RECREATION,BALLET CLASSES,0.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0030,CULTURE RECREATION,BASKETBALL,2000.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0035,CULTURE RECREATION,BEACH VOLLEYBALL SEASON,26000.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0037,CULTURE RECREATION,BEACH VOLLEYBALL TOURNAMENT,2000.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0041,CULTURE RECREATION,CREATIVE MOVEMENT,0.0,263,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0042,CULTURE RECREATION,DANCE COMBO,0.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0044,CULTURE RECREATION,BEGIN JAZ,0.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0046,CULTURE RECREATION,HIP HOP,0.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0060,CULTURE RECREATION,PARK RENTAL FEES,18000.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0065,CULTURE RECREATION,PAVILION DECK/BEACH TENT RENTAL,25000.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0070,CULTURE RECREATION,FIELD MAINTENANCE FEES,68000.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0075,CULTURE RECREATION,HARBOR ISLAND OUTDOOR CONCERTS,0.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0090,CULTURE RECREATION,BEACH VENDING,1000.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0100,CULTURE RECREATION,SAILING PROGRAM,0.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0110,CULTURE RECREATION,SOCCER CLINIC,2000.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0120,CULTURE RECREATION,SOFTBALL SUMMER,36000.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0130,CULTURE RECREATION,SOFTBALL FALL,18000.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0140,CULTURE RECREATION,TURKEY TROT,38500.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0141,CULTURE RECREATION,SPOOKTACULAR,0.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0142,CULTURE RECREATION,TREE LIGHTING SOCIAL SPONSORSHIP,2000.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0150,CULTURE RECREATION,YOGA CLASSES,2000.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0160,CULTURE RECREATION,CAMP OUT,2000.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0170,CULTURE RECREATION,ZUMBA,4000.0,264,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0175,CULTURE RECREATION,HAPPY HARBOR PLAY,0.0,265,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0185,CULTURE RECREATION,HI FARMERS MARKET,0.0,265,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0200,CULTURE RECREATION,RECREATION FEES,6000.0,265,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0201,CULTURE RECREATION,MAMARONECK AVE-HARBOR COURT,0.0,265,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0250,CULTURE RECREATION,BOATING LESSONS,0.0,265,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0260,CULTURE RECREATION,KAYAK TOURS,10000.0,265,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2001.0270,CULTURE RECREATION,PADDLE BOARD TOURS,5000.0,265,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2002,CULTURE RECREATION,TENNIS FEES,175000.0,265,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2003,CULTURE RECREATION,DAY CAMP FEES,430000.0,265,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2006,CULTURE RECREATION,MARINE EDUCATION CENTER FEES,10400.0,265,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2025.0010,CULTURE RECREATION,BEACH PERMIT SALES,0.0,265,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2025.0012,CULTURE RECREATION,BEACH - NON RESIDENT FAMILY,8000.0,265,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2025.0013,CULTURE RECREATION,BEACH - NON RESIDENT INDIVIDUAL,3500.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2025.0014,CULTURE RECREATION,BEACH RESIDENT INDIVIDUAL,4500.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2025.0015,CULTURE RECREATION,BEACH PARKING PERMIT - SENIO,2200.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2025.0016,CULTURE RECREATION,BEACH RESIDENT FAMILY,17000.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2025.0020,CULTURE RECREATION,BEACH DAILY SALES,110000.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2041,CULTURE RECREATION,FLOATS,340000.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2042,CULTURE RECREATION,MOORINGS,80000.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2043,CULTURE RECREATION,RAMPS,17000.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0200,2090,CULTURE RECREATION,HARBOR MASTER MISC FEES,28000.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0210,2110,HOME COMMUNITY SERVICES,ZONING BOARD FEES,11000.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0210,2115,HOME COMMUNITY SERVICES,PLANNING BOARD FEES,10000.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0210,2122,HOME COMMUNITY SERVICES,SEWER USER CHARGES,0.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0220,2302,INTERGOVERNMENTAL CHARGES,SNOW REMOVAL SERVICES,31630.0,266,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0220,2374,INTERGOVERNMENTAL CHARGES,SEWER CHARGES,0.0,267,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0220,2386,INTERGOVERNMENTAL CHARGES,TRANSPORT OF PRISONERS,12000.0,267,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0220,2388,INTERGOVERNMENTAL CHARGES,SELECTIVE ENFORCEMENT,7000.0,267,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0220,2389,INTERGOVERNMENTAL CHARGES,BUS SHELTERS,6000.0,267,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0240,2401,USE OF MONEY PROP,INTEREST EARNINGS,2000.0,267,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0240,2410,USE OF MONEY PROP,RENTAL OF PROPERTY LAND,150000.0,267,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0240,2411,USE OF MONEY PROP,RENTAL OF PROPERTY BLDG,0.0,267,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0240,2412.0010,USE OF MONEY PROP,WIRELESS EDGE FLAGPOLE RENTAL,55000.0,267,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0240,2412.0020,USE OF MONEY PROP,FISH BAIT STATION,6840.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0240,2412.0030,USE OF MONEY PROP,306 FAYETTE AVE REALTY-SCC- EASEMENT,3993.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0240,2412.0040,USE OF MONEY PROP,CAMATONE- HALSTEAD AVE,8400.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0240,2412.0050,USE OF MONEY PROP,AMERICAN TOWERS( GLOBAL TOWERS),98000.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0240,2412.0060,USE OF MONEY PROP,RENTAL OF FIELDS,0.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0240,2412.0070,USE OF MONEY PROP,SHELDRAKE YACHT CLUB,0.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0240,2412.0080,USE OF MONEY PROP,KEEPS PAVILION RENTAL,27500.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0250,2502,LICENSES PERMITS,USE OF STREETS,1400.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0250,2503,LICENSES PERMITS,BUSINESS LICENSES,0.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0250,2504,LICENSES PERMITS,OCCUPATIONAL LICENSES,0.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0250,2540,LICENSES PERMITS,GAMES OF CHANCE LICENSES,0.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0250,2544,LICENSES PERMITS,DOG LICENSES,3000.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0250,2545,LICENSES PERMITS,"LICENSES, OTHER",12000.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0250,2551,LICENSES PERMITS,PUBLIC ASSEMBLY PERMITS,0.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0250,2555,LICENSES PERMITS,BUILDING PERMITS,800000.0,268,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0250,2560,LICENSES PERMITS,STREET OPENING PERMITS,85000.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0250,2565,LICENSES PERMITS,ELECTRICAL PERMITS,55000.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0250,2570,LICENSES PERMITS,DUMPING PERMITS,0.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0250,2590,LICENSES PERMITS,"PERMITS, OTHER",95000.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0261,2610,FINES FORFEITURES,FINES FORFEITED BAIL,800000.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0261,2612,FINES FORFEITURES,FALSE ALARM CHARGES,5420.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0265,2651,SALE OF PRPOERTY AND COMP FOR LOSS,RECYCLING SALES,9000.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0265,2652,SALE OF PRPOERTY AND COMP FOR LOSS,SALE OF COMPOST,3000.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0265,2653,SALE OF PRPOERTY AND COMP FOR LOSS,FOOD SCRAP SERVICE FEE,13000.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0265,2655,SALE OF PRPOERTY AND COMP FOR LOSS,"MINOR SALES, OTHER",500.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0265,2665,SALE OF PRPOERTY AND COMP FOR LOSS,SALES OF EQUIPMENT,30000.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0265,2680,SALE OF PRPOERTY AND COMP FOR LOSS,INSURANCE RECOVERIES,275000.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0270,2701,MISCELLANEOUS,REFUND OF PRIOR YRS EXP,15000.0,269,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0270,2710,MISCELLANEOUS,LIBRARY REIMBURSEMENT,791000.0,270,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0270,2750,MISCELLANEOUS,AIM RELATED PAYMENTS,149682.0,270,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0270,2773,MISCELLANEOUS,OTHER UNCLASSIFIED REVS,80750.0,270,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0270,2774,MISCELLANEOUS,CLOSED CAPITAL PROJECTS,0.0,270,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0270,2776,MISCELLANEOUS,DONATIONS OTHER,0.0,270,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0300,3001,STATE AID,REVENUE SHARING,0.0,270,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0300,3005,STATE AID,MORTGAGE TAX,550000.0,270,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0300,3085,STATE AID,NYS DOS,0.0,270,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0300,3315,STATE AID,NAVIGATION ENFORCEMENT,30000.0,270,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0300,3501,STATE AID,CHIPS PROGRAM,301000.0,270,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0300,3820,STATE AID,YOUTH PROGRAMS,9008.0,270,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0300,3840,STATE AID,STATE AID PUBLIC SAFETY,5000.0,270,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0300,3960,STATE AID,EMERGENCY DISASTER ASSIST,0.0,271,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0400,4960,FEDERAL AID,EMERGENCY DISASTER ASSIST,0.0,271,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0500,5031,INTERFUND TRANSFERS,TRANSFER - DEBT SERV FUND,400000.0,271,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0500,5033,INTERFUND TRANSFERS,TRANSFER WATER FUND,100000.0,271,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0570,5731,PROCEEDS FROM BANS,PROCEEDS FROM BAN'S,0.0,271,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,1001,"","",Real property taxes,27521415.0,41,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,A,0599,"","",Appropriated fund balance,600000.0,41,Savings from earlier years,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,F,0240,2401,USE OF MONEY PROP,INTEREST EARNINGS,1000.0,277,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,F,0270,2773,MISCELLANEOUS,OTHER UNCLASSIFIED REVS,1250000.0,277,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,G,0240,2401,USE OF MONEY PROP,INTEREST EARNINGS,100.0,284,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,G,0270,2773,MISCELLANEOUS,OTHER UNCLASSIFIED REVS,560000.0,284,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,G,0500,5030,INTERFUND TRANSFERS,TRANSFER GENERAL FUND,0.0,284,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,G,0599,"","",Appropriated fund balance,201589.0,41,Savings from earlier years,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,V,0240,2401,USE OF MONEY PROP,USE OF MONEY PROPERTY .ANTER EST EARNINGS,1000.0,288,,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf
+revenue,V,0599,"","",Appropriated fund balance,399000.0,41,Savings from earlier years,village-of-mamaroneck_2022-23_adopted_c3df462c.pdf

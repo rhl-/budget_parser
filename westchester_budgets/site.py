@@ -278,7 +278,9 @@ def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) 
     earlier = [p for p in earlier if p.end.month == period.end.month]
     books = [pl.read_csv(root / "municipal" / place / f"{periods[p]}.csv", schema_overrides={"fund": pl.String, "function": pl.String, "object": pl.String}).fill_null("")
              for p in (period, *earlier)]
-    general = pl.col("fund") == general_fund(books[0]["fund"])
+    # Larchmont's older books call the general fund A, its newer ones A1.
+    books = [b.with_columns(general=pl.col("fund") == general_fund(b["fund"])) for b in books]
+    general = pl.col("general")
     spending = [b.filter(pl.col("side") == "expense") for b in books]
     lines = spending[0]
     sums = []
@@ -310,13 +312,19 @@ def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) 
         group["before"] = group["past"][0] if earlier else 0
         group["sections"].sort(key=lambda s: -s["now"])
     totals = [sum(year.values()) for year in sums]
-    files = {r["file"]: r for r in reports if r["place"] == place and r["verified"]}
-    used = lines["file"].unique().to_list()
+    read = [r for r in reports if r["place"] == place and r["verified"]]
+    files = {f: {**r, **copy} for r in read for f, copy in r.get("parts", {}).items()} | {r["file"]: r for r in read}
+    # Some places post a budget as several files, one for each fund. The one with the most general fund spending comes first.
+    used = sorted(books[0]["file"].unique().to_list(), key=lambda f: (-lines.filter(general & (pl.col("file") == f)).height, f))
+    if len(used) > 1:
+        for line in (x for g in ordered for s in g["sections"] for x in s["lines"]):
+            line["url"] = files[line["file"]]["copy"]
     return {**_compared(period, earlier), "total": totals[0], "past_total": totals[1:], "before_total": totals[1] if earlier else 0,
             "others": lines.filter(~general)["amount"].sum(), "groups": with_bars(ordered),
             "count": sum(len(s["lines"]) for g in ordered for s in g["sections"]),
             "revenue": budgeted_revenue(books[0], list(zip(earlier, books[1:])), period),
-            "notes": files[used[0]]["notes"], "url": files[used[0]]["copy"], "source": files[used[0]]["source"]}
+            "notes": list(dict.fromkeys(n for f in used for n in files[f]["notes"])), "url": files[used[0]]["copy"], "source": files[used[0]]["source"],
+            "detail": files[used[0]].get("detail", ""), "parts": [files[f]["copy"] for f in used[1:]]}
 
 
 def revenue_group(line: dict) -> str | None:

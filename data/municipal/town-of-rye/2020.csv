@@ -1,0 +1,214 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,A,1010,0501,Legislative Board,"Council Expenses (4 @ 4,000)",16000.0,5,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1010,0403,Legislative Board,Court Security,1200.0,5,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1010,0418,Legislative Board,Office Supplies,200.0,5,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1010,0425,Legislative Board,Postage,0.0,5,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1010,0469,Legislative Board,Community Events,1500.0,5,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1010,0470,Legislative Board,Printing,0.0,5,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0502,Judicial,Justices (Two),84090.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0503,Judicial,Court Clerk,65020.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0504,Judicial,Assistant Court Clerk,20000.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0504,Judicial,P/T Clerk,20000.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0500,Judicial,Assistants,0.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0510,Judicial,Internal Accounting Support,2400.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0400,Judicial,Training,3800.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0401,Judicial,O/S Court Reporter,24000.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0403,Judicial,Court Security,29600.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0404,Judicial,Bailiff,3000.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0418,Judicial,Office Supplies,2500.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0419,Judicial,Library Costs,7200.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0425,Judicial,Postage,1200.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0427,Judicial,Data Processing,4000.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0428,Judicial,JCAP Grant,2500.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1110,0499,Judicial,Ticket Collection,15500.0,6,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1220,0504,Executive,Supervisor,0.0,7,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1220,0505,Executive,Secretary/Director of Purchasing,73975.0,7,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1220,0506,Executive,Payroll Clerk,47555.0,7,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1220,0507,Executive,Interns,2500.0,7,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1220,0509,Executive,Office Assistant - Automated Systems,31704.0,7,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1220,0418,Executive,Office Supplies,4500.0,7,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1220,0419,Executive,Training,2000.0,7,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1220,0423,Executive,Miscellaneous,4500.0,7,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1220,0425,Executive,Postage,4000.0,7,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1220,0427,Executive,Data Processing,3500.0,7,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1220,0431,Executive,Office Equipment Maintenance,7000.0,7,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1220,0450,Executive,Equipment Rental,0.0,7,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1315,0506,Finance,Comptroller,40657.0,8,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1315,0414,Finance,Business Machine Maint.,500.0,8,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1315,0418,Finance,Office Supplies,0.0,8,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1315,0420,Finance,Library Costs,0.0,8,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1315,0425,Finance,Postage,0.0,8,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1315,0426,Finance,Outside Accountant,48720.0,8,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1315,0427,Finance,Data Processing,2000.0,8,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1315,0495,Finance,Outside Financial Bond Firm,0.0,8,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1315,0496,Finance,Outside Financial Advisor,11375.0,8,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1320,0403,Auditor,Outside Auditor's,24225.0,8,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0508,Tax Collection,Receiver of Taxes,84530.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0510,Tax Collection,Deputy Receiver,65662.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0512,Tax Collection,Assistant,0.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0513,Tax Collection,Assistant - Part Time,30044.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0514,Tax Collection,Assistant,41120.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0515,Tax Collection,Interns,750.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0405,Tax Collection,Tax Bills Printing Costs,17500.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0410,Tax Collection,Internal Accounting Support,0.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0414,Tax Collection,Business Machine Maint.,1200.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0418,Tax Collection,Office Supplies,7500.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0419,Tax Collection,Training,2000.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0421,Tax Collection,Mileage,0.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0424,Tax Collection,Legal Advertising,2000.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0425,Tax Collection,Postage,13500.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0427,Tax Collection,Data Processing,7500.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0429,Tax Collection,Software & License Fees,11500.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1330,0430,Tax Collection,Hardware Upgrades,10000.0,9,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0514,Assessment,Assessor,136486.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0515,Assessment,Real Property Appraiser,84078.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0516,Assessment,Appraisal Technician,59807.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0519,Assessment,Ass't Assessment Clerk,57281.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0520,Assessment,Part Time Assistant Assessment Clerk,27446.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0521,Assessment,Part Time Assistant Assessment Clerk,21136.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0522,Assessment,Interns,2500.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0400,Assessment,Training,5000.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0414,Assessment,Business Machine Maint.,1500.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0418,Assessment,Office Supplies and printing,3500.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0420,Assessment,Library Costs,1350.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0422,Assessment,Membership & Dues,1000.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0421,Assessment,Mileage,2500.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0424,Assessment,Legal Advertising,500.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0425,Assessment,Postage,8500.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0426,Assessment,Tax Mapping,14000.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0427,Assessment,Data Processing,23000.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0429,Assessment,Software,0.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0430,Assessment,Hardware Upgrades,1000.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0460,Assessment,Printing,0.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0475,Assessment,Board of Assessment Review,12600.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0481,Assessment,Annual Valuation Updates,0.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0482,Assessment,Appraisals,0.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1355,0490,Assessment,NYS Disclosure Notices,5500.0,10,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0521,Clerk,Clerk,102800.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0522,Clerk,Deputy Clerk,44913.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0536,Clerk,Part Time Clerk,24835.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0535,Clerk,Deputy Clerk,40000.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0537,Clerk,Interns,1500.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0400,Clerk,Training,1500.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0414,Clerk,Business Machine Maint.,1800.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0418,Clerk,Office Supplies,2600.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0424,Clerk,Legal Advertising,5000.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0425,Clerk,Postage,1200.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0427,Clerk,Data Processing,1500.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0429,Clerk,Software,1700.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0460,Clerk,Printing,500.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1410,0465,Clerk,Preservation-Records,8500.0,11,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1420,0523,Law,Attorney,52839.0,12,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1420,0524,Law,Attorney In Rem,0.0,12,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1420,0418,Law,Office Supplies,500.0,12,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1420,0419,Law,Library Costs,0.0,12,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1420,0424,Law,Legal Advertising,2000.0,12,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1420,0425,Law,Postage,250.0,12,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1420,0427,Law,Data Processing,6000.0,12,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1420,0428,Law,Asst Town Prosecutor,12000.0,12,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1420,0482,Law,Appraisals,60000.0,12,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1420,0495,Law,Other Legal Counsel - Tax Cert/Other,80500.0,12,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1420,0497,Law,In Rem Legal Services,44500.0,12,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1420,0496,Law,Title Searches,6000.0,12,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1450,0000,Elections,County Election Charges,24000.0,13,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1620,0451,Operations of Buildings,Rent to Port Chester,78251.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1620,0431,Operations of Buildings,Office Equipment Maintenance,3500.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1620,0432,Operations of Buildings,Office Maintenance,3000.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1620,0433,Operations of Buildings,General Repairs,8000.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1620,0434,Operations of Buildings,Utilities,13000.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1620,0435,Operations of Buildings,Data Processing Contract,20800.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1620,0436,Operations of Buildings,Office Supplies,2000.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1620,0437,Operations of Buildings,Payroll Processing,8000.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1620,0450,Operations of Buildings,Equipment Rental,9000.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1650,0431,Central Communications,Telephone Communication Costs,20000.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7600,0449,Highway Department,Highway - Bridges Maintenance,5000.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7600,0500,Highway Department,Highway - Superintendent,0.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7600,0400,Highway Department,Highway - School & Fees,0.0,14,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1910,0429,"",Unallocated Insurance,69000.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1920,0430,"",Municipal Dues,3500.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1920,0435,"",WMOA Meeting Host,0.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1920,0436,"",Cyber Security Review,14500.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1930,0000,"",Judgements & Claims,5000.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1950,0433,"",Taxes and Town Property,15000.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1955,0000,"",Revaluation,0.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1960,0000,"",Appraisals,0.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1965,0000,"",Training,1000.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1980,0000,"",Project Coordinator,50000.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1980,0500,"",Project Assistants,21000.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1985,0000,"",Board & Senior Staff Uniforms,2000.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1990,0000,"",Contingency,25000.0,15,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9060,1000,"",Prior Year's Expenses,0.0,15,General government,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9070,0000,"",Miscellaneous,0.0,15,General government,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9080,0000,"",Bad Debt Expense,0.0,15,General government,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0530,Parks,Foreman,41354.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0534,Parks,Park Attendant (Assistant Park Manager),30000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0541,Parks,Park Security,0.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0535,Parks,Park Attendant Mechanic,0.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0540,Parks,Part Time/Seasonal Attendants,75000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0542,Parks,Park Attendants Overtime Pay,0.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0427,Parks,IT Support,20000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0430,Parks,Office Supplies - Park Manager,0.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0433,Parks,Town Property Taxes,15000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0435,Parks,Cemeteries,4000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0438,Parks,Painting,0.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0447,Parks,Lawn Maintenance,45000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0448,Parks,Garden's Maintenance,10000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0449,Parks,General Maintenance,38000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0450,Parks,Utilities,27800.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0451,Parks,Machine and Repairs,2000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0452,Parks,Refuse Removal,10000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0453,Parks,Security System,6000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0454,Parks,Uniforms,4500.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0460,Parks,Road Repair,2500.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0461,Parks,Improvements,0.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0462,Parks,Field Repair,12000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0463,Parks,Sprinkler System,5000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0464,Parks,Defibrillator,950.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0467,Parks,Fuel for Vehicles,1000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0468,Parks,Tree Maintenance,40000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7110,0469,Parks,TOR Capital Improvements,0.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7180,0100,Special Recreational Facilities,Rye Town Park- Operations,50000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7180,0150,Special Recreational Facilities,Rye Town Park- Capital Improvements,50000.0,16,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1966,0000,"",Newsletter & Communications,15000.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1966,"","",LaserFiche Maintenance,9720.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1967,0000,"",Website Support Costs,15000.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1968,0100,"",Intern Program,15000.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1968,0200,"",Community Support,18500.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,1968,0300,"",Committee Support,6000.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7550,0440,Celebrations,Town Celebration Days,7000.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7550,0445,Celebrations,Memorial Day,1500.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7550,0446,Celebrations,Independence Day,1500.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,7550,0447,Celebrations,Columbus Day,1500.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,6510,0430,Veterans Service,Veterans Groups,2000.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,6510,0477,Veterans Service,Veterans Memorial Day Expenses,1500.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,6510,0478,Veterans Service,Veterans Flag Costs,3500.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,6510,0479,Veterans Service,Korean War Monument,5000.0,17,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9000,0801,"",Retirement,165000.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9030,0802,"",Social Security,109241.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9040,0803,"",Workman's Compensation,25000.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9045,0804,"",Life Insurance,5600.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9050,0805,"",Unemployment Insurance,2000.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9055,0806,"",Disability Insurance,1000.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9060,0801,"",Medical and Dental,380000.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9710,6000,"","Serial Bond Principal, 2010 Series",75000.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9710,6001,"","Serial Bond Interest, 2010 Series",1594.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9710,6000,"","Serial Bond Principal, 2017 Series",335000.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9710,6001,"","Serial Bond Interest, 2017 Series",201750.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9950,0000,"",Transfer to Capital Fund,40000.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+expense,A,9730,0000,"",Interest on BAN,123905.0,18,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,0599,"","",Appropriated Fund Balance,390053.0,2,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,1001,"","",Real Estate Taxes,776245.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,1051,"","",Gain on Sale of Property,0.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,1081,"","",P.I.L.O.T.,40000.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,1090,"","",Interest and Penalties,850000.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,1232,"","",Tax Collection Fees,190000.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,1255,"","",Town Clerk Fees,25000.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,2001,"","",Crawford Park Fees,305000.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,2401,"","",Earnings of Investment,75000.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,2412,"","",Rents-Government,0.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,2660,"","",Sale of Real Property and Recovery,350000.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,2610,"","",Fines and Forfeitures,110000.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,2770,"","",Other Revenue,54500.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,3001,"","",State Aid,321516.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,3005,"","",Mortgage Tax,850000.0,3,,town-of-rye_2020_adopted_50d475f2.pdf
+revenue,A,5791,"","",Premium on Bonds,0.0,3,,town-of-rye_2020_adopted_50d475f2.pdf

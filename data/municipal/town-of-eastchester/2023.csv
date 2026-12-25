@@ -1,0 +1,473 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,100,TOWN BOARD,Salaries,63324.0,28,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1010,401,TOWN BOARD,Materials & Supplies,2100.0,28,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1010,402,TOWN BOARD,Assoc. Dues & Meetings,1975.0,28,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1110,100,JUSTICE,Salaries,294567.0,29,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1110,102,JUSTICE,PT Salaries /Seasonal,3000.0,29,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1110,103,JUSTICE,Overtime,36442.0,29,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1110,203,JUSTICE,Small Equipment,0.0,29,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1110,401,JUSTICE,Materials & Supplies,2500.0,29,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1110,402,JUSTICE,Assoc. Dues & Meetings,1750.0,29,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1110,450,JUSTICE,Contractual Services,99000.0,29,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1110,469,JUSTICE,Stenographic Services,0.0,29,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1220,100,SUPERVISOR,Salaries,229663.0,30,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1220,401,SUPERVISOR,Materials & Supplies,3150.0,30,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1315,100,COMPTROLLER,Salaries,221499.0,31,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1315,401,COMPTROLLER,Materials & Supplies,1100.0,31,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1315,402,COMPTROLLER,Assoc. Dues & Meetings,2000.0,31,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1315,450,COMPTROLLER,Contractual Services,21000.0,31,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1315,480,COMPTROLLER,Auditor,78000.0,31,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1325,401,PRINTING,Materials & Supplies,18000.0,32,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1325,414,PRINTING,Maint. & Repairs,550.0,32,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1325,420,PRINTING,Postage,40000.0,32,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1330,100,RECEIVER OF TAXES,Salaries,215052.0,33,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1330,401,RECEIVER OF TAXES,Materials & Supplies,12500.0,33,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1330,402,RECEIVER OF TAXES,Assoc. Dues & Meetings,300.0,33,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1330,450,RECEIVER OF TAXES,Contractual Services,9000.0,33,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1345,100,COMPUTER,Salaries,109819.0,34,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1345,203,COMPUTER,Small Equipment,100000.0,34,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1345,401,COMPUTER,Materials & Supplies,4000.0,34,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1345,402,COMPUTER,Assoc. Dues & Meetings,2000.0,34,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1345,414,COMPUTER,Maint. & Repairs,75000.0,34,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1345,450,COMPUTER,Contractual Services,84760.0,34,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1355,100,ASSESSOR,Salaries,166123.0,35,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1355,102,ASSESSOR,Salaries - P.T./Seasonal,25000.0,35,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1355,401,ASSESSOR,Materials & Supplies,530.0,35,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1355,402,ASSESSOR,Assoc. Dues & Meetings,350.0,35,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1355,430,ASSESSOR,Training,350.0,35,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1355,450,ASSESSOR,Contractual Services,78258.0,35,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1355,452,ASSESSOR,Bd. of Assessment Rev.,4250.0,35,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1410,100,TOWN CLERK,Salaries,219889.0,36,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1410,401,TOWN CLERK,Materials & Supplies,2000.0,36,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1410,402,TOWN CLERK,Assoc. Dues & Meetings,600.0,36,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1410,450,TOWN CLERK,Contractual Services,5150.0,36,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1410,465,TOWN CLERK,Printing & Advertising,7000.0,36,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1410,495,TOWN CLERK,Records Management Prog.,0.0,36,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1420,100,LAW,Salaries,314142.0,37,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1420,401,LAW,Materials & Supplies,24500.0,37,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1420,426,LAW,Tax Lien Foreclosure,500.0,37,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1420,455,LAW,Certiorari Proceedings,30000.0,37,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1420,462,LAW,Legal Expense,80000.0,37,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1450,102,ELECTIONS,Salaries - P.T./Seasonal,4600.0,38,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1450,450,ELECTIONS,Contractual Services,24000.0,38,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1450,463,ELECTIONS,Moving & Storage,4000.0,38,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1650,428,CENTRAL TELEPHONE,Telecommunications,55000.0,39,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,301,SPECIAL ITEMS,Judgements & Claims,0.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,418,SPECIAL ITEMS,Municipal Assoc. Dues,2650.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,422,SPECIAL ITEMS,Programing Materials,0.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,423,SPECIAL ITEMS,Interfund Charges,110000.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,427,SPECIAL ITEMS,Taxes on Town Properties,70000.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,450,SPECIAL ITEMS,Contractual Services,25000.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,461,SPECIAL ITEMS,Labor Negotiations,100000.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,484,SPECIAL ITEMS,C.A.P. Allocation,15852.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,494,SPECIAL ITEMS,EVAC Subsidy,15000.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,499,SPECIAL ITEMS,Contingencies,0.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,502,SPECIAL ITEMS,Unallocated Liability Ins,129347.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,601,SPECIAL ITEMS,Debt Service - Principal,343445.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,603,SPECIAL ITEMS,BAN Principal Expense,0.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,701,SPECIAL ITEMS,Debt Service - Interest,105885.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,702,SPECIAL ITEMS,TAN INTEREST,40000.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1900,703,SPECIAL ITEMS,BAN Interest Expense,0.0,40,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,1980,400,MTA TAX,MTA TAX,15000.0,41,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3310,414,TRAFFIC CONTROL,Maint. & Repairs,15000.0,42,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3310,460,TRAFFIC CONTROL,Signs,17500.0,42,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3320,102,PARKING,PT Salaries /Seasonal,66000.0,43,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3320,103,PARKING,Overtime,1000.0,43,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3320,401,PARKING,Materials & Supplies,4100.0,43,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3320,408,PARKING,Gasoline and Diesel,20000.0,43,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3320,414,PARKING,Maint. & Repairs,10500.0,43,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3325,100,GRAYROCK COMMUTER LOT,Salaries,52099.0,44,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3325,401,GRAYROCK COMMUTER LOT,Materials & Supplies,350.0,44,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3325,406,GRAYROCK COMMUTER LOT,Electricity,3650.0,44,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3325,423,GRAYROCK COMMUTER LOT,Rent,25500.0,44,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3640,401,EMERGENCY CONTROL,Materials & Supplies,3500.0,45,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3640,414,EMERGENCY CONTROL,Maint. & Repairs,5500.0,45,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3640,432,EMERGENCY CONTROL,Travel & Auto,3000.0,45,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,3640,434,EMERGENCY CONTROL,Uniforms & Accessories,6000.0,45,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,5010,100,HIGHWAY SUPERINTENDENT,Salaries,222893.0,46,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6770,100,SENIOR PROGRAMS,Salaries,194807.0,47,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6770,102,SENIOR PROGRAMS,Salaries - P.T./Seasonal,123079.0,47,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6770,401,SENIOR PROGRAMS,Materials & Supplies,2500.0,47,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6770,402,SENIOR PROGRAMS,Assoc. Dues & Meetings,500.0,47,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6770,414,SENIOR PROGRAMS,Maint. & Repairs,4500.0,47,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6770,423,SENIOR PROGRAMS,Rent,6500.0,47,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6770,428,SENIOR PROGRAMS,Telecommunications,5000.0,47,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6770,432,SENIOR PROGRAMS,Travel & Auto,7000.0,47,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6770,456,SENIOR PROGRAMS,Taxi Program for Seniors,6000.0,47,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6770,466,SENIOR PROGRAMS,Recreational Services,10500.0,47,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6872,100,SENIOR NUTRITION PROGRAM,Salaries,226510.0,48,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6872,102,SENIOR NUTRITION PROGRAM,Salaries - P.T./Seasonal,85000.0,48,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6872,401,SENIOR NUTRITION PROGRAM,Materials & Supplies,80000.0,48,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6872,407,SENIOR NUTRITION PROGRAM,Food (subcontracts),160000.0,48,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6872,428,SENIOR NUTRITION PROGRAM,Telecommunications,4000.0,48,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6872,450,SENIOR NUTRITION PROGRAM,Contractual Services,85000.0,48,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6872,466,SENIOR NUTRITION PROGRAM,Recreational Services,10000.0,48,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6910,102,COMMUNITY FUND-SR PROGRAMS,Salaries - P.T./Seasonal,45000.0,49,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6910,401,COMMUNITY FUND-SR PROGRAMS,Materials & Supplies,5000.0,49,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6910,457,COMMUNITY FUND-SR PROGRAMS,Community Affairs,13000.0,49,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,6910,800,COMMUNITY FUND-SR PROGRAMS,Employee Benefits,5000.0,49,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,100,RECREATION,Salaries,263555.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,102,RECREATION,Salaries - P.T./Seasonal,34500.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,103C,RECREATION,OVERTIME-CARNIVAL,0.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,201,RECREATION,Equipment,0.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,401,RECREATION,Materials & Supplies,28000.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,431,RECREATION,Transportation,2000.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,432,RECREATION,Travel & Auto,800.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,450,RECREATION,Contractual Services,60300.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,459,RECREATION,Custodial Services,1050.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,482,RECREATION,Bronxville Vil. Subsidies,2750.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,488,RECREATION,Program for Disabled,28586.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,491,RECREATION,Misc Events,15000.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7140,493,RECREATION,Tuckahoe Prog/Community Sub.,25000.0,50,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7141,102,RECREATION -DAY CAMPS,Salaries - P.T./Seasonal,300000.0,51,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7141,401,RECREATION -DAY CAMPS,Materials & Supplies,20000.0,51,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7141,431,RECREATION -DAY CAMPS,Transportation,125000.0,51,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7141,450,RECREATION -DAY CAMPS,Contractual Services,175000.0,51,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7142,102,RECREATION TEEN SCENE,PT Salaries /Seasonal,12000.0,52,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7142,401,RECREATION TEEN SCENE,Materials & Supplies,2000.0,52,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7142,431,RECREATION TEEN SCENE,Transportation,5000.0,52,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7142,450,RECREATION TEEN SCENE,Contractual Services,9000.0,52,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7150,100,PARKS & BUILDING MAINT.,Salaries,659914.0,53,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7150,102,PARKS & BUILDING MAINT.,Salaries - P.T./Seasonal,24000.0,53,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7150,103,PARKS & BUILDING MAINT.,Overtime,26500.0,53,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7150,201,PARKS & BUILDING MAINT.,Equipment,0.0,53,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7150,203,PARKS & BUILDING MAINT.,Small Equipment,0.0,53,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7150,401,PARKS & BUILDING MAINT.,Materials & Supplies,85000.0,53,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7150,414,PARKS & BUILDING MAINT.,Maint. & Repairs,272000.0,53,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7150,432,PARKS & BUILDING MAINT.,Travel & Auto,18000.0,53,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7150,435,PARKS & BUILDING MAINT.,Utilities,195000.0,53,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,7310,450,YOUTH SERVICES,Contractual Services,0.0,54,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,9000,801,EMPLOYEE BENEFITS,State Retirement,475000.0,55,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,9000,803,EMPLOYEE BENEFITS,Social Security,305000.0,55,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,9000,804,EMPLOYEE BENEFITS,Workers' Compensation,200720.0,55,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,9000,805,EMPLOYEE BENEFITS,Unemployment Insurance,0.0,55,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,A,9000,806,EMPLOYEE BENEFITS,Health & Dental Insurance,1010000.0,55,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,1900,301,SPECIAL ITEMS,Judgements & Claims,15000.0,57,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,1900,489,SPECIAL ITEMS,Housing ETPA,6940.0,57,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,1900,499,SPECIAL ITEMS,Contingencies,0.0,57,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,1900,502,SPECIAL ITEMS,Unallocated Liability Ins,212798.0,57,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,1900,601,SPECIAL ITEMS,Debt Service - Principal,121235.0,57,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,1900,603,SPECIAL ITEMS,BAN Principal Expense,0.0,57,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,1900,701,SPECIAL ITEMS,Debt Service - Interest,19650.0,57,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,1900,703,SPECIAL ITEMS,BAN Interest Expense,0.0,57,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,1980,400,MTA TAX,MTA TAX,25000.0,58,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,2989,422,EDUCATION - D.A.R.E.,Programing Materials,5000.0,59,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,100,POLICE,Salaries,5925167.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,103,POLICE,Overtime,50000.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,103G,POLICE,Police O/T 1.5 Grant,0.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,103P,POLICE,Overtime Private Pay,0.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,104,POLICE,Police Holiday Pay,302202.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,201,POLICE,Equipment,202138.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,203,POLICE,Small Equipment,70000.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,401,POLICE,Materials & Supplies,32000.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,402,POLICE,Assoc. Dues & Meetings,4000.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,408,POLICE,Gasoline,70000.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,412,POLICE,Investigations,2500.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,415,POLICE,Maint. & Repairs - Auto,60000.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,416,POLICE,Maint. & Repairs - Radio,1000.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,423,POLICE,Interfund Charges/Rent,27060.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,428,POLICE,Telecommunications,105000.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,429,POLICE,Towing,25000.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,430,POLICE,Training,35000.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,434,POLICE,Uniforms & Accessories,50000.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,434E,POLICE,UNIFORM-ERU,1800.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3120,498,POLICE,Miscellaneous,40000.0,60,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3121,100,POLICE CIVILIAN,Salaries,83194.0,61,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3121,102,POLICE CIVILIAN,PT Salaries /Seasonal,50000.0,61,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3121,103,POLICE CIVILIAN,Overtime,0.0,61,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3510,450,ANIMAL CONTROL,Contractual Services,11800.0,62,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3620,100,SAFETY INSPECTION,Salaries,337776.0,63,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3620,401,SAFETY INSPECTION,Materials & Supplies,1000.0,63,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3620,402,SAFETY INSPECTION,Assoc. Dues & Meetings,1600.0,63,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3620,414,SAFETY INSPECTION,Maint. & Repairs,3500.0,63,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3620,423,SAFETY INSPECTION,Interfund Charge/ Rent,20609.0,63,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3620,428,SAFETY INSPECTION,Telecommunications,1800.0,63,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3620,432,SAFETY INSPECTION,Travel & Auto,1000.0,63,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3620,458,SAFETY INSPECTION,Consulting Services,125000.0,63,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3640,423,EMERGENCY CONTROL,Interfund Charge/Rent,8684.0,64,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,3640,502,EMERGENCY CONTROL,Liability Insurance,8345.0,64,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,6410,102,CABLE TELEVISION,Salaries - P.T./Seasonal,34000.0,65,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,6410,401,CABLE TELEVISION,Materials & Supplies,1000.0,65,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,6410,450,CABLE TELEVISION,Contractual Services,2000.0,65,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,8010,100,ZONING BOARD OF APPEALS,Salaries,84083.0,66,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,8010,401,ZONING BOARD OF APPEALS,Materials & Supplies,1300.0,66,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,8010,402,ZONING BOARD OF APPEALS,Assoc. Dues & Meetings,500.0,66,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,8010,423,ZONING BOARD OF APPEALS,Interfund Charge/Rent,2861.0,66,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,8010,467,ZONING BOARD OF APPEALS,Secretarial Services,3500.0,66,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,8020,100,PLANNING BOARD,Salaries,126124.0,67,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,8020,401,PLANNING BOARD,Materials & Supplies,1000.0,67,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,8020,402,PLANNING BOARD,Assoc. Dues & Meetings,1800.0,67,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,8020,423,PLANNING BOARD,Interfund Charge/Rent,2861.0,67,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,8020,450,PLANNING BOARD,Contractual Services,8500.0,67,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,8020,458,PLANNING BOARD,Consulting Services,0.0,67,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,8020,467,PLANNING BOARD,Secretarial Services,7400.0,67,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,9000,801,EMPLOYEE BENEFITS,State Retirement,1900000.0,68,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,9000,803,EMPLOYEE BENEFITS,Social Security,525000.0,68,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,9000,804,EMPLOYEE BENEFITS,Workers' Compensation,338715.0,68,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,9000,805,EMPLOYEE BENEFITS,Unemployment Insurance,7500.0,68,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,9000,806,EMPLOYEE BENEFITS,Health & Dental Insurance,2150000.0,68,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,9000,807,EMPLOYEE BENEFITS,Welfare Plan,65205.0,68,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,B,9000,808,EMPLOYEE BENEFITS,Police Pension (Town),1800.0,68,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,100,HIGHWAY - GENERAL REPAIRS,Salaries,1300830.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,102,HIGHWAY - GENERAL REPAIRS,Salaries - P.T./Seasonal,50000.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,103,HIGHWAY - GENERAL REPAIRS,Overtime,95000.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,401,HIGHWAY - GENERAL REPAIRS,Materials & Supplies,80000.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,408,HIGHWAY - GENERAL REPAIRS,Gasoline and Diesel,70000.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,414,HIGHWAY - GENERAL REPAIRS,Maint. & Repairs,25000.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,423,HIGHWAY - GENERAL REPAIRS,Interfund Charge/Rent,8735.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,425,HIGHWAY - GENERAL REPAIRS,Storm Emergencies,30000.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,428,HIGHWAY - GENERAL REPAIRS,Telecommunications,5000.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,432,HIGHWAY - GENERAL REPAIRS,Travel & Auto,1500.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,434,HIGHWAY - GENERAL REPAIRS,Uniforms & Accessories,5750.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,436,HIGHWAY - GENERAL REPAIRS,Utilities & Heating Fuel,65000.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,438,HIGHWAY - GENERAL REPAIRS,Winter Abrasives,145000.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,439,HIGHWAY - GENERAL REPAIRS,CDL License Cost,500.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,450,HIGHWAY - GENERAL REPAIRS,FUEL STATION,11300.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,499,HIGHWAY - GENERAL REPAIRS,Contingencies,0.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5110,502,HIGHWAY - GENERAL REPAIRS,Liability Insurance,216970.0,70,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5112,401,HIGHWAY - PERM. IMPRVMTS.,Materials & Supplies,32000.0,71,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5112,450,HIGHWAY - PERM. IMPRVMTS.,Contractual Services,22000.0,71,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5130,201,HIGHWAY - MACHINERY,Equipment,0.0,72,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5130,203,HIGHWAY - MACHINERY,Small Equipment,5000.0,72,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5130,414,HIGHWAY - MACHINERY,Maint. & Repairs,100000.0,72,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5130,451,HIGHWAY - MACHINERY,Tires,17000.0,72,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,5140,433,HIGHWAY - BRUSH & WEEDS,Tree Purchase & Removal,70000.0,73,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,9000,801,EMPLOYEE BENEFITS,State Retirement,275000.0,74,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,9000,803,EMPLOYEE BENEFITS,Social Security,130000.0,74,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,9000,804,EMPLOYEE BENEFITS,Workers' Compensation,326170.0,74,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,9000,805,EMPLOYEE BENEFITS,Unemployment Insurance,0.0,74,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,9000,806,EMPLOYEE BENEFITS,Health & Dental Insurance,829725.0,74,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,9700,601,HIGHWAY - DEBT SERVICE,Debt Service - Principal,765010.0,75,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,9700,603,HIGHWAY - DEBT SERVICE,BAN Principal Expense,0.0,75,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,9700,701,HIGHWAY - DEBT SERVICE,Debt Service - Interest,296410.0,75,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,9700,703,HIGHWAY - DEBT SERVICE,BAN Interest Expense,0.0,75,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,9950,900,INTERFUND TRANSFERS,Oper. Transfer,0.0,76,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,DB,1980,400,MTA TAX,MTA TAX,6000.0,77,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,1980,400,MTA TAX,MTA TAX,3000.0,79,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3150,102,LOCKER ROOM,Salaries - P.T./Seasonal,42500.0,80,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3150,401,LOCKER ROOM,Materials & Supplies,6250.0,80,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3250,201,BUILDINGS AND MAINTENANCE,Equipment,6500.0,81,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3250,203,BUILDINGS AND MAINTENANCE,Small Equipment,3000.0,81,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3250,401,BUILDINGS AND MAINTENANCE,Materials & Supplies,33000.0,81,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3250,450,BUILDINGS AND MAINTENANCE,Contractual Services,54000.0,81,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3300,102,POOL OPERATIONS,Salaries - P.T./Seasonal,506000.0,82,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3300,201,POOL OPERATIONS,Equipment,5500.0,82,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3300,203,POOL OPERATIONS,Small Equipment,2500.0,82,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3300,401,POOL OPERATIONS,Materials & Supplies,99300.0,82,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3300,450,POOL OPERATIONS,Contractual Services,84640.0,82,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3515,401,GOLF COURSE ADMIN.,Materials & Supplies,11000.0,83,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3515,450,GOLF COURSE ADMIN.,Contractual Services,416839.0,83,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3520,401,GOLF COURSE MAINTENANCE,Materials & Supplies,11500.0,84,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3520,450,GOLF COURSE MAINTENANCE,Contractual Services,1054852.0,84,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,100,ADMINISTRATION,Salaries,107903.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,102,ADMINISTRATION,Salaries - P.T./Seasonal,111550.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,203,ADMINISTRATION,Small Equipment,8000.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,299,ADMINISTRATION,Depreciation Expense,0.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,301,ADMINISTRATION,Judgements & Claims,5000.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,401,ADMINISTRATION,Materials & Supplies,34000.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,423,ADMINISTRATION,Interfund Charge/Rent,32635.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,428,ADMINISTRATION,Telecommunications,7500.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,435,ADMINISTRATION,Utilities,239000.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,450,ADMINISTRATION,Contractual Services,706256.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,480,ADMINISTRATION,Auditor,8000.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,502,ADMINISTRATION,Liability Insurance,125175.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,601,ADMINISTRATION,Principal-Debt Service,78915.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,603,ADMINISTRATION,BAN Principal Expense,0.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,701,ADMINISTRATION,Interest-Debt Service,36460.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,703,ADMINISTRATION,BAN Interest Expense,0.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,803,ADMINISTRATION,Social Security,60000.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,804,ADMINISTRATION,Workers' Compensation Ins,62725.0,85,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,E,3600,805,ADMINISTRATION,Unemployment Insurance,25000.0,86,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,100,LIBRARY,Salaries,843613.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,102,LIBRARY,Salaries - P.T./Seasonal,100000.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,103,LIBRARY,Overtime,7500.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,401,LIBRARY,Materials & Supplies,18500.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,402,LIBRARY,Assoc. Dues & Meetings,2000.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,403,LIBRARY,Digital Collection & Services,30000.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,404,LIBRARY,Bldg. Maint. Supplies,36000.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,406,LIBRARY,Electricity,35000.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,409,LIBRARY,Grounds Impmts - Planting,4250.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,411,LIBRARY,Heating Fuel,20000.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,413,LIBRARY,Library Materials,81000.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,419,LIBRARY,Audio /Visual Materials,12000.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,421,LIBRARY,Printing & Supplies,3000.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,422,LIBRARY,Programing Materials,17000.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,423,LIBRARY,Interfund Charge/Rent,8734.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,428,LIBRARY,Telecommunications,5500.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,437,LIBRARY,Water,3000.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,446,LIBRARY,Automated System Services,75000.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,468,LIBRARY,Service Contracts,26500.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,499,LIBRARY,Contingencies,0.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,7410,502,LIBRARY,Liability Insurance,41725.0,88,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,9000,801,EMPLOYEE BENEFITS,State Retirement,150000.0,89,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,9000,803,EMPLOYEE BENEFITS,Social Security,60000.0,89,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,9000,804,EMPLOYEE BENEFITS,Workers' Compensation,50180.0,89,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,9000,805,EMPLOYEE BENEFITS,Unemployment Insurance,0.0,89,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,9000,806,EMPLOYEE BENEFITS,Health & Dental Insurance,400000.0,89,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,9700,601,HIGHWAY - DEBT SERVICE,Debt Service - Principal,35730.0,90,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,9700,603,HIGHWAY - DEBT SERVICE,BAN Principal Expense,0.0,90,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,9700,701,HIGHWAY - DEBT SERVICE,Debt Service - Interest,7735.0,90,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,L,9700,703,HIGHWAY - DEBT SERVICE,BAN Interest Expense,0.0,90,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,MG,1935,305,GEN. LIABILITY INSURANCE,Insurance Claims,300000.0,92,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,MG,1935,450,GEN. LIABILITY INSURANCE,Contractual Services,15000.0,92,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,MG,1935,462,GEN. LIABILITY INSURANCE,Legal Expense,250000.0,92,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,MG,1935,502,GEN. LIABILITY INSURANCE,Liability Insurance,270000.0,92,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,MW,1930,304,WORKERS' COMPENSATION,Workers' Comp. Claims,825000.0,94,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,MW,1930,450,WORKERS' COMPENSATION,Contractual Services,150000.0,94,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,MW,1930,462,WORKERS' COMPENSATION,Legal Expense,5000.0,94,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,MW,1930,804,WORKERS' COMPENSATION,Workers' Compensation Ins,275000.0,94,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SL,5182,406,STREET LIGHTING,Electricity,200000.0,96,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SL,5182,414,STREET LIGHTING,Maint. & Repairs,10000.0,96,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8160,100,REFUSE AND GARBAGE,Salaries,1215999.0,98,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8160,103,REFUSE AND GARBAGE,Overtime,15000.0,98,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8160,401,REFUSE AND GARBAGE,Materials & Supplies,30000.0,98,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8160,408,REFUSE AND GARBAGE,Gasoline and Diesel,100000.0,98,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8160,410,REFUSE AND GARBAGE,Hauling & Dumping Fees,330000.0,98,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8160,414,REFUSE AND GARBAGE,Maint. & Repairs,100000.0,98,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8160,423,REFUSE AND GARBAGE,Interfund Charge/Rent,9130.0,98,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8160,434,REFUSE AND GARBAGE,Uniforms & Accessories,4250.0,98,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8160,439,REFUSE AND GARBAGE,CDL License Cost,400.0,98,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8160,451,REFUSE AND GARBAGE,Tires,32000.0,98,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8160,499,REFUSE AND GARBAGE,Contingencies,0.0,98,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8160,502,REFUSE AND GARBAGE,Liability Insurance,83450.0,98,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8165,414,RECYCLING,Maint. & Repairs,27000.0,99,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,8165,465,RECYCLING,Printing & Advertising,4500.0,99,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,9000,801,EMPLOYEE BENEFITS,State Retirement,173000.0,100,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,9000,803,EMPLOYEE BENEFITS,Social Security,90000.0,100,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,9000,804,EMPLOYEE BENEFITS,Workers' Compensation,250900.0,100,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,9000,806,EMPLOYEE BENEFITS,Health & Dental Insurance,520740.0,100,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,9700,601,HIGHWAY - DEBT SERVICE,Debt Service - Principal,70420.0,101,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,9700,603,HIGHWAY - DEBT SERVICE,BAN Principal Expense,0.0,101,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,9700,701,HIGHWAY - DEBT SERVICE,Debt Service - Interest,22190.0,101,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,9700,703,HIGHWAY - DEBT SERVICE,BAN Interest Expense,0.0,101,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SR,1980,400,MTA TAX,MTA TAX,4000.0,102,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,8120,100,SANITARY SEWER,Salaries,125371.0,104,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,8120,103,SANITARY SEWER,Overtime,12000.0,104,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,8120,401,SANITARY SEWER,Materials & Supplies,14000.0,104,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,8120,414,SANITARY SEWER,Maint. & Repairs,35000.0,104,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,8120,423,SANITARY SEWER,Interfund Charge/Rent,750.0,104,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,8120,499,SANITARY SEWER,Contingencies,0.0,104,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,8120,502,SANITARY SEWER,Liability Insurance,16690.0,104,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,9000,801,EMPLOYEE BENEFITS,State Retirement,67800.0,105,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,9000,803,EMPLOYEE BENEFITS,Social Security,25000.0,105,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,9000,804,EMPLOYEE BENEFITS,Workers' Compensation,25090.0,105,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,9000,806,EMPLOYEE BENEFITS,Health & Dental Insurance,70000.0,105,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,9700,601,HIGHWAY - DEBT SERVICE,Debt Service - Principal,8955.0,106,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,9700,701,HIGHWAY - DEBT SERVICE,DEBT SERVICE - INTEREST,3330.0,106,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,SS,1980,400,MTA TAX,MTA TAX,700.0,107,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,ST,5650,100,GARTH ROAD PARKING DIST.,Salaries,77377.0,109,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,ST,5650,301,GARTH ROAD PARKING DIST.,Judgements & Claims,7500.0,109,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,ST,5650,401,GARTH ROAD PARKING DIST.,Materials & Supplies,4200.0,109,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,ST,5650,406,GARTH ROAD PARKING DIST.,Electricity,3000.0,109,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,ST,5650,420,GARTH ROAD PARKING DIST.,Postage,1100.0,109,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,ST,5650,423,GARTH ROAD PARKING DIST.,Rent,88740.0,109,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,ST,5650,601,GARTH ROAD PARKING DIST.,Debt Service - Principal,1300.0,109,town-of-eastchester_2023_adopted_39d9513e.pdf
+expense,ST,5650,701,GARTH ROAD PARKING DIST.,Debt Service - Interest,210.0,109,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,0599,"","",Appropriated Fund Balance,1300000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,1001,"","",Real Property Taxes,4010051.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,1081,"","",Paymts. in Lieu of Taxes,20000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,1090,"","",Tax Penalities & Interest,350000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,1255,"","",Town Clerk Fees,215000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,1258,"","",Nutrition-Particpnt. Ctrb,25000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,1720,"","",Parking Fees,500000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,1740,"","",Parking Fees - Lots,15000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,1745,"","",Parking Fees-Grayrock Lot,75000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2001,"","",Recreation Fees - General,136000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2002,"","",Recreation Fees - Camps,750000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2003,"","",Recreation Fees- Teen,25000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2401,"","",Interest Earnings,25000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2410,"","",Rental of Town Hall,112720.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2411,"","",Rental of Incinerator,9131.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2610,"","",Justice Court Revenues,1000000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2611,"","",Forfeited Bail,0.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2675,"","",Gain on Sale of Assets,0.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2680,"","",Insurance Recoveries,0.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2700,"","",Medicare D Reimbursement,5000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2701,"","",Refund of Prior Yr. Exp.,0.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2703,"","",Westchester Cty Election Reimb,20000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2770,"","",Miscellaneous Income,4000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2775,"","",Housekeeping Fees - Aging,5000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,2776,"","",Sr Taxi Program Fees,2000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,3005,"","",State Aid - Mortgage Tax,850000.0,112,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,3785,"","",State Aid - Aging (C/S),29860.0,113,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,3786,"","",State Aid - Aging (SNAP),37914.0,113,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,3790,"","",Community Fund (Aging),44500.0,113,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,3845,"","",State Aid - Recreation,3000.0,113,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,4772,"","",Federal Aid-Aging (IIIB),7247.0,113,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,4782,"","",Federal Aid-Aging (Nutr),72575.0,113,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,4783,"","",Federal Aid-Aging NSIP,17637.0,113,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,A,4785,"","",Federal Disaster Asst.,0.0,113,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,0599,"","",Appropriated Fund Balance,1750000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,1001,"","",Real Property Taxes,7395272.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,1120,"","",Sales Tax Distribution,2750000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,1170,"","",Franchise Fees,425000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,1521,"","",Police Fees,190000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,1522,"","",Police Tow & Impound Fees,35000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,1523,"","",Police-Outside Services Fee,60000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,1560,"","",Safety Inspection Fees,475000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2115,"","",Planning Board Fees,3000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2116,"","",Zoning Board Fees,3500.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2117,"","",Architect Review Board Fees,0.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2401,"","",Interest Earnings,25000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2402,"","",Interest DARE Reserve,0.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2675,"","",Gain on Sale of Assets,0.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2680,"","",Insurance Recoveries,0.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2700,"","",Medicare D Reimbursement,18000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2701,"","",Refund of Prior Yr. Exp.,0.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2704,"","",Donations - D.A.R.E.,5000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2750,"","",AIM Related Payment,0.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2770,"","",Miscellaneous Income,0.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,2772,"","",ETPA,8175.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,3001,"","",State Revenue Sharing,160000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,3389,"","",State Aid-Public Safety,25000.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,B,4785,"","",Federal Disaster Asst.,0.0,114,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,DB,0599,"","",Appropriated Fund Balance,400000.0,115,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,DB,1001,"","",Real Property Taxes,4352900.0,115,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,DB,2301,"","",Snow Removal,20000.0,115,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,DB,2401,"","",Interest Earnings,10000.0,115,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,DB,2560,"","",Street Opening Permits,100000.0,115,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,DB,2675,"","",Gain on Sale of Assets,0.0,115,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,DB,2700,"","",Medicare D Reimbursement,5000.0,115,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,DB,2701,"","",Refund of Prior Yr. Exp.,0.0,115,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,DB,2770,"","",Miscellaneous Income,0.0,115,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,DB,3501,"","",State Aid - CHIPS,97000.0,115,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,DB,4785,"","",Federal Disaster Asst.,0.0,115,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,E,2006,"","",Seasonal Permits,2400000.0,116,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,E,2007,"","",Daily Fees,425000.0,116,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,E,2008,"","",Golf Cart Rentals,340000.0,116,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,E,2009,"","",Restaurant Concession,353000.0,116,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,E,2010,"","",Tennis Bubble,470500.0,116,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,E,2701,"","",Refund of Prior Yr. Exp.,0.0,116,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,E,2770,"","",Miscellaneous Income,0.0,116,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,E,4785,"","",Federal Disaster Asst.,0.0,116,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,L,0599,"","",Appropriated Fund Balance,0.0,117,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,L,1001,"","",Real Property Taxes,2058467.0,117,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,L,2082,"","",Library Fines & Fees,5000.0,117,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,L,2401,"","",Interest Earnings,3500.0,117,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,L,2700,"","",Medicare D Reimbursement,2000.0,117,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,L,2701,"","",Refund of Prior Yr. Exp.,0.0,117,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,L,2770,"","",Miscellaneous Income,0.0,117,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,L,3840,"","",State Aid - Library,5000.0,117,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,MG,1270,"","",Shared Services-Insurance,834500.0,118,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,MG,2401,"","",Interest Income,500.0,118,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,MG,2680,"","",Insurance Recoveries,0.0,118,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,MW,1270,"","",Shared Services-Insurance,1254500.0,119,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,MW,2401,"","",Interest Income,500.0,119,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,MW,2680,"","",Insurance Recoveries,0.0,119,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SL,0599,"","",Appropriated Fund Balance,0.0,120,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SL,1001,"","",Real Property Taxes,209500.0,120,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SL,2401,"","",Interest Earnings,500.0,120,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SR,0599,"","",Appropriated Fund Balance,100000.0,121,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SR,1001,"","",Real Property Taxes,2803979.0,121,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SR,2130,"","",Refuse & Garbage Fees,3500.0,121,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SR,2376,"","",Recycling Charge-Villages,60000.0,121,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SR,2401,"","",Interest Earnings,3500.0,121,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SR,2410,"","",Interfund Revenue,110000.0,121,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SR,2700,"","",Medicare D Reimbursement,2000.0,121,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SR,2770,"","",Miscellaneous Income,0.0,121,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SS,1001,"","",Real Property Taxes,403286.0,122,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SS,2401,"","",Interest Earnings,1000.0,122,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SS,2700,"","",Medicare D Reimbursement,400.0,122,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,ST,1001,"","",Real Property Taxes,183277.0,123,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,ST,2401,"","",Interest Earnings,150.0,123,town-of-eastchester_2023_adopted_39d9513e.pdf
+revenue,SW,1001,"","",Real Property Taxes,0.0,124,town-of-eastchester_2023_adopted_39d9513e.pdf

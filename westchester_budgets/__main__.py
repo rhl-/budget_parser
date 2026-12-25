@@ -253,19 +253,29 @@ def municipal(args) -> int:
 
     with ThreadPoolExecutor(6) as pool:
         jobs = list(pool.map(get, found.to_dicts()))
+    copies = {row["file"]: {"copy": row["copy"], "source": row["source"]} for row, _ in jobs}
     text = scans.with_text([path for row, path in jobs if row["kind"] != "county"], args.files.parent / "scans")
     with ProcessPoolExecutor() as pool:
         results = list(pool.map(_read_municipal, [(row, path, text.get(path)) for row, path in jobs]))
+
+    for result in results:
+        # The other files a year is put together from. Each must be one we list and keep a copy of.
+        parts = {f for t in result.get("tables", {}).values() if "file" in t.columns for f in t["file"].drop_nulls()} - {result["file"]}
+        if missing := sorted(parts - set(copies)):
+            result |= {"verified": False, "tables": {}, "problems": [f"uses files that are not in the list of documents: {', '.join(missing)}"], "problem_count": 1}
+        elif parts:
+            result["parts"] = {f: copies[f] for f in sorted(parts)}
 
     best: dict[tuple, dict] = {}  # revenue and spending can come from separate files
     for result in results:
         for year, lines in result.pop("tables", {}).items():
             own = year == result["budget_year"]  # a year's own book comes before what the next one prints for it
-            for side in lines["side"].unique():
-                part = lines.filter(pl.col("side") == side)
-                if "file" not in part.columns:  # otherwise the reader has put a year together from several files
-                    part = part.with_columns(file=pl.lit(result["file"]))
-                key = (result["place"], year, side)
+            for side, fund in lines.select("side", "fund").unique().rows():  # a scan can hold only some of the funds
+                part = lines.filter((pl.col("side") == side) & (pl.col("fund") == fund))
+                # A reader that puts a year together from several files says which one each line is from.
+                files = pl.col("file").fill_null(result["file"]) if "file" in part.columns else pl.lit(result["file"])
+                part = part.with_columns(file=files)
+                key = (result["place"], year, side, fund)
                 if key not in best or (own, part.height) > (best[key][0], best[key][1].height):
                     best[key] = own, part
     if args.out.exists():
@@ -273,7 +283,7 @@ def municipal(args) -> int:
     args.out.mkdir(parents=True)
     for place, year in sorted({k[:2] for k in best}):
         (args.out / place).mkdir(exist_ok=True)
-        pl.concat(best[k][1] for k in sorted(best) if k[:2] == (place, year)).write_csv(args.out / place / f"{year}.csv")
+        pl.concat((best[k][1] for k in sorted(best) if k[:2] == (place, year)), how="diagonal").write_csv(args.out / place / f"{year}.csv")
     (args.out / "report.json").write_text(json.dumps(results, indent=1) + "\n")
     good = [r for r in results if r["verified"]]
     print(f"{len(results)} adopted budgets, {len(good)} add up")
@@ -560,11 +570,17 @@ def find(args) -> int:
     listing = args.out / "found.csv"
     kept = pl.read_csv(listing, schema_overrides=schema).filter(pl.col("result") == "ok").to_dicts() if listing.exists() else []
     known = {(d["place"], d["url"]) for d in kept}
+    # Budgets on pages the visit does not reach, such as a site's archive.
+    listed = pl.read_csv(args.books, infer_schema=False).to_dicts() if args.books.exists() else []
 
     def visit(site):
         place = site["place"]
         browser = finder.Browser()
         documents, report = finder.explore(site["website"], browser, site["start"])
+        if report["status"] != "refused":
+            linked = {d["url"]: d for d in documents}
+            linked |= {b["url"]: {k: v for k, v in b.items() if k != "place"} for b in listed if b["place"] == place}
+            documents = list(linked.values())
         fresh = [d for d in documents if (place, d["url"]) not in known]
         fresh = finder.save(fresh, args.files / kinds[place], place, browser)
         return [{"place": place, **d} for d in fresh], {"place": place, "website": site["website"], **report, "links": len(documents)}
@@ -862,6 +878,7 @@ def main() -> int:
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--out", type=Path, default=Path("data/documents"))
     p.add_argument("--files", type=Path, default=Path("raw/documents"))
+    p.add_argument("--books", type=Path, default=Path("reference/municipal_books.csv"), help="budgets the visits do not reach")
     p.set_defaults(run=find)
     p = commands.add_parser("contracts", help="list the union contracts each place or union posts")
     p.add_argument("place", nargs="*", help="only these places")

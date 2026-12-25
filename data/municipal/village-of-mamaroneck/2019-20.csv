@@ -1,0 +1,303 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,A,1010,1,BOARD OF TRUSTEES,PERSONAL SERVICES,26656.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1010,4,BOARD OF TRUSTEES,CONTRACTUAL EXPENSE,16900.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1110,1,VILLAGE JUSTICE,PERSONAL SERVICES,431983.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1110,2,VILLAGE JUSTICE,EQUIPMENT CAPITAL OUTLAY,1000.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1110,4,VILLAGE JUSTICE,CONTRACTUAL EXPENSE,48100.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1130,4,TRAFFIC VIOLATIONS BUREAU,CONTRACTUAL EXPENSE,75450.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1210,1,MAYOR,PERSONAL SERVICES,9226.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1210,4,MAYOR,CONTRACTUAL EXPENSE,6100.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1230,1,VILLAGE MANAGER,PERSONAL SERVICES,464450.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1230,2,VILLAGE MANAGER,EQUIPMENT CAPITAL OUTLAY,1000.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1230,4,VILLAGE MANAGER,CONTRACTUAL EXPENSE,207875.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1325,1,CLERK-TREASURER,PERSONAL SERVICES,717181.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1325,2,CLERK-TREASURER,EQUIPMENT CAPITAL OUTLAY,2000.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1325,4,CLERK-TREASURER,CONTRACTUAL EXPENSE,179350.0,44,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1420,1,LAW,PERSONAL SERVICES,33645.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1420,2,LAW,EQUIPMENT CAPITAL OUTLAY,1000.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1420,4,LAW,CONTRACTUAL EXPENSE,535400.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1430,1,PERSONNEL,PERSONAL SERVICES,69000.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1430,2,PERSONNEL,EQUIPMENT CAFITAL OUTLAY,0.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1430,4,PERSONNEL,CONTRACTUAL EXPENSE,0.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1440,1,ENGINEER,PERSONAL SERVICES,163977.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1440,2,ENGINEER,EQUIPMENT CAPITAL OUTLAY,2000.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1440,4,ENGINEER,CONTRACTUAL EXPENSE,161320.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1460,1,RECORDS MANAGEMENT,PERSONAL SERVICES,2500.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1460,4,RECORDS MANAGEMENT,CONTRACTUAL EXPENSE,22600.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1490,1,PUBLIC WORKS ADMIN.,PERSONAL SERVICES,296342.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1490,2,PUBLIC WORKS ADMIN.,EQUIPMENT CAFITAL OUTLAY,4825.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1490,4,PUBLIC WORKS ADMIN.,CONTRACTUAL EXPENSE,63775.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1620,4,PUBLIC SAFETY BUILDING,CONTRACTUAL EXPENSE,79100.0,45,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1621,4,ADMINISTRATIVE OFFICES,CONTRACTUAL EXPENSE,110055.0,46,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1622,1,OPERATION OF BUILDINGS,PERSONAL SERVICES,33982.0,46,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1622,2,OPERATION OF BUILDINGS,EQUIPMENT CAPITAL OUTLAY,900.0,46,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1622,4,OPERATION OF BUILDINGS,CONTRACTUAL EXPENSE,13500.0,46,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1640,1,CENTRAL GARAGE,PERSONAL SERVICES,302159.0,46,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1640,2,CENTRAL GARAGE,EQUIPMENT CAPITAL OUTLAY,9500.0,46,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1640,4,CENTRAL GARAGE,CONTRACTUAL EXPENSE,95600.0,46,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1650,4,CENTRAL COMMUNICATION SYS,CONTRACTUAL EXPENSE,212000.0,46,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1670,4,CENTRAL PRINT. MAILING,CONTRACTUAL EXPENSE,43500.0,46,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1680,1,CENTRAL DATA PROCESSING,PERSONAL SERVICES,96291.0,46,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1680,2,CENTRAL DATA PROCESSING,EQUIPMENT CAPITAL OUTLAY,32000.0,46,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1680,4,CENTRAL DATA PROCESSING,CONTRACTUAL EXPENSE,170225.0,46,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1910,4,UNALLOCATED INSURANCE,CONTRACTUAL EXPENSE,1141849.0,47,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1920,4,MUNICIPAL ASSOC. DUES,CONTRACTUAL EXPENSE,8500.0,47,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1950,4,TAXES VILLAGE PROPERTY,CONTRACTUAL EXPENSE,70800.0,47,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1964,4,REFUND ON REAL PROP. TAX,CONTRACTUAL EXPENSE,350000.0,47,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,1990,9,CONTINGENT ACCOUNT,TRANSFERS,150000.0,47,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3120,1,POLICE DEPT,PERSONAL SERVICES,7572852.0,47,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3120,2,POLICE DEPT,EQUIPMENT CAPITAL OUTLAY,269275.0,47,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3120,4,POLICE DEPT,CONTRACTUAL EXPENSE,356661.0,47,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3150,1,JAIL,PERSONAL SERVICES,2050.0,47,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3150,4,JAIL,CONTRACTUAL EXPENSE,3000.0,47,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3310,1,TRAFFIC CONTROL,PERSONAL SERVICES,77231.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3310,2,TRAFFIC CONTROL,EQUIPMENT CAPITAL OUTLAY,5475.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3310,4,TRAFFIC CONTROL,CONTRACTUAL EXPENSE,58500.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3320,1,ON STREET PARKING,PERSONAL SERVICES,315844.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3320,2,ON STREET PARKING,EQUIPMENT CAPITAL OUTLAY,2900.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3320,4,ON STREET PARKING,CONTRACTUAL EXPENSE,3500.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3321,1,ON STREET METER REPAIR,PERSONAL SERVICES,131934.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3321,2,ON STREET METER REPAIR,EQUIPMENT CAPITAL OUTLAY,4000.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3321,4,ON STREET METER REPAIR,CONTRACTUAL EXPENSE,25000.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3410,1,FIRE DEPARTMENT,PERSONAL SERVICES,57500.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3410,2,FIRE DEPARTMENT,EQUIPMENT CAPITAL OUTLAY,197430.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3410,4,FIRE DEPARTMENT,CONTRACTUAL EXPENSE,594740.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3510,4,CONTROL OF ANIMALS,CONTRACTUAL EXPENSE,29500.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3620,1,SAFETY INSP.-BLDG.,PERSONAL SERVICES,1012373.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3620,2,SAFETY INSP.-BLDG.,EQUIPMENT CAPITAL OUTLAY,5000.0,48,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3620,4,SAFETY INSP.-BLDG.,CONTRACTUAL EXPENSE,96109.0,49,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3621,1,ELECTRICAL DEPARTMENT,PERSONAL SERVICES,89162.0,49,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3621,2,ELECTRICAL DEPARTMENT,EQUIPMENT CAFITAL OUTLAY,1575.0,49,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3621,4,ELECTRICAL DEPARTMENT,CONTRACTUAL EXPENSE,10900.0,49,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3630,2,SAFETY COMMITTEE,EQUIPMENT CAPITAL OUTLAY,500.0,49,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,3630,4,SAFETY COMMITTEE,CONTRACTUAL EXPENSE,5000.0,49,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,4020,1,VITAL STATISTICS,PERSONAL SERVICES,3500.0,49,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,4086,1,INSECT CONTROL,PERSONAL SERVICES,10000.0,49,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,4086,4,INSECT CONTROL,CONTRACTUAL EXFENSE,17000.0,49,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,4210,4,COMMUNITY COUNSELING CTR,CONTRACTUAL EXFENSE,42500.0,49,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,4540,4,AMBULANCE SERVICE,CONTRACTUAL EXPENSE,165000.0,49,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,5110,1,STREET MAINTENANCE,PERSONAL SERVICES,984043.0,49,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,5110,2,STREET MAINTENANCE,EQUIPMENT CAPITAL OUTLAY,15025.0,50,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,5110,4,STREET MAINTENANCE,CONTRACTUAL EXPENSE,141600.0,50,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,5112,2,CHIPS HIGHWAY ASSIST.PROG,EQUIPMENT CAPITAL OUTLAY,237000.0,50,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,5142,1,SNOW REMOVAL,PERSONAL SERVICES,100000.0,50,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,5142,4,SNOW REMOVAL,CONTRACTUAL EXPENSE,177500.0,50,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,5182,4,STREET LIGHTING,CONTRACTUAL EXPENSE,181000.0,50,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,5650,2,OFF STREET PARKING,EQUIPMENT CAPITAL OUTLAY,1000.0,50,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,5650,4,OFF STREET PARKING,CONTRACTUAL EXPENSE,11700.0,50,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,6410,4,PUBLICITY,CONTRACTUAL EXPENSE,3000.0,50,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7010,4,ARTS COUNCIL,CONTRACTUAL EXPENSE,22950.0,50,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7110,1,PARKS DEPARTMENT,PERSONAL SERVICES,802798.0,50,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7110,2,PARKS DEPARTMENT,EQUIPMENT CAPITAL OUTLAY,16500.0,50,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7110,4,PARKS DEPARTMENT,CONTRACTUAL EXPENSE,295400.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7140,1,RECREATION ADMINISTRATION,PERSONAL SERVICES,313690.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7140,2,RECREATION ADMINISTRATION,EQUIPMENT CAPITAL OUTLAY,1500.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7140,4,RECREATION ADMINISTRATION,CONTRACTUAL EXPENSE,50925.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7141,1,COMMUNITY RECREATION PROGRAMS,PERSONAL SERVICES,31400.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7141,4,COMMUNITY RECREATION PROGRAMS,CONTRACTUAL EXPENSE,6500.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7142,1,LEAGUES,PERSONAL SERVICES,28736.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7142,2,LEAGUES,EQUIPMENT CAPITAL OUTLAY,1000.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7142,4,LEAGUES,CONTRACTUAL EXPENSE,60605.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7143,1,SPECIAL EVENTS,PERSONAL SERVICES,10700.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7143,4,SPECIAL EVENTS,CONTRACTUAL EXPENSE,40160.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7144,1,PARKING BOOTHS,PERSONAL SERVICES,25000.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7144,4,PARKING BOOTHS,CONTRACTUAL EXPENSE,4500.0,51,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7145,4,JOINT REC. CONSORTIUM,CONTRACTUAL EXPENSE,6800.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7146,1,MARINE EDUCATION CENTER,PERSONAL SERVICES,83689.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7180,1,BEACH,PERSONAL SERVICES,64000.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7180,2,BEACH,EQUIPMENT CAPITAL OUTLAY,2000.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7180,4,BEACH,CONTRACTUAL EXPENSE,85350.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7230,1,MARINA DOCKS,PERSONAL SERVICES,223330.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7230,2,MARINA DOCKS,EQUIPMENT CAPITAL OUTLAY,12600.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7230,4,MARINA DOCKS,CONTRACTUAL EXPENSE,43650.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7317,1,YOUTH PROG. - DAY CAMP,PERSONAL SERVICES,201525.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7317,4,YOUTH PROG. - DAY CAMP,CONTRACTUAL EXPENSE,95700.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7318,1,YOUTH PROG. - CO-OP CAMP,PERSONAL SERVICES,19000.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7318,4,YOUTH PROG. - CO-OP CAMP,CONTRACTUAL EXPENSE,20000.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7410,4,EMELIN THEATRE,CONTRACTUAL EXPENSE,14700.0,52,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7510,2,HISTORIAN,EQUIPMENT CAPITAL OUTLAY,250.0,53,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7510,4,HISTORIAN,CONTRACTUAL EXFENSE,850.0,53,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,7550,4,CELEBRATIONS,CONTRACTUAL EXFENSE,87825.0,53,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8010,4,BOARD OF APPEALS,CONTRACTUAL EXPENSE,6250.0,53,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8020,4,PLANNING,CONTRACTUAL EXPENSE,8000.0,53,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8030,4,COASTAL ZONE MGT. COMM.,CONTRACTUAL EXPENSE,8400.0,53,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8120,1,SANITARY SEWER SYSTEM,PERSONAL SERVICES,0.0,53,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8120,2,SANITARY SEWER SYSTEM,EQUIPMENT CAPITAL OUTLAY,0.0,53,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8120,4,SANITARY SEWER SYSTEM,CONTRACTUAL EXPENSE,0.0,53,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8140,2,STCRM WATER MGMT,EQUIPMENT CAPITAL OUTLAY,1000.0,53,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8140,4,STCRM WATER MGMT,CONTRACTUAL EXPENSE,117500.0,53,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8160,1,SANITATION/WASTE COLLECTION,PERSONAL SERVICES,1185749.0,54,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8160,2,SANITATION/WASTE COLLECTION,EQUIPMENT CAPITAL OUTLAY,12125.0,54,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8160,4,SANITATION/WASTE COLLECTION,CONTRACTUAL EXPENSE,592525.0,54,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8170,1,STREET CLEANING,PERSONAL SERVICES,157298.0,54,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8170,2,STREET CLEANING,EQUIPMENT CAPITAL OUTLAY,1450.0,54,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8170,4,STREET CLEANING,CONTRACTUAL EXPENSE,19000.0,54,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8510,4,COMMUNITY BEAUTIFICATION,CONTRACTUAL EXPENSE,2000.0,54,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8560,4,SHADE TREES,CONTRACTUAL EXPENSE,134000.0,54,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,8611,4,EMERGENCY TENANTS PROTECT,CONTRACTUAL EXPENSE,6300.0,54,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9010,8,NYS EMPLOYYES RETIREMENT,EMPLOYEE BENEFITS,1057409.0,54,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9015,8,POLICE FIRE RETIREMENT,EMPLOYEE BENEFITS,1460073.0,54,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9030,8,SOCIAL SECURITY,EMPLOYEE BENEFITS,1268833.0,54,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9035,8,MTA TAX,EMPLOYEE BENEFITS,50000.0,55,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9040,8,WORKERS’ COMPENSATION,EMPLOYEE BENEFITS,1258603.0,55,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9045,8,LIFE INSURANCE,EMPLOYEE BENEFITS,8900.0,55,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9050,8,UNEMPLOYMENT INSURANCE,EMPLOYEE BENEFITS,45000.0,55,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9055,8,DISABILITY INSURANCE,EMPLOYEE BENEFITS,3000.0,55,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9060,8,HOSPITAL MEDICAL INS.,EMPLOYEE BENEFITS,5026316.0,55,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9070,8,DENTAL INSURANCE,EMPLOYEE BENEFITS,130000.0,55,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9075,8,OPTICAL INSURANCE,EMPLOYEE BENEFITS,29000.0,55,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9080,8,OTFER BENEFITS,EMPLOYEE BENEFITS,180000.0,55,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9710,6,SERIAL BONDS,PRINCIPAL ON t{ND=BTEDNESS,1790804.0,55,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9710,7,SERIAL BONDS,INTEREST ON IND=BTEDNESS,845659.0,55,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9730,6,BOND ANTICIPATION NOTES,PRINCIPAL ON INDEBTEDNESS,85871.0,56,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9730,7,BOND ANTICIPATION NOTES,INTEREST ON INDEBTEDNESS,69293.0,56,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,A,9950,9,INTERFUND TRANSFERS,TRANSFERS,0.0,56,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,F,8340,0428,HOME COMMUNITY SERVICES,HYDRANT RENTALS,75000.0,67,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,F,9710,0600,SERIAL BONDS,SERIAL BOND PRINCIPAL,279979.0,67,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,F,9710,0700,SERIAL BONDS,INTEREST,136938.0,67,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,F,9730,0600,BOND ANTICIPATION NOTES,PRINCIPAL,0.0,67,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,F,9730,0700,BOND ANTICIPATION NOTES,INTEREST,20461.0,67,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,F,9950,0900,INTERFUND TRANSFERS,TRANSFER GENERAL FUND,50000.0,68,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,8120,0110,SANITARY SEWER SYSTEM,PERM. REGULAR PERSONNEL,160222.0,70,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,8120,0140,SANITARY SEWER SYSTEM,OVERTIME,11000.0,70,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,8120,0250,SANITARY SEWER SYSTEM,UNIFORMS,725.0,70,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,8120,0260,SANITARY SEWER SYSTEM,MISCELLANEOUS EQUIPMENT,7500.0,70,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,8120,0407,SANITARY SEWER SYSTEM,AUTOMOTIVE REPAIRS,8000.0,70,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,8120,0408,SANITARY SEWER SYSTEM,"FUEL, OIL LUBRICANTS",5500.0,70,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,8120,0411,SANITARY SEWER SYSTEM,MATERIALS,6211.0,70,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,8120,0416,SANITARY SEWER SYSTEM,UTILITIES ELECTRIC,275.0,70,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,8120,0421,SANITARY SEWER SYSTEM,CONTRACT SERVICES,77875.0,70,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,1930,0422,"",PRCCESSING FEES,0.0,71,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,8120,0422,SANITARY SEWER SYSTEM,PRCCESSING FEES,5500.0,71,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,9710,0600,SERIAL BONDS,SERIAL BOND PRINCIPAL,179214.0,71,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,9730,0600,BOND ANTICIPATION NOTES,PRINCIPAL,4262.0,71,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,9710,0700,SERIAL BONDS,INTEREST,75534.0,71,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,G,9730,0700,BOND ANTICIPATION NOTES,INTEREST,10081.0,71,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+expense,V,9950,0900,INTERFUND TRANSFERS,TRANSFER GENERAL FUND,160000.0,74,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0100,1050,OTHER TAX ITEMS,PRIOR YEARS UNCOLL TAXES,12500.0,57,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0100,1081,OTHER TAX ITEMS,PAYMENTS IN LIEU OF TAXES,47623.0,57,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0100,1090,OTHER TAX ITEMS,INT PENALTIES PROP TAX,200000.0,57,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0110,1113,NON-PROPERTY TAXES,TAX ON HOTEL ROOM OCCUPANCY,25000.0,57,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0110,1120,NON-PROPERTY TAXES,SALES TAX DISTRIBUTION,3030000.0,57,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0110,1131,NON-PROPERTY TAXES,UTILITIES GROSS RECPT TAX,335000.0,57,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0120,1231,DEPARTMENTAL INCOME,CLERK TREASURERS FEES,3500.0,57,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0120,1240,DEPARTMENTAL INCOME,PROJECT ENGINEERING FEES,0.0,57,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0150,1520,PUBLIC SAFETY,POLICE FEES,1200.0,57,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0150,1570,PUBLIC SAFETY,ALARM PERMIT FEES,70000.0,58,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0150,1590,PUBLIC SAFETY,POLICE TRAFFIC DETAIL REIMBURSEMENT,180000.0,58,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0160,1603,HEALTH,VITAL STATISTICS FEES,10000.0,58,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0170,1721,TRANSPORTATION,"RR""RESIDENT COMMUTER PERMITS- RESIDENT",216000.0,58,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0170,1722,TRANSPORTATION,"NRR""NON- RESIDENT COMMUTER PARKING",50000.0,58,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0170,1723,TRANSPORTATION,"GP""OFF-STREETPARKING PERMITS",45000.0,58,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0170,1724,TRANSPORTATION,"GPON"" PARKING",65000.0,58,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0170,1725,TRANSPORTATION,"ON""OVERNIGHTRESIDENT PARKING PERMITS",3000.0,58,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0170,1726,TRANSPORTATION,"GPI""GENERAL PARKING INDUSTRIAL AREA",5000.0,58,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0170,1727,TRANSPORTATION,"CV""CONTINENTAL VIEW PARKING",7200.0,58,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0170,1728,TRANSPORTATION,"RP"" REGATTA AFFORDABLE UNIT PERMITS",4000.0,58,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0170,1729.0010,TRANSPORTATION,PAR<ING DAILY,115000.0,58,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0170,1729.0020,TRANSPORTATION,PARKING SEASONAL PERMIT,5000.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0170,1740,TRANSPORTATION,ON-STREET METER FEES,800000.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0170,1741,TRANSPORTATION,ON-STREET METER KEYS,5000.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0008,CULTURE RECREATION,BLOCK PARTIES AND OTHER EVENTS,6000.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0010,CULTURE RECREATION,AEROBICS CLASSES,3500.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0020,CULTURE RECREATION,BALLET CLASSES,0.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0030,CULTURE RECREATION,BASKETBALL,2000.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0035,CULTURE RECREATION,BEACH VOLLEYBALL SEASON,40600.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0041,CULTURE RECREATION,CREATIVE MOVEMENT,0.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0042,CULTURE RECREATION,DANCE COMBO,0.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0044,CULTURE RECREATION,BEGIN JAZ,0.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0046,CULTURE RECREATION,HIP HOP,0.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0060,CULTURE RECREATION,PARK RENTAL FEES,10000.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0070,CULTURE RECREATION,FIELD MAINTENANCE FEES,47000.0,59,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0090,CULTURE RECREATION,BEACH VENDING,1000.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0110,CULTURE RECREATION,SOCCER CLINIC,0.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0120,CULTURE RECREATION,SOF BALL SUMMER,31000.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0130,CULTURE RECREATION,SOF BALL FALL,16000.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0140,CULTURE RECREATION,TURKEY TROT,38500.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0141,CULTURE RECREATION,SPOOKTACULAR,500.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0142,CULTURE RECREATION,TREE LIGHTING SOCIAL SPONSORSHIP,600.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0160,CULTURE RECREATION,CAM? OUT,1300.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0175,CULTURE RECREATION,HAPPY HARBOR PLAY,37400.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0200,CULTURE RECREATION,RECREATION FEES,30000.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0201,CULTURE RECREATION,MAMARONECK AVE-HARBOR COURT,0.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0250,CULTURE RECREATION,BOATING LESSONS,0.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2001.0260,CULTURE RECREATION,KAYAK TOURS,4000.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2002,CULTURE RECREATION,TENNIS FEES,40000.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2003,CULTURE RECREATION,DAY CAMP FEES,338000.0,60,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2025.0010,CULTURE RECREATION,BEACH PERMIT SALES,0.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2025.0012,CULTURE RECREATION,BEACH - NON RESIDENT FAMILY,4500.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2025.0013,CULTURE RECREATION,BEACH - NON RESIDENT INDIVIDUAL,3000.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2025.0014,CULTURE RECREATION,BEACH RESIDENT INDIVIDUAL,1150.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2025.0015,CULTURE RECREATION,BEACH PARKING PERMIT - SENIO,1000.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2025.0016,CULTURE RECREATION,BEACH RESIDENT FAMILY,8000.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2025.0020,CULTURE RECREATION,BEACH DAILY SALES,100000.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2041,CULTURE RECREATION,FLOATS,320000.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2042,CULTURE RECREATION,MOORINGS,70000.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2043,CULTURE RECREATION,RAMPS,20000.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0200,2090,CULTURE RECREATION,HARBOR MASTER MISC FEES,5000.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0210,2110,HOME COMMUNITY SERVICES,ZONING BOARD FEES,10000.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0210,2115,HOME COMMUNITY SERVICES,PLANNING BOARD FEES,12000.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0210,2122,HOME COMMUNITY SERVICES,SEWER USER CHARGES,0.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0220,2302,INTERGOVERNMENTAL CHARGES,SNOW REMOVAL SERVICES,29229.0,61,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0220,2374,INTERGOVERNMENTAL CHARGES,SEWER CHARGES,0.0,62,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0220,2386,INTERGOVERNMENTAL CHARGES,TRANSPORT OF PRISONERS,20000.0,62,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0220,2388,INTERGOVERNMENTAL CHARGES,SELECTIVE ENFORCEMENT,10000.0,62,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0220,2389,INTERGOVERNMENTAL CHARGES,BUS SHELTERS,10000.0,62,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0240,2401,USE OF MONEY PROP,INTEREST EARNINGS,40000.0,62,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0240,2410,USE OF MONEY PROP,RENTAL OF PROPERTY LAND,30000.0,62,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0240,2411,USE OF MONEY PROP,RENTAL OF PROPERTY BLDG,0.0,62,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0240,2412.0010,USE OF MONEY PROP,WIRELESS EDGE FLAGPOLE RENTAL,70000.0,62,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0240,2412.0020,USE OF MONEY PROP,FISK BAIT STATION,14700.0,62,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0240,2412.0030,USE OF MONEY PROP,306 FAYETTE AVE REALTY-SCC- EASEMENT,3992.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0240,2412.0040,USE OF MONEY PROP,CAMATONE- HALSTEAD AVE,9600.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0240,2412.0050,USE OF MONEY PROP,AMERICAN TOWERS( GLOBAL TOWERS),110000.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0240,2412.0060,USE OF MONEY PROP,RENTAL OF FIELDS,0.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0240,2412.0070,USE OF MONEY PROP,SHELDRAKE YACHT CLUB,600.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0250,2502,LICENSES PERMITS,USE OF STREETS,5400.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0250,2503,LICENSES PERMITS,BUSINESS LICENSES,0.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0250,2504,LICENSES PERMITS,OCCUPATIONAL LICENSES,0.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0250,2540,LICENSES PERMITS,GAMES OF CHANCE LICENSES,0.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0250,2544,LICENSES PERMITS,DOG LICENSES,4700.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0250,2545,LICENSES PERMITS,"LICENSES, OTHER",6500.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0250,2551,LICENSES PERMITS,PUBLIC ASSEMBLY PERMITS,10000.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0250,2555,LICENSES PERMITS,BUILDING PERMITS,899000.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0250,2560,LICENSES PERMITS,STREET OPENING PERMITS,65000.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0250,2565,LICENSES PERMITS,ELECTRICAL PERMITS,65000.0,63,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0250,2570,LICENSES PERMITS,DUM?ING PERMITS,3000.0,64,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0250,2590,LICENSES PERMITS,"PERMITS, OTHER",90000.0,64,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0261,2610,FINES FORFEITURES,FINES FORFEITED BAIL,1150000.0,64,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0261,2612,FINES FORFEITURES,FALSE ALARM CHARGES,5500.0,64,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0265,2651,SALE OF PRPOERTY AND COMP FOR LOSS,RECYCLING SALES,4000.0,64,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0265,2655,SALE OF PRPOERTY AND COMP FOR LOSS,"MINOR SALES, OTHER",500.0,64,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0265,2665,SALE OF PRPOERTY AND COMP FOR LOSS,SALES OF EQUIPMENT,36000.0,64,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0265,2680,SALE OF PRPOERTY AND COMP FOR LOSS,INSURANCE RECOVERIES,100000.0,64,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0270,2701,MISCELLANEOUS,REFUND OF PRIOR YRS EXP,10000.0,64,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0270,2710,MISCELLANEOUS,LIBRARY REIMBURSEMENT,794225.0,64,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0270,2773,MISCELLANEOUS,OTFER UNCLASSIFIED REVS,135000.0,64,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0270,2774,MISCELLANEOUS,CLOSED CAPITAL PROJECTS,0.0,65,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0270,2776,MISCELLANEOUS,DONATIONS OTHER,0.0,65,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0300,3001,STATE AID,REVENUE SHARING,149682.0,65,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0300,3005,STATE AID,MORTGAGE TAX,450000.0,65,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0300,3085,STATE AID,NYS DOS,0.0,65,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0300,3315,STATE AID,NAVIGATION ENFORCEMENT,30000.0,65,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0300,3501,STATE AID,CHIPS PROGRAM,237000.0,65,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0300,3820,STATE AID,YOUTH PROGRAMS,4000.0,65,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0300,3840,STATE AID,STATE AID PUBLIC SAFETY,2200.0,65,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0300,3960,STATE AID,EMERGENCY DISASTER ASSIST,1000.0,65,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0400,4960,FEDERAL AID,EMERGENCY DISASTER ASSIST,1000.0,65,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0500,5031,INTERFUND TRANSFERS,TRANSFER - DEBT SERV FUND,160000.0,65,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0500,5033,INTERFUND TRANSFERS,TRANSFER WATER FUND,50000.0,66,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0570,5731,PROCEEDS FROM BANS,PROCEEDS FROM BAN'S,0.0,66,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,1001,"","",Real property taxes,25861585.0,41,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,A,0599,"","",Appropriated fund balance,600000.0,41,Savings from earlier years,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,F,0240,2401,USE OF MONEY PROP,INTEREST EARNINGS,2500.0,69,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,F,0270,2773,MISCELLANEOUS,OTHER UNCLASSIFIED REVS,800000.0,69,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,F,0270,2954,MISCELLANEOUS,UNUSED CAPITAL AUTHORIZAT,0.0,69,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,F,0500,5030,INTERFUND TRANSFERS,TRANSFER GENERAL FUND,75000.0,69,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,F,0599,"","",Appropriated fund balance,-315122.0,41,Savings from earlier years,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,G,0240,2401,USE OF MONEY PROP,INTEREST EARNINGS,300.0,73,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,G,0270,2773,MISCELLANEOUS,OTHER UNCLASSIFIED REVS,450000.0,73,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,G,0500,5030,INTERFUND TRANSFERS,TRANSFER GENERAL FUND,283364.0,73,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,G,0599,"","",Appropriated fund balance,-181765.0,41,Savings from earlier years,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,V,0240,2401,USE OF MONEY PROP,USE OF MONEY,2000.0,75,,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf
+revenue,V,0599,"","",Appropriated fund balance,158000.0,41,Savings from earlier years,village-of-mamaroneck_2019-20_adopted_2ebbab43.pdf

@@ -591,6 +591,35 @@ expense,090,1964,60455,"",Tax Certioraris,500.0,90,town-of-bedford_2023_adopted_
 expense,090,5182,60407,"",Electricity,14540.0,90,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,090,5182,60421,"",Contractual Expense,1580.0,90,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,090,9901,60900,"",Transfer to Debt Svc,10632.0,90,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,100,3410,60421,"",Contractual Expense,115644.0,127,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,1910,60421,"",Contractual Expense,31000.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,1980,60447,"",MTA Payroll Tax,225.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,1990,60456,"",Contingency,12939.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,8310,60100,"",Personal Services,65282.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,8310,60101,"",Overtime,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,8310,60123,"",Part-Time Labor,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,8320,60407,"",Electricity,70000.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,8320,60421,"",Contractual Expense,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,8320,60462,"","Licenses, Permits, Fees",0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,8340,60460,"",Leak Detection,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,8340,60508,"",Contract Operations,557291.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,8340,60509,"",Administration,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,9010,60800,"",State Retirement,11835.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,9030,60802,"",Social Security,4032.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,9031,60803,"",Medicare,943.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,9040,60804,"",Worker's Compensation,800.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,9041,60805,"",Safety Program,0.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,9060,60807,"",Health Insurance,16860.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,9063,60810,"",Dental Insurance,1379.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,9760,60732,"",BAN Interest,0.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,9901,60900,"",Transfer to Debt Svc,59850.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,9949,60901,"",Transfer to Capital,0.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,110,9950,60902,"",Transfer to Other Funds,0.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,112,1910,60421,"",Contractual Expense,20000.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,112,9760,60732,"",BAN Interest,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,112,9901,60900,"",Transfer to Debt Svc,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,112,9949,60901,"",Transfer to Capital,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,112,9950,60902,"",Transfer to Other Funds,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,120,2210,60421,"",Contractual Expense,42776.0,97,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,120,2164,60455,"",Tax Certioraris,2000.0,97,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,120,2180,60447,"",MTA Payroll Tax,2698.0,97,town-of-bedford_2023_adopted_be6aaa6f.pdf
@@ -717,35 +746,6 @@ expense,150,9760,60732,"",Bond Anticipation Note Int,0.0,118,town-of-bedford_202
 expense,150,9901,60900,"",Transfer to Debt Svc,12157.0,118,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,150,9949,60901,"",Transfer to Capital,0.0,118,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,150,9950,60902,"",Transfer to Other Funds,0.0,118,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,1910,60421,"",Contractual Expense,31000.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,1980,60447,"",MTA Payroll Tax,225.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,1990,60456,"",Contingency,12939.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,8310,60100,"",Personal Services,65282.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,8310,60101,"",Overtime,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,8310,60123,"",Part-Time Labor,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,8320,60407,"",Electricity,70000.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,8320,60421,"",Contractual Expense,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,8320,60462,"","Licenses, Permits, Fees",0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,8340,60460,"",Leak Detection,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,8340,60508,"",Contract Operations,557291.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,8340,60509,"",Administration,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,9010,60800,"",State Retirement,11835.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,9030,60802,"",Social Security,4032.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,9031,60803,"",Medicare,943.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,9040,60804,"",Worker's Compensation,800.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,9041,60805,"",Safety Program,0.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,9060,60807,"",Health Insurance,16860.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,9063,60810,"",Dental Insurance,1379.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,9760,60732,"",BAN Interest,0.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,9901,60900,"",Transfer to Debt Svc,59850.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,9949,60901,"",Transfer to Capital,0.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,110,9950,60902,"",Transfer to Other Funds,0.0,123,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,112,1910,60421,"",Contractual Expense,20000.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,112,9760,60732,"",BAN Interest,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,112,9901,60900,"",Transfer to Debt Svc,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,112,9949,60901,"",Transfer to Capital,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,112,9950,60902,"",Transfer to Other Funds,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,100,3410,60421,"",Contractual Expense,115644.0,127,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,160,1980,60447,"",MTA Payroll Tax,35.0,129,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,160,4210,60123,"",Part-Time Labor,24296.0,129,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,160,4210,60402,"",Vehicle Expense,450.0,129,town-of-bedford_2023_adopted_be6aaa6f.pdf
@@ -890,9 +890,9 @@ expense,806,9950,60902,"",Transfer to Other Funds,0.0,151,town-of-bedford_2023_a
 expense,807,9710,60644,"",2019 Bond Principal,3648.0,152,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,807,9710,60744,"",2019 Bond Interest,1259.0,152,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,807,9950,60802,"",Transfer to Other Funds,0.0,152,town-of-bedford_2023_adopted_be6aaa6f.pdf
+expense,807,9950,60902,"",Transfer to Other Funds,0.0,153,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,808,9710,60644,"",2019 Bond Principal,8714.81,153,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,808,9710,60744,"",2019 Bond Interest,3007.19,153,town-of-bedford_2023_adopted_be6aaa6f.pdf
-expense,807,9950,60902,"",Transfer to Other Funds,0.0,153,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,809,9710,60644,"",2019 Bond Principal,7904.13,154,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,809,9710,60744,"",2019 Bond Interest,2727.87,154,town-of-bedford_2023_adopted_be6aaa6f.pdf
 expense,809,9950,60902,"",Transfer to Other Funds,0.0,154,town-of-bedford_2023_adopted_be6aaa6f.pdf
@@ -1075,6 +1075,27 @@ revenue,090,1000,41001,"",Real Property Taxes,27152.0,90,town-of-bedford_2023_ad
 revenue,090,1000,42401,"",Interest Earnings,100.0,90,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,090,1000,42701,"",Refund of PY Expense,0.0,90,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,090,1000,45041,"",Interfund Transfer,0.0,90,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,100,1000,41001,"",Real Property Taxes,115644.0,127,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,110,1000,41001,"",Real Property Taxes,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,110,1000,42120,"",Sewer Rents-Inside District,476731.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,110,1000,42127,"",Sewer Ad Velorum,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,110,1000,42128,"",Sewer Interest Penalties,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,110,1000,42143,"",DOCS NYC,355705.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,110,1000,42401,"",Interest Earnings,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,110,1000,42701,"",Refund of PY Expense,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,110,1000,42711,"",Other Financing Sources,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,112,1000,41001,"",Real Property Taxes,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,112,1000,42120,"",Sewer Rents-!nside District,20000.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,112,1000,42121,"",Sewer Rents-Outside District,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,112,1000,42122,"",Sewer Rents-High Usage,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,112,1000,42123,"",Sewer Charges-Tap in Fees,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,112,1000,42124,"",Sewer Charges-Inside District,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,112,1000,42125,"",Sewer Charges-Outside District,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,112,1000,42126,"",Sewer Charges-High Usage,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,112,1000,42128,"",Sewer Interest Penalties,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,112,1000,42401,"",Interest Earnings,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,112,1000,42701,"",Refund of PY Expense,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,112,1000,42711,"",Other Financing Sources,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,120,1000,41001,"",Real Property Taxes,776322.0,95,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,120,1000,41090,"",Penalty Fees,0.0,95,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,120,1000,42140,"",Metered Sales,1726237.0,95,town-of-bedford_2023_adopted_be6aaa6f.pdf
@@ -1132,27 +1153,6 @@ revenue,150,1000,42145,"",Meter Rentals,791.0,117,town-of-bedford_2023_adopted_b
 revenue,150,1000,42148,"",Water Relevy Penalty,25.0,117,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,150,1000,42401,"",Interest Earnings,200.0,117,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,150,1000,45041,"",Interfund Transfer,0.0,117,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,110,1000,41001,"",Real Property Taxes,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,110,1000,42120,"",Sewer Rents-Inside District,476731.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,110,1000,42127,"",Sewer Ad Velorum,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,110,1000,42128,"",Sewer Interest Penalties,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,110,1000,42143,"",DOCS NYC,355705.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,110,1000,42401,"",Interest Earnings,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,110,1000,42701,"",Refund of PY Expense,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,110,1000,42711,"",Other Financing Sources,0.0,122,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,112,1000,41001,"",Real Property Taxes,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,112,1000,42120,"",Sewer Rents-!nside District,20000.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,112,1000,42121,"",Sewer Rents-Outside District,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,112,1000,42122,"",Sewer Rents-High Usage,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,112,1000,42123,"",Sewer Charges-Tap in Fees,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,112,1000,42124,"",Sewer Charges-Inside District,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,112,1000,42125,"",Sewer Charges-Outside District,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,112,1000,42126,"",Sewer Charges-High Usage,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,112,1000,42128,"",Sewer Interest Penalties,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,112,1000,42401,"",Interest Earnings,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,112,1000,42701,"",Refund of PY Expense,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,112,1000,42711,"",Other Financing Sources,0.0,125,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,100,1000,41001,"",Real Property Taxes,115644.0,127,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,160,1000,41681,"",Shared Svcs-Lewisboro,6500.0,129,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,160,1000,41682,"",Shared Svcs-Pound Ridge,13000.0,129,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,160,1000,41683,"",Shared Svcs-Bedford,22000.0,129,town-of-bedford_2023_adopted_be6aaa6f.pdf
@@ -1161,6 +1161,7 @@ revenue,160,1000,45041,"",Interfund Transfer,0.0,129,town-of-bedford_2023_adopte
 revenue,230,1000,41001,"",Real Property Taxes,384206.0,131,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,230,1000,42701,"",Refund of PY Expense,0.0,131,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,230,1000,42773,"",Fly Car Revenue,53000.0,131,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,303,1000,42401,"",Interest Earnings,0.0,148,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,800,1000,42401,"",Interest Earnings,0.0,145,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,800,1000,45030,"",Interfund Transfer-General,1762830.0,145,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,800,1000,45720,"",Refunding Issuance Premium,0.0,145,town-of-bedford_2023_adopted_be6aaa6f.pdf
@@ -1173,7 +1174,6 @@ revenue,801,1000,45721,"",Bond Premium,0.0,146,town-of-bedford_2023_adopted_be6a
 revenue,802,1000,42401,"",Interest Earnings,0.0,147,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,802,1000,45032,"",Interfund Transfer-Consolidate,1299798.0,147,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,802,1000,45721,"",Bond Premium,0.0,147,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,303,1000,42401,"",Interest Earnings,0.0,148,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,803,1000,45033,"",Interfund Transfer-Cedar Downs,4369.0,148,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,804,1000,42401,"",interest Earnings,0.0,149,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,804,1000,45034,"",Interfund Transfer-BVP,94176.0,149,town-of-bedford_2023_adopted_be6aaa6f.pdf
@@ -1187,8 +1187,8 @@ revenue,806,1000,45036,"",Interfund Transfer-KMP,89406.0,151,town-of-bedford_202
 revenue,806,1000,45721,"",Bond Premium,0.0,151,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,807,1000,45042,"",Interfund Transfer-BVL,4907.0,152,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,807,1000,45721,"",Bond Premium,0.0,152,town-of-bedford_2023_adopted_be6aaa6f.pdf
-revenue,808,1000,45043,"",Interfund Transfer-BHL,11722.0,153,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,807,1000,45721,"",Bond Premium,0.0,153,town-of-bedford_2023_adopted_be6aaa6f.pdf
+revenue,808,1000,45043,"",Interfund Transfer-BHL,11722.0,153,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,809,1000,45044,"",Interfund Transfer-KL,10632.0,154,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,809,1000,45721,"",Bond Premium,0.0,154,town-of-bedford_2023_adopted_be6aaa6f.pdf
 revenue,810,1000,42401,"",Interest Earnings,0.0,155,town-of-bedford_2023_adopted_be6aaa6f.pdf

@@ -1,0 +1,100 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,4,Board of Trustees,Contractual Exp.,1500.0,11,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1230,1,Manager,Personal Services,195000.0,11,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1230,4,Manager,Contractual Exp.,5300.0,11,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1320,4,Auditor,Contractual Exp.,36000.0,11,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1325,1,Treasurer,Personal Services,164409.0,12,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1325,4,Treasurer,Contractual Exp.,62110.0,12,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1355,4,Assessment,Contractual Exp.,750.0,12,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1410,1,Clerk,Personal Services,215626.0,12,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1410,4,Clerk,Contractual Exp.,32050.0,12,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1420,4,Law (Village Attorney),Contractual Exp.,80450.0,13,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1430,4,Personnel (Manager),Contractual Exp.,65000.0,13,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1450,4,Elections,Contractual Exp.,7500.0,13,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1620,1,Buildings,Personal Services,546.0,13,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1620,2,Buildings,Equipment,2500.0,13,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1620,4,Buildings,Contractual Exp.,114000.0,13,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1640,1,Central Garage (DPW),Personal Services,90989.0,14,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1640,4,Central Garage (DPW),Contractual Exp.,34100.0,14,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1680,2,Central Data Processing,Equipment,6000.0,14,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1680,4,Central Data Processing,Conctrual Exp.,64750.0,14,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1910,4,Special Items,Insurance,529812.0,14,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1920,4,Special Items,Municipal Dues,7700.0,14,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1930,4,Special Items,Judgments; Claims,25000.0,14,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1950,4,Special Items,Taxes,6000.0,14,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,1990,4,Special Items,Contingencies,60000.0,14,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,3120,1,Police,Personal Services,4784704.0,15,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,3120,2,Police,Equipment,178000.0,15,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,3120,4,Police,Contractual Exp.,208140.0,15,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,3150,1,Jail,Personal Services,2500.0,15,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,3150,4,Jail,Contractual Exp.,300.0,15,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,3410,1,Fire,Personal Services,2590735.0,16,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,3410,2,Fire,Equipment,23770.0,16,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,3410,4,Fire,Contractual Exp.,109636.0,16,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,3510,4,Control of Animals,Contractual Exp.,10000.0,16,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,5110,1,Street Maintenance,Personal Services,141700.0,17,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,5110,4,Street Maintenance,Contractual Exp.,170433.0,17,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,5120,1,Traffic Control (DPW),Personal Services,980.0,17,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,5120,4,Traffic Control (DPW),Contractual Exp.,13206.0,17,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,5142,1,Snow Removal,Personal Services,19292.0,18,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,5142,4,Snow Removal,Contractual Exp.,34000.0,18,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,5182,1,Street Lighting,Personal Services,9865.0,18,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,5182,4,Street Lighting,Contractual Exp.,39531.0,18,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,5410,1,Sidewalk Replacement,Personal Services,1500.0,18,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,5410,2,Sidewalk Replacement,Equipment,2000.0,18,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,5410,4,Sidewalk Replacement,Contractual Exp.,5500.0,18,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,7110,1,Parks,Personal Services,319117.0,19,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,7110,4,Parks,Contractual Exp.,39080.0,19,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,7550,4,Celebrations,Contractual Exp.,2000.0,19,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8010,4,Zoning (Manager),Contractual Exp.,9919.0,19,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8020,1,Code Enforcement,Personal Services,139050.0,19,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8020,4,Code Enforcement,Conctractual Exp.,5100.0,19,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8120,1,Sanitary Sewers,Personal Services,3357.0,20,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8120,4,Sanitary Sewers,Contractual Exp.,65711.0,20,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8140,1,Storm Sewers,Personal Services,3447.0,20,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8140,4,Storm Sewers,Contractual Exp.,67992.0,20,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8160,1,Refuse Collection,Personal Services,479442.0,20,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8160,4,Refuse Collection,Contractual Exp.,54062.0,20,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8161,416,Refuse Disposal,Disposal,70000.0,21,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8170,1,Street Cleaning,Personal Services,71392.0,21,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8170,4,Street Cleaning,Contractual Exp.,44967.0,21,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8560,1,Shade Trees,Personal Services,13384.0,21,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,8560,4,Shade Trees,Contractual Exp.,15758.0,21,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,9010,8,EMPLOYEE BENEFITS,Emp Retirement,222041.0,22,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,9015,8,EMPLOYEE BENEFITS,P & F Retirement,2103948.0,22,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,9030,8,EMPLOYEE BENEFITS,Social Security,632265.0,22,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,9040,8,EMPLOYEE BENEFITS,Workers Comp.,386913.0,22,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,9045,8,EMPLOYEE BENEFITS,Life Insurance,34500.0,22,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,9050,8,EMPLOYEE BENEFITS,Unemployment Ins.,1000.0,22,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,9060,8,EMPLOYEE BENEFITS,Health Insurance,2590162.0,22,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,9188,8,EMPLOYEE BENEFITS,Vision Care,12795.0,22,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,9189,8,EMPLOYEE BENEFITS,Dental Plan,93410.0,22,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+expense,A,9550,9,DEBT SERVICE,Capital Projects Fund,1981800.0,22,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,1090,"","",Penalties,20000.0,23,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,1110,"","",Sales & Use Tax,1350000.0,23,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,1130,"","",Utility receipts tax,162000.0,23,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,1170,"","",CATV franchise fee,128000.0,23,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,1255,"","",Clerk fees,32500.0,23,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,1520,"","",Police fees,35000.0,23,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,1540,"","",Fire fees,6000.0,23,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,1601,"","",Registrars fees,1000.0,23,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2122,"","",Sewer charges,18500.0,23,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2262,"","",Fire protection,2000.0,23,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2302,"","",Snow services,4350.0,23,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2304,"","",Gasoline (Town & School),12000.0,23,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2401,"","",Interest earnings,75000.0,24,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2501,"","",Business licenses,275000.0,24,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2525,"","",Building permits,260000.0,24,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2544,"","",Dog licenses,4000.0,24,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2590,"","",Permits (DPW),28500.0,24,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2610,"","",Fines & forfeitures,50000.0,24,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2650,"","",Scrap & excess,3000.0,24,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2655,"","",Other minor sales,300.0,24,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2680,"","",Insurance recoveries,5000.0,24,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2690,"","",Other compensation,100.0,24,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2701,"","","Refunds, prior years",2000.0,25,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,2770,"","",Other revenue,100.0,25,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,3001,"","",State Aid Rev Sharing,54359.0,25,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,3005,"","",Mortgage tax,165000.0,25,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,3010,"","",State Aid Other,9000.0,25,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf
+revenue,A,3501,"","",Highway aid,150000.0,25,village-of-pelham-manor_2024-25_adopted_08fa704b.pdf

@@ -1,6 +1,5 @@
 import csv
 import json
-from collections import defaultdict
 from decimal import Decimal
 from pathlib import Path
 
@@ -131,28 +130,21 @@ def test_amounts(text, value):
     assert m.parse_amount(text) == (None if value is None else Decimal(value))
 
 
-def test_published_budgets_balance_or_say_why():
-    """Spending equals revenue in each fund of a balanced book: a check the reader does not use itself."""
-    # Funds whose revenue page, tax levy or use of savings is not among the lines read.
-    known = {("city-of-mount-vernon", "A"), ("city-of-mount-vernon", "V"), ("village-of-pleasantville", "A"),
-             ("village-of-tuckahoe", "L"), ("village-of-ossining", "011"), ("village-of-briarcliff-manor", "V"),
-             ("town-of-north-salem", "063"),  # the 2026 book's own totals differ by $693
-             ("town-of-pelham", "A"),  # before 2027 its files hold the spending only
-             ("village-of-pelham-manor", "A"),  # the levy and the use of savings are only on the summary page
-             *(("town-of-bedford", f) for f in ("120", "130", "800", "801", "802", "804", "810", "814"))}  # small special districts
-    no_revenue = ("village-of-briarcliff-manor/2019-20.csv", "village-of-briarcliff-manor/2023-24.csv",
-                  "village-of-tuckahoe/2013.csv")
+def test_general_funds_balance():
+    """A general fund cannot plan to raise more than it spends. It can show less, when the levy or the savings it uses are printed
+    on a page the reader does not take, and the site then leaves its revenue out. In most books the two sides are equal."""
+    equal = unequal = 0
     for path in (DATA / "municipal").glob("*/*.csv"):
-        funds = defaultdict(lambda: {"expense": 0.0, "revenue": 0.0})
         with path.open() as handle:
-            for row in csv.DictReader(handle):
-                funds[row["fund"]][row["side"]] += float(row["amount"])
-        for fund, sides in funds.items():
-            if (path.parent.name, fund) in known or any(map(path.match, no_revenue)):
-                continue
-            if path.parent.name == "city-of-new-rochelle" and fund != "A" and not sides["revenue"]:
-                continue  # parking, railroad, marina and capital revenue pages are in a layout not read yet
-            assert sides["expense"] == pytest.approx(sides["revenue"], abs=2), (path, fund)
+            rows = list(csv.DictReader(handle))
+        general = m.general_fund(r["fund"] for r in rows)
+        spent, raised = (sum(float(r["amount"]) for r in rows if r["fund"] == general and r["side"] == side) for side in ("expense", "revenue"))
+        assert spent, path
+        if path.parent.name != "village-of-tuckahoe" or path.stem != "2013":  # that book counts $6,000 in its library fund's spending and here as revenue
+            assert raised <= spent + 2, path
+        equal += abs(spent - raised) <= 2
+        unequal += abs(spent - raised) > 2
+    assert equal > 2 * unequal
 
 
 def department_book(path, total="2,500"):

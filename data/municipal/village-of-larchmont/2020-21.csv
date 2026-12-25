@@ -1,0 +1,896 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A1,1010,4009,"",Office Supplies,0.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1010,4010,"",Operating Supplies,1600.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1010,4017,"",SeminarsConferencesDu,3600.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1010,4018,"",Miscellaneous,0.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1010,4030,"",PrintgStationery,500.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1010,4035,"",Consultant Services,0.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1010,4135,"",Newsletter,0.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1110,1010,"",Salaries,223037.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1110,1012,"",Emergency Compensation,15000.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1110,2101,"",Office Equipment,0.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1110,4009,"",Office Supplies,200.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1110,4017,"",SeminarsConferencesDu,1000.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1110,4018,"",Miscellaneous,0.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1110,4020,"",Temporary Services,0.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1110,4030,"",PrintgStationery,2000.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1110,4040,"",Law Books,0.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1110,4102,"",Court Steno,10000.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1110,4103,"",Court Interpreter,5000.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1221,1010,"",Salaries,76800.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1221,4017,"",SeminarsConferencesDu,3500.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1221,4018,"",Miscellaneous,0.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1221,4030,"",PrintgStationery,500.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1325,1010,"",Salaries,138000.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1325,1012,"",Emergency Compensation,360.0,20,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1325,2101,"",Office Equipment,0.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1325,4009,"",Office Supplies,500.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1325,4017,"",SeminarsConferencesDu,3000.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1325,4018,"",Miscellaneous,200.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1325,4021,"",Public Notices,0.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1325,4022,"",Bond & Note Expense,5000.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1325,4030,"",PrintgStationery,2000.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1325,4107,"",Independent Audit,40000.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1325,4237,"",Auto Parts & Supplies,0.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1340,1010,"",Salaries,18438.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1340,1012,"",Emergency Compensation,625.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1340,4030,"",PrintgStationery,0.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1345,1010,"",Salaries,0.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1345,1012,"",Emergency Compensation,0.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1345,4021,"",Public Notices,850.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1345,4030,"",PrintgStationery,1500.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1345,4282,"",Subscription Fee,0.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1355,1010,"",Salaries,22765.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1355,1012,"",Emergency Compensation,5000.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1355,4002,"",Service Contracts,1000.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1355,4010,"",Operating Supplies,500.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1355,4018,"",Miscellaneous,0.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1355,4021,"",Public Notices,2000.0,21,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1355,4026,"",Part-Time Clerk,15000.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1355,4030,"",PrintgStationery,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1355,4108,"",Appraisals,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1355,4110,"",Assessment Rolls,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1360,4068,"",Tax Advertising Exp,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1410,1010,"",Salaries,100555.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1410,1012,"",Emergency Compensation,750.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1410,2101,"",Office Equipment,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1410,4009,"",Office Supplies,500.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1410,4017,"",SeminarsConferencesDu,1700.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1410,4018,"",Miscellaneous,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1410,4020,"",Temporary Services,300.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1410,4021,"",Public Notices,500.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1410,4030,"",PrintgStationery,2500.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1410,4042,"","Printing,Decals,Debit C",4000.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1410,4113,"",Records Management,500.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,1010,"",Salaries,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,1012,"",Emergency Compensation,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,2101,"",Office Equipment,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,4018,"",Miscellaneous,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,4019,"",PublicationsSubscripti,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,4030,"",PrintgStationery,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,4040,"",Law Books,0.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,4060,"",Arbitration Fees,1500.0,22,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,4114,"",Professional Services,40000.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,4116,"",Title Searches,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,4117,"",Trial Expense,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,4119,"",Prosecutor Fee,6000.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1420,4120,"",Retainer Fee,75000.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,1010,"",Salaries,44264.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,1012,"",Emergency Compensation,650.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,2101,"",Office Equipment,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,4009,"",Office Supplies,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,4018,"",Miscellaneous,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,4020,"",Temporary Services,2500.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,4021,"",Public Notices,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,4030,"",PrintgStationery,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,4035,"",Consultant Services,2500.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,4056,"",Labor Relations Consult,50000.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,4186,"",Professional Developmen,3000.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,4270,"",Employee Assistance Prg,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1430,4337,"",Employee Evaluation,1500.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,1010,"",Salaries,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,1012,"",Emergency Compensation,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,2101,"",Office Equipment,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,4002,"",Service Contracts,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,4009,"",Office Supplies,200.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,4017,"",SeminarsConferencesDu,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,4018,"",Miscellaneous,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,4019,"",PublicationsSubscripti,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,4020,"",Temporary Services,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,4029,"",Vehicle Repairs,0.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,4030,"",PrintgStationery,200.0,23,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,4035,"",Consultant Services,62000.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1440,4122,"",Blue PrintsMaps,1500.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1450,4018,"",Miscellaneous,800.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1450,4021,"",Public Notices,1000.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1450,4030,"",PrintgStationery,1500.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1450,4130,"",Election Inspectors,2000.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1450,4336,"",Voting Machines Rental,1400.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,1010,"",Salaries,78019.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,1012,"",Emergency Compensation,15000.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,2102,"",Miscellaneous Equipment,5000.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4002,"",Service Contracts,7500.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4003,"",Electricity,28000.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4005,"",Fuel Oil,17000.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4010,"",Operating Supplies,0.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4011,"",Bldg & Grounds Supplies,7500.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4012,"",Bldg & Grds RprsMaint,20000.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4015,"",Electrical Repairs,2500.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4016,"",Plumbing Repairs,2000.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4018,"",Miscellaneous,1500.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4035,"",Consultant Services,0.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4061,"",BoilerOil Tank Svcs,0.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4062,"",Painting,2000.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1620,4063,"",Gas Heat,4500.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,1012,"",Emergency Compensation,0.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,2101,"",Office Equipment,0.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,2102,"",Miscellaneous Equipment,0.0,24,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,4002,"",Service Contracts,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,4003,"",Electricity,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,4005,"",Fuel Oil,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,4008,"",Water,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,4010,"",Operating Supplies,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,4011,"",Bldg & Grounds Supplies,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,4012,"",Bldg & Grds RprsMaint,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,4015,"",Electrical Repairs,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,4016,"",Plumbing Repairs,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,4018,"",Miscellaneous,1200.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1621,4271,"",Rent-Parking Area,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,1010,"",Salaries,82983.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,1012,"",Emergency Compensation,20000.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,2102,"",Miscellaneous Equipment,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4002,"",Service Contracts,3500.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4003,"",Electricity,6000.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4004,"",Gasoline,50000.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4006,"",Diesel Oil,35000.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4012,"",Bldg & Grds RprsMaint,15000.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4018,"",Miscellaneous,500.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4063,"",Gas Heat,10500.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4064,"",Uniform Rental,6000.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4065,"","Oil, Grease, Etc.",5000.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4066,"",Hepatitis Shots,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4242,"",Tires,12000.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4245,"",Equip RepairsParts,30000.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4247,"",Equip Parts,25000.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4248,"",Exterminating,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4255,"",Tools & Operating Suppl,8000.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4257,"",Cellular Phones,0.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1640,4300,"",Safety Equipment,4000.0,25,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1650,2102,"",Miscellaneous Equipment,0.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1650,4001,"",Telephone,25000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1650,4024,"",Telephone Svc,3000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1650,4257,"",Cellular Phones,13500.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1650,4288,"",Reverse Dialer,6650.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1670,2101,"",Office Equipment,0.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1670,4002,"",Service Contracts,10000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1670,4009,"",Office Supplies,7000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1670,4018,"",Miscellaneous,0.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1670,4025,"",Postage,10000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1670,4027,"",Computer Supplies,4000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1670,4051,"",Equipment Rental,4500.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1680,4002,"",Service Contracts,25000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1680,4035,"",Consultant Services,12000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1680,4037,"",Internet Svcs,0.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1680,4101,"",Tax Bill Processing,2000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1680,4136,"",Payroll Processing,22000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1680,4138,"",ParkingScoflaws Violtn,40000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1680,4143,"",Assessment Roll,0.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1680,4391,"",Justice Court Fee,68000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1900,1910,"",Unallocated Insurance,260000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1900,1911,"",3rd Party Administratio,0.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1900,1920,"",Municipal Assoc. Dues,3500.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1900,1930,"",Judgments & Claims,10000.0,26,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1900,1950,"",TaxesAssess Muni Propt,50000.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1900,1955,"",Refund Real Prop Taxes,150000.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1900,1980,"",Prov. For Uncoll. Taxes,0.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,1900,1990,"",Contingent Account,322388.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,2989,4048,"",Operating Expenses,0.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,1010,"",Salaries,3029173.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,1011,"",Salaries - Other,303474.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,1012,"",Emergency Compensation,225000.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,1016,"",Traffic Detail O.T.,0.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,2101,"",Office Equipment,4500.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,2102,"",Miscellaneous Equipment,8500.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,2105,"",Uniforms,18000.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,2122,"",Radios and Pagers,3500.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,2124,"",Detective Equipment,2100.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,2125,"",GunsFirearms Equipment,1000.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,2141,"",Youth Office Equipment,0.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,2301,"",Motor Equipment,0.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,2305,"",Security Camera-Cells,1500.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4002,"",Service Contracts,32500.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4004,"",Gasoline,0.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4009,"",Office Supplies,8000.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4017,"",SeminarsConferencesDu,3500.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4018,"",Miscellaneous,7000.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4020,"",Temporary Services,0.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4027,"",Computer Supplies,2500.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4029,"",Vehicle Repairs,10750.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4030,"",PrintgStationery,5000.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4031,"",Photo Supplies,0.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4034,"",Petty Cash,1000.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4035,"",Consultant Services,0.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4040,"",Law Books,500.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4065,"","Oil, Grease, Etc.",1000.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4066,"",Hepatitis Shots,0.0,27,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4070,"",Crime Prevention,4000.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4071,"",Police SchoolTraining,5000.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4072,"",Recruitment,500.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4073,"",Investigations,3500.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4074,"",D.A.R.E.,0.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4186,"",Professional Developmen,2000.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4187,"",Police Surgeon,0.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4195,"",AmmunitionParts,8000.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4197,"",Teletype Rental,0.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4242,"",Tires,3500.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4244,"",Radio Repairs,3000.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4255,"",Tools & Operating Suppl,5500.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4257,"",Cellular Phones,0.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4274,"",Federal Assets Forfeitu,0.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4290,"",Security Camera Maint,9000.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4292,"",Live Scan-Fingerprintin,3200.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,4294,"",Internal Sec Cameras,0.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3120,9015,"",Police Retirement,795989.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3310,1012,"",Emergency Compensation,0.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3310,2102,"",Miscellaneous Equipment,0.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3310,4010,"",Operating Supplies,1000.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3310,4017,"",SeminarsConferencesDu,0.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3310,4018,"",Miscellaneous,0.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3310,4020,"",Temporary Services,1575.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3310,4030,"",PrintgStationery,0.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3310,4035,"",Consultant Services,0.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3310,4045,"",Traffic Light Repairs,6000.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3310,4067,"",Traffic Sign RepairSup,5000.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3310,4202,"",Street Painting,5000.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,1010,"",Salaries,2062522.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,1012,"",Emergency Compensation,180000.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,1013,"",Emergency CompTraining,30000.0,28,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,2101,"",Office Equipment,1500.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,2105,"",Uniforms,4000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,2107,"",Automotive Equipment,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,2122,"",Radios and Pagers,4000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,2135,"",Firefighting Equipment,7000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,2302,"",Uniforms - Chief,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,2303,"",Turnout Gear,15000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,2304,"",Rescue & Aid Equipment,7000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4002,"",Service Contracts,4000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4004,"",Gasoline,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4006,"",Diesel Oil,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4009,"",Office Supplies,750.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4014,"",Alarm System Repairs,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4017,"",SeminarsConferencesDu,1500.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4018,"",Miscellaneous,500.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4019,"",PublicationsSubscripti,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4027,"",Computer Supplies,1000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4029,"",Vehicle Repairs,25000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4030,"",PrintgStationery,1000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4034,"",Petty Cash,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4065,"","Oil, Grease, Etc.",500.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4066,"",Hepatitis Shots,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4072,"",Recruitment,3000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4075,"",FlaresTraffic Warning,500.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4076,"",Laundry,1500.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4077,"",Retiree Reimbursement,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4079,"",Parades & Functions,1500.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4141,"",Training Program,6500.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4142,"",Annual Inspection Dinne,5000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4166,"",Fire Prevention Program,2000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4186,"",Professional Developmen,750.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4206,"",Administrative Expense,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4230,"",Hydrant Rental,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4244,"",Radio Repairs,3000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4255,"",Tools & Operating Suppl,5000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4256,"",RefillsRecharge,2000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4257,"",Cellular Phones,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4285,"",Scott Pack Maintenance,4500.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4286,"",Physical Exams,2000.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4396,"",Retention,0.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,4400,"",Clean & Maint Trnout Ge,2500.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3410,9015,"",Fire Retirement,487544.0,29,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3510,4204,"",Humane Society,8600.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3510,4394,"",Animal Removal Svcs,7000.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3620,1010,"",Salaries,242397.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3620,1012,"",Emergency Compensation,1000.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3620,2102,"",Miscellaneous Equipment,500.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3620,4009,"",Office Supplies,500.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3620,4017,"",SeminarsConferencesDu,2000.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3620,4018,"",Miscellaneous,0.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3620,4019,"",PublicationsSubscripti,300.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3620,4020,"",Temporary Services,0.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3620,4029,"",Vehicle Repairs,1000.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3620,4030,"",PrintgStationery,1000.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3620,4035,"",Consultant Services,3700.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3620,4080,"",Elevator Inspections,0.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,3640,4048,"",Operating Expenses,0.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,4210,4048,"",Operating Expenses,58000.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5010,1010,"",Salaries,134436.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5010,4017,"",SeminarsConferencesDu,1000.0,30,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,1010,"",Salaries,380302.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,1012,"",Emergency Compensation,64000.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,2101,"",Office Equipment,0.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,2102,"",Miscellaneous Equipment,0.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,2301,"",Motor Equipment,0.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4018,"",Miscellaneous,500.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4043,"",Street Name Signs,1000.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4051,"",Equipment Rental,0.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4081,"",Sea WallsRepairs,500.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4082,"",Guide Rails & Fences,500.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4083,"","Lamps, Barricades, Etc",750.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4084,"",Repaving - Chips,0.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4231,"",Repaving,0.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4232,"",Patching & Sealing,15000.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4249,"",Sand,0.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4254,"",Manhole Adj Rings,1000.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4255,"",Tools & Operating Suppl,1500.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5110,4300,"",Safety Equipment,500.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5142,1012,"",Emergency Compensation,45000.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5142,2102,"",Miscellaneous Equipment,0.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5142,4018,"",Miscellaneous,0.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5142,4051,"",Equipment Rental,0.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5142,4054,"",Meal Allowance,500.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5142,4249,"",Sand,0.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5142,4250,"",Rock Salt,40000.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5142,4253,"",Calcium Chloride,4000.0,31,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5182,1010,"",Salaries,75553.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5182,1012,"",Emergency Compensation,10000.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5182,2102,"",Miscellaneous Equipment,8000.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5182,4003,"",Electricity,100000.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5182,4018,"",Miscellaneous,0.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5182,4085,"","Light Bulbs, Etc",3500.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5182,4201,"",Repairs & Maintenance,1500.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5410,1010,"",Salaries,0.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5410,1012,"",Emergency Compensation,0.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5410,2102,"",Miscellaneous Equipment,0.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5410,4018,"",Miscellaneous,0.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5410,4233,"",Sidewalk Repairs,0.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5410,4234,"",Curbing,0.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,1010,"",Salaries,12780.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,1012,"",Emergency Compensation,1500.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,2102,"",Miscellaneous Equipment,0.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4002,"",Service Contracts,9000.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4003,"",Electricity,23000.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4018,"",Miscellaneous,0.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4035,"",Consultant Services,0.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4041,"",Meter RepairsReplaceme,8000.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4042,"","Printing,Decals,Debit C",0.0,32,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4058,"",Tunnel Maintenance,1000.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4086,"",Parking Signs & Repairs,1000.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4087,"",Rent - MTA - Cab Area,5000.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4088,"",Meters - MTA,24000.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4089,"",Parking Lot Maintenance,2750.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4248,"",Exterminating,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4255,"",Tools & Operating Suppl,500.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,5650,4271,"",Rent-Parking Area,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6772,1010,"",Salaries,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6772,2101,"",Office Equipment,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6772,4001,"",Telephone,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6772,4002,"",Service Contracts,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6772,4028,"",Insurance,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6772,4048,"",Operating Expenses,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6772,4246,"",Bldg Maint & Supplies,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6772,4278,"",Calling Service,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6772,4342,"",Senior Ctr Dir 40%,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6773,1010,"",Salaries,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6773,2107,"",Automotive Equipment,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6773,2301,"",Motor Equipment,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6773,4004,"",Gasoline,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6773,4018,"",Miscellaneous,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6773,4028,"",Insurance,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,6773,4029,"",Vehicle Repairs,0.0,33,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,1010,"",Salaries,277804.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,1012,"",Emergency Compensation,20000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,2102,"",Miscellaneous Equipment,0.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4003,"",Electricity,1750.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4017,"",SeminarsConferencesDu,500.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4018,"",Miscellaneous,36000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4035,"",Consultant Services,0.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4090,"",Clay,0.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4091,"",Top Soil,2000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4092,"","Seed, Fertilizer, Lime",2000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4093,"",Play Equipment,2000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4118,"","Shrubs, Flowers, Etc",2000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4144,"",General Repairs,5000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4255,"",Tools & Operating Suppl,2000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4258,"",Vanderburgh Pk Renovati,0.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4259,"",Pinebrook Pk Renovation,0.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4295,"",Addison Park,0.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4296,"",Constitution Pk,0.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7110,4298,"",Willow Pk Renovation,0.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,1010,"",Salaries,42067.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,1012,"",Emergency Compensation,0.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,1014,"",Salaries TennisPaddle,43000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,2102,"",Miscellaneous Equipment,6000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4001,"",Telephone,500.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4003,"",Electricity,1600.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4005,"",Fuel Oil,4500.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4017,"",SeminarsConferencesDu,0.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4018,"",Miscellaneous,5000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4020,"",Temporary Services,0.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4030,"",PrintgStationery,500.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4044,"",Tennis Court Maintenanc,4000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4094,"",Paddle Tennis Ct Maint.,2000.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4095,"","Bases, Pitchers Bx, Pai",500.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4096,"",Soda Concession,200.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4097,"",Tournaments,750.0,34,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4098,"",Tennis Lessons,0.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4099,"",Paddle Tennis Lessons,1000.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4236,"",Bldg Repairs & Supplies,4000.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4255,"",Tools & Operating Suppl,6000.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4301,"",Five Mile Run,10000.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4355,"",Ragamuffin Parade,2500.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4356,"",Pet Parade,0.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7140,4357,"",Tour D'Larchmont,500.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7270,4018,"",Miscellaneous,0.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7270,4048,"",Operating Expenses,500.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7270,4164,"",Publicity,0.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7270,4302,"",Production,3500.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7270,4305,"",Art ShowExhibits,1500.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7310,1010,"",Salaries,93980.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7310,4001,"",Telephone,500.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7310,4018,"",Miscellaneous,0.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7310,4098,"",Tennis Lessons,0.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7310,4211,"",Yes (Youth Emp Service),0.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7310,4303,"",Day Camp,26000.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7320,1010,"",Salaries,0.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7320,4306,"",Teen Center,0.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7550,4218,"",Fourth of July,2500.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7550,4219,"",Memorial Day,0.0,35,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7989,4208,"",Emelin Theatre,2500.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,7989,4210,"",Summer Theatre,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8010,1012,"",Emergency Compensation,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8010,4017,"",SeminarsConferencesDu,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8010,4020,"",Temporary Services,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8010,4021,"",Public Notices,2250.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8010,4030,"",PrintgStationery,750.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8010,4035,"",Consultant Services,1000.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8010,4307,"",Bulletins,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8020,1012,"",Emergency Compensation,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8020,4017,"",SeminarsConferencesDu,1000.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8020,4018,"",Miscellaneous,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8020,4019,"",PublicationsSubscripti,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8020,4020,"",Temporary Services,4000.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8020,4021,"",Public Notices,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8020,4030,"",PrintgStationery,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8020,4035,"",Consultant Services,5000.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8030,4010,"",Operating Supplies,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8030,4017,"",SeminarsConferencesDu,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8030,4018,"",Miscellaneous,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8030,4019,"",PublicationsSubscripti,0.0,36,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8030,4020,"",Temporary Services,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8030,4023,"",Travel Expenses,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8030,4025,"",Postage,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8030,4030,"",PrintgStationery,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8030,4035,"",Consultant Services,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8040,4048,"",Operating Expenses,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8050,1012,"",Emergency Compensation,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8050,4009,"",Office Supplies,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8050,4020,"",Temporary Services,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8050,4021,"",Public Notices,2500.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8050,4030,"",PrintgStationery,200.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8050,4035,"",Consultant Services,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8120,1010,"",Salaries,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8120,1012,"",Emergency Compensation,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8120,2102,"",Miscellaneous Equipment,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8120,4001,"",Telephone,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8120,4003,"",Electricity,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8120,4018,"",Miscellaneous,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8120,4053,"",Sewer Line Inspection,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8120,4144,"",General Repairs,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8120,4176,"",Equip RentalOperation,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8120,4308,"",Parts & Supplies,0.0,37,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8140,1010,"",Salaries,0.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8140,1012,"",Emergency Compensation,0.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8140,4018,"",Miscellaneous,100.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8140,4035,"",Consultant Services,3000.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8140,4051,"",Equipment Rental,0.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8140,4229,"",Drainage Repairs,6000.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8140,4308,"",Parts & Supplies,1500.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8160,1010,"",Salaries,0.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8160,1012,"",Emergency Compensation,0.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8160,2102,"",Miscellaneous Equipment,0.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8160,4018,"",Miscellaneous,0.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8160,4029,"",Vehicle Repairs,40000.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8160,4242,"",Tires,10000.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8160,4251,"",Disposal Operation,1372397.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8160,4309,"",Litter Containers,800.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8170,1010,"",Salaries,81260.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8170,1012,"",Emergency Compensation,6000.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8170,2102,"",Miscellaneous Equipment,0.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8170,4018,"",Miscellaneous,0.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8170,4308,"",Parts & Supplies,1500.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8170,4310,"",Sweeper Brooms,3500.0,38,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4018,"",Miscellaneous,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4035,"",Consultant Services,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4223,"",Sheldrake Envir Ctr,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4248,"",Exterminating,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4275,"",Composting,50000.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4276,"",Business District,2000.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4279,"",Beautification Committe,3000.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4311,"",Absorbent Boom,1000.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4338,"",Premium River Dredging,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4340,"",Geese Control,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4350,"",LISWIC,500.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4360,"",Quiet Skies,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8510,4365,"",Environmental Committee,1500.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8560,1010,"",Salaries,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8560,1012,"",Emergency Compensation,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8560,2102,"",Miscellaneous Equipment,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8560,4018,"",Miscellaneous,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8560,4035,"",Consultant Services,3000.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8560,4159,"",Tree Spraying,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8560,4176,"",Equip RentalOperation,1000.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8560,4255,"",Tools & Operating Suppl,1200.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8560,4312,"",Shade Trees,12500.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8560,4313,"",Tree Removal,15000.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8560,4314,"",Tree Pruning,3500.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8760,4001,"",COVID 19 EXPENDITURES,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8989,4315,"",Admin Costs - ETPA,2000.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,8989,4316,"",Meals on Wheels,0.0,39,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9000,9010,"",State Retirement,466917.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9000,9015,"",PoliceFire Retirement,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9000,9025,"",Local Police Pension Fd,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9000,9030,"",Social Security,630000.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9000,9035,"",MTA Commuter Tax,16091.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9000,9040,"",Workmens Compensation,380000.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9000,9045,"",Life Insurance,1700.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9000,9050,"",Unemployment Insurance,5000.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9000,9055,"",Disability Insurance,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9000,9060,"",Health Insurance,2042036.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9000,9070,"",Dental Insurance,97526.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9710,6000,"",Public Imp Bd-1992,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9710,6000,"",Public Imp Bd-1994,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9710,6000,"",Public Imp Bd-1996,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9710,6000,"",Public Imp Bd-1999,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9710,6000,"",Public Imp Bd-2002,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9710,6000,"",Public Imp Bd-2004,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9710,6000,"",Public Imp Bd-2009,166108.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9710,6000,"",Public Imp Bd-2012 Bd,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9710,6000,"",Public Imp Bd-2013,149232.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9710,6000,"",Public Imp Bd-2017,138691.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9710,7000,"",Interest,127532.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9720,6000,"",Traffic Signs-1986,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9720,6000,"",SandPaint-Prk Plz-19,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9720,6000,"",PaylShr Rd Storm Dr,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9720,7000,"",Interest,0.0,40,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Addl Sani Sewer Rehab,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Fire Low Rail Trk,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Recon Paddle Tennis C,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",PickUp-Dump Trks wP,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Sewer LinesGuion Lan,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",RepairReplace Equip,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Purch & Install Equip,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Recon Sani & Storm Dr,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Sm Dump Trk wPlow,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Pickup wPlow,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Multi Pkg Meters,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Purc Jeep-1997,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Purc Garbage Trk-1997,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Purc Pub Works Equ-19,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Renov Village Hall-19,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Public Works Equip-19,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",BackhoeDpTrk wpl-19,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Purc of Tractor-1999,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Purc Garbage Trk-2000,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Recons Bozell Plza-20,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Purc of Sweeper-2002,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Sanitary Sewer I&I-20,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",PickupCrew Cab-2002,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Recons VHV Ctr Roofs,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",CATPayloader,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Sherwd Pmp Sta Pipe R,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Purc DPW Mach & Equip,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",NYS Retire Sys-2005,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"","GTrk,10Wh,HVAC-2007",0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"","Fire,Garb,PuTrks,PayS",0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",LPL-VC Recons,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",LMJGFacVehDPWBldEqpFH,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",Palmer Streetscape,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",PlmStHDSAcctgLPLRFGrbTk,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,6000,"",SSES,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9730,7000,"",Interest,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9740,7000,"",Interest,0.0,41,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9760,7000,"",Interest,0.0,42,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9790,6000,"",Recons VHFire Hdqts,0.0,42,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9790,6000,"",Recons VHFire Kitche,0.0,42,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9790,7000,"",Interest,0.0,42,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9900,9902,"",Transfer To Trust Fd,0.0,42,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9900,9903,"",Transfer To Library Fd,960855.0,42,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9900,9904,"",Transfer To Water Fd,2000.0,42,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,A1,9900,9950,"",Transfer To Capital Fd,300000.0,42,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1650,4001,"",Telephone,1700.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1650,4024,"",Telephone Svc,0.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1670,4002,"",Service Contracts,1000.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1670,4025,"",Postage,3600.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1680,4002,"",Service Contracts,0.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1680,4035,"",Consultant Services,0.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1680,4136,"",Payroll Processing,1700.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1680,4317,"",Water Billing,7000.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1900,1910,"",Unallocated Insurance,32000.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1900,1911,"",3rd Party Administratio,0.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1900,1920,"",Municipal Assoc. Dues,325.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1900,1930,"",Judgments & Claims,500.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1900,1950,"",TaxesAssess Muni Propt,5000.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,1900,1990,"",Contingent Account,25000.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,1010,"",Salaries,338000.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,1012,"",Emergency Compensation,0.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,2101,"",Office Equipment,0.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4002,"",Service Contracts,1000.0,44,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4009,"",Office Supplies,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4012,"",Bldg & Grds RprsMaint,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4017,"",SeminarsConferencesDu,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4018,"",Miscellaneous,750.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4021,"",Public Notices,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4022,"",Bond & Note Expense,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4030,"",PrintgStationery,1500.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4035,"",Consultant Services,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4056,"",Labor Relations Consult,2350.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4107,"",Independent Audit,7200.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4114,"",Professional Services,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4318,"",Water Bills,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8310,4319,"",Water System Permit,330.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,1010,"",Salaries,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,1012,"",Emergency Compensation,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,2102,"",Miscellaneous Equipment,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4003,"",Electricity,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4005,"",Fuel Oil,1500.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4035,"",Consultant Services,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4245,"",Equip RepairsParts,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4246,"",Bldg Maint & Supplies,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4319,"",Excess Per Capita,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4320,"",Purchase of Water,785815.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4320,"",Excess Per Capita,269979.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4321,"",Water Meter Test Contra,1000.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4322,"",Transmission Line Repai,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4323,"",Distribution Maint Chgs,12000.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4324,"",Dam Repairs,15000.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4325,"",Reservoir Maintenance,5000.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8320,4326,"",WJWW Treatment Modifica,0.0,45,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8330,1010,"",Salaries,0.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8330,1012,"",Emergency Compensation,0.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8330,2102,"",Miscellaneous Equipment,0.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8330,4018,"",Miscellaneous,0.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8330,4021,"",Public Notices,0.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8330,4035,"",Consultant Services,0.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8330,4327,"",Chemicals,0.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8330,4328,"",Lab Supplies,1000.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8330,4329,"",Lead Sampling,10000.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8330,4343,"",Radionuclide Testing,0.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8330,4345,"",Caustic Soda Operation,0.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,1010,"",Salaries,189667.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,1012,"",Emergency Compensation,11000.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,2102,"",Miscellaneous Equipment,25000.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4003,"",Electricity,17500.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4017,"",SeminarsConferencesDu,500.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4018,"",Miscellaneous,0.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4019,"",PublicationsSubscripti,250.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4020,"",Temporary Services,0.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4029,"",Vehicle Repairs,2000.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4035,"",Consultant Services,12500.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4041,"",Meter RepairsReplaceme,1000.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4144,"",General Repairs,5000.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4245,"",Equip Repairs Parts,2000.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4246,"",Bldg Maint & Supplies,1500.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4255,"",Tools & Operating Suppl,12500.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4300,"",Safety Equipment,500.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4330,"",House Connections,5000.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4331,"",Water Main Improvements,60000.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4332,"",Hydrant Installations,10000.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,8340,4333,"",MeteringRecording Supp,1000.0,46,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9000,9010,"",State Retirement,60500.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9000,9030,"",Social Security,45000.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9000,9035,"",MTA Commuter Tax,1750.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9000,9040,"",Workmens Compensation,35000.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9000,9045,"",Life Insurance,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9000,9050,"",Unemployment Insurance,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9000,9055,"",Disability Insurance,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9000,9060,"",Health Insurance,125142.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9000,9070,"",Dental Insurance,6500.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9710,6000,"",Public Imp Bd-1992,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9710,6000,"",Public Imp Bd-1994,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9710,6000,"",Public Imp Bd-1996,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9710,6000,"",Public Imp Bd-2009,48892.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9710,6000,"",Public Imp Bd-2012 Bd,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9710,6000,"",Public Imp Bd-2013,768.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9710,6000,"",Public Imp Bd-2017,216309.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9710,7000,"",Interest,72604.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9730,6000,"",Byron Pump Station,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9730,6000,"",Recon Water Facilitie,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9730,6000,"",Recons Bozell Plza-20,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9730,6000,"",Rep Resevr Ped Bridge,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9730,6000,"",LMJGFacVehDPWBldEqpFH,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9730,7000,"",Interest,0.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9900,9901,"",Transfer To General Fd,120000.0,47,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9900,9902,"",Transfer To Trust Fd,0.0,48,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,F1,9900,9950,"",Transfer To Capital Fd,30000.0,48,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,1900,1910,"",Unallocated Insurance,18500.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,1900,1911,"",3rd Party Administratio,0.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,1900,1930,"",Judgments & Claims,0.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,1900,1950,"",TaxesAssess Muni Propt,6250.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,1900,1990,"",Contingent Account,5000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,1010,"",Salaries,1246500.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,1012,"",Emergency Compensation,6000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,2101,"",Office Equipment,2500.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,2104,"",Building Equipment,3000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,2146,"",Audio,7000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,2147,"",Books,85000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,2148,"",Bindery,0.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,2149,"",PeriodicalsSerials,16000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,2150,"",Video,13000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,2160,"",Music,2000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,2162,"",eBooks,20000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,2164,"",eAudios,7500.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4001,"",Telephone,3000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4002,"",Service Contracts,40000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4003,"",Electricity,44000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4005,"",Fuel Oil,12500.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4008,"",Water,3000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4010,"",Operating Supplies,0.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4011,"",Bldg & Grounds Supplies,10250.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4012,"",Bldg & Grds RprsMaint,25000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4017,"",SeminarsConferencesDu,11000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4018,"",Miscellaneous,500.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4020,"",Temporary Services,0.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4025,"",Postage,500.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4027,"",Computer Supplies,1500.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4034,"",Petty Cash,0.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4107,"",Independent Audit,6500.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4114,"",Professional Services,10000.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4123,"",Equipment Maintenance,0.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4132,"",Architectural Fees,0.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4136,"",Payroll Processing,3850.0,50,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4164,"",Publicity,6500.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4271,"",Rent-Parking Area,3750.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4334,"",Library Supplies,12000.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4335,"",Library System Fees,81500.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,7410,4395,"",Programming,22000.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,9000,9010,"",State Retirement,167800.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,9000,9030,"",Social Security,95892.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,9000,9035,"",MTA Commuter Tax,0.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,9000,9040,"",Workmens Compensation,8030.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,9000,9050,"",Unemployment Insurance,0.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,9000,9055,"",Disability Insurance,1000.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,9000,9060,"",Health Insurance,312000.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,9000,9070,"",Dental Insurance,19600.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,9000,9075,"",Life Insurance,0.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,9900,9901,"",Transfer To General Fd,0.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,9900,9902,"",Transfer To Trust Fd,0.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,L1,9900,9950,"",Transfer To Capital Fd,50000.0,51,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,S1,8120,4001,"",Telephone,5000.0,52,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,S1,8120,4003,"",Electricity,5000.0,52,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,S1,8120,4144,"",General Repairs,2500.0,52,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,S1,8120,4308,"",Parts & Supplies,500.0,52,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,S1,9730,6000,"",BAN PRINCIPAL,100000.0,52,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,S1,9730,7000,"",BAN INTEREST,4000.0,52,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+expense,S1,9900,9901,"",Transfer to General Fd,0.0,52,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1001,"",Real Property Taxes,14950039.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1030,"",Special Taxes,33000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1090,"",PenaltiesInterest-Taxe,22000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1130,"",Utilities Gross Recpt T,110000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1162,"",Sales Tax,850000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1235,"",Tax Advertising Charges,0.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1255,"",Clerk Fees,1000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1289,"",Search Fee,2500.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1510,"",Traffic Detail,2500.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1520,"",Police Fees,2000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1525,"",Fire Dept,7000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1540,"",Fire Inspection Fees,25000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1710,"",Public Works Service,12500.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1720,"",Parking Lots & Permits,715500.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1721,"",Parking Lots - Decal,0.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1725,"",Convenience Fee,0.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1740,"",Parking Meter Fees,33750.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,1741,"",Parking Meter FeesOthe,247953.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2001,"",Park & Recreation Charg,0.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2002,"",Five Mile Run,20000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2003,"",Tennis Fees & Permits,6000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2004,"",Paddle Tennis FeesPerm,7500.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2005,"",Tennis LessonsClinic,3000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2006,"",Paddle Tennis LessonCl,6000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2010,"",Field Permits,200000.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2015,"",Parades & Events Offset,0.0,17,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2091,"",Day Camp Registrations,213125.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2092,"",Day Camp T-Shirts,1000.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2110,"",Zoning Fees,7000.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2115,"",Planning Fees,26500.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2165,"",E.T.P.A.,3000.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2210,"",Gen Serv Other Gov'ts,0.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2260,"",Other Police Services,5000.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2300,"",Snow Removal-Other Gov',15000.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2385,"",Town Share Memorial Day,0.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2389,"",Town Share Senior Cente,0.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2391,"",Town Share Sr Bus Trans,0.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2392,"",Town Share Day Camp,0.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2393,"",VOMMam'k Share Call Sv,0.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2395,"",L-M Cable Control Bd,34700.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2401,"",Interest Earnings,8000.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2410,"",Real Property Rental,166711.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2450,"",Commissions,1000.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2455,"",Streetscape Repay Progr,0.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2501,"",Occupational Licenses,4875.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2544,"",Dog Licenses,0.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2545,"",Licenses - Other,0.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2590,"",Permits - Other,386250.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2591,"",Alarm Permits,33750.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2592,"",Architectural Review Fe,5250.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2610,"",Fines & Forfeited Bail,327336.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2612,"",FinesHandicap,500.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2650,"",Sale of ScrapExcess Ma,5000.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2651,"",Centennial Books,0.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2655,"",Minor Sales,20000.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2660,"",Sale of Property,0.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2680,"",Insurance Recoveries,55000.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2701,"",Refund of Appro-Prior Y,30000.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2705,"",Gifts & Donations,0.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2770,"",Miscellaneous,10000.0,18,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2771,"",Other Miscellaneous,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2773,"",Willow Pk,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2777,"",Environmental Com,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2799,"",Unexpended Balance,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2801,"",Transfer From Library F,1500.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2802,"",Transfer From Debt Svc,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2803,"",Transfer From Water Fun,120000.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2810,"",Transfer From General F,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2850,"",Transfer From Capital P,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2850,"",Transfer from Capital Reserve,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2855,"",Transfer From Trust Fd,7500.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,2860,"",Transfer From Sewer Fund,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3001,"",Per Capita,73000.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3005,"",Mortgage Tax,189486.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3040,"",Real Property Tax Admin,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3060,"",Records Management,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3089,"",Emergency Disaster Assi,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3090,"",Hwy & Bridge Grant,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3091,"",Star Refund,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3289,"",Other State Aid,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3380,"",State Asset Forfeit-Pol,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3389,"",Public Safety - Police,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3390,"",Public Safety - Fire,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3502,"",Chips Program,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3772,"",Programs For The Aging,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3820,"",Youth Programs,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3890,"",Parkland Renovation Gra,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,3960,"",Emerg Disaster Asst Fem,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,4389,"",Signalization Grant,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,4390,"",Public Safety-Police,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,4398,"",Public Safety-Fire,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,4889,"",Senior Bus Grant,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,4960,"",Emerg Disaster Asst Fem,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,A1,0000,5720,"",Statutory Bonds,0.0,19,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2140,"",Metered Water Sales,2471115.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2142,"",Unmetered Water Sales,6000.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2143,"",Lead Sampling Charges,250.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2144,"",Water Service Charges,1000.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2155,"",Water Sales Semi SC,216000.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2156,"",PenaltiesLate Fees,35000.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2401,"",Interest Earnings,2266.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2650,"",Sale of ScrapExcess Ma,0.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2680,"",Insurance Recoveries,0.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2690,"",Compensatn For LossOth,0.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2701,"",Refund of Appro-Prior Y,0.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2705,"",Gifts & Donations,0.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2770,"",Miscellaneous,0.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2794,"",Unexpended Balance,0.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2799,"",Unexpended Balance,-84000.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2802,"",Transfer From Debt Svc,0.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2810,"",Transfer From General F,2000.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2850,"",Transfer From Capital P,0.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,F1,0000,2855,"",Transfer From Trust Fd,0.0,43,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2082,"",Library Charges - Fines,20000.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2360,"",Library Svcs - Other Go,1326892.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2401,"",Interest Earnings,500.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2655,"",Minor Sales,2500.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2670,"",Sale of Instructnl Mate,2500.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2680,"",Insurance Recoveries,0.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2701,"",Refund of Appro-Prior Y,0.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2705,"",Gifts & Donations,7500.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2750,"",Facility Rental,12000.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2770,"",Miscellaneous,12000.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2799,"",Unexpended Balance,40000.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2810,"",Transfer From General F,960855.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2850,"",Transfer From Capital P,0.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,2855,"",Transfer From Trust Fd,0.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,3840,"",State Aid For Libraries,5175.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,L1,0000,4960,"",Emerg Disaster Asst Fem,0.0,49,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,S1,0000,2120,"",Sewer Rents,228315.0,52,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,S1,0000,2156,"",PenaltiesLate Fees,1250.0,52,village-of-larchmont_2020-21_adopted_bd965e43.pdf
+revenue,S1,0000,2799,"",Unexpended Balance,-112565.0,52,village-of-larchmont_2020-21_adopted_bd965e43.pdf

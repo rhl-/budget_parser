@@ -1,0 +1,595 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,4010,Board of Trustees,Operating Supplies,1600.0,27,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1010,4017,Board of Trustees,Seminars/Conferences/Dues,3600.0,27,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1010,4030,Board of Trustees,Printg/Stationery,500.0,27,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1110,1010,Village Justice,Salaries,210940.0,28,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1110,1012,Village Justice,Emergency Compensation,10000.0,28,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1110,4009,Village Justice,Office Supplies,200.0,28,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1110,4017,Village Justice,Seminars/Conferences/Dues,950.0,28,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1110,4030,Village Justice,Printg/Stationery,3250.0,28,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1110,4040,Village Justice,Law Books,0.0,28,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1110,4102,Village Justice,Court Steno,10000.0,28,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1110,4103,Village Justice,Court Interpreter,4000.0,28,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1221,1010,Village Administrator,Salaries,60900.0,29,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1221,4017,Village Administrator,Seminars/Conferences/Dues,3500.0,29,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1221,4030,Village Administrator,Printg/Stationery,500.0,29,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1325,1010,Treasurer,Salaries,139159.0,30,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1325,1012,Treasurer,Emergency Compensation,600.0,30,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1325,4017,Treasurer,Seminars/Conferences/Dues,1000.0,30,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1325,4018,Treasurer,Mscellaneous,200.0,30,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1325,4021,Treasurer,Public Notices,500.0,30,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1325,4022,Treasurer,Bond & Note Expense,1500.0,30,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1325,4030,Treasurer,Printg/Stationery,2500.0,30,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1325,4107,Treasurer,Independent Audit,40000.0,30,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1340,1010,Budget,Salaries,16210.0,31,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1340,4030,Budget,Printg/Stationery,2000.0,31,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1345,4021,Purchasing,Public Notices,850.0,32,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1345,4030,Purchasing,Printg/Stationery,1200.0,32,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1355,1010,Assessor,Salaries,43729.0,33,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1355,1012,Assessor,Emergency Compensation,4000.0,33,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1355,4002,Assessor,Service Contracts,1000.0,33,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1355,4010,Assessor,Operating Supplies,0.0,33,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1355,4021,Assessor,Public Notices,200.0,33,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1355,4026,Assessor,Part-Time Clerk,25000.0,33,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1410,1010,Village Clerk,Salaries,81847.0,34,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1410,1012,Village Clerk,Emergency Compensation,2500.0,34,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1410,2101,Village Clerk,Office Equipment,0.0,34,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1410,4009,Village Clerk,Office Supplies,500.0,34,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1410,4017,Village Clerk,Seminars/Conferences/Dues,1700.0,34,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1410,4020,Village Clerk,Temporary Services,300.0,34,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1410,4021,Village Clerk,Public Notices,300.0,34,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1410,4030,Village Clerk,Printg/Stationery,2500.0,34,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1410,4042,Village Clerk,"Printing, Decals, Debit Cds",5000.0,34,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1410,4113,Village Clerk,Records Minagement,500.0,34,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1420,1010,Law,Salaries,65000.0,35,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1420,4030,Law,Printg/Stationery,0.0,35,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1420,4040,Law,Law Books,850.0,35,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1420,4060,Law,Arbitration Fees,1000.0,35,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1420,4114,Law,Professional Services,20000.0,35,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1420,4119,Law,Prosecutor Fee,6000.0,35,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1430,1010,Personnel,Salaries,50563.0,36,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1430,1012,Personnel,Emergency Compensation,650.0,36,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1430,4020,Personnel,Temporary Services,0.0,36,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1430,4021,Personnel,Public Notices,0.0,36,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1430,4030,Personnel,Printg/Stationery,150.0,36,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1430,4035,Personnel,Consultant Services,5000.0,36,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1430,4056,Personnel,Labor Relations Consultnt,40000.0,36,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1430,4186,Personnel,Professional Development,3000.0,36,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1430,4337,Personnel,Employee Evaluation,1500.0,36,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1440,1010,Engineer,Salaries,58541.0,37,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1440,1012,Engineer,Emergency Compensation,750.0,37,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1440,4009,Engineer,Office Supplies,200.0,37,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1440,4030,Engineer,Printg/Stationery,200.0,37,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1440,4035,Engineer,Consultant Services,62540.0,37,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1440,4122,Engineer,Blue Prints/Maps,750.0,37,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1450,4018,Elections,Mscellaneous,800.0,38,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1450,4021,Elections,Public Notices,1000.0,38,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1450,4030,Elections,Printg/Stationery,1500.0,38,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1450,4130,Elections,Election Inspectors,2800.0,38,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1450,4336,Elections,Voting Machines Rental,1400.0,38,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,1010,Village Hall,Salaries,36200.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,1012,Village Hall,Emergency Compensation,3000.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,2102,Village Hall,Mscellaneous Equipment,1000.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,4002,Village Hall,Service Contracts,10000.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,4003,Village Hall,Electricity,28000.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,4005,Village Hall,Fuel Oil,24000.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,4011,Village Hall,Bldg & Grounds Supplies,7500.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,4012,Village Hall,Bldg & Grds Rprs/Mint,12000.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,4015,Village Hall,Electrical Repairs,2000.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,4016,Village Hall,Plumbing Repairs,2000.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,4018,Village Hall,Mscellaneous,500.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,4062,Village Hall,Painting,1000.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1620,4063,Village Hall,Gas Heat,8000.0,39,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1621,4002,Village Center,Service Contracts,750.0,40,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1621,4003,Village Center,Electricity,7000.0,40,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1621,4005,Village Center,Fuel Oil,2500.0,40,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1621,4008,Village Center,Water,500.0,40,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1621,4011,Village Center,Bldg & Grounds Supplies,1000.0,40,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1621,4012,Village Center,Bldg & Grds Rprs/Mint,1500.0,40,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1621,4015,Village Center,Electrical Repairs,750.0,40,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1621,4016,Village Center,Plumbing Repairs,1000.0,40,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1621,4271,Village Center,Rent-Parking Area,0.0,40,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,1010,Central Garage,Salaries,92902.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,1012,Central Garage,Emergency Compensation,15000.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4002,Central Garage,Service Contracts,3500.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4003,Central Garage,Electricity,6000.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4004,Central Garage,Gasoline,63000.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4006,Central Garage,Diesel Oil,43500.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4012,Central Garage,Bldg & Grds Rprs/Mint,15000.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4018,Central Garage,Mscellaneous,500.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4063,Central Garage,Gas Heat,16500.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4064,Central Garage,Uniform Rental,6000.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4065,Central Garage,"Oil, Grease, Etc",4000.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4066,Central Garage,Hepatitis Shots,500.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4242,Central Garage,Tires,8000.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4245,Central Garage,Equip Repairs,30000.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4247,Central Garage,Equip Parts,20000.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4248,Central Garage,Exterminating,0.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4255,Central Garage,Tools & Operating Suppl,8000.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1640,4300,Central Garage,Safety Equipment,4000.0,41,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1650,4001,Central Communications,Telephone,30000.0,42,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1650,4024,Central Communications,Telephone Svc,6500.0,42,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1650,4257,Central Communications,Cellular Phones,16000.0,42,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1650,4288,Central Communications,Reverse Dialer,6650.0,42,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1670,2101,Central Printing/Miling,Office Equipment,0.0,43,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1670,4002,Central Printing/Miling,Service Contracts,10000.0,43,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1670,4009,Central Printing/Miling,Office Supplies,7000.0,43,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1670,4025,Central Printing/Miling,Postage,10000.0,43,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1670,4027,Central Printing/Miling,Computer Supplies,4000.0,43,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1670,4051,Central Printing/Miling,Equipment Rental,4500.0,43,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1680,4002,Central Data Processing,Service Contracts,25000.0,44,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1680,4035,Central Data Processing,Consultant Services,15000.0,44,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1680,4101,Central Data Processing,Tax Bill Processing,1500.0,44,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1680,4136,Central Data Processing,Payroll Processing,18000.0,44,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1680,4138,Central Data Processing,Parking/Scoflaws Violtns,45000.0,44,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1680,4391,Central Data Processing,Justice Court Fee,68000.0,44,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1900,1910,Special Items,Unallocated Insurance,270000.0,45,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1900,1920,Special Items,Municipal Assoc. Dues,3500.0,45,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1900,1930,Special Items,Judgments & Claims,10000.0,45,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1900,1950,Special Items,Taxes/Assess Mini Propty,50000.0,45,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1900,1955,Special Items,Refund Real Prop Taxes,150000.0,45,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,1900,1990,Special Items,Contingent Account,75000.0,45,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,1010,Police,Salaries,2890295.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,1011,Police,Salaries - Other,292942.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,1012,Police,Emergency Compensation,200000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,2101,Police,Office Equipment,4500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,2102,Police,Mscellaneous Equipment,8500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,2105,Police,Uniforms,15500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,2122,Police,Radios and Pagers,3500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,2124,Police,Detective Equipment,1500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,2125,Police,Guns/Firearms Equipment,1500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,2141,Police,Youth Office Equipment,600.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,2301,Police,Motor Equipment,0.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,2305,Police,Security Camera-Cells,1500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4002,Police,Service Contracts,25000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4009,Police,Office Supplies,8000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4017,Police,Seminars/Conferences/Dues,3500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4018,Police,Mscellaneous,8000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4020,Police,Temporary Services,0.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4027,Police,Computer Supplies,2500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4029,Police,Vehicle Repairs,10000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4030,Police,Printg/Stationery,5000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4031,Police,Photo Supplies,0.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4034,Police,Petty Cash,1500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4040,Police,Law Books,500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4065,Police,"Oil, Grease, Etc",1000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4066,Police,Hepatitis Shots,0.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4070,Police,Crime Prevention,4000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4071,Police,Police School/Training,5000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4072,Police,Recruitment,500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4073,Police,Investigations,1000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4074,Police,DARE,0.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4186,Police,Professional Development,2000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4187,Police,Police Surgeon,750.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4195,Police,Ammunition/Parts,7000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4242,Police,Tires,3500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4244,Police,Radio Repairs,3000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4255,Police,Tools & Operating Suppl,5500.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4290,Police,Security Camera Maint,9000.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3120,4292,Police,Live Scan- Fingerprinting,3200.0,46,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3310,4010,Traffic Control,Operating Supplies,2000.0,48,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3310,4018,Traffic Control,Mscellaneous,0.0,48,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3310,4020,Traffic Control,Temporary Services,1575.0,48,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3310,4030,Traffic Control,Printg/Stationery,0.0,48,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3310,4045,Traffic Control,Traffic Light Repairs,6000.0,48,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3310,4067,Traffic Control,Traffic Sign Repair/Suppl,5000.0,48,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3310,4202,Traffic Control,Street Painting,6000.0,48,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,1010,Fire Department,Salaries,1711482.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,1012,Fire Department,Emergency Compensation,80000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,1013,Fire Department,Emergency Comp/Training,15000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,2101,Fire Department,Office Equipment,1500.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,2105,Fire Department,Uniforms,6000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,2122,Fire Department,Radios and Pagers,4000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,2135,Fire Department,Firefighting Equipment,7000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,2302,Fire Department,Uniforms - Chief,0.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,2303,Fire Department,Turnout Gear,15000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,2304,Fire Department,Rescue & Aid Equipment,7000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4002,Fire Department,Service Contracts,1000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4009,Fire Department,Office Supplies,750.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4017,Fire Department,Seminars/Conferences/Dues,1000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4018,Fire Department,Mscellaneous,400.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4019,Fire Department,Publications/Subscription,0.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4027,Fire Department,Computer Supplies,1000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4029,Fire Department,Vehicle Repairs,30000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4030,Fire Department,Printg/Stationery,250.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4065,Fire Department,"Oil, Grease, Etc",500.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4066,Fire Department,Hepatitis Shots,500.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4072,Fire Department,Recruitment,4500.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4075,Fire Department,Flares/Traffic Warning Lt,300.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4076,Fire Department,Laundry,1000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4077,Fire Department,Retiree Reimbursement,0.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4079,Fire Department,Parades & Functions,1500.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4141,Fire Department,Training Program,6500.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4142,Fire Department,Annual Inspection Dinner,8000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4166,Fire Department,Fire Prevention Program,1000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4206,Fire Department,Administrative Expense,0.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4244,Fire Department,Radio Repairs,2000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4255,Fire Department,Tools & Operating Suppl,5000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4256,Fire Department,Refilis/Recharge,2500.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4285,Fire Department,Scott Pack Maintenance,3500.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4286,Fire Department,Physical Exams,2000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3410,4400,Fire Department,Clean & Mint Trnout Gear,2000.0,49,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3510,4204,Control of Dogs,Humane Society,10600.0,51,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3510,4394,Control of Dogs,Animal Removal Svcs,6000.0,51,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3620,1010,Safety Inspection,Salaries,114920.0,52,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3620,1012,Safety Inspection,Emergency Compensation,500.0,52,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3620,2102,Safety Inspection,Mscellaneous Equipment,500.0,52,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3620,4009,Safety Inspection,Office Supplies,500.0,52,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3620,4017,Safety Inspection,Seminars/Conferences/Dues,1250.0,52,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3620,4019,Safety Inspection,Publications/Subscription,300.0,52,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3620,4020,Safety Inspection,Temporary Services,500.0,52,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3620,4029,Safety Inspection,Vehicle Repairs,1000.0,52,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3620,4030,Safety Inspection,Printg/Stationery,750.0,52,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,3620,4035,Safety Inspection,Consultant Services,3200.0,52,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,4210,4048,Community Counseling Ctr,Operating Expenses,50000.0,53,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5010,1010,Street Administration,Salaries,114911.0,54,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5010,4017,Street Administration,Seminars/Conferences/Dues,1000.0,54,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,1010,Street Maintenance,Salaries,406704.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,1012,Street Maintenance,Emergency Compensation,64000.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,4018,Street Maintenance,Mscellaneous,500.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,4043,Street Maintenance,Street Name Signs,500.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,4081,Street Maintenance,Sea Walls/Repairs,500.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,4082,Street Maintenance,Guide Rails & Fences,500.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,4083,Street Maintenance,"Lamps, Barricades, Etc",500.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,4084,Street Maintenance,Repaving - Chips,0.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,4231,Street Maintenance,Repaving,0.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,4232,Street Maintenance,Patching & Sealing,10000.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,4249,Street Maintenance,Sand,0.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,4254,Street Maintenance,Manhole Adj Rings,0.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,4255,Street Maintenance,Tools & Operating Suppl,1500.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5110,4300,Street Maintenance,Safety Equipment,500.0,55,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5142,1012,Snow Removal,Emergency Compensation,45000.0,56,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5142,4054,Snow Removal,Meal Allowance,500.0,56,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5142,4249,Snow Removal,Sand,0.0,56,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5142,4250,Snow Removal,Rock Salt,40000.0,56,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5142,4253,Snow Removal,Calcium Chloride,2500.0,56,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5182,1010,Street Lighting,Salaries,67502.0,57,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5182,1012,Street Lighting,Emergency Compensation,5000.0,57,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5182,2102,Street Lighting,Mscellaneous Equipment,5500.0,57,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5182,4003,Street Lighting,Electricity,110000.0,57,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5182,4085,Street Lighting,"Light Bulbs, Etc",3500.0,57,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5182,4201,Street Lighting,Repairs & Maintenance,1500.0,57,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5410,2102,Sidewalk Maintenance,Mscellaneous Equipment,0.0,58,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5410,4233,Sidewalk Maintenance,Sidewalk Repairs,0.0,58,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5410,4234,Sidewalk Maintenance,Curbing,0.0,58,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,1010,Off Street Parking,Salaries,12780.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,1012,Off Street Parking,Emergency Compensation,1500.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,4002,Off Street Parking,Service Contracts,16700.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,4003,Off Street Parking,Electricity,23000.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,4018,Off Street Parking,Mscellaneous,0.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,4041,Off Street Parking,Meter Repairs/Replacement,5000.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,4042,Off Street Parking,"Printing, Decals, Debit Cds",0.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,4058,Off Street Parking,Tunnel Maintenance,1000.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,4086,Off Street Parking,Parking Signs & Repairs,800.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,4087,Off Street Parking,Rent - MIA - Cab Area,5000.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,4088,Off Street Parking,Meters - MIA,24000.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,4089,Off Street Parking,Parking Lot Miintenance,1750.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,5650,4255,Off Street Parking,Tools & Operating Suppl,500.0,59,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,1010,Parks,Salaries,354263.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,1012,Parks,Emergency Compensation,20000.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,4003,Parks,Electricity,600.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,4017,Parks,Seminars/Conferences/Dues,500.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,4018,Parks,Mscellaneous,150.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,4091,Parks,Top Soil,2000.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,4092,Parks,"Seed, Fertilizer, Lime",4000.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,4093,Parks,Play Equipment,2000.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,4118,Parks,"Shrubs, Flowers, Etc",2000.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,4144,Parks,General Repairs,5000.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,4255,Parks,Tools & Operating Suppl,2000.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,4259,Parks,Pinebrook Pk Renovation,0.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,4296,Parks,Constitution Pk,0.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7110,4298,Parks,Witow Pk Renovation,0.0,60,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,1010,Playgrounds/Recreation,Salaries,55000.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,1014,Playgrounds/Recreation,Salaries Tennis/Paddle,0.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4001,Playgrounds/Recreation,Telephone,500.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4003,Playgrounds/Recreation,Electricity,1600.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4005,Playgrounds/Recreation,Fuel Oil,3500.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4018,Playgrounds/Recreation,Mscellaneous,10000.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4030,Playgrounds/Recreation,Printg/Stationery,500.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4044,Playgrounds/Recreation,Tennis Court Maintenance,1500.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4094,Playgrounds/Recreation,Paddle Tennis Ct Maint,2000.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4095,Playgrounds/Recreation,"Bases, Pitchers Bx, Paint",500.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4096,Playgrounds/Recreation,Soda Concession,200.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4097,Playgrounds/Recreation,Tournaments,750.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4098,Playgrounds/Recreation,Tennis Lessons,0.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4236,Playgrounds/Recreation,Bldg Repairs & Supplies,4000.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4255,Playgrounds/Recreation,Tools & Operating Suppl,6000.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4301,Playgrounds/Recreation,Five Mle Run,8000.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4355,Playgrounds/Recreation,Ragamuffin Parade,2500.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7140,4357,Playgrounds/Recreation,Tour D Larchmont,0.0,61,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7270,4048,Band Concerts,Operating Expenses,350.0,62,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7270,4302,Band Concerts,Production,3000.0,62,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7270,4305,Band Concerts,Art Show Exhibits,1500.0,62,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7310,1010,Youth Programs,Salaries,92000.0,63,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7310,4001,Youth Programs,Telephone,500.0,63,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7310,4211,Youth Programs,Yes (Youth Emp Service),0.0,63,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7310,4303,Youth Programs,Day Camp,26000.0,63,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7550,4218,Celebrations,Fourth of July,2000.0,64,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7550,4219,Celebrations,Memorial Day,6000.0,64,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,7989,4208,Exhibits & Receptions,Emelin Theatre,2500.0,65,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8010,1012,Zoning,Emergency Compensation,1500.0,66,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8010,4020,Zoning,Temporary Services,1000.0,66,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8010,4021,Zoning,Public Notices,2000.0,66,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8010,4030,Zoning,Printg/Stationery,500.0,66,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8020,1012,Planning,Emergency Compensation,0.0,67,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8020,4017,Planning,Seminars/Conferences/Dues,1000.0,67,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8020,4020,Planning,Temporary Services,4000.0,67,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8020,4021,Planning,Public Notices,750.0,67,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8020,4030,Planning,Printg/Stationery,200.0,67,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8020,4035,Planning,Consultant Services,5000.0,67,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8030,4030,Coastal Zone,Printg/Stationery,0.0,68,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8050,4021,Bd Architectural Review,Public Notices,2000.0,69,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8050,4030,Bd Architectural Review,Printg/Stationery,150.0,69,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8120,4001,Sanitary Sewer,Telephone,500.0,70,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8120,4003,Sanitary Sewer,Electricity,5000.0,70,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8120,4018,Sanitary Sewer,Mscellaneous,0.0,70,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8120,4053,Sanitary Sewer,Sewer Line Inspection,0.0,70,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8120,4144,Sanitary Sewer,General Repairs,5000.0,70,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8120,4308,Sanitary Sewer,Parts & Supplies,2500.0,70,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8140,4018,Storm Sewer,Mscellaneous,100.0,71,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8140,4035,Storm Sewer,Consultant Services,4000.0,71,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8140,4229,Storm Sewer,Drainage Repairs,6000.0,71,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8140,4308,Storm Sewer,Parts & Supplies,500.0,71,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8160,4029,Refuse And Garbage,Vehicle Repairs,45000.0,72,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8160,4242,Refuse And Garbage,Tires,10000.0,72,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8160,4251,Refuse And Garbage,Disposal Operation,1620118.0,72,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8160,4309,Refuse And Garbage,Litter Containers,800.0,72,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8170,1010,Street Cleaning,Salaries,74584.0,73,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8170,1012,Street Cleaning,Emergency Compensation,6000.0,73,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8170,4018,Street Cleaning,Mscellaneous,0.0,73,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8170,4308,Street Cleaning,Parts & Supplies,1500.0,73,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8170,4310,Street Cleaning,Sweeper Brooms,3500.0,73,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8510,4018,Community Beautification,Mscellaneous,0.0,74,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8510,4223,Community Beautification,Sheldrake Envir Ctr,0.0,74,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8510,4248,Community Beautification,Exterminating,0.0,74,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8510,4275,Community Beautification,Composting,100000.0,74,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8510,4276,Community Beautification,Business District,1000.0,74,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8510,4279,Community Beautification,Beautification Committee,3000.0,74,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8510,4311,Community Beautification,Absorbent Boom,2000.0,74,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8510,4340,Community Beautification,Geese Control,3000.0,74,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8510,4350,Community Beautification,LISWC,500.0,74,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8510,4365,Community Beautification,Environmental Committee,1500.0,74,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8560,4035,Shade Trees,Consultant Services,3000.0,75,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8560,4176,Shade Trees,Equip Rental/Operation,1000.0,75,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8560,4255,Shade Trees,Tools & Operating Suppl,1200.0,75,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8560,4312,Shade Trees,Shade Trees,12500.0,75,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8560,4313,Shade Trees,Tree Removal,15000.0,75,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8560,4314,Shade Trees,Tree Pruning,3500.0,75,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,8989,4315,Community Services,Admin Costs - ETPA,2000.0,76,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9000,9010,Employee Benefits,State Retirement,370000.0,77,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9000,9015,Employee Benefits,Police/Fire Retirement,1050000.0,77,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9000,9030,Employee Benefits,Social Security,556441.0,77,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9000,9035,Employee Benefits,MIA Commuter Tax,25000.0,77,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9000,9040,Employee Benefits,Workmens Compensation,602000.0,77,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9000,9045,Employee Benefits,Life Insurance,1700.0,77,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9000,9050,Employee Benefits,Unemployment Insurance,5000.0,77,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9000,9060,Employee Benefits,Health Insurance,1676000.0,77,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9000,9070,Employee Benefits,Dental Insurance,93000.0,77,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9710,6000.626,Serial Bonds,Public Imp Bd- 1996,0.0,78,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9710,6000.662,Serial Bonds,Public Imp Bd-1999,0.0,78,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9710,6000.670,Serial Bonds,Public Imp Bd- 2002,0.0,78,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9710,6000.672,Serial Bonds,Public Imp Bd-2004,0.0,78,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9710,6000.674,Serial Bonds,Public Imp Bd-2009,146793.0,78,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9710,6000.698,Serial Bonds,Public Imp Bd-2012 BdRf,395000.0,78,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9710,6000.704,Serial Bonds,Public Imp Bd-2013,139284.0,78,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9710,7000,Serial Bonds,Interest,139566.0,78,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9730,6000.692,Bond Anticipation Notes,"Fire, Garb, PuTrks, PaySta",0.0,79,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9730,6000.696,Bond Anticipation Notes,LPL- VC Recons,0.0,79,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9730,6000.699,Bond Anticipation Notes,LM) GFac Ve hDPWBI dEqpFHI m,0.0,79,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9730,6000.703,Bond Anticipation Notes,Pi mSt HDSAcct gLPLRf Gr bTk,80000.0,79,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9730,7000,Bond Anticipation Notes,Interest,13863.0,79,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9790,6000.661,State Loan,Recons VH/Fire Hdqts,5957.0,80,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9790,6000.685,State Loan,Recons VH/Fire Kitchen,0.0,80,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9790,7000,State Loan,Interest,458.0,80,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9900,9903,Interfund Transfers,Transfer To Library Fd,895721.0,81,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9900,9904,Interfund Transfers,Transfer To Water Fd,2000.0,81,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,A,9900,9950,Interfund Transfers,Transfer To Capital Fd,480500.0,81,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,1650,4001,Central Communications,Telephone,1700.0,82,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,1650,4024,Central Communications,Telephone Svc,1800.0,82,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,1670,4002,Central Printing/Miling,Service Contracts,1000.0,83,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,1670,4025,Central Printing/Miling,Postage,3500.0,83,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,1680,4035,Central Data Processing,Consultant Services,1000.0,84,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,1680,4136,Central Data Processing,Payroll Processing,1200.0,84,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,1680,4317,Central Data Processing,Water Billing,5000.0,84,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,1900,1910,Special Items,Unallocated Insurance,31207.0,85,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,1900,1920,Special Items,Municipal Assoc. Dues,325.0,85,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,1900,1930,Special Items,Judgments & Claims,500.0,85,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,1900,1950,Special Items,Taxes/Assess Mini Propty,55000.0,85,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,1900,1990,Special Items,Contingent Account,9500.0,85,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8310,1010,Water Administration,Salaries,346016.0,86,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8310,4009,Water Administration,Office Supplies,600.0,86,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8310,4018,Water Administration,Mscellaneous,100.0,86,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8310,4030,Water Administration,Printg/Stationery,500.0,86,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8310,4035,Water Administration,Consultant Services,35000.0,86,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8310,4056,Water Administration,Labor Relations Consultnt,750.0,86,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8310,4107,Water Administration,Independent Audit,7200.0,86,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8310,4318,Water Administration,Water Bills,2500.0,86,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8310,4319,Water Administration,Water System Permt,275.0,86,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,1010,Source Supply Powr & Pump,Salaries,77720.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,1012,Source Supply Powr & Pump,Emergency Compensation,5000.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,2102,Source Supply Powr & Pump,Mscellaneous Equipment,1000.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,4003,Source Supply Powr & Pump,Electricity,12500.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,4005,Source Supply Powr & Pump,Fuel Oil,3500.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,4035,Source Supply Powr & Pump,Consultant Services,5000.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,4245,Source Supply Powr & Pump,Equip Repairs,2000.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,4246,Source Supply Powr & Pump,Bldg Mint & Supplies,1000.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,4320,Source Supply Powr & Pump,Purchase of Water,885724.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,4321,Source Supply Powr & Pump,Water Meter Test Contract,1000.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,4323,Source Supply Powr & Pump,Distribution Maint Chgs,12000.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,4324,Source Supply Powr & Pump,Dam Repairs,15000.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8320,4325,Source Supply Powr & Pump,Reservoir Maintenance,4000.0,87,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8330,4328,Purification,Lab Supplies,1000.0,88,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8330,4329,Purification,Lead Sampling,9000.0,88,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,1010,Transmssn & Distribution,Salaries,100982.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,1012,Transmssn & Distribution,Emergency Compensation,6000.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,2102,Transmssn & Distribution,Mscellaneous Equipment,5000.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4003,Transmssn & Distribution,Electricity,2500.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4017,Transmssn & Distribution,Seminars/Conferences/Dues,250.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4019,Transmssn & Distribution,Publications/Subscription,250.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4020,Transmssn & Distribution,Temporary Services,0.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4029,Transmssn & Distribution,Vehicle Repairs,2000.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4035,Transmssn & Distribution,Consultant Services,7500.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4041,Transmssn & Distribution,Meter Repairs/Replacement,1000.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4144,Transmssn & Distribution,General Repairs,5000.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4255,Transmssn & Distribution,Tools & Operating Suppl,12500.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4300,Transmssn & Distribution,Safety Equipment,1000.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4330,Transmssn & Distribution,House Connections,5000.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4331,Transmssn & Distribution,Water Main Improvements,30000.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4332,Transmssn & Distribution,Hydrant Installations,10000.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,8340,4333,Transmssn & Distribution,Metering/Recording Suppl,1000.0,89,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9000,9010,Employee Benefits,State Retirement,83500.0,90,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9000,9030,Employee Benefits,Social Security,41706.0,90,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9000,9035,Employee Benefits,MIA Commuter Tax,1855.0,90,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9000,9040,Employee Benefits,Workmens Compensation,33840.0,90,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9000,9060,Employee Benefits,Health Insurance,125000.0,90,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9000,9070,Employee Benefits,Dental Insurance,9405.0,90,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9710,6000.627,Serial Bonds,Public Imp Bd-1996,0.0,91,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9710,6000.632,Serial Bonds,Public Imp Bd-2009,43207.0,91,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9710,6000.697,Serial Bonds,Public Imp Bd-2012 BdRf,0.0,91,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9710,6000.706,Serial Bonds,Public Imp Bd- 2013,716.0,91,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9710,7000,Serial Bonds,Interest,15884.0,91,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9730,6000.702,Bond Anticipation Notes,LM GFac Veh DPWBl dEqpFHI m,0.0,92,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9730,7000,Bond Anticipation Notes,Interest,25143.0,92,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9900,9901,Interfund Transfers,Transfer To General Fd,120000.0,93,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,F,9900,9950,Interfund Transfers,Transfer To Capital Fd,15000.0,93,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,1900,1910,Special Items,Unallocated Insurance,23000.0,94,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,1900,1950,Special Items,Taxes/Assess Mini Propty,10000.0,94,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,1900,1990,Special Items,Contingent Account,7500.0,94,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,1010,Library,Salaries,1173440.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,1012,Library,Emergency Compensation,4000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,2101,Library,Office Equipment,3500.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,2104,Library,Building Equipment,1900.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,2146,Library,Audio Cassettes & CD's,11900.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,2147,Library,Books,91000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,2149,Library,Periodicals/Serials,19000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,2150,Library,Video Cassettes,15500.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,2160,Library,Misic CD's,2500.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,2162,Library,eBooks,15000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,2164,Library,eAudios,5700.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4001,Library,Telephone,4200.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4002,Library,Service Contracts,18400.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4003,Library,Electricity,42000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4005,Library,Fuel Oil,10000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4008,Library,Water,2000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4010,Library,Operating Supplies,0.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4011,Library,Bldg & Grounds Supplies,9200.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4012,Library,Bldg & Grds Rprs/Mint,26800.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4017,Library,Seminars/Conferences/Dues,12000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4018,Library,Mscellaneous,750.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4020,Library,Temporary Services,0.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4025,Library,Postage,1000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4027,Library,Computer Supplies,2500.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4107,Library,Independent Audit,6500.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4114,Library,Professional Services,13000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4123,Library,Equipment Maintenance,800.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4136,Library,Payroll Processing,3200.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4164,Library,Publicity,6500.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4271,Library,Rent-Parking Area,3750.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4334,Library,Library Supplies,15000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4335,Library,Circulation System Maint,75000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,7410,4395,Library,Programmng,20000.0,95,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,9000,9010,Employee Benefits,State Retirement,159608.0,96,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,9000,9030,Employee Benefits,Social Security,89768.0,96,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,9000,9035,Employee Benefits,MIA Commuter Tax,3990.0,96,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,9000,9040,Employee Benefits,Workmens Compensation,10500.0,96,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,9000,9055,Employee Benefits,Disability Insurance,2500.0,96,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,9000,9060,Employee Benefits,Health Insurance,243460.0,96,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,9000,9070,Employee Benefits,Dental Insurance,18200.0,96,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,9900,9901,Interfund Transfers,Transfer To General Fd,3000.0,97,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,L,9900,9950,Interfund Transfers,Transfer To Capital Fd,50000.0,97,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,V,9900,9901,Interfund Transfers,Transfer To General Fd,0.0,98,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+expense,V,9900,9904,Interfund Transfers,Transfer To Water Fd,0.0,98,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1001,"","Real Property Taxes 11,80",13669890.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1030,"",Special Taxes,32000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1090,"",Penalties/Interest-Taxes,20000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1130,"",Utilittes Gross Recpt Tax,120000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1162,"",Sales Tax,840000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1235,"",Tax Advertising Charges,0.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1255,"",Clerk Fees,1000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1289,"",Search Fee,3000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1510,"",Traffic Detail,5000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1520,"",Police Fees,100.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1525,"",Fire Dept,7000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1540,"",Fire Inspection Fees,40000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1710,"",Public Works Service,5000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1720,"",Parking Lots & Permits,625000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1721,"",Parking Lots - Decal,0.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1740,"",Parking Meter Fees,45000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,1741,"",Parking Meter Fees Other,280000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2001,"",Park & Recreation Charges,0.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2002,"",Five Mle Run,20000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2003,"",Tennis Fees & Permits I,10000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2004,"",Paddle Tennis Fees/Permt,7500.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2010,"",Field Permts,180000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2091,"",Day Camp Registrations,165000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2092,"",Day Camp T-Shirts,1000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2110,"",Zoning Fees,6000.0,99,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2115,"",Planning Fees,5000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2165,"",ETPA,3000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2210,"",Gen Serv Other Gov'ts,0.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2260,"",Other Police Services,15000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2300,"",Snow Removal-Other Gov'ts,15000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2385,"",Town Share Memorial Day,2500.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2395,"",L-M Cable Control Bd,60000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2401,"",Interest Earnings,8000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2410,"",Real Property Rental,148000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2450,"",Commissions,1000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2501,"",Occupational Licenses,6000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2544,"",Dog Licenses,0.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2590,"",Permts - Other,428000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2591,"",Alarm Permts,45000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2592,"",Architectural Review Fees,7000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2610,"",Fines & Forfeited Bail,475000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2612,"",Fines/Handicap,500.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2650,"",Sale of Scrap/Excess Mat t,5000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2651,"",Centennial Books,0.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2655,"",Monor Sales,0.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2680,"",Insurance Recoveries,40000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2701,"",Refund of Appro-Prior Yrs,30000.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2705,"",Gifts & Donations,0.0,100,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2770,"",Mscellaneous,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2773,"",Willow Pk,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2777,"",Environmental Com,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2799,"",Unexpended Balance,250000.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2801,"",Transfer From Library Fd,1500.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2802,"",Transfer From Debt Svc,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2803,"",Transfer From Water Fund,120000.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,2855,"",Transfer From Trust Fd,7500.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,3001,"",Per Capita,75000.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,3005,"",Mortgage Tax,265000.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,3089,"",Emergency Disaster Assist,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,3380,"",State Asset Forfeit-Polic,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,3389,"",Public Safety - Police,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,3390,"",Public Safety - Fire,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,3502,"",Chips Program,116000.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,3820,"",Youth Programs,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,3960,"",Emerg Disaster Asst Fema,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,4390,"",Public Safety-Potice,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,4398,"",Public Safety-Fire,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,A,0000,4960,"",Emerg Disaster Asst Fema,0.0,101,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,F,0000,2140,"","Metered Water Sales 1, 63",2700000.0,102,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,F,0000,2142,"",Unmetered Water Sales,6000.0,102,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,F,0000,2143,"",Lead Sampling Charges,100.0,102,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,F,0000,2144,"",Water Service Charges,1000.0,102,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,F,0000,2155,"",Water Sales Sem S/C,197060.0,102,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,F,0000,2401,"",Interest Earnings,150.0,102,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,F,0000,2770,"",Mscellaneous,0.0,102,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,F,0000,2799,"",Unexpended Balance,-660956.0,102,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,F,0000,2802,"",Transfer From Debt Svc,0.0,102,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,F,0000,2810,"",Transfer From General Fd,2000.0,102,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,2082,"",Library Charges - Fines,50000.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,2360,"","Library Sves - Other Govt 1, 12",1236945.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,2401,"",Interest Earnings,150.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,2655,"",Monor Sales,750.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,2670,"",Sale of Instructnl Mater,4000.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,2701,"",Refund of Appro-Prior Yrs,0.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,2705,"",Gifts & Donations,7500.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,2770,"",Mscellaneous,8000.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,2799,"",Unexpended Balance,30000.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,2810,"",Transfer From General Fd,895721.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,2855,"",Transfer From Trust Fd,0.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,3840,"",State Ard For Libraries,4500.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,L,0000,4960,"",Emerg Disaster Asst Fema,0.0,103,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,V,0000,2401,"",Interest Earnings,0.0,105,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,V,0000,2710,"",Premium on Obligations,0.0,105,village-of-larchmont_2016-17_adopted_54dc1baa.pdf
+revenue,V,0000,2850,"",Transfer From Capital Prj,0.0,105,village-of-larchmont_2016-17_adopted_54dc1baa.pdf

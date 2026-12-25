@@ -1,0 +1,1143 @@
+side,fund,function,object,department,description,amount,page,file
+expense,001,1010,100,VILLAGE BOARD,REGULAR,24480.0,115,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1010,106,VILLAGE BOARD,HEALTH STP,1000.0,115,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1010,400,VILLAGE BOARD,CONTRACT'L,0.0,115,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1010,402,VILLAGE BOARD,TELEPHONE,0.0,115,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1010,406,VILLAGE BOARD,OFFCSUPPLS,1500.0,115,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1010,409,VILLAGE BOARD,PRFDUESMTG,10250.0,115,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1110,100,VILLAGE JUSTICE,REGULAR,0.0,115,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1130,101,VILLAGE TRAFFIC VIOLATIONS,OVERTIME,500.0,115,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1130,405,VILLAGE TRAFFIC VIOLATIONS,PRINTPOSTG,1700.0,116,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1130,406,VILLAGE TRAFFIC VIOLATIONS,OFFCSUPPLS,500.0,116,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1130,520,VILLAGE TRAFFIC VIOLATIONS,INTERMUNI,127341.0,116,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1210,100,VILLAGE MAYOR,REGULAR,9180.0,116,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1210,402,VILLAGE MAYOR,TELEPHONE,0.0,116,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1210,405,VILLAGE MAYOR,PRINTPOSTG,250.0,116,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1210,406,VILLAGE MAYOR,OFFCSUPPLS,200.0,116,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1210,409,VILLAGE MAYOR,PRFDUESMTG,1500.0,116,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,100,VILLAGE MANAGER,REGULAR,266065.0,116,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,102,VILLAGE MANAGER,LONGEVITY,1800.0,116,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,104,VILLAGE MANAGER,SICK PAY,1498.0,116,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,106,VILLAGE MANAGER,HEALTH STP,0.0,116,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,110,VILLAGE MANAGER,PART TIME,32000.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,122,VILLAGE MANAGER,INLIEU VAC,2947.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,211,VILLAGE MANAGER,EQUIP COMP,0.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,400,VILLAGE MANAGER,CONTRACT'L,0.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,402,VILLAGE MANAGER,TELEPHONE,5714.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,405,VILLAGE MANAGER,PRINTPOSTG,750.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,406,VILLAGE MANAGER,OFFCSUPPLS,4000.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,407,VILLAGE MANAGER,MNTRPOFCEQ,2700.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,409,VILLAGE MANAGER,PRFDUESMTG,3950.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,410,VILLAGE MANAGER,VEHOPEREXP,250.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,411,VILLAGE MANAGER,UNLEADED,300.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,444,VILLAGE MANAGER,LEASING,0.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1230,536,VILLAGE MANAGER,TUITIONRMB,8000.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1320,450,AUDITOR-GENERAL,AUDITOR,42150.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,100,COLLECTOR TREASURER,REGULAR,143528.0,117,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,101,COLLECTOR TREASURER,OVERTIME,2122.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,102,COLLECTOR TREASURER,LONGEVITY,1650.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,104,COLLECTOR TREASURER,SICK PAY,1487.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,122,COLLECTOR TREASURER,INLIEU VAC,3661.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,211,COLLECTOR TREASURER,EQUIP COMP,0.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,400,COLLECTOR TREASURER,CONTRACT'L,1500.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,402,COLLECTOR TREASURER,TELEPHONE,2336.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,405,COLLECTOR TREASURER,PRINTPOSTG,8000.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,406,COLLECTOR TREASURER,OFFCSUPPLS,2750.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,407,COLLECTOR TREASURER,MNTRPOFCEQ,3500.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,409,COLLECTOR TREASURER,PRFDUESMTG,3400.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,417,COLLECTOR TREASURER,BOND EXP,7750.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1325,446,COLLECTOR TREASURER,CONSULTING,8300.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1340,406,BUDGET,OFFCSUPPLS,1000.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1410,211,VILLAGE CLERK,EQUIP COMP,0.0,118,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1410,400,VILLAGE CLERK,CONTRACT'L,6000.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1410,401,VILLAGE CLERK,PUBLICAT'N,4000.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1410,405,VILLAGE CLERK,PRINTPOSTG,1100.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1410,406,VILLAGE CLERK,OFFCSUPPLS,2000.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1410,520,VILLAGE CLERK,INTERMUNI,206501.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,100,LAW,REGULAR,147940.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,102,LAW,LONGEVITY,0.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,104,LAW,SICK PAY,319.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,106,LAW,HEALTH STP,0.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,110,LAW,PART TIME,5400.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,201,LAW,EQUIPMENT,250.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,211,LAW,EQUIP COMP,0.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,400,LAW,CONTRACT'L,7580.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,402,LAW,TELEPHONE,450.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,405,LAW,PRINTPOSTG,280.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,406,LAW,OFFCSUPPLS,1000.0,119,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,409,LAW,PRFDUESMTG,2000.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,40901,LAW,CONFERENCE,0.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,425,LAW,LABORCNSL,0.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,457,LAW,LEGAL SVCE,0.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,458,LAW,SPEC LEGAL,50000.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,45801,LAW,APPRAISALS,0.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,468,LAW,AUCTION,0.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,490,LAW,BOOKS,0.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1420,520,LAW,INTERMUNI,0.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,100,PERSONNEL,REGULAR,138530.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,101,PERSONNEL,OVERTIME,1000.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,102,PERSONNEL,LONGEVITY,1650.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,104,PERSONNEL,SICK PAY,2131.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,110,PERSONNEL,PART TIME,9000.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,122,PERSONNEL,INLIEU VAC,2300.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,211,PERSONNEL,EQUIP COMP,2000.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,400,PERSONNEL,CONTRACT'L,0.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,402,PERSONNEL,TELEPHONE,2500.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,405,PERSONNEL,PRINTPOSTG,700.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,406,PERSONNEL,OFFCSUPPLS,1800.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,407,PERSONNEL,MNTRPOFCEQ,1800.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,409,PERSONNEL,PRFDUESMTG,250.0,120,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,452,PERSONNEL,TRNG/EDCTN,2000.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,538,PERSONNEL,EMPWELLPRG,0.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1430,539,PERSONNEL,EMPINCENTV,0.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1431,100,SAFETY DIRECTOR-GENERAL,REGULAR,10471.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1431,104,SAFETY DIRECTOR-GENERAL,SICK PAY,258.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1431,122,SAFETY DIRECTOR-GENERAL,INLIEU VAC,243.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1431,402,SAFETY DIRECTOR-GENERAL,TELEPHONE,500.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1431,406,SAFETY DIRECTOR-GENERAL,OFFCSUPPLS,1700.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1431,411,SAFETY DIRECTOR-GENERAL,UNLEADED,0.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1431,435,SAFETY DIRECTOR-GENERAL,UNIFORMS,6000.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1431,452,SAFETY DIRECTOR-GENERAL,TRNG/EDCTN,4000.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1431,517,SAFETY DIRECTOR-GENERAL,NIMS/EMERG,1000.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1431,518,SAFETY DIRECTOR-GENERAL,OSHACOMPLC,3000.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1440,100,VILLAGE ENGINEER-GENERAL,REGULAR,31635.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1440,104,VILLAGE ENGINEER-GENERAL,SICK PAY,487.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1440,122,VILLAGE ENGINEER-GENERAL,INLIEU VAC,1217.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1440,459,VILLAGE ENGINEER-GENERAL,CONTR ENG,2000.0,121,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,100,MUNICIPAL BUILDING,REGULAR,83269.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,101,MUNICIPAL BUILDING,OVERTIME,4500.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,102,MUNICIPAL BUILDING,LONGEVITY,1650.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,103,MUNICIPAL BUILDING,OUTOFTITLE,514.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,104,MUNICIPAL BUILDING,SICK PAY,1281.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,106,MUNICIPAL BUILDING,HEALTH STP,1000.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,112,MUNICIPAL BUILDING,STANDBY PR,5925.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,201,MUNICIPAL BUILDING,EQUIPMENT,2000.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,400,MUNICIPAL BUILDING,CONTRACT'L,0.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,402,MUNICIPAL BUILDING,TELEPHONE,2547.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,403,MUNICIPAL BUILDING,ELECTRICIT,21800.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,404,MUNICIPAL BUILDING,HEAT,14120.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,410,MUNICIPAL BUILDING,VEHOPEREXP,750.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,411,MUNICIPAL BUILDING,UNLEADED,3785.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,413,MUNICIPAL BUILDING,MATRLSPPLS,10000.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,432,MUNICIPAL BUILDING,MAINT BLDG,30000.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,435,MUNICIPAL BUILDING,UNIFORMS,1200.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1620,460,MUNICIPAL BUILDING,OTHER,500.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,100,RODRIGUES OPERATIONS CENTER,REGULAR,41302.0,122,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,101,RODRIGUES OPERATIONS CENTER,OVERTIME,2500.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,102,RODRIGUES OPERATIONS CENTER,LONGEVITY,550.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,103,RODRIGUES OPERATIONS CENTER,OUTOFTITLE,500.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,104,RODRIGUES OPERATIONS CENTER,SICK PAY,935.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,106,RODRIGUES OPERATIONS CENTER,HEALTH STP,0.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,201,RODRIGUES OPERATIONS CENTER,EQUIPMENT,500.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,402,RODRIGUES OPERATIONS CENTER,TELEPHONE,1281.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,403,RODRIGUES OPERATIONS CENTER,ELECTRICIT,46400.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,404,RODRIGUES OPERATIONS CENTER,HEAT,59000.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,413,RODRIGUES OPERATIONS CENTER,MATRLSPPLS,7800.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,432,RODRIGUES OPERATIONS CENTER,MAINT BLDG,25000.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1630,435,RODRIGUES OPERATIONS CENTER,UNIFORMS,0.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,100,CENTRAL GARAGE,REGULAR,169044.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,101,CENTRAL GARAGE,OVERTIME,20000.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,102,CENTRAL GARAGE,LONGEVITY,750.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,103,CENTRAL GARAGE,OUTOFTITLE,1028.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,104,CENTRAL GARAGE,SICK PAY,2601.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,122,CENTRAL GARAGE,INLIEU VAC,0.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,201,CENTRAL GARAGE,EQUIPMENT,10000.0,123,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,211,CENTRAL GARAGE,EQUIP COMP,2500.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,413,CENTRAL GARAGE,MATRLSPPLS,35000.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,432,CENTRAL GARAGE,MAINT BLDG,1500.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,456,CENTRAL GARAGE,REPAIR EQ,1500.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46101,CENTRAL GARAGE,PARTS-STMN,32000.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46102,CENTRAL GARAGE,PARTS SNOW,20000.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46103,CENTRAL GARAGE,PARTS STLT,1000.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46105,CENTRAL GARAGE,PARTS SEWR,500.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46106,CENTRAL GARAGE,PARTS REFS,40000.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46107,CENTRAL GARAGE,PARTS STCL,4500.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46109,CENTRAL GARAGE,PARTS STRM,500.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46110,CENTRAL GARAGE,PARTS BLDG,2500.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46111,CENTRAL GARAGE,PARTS POLC,20000.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46112,CENTRAL GARAGE,PARTS FIRE,2000.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46113,CENTRAL GARAGE,PARTS REC,6000.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46114,CENTRAL GARAGE,PARTS MNTC,5000.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46115,CENTRAL GARAGE,PARTS SFTY,750.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1640,46117,CENTRAL GARAGE,PARTS MNGR,0.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1650,203,COMMUNICATION SYSTEM-GENERAL,EQUIP GOV,35100.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1650,211,COMMUNICATION SYSTEM-GENERAL,EQUIP COMP,20400.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1650,400,COMMUNICATION SYSTEM-GENERAL,CONTRACT'L,20400.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1650,402,COMMUNICATION SYSTEM-GENERAL,TELEPHONE,2789.0,124,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1650,413,COMMUNICATION SYSTEM-GENERAL,MATRLSPPLS,2500.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1650,446,COMMUNICATION SYSTEM-GENERAL,CONSULTING,40000.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1650,460,COMMUNICATION SYSTEM-GENERAL,OTHER,2200.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1650,553,COMMUNICATION SYSTEM-GENERAL,COMPSFTWR,24737.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,100,FINANCE DEPARTEMENT-GENERAL,REGULAR,280593.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,101,FINANCE DEPARTEMENT-GENERAL,OVERTIME,6992.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,102,FINANCE DEPARTEMENT-GENERAL,LONGEVITY,3550.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,103,FINANCE DEPARTEMENT-GENERAL,OUTOFTITLE,0.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,104,FINANCE DEPARTEMENT-GENERAL,SICK PAY,1867.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,106,FINANCE DEPARTEMENT-GENERAL,HEALTH STP,1000.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,110,FINANCE DEPARTEMENT-GENERAL,PART TIME,2700.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,122,FINANCE DEPARTEMENT-GENERAL,INLIEU VAC,3766.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,201,FINANCE DEPARTEMENT-GENERAL,EQUIPMENT,0.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,211,FINANCE DEPARTEMENT-GENERAL,EQUIP COMP,2000.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,400,FINANCE DEPARTEMENT-GENERAL,CONTRACT'L,0.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,402,FINANCE DEPARTEMENT-GENERAL,TELEPHONE,1169.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,405,FINANCE DEPARTEMENT-GENERAL,PRINTPOSTG,7200.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,406,FINANCE DEPARTEMENT-GENERAL,OFFCSUPPLS,3000.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,407,FINANCE DEPARTEMENT-GENERAL,MNTRPOFCEQ,2600.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,409,FINANCE DEPARTEMENT-GENERAL,PRFDUESMTG,3000.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,553,FINANCE DEPARTEMENT-GENERAL,COMPSFTWR,41917.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1680,554,FINANCE DEPARTEMENT-GENERAL,CUSTSPPRT,7608.0,125,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1910,400,UNALLOCATED INS & BLANKET PLCY,CONTRACT'L,533877.0,126,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1910,457,UNALLOCATED INS & BLANKET PLCY,NO FAULT,0.0,126,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1910,458,UNALLOCATED INS & BLANKET PLCY,SPEC LEGAL,100000.0,126,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1920,400,MUNICIPAL ASSOCIATION DUES,CONTRACT'L,13080.0,126,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1930,400,JUDGEMENTS & CLAIMS-VIL GEN,CONTRACT'L,100000.0,126,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1950,400,TOWN TAX ON PROP-GENERAL,CONTRACT'L,70.0,126,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1964,400,TAX CERTIORARI REFUNDS,CONTRACT'L,120000.0,127,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1980,400,MTA EMPLOYER TAX-GENERAL,CONTRACT'L,54844.0,127,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,1990,400,CONTINGENCY ACCOUNT-GEN,CONTRACT'L,341375.0,127,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,100,POLICE,REGULAR,6616635.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,101,POLICE,OVERTIME,1318000.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,102,POLICE,LONGEVITY,52650.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,103,POLICE,OUTOFTITLE,3500.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,104,POLICE,SICK PAY,40000.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,106,POLICE,HEALTH STP,28348.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,107,POLICE,REGHOLIDAY,320000.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,108,POLICE,SUPHOLIDAY,51000.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,121,POLICE,PERSONAL,18000.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,122,POLICE,INLIEU VAC,6540.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,156,POLICE,COLLEGE,0.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,160,POLICE,LANGUAGE,6000.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,201,POLICE,EQUIPMENT,27330.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,207,POLICE,EQUIP VHCL,0.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,210,POLICE,UNIFORMS,0.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,211,POLICE,EQUIP COMP,15000.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,260,POLICE,EQUIP MISC,7000.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,400,POLICE,CONTRACT'L,0.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,402,POLICE,TELEPHONE,31400.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,405,POLICE,PRINTPOSTG,7500.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,406,POLICE,OFFCSUPPLS,28000.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,407,POLICE,MNTRPOFCEQ,17500.0,128,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,409,POLICE,PRFDUESMTG,3000.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,410,POLICE,VEHOPEREXP,12000.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,411,POLICE,UNLEADED,57500.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,421,POLICE,RADIO RPRS,12000.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,438,POLICE,AUX POLICE,3000.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,442,POLICE,CARWASH,1500.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,443,POLICE,PHOTOSPPLS,0.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,445,POLICE,TOWING,2500.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,451,POLICE,TRAINING,12150.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,452,POLICE,TRNG/EDCTN,34700.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,454,POLICE,CONT-CLERI,2500.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,455,POLICE,REPAIR VEH,14000.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,518,POLICE,OSHACOMPLC,0.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,553,POLICE,COMPSFTWR,65000.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,555,POLICE,UNIFRMCLNG,33550.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3120,556,POLICE,UNIFORMS,70000.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3121,100,POLICE CIVILIAN,REGULAR,457549.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3121,101,POLICE CIVILIAN,OVERTIME,25000.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3121,102,POLICE CIVILIAN,LONGEVITY,4525.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3121,104,POLICE CIVILIAN,SICK PAY,195.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3121,106,POLICE CIVILIAN,HEALTH STP,0.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3121,110,POLICE CIVILIAN,PART TIME,109034.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3121,122,POLICE CIVILIAN,INLIEU VAC,0.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3121,555,POLICE CIVILIAN,UNIFRMCLNG,1250.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3121,556,POLICE CIVILIAN,UNIFORMS,2750.0,129,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3122,100,POLICE BUILDING,REGULAR,83269.0,130,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3122,101,POLICE BUILDING,OVERTIME,4000.0,130,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3122,102,POLICE BUILDING,LONGEVITY,900.0,130,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3122,104,POLICE BUILDING,SICK PAY,328.0,130,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3122,122,POLICE BUILDING,INLIEU VAC,2383.0,130,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3122,201,POLICE BUILDING,EQUIPMENT,0.0,130,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3122,403,POLICE BUILDING,ELECTRICIT,40000.0,130,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3122,404,POLICE BUILDING,HEAT,6015.0,130,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3122,432,POLICE BUILDING,MAINT BLDG,48000.0,130,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3150,440,POLICE JAIL,MEALPRISON,2000.0,130,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3310,100,POLICE TRAFFIC CONTROL,REGULAR,39050.0,130,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3310,101,POLICE TRAFFIC CONTROL,OVERTIME,0.0,130,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3310,102,POLICE TRAFFIC CONTROL,LONGEVITY,1025.0,131,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3310,104,POLICE TRAFFIC CONTROL,SICK PAY,0.0,131,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3310,403,POLICE TRAFFIC CONTROL,ELECTRICIT,13200.0,131,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3310,413,POLICE TRAFFIC CONTROL,MATRLSPPLS,17500.0,131,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3310,456,POLICE TRAFFIC CONTROL,REPAIR EQ,500.0,131,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3310,549,POLICE TRAFFIC CONTROL,TRFCLGHTMT,5000.0,131,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3320,101,PARKING-METERED,OVERTIME,0.0,131,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3320,201,PARKING-METERED,EQUIPMENT,0.0,131,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3320,413,PARKING-METERED,MATRLSPPLS,1500.0,131,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3320,456,PARKING-METERED,REPAIR EQ,1000.0,131,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3389,260,POLICE MARINE UNIT,EQUIP MISC,5000.0,131,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3389,410,POLICE MARINE UNIT,VEHOPEREXP,4000.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3389,411,POLICE MARINE UNIT,UNLEADED,2170.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3389,452,POLICE MARINE UNIT,TRNG/EDCTN,2500.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,100,FIRE DEPARTMENT,REGULAR,61936.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,201,FIRE DEPARTMENT,EQUIPMENT,12000.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,202,FIRE DEPARTMENT,EQUIP FIRE,0.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,207,FIRE DEPARTMENT,EQUIP VHCL,0.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,211,FIRE DEPARTMENT,EQUIP COMP,2700.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,223,FIRE DEPARTMENT,E-FIREGEAR,46000.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,224,FIRE DEPARTMENT,E-FIREHOSE,7500.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,260,FIRE DEPARTMENT,EQUIP MISC,51322.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,261,FIRE DEPARTMENT,EQUIP CNFN,4000.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,402,FIRE DEPARTMENT,TELEPHONE,8861.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,403,FIRE DEPARTMENT,ELECTRICIT,55500.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,404,FIRE DEPARTMENT,HEAT,68515.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,406,FIRE DEPARTMENT,OFFCSUPPLS,6000.0,132,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,409,FIRE DEPARTMENT,PRFDUESMTG,860.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,410,FIRE DEPARTMENT,VEHOPEREXP,3500.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,411,FIRE DEPARTMENT,UNLEADED,12000.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,412,FIRE DEPARTMENT,DIESEL,9500.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,413,FIRE DEPARTMENT,MATRLSPPLS,15000.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,415,FIRE DEPARTMENT,ABRSVCHEM,3000.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,416,FIRE DEPARTMENT,MNTFIREALM,1500.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,420,FIRE DEPARTMENT,STANDBYEXP,2500.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,421,FIRE DEPARTMENT,RADIO RPRS,22000.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,424,FIRE DEPARTMENT,PHYSICIAN,6000.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,426,FIRE DEPARTMENT,FIREINSPCT,0.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,431,FIRE DEPARTMENT,RENT PROP,33862.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,432,FIRE DEPARTMENT,MAINT BLDG,65000.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,435,FIRE DEPARTMENT,UNIFORMS,1000.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,452,FIRE DEPARTMENT,TRNG/EDCTN,9500.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,454,FIRE DEPARTMENT,CONT-CLERI,3600.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,455,FIRE DEPARTMENT,REPAIR VEH,65000.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,456,FIRE DEPARTMENT,REPAIR EQ,30000.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,511,FIRE DEPARTMENT,FIREPRVTRG,10000.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,518,FIRE DEPARTMENT,OSHACOMPLC,20000.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3410,520,FIRE DEPARTMENT,INTERMUNI,140000.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3510,100,CONTROL OF ANIMALS,REGULAR,71826.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3510,101,CONTROL OF ANIMALS,OVERTIME,7500.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3510,102,CONTROL OF ANIMALS,LONGEVITY,1025.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3510,104,CONTROL OF ANIMALS,SICK PAY,1105.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3510,406,CONTROL OF ANIMALS,OFFCSUPPLS,495.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3510,410,CONTROL OF ANIMALS,VEHOPEREXP,0.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3510,430,CONTROL OF ANIMALS,SPCA FEES,0.0,133,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3510,435,CONTROL OF ANIMALS,UNIFORMS,550.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3510,451,CONTROL OF ANIMALS,TRAINING,500.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3510,555,CONTROL OF ANIMALS,UNIFRMCLNG,250.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3511,430,SPCA,SPCA FEES,38383.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,100,SAFETY INSPECTION,REGULAR,541764.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,101,SAFETY INSPECTION,OVERTIME,10000.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,102,SAFETY INSPECTION,LONGEVITY,2400.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,103,SAFETY INSPECTION,OUTOFTITLE,3000.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,104,SAFETY INSPECTION,SICK PAY,2019.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,106,SAFETY INSPECTION,HEALTH STP,0.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,110,SAFETY INSPECTION,PART TIME,0.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,201,SAFETY INSPECTION,EQUIPMENT,0.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,211,SAFETY INSPECTION,EQUIP COMP,6600.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,400,SAFETY INSPECTION,CONTRACT'L,143100.0,134,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,402,SAFETY INSPECTION,TELEPHONE,6500.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,405,SAFETY INSPECTION,PRINTPOSTG,5000.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,406,SAFETY INSPECTION,OFFCSUPPLS,4500.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,407,SAFETY INSPECTION,MNTRPOFCEQ,3924.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,408,SAFETY INSPECTION,CONSTBSECT,5000.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,409,SAFETY INSPECTION,PRFDUESMTG,1800.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,410,SAFETY INSPECTION,VEHOPEREXP,500.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,411,SAFETY INSPECTION,UNLEADED,2900.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,422,SAFETY INSPECTION,EMERGRPRS,0.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,435,SAFETY INSPECTION,UNIFORMS,1600.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,452,SAFETY INSPECTION,TRNG/EDCTN,250.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,455,SAFETY INSPECTION,REPAIR VEH,500.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,536,SAFETY INSPECTION,TUITIONRMB,0.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3620,553,SAFETY INSPECTION,COMPSFTWR,5000.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,3650,460,DEMOLITION,OTHER,500.0,135,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,4980,400,WEED & GRASS CONTROL,CONTRACT'L,0.0,136,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,4980,460,WEED & GRASS CONTROL,OTHER,500.0,136,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,4981,400,WEED AND GRASS CONTROL,CONTRACT'L,2000.0,136,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,100,STREET ADMINISTRATION,REGULAR,211903.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,101,STREET ADMINISTRATION,OVERTIME,18000.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,102,STREET ADMINISTRATION,LONGEVITY,2325.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,103,STREET ADMINISTRATION,OUTOFTITLE,360.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,104,STREET ADMINISTRATION,SICK PAY,2091.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,106,STREET ADMINISTRATION,HEALTH STP,1000.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,122,STREET ADMINISTRATION,INLIEU VAC,2775.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,201,STREET ADMINISTRATION,EQUIPMENT,500.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,211,STREET ADMINISTRATION,EQUIP COMP,0.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,400,STREET ADMINISTRATION,CONTRACT'L,0.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,402,STREET ADMINISTRATION,TELEPHONE,9523.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,405,STREET ADMINISTRATION,PRINTPOSTG,3000.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,406,STREET ADMINISTRATION,OFFCSUPPLS,9000.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,407,STREET ADMINISTRATION,MNTRPOFCEQ,3000.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,409,STREET ADMINISTRATION,PRFDUESMTG,1500.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,410,STREET ADMINISTRATION,VEHOPEREXP,500.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,452,STREET ADMINISTRATION,TRNG/EDCTN,4500.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5010,553,STREET ADMINISTRATION,COMPSFTWR,1000.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,100,STREET MAINTENANCE,REGULAR,925945.0,137,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,101,STREET MAINTENANCE,OVERTIME,61650.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,102,STREET MAINTENANCE,LONGEVITY,8000.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,103,STREET MAINTENANCE,OUTOFTITLE,12000.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,104,STREET MAINTENANCE,SICK PAY,2527.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,106,STREET MAINTENANCE,HEALTH STP,0.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,110,STREET MAINTENANCE,PART TIME,14400.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,112,STREET MAINTENANCE,STANDBY PR,7706.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,122,STREET MAINTENANCE,INLIEU VAC,5455.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,200,STREET MAINTENANCE,EQUIP CAP,1000.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,201,STREET MAINTENANCE,EQUIPMENT,0.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,207,STREET MAINTENANCE,EQUIP VHCL,0.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,211,STREET MAINTENANCE,EQUIP COMP,1000.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,404,STREET MAINTENANCE,HEAT,55060.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,410,STREET MAINTENANCE,VEHOPEREXP,70000.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,411,STREET MAINTENANCE,UNLEADED,16000.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,412,STREET MAINTENANCE,DIESEL,18000.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,413,STREET MAINTENANCE,MATRLSPPLS,90000.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,432,STREET MAINTENANCE,MAINT BLDG,35000.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,433,STREET MAINTENANCE,EQ RENTAL,8000.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,435,STREET MAINTENANCE,UNIFORMS,10800.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,437,STREET MAINTENANCE,STRT SIGNS,1500.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,439,STREET MAINTENANCE,ROAD MAT'L,90000.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5110,456,STREET MAINTENANCE,REPAIR EQ,7500.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,100,SNOW REMOVAL,REGULAR,0.0,138,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,101,SNOW REMOVAL,OVERTIME,160000.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,102,SNOW REMOVAL,LONGEVITY,0.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,103,SNOW REMOVAL,OUTOFTITLE,150.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,122,SNOW REMOVAL,INLIEU VAC,0.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,201,SNOW REMOVAL,EQUIPMENT,10000.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,410,SNOW REMOVAL,VEHOPEREXP,5000.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,411,SNOW REMOVAL,UNLEADED,200.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,412,SNOW REMOVAL,DIESEL,9500.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,413,SNOW REMOVAL,MATRLSPPLS,6500.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,415,SNOW REMOVAL,ABRSVCHEM,140000.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,433,SNOW REMOVAL,EQ RENTAL,7500.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5142,456,SNOW REMOVAL,REPAIR EQ,5000.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5182,100,STREET LIGHTING,REGULAR,39050.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5182,101,STREET LIGHTING,OVERTIME,1030.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5182,102,STREET LIGHTING,LONGEVITY,0.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5182,403,STREET LIGHTING,ELECTRICIT,96000.0,139,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5182,410,STREET LIGHTING,VEHOPEREXP,2750.0,140,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5182,412,STREET LIGHTING,DIESEL,1600.0,140,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5182,413,STREET LIGHTING,MATRLSPPLS,15000.0,140,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5182,456,STREET LIGHTING,REPAIR EQ,250.0,140,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5410,436,SIDEWALKS,REPAIRPROP,0.0,140,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5650,100,OFF-STREET PARKING,REGULAR,34567.0,140,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5650,101,OFF-STREET PARKING,OVERTIME,500.0,140,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5650,102,OFF-STREET PARKING,LONGEVITY,750.0,140,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,5650,104,OFF-STREET PARKING,SICK PAY,532.0,140,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6410,400,PUBLICITY,CONTRACT'L,36000.0,141,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6420,110,DOWNTOWN DEVELOPMENT,PART TIME,0.0,141,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6420,405,DOWNTOWN DEVELOPMENT,PRINTPOSTG,0.0,141,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6420,406,DOWNTOWN DEVELOPMENT,OFFCSUPPLS,0.0,141,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6420,409,DOWNTOWN DEVELOPMENT,PRFDUESMTG,0.0,141,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6420,460,DOWNTOWN DEVELOPMENT,OTHER,0.0,141,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6420,496,DOWNTOWN DEVELOPMENT,BUSNSEVNTS,0.0,141,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6420,497,DOWNTOWN DEVELOPMENT,CELEBOTHER,0.0,141,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6989,100,ECONOMIC OPPORTUNITY & DEVELP,REGULAR,22938.0,141,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6989,101,ECONOMIC OPPORTUNITY & DEVELP,OVERTIME,2500.0,142,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6989,400,ECONOMIC OPPORTUNITY & DEVELP,CONTRACT'L,2500.0,142,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6989,401,ECONOMIC OPPORTUNITY & DEVELP,PUBLICAT'N,100.0,142,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6989,402,ECONOMIC OPPORTUNITY & DEVELP,TELEPHONE,750.0,142,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6989,405,ECONOMIC OPPORTUNITY & DEVELP,PRINTPOSTG,1500.0,142,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6989,406,ECONOMIC OPPORTUNITY & DEVELP,OFFCSUPPLS,500.0,142,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6989,407,ECONOMIC OPPORTUNITY & DEVELP,MNTRPOFCEQ,699.0,142,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6989,409,ECONOMIC OPPORTUNITY & DEVELP,PRFDUESMTG,350.0,142,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6989,446,ECONOMIC OPPORTUNITY & DEVELP,CONSULTING,70000.0,142,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6989,452,ECONOMIC OPPORTUNITY & DEVELP,TRNG/EDCTN,500.0,142,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,6989,553,ECONOMIC OPPORTUNITY & DEVELP,COMPSFTWR,200.0,142,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,100,PARKS-VILLAGE,REGULAR,477491.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,101,PARKS-VILLAGE,OVERTIME,20000.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,102,PARKS-VILLAGE,LONGEVITY,2600.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,103,PARKS-VILLAGE,OUTOFTITLE,5000.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,104,PARKS-VILLAGE,SICK PAY,3085.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,110,PARKS-VILLAGE,PART TIME,32000.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,111,PARKS-VILLAGE,CUSTD/RANG,6000.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,122,PARKS-VILLAGE,INLIEU VAC,6322.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,201,PARKS-VILLAGE,EQUIPMENT,12000.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,207,PARKS-VILLAGE,EQUIP VHCL,0.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,400,PARKS-VILLAGE,CONTRACT'L,5000.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,403,PARKS-VILLAGE,ELECTRICIT,29000.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,404,PARKS-VILLAGE,HEAT,5350.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,409,PARKS-VILLAGE,PRFDUESMTG,350.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,410,PARKS-VILLAGE,VEHOPEREXP,600.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,411,PARKS-VILLAGE,UNLEADED,10500.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,412,PARKS-VILLAGE,DIESEL,4000.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,413,PARKS-VILLAGE,MATRLSPPLS,2000.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,432,PARKS-VILLAGE,MAINT BLDG,24000.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,435,PARKS-VILLAGE,UNIFORMS,4000.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,444,PARKS-VILLAGE,LEASING,1000.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,455,PARKS-VILLAGE,REPAIR VEH,3500.0,143,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,456,PARKS-VILLAGE,REPAIR EQ,16000.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,484,PARKS-VILLAGE,MNTFLDSLGH,8000.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,485,PARKS-VILLAGE,RPRPARKFAC,15000.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,486,PARKS-VILLAGE,BEAUTFCTN,15000.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7110,488,PARKS-VILLAGE,MNTTENNSCT,8500.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,402,"",TELEPHONE,6355.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,403,"",ELECTRICIT,36000.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,404,"",HEAT,15095.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,432,"",MAINT BLDG,60000.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,463,"",CONT BLDGR,33700.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,100,"",REGULAR,475744.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,101,"",OVERTIME,33500.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,102,"",LONGEVITY,4800.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,103,"",OUTOFTITLE,1000.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,104,"",SICK PAY,3047.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,110,"",PART TIME,76500.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,122,"",INLIEU VAC,2498.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,201,"",EQUIPMENT,0.0,144,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,211,"",EQUIP COMP,2000.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,400,"",CONTRACT'L,15000.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,405,"",PRINTPOSTG,1500.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,406,"",OFFCSUPPLS,4000.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,407,"",MNTRPOFCEQ,4000.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,409,"",PRFDUESMTG,1600.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,410,"",VEHOPEREXP,800.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,452,"",TRNG/EDCTN,400.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7140,455,"",REPAIR VEH,1200.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,211,"",EQUIP COMP,0.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,402,"",TELEPHONE,375.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,403,"",ELECTRICIT,36000.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,404,"",HEAT,30190.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,406,"",OFFCSUPPLS,1000.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,407,"",MNTRPOFCEQ,350.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,413,"",MATRLSPPLS,5800.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,415,"",ABRSVCHEM,11000.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,432,"",MAINT BLDG,42000.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,463,"",CONT BLDGR,10000.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,487,"",POOLOPEXP,12000.0,145,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,100,"",REGULAR,295702.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,101,"",OVERTIME,5000.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,102,"",LONGEVITY,1575.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,104,"",SICK PAY,4294.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,106,"",HEALTH STP,0.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,110,"",PART TIME,140000.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,122,"",INLIEU VAC,3261.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,201,"",EQUIPMENT,1000.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7141,452,"",TRNG/EDCTN,400.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7310,100,"",REGULAR,70502.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7310,101,"",OVERTIME,0.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7310,104,"",SICK PAY,656.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7310,122,"",INLIEU VAC,526.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7310,211,"",EQUIP COMP,0.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7310,400,"",CONTRACT'L,45000.0,146,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7310,413,"",MATRLSPPLS,40000.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7310,447,"",SPEC REC,0.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7310,448,"",REC TRIP,3200.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7310,491,"",USA SWIM,4500.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7310,492,"",TRANSPORTN,2500.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7310,494,"",INSTRUCTOR,28000.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7315,110,"",PART TIME,245000.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7315,400,"",CONTRACT'L,25000.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7315,413,"",MATRLSPPLS,30000.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7315,448,"",REC TRIP,10500.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7315,492,"",TRANSPORTN,5160.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7320,489,"",CNTRCTLTNS,3000.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7320,494,"",INSTRUCTOR,39000.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7322,413,"",MATRLSPPLS,10000.0,147,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7322,494,"",INSTRUCTOR,20000.0,148,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7450,100,HERITAGE AREA,REGULAR,11143.0,148,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7450,122,HERITAGE AREA,INLIEU VAC,211.0,148,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7450,402,HERITAGE AREA,TELEPHONE,600.0,148,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7450,405,HERITAGE AREA,PRINTPOSTG,300.0,148,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7550,460,CELEBRATIONS,OTHER,12000.0,148,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7550,497,CELEBRATIONS,CELEBOTHER,0.0,148,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7551,497,CELEBRATIONS-OTHER,CELEBOTHER,7500.0,148,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7620,413,SENIOR CITIZENS PROGRAMS,MATRLSPPLS,2500.0,149,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7620,454,SENIOR CITIZENS PROGRAMS,CONT-CLERI,400.0,149,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7620,492,SENIOR CITIZENS PROGRAMS,TRANSPORTN,2500.0,149,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7620,493,SENIOR CITIZENS PROGRAMS,SENIOR ACT,1500.0,149,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,7989,400,OTHER CULTURE & RECREATION,CONTRACT'L,0.0,149,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,100,ZONING,REGULAR,58284.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,101,ZONING,OVERTIME,2400.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,400,ZONING,CONTRACT'L,60000.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,401,ZONING,PUBLICAT'N,2200.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,402,ZONING,TELEPHONE,750.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,405,ZONING,PRINTPOSTG,2000.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,406,ZONING,OFFCSUPPLS,500.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,407,ZONING,MNTRPOFCEQ,986.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,409,ZONING,PRFDUESMTG,100.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,446,ZONING,CONSULTING,17924.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,452,ZONING,TRNG/EDCTN,3000.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,453,ZONING,STENOTRANS,0.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8015,553,ZONING,COMPSFTWR,1200.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,100,PLANNING,REGULAR,98908.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,101,PLANNING,OVERTIME,2640.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,102,PLANNING,LONGEVITY,550.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,104,PLANNING,SICK PAY,0.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,110,PLANNING,PART TIME,6240.0,150,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,211,PLANNING,EQUIP COMP,0.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,400,PLANNING,CONTRACT'L,12000.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,401,PLANNING,PUBLICAT'N,2000.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,402,PLANNING,TELEPHONE,1800.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,405,PLANNING,PRINTPOSTG,1500.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,406,PLANNING,OFFCSUPPLS,2000.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,407,PLANNING,MNTRPOFCEQ,712.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,409,PLANNING,PRFDUESMTG,1000.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,446,PLANNING,CONSULTING,36239.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,452,PLANNING,TRNG/EDCTN,500.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,453,PLANNING,STENOTRANS,500.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8020,553,PLANNING,COMPSFTWR,2750.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8140,100,STORM SEWERS,REGULAR,76310.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8140,101,STORM SEWERS,OVERTIME,2500.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8140,102,STORM SEWERS,LONGEVITY,750.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8140,103,STORM SEWERS,OUTOFTITLE,0.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8140,413,STORM SEWERS,MATRLSPPLS,12500.0,151,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8140,433,STORM SEWERS,EQ RENTAL,35000.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,100,REFUSE COLLECTION & DISPOSAL,REGULAR,651036.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,101,REFUSE COLLECTION & DISPOSAL,OVERTIME,35000.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,102,REFUSE COLLECTION & DISPOSAL,LONGEVITY,5200.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,103,REFUSE COLLECTION & DISPOSAL,OUTOFTITLE,10000.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,104,REFUSE COLLECTION & DISPOSAL,SICK PAY,0.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,110,REFUSE COLLECTION & DISPOSAL,PART TIME,0.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,122,REFUSE COLLECTION & DISPOSAL,INLIEU VAC,2659.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,201,REFUSE COLLECTION & DISPOSAL,EQUIPMENT,0.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,405,REFUSE COLLECTION & DISPOSAL,PRINTPOSTG,11500.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,410,REFUSE COLLECTION & DISPOSAL,VEHOPEREXP,60000.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,411,REFUSE COLLECTION & DISPOSAL,UNLEADED,2200.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,412,REFUSE COLLECTION & DISPOSAL,DIESEL,26500.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,413,REFUSE COLLECTION & DISPOSAL,MATRLSPPLS,3000.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,428,REFUSE COLLECTION & DISPOSAL,DUMPING,275000.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,433,REFUSE COLLECTION & DISPOSAL,EQ RENTAL,0.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,435,REFUSE COLLECTION & DISPOSAL,UNIFORMS,4000.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8160,456,REFUSE COLLECTION & DISPOSAL,REPAIR EQ,1000.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8161,100,REFUSE COLLECTION-DUMPSTER,REGULAR,209104.0,152,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8161,101,REFUSE COLLECTION-DUMPSTER,OVERTIME,15000.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8161,102,REFUSE COLLECTION-DUMPSTER,LONGEVITY,750.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8161,104,REFUSE COLLECTION-DUMPSTER,SICK PAY,886.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8161,122,REFUSE COLLECTION-DUMPSTER,INLIEU VAC,0.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8161,410,REFUSE COLLECTION-DUMPSTER,VEHOPEREXP,1500.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8161,411,REFUSE COLLECTION-DUMPSTER,UNLEADED,550.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8161,412,REFUSE COLLECTION-DUMPSTER,DIESEL,8500.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8161,413,REFUSE COLLECTION-DUMPSTER,MATRLSPPLS,6000.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8161,428,REFUSE COLLECTION-DUMPSTER,DUMPING,65000.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8161,435,REFUSE COLLECTION-DUMPSTER,UNIFORMS,1200.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8161,456,REFUSE COLLECTION-DUMPSTER,REPAIR EQ,250.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8170,100,STREET CLEANING,REGULAR,78100.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8170,101,STREET CLEANING,OVERTIME,2000.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8170,102,STREET CLEANING,LONGEVITY,1025.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8170,104,STREET CLEANING,SICK PAY,0.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8170,122,STREET CLEANING,INLIEU VAC,3004.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8170,410,STREET CLEANING,VEHOPEREXP,1500.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8170,411,STREET CLEANING,UNLEADED,0.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8170,412,STREET CLEANING,DIESEL,4900.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8170,413,STREET CLEANING,MATRLSPPLS,0.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8170,414,STREET CLEANING,BROOMS,3000.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8170,456,STREET CLEANING,REPAIR EQ,3500.0,153,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8560,201,SHADE TREES,EQUIPMENT,750.0,154,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8560,413,SHADE TREES,MATRLSPPLS,1000.0,154,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8560,498,SHADE TREES,TREESRVC,100000.0,154,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8560,499,SHADE TREES,TREEPLTMNT,1000.0,154,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8988,405,LANDLORD TENANT RELATIONS CNCL,PRINTPOSTG,0.0,154,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8988,454,LANDLORD TENANT RELATIONS CNCL,CONT-CLERI,250.0,154,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8989,101,HISTORIC REVIEW COMMISSION,OVERTIME,500.0,154,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8989,400,HISTORIC REVIEW COMMISSION,CONTRACT'L,10000.0,154,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8989,401,HISTORIC REVIEW COMMISSION,PUBLICAT'N,750.0,155,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,8989,452,HISTORIC REVIEW COMMISSION,TRNG/EDCTN,1500.0,155,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9010,800,EMPLOYEES RETIREMENT-GENERAL,BEN-EMPLOY,1100792.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9010,8001,EMPLOYEES RETIREMENT-GENERAL,BEN-GENERA,0.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9010,8003,EMPLOYEES RETIREMENT-GENERAL,BEN-POLICE,0.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9010,80031,EMPLOYEES RETIREMENT-GENERAL,BEN-PUB SA,0.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9010,8005,EMPLOYEES RETIREMENT-GENERAL,BEN-TRANSP,0.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9010,8006,EMPLOYEES RETIREMENT-GENERAL,BEN-ECONM,0.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9010,8007,EMPLOYEES RETIREMENT-GENERAL,BEN-REC&PK,0.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9010,8008,EMPLOYEES RETIREMENT-GENERAL,BEN-H&C SV,0.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9020,8003,POLICE RETIREMENT,BEN-POLICE,2020754.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9030,800,SOCIAL SECURITY-GENERAL,BEN-EMPLOY,1218331.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9030,8001,SOCIAL SECURITY-GENERAL,BEN-GENERA,0.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9030,8003,SOCIAL SECURITY-GENERAL,BEN-POLICE,0.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9030,80031,SOCIAL SECURITY-GENERAL,BEN-PUB SA,0.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9030,8005,SOCIAL SECURITY-GENERAL,BEN-TRANSP,0.0,156,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9030,8006,SOCIAL SECURITY-GENERAL,BEN-ECONM,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9030,8007,SOCIAL SECURITY-GENERAL,BEN-REC&PK,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9030,8008,SOCIAL SECURITY-GENERAL,BEN-H&C SV,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9040,800,WORKERS COMPENSATION-GENERAL,BEN-EMPLOY,991449.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9040,8001,WORKERS COMPENSATION-GENERAL,BEN-GENERA,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9040,8003,WORKERS COMPENSATION-GENERAL,BEN-POLICE,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9040,80031,WORKERS COMPENSATION-GENERAL,BEN-PUB SA,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9040,8005,WORKERS COMPENSATION-GENERAL,BEN-TRANSP,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9040,8006,WORKERS COMPENSATION-GENERAL,BEN-ECONM,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9040,8007,WORKERS COMPENSATION-GENERAL,BEN-REC&PK,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9040,8008,WORKERS COMPENSATION-GENERAL,BEN-H&C SV,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9050,800,UNEMPLOYMENT INSURANCE-GENERAL,BEN-EMPLOY,20000.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9050,8001,UNEMPLOYMENT INSURANCE-GENERAL,BEN-GENERA,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9050,8005,UNEMPLOYMENT INSURANCE-GENERAL,BEN-TRANSP,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9050,8007,UNEMPLOYMENT INSURANCE-GENERAL,BEN-REC&PK,0.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9060,800,MEDICAL INSURANCE-GENERAL,BEN-EMPLOY,5626527.0,157,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9060,8001,MEDICAL INSURANCE-GENERAL,BEN-GENERA,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9060,8003,MEDICAL INSURANCE-GENERAL,BEN-POLICE,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9060,80031,MEDICAL INSURANCE-GENERAL,BEN-PUB SA,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9060,8005,MEDICAL INSURANCE-GENERAL,BEN-TRANSP,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9060,8006,MEDICAL INSURANCE-GENERAL,BEN-ECONM,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9060,8007,MEDICAL INSURANCE-GENERAL,BEN-REC&PK,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9060,8008,MEDICAL INSURANCE-GENERAL,BEN-H&C SV,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9070,800,DENTAL INSURANCE-GENERAL,BEN-EMPLOY,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9070,8001,DENTAL INSURANCE-GENERAL,BEN-GENERA,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9070,8003,DENTAL INSURANCE-GENERAL,BEN-POLICE,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9070,80031,DENTAL INSURANCE-GENERAL,BEN-PUB SA,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9070,8005,DENTAL INSURANCE-GENERAL,BEN-TRANSP,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9070,8006,DENTAL INSURANCE-GENERAL,BEN-ECONM,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9070,8007,DENTAL INSURANCE-GENERAL,BEN-REC&PK,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9070,8008,DENTAL INSURANCE-GENERAL,BEN-H&C SV,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9080,800,LIFE INSURANCE-GENERAL,BEN-EMPLOY,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9080,8001,LIFE INSURANCE-GENERAL,BEN-GENERA,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9080,8003,LIFE INSURANCE-GENERAL,BEN-POLICE,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9080,80031,LIFE INSURANCE-GENERAL,BEN-PUB SA,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9080,8005,LIFE INSURANCE-GENERAL,BEN-TRANSP,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9080,8006,LIFE INSURANCE-GENERAL,BEN-ECONM,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9080,8007,LIFE INSURANCE-GENERAL,BEN-REC&PK,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9080,8008,LIFE INSURANCE-GENERAL,BEN-H&C SV,0.0,158,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9730,600,BOND ANTICIPATION NOTES-GEN,DEBTPRINC,341060.0,159,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9730,700,BOND ANTICIPATION NOTES-GEN,DEBTINTST,20720.0,159,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9785,601,INSTALLMENT PURCHASE DEBT-GEN,INSTALPRIN,27110.0,159,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9785,602,INSTALLMENT PURCHASE DEBT-GEN,PRIN LED,78732.0,159,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9785,701,INSTALLMENT PURCHASE DEBT-GEN,INSTLLNINT,9074.0,159,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9785,702,INSTALLMENT PURCHASE DEBT-GEN,DEBT LED,26269.0,159,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9905,905,I/F TRANSFER-CAPITAL/GENERAL,I/F CAP,0.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9908,908,I/F TRANSFER-SECTION 8,I/F SECT,83550.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,600,I/F TRANSFR-DEBT/GENERAL,DEBTPRINC,530137.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,604,I/F TRANSFR-DEBT/GENERAL,ADVNREFPRN,0.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,607,I/F TRANSFR-DEBT/GENERAL,2007DBPRN,72000.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,608,I/F TRANSFR-DEBT/GENERAL,2009ADBPRN,145993.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,609,I/F TRANSFR-DEBT/GENERAL,2009BDBPRN,19438.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,610,I/F TRANSFR-DEBT/GENERAL,2010DBPRN,128968.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,611,I/F TRANSFR-DEBT/GENERAL,2011DBPRN,43990.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,612,I/F TRANSFR-DEBT/GENERAL,2012DBPRN,115000.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,613,I/F TRANSFR-DEBT/GENERAL,2013DBPRN,44000.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,614,I/F TRANSFR-DEBT/GENERAL,2014DBPRN,61000.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,615,I/F TRANSFR-DEBT/GENERAL,2015DBPRN,60828.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,616,I/F TRANSFR-DEBT/GENERAL,2016 PRINC,78050.0,160,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,700,I/F TRANSFR-DEBT/GENERAL,DEBTINTST,118362.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,704,I/F TRANSFR-DEBT/GENERAL,ADVNREFINT,0.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,707,I/F TRANSFR-DEBT/GENERAL,2007DBINT,16938.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,708,I/F TRANSFR-DEBT/GENERAL,2009ADBINT,5054.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,709,I/F TRANSFR-DEBT/GENERAL,2009BDBINT,2555.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,710,I/F TRANSFR-DEBT/GENERAL,2010DBINT,77962.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,711,I/F TRANSFR-DEBT/GENERAL,2011DBINT,19368.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,712,I/F TRANSFR-DEBT/GENERAL,2012DBINT,14614.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,713,I/F TRANSFR-DEBT/GENERAL,2013DBINT,21837.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,714,I/F TRANSFR-DEBT/GENERAL,2014DBINT,10368.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,715,I/F TRANSFR-DEBT/GENERAL,2015DBINT,11972.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,716,I/F TRANSFR-DEBT/GENERAL,2016 INTER,17666.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9911,911,I/F TRANSFR-DEBT/GENERAL,I/F DEBT,0.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9935,935,I/F TRANSFER-WORKERS COMP/GEN,I/F WRKCMP,0.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,001,9937,937,I/F TRANSFER-GEN LIAB/GENERAL,I/F GEN.LB,0.0,161,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1320,450,AUDITOR-GENERAL,AUDITOR,19510.0,177,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1431,435,SAFETY DIRECTOR-GENERAL,UNIFORMS,4000.0,177,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1431,452,SAFETY DIRECTOR-GENERAL,TRNG/EDCTN,9000.0,177,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1431,517,SAFETY DIRECTOR-GENERAL,NIMS/EMERG,1000.0,177,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1431,518,SAFETY DIRECTOR-GENERAL,OSHACOMPLC,4000.0,177,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1440,400,VILLAGE ENGINEER-GENERAL,CONTRACT'L,20000.0,177,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1650,211,COMMUNICATION SYSTEM-GENERAL,EQUIP COMP,10950.0,177,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1650,400,COMMUNICATION SYSTEM-GENERAL,CONTRACT'L,10200.0,178,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1650,446,COMMUNICATION SYSTEM-GENERAL,CONSULTING,33700.0,178,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1650,553,COMMUNICATION SYSTEM-GENERAL,COMPSFTWR,18235.0,178,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1680,201,FINANCE DEPARTEMENT-GENERAL,EQUIPMENT,0.0,178,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1680,211,FINANCE DEPARTEMENT-GENERAL,EQUIP COMP,2000.0,178,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1680,400,FINANCE DEPARTEMENT-GENERAL,CONTRACT'L,1500.0,178,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1680,406,FINANCE DEPARTEMENT-GENERAL,OFFCSUPPLS,500.0,178,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1680,407,FINANCE DEPARTEMENT-GENERAL,MNTRPOFCEQ,2600.0,178,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1680,409,FINANCE DEPARTEMENT-GENERAL,PRFDUESMTG,1800.0,178,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1680,553,FINANCE DEPARTEMENT-GENERAL,COMPSFTWR,49351.0,178,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1680,554,FINANCE DEPARTEMENT-GENERAL,CUSTSPPRT,6974.0,178,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1910,400,UNALLOCATED INS & BLANKET PLCY,CONTRACT'L,97940.0,178,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1910,458,UNALLOCATED INS & BLANKET PLCY,SPEC LEGAL,3000.0,179,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1930,400,JUDGEMENTS & CLAIMS-VIL GEN,CONTRACT'L,5000.0,179,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1950,400,TOWN TAX ON PROP-GENERAL,CONTRACT'L,245000.0,179,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1980,400,MTA EMPLOYER TAX-GENERAL,CONTRACT'L,9143.0,179,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,1990,400,CONTINGENCY ACCOUNT-GEN,CONTRACT'L,92188.0,179,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,100,ADMINISTRATION WATER DEPT,REGULAR,177614.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,101,ADMINISTRATION WATER DEPT,OVERTIME,0.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,102,ADMINISTRATION WATER DEPT,LONGEVITY,750.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,103,ADMINISTRATION WATER DEPT,OUTOFTITLE,0.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,104,ADMINISTRATION WATER DEPT,SICK PAY,10662.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,109,ADMINISTRATION WATER DEPT,PERS-MULTI,1067352.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,112,ADMINISTRATION WATER DEPT,STANDBY PR,1975.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,122,ADMINISTRATION WATER DEPT,INLIEU VAC,20016.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,201,ADMINISTRATION WATER DEPT,EQUIPMENT,0.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,207,ADMINISTRATION WATER DEPT,EQUIP VHCL,0.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,211,ADMINISTRATION WATER DEPT,EQUIP COMP,2000.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,400,ADMINISTRATION WATER DEPT,CONTRACT'L,4500.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,401,ADMINISTRATION WATER DEPT,PUBLICAT'N,500.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,402,ADMINISTRATION WATER DEPT,TELEPHONE,14709.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,405,ADMINISTRATION WATER DEPT,PRINTPOSTG,29580.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,406,ADMINISTRATION WATER DEPT,OFFCSUPPLS,5500.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,407,ADMINISTRATION WATER DEPT,MNTRPOFCEQ,3960.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,409,ADMINISTRATION WATER DEPT,PRFDUESMTG,2000.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,417,ADMINISTRATION WATER DEPT,BOND EXP,3000.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,431,ADMINISTRATION WATER DEPT,RENT PROP,117589.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,435,ADMINISTRATION WATER DEPT,UNIFORMS,5200.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,446,ADMINISTRATION WATER DEPT,CONSULTING,3140.0,181,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,452,ADMINISTRATION WATER DEPT,TRNG/EDCTN,10000.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,458,ADMINISTRATION WATER DEPT,SPEC LEGAL,0.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,460,ADMINISTRATION WATER DEPT,OTHER,12648.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,536,ADMINISTRATION WATER DEPT,TUITIONRMB,0.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,538,ADMINISTRATION WATER DEPT,EMPWELLPRG,0.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8319,539,ADMINISTRATION WATER DEPT,EMPINCENTV,0.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,100,SOURCE OF SUPPLY-PWR&PUMPING,REGULAR,88167.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,101,SOURCE OF SUPPLY-PWR&PUMPING,OVERTIME,60000.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,104,SOURCE OF SUPPLY-PWR&PUMPING,SICK PAY,818.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,201,SOURCE OF SUPPLY-PWR&PUMPING,EQUIPMENT,10000.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,400,SOURCE OF SUPPLY-PWR&PUMPING,CONTRACT'L,4590.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,410,SOURCE OF SUPPLY-PWR&PUMPING,VEHOPEREXP,500.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,413,SOURCE OF SUPPLY-PWR&PUMPING,MATRLSPPLS,3500.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,418,SOURCE OF SUPPLY-PWR&PUMPING,ALARMMONT,258220.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,456,SOURCE OF SUPPLY-PWR&PUMPING,REPAIR EQ,50000.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,470,SOURCE OF SUPPLY-PWR&PUMPING,HAVELLPMP,24000.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,471,SOURCE OF SUPPLY-PWR&PUMPING,INDIANPMP,295000.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,474,SOURCE OF SUPPLY-PWR&PUMPING,PLEASNTPMP,66000.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,475,SOURCE OF SUPPLY-PWR&PUMPING,HW TERRYPM,20000.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,478,SOURCE OF SUPPLY-PWR&PUMPING,TORBANKTNK,100.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,479,SOURCE OF SUPPLY-PWR&PUMPING,WATSONTNK,200.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,480,SOURCE OF SUPPLY-PWR&PUMPING,PLEASNTTNK,2000.0,182,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,481,SOURCE OF SUPPLY-PWR&PUMPING,LAKEVLTNK,100.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,482,SOURCE OF SUPPLY-PWR&PUMPING,PRCHWTRRSL,51000.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,512,SOURCE OF SUPPLY-PWR&PUMPING,PRCHWTRIND,1900000.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8320,552,SOURCE OF SUPPLY-PWR&PUMPING,SCADA,40000.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,100,PURIFICATION,REGULAR,485802.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,101,PURIFICATION,OVERTIME,62680.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,102,PURIFICATION,LONGEVITY,2525.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,103,PURIFICATION,OUTOFTITLE,2725.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,104,PURIFICATION,SICK PAY,3950.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,105,PURIFICATION,SHIFT DIFF,0.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,106,PURIFICATION,HEALTH STP,1000.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,110,PURIFICATION,PART TIME,9600.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,122,PURIFICATION,INLIEU VAC,0.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,201,PURIFICATION,EQUIPMENT,45000.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,207,PURIFICATION,EQUIP VHCL,0.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,400,PURIFICATION,CONTRACT'L,1000.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,407,PURIFICATION,MNTRPOFCEQ,3600.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,410,PURIFICATION,VEHOPEREXP,1000.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,413,PURIFICATION,MATRLSPPLS,120000.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,415,PURIFICATION,ABRSVCHEM,125000.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,418,PURIFICATION,ALARMMONT,73801.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,432,PURIFICATION,MAINT BLDG,40000.0,183,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,456,PURIFICATION,REPAIR EQ,51000.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,513,PURIFICATION,LBRTYCHEM,51000.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,519,PURIFICATION,ALUM RMVL,175000.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8330,552,PURIFICATION,SCADA,50000.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,100,TRANSMISSION AND DISTRIBUTION,REGULAR,590028.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,101,TRANSMISSION AND DISTRIBUTION,OVERTIME,100695.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,102,TRANSMISSION AND DISTRIBUTION,LONGEVITY,5200.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,103,TRANSMISSION AND DISTRIBUTION,OUTOFTITLE,5346.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,104,TRANSMISSION AND DISTRIBUTION,SICK PAY,4378.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,110,TRANSMISSION AND DISTRIBUTION,PART TIME,19200.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,112,TRANSMISSION AND DISTRIBUTION,STANDBY PR,15138.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,122,TRANSMISSION AND DISTRIBUTION,INLIEU VAC,3142.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,201,TRANSMISSION AND DISTRIBUTION,EQUIPMENT,15300.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,207,TRANSMISSION AND DISTRIBUTION,EQUIP VHCL,20000.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,211,TRANSMISSION AND DISTRIBUTION,EQUIP COMP,0.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,410,TRANSMISSION AND DISTRIBUTION,VEHOPEREXP,17000.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,411,TRANSMISSION AND DISTRIBUTION,UNLEADED,17500.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,412,TRANSMISSION AND DISTRIBUTION,DIESEL,2500.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,413,TRANSMISSION AND DISTRIBUTION,MATRLSPPLS,80000.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,431,TRANSMISSION AND DISTRIBUTION,RENT PROP,245015.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,433,TRANSMISSION AND DISTRIBUTION,EQ RENTAL,45000.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,435,TRANSMISSION AND DISTRIBUTION,UNIFORMS,0.0,184,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,456,TRANSMISSION AND DISTRIBUTION,REPAIR EQ,75000.0,185,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,514,TRANSMISSION AND DISTRIBUTION,WATER SHOP,1000.0,185,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,8340,516,TRANSMISSION AND DISTRIBUTION,METERS,75000.0,185,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9010,8008,EMPLOYEES RETIREMENT-GENERAL,BEN-H&C SV,414829.0,186,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9030,8008,SOCIAL SECURITY-GENERAL,BEN-H&C SV,205712.0,186,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9040,8008,WORKERS COMPENSATION-GENERAL,BEN-H&C SV,167356.0,186,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9050,8008,UNEMPLOYMENT INSURANCE-GENERAL,BEN-H&C SV,2000.0,186,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9060,8008,MEDICAL INSURANCE-GENERAL,BEN-H&C SV,436079.0,187,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9070,8008,DENTAL INSURANCE-GENERAL,BEN-H&C SV,0.0,187,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9080,8008,LIFE INSURANCE-GENERAL,BEN-H&C SV,0.0,187,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9730,600,BOND ANTICIPATION NOTES-GEN,DEBTPRINC,322676.0,188,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9730,700,BOND ANTICIPATION NOTES-GEN,DEBTINTST,30737.0,188,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9785,601,INSTALLMENT PURCHASE DEBT-GEN,INSTALPRIN,62416.0,188,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9785,701,INSTALLMENT PURCHASE DEBT-GEN,INSTLLNINT,23787.0,188,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9905,905,I/F TRANSFER-CAPITAL/GENERAL,I/F CAP,0.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,600,I/F TRANSFR-DEBT/GENERAL,DEBTPRINC,4955.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,604,I/F TRANSFR-DEBT/GENERAL,ADVNREFPRN,0.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,607,I/F TRANSFR-DEBT/GENERAL,2007DBPRN,193000.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,608,I/F TRANSFR-DEBT/GENERAL,2009ADBPRN,114008.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,609,I/F TRANSFR-DEBT/GENERAL,2009BDBPRN,200563.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,610,I/F TRANSFR-DEBT/GENERAL,2010DBPRN,136033.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,611,I/F TRANSFR-DEBT/GENERAL,2011DBPRN,71011.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,612,I/F TRANSFR-DEBT/GENERAL,2012DBPRN,125000.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,613,I/F TRANSFR-DEBT/GENERAL,2013DBPRN,9000.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,614,I/F TRANSFR-DEBT/GENERAL,2014DBPRN,59000.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,615,I/F TRANSFR-DEBT/GENERAL,2015DBPRN,4173.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,616,I/F TRANSFR-DEBT/GENERAL,2016 PRINC,255100.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,700,I/F TRANSFR-DEBT/GENERAL,DEBTINTST,1098.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,704,I/F TRANSFR-DEBT/GENERAL,ADVNREFINT,0.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,707,I/F TRANSFR-DEBT/GENERAL,2007DBINT,77440.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,708,I/F TRANSFR-DEBT/GENERAL,2009ADBINT,3948.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,709,I/F TRANSFR-DEBT/GENERAL,2009BDBINT,26359.0,189,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,710,I/F TRANSFR-DEBT/GENERAL,2010DBINT,82234.0,190,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,711,I/F TRANSFR-DEBT/GENERAL,2011DBINT,31266.0,190,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,712,I/F TRANSFR-DEBT/GENERAL,2012DBINT,43750.0,190,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,713,I/F TRANSFR-DEBT/GENERAL,2013DBINT,4293.0,190,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,714,I/F TRANSFR-DEBT/GENERAL,2014DBINT,17531.0,190,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,715,I/F TRANSFR-DEBT/GENERAL,2015DBINT,822.0,190,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9911,716,I/F TRANSFR-DEBT/GENERAL,2016 INTER,90894.0,190,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9935,935,I/F TRANSFER-WORKERS COMP/GEN,I/F WRKCMP,0.0,190,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,002,9937,937,I/F TRANSFER-GEN LIAB/GENERAL,I/F GEN.LB,0.0,190,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1320,450,AUDITOR-GENERAL,AUDITOR,5670.0,202,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1431,435,SAFETY DIRECTOR-GENERAL,UNIFORMS,4000.0,202,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1431,452,SAFETY DIRECTOR-GENERAL,TRNG/EDCTN,6000.0,202,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1431,517,SAFETY DIRECTOR-GENERAL,NIMS/EMERG,200.0,202,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1431,518,SAFETY DIRECTOR-GENERAL,OSHACOMPLC,3000.0,202,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1440,400,VILLAGE ENGINEER-GENERAL,CONTRACT'L,10000.0,202,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1650,201,COMMUNICATION SYSTEM-GENERAL,EQUIPMENT,0.0,202,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1650,211,COMMUNICATION SYSTEM-GENERAL,EQUIP COMP,3340.0,203,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1650,400,COMMUNICATION SYSTEM-GENERAL,CONTRACT'L,3400.0,203,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1650,446,COMMUNICATION SYSTEM-GENERAL,CONSULTING,10000.0,203,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1650,553,COMMUNICATION SYSTEM-GENERAL,COMPSFTWR,5079.0,203,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1680,400,FINANCE DEPARTEMENT-GENERAL,CONTRACT'L,500.0,203,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1680,406,FINANCE DEPARTEMENT-GENERAL,OFFCSUPPLS,400.0,203,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1680,409,FINANCE DEPARTEMENT-GENERAL,PRFDUESMTG,0.0,203,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1680,553,FINANCE DEPARTEMENT-GENERAL,COMPSFTWR,17581.0,203,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1680,554,FINANCE DEPARTEMENT-GENERAL,CUSTSPPRT,3708.0,203,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1910,400,UNALLOCATED INS & BLANKET PLCY,CONTRACT'L,32647.0,203,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1910,458,UNALLOCATED INS & BLANKET PLCY,SPEC LEGAL,8000.0,203,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1930,400,JUDGEMENTS & CLAIMS-VIL GEN,CONTRACT'L,4000.0,203,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1950,400,TOWN TAX ON PROP-GENERAL,CONTRACT'L,51000.0,204,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1980,400,MTA EMPLOYER TAX-GENERAL,CONTRACT'L,2022.0,204,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,1990,400,CONTINGENCY ACCOUNT-GEN,CONTRACT'L,49062.0,204,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,103,SEWER ADMINISTRATION,OUTOFTITLE,0.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,104,SEWER ADMINISTRATION,SICK PAY,2751.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,109,SEWER ADMINISTRATION,PERS-MULTI,364665.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,112,SEWER ADMINISTRATION,STANDBY PR,7276.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,122,SEWER ADMINISTRATION,INLIEU VAC,4404.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,400,SEWER ADMINISTRATION,CONTRACT'L,1500.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,402,SEWER ADMINISTRATION,TELEPHONE,750.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,405,SEWER ADMINISTRATION,PRINTPOSTG,250.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,406,SEWER ADMINISTRATION,OFFCSUPPLS,500.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,407,SEWER ADMINISTRATION,MNTRPOFCEQ,200.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,409,SEWER ADMINISTRATION,PRFDUESMTG,500.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,417,SEWER ADMINISTRATION,BOND EXP,750.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,431,SEWER ADMINISTRATION,RENT PROP,27503.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,446,SEWER ADMINISTRATION,CONSULTING,650.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,458,SEWER ADMINISTRATION,SPEC LEGAL,0.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,460,SEWER ADMINISTRATION,OTHER,500.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,536,SEWER ADMINISTRATION,TUITIONRMB,0.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,538,SEWER ADMINISTRATION,EMPWELLPRG,0.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8110,539,SEWER ADMINISTRATION,EMPINCENTV,0.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,100,SANITARY SEWER SYSTEM,REGULAR,223544.0,205,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,101,SANITARY SEWER SYSTEM,OVERTIME,10000.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,102,SANITARY SEWER SYSTEM,LONGEVITY,2325.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,103,SANITARY SEWER SYSTEM,OUTOFTITLE,2138.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,104,SANITARY SEWER SYSTEM,SICK PAY,0.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,201,SANITARY SEWER SYSTEM,EQUIPMENT,0.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,207,SANITARY SEWER SYSTEM,EQUIP VHCL,0.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,400,SANITARY SEWER SYSTEM,CONTRACT'L,0.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,410,SANITARY SEWER SYSTEM,VEHOPEREXP,3500.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,413,SANITARY SEWER SYSTEM,MATRLSPPLS,15000.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,431,SANITARY SEWER SYSTEM,RENT PROP,118248.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,435,SANITARY SEWER SYSTEM,UNIFORMS,800.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8120,456,SANITARY SEWER SYSTEM,REPAIR EQ,40000.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,101,SEWAGE PUMPING,OVERTIME,802.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,201,SEWAGE PUMPING,EQUIPMENT,2500.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,207,SEWAGE PUMPING,EQUIP VHCL,0.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,402,SEWAGE PUMPING,TELEPHONE,750.0,206,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,403,SEWAGE PUMPING,ELECTRICIT,4000.0,207,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,404,SEWAGE PUMPING,HEAT,500.0,207,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,410,SEWAGE PUMPING,VEHOPEREXP,250.0,207,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,411,SEWAGE PUMPING,UNLEADED,250.0,207,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,412,SEWAGE PUMPING,DIESEL,750.0,207,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,413,SEWAGE PUMPING,MATRLSPPLS,1500.0,207,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,418,SEWAGE PUMPING,ALARMMONT,36879.0,207,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,476,SEWAGE PUMPING,WATERPMPS,20000.0,207,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,506,SEWAGE PUMPING,PARKERBALE,30000.0,207,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,8130,552,SEWAGE PUMPING,SCADA,5000.0,207,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9010,8008,EMPLOYEES RETIREMENT-GENERAL,BEN-H&C SV,93161.0,208,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9030,8008,SOCIAL SECURITY-GENERAL,BEN-H&C SV,45488.0,208,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9040,8008,WORKERS COMPENSATION-GENERAL,BEN-H&C SV,55396.0,208,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9050,8008,UNEMPLOYMENT INSURANCE-GENERAL,BEN-H&C SV,0.0,208,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9060,8008,MEDICAL INSURANCE-GENERAL,BEN-H&C SV,155743.0,209,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9070,8008,DENTAL INSURANCE-GENERAL,BEN-H&C SV,0.0,209,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9080,8008,LIFE INSURANCE-GENERAL,BEN-H&C SV,0.0,209,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9730,600,BOND ANTICIPATION NOTES-GEN,DEBTPRINC,2917.0,210,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9730,700,BOND ANTICIPATION NOTES-GEN,DEBTINTST,477.0,210,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9905,905,I/F TRANSFER-CAPITAL/GENERAL,I/F CAP,0.0,211,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9911,600,I/F TRANSFR-DEBT/GENERAL,DEBTPRINC,9910.0,211,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9911,604,I/F TRANSFR-DEBT/GENERAL,ADVNREFPRN,0.0,211,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9911,613,I/F TRANSFR-DEBT/GENERAL,2013DBPRN,97000.0,211,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9911,614,I/F TRANSFR-DEBT/GENERAL,2014DBPRN,145000.0,211,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9911,616,I/F TRANSFR-DEBT/GENERAL,2016 PRINC,16850.0,211,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9911,700,I/F TRANSFR-DEBT/GENERAL,DEBTINTST,2194.0,211,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9911,704,I/F TRANSFR-DEBT/GENERAL,ADVNREFINT,0.0,211,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9911,713,I/F TRANSFR-DEBT/GENERAL,2013DBINT,48616.0,211,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9911,714,I/F TRANSFR-DEBT/GENERAL,2014DBINT,60838.0,211,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9911,716,I/F TRANSFR-DEBT/GENERAL,2016 INTER,4264.0,211,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9935,935,I/F TRANSFER-WORKERS COMP/GEN,I/F WRKCMP,0.0,211,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,007,9937,937,I/F TRANSFER-GEN LIAB/GENERAL,I/F GEN.LB,0.0,212,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,1320,450,AUDITOR-GENERAL,AUDITOR,12450.0,223,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,1980,400,MTA EMPLOYER TAX-GENERAL,CONTRACT'L,609.0,223,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,1990,400,CONTINGENCY ACCOUNT-GEN,CONTRACT'L,0.0,223,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,100,SECTION 8 HOUSING,REGULAR,158620.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,101,SECTION 8 HOUSING,OVERTIME,3500.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,102,SECTION 8 HOUSING,LONGEVITY,550.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,104,SECTION 8 HOUSING,SICK PAY,2196.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,106,SECTION 8 HOUSING,HEALTH STP,1000.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,110,SECTION 8 HOUSING,PART TIME,13245.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,201,SECTION 8 HOUSING,EQUIPMENT,0.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,211,SECTION 8 HOUSING,EQUIP COMP,0.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,400,SECTION 8 HOUSING,CONTRACT'L,12165.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,401,SECTION 8 HOUSING,PUBLICAT'N,100.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,402,SECTION 8 HOUSING,TELEPHONE,4250.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,405,SECTION 8 HOUSING,PRINTPOSTG,5000.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,406,SECTION 8 HOUSING,OFFCSUPPLS,3500.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,407,SECTION 8 HOUSING,MNTRPOFCEQ,6373.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,409,SECTION 8 HOUSING,PRFDUESMTG,1500.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,431,SECTION 8 HOUSING,RENT PROP,18540.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,451,SECTION 8 HOUSING,TRAINING,1500.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,452,SECTION 8 HOUSING,TRNG/EDCTN,0.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,454,SECTION 8 HOUSING,CONT-CLERI,0.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,532,SECTION 8 HOUSING,PYMTLNDPRT,5000.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,533,SECTION 8 HOUSING,PYMTLNDVCR,3082668.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,534,SECTION 8 HOUSING,PYMTLNDVPT,2602.0,224,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,8615,553,SECTION 8 HOUSING,COMPSFTWR,15555.0,225,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,9010,8008,EMPLOYEES RETIREMENT-GENERAL,BEN-H&C SV,25783.0,226,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,9030,8008,SOCIAL SECURITY-GENERAL,BEN-H&C SV,13702.0,226,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,9040,8008,WORKERS COMPENSATION-GENERAL,BEN-H&C SV,2900.0,226,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,9050,8008,UNEMPLOYMENT INSURANCE-GENERAL,BEN-H&C SV,0.0,226,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,9060,8008,MEDICAL INSURANCE-GENERAL,BEN-H&C SV,38320.0,227,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,9070,8008,DENTAL INSURANCE-GENERAL,BEN-H&C SV,0.0,227,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,008,9080,8008,LIFE INSURANCE-GENERAL,BEN-H&C SV,0.0,227,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,011,9710,600,SERIAL BOND DEBT,DEBTPRINC,2740007.0,233,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,011,9710,700,SERIAL BOND DEBT,DEBTINTST,841826.0,233,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,011,9730,600,BOND ANTICIPATION NOTES-GEN,DEBTPRINC,0.0,233,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,011,9730,700,BOND ANTICIPATION NOTES-GEN,DEBTINTST,0.0,233,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,011,9911,901,I/F TRANSFR-DEBT/GENERAL,I/F GENRL,50000.0,233,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,011,9911,902,I/F TRANSFR-DEBT/GENERAL,I/F WATER,75000.0,234,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,011,9911,907,I/F TRANSFR-DEBT/GENERAL,I/F SEWER,0.0,234,village-of-ossining_2018_adopted_d5eb6972.pdf
+expense,011,9911,911,I/F TRANSFR-DEBT/GENERAL,I/F DEBT,0.0,234,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0100,1001,"",REALPROPTX,22026440.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0100,1002,"",TAXOVERLAY,0.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0110,1082,"",P-NARRAGAN,12360.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0110,1083,"",P-SNOWDEN,15937.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0110,1086,"",P-MAPLE HS,13972.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0110,1087,"",P-HARBORSQ,110354.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0110,1090,"",TAXPENALTY,150000.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0110,1100,"",SIDEWALK,0.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0110,1101,"",MISCLNGRSS,0.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0120,1110,"",SALES TAX,3675000.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0120,1130,"",GROSS UTIL,300000.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0120,1170,"",FRANCHISE,410000.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0201,1235,"",TAX ADVERT,2000.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0201,1255,"",CLERK FEES,750.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0201,1260,"",TRANS-PRIS,34000.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0201,1289,"",PEG ACCESS,35100.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0201,1710,"",DPW SRVCS,5000.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0203,1520,"",PHOTOCOPY,500.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0203,1521,"",PHOTOGRAPH,100.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0203,1523,"",TAXI INSPE,250.0,109,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0203,1524,"",FINGERPRIN,2000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0203,1550,"",FALSEALARM,1000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0203,1560,"",SAFETYINSP,40000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0203,1589,"",PUB SFTYIN,0.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0204,1601,"",PUB HEALTH,500.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0205,1710,"",DPW SRVCS,0.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0205,1711,"",CHRGSTN,0.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0205,1720,"",STATIONTAG,320000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0205,1721,"",MUNI LOT,85000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0205,1725,"",PARK METER,80000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0205,1726,"",P.METER-ED,0.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0205,1760,"",OVERNIGHT,80000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2001,"",PARK REC,32000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2002,"",TENNIS FEE,7500.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2003,"",DAYCAMPFEE,220000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2004,"",DAYCMPTRP,0.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2005,"",CHILD REC,65000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2006,"",ADULT REC,33000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2007,"",AFTER SCHL,145000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2021,"",LAP SWIM,30000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2022,"",OPEN SWIM,17500.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2023,"",BDAY POOL,5000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2024,"",SPARTAN SW,107000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2025,"",SPECIAL SW,10000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2026,"",ADULT SWIM,8000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2027,"",YOUTH SWIM,80000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2028,"",SENIORSWIM,3000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2029,"",POOL RENT,2000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0207,2050,"",ART CENTER,25000.0,110,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0208,2110,"",ZONING FEE,10000.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0208,2112,"",HISTPRESER,500.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0208,2115,"",PLANNING,8000.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0208,2130,"",GREENWASTE,17000.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0208,2131,"",DUMPSTERS,340000.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0220,2227,"",IMA ENGNR,88839.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0220,2228,"",IMAFINANCE,406853.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0220,2260,"",IMA POLICE,1975429.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0220,2261,"",POLICE SVC,0.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0220,2262,"",IMA PROSEC,11792.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0220,2263,"",IMA STLITE,2500.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0220,2264,"",IMA FIRE,503203.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0220,2268,"",SNOW NYS,0.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0220,2351,"",IMA SNOW,34000.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0220,2352,"",IMA REC,352420.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0240,240100,"",INT EARN,22000.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0240,240101,"",I-REC SITE,0.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0240,240102,"",I-FIRE EQ,0.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0240,240103,"",I-ECON DEV,0.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0240,240104,"",I-LAW ENF,0.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0240,240105,"",I-PEG CAP,0.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0240,2410,"",RENT-IND,90028.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0240,2411,"",RENT-I/F,508355.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0240,2412,"",RENT-TOWN,219818.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0250,2501,"",BUS.LIC,45000.0,111,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0250,2555,"",FILM PRMTS,12500.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0250,2590,"",BLDG PRMTS,125000.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0250,2591,"",ST OPEN PE,14000.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0250,2592,"",TREE REMOV,2500.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0250,2593,"",SAFETY PER,50000.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0250,2595,"",SIGN AWNIN,800.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0250,2597,"",FIRE ALARM,5000.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0260,2610,"",FINES FORF,475000.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0260,2620,"",FORF DEP,1000.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0265,2654,"",MINOR SALE,0.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0265,2655,"",RECYCLABLS,8000.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0265,2660,"",SALE PRROP,0.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0265,2665,"",SALE EQUIP,0.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0265,2680,"",INS RECOVE,60000.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0265,2681,"",OTH RECOVE,0.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0270,2700,"",MEDICARE D,65000.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0270,2701,"",REFUND EXP,0.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0270,2705,"",GIFT DONAT,0.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0270,2770,"",UNCLASSIFI,3000.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0270,2798,"",LOCAL GRNT,0.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0280,2801,"",I/F-GENERA,20940.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0280,2802,"",I/F-WATER,368900.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0300,3001,"",PER CAPITA,202408.0,112,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0300,3005,"",MORTGAGETX,180000.0,113,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0300,3089,"",ST-OTHER,20000.0,113,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0300,3389,"",ST-P.SAFET,15000.0,113,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0300,3820,"",ST-YOUTH,5200.0,113,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0300,3960,"",ST-EMERG,0.0,113,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0400,4389,"",FED-OTPBSF,0.0,113,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0400,4960,"",FED-EMERG,0.0,113,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0500,5030,"",I/F-SPECI,0.0,113,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0500,5034,"",I/F-DEBT,50000.0,113,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,001,0600,5710,"",SER.BOND,100000.0,113,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0000,2700,"",MEDICARE D,0.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0208,2140,"",WATER RENT,7650993.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0208,2141,"",T/O WATER,2949833.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0208,2142,"",UNMETR WTR,10000.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0208,2144,"",WTR SVCCHG,30000.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0208,2148,"",PEN-WATER,140000.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0240,240100,"",INT EARN,3000.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0240,2403,"",I-VBM WATR,0.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0265,2680,"",INS RECOVE,3850.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0265,2681,"",OTH RECOVE,0.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0270,2700,"",MEDICARE D,4000.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0270,2701,"",REFUND EXP,0.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0270,2770,"",UNCLASSIFI,6000.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0300,3960,"",ST-EMERG,0.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0400,4960,"",FED-EMERG,0.0,174,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,002,0500,5034,"",I/F-DEBT,75000.0,175,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,007,0208,2120,"",SEWER RENT,1614023.0,199,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,007,0208,2128,"",PEN-SEWER,25000.0,199,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,007,0220,2374,"",IMA SEWER,145000.0,199,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,007,0240,240100,"",INT EARN,1500.0,199,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,007,0265,2680,"",INS RECOVE,1375.0,199,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,007,0270,2700,"",MEDICARE D,1500.0,199,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,007,0270,2701,"",REFUND EXP,0.0,199,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,007,0300,3960,"",ST-EMERG,0.0,199,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,007,0400,4960,"",FED-EMERG,0.0,199,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,007,0500,5034,"",I/F-DEBT,0.0,199,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,008,0208,1287,"",ADMIN PORT,1000.0,221,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,008,0208,2187,"",FRAUD HAP,880.0,221,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,008,0208,2189,"",FRAUD ADMI,880.0,221,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,008,0240,240100,"",INT EARN,0.0,221,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,008,0400,4432,"",SEC8 PORT,5000.0,221,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,008,0400,4437,"",SEC8 VOUCH,3085270.0,221,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,008,0400,4438,"",SEC8 ADMIN,255048.0,221,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,008,0500,5031,"",I/F-OTHER,83550.0,221,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,011,0240,240100,"",INT EARN,1000.0,232,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,011,0240,240106,"",I-TAX CERT,0.0,232,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,011,0240,240107,"",I-PO BOND,0.0,232,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,011,0240,2402,"",I-WATER,6000.0,232,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,011,0240,2407,"",I-SEWER,500.0,232,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,011,0270,2660,"",SALE PRROP,0.0,232,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,011,0270,2710,"",PREM/OBLG,0.0,232,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,011,0500,5031,"",I/F-GENERL,1616100.0,232,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,011,0500,5032,"",I/F-WATER,1551478.0,232,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,011,0500,5036,"",I/F-CAPITL,0.0,232,village-of-ossining_2018_adopted_d5eb6972.pdf
+revenue,011,0500,5037,"",I/F-SEWER,384672.0,232,village-of-ossining_2018_adopted_d5eb6972.pdf

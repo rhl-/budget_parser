@@ -1,0 +1,933 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,A,1355,1010,"",SALARIES,408310.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,1011,"",AUTO ALL,9600.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,1015,"",OVERTIME,2000.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,1016,"",LONGEVITY,7500.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,1021,"",SALRY-PT,0.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,1030,"",MED BYOUT,0.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,2101,"",OFFICE EQU,0.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,2105,"",UNIFORMS,300.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,4009,"",OFFICE SUP,0.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,4017,"",SEMINARS,3820.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,4019,"",DUES/PUBS,2225.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,4021,"",PBLC NOTCE,750.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,4030,"",PRINTG,4000.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,4108,"",APPRAISER,65000.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,4109,"",TAX MAP EX,7000.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,4110,"",ASS RVWS,75000.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,4111,"",STIPNDSBD,6250.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1355,4186,"",PROF DEV,0.0,105,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,1010,TOWN CENTR,SALARIES,196400.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,1012,TOWN CENTR,CLTH ALLW,900.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,1015,TOWN CENTR,OVERTIME,11500.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,1016,TOWN CENTR,LONGEVITY,4200.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,1018,TOWN CENTR,SICK INCTV,800.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,1021,TOWN CENTR,SALRY-PT,45000.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,2102,TOWN CENTR,MISC EQUIP,1500.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,4002,TOWN CENTR,SVCE CTS,71700.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,4003,TOWN CENTR,ELECTRIC,89700.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,4005,TOWN CENTR,HTING FL,0.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,4008,TOWN CENTR,WATER/SWR,4500.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,4011,TOWN CENTR,B&G SPPS,20000.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,4012,TOWN CENTR,B&G R&M,84500.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,4015,TOWN CENTR,ELECTRICAL,0.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,4016,TOWN CENTR,PLUMBING,0.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1620,4055,TOWN CENTR,NATRL GAS,31000.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7150,4002,SHELDRAKE,SVCE CTS,5000.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7150,4003,SHELDRAKE,ELECTRIC,6000.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7150,4005,SHELDRAKE,HTING FL,8000.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7150,4008,SHELDRAKE,WATER/SWR,1600.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7150,4011,SHELDRAKE,B&G SPPS,2800.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7150,4012,SHELDRAKE,B&G R&M,10000.0,117,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1315,1010,"",SALARIES,656632.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1315,1015,"",OVERTIME,10000.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1315,1016,"",LONGEVITY,2700.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1315,1018,"",SICK INCTV,800.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1315,1021,"",SALRY-PT,2500.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1315,4009,"",OFFICE SUP,500.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1315,4017,"",SEMINARS,6400.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1315,4019,"",DUES/PUBS,2150.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1315,4021,"",PBLC NOTCE,160.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1315,4022,"",BOND EXP,2500.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1315,4030,"",PRINTG,2800.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1315,4101,"",TAX BILLS,8000.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1320,4107,"",AUDIT FEE,56000.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1670,2101,"",OFFICE EQU,5000.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1670,4002,"",SVCE CTS,3500.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1670,4009,"",OFFICE SUP,10000.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1670,4025,"",POSTAGE,30000.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1670,4029,"",VEH RPRS,22000.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1670,4030,"",PRINTG,4000.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1670,4064,"",VEH FUEL,7400.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1670,4167,"",SP EVENTS,15000.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,8510,1021,COMM BEAUTIFICATION,SALRY-PT,24000.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,8510,4002,COMM BEAUTIFICATION,SVCE CTS,65000.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,8510,4010,COMM BEAUTIFICATION,OP SPPLIES,1250.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,8510,4177,COMM BEAUTIFICATION,TOOLS/LUMB,4000.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,8510,4178,COMM BEAUTIFICATION,TREES/PLNT,30000.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,8510,4180,COMM BEAUTIFICATION,SURVEYS,0.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,8510,4290,COMM BEAUTIFICATION,GRNDS MAIN,2000.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,8515,4178,TREES-DONOR RESTRICTED,TREES/PLNT,0.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1440,1010,ENGINEER,SALARIES,429874.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1440,1016,ENGINEER,LONGEVITY,960.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1440,1018,ENGINEER,SICK INCTV,400.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1440,1021,ENGINEER,SALRY-PT,64803.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1440,1030,ENGINEER,MED BYOUT,2000.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1440,2105,ENGINEER,UNIFORMS,500.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1440,4009,ENGINEER,OFFICE SUP,250.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1440,4017,ENGINEER,SEMINARS,4000.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1440,4019,ENGINEER,DUES/PUBS,2000.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1440,4035,ENGINEER,CONS SVCES,70000.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,5010,4017,HIGHWAYADM,SEMINARS,3000.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,5010,4019,HIGHWAYADM,DUES/PUBS,500.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,5010,4241,HIGHWAYADM,BRDGE RPR,3000.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,5650,1021,OFFST PKNG,SALRY-PT,3900.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,5650,4041,OFFST PKNG,METER RPRS,500.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,5650,4042,OFFST PKNG,DECALS,1050.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,5650,4043,OFFST PKNG,SIGN SUPPS,600.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,5650,4047,OFFST PKNG,SNOW REMVL,1500.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,5650,4144,OFFST PKNG,GEN REPRS,3000.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,5650,4271,OFFST PKNG,RENT EXP,0.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,8810,4002,CEMETERIES,SVCE CTS,20600.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,8810,4100,CEMETERIES,GR R&M,6000.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1650,2102,"",MISC EQUIP,0.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1650,4001,"",TELEPHONE,24000.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,1010,JUSTICE CT,SALARIES,166503.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,1015,JUSTICE CT,OVERTIME,19000.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,1018,JUSTICE CT,SICK INCTV,400.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,1021,JUSTICE CT,SALRY-PT,88495.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,1030,JUSTICE CT,MED BYOUT,10000.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,4009,JUSTICE CT,OFFICE SUP,500.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,4017,JUSTICE CT,SEMINARS,5000.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,4019,JUSTICE CT,DUES/PUBS,700.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,4030,JUSTICE CT,PRINT/STAT,600.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,4040,JUSTICE CT,LAW BOOKS,8000.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,4102,JUSTICE CT,COURT STEN,29000.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,4105,JUSTICE CT,JUROR,100.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,4138,JUSTICE CT,PKNG VL CO,23000.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1110,4291,JUSTICE CT,NYSPORTION,63000.0,169,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,1010,SENIOR PROGRAMS,SALARIES,233945.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,1015,SENIOR PROGRAMS,OVERTIME,1000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,1016,SENIOR PROGRAMS,LONGEVITY,900.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,1018,SENIOR PROGRAMS,SICK INCTV,400.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,1021,SENIOR PROGRAMS,SALRY-PT,95300.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,1030,SENIOR PROGRAMS,MED BYOUT,10000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,2102,SENIOR PROGRAMS,MISC EQUIP,4000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,2104,SENIOR PROGRAMS,BLONG EQUP,4000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4002,SENIOR PROGRAMS,SVCE CTS,7400.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4003,SENIOR PROGRAMS,ELECTRIC,13000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4005,SENIOR PROGRAMS,HTING FL,12000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4008,SENIOR PROGRAMS,WATER/SWR,2000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4011,SENIOR PROGRAMS,B&G SPPS,4500.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4012,SENIOR PROGRAMS,B&G R&M,11000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4029,SENIOR PROGRAMS,VEH RPRS,5000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4037,SENIOR PROGRAMS,PROG INST,16500.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4048,SENIOR PROGRAMS,OP EXPNSES,12000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4055,SENIOR PROGRAMS,NATRL GAS,2000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4060,SENIOR PROGRAMS,MLS ON WHL,60000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4061,SENIOR PROGRAMS,CONG MEALS,22500.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4062,SENIOR PROGRAMS,WIN (SNAP),5200.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6772,4064,SENIOR PROGRAMS,VEH FUEL,5700.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,1010,GENERAL REC,SALARIES,538514.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,1012,GENERAL REC,CLTH ALLW,450.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,1015,GENERAL REC,OVERTIME,4500.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,1016,GENERAL REC,LONGEVITY,4200.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,1018,GENERAL REC,SICK INCTV,400.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,1019,GENERAL REC,STIPEND,0.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,1021,GENERAL REC,SALRY-PT,5000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,2102,GENERAL REC,MISC EQUIP,2500.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,4008,GENERAL REC,WATER/SWR,33000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,4009,GENERAL REC,OFFICE SUP,500.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,4010,GENERAL REC,OP SPPLIES,550.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,4017,GENERAL REC,SEMINARS,3500.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,4019,GENERAL REC,DUES/PUBS,1800.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,4030,GENERAL REC,PRINTG,0.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,4100,GENERAL REC,GR R&M,63000.0,187,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7020,4301,GENERAL REC,RBPLYMT,400.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,1010,POOL,SALARIES,97533.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,1012,POOL,CLTH ALLW,275.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,1016,POOL,LONGEVITY,1800.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,1021,POOL,SALRY-PT,274900.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,1022,POOL,SALRY-SWM,25500.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,2102,POOL,MISC EQUIP,6000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,4003,POOL,ELECTRIC,7200.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,4008,POOL,WATER/SWR,25000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,4010,POOL,OP SPPLIES,11500.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,4037,POOL,PROG INST,7000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,4045,POOL,ID SUPPS,500.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,4100,POOL,GR R&M,15000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,4158,POOL,POOL MAINT,398000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,4160,POOL,LIFGD UNFM,2500.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,4161,POOL,SWIM MEETS,1000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7180,4162,POOL,MAM SWM CL,2000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,1010,ICE RINK,SALARIES,287483.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,1012,ICE RINK,CLTH ALLW,900.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,1015,ICE RINK,OVERTIME,2500.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,1016,ICE RINK,LONGEVITY,900.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,1018,ICE RINK,SICK INCTV,400.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,1021,ICE RINK,SALRY-PT,201000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,1024,ICE RINK,SALRY-FIGR,63000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,1025,ICE RINK,SALRY-HCKY,33000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,1030,ICE RINK,MED BYOUT,10000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,2102,ICE RINK,MISC EQUIP,2000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,2104,ICE RINK,BLONG EQUP,0.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,2109,ICE RINK,SKATES,6500.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,2137,ICE RINK,ZAMBNIPART,7500.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,4002,ICE RINK,SVCE CTS,85000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,4003,ICE RINK,ELECTRIC,222000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,4008,ICE RINK,WATER/SWR,37000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,4010,ICE RINK,OP SPPLIES,28000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,4017,ICE RINK,SEMINARS,1200.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,4036,ICE RINK,PROG OP SP,30000.0,188,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,4055,ICE RINK,NATRL GAS,50000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,4163,ICE RINK,EQUP RPRS,60000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,4164,ICE RINK,PUBLICITY,3000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7265,4276,ICE RINK,RINK SECTY,30500.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7310,1021,YOUTH PRGM,SALRY-PT,391900.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7310,2102,YOUTH PRGM,MISC EQUIP,1000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7310,4036,YOUTH PRGM,PROG OP SP,18500.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7310,4037,YOUTH PRGM,PROG INST,225000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7310,4167,YOUTH PRGM,SP EVENTS,18000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7310,4169,YOUTH PRGM,TEEN ESCPE,150500.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7310,4172,YOUTH PRGM,SE CONSORT,27830.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7310,4173,YOUTH PRGM,OTHER SERV,2500.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7620,1021,ADULT REC,SALRY-PT,11700.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7620,4036,ADULT REC,PROG OP SP,1000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,7620,4037,ADULT REC,PROG INST,109000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,1010,TOWN ADMIN,SALARIES,646234.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,1015,TOWN ADMIN,OVERTIME,1250.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,1018,TOWN ADMIN,SICK INCTV,1200.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,1019,TOWN ADMIN,STIPEND,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,1021,TOWN ADMIN,SALRY-PT,5000.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,1030,TOWN ADMIN,MED BYOUT,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,4009,TOWN ADMIN,OFFICE SUP,300.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,4017,TOWN ADMIN,SEMINARS,14000.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,4019,TOWN ADMIN,DUES/PUBS,4600.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,4021,TOWN ADMIN,PBLC NOTCE,1500.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,4035,TOWN ADMIN,CONSULTANT,129515.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,4056,TOWN ADMIN,EMPTRAING,1500.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,4270,TOWN ADMIN,EMPASSSTNC,6000.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,4298,TOWN ADMIN,COUNTY FEE,500.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1221,4337,TOWN ADMIN,EMP EVAL,7000.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,1010,HUMAN RESOURCES,SALARIES,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,1011,HUMAN RESOURCES,AUTO ALL,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,1016,HUMAN RESOURCES,LONGEVITY,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,1018,HUMAN RESOURCES,SICK INCTV,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,1019,HUMAN RESOURCES,STIPEND,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,4009,HUMAN RESOURCES,OFFICE SUP,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,4017,HUMAN RESOURCES,SEMINARS,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,4019,HUMAN RESOURCES,DUES/PUBS,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,4023,HUMAN RESOURCES,TRAVEL EXP,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,4035,HUMAN RESOURCES,CONS SVCES,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,4056,HUMAN RESOURCES,EMP TRAING,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,4186,HUMAN RESOURCES,PROF DEV,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,4270,HUMAN RESOURCES,EAP,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,4298,HUMAN RESOURCES,COUNTY FEE,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1430,4337,HUMAN RESOURCES,EMP EVAL,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1420,4040,ATTORNEY,LAW BOOKS,11200.0,199,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1420,4046,ATTORNEY,LEGALRET,135000.0,199,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1420,4114,ATTORNEY,PROF SVCES,170000.0,199,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1420,4116,ATTORNEY,TTLESEARCH,1000.0,199,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1420,4117,ATTORNEY,TRIAL EXP,500.0,199,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1420,4119,ATTORNEY,PROS FEE,25000.0,199,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1010,1021,TOWN BOARD,SALRY-PT,27580.0,203,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1010,4009,TOWN BOARD,OFFICE SUP,500.0,203,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1010,4017,TOWN BOARD,TBMEETINGS,6800.0,203,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1010,4030,TOWN BOARD,PRINTG,200.0,203,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1410,1010,TOWN CLERK,SALARIES,277741.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1410,1015,TOWN CLERK,OVERTIME,500.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1410,1016,TOWN CLERK,LONGEVITY,900.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1410,1021,TOWN CLERK,SALRY-PT,40000.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1410,4009,TOWN CLERK,OFFICE SUP,1000.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1410,4017,TOWN CLERK,SEMINARS,8125.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1410,4019,TOWN CLERK,DUES/PUBS,800.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1410,4020,TOWN CLERK,TEMP SVCES,0.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1410,4021,TOWN CLERK,PBLC NOTCE,1000.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1410,4030,TOWN CLERK,PRINTG,1400.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1410,4112,TOWN CLERK,"""TWN CODE",4500.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1410,4113,TOWN CLERK,RECDS MNGM,500.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1450,1015,ELECTION S,OVERTIME,20600.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1450,1021,ELECTION S,SALRY-PT,0.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1450,4130,ELECTION S,CTyFEES,57500.0,211,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1220,1010,SUPERVISOR,SALARIES,133750.0,217,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1220,1016,SUPERVISOR,LONGEVITY,1200.0,217,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1220,1018,SUPERVISOR,SICK INCTV,400.0,217,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1220,1021,SUPERVISOR,SALRY-PT,1500.0,217,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1220,4009,SUPERVISOR,OFFICE SUP,500.0,217,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1220,4017,SUPERVISOR,SEMINARS,500.0,217,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1220,4019,SUPERVISOR,DUES/PUBS,225.0,217,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1900,1930,"",TAX CERTS,18000.0,226,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1900,1931,"",JUDGEMENTS,5000.0,226,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1900,1950,"",TAX-TWN PR,95000.0,226,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1900,2102,"",MISC EQUIP,0.0,226,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1900,4019,"",MUNIDUES,3175.0,226,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1900,4050,"",CONTGNCY,122224.0,226,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1900,4059,"",LIAB INS,157000.0,227,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,4210,4139,"",CCC,450000.0,227,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,6310,4149,"",COMMRESCE,15000.0,227,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,8830,4224,"",HUMAN RGHT,1000.0,228,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,1900,4299,"",CC FEES,18000.0,228,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9730,6000,"",PRINCIPAL,66710.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9730,7000,"",INTERESTEX,52412.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9000,9010,"",NYSLRS,692000.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9000,9030,"",FICA/MED,415071.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9000,9035,"",MTA TAX,0.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9000,9040,"",WKRS COMP,47000.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9000,9045,"",LIFE INS,6420.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9000,9050,"",NYSUI,15000.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9000,9055,"",DBL INS,6100.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9000,9060,"",HEALTH INS,2003300.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9000,9065,"",MED B REIM,120000.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9000,9070,"",DENTAL INS,64900.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9000,9089,"",OPTCAL INS,16100.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9000,9090,"",EMP WELLNS,7500.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9900,9902,"",TX to B,770500.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9900,9950,"",TX to H,976700.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9900,9960,"",TX to V-PR,1169781.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,A,9900,9970,"",TX to V-IN,74934.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,36102,4113,RECORDS MGMT PROJECT-NYSED,RECDS MNGM,0.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3620,1010,BUILDING DEPT,SALARIES,408155.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3620,1012,BUILDING DEPT,CLTH ALLW,550.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3620,1015,BUILDING DEPT,OVERTIME,1500.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3620,1016,BUILDING DEPT,LONGEVITY,6000.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3620,1018,BUILDING DEPT,SICK INCTV,1400.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3620,1021,BUILDING DEPT,SALRY-PT,55600.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3620,2105,BUILDING DEPT,UNIFORMS,400.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3620,4009,BUILDING DEPT,OFFICE SUP,1000.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3620,4017,BUILDING DEPT,SEMINARS,1000.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3620,4019,BUILDING DEPT,DUES/PUBS,2700.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8010,1010,ZONING BOA,SALARIES,39070.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8010,1015,ZONING BOA,OVERTIME,1000.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8010,1019,ZONING BOA,STIPEND,0.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8010,4021,ZONING BOA,PBLC NOTCE,1500.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8010,4046,ZONING BOA,RETAINER,45000.0,111,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1670,4025,"",POSTAGE,5500.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1670,4029,"",VEH RPRS,60000.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1670,4030,"",PRINTG,0.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1670,4064,"",VEH FUEL,35000.0,123,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8030,4009,COASTAL ZONE,OFFICE SUP,0.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8030,4030,COASTAL ZONE,PRINTG,100.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8030,4035,COASTAL ZONE,CONS SVCES,5000.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8090,1010,ENVIR CONTROL,SALARIES,99533.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8090,1012,ENVIR CONTROL,CLTH ALLW,500.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8090,1016,ENVIR CONTROL,LONGEVITY,2100.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8090,4009,ENVIR CONTROL,OFFICE SUP,0.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8090,4017,ENVIR CONTROL,SEMINARS,3200.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8090,4030,ENVIR CONTROL,PRINTG,0.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8090,4294,ENVIR CONTROL,LISWIC,500.0,130,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,80102,4113,RECORDS MGMT PROJECT-NYSED,RECDS MNGM,0.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8020,1010,PLANNG BO,SALARIES,77739.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8020,1015,PLANNG BO,OVERTIME,900.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8020,1016,PLANNG BO,LONGEVITY,180.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8020,1019,PLANNG BO,STIPEND,0.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8020,4009,PLANNG BO,OFFICE SUP,400.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8020,4017,PLANNG BO,SEMINARS,0.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8020,4019,PLANNG BO,DUES/PUBS,300.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8020,4020,PLANNG BO,TEMP SVCES,0.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8020,4021,PLANNG BO,PBLC NOTCE,1500.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8020,4035,PLANNG BO,CONS SVCES,2000.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8020,4046,PLANNG BO,RETAINER,45000.0,138,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,1010,TRAFFC CONTROL,SALARIES,52328.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,1012,TRAFFC CONTROL,CLTH ALLW,270.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,1015,TRAFFC CONTROL,OVERTIME,8500.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,1016,TRAFFC CONTROL,LONGEVITY,1260.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,1019,TRAFFC CONTROL,STIPEND,1600.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,1021,TRAFFC CONTROL,SALRY-PT,0.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,2102,TRAFFC CONTROL,MISC EQUIP,3200.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,2105,TRAFFC CONTROL,UNIFORMS,300.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,2128,TRAFFC CONTROL,SIGNS,17500.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,2129,TRAFFC CONTROL,TRFFIC SIG,7500.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,4010,TRAFFC CONTROL,OP SPPLIES,7000.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,4043,TRAFFC CONTROL,SIGN SUPPS,9000.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,4058,TRAFFC CONTROL,R&M,3000.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,4202,TRAFFC CONTROL,STRTPAINT,27000.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3310,4203,TRAFFC CONTROL,BUS SHELTR,1000.0,156,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,5650,1021,OFFST PKNG,SALRY-PT,9100.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,5650,4003,OFFST PKNG,ELECTRIC,8000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,5650,4041,OFFST PKNG,METER RPRS,4000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,5650,4042,OFFST PKNG,DECALS,1200.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,5650,4043,OFFST PKNG,SIGN SUPPS,500.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,5650,4144,OFFST PKNG,GEN REPRS,2000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1650,4001,"",TELEPHONE,130000.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1650,4132,"",CELL PH AL,2880.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1650,4133,"",ELCT-MOB R,11000.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,1010,"",SALARIES,314220.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,1015,"",OVERTIME,3000.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,1016,"",LONGEVITY,900.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,1018,"",SICK INCTV,0.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,2136,"",COMP EQUP,60000.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,4001,"",TELEPHONE,0.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,4017,"",SEMINARS,3500.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,4018,"",COM MAINT,606316.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,4019,"",DUES/PUBS,50.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,4027,"",COMP SPPS,18200.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,4035,"",CONS SVCES,219000.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,4056,"",EMP TRAING,7500.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,4310,"",COMP SFTWR,0.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1680,4311,"",COPIER LSE,25350.0,164,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,1010,POLICE,SALARIES,5644725.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,1012,POLICE,CLTH ALLW,16000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,1013,POLICE,SHOE ALLOW,9500.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,1015,POLICE,OVERTIME,723000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,1016,POLICE,LONGEVITY,119400.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,1017,POLICE,HOLIDAY,275000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,1018,POLICE,SICK INCTV,20000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,1020,POLICE,SALRY-PEO,33000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,1021,POLICE,SALRY-PT,155000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,1029,POLICE,OT-SP DUTY,330000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,1030,POLICE,MED BYOUT,80345.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,2105,POLICE,UNIFORMS,26000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,2108,POLICE,FURNITURE,3500.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,2121,POLICE,UNFRMS-SG,3500.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,2122,POLICE,RADIOS,2300.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,2123,POLICE,POLICEEQUP,6150.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,2124,POLICE,DET EQUIP,1700.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,2125,POLICE,GUN EQUP,21000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,2126,POLICE,PHOTO EQUP,2000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,2127,POLICE,BP VESTS,8000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4002,POLICE,SVCE CTS,8300.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4009,POLICE,OFFICE SUP,1700.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4010,POLICE,OP SPPLIES,19500.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4017,POLICE,SEMINARS,9000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4019,POLICE,DUES/PUBS,2030.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4030,POLICE,PRINTG,640.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4031,POLICE,PHOTO SUPP,500.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4034,POLICE,MISC. EXP,0.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4035,POLICE,CONS SVCES,21500.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4039,POLICE,HEALTH&wEL,19400.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4040,POLICE,LAW BOOKS,1300.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4057,POLICE,UNFM MAINT,9500.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4186,POLICE,PROF DEV,12000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4188,POLICE,RADIO MAIN,1000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4189,POLICE,INVESTGTN,1200.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4191,POLICE,PRSNR MEAL,250.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4193,POLICE,PERSDAMGES,300.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4195,POLICE,AMMUNITION,20000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4198,POLICE,PLCE MATR,0.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4199,POLICE,TOWIMPND,0.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3120,4245,POLICE,EQUIPRPS,2000.0,175,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7140,1021,MEMORIAL PARK,SALRY-PT,37500.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7140,2102,MEMORIAL PARK,MISC EQUIP,1000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7140,4002,MEMORIAL PARK,SVCE CTS,21000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7140,4003,MEMORIAL PARK,ELECTRIC,10600.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7140,4008,MEMORIAL PARK,WATER/SWR,7000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7140,4010,MEMORIAL PARK,OP SPPLIES,8500.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7140,4012,MEMORIAL PARK,B&G R&M,1500.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7140,4033,MEMORIAL PARK,EQU R&M,300.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7140,4044,MEMORIAL PARK,TENNIS CT,8000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7140,4045,MEMORIAL PARK,ID SUPPS,200.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7310,4171,YOUTH PRGM,COOP CAMP,31000.0,189,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7310,4208,YOUTH PRGM,EMELIN TH,1000.0,190,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1430,4337,HUMAN RESOURCES,EMP EVAL,0.0,195,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3010,2102,PUBLIC SAFETY,MISC EQUIP,0.0,196,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3010,4010,PUBLIC SAFETY,OP SPPLIES,0.0,196,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3010,4018,PUBLIC SAFETY,COM MAINT,10800.0,196,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3010,4048,PUBLIC SAFETY,OP EXPNSES,0.0,196,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3010,4310,PUBLIC SAFETY,COMP SFTWR,0.0,196,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8095,4010,SUSTAINABILTY,OP SPPLIES,1000.0,196,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8095,4017,SUSTAINABILTY,SEMINARS,0.0,196,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8095,4019,SUSTAINABILTY,DUES/PUBS,125.0,196,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8095,4030,SUSTAINABILTY,PRINTG,500.0,196,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8095,4035,SUSTAINABILTY,CONS SVCES,0.0,196,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8095,4167,SUSTAINABILTY,SP EVENTS,200.0,196,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1900,1930,"",TAX CERTS,10000.0,226,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1900,1931,"",JUDGEMENTS,5000.0,226,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8989,2102,"",MISC EQUIP,31200.0,226,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1900,4019,"",DUES/PUBS,1000.0,226,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1900,4050,"",CONTGNCY,19513.0,226,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1900,4059,"",LIAB INS,221500.0,227,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,4210,4139,"",CCC,99100.0,227,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3510,4204,"",HUMANESOC,13060.0,227,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8611,4206,"",ETPA EXP,4100.0,227,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7410,4217,"",LIBRY OPS,1490456.0,227,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,7550,4219,"",MEMRL DAY,3500.0,228,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8989,4267,"",LEGALFEES,7000.0,228,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,8989,4268,"",CABLETV,198800.0,228,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,3510,4292,"",AN IM REM,15400.0,228,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1900,4299,"",CC FEES,6950.0,228,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,1900,4337,"",EMP EVAL,5655.0,228,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9010,"",NYSLRS,190000.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9015,"",PD/FF RET,2280000.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9030,"",FICA/MED,632907.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9035,"",MTA TAX,0.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9040,"",WKRS COMP,32000.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9041,"",WC-PD INDM,176000.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9042,"",WC-POLICE,40000.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9045,"",LIFE INS,2600.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9050,"",NYSUI,15000.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9055,"",DBL INS,2300.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9060,"",HEALTH INS,3112000.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9065,"",MED B REIM,184500.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9070,"",DENTAL INS,84000.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9089,"",OPTCAL INS,3550.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9000,9090,"",EMP WELLNS,500.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9900,9901,"",TX to A,83400.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9900,9950,"",TX to H,700000.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9900,9960,"",TX to V-PR,144843.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,B,9900,9970,"",TX to V-IN,0.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,1010,ROAD MAINT,SALARIES,1461375.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,1012,ROAD MAINT,CLOTHING,7035.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,1015,ROAD MAINT,OVERTIME,79500.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,1016,ROAD MAINT,LONGEVITY,21483.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,1018,ROAD MAINT,SICK INCTV,1400.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,1019,ROAD MAINT,STIPEND,2250.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,1021,ROAD MAINT,SALRY-PT,36200.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,1030,ROAD MAINT,MED BYOUT,8000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,2102,ROAD MAINT,MISC EQUIP,6400.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,2105,ROAD MAINT,UNIFORMS,4500.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,2108,ROAD MAINT,FURNITURE,800.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4001,ROAD MAINT,TELEPHONE,13960.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4002,ROAD MAINT,SERVCONTRC,0.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4003,ROAD MAINT,ELECTRICTY,30000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4008,ROAD MAINT,WATER,3700.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4010,ROAD MAINT,OP SUPPLS,22000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4017,ROAD MAINT,SEMINAR,4000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4050,ROAD MAINT,CONTGNCY,31741.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4052,ROAD MAINT,TAX CERTS,5000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4055,ROAD MAINT,NATRL GAS,35000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4059,ROAD MAINT,LIAB INS,123200.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4228,ROAD MAINT,CTCH BASIN,15000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4229,ROAD MAINT,DRAINAGE,15000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4232,ROAD MAINT,PATCHING,30000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4233,ROAD MAINT,SIDEWALK,10000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4234,ROAD MAINT,CURBS,4000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4235,ROAD MAINT,STRT CLNG,43200.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4236,ROAD MAINT,BLDG REPS,20000.0,157,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4240,ROAD MAINT,ROAD WALLS,5000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4243,ROAD MAINT,OUTSDE SV,8000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5110,4275,ROAD MAINT,ORG WASTE,115200.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,1010,CENTRAL GARAGE,SALARIES,508268.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,1012,CENTRAL GARAGE,CLOTHING,2250.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,1014,CENTRAL GARAGE,TOOL ALL,2500.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,1015,CENTRAL GARAGE,OVERTIME,55000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,1016,CENTRAL GARAGE,LONGEVITY,4800.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,1018,CENTRAL GARAGE,SICK INC,1200.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,1019,CENTRAL GARAGE,STIPEND,2800.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,1021,CENTRAL GARAGE,SALRY-PT,71100.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,2102,CENTRAL GARAGE,MISC EQUIP,17500.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,2105,CENTRAL GARAGE,UNIFORMS,2000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,2108,CENTRAL GARAGE,FURNITURE,700.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4001,CENTRAL GARAGE,TELEPHONE,0.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4002,CENTRAL GARAGE,SVCE CTS,6000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4004,CENTRAL GARAGE,GASOLINE,120000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4006,CENTRAL GARAGE,DIESEL FL,120000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4010,CENTRAL GARAGE,OP SUPPLS,30000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4017,CENTRAL GARAGE,SEMINARS,3000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4033,CENTRAL GARAGE,EQUIP REP,15000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4035,CENTRAL GARAGE,CONS SVCES,0.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4050,CENTRAL GARAGE,CONTGNCY,0.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4063,CENTRAL GARAGE,AUTO FLUID,16000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4237,CENTRAL GARAGE,AUTO PARTS,300000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4242,CENTRAL GARAGE,TIRES,65000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4243,CENTRAL GARAGE,OUTSIDE SV,118000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5130,4244,CENTRAL GARAGE,RADIO REP,5000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,2102,PARKS/TREE MAINTENANCE,MISC EQUIP,10000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,2105,PARKS/TREE MAINTENANCE,UNIFORMS,2400.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,4002,PARKS/TREE MAINTENANCE,SERV CTS,24000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,4003,PARKS/TREE MAINTENANCE,ELECTRICTY,4000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,4005,PARKS/TREE MAINTENANCE,HEAT FUEL,8000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,4008,PARKS/TREE MAINTENANCE,WATER,7500.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,4010,PARKS/TREE MAINTENANCE,OP SUPPLS,18000.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,4017,PARKS/TREE MAINTENANCE,SEMINARS,2100.0,158,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,4029,PARKS/TREE MAINTENANCE,VEH RPRS,0.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,4243,PARKS/TREE MAINTENANCE,OUTSIDE SV,45500.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,4245,PARKS/TREE MAINTENANCE,EQUIP REP,4000.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,4246,PARKS/TREE MAINTENANCE,BLDG MAINT,4000.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,4247,PARKS/TREE MAINTENANCE,SEWER TAX,5000.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5140,4248,PARKS/TREE MAINTENANCE,EXTERMINTG,3960.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5142,1015,SNOW REMOVAL,OVERTIME,100000.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5142,1021,SNOW REMOVAL,SALRY-PT,500.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5142,2102,SNOW REMOVAL,MISC EQUIP,5000.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5142,4002,SNOW REMOVAL,SERV CTS,3000.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5142,4050,SNOW REMOVAL,CONT,0.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5142,4245,SNOW REMOVAL,EQUIP REP,18000.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,5142,4250,SNOW REMOVAL,ROCK SALT,160000.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9730,6000,"",PRINCIPAL,89844.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9730,7000,"",INTERESTEX,70590.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9000,9010,"",NYSLRS,356000.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9000,9030,"",FICA/MED,168841.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9000,9035,"",MTA TAX,0.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9000,9040,"",WKRS COMP,90000.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9000,9045,"",LIFE INS,4560.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9000,9050,"",NYSUI,0.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9000,9055,"",DISABILIT,3000.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9000,9060,"",HEALTH INS,1242100.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9000,9065,"",MED PARTB,63000.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9000,9070,"",DENTAL INS,29600.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9000,9089,"",OPTCAL INS,7400.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9000,9090,"",EMP WELLNS,2200.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9900,9902,"",TX to B,39000.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9900,9950,"",TX TOH,217000.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9900,9960,"",TX TO V-PR,1053935.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,DB,9900,9970,"",TX TO V-IN,98108.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,1010,FIRE,SALARIES,1736245.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,1012,FIRE,CLTH ALLW,3750.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,1013,FIRE,SHOE ALLOW,1875.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,1015,FIRE,OVERTIME,367000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,1016,FIRE,LONGEVITY,10525.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,1017,FIRE,HOLIDAY,99000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,1018,FIRE,SICK INCTV,5000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,1019,FIRE,STIPEND,30000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,1021,FIRE,SALRY-PT,6850.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,2104,FIRE,BLONG EQUP,0.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,2105,FIRE,UNIFORMS,8500.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,2108,FIRE,FURNITURE,1000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,2122,FIRE,RADIOS,15000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,2133,FIRE,ALARM EQU,1000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,2134,FIRE,UNIFRM-VOL,8000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,2135,FIRE,FFE EQUIP,56800.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4001,FIRE,TELEPHONE,0.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4002,FIRE,SVCE CTS,7000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4003,FIRE,ELECTRICTY,34400.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4006,FIRE,DIESEL FUL,1000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4008,FIRE,WATER/SWR,5000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4009,FIRE,OFFICE SUP,2000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4011,FIRE,B&G SPPS,12000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4012,FIRE,B&G R&M,12000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4013,FIRE,GENRTRR&M,2000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4014,FIRE,ALARM SYST,1500.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4015,FIRE,ELECTRICAL,2500.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4016,FIRE,PLUMBING,2500.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4018,FIRE,COM MAINT,17500.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4019,FIRE,DUES/PUBS,1045.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4022,FIRE,BOND EXP,2500.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4029,FIRE,VEH RPRS,40000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4033,FIRE,EQU RPRS,18000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4039,FIRE,HEALTH&wEL,13000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4050,FIRE,CONTGNCY,17000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4052,FIRE,TAX CERTS,5000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4054,FIRE,MEAL ALLOW,200.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4055,FIRE,NATRL GAS,14500.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4057,FIRE,UNFM MAINT,1000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4059,FIRE,LIAB INS,110000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4064,FIRE,VEH FUEL,19000.0,143,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4140,FIRE,MED SUPPS,3500.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4142,FIRE,INSP DINNR,10000.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4157,FIRE,EDUC PRGRM,17000.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4166,FIRE,FRE PREV P,3000.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4190,FIRE,BPER REPRS,3000.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4239,FIRE,TELEPHONE,51605.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4247,FIRE,SEWER TAX,3500.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4255,FIRE,TOOLS,4000.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4256,FIRE,REFILLS,1000.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4258,FIRE,LIVQTRFFE,1000.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4262,FIRE,LANDSCAP,1000.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4263,FIRE,AIRHORN,0.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4265,FIRE,CONFERNCE,845.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,3410,4311,FIRE,COPIER,2650.0,144,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9010,"",NYSLRS,200.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9015,"",PD/FF RET,650000.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9030,"",FICA/MED,172638.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9035,"",MTA TAX,0.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9040,"",WKRS COMP,100000.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9045,"",LIFE INS,3220.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9060,"",HEALTH INS,893000.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9061,"",VOLFF HLTH,9500.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9065,"",MED B REIM,45000.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9070,"",DENTAL INS,21500.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9086,"",SVCE AWRDS,62000.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9087,"",207A,299135.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9000,9089,"",OPTCAL INS,5200.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9900,9902,"",TX to B,12300.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9900,9950,"",TX to H,85000.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9900,9960,"",TX to V-PR,532317.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SF,9900,9970,"",TX to V-IN,0.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,1010,STREETLIGHT,SALARIES,67467.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,1012,STREETLIGHT,CLTH ALLW,315.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,1015,STREETLIGHT,OVERTIME,1500.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,1016,STREETLIGHT,LONGEVITY,420.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,1019,STREETLIGHT,STIPEND,750.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,2105,STREETLIGHT,UNIFORMS,200.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,2132,STREETLIGHT,LIGHT FIX,28500.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,4003,STREETLIGHT,ELECTRIC,74000.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,4010,STREETLIGHT,OP SPPLIES,3000.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,4029,STREETLIGHT,VEH RPRS,6000.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,4050,STREETLIGHT,CONT,0.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,4052,STREETLIGHT,TAX CERTS,580.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,4058,STREETLIGHT,R&M,2800.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,4059,STREETLIGHT,LIAB INS,5600.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,5182,4064,STREETLIGHT,VEH FUEL,1200.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,9000,9010,"",NYSLRS,11000.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,9000,9030,"",FICA/MED,4900.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,9000,9035,"",MTA TAX,0.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,9000,9040,"",WKRS COMP,1000.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,9000,9045,"",LIFE INS,23.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,9000,9055,"",DBL INS,100.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,9000,9060,"",HEALTH INS,16600.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,9000,9070,"",DENTAL INS,1050.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,9000,9089,"",OPTCAL INS,250.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,9900,9950,"",TX to H,35000.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,9900,9960,"",TX to V-PR,107991.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SL,9900,9970,"",TX to V-IN,6554.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,1010,PARAMEDICS,SALARIES,235700.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,1015,PARAMEDICS,OVERTIME,2400.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,1016,PARAMEDICS,LONGEVITY,3900.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,1027,PARAMEDICS,SALRY-EMT,145480.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,1028,PARAMEDICS,SALRY-PARA,872000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,2103,PARAMEDICS,MED EQUP,190000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,2105,PARAMEDICS,UNIFORMS,5000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,2107,PARAMEDICS,AUTOEQUIP,0.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,2122,PARAMEDICS,RADIOS,500.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,2136,PARAMEDICS,COMP EQUP,3000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4001,PARAMEDICS,TELEPHONE,4500.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4002,PARAMEDICS,SVCE CTS,6000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4009,PARAMEDICS,OFFICE SUP,400.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4010,PARAMEDICS,OP SPPLIES,2000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4025,PARAMEDICS,POSTAGE,50.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4029,PARAMEDICS,VEH RPRS,4000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4030,PARAMEDICS,PRINTG,100.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4050,PARAMEDICS,CONTGNCY,2201.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4052,PARAMEDICS,TAX CERTS,540.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4059,PARAMEDICS,LIAB INS,22000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4064,PARAMEDICS,VEH FUEL,2300.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4123,PARAMEDICS,EQUP MAINT,2000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4140,PARAMEDICS,MED SUPPS,20250.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4283,PARAMEDICS,BLLNG SVCE,110000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4189,4284,PARAMEDICS,TRAINING,5000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,2105,MEMS,UNIFORMS,8000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,2122,MEMS,RADIOS,1000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4001,MEMS,TELEPHONE,4800.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4002,MEMS,SVCE CTS,10000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4003,MEMS,ELECTRIC,12000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4006,MEMS,DIESEL FUL,12000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4008,MEMS,WATER/SWR,1800.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4009,MEMS,OFFICE SUP,3450.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4011,MEMS,B&G SPPS,3000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4012,MEMS,B&G R&M,6000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4025,MEMS,POSTAGE,2050.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4029,MEMS,VEH RPRS,8000.0,99,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4030,MEMS,PRINTG,500.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4039,MEMS,HEALTH&wEL,150.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4055,MEMS,NATRL GAS,6000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4059,MEMS,LIAB INS,32000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4064,MEMS,VEH FUEL,300.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4123,MEMS,EQUP MAINT,2000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4140,MEMS,MED SUPPS,9000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4142,MEMS,INSP DINNR,5750.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4196,MEMS,OXGEN REFL,2600.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4190,4284,MEMS,TRAING PR,4000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,2105,LVAC,UNIFORMS,7000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,2122,LVAC,RADIOS,1000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4001,LVAC,TELEPHONE,6000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4002,LVAC,SVCE CTS,12650.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4003,LVAC,ELECTRIC,9100.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4008,LVAC,WATER/SWR,2840.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4009,LVAC,OFFICE SUP,600.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4011,LVAC,B&G SPPS,2500.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4012,LVAC,B&G R&M,8000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4029,LVAC,VEH RPRS,8000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4055,LVAC,NATRL GAS,8000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4059,LVAC,LIAB INS,35000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4064,LVAC,VEH FUEL,10000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4123,LVAC,EQUP MAINT,2000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4140,LVAC,MED SUPPS,7000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4142,LVAC,INSP DINNR,5750.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4196,LVAC,OXGEN REFL,2300.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,4191,4284,LVAC,TRAING PR,4000.0,100,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9000,9010,"",NYSLRS,132000.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9000,9030,"",FICA/MED,96548.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9000,9035,"",MTA TAX,0.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9000,9040,"",WKRS COMP,47000.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9000,9045,"",LIFE INS,70.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9000,9055,"",DBL INS,1750.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9000,9060,"",HEALTH INS,86000.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9000,9070,"",DENTAL INS,2900.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9000,9089,"",VISION INS,700.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9000,9090,"",EMP WELLNS,500.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9900,9950,"",TX to H,0.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9900,9960,"",TX to V-PR,26401.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SM,9900,9970,"",TX to V-IN,0.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SR,8160,4029,GARBAGE,VEH RPRS,118232.0,147,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SR,8160,4052,GARBAGE,TAX CERTS,650.0,147,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SR,8160,4059,GARBAGE,LIAB INS,39000.0,147,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SR,8160,4114,GARBAGE,PROF SVCES,0.0,147,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SR,8160,4251,GARBAGE,JOINT COMM,2739868.0,147,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SR,9900,9950,"",TX to H,0.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SR,9900,9960,"",TX to V-PR,130850.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SR,9900,9970,"",TX to V-IN,0.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,1010,SEWER DISTRICT,SALARIES,101145.0,159,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,1012,SEWER DISTRICT,CLTH ALLW,482.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,1015,SEWER DISTRICT,OVERTIME,7500.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,1016,SEWER DISTRICT,LONGEVITY,2097.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,1018,SEWER DISTRICT,SICK INCTV,230.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,1019,SEWER DISTRICT,STIPEND,1000.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,2102,SEWER DISTRICT,MISC EQUIP,5000.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,2105,SEWER DISTRICT,UNIFORMS,440.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4003,SEWER DISTRICT,ELECTRICTY,16700.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4008,SEWER DISTRICT,WATER,400.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4010,SEWER DISTRICT,OP SUPPS,10000.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4017,SEWER DISTRICT,SEMINARS,800.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4029,SEWER DISTRICT,VEHICLE RP,2000.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4035,SEWER DISTRICT,CONS SVCES,5000.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4050,SEWER DISTRICT,CONTGNCY,140590.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4052,SEWER DISTRICT,TAX CERTS,500.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4053,SEWER DISTRICT,TV INSP,2000.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4059,SEWER DISTRICT,LIABILITY,6400.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4064,SEWER DISTRICT,VEH FUEL,800.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4246,SEWER DISTRICT,BLDG MAINT,2000.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4253,SEWER DISTRICT,SWRCONSTRN,15000.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4254,SEWER DISTRICT,MANHOLES,10000.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,8120,4283,SEWER DISTRICT,BLLNG SVCE,3000.0,160,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9000,9010,"",NYSLRS,21500.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9000,9030,"",FICA/MED,7916.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9000,9035,"",MTA TAX,0.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9000,9040,"",WKRS COMP,4000.0,230,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9000,9045,"",LIFE INS,40.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9000,9055,"",DBL INS,150.0,231,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9000,9060,"",HEALTH INS,35000.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9000,9070,"",DENTAL INS,1550.0,232,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9000,9089,"",OPTCAL INS,400.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9900,9901,"",TX to A,52500.0,233,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9900,9950,"",TX to H,247000.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9900,9960,"",TX to V-PR,62392.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SS,9900,9970,"",TX to V-IN,7468.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SW,9730,6000,"",PRINCIPAL,48896.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SW,9730,7000,"",INTERESTEX,38416.0,229,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SW,9900,9950,"",TX TOH,1770290.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SW,9900,9960,"",TX TO V-PR,578193.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SW,9900,9970,"",TX TO V-IN,91857.0,234,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SW,8340,4021,WATER DISTRICT,PBLC NOTCE,0.0,237,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SW,8340,4050,WATER DISTRICT,CONTGNCY,300000.0,237,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SW,8340,4052,WATER DISTRICT,TAX CERTS,0.0,237,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SW,8340,4059,WATER DISTRICT,LIAB INS,4900.0,237,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SW,8340,4230,WATER DISTRICT,HYDRNT RNT,90500.0,237,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+expense,SW,8340,4267,WATER DISTRICT,LEGALEXP,0.0,237,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1355,3040,"",ORPTS,0.0,104,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1620,2150,TOWN CENTR,ELECVHFEE,16000.0,116,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1315,2401,"",INTERSTINC,716000.0,122,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,8510,2705,COMM BEAUTIFICATION,GIFTS,30000.0,129,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,8515,2705,TREES-DONOR RESTRICTED,GIFTS,0.0,129,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1440,2560,ENGINEER,ST OPEN PE,70000.0,137,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1110,2610,JUSTICE CT,FINES & FO,250000.0,168,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,6772,2705,SENIOR PROGRAMS,GIFTS,10430.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,6772,2775,SENIOR PROGRAMS,"CON""TWIN",800.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,6772,2776,SENIOR PROGRAMS,CONTMOW,2000.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,6772,2777,SENIOR PROGRAMS,CONTTRANS,1800.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,6772,2778,SENIOR PROGRAMS,CONTCONG,8500.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,6772,2779,SENIOR PROGRAMS,CONTDUES,18000.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,6772,2780,SENIOR PROGRAMS,CONTSTRANS,1200.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,6772,3770,SENIOR PROGRAMS,AAA TRANSP,2456.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,6772,3988,SENIOR PROGRAMS,ST AID-WIN,7194.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,6772,4770,SENIOR PROGRAMS,III-B TRAN,8172.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,6772,4771,SENIOR PROGRAMS,III-Cl CON,17608.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,6772,4772,SENIOR PROGRAMS,III-C2 MEA,42932.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7020,2010,GENERAL REC,HMXREIMB,111100.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7180,2025,POOL,POOLPERMIT,310000.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7180,2026,POOL,POOL PRGRM,82000.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7180,2070,POOL,SWIM CLUB,50000.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7265,2013,ICE RINK,RINK-CONC,34092.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7265,2014,ICE RINK,ICEROOMRNT,3000.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7265,2015,ICE RINK,ICESOLARRF,27925.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7265,2065,ICE RINK,RINKGENADM,520000.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7265,2066,ICE RINK,ICE RENTAL,580000.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7265,2067,ICE RINK,HOCKEY PRG,175000.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7265,2068,ICE RINK,SKATESCHL,250000.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7265,2705,ICE RINK,GIFTS,0.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7310,2002,YOUTH PRGM,REC-YOUTH,945000.0,185,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,7620,2001,ADULT REC,REC ADULT,160000.0,186,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1221,2210,TOWN ADMIN,OTHR GOVT,32400.0,194,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1270,3910,"",ST GRFDWST,0.0,194,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1430,2210,HUMAN RESOURCES,OTHR GOVT,0.0,194,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1410,1255,TOWN CLERK,TOWN CLERK,14000.0,210,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1410,1720,TOWN CLERK,PERMITSLTA,285000.0,210,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1410,1740,TOWN CLERK,METERS-LTA,71000.0,210,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1410,2544,TOWN CLERK,DOG LICNSE,12500.0,210,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1410,2590,TOWN CLERK,OTHER PMT,0.0,210,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1450,1270,ELECTION S,ELECTION,12000.0,210,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,1220,3097,SUPERVISOR,ST GRNYSDA,0.0,216,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,1001,"",RE TAXES,7291900.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,1081,"",PILOT,2400.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,1090,"",PENALTIES,675000.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,1130,"",UTILTYRECT,10000.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,2410,"",RENTINCOME,297000.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,2660,"",SALEPROPTY,0.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,2665,"",SALE EQUP,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,2680,"",INS REC,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,2705,"",GIFTS,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9730,2710,"",PREM OBLIG,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,2750,"",AIM,142200.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,2770,"",MISC,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,3005,"",MTGE TAX,1300000.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,3089,"",ST AID-OTH,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,4210,3484,"",CCREV,450000.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,4089,"",FEDRL-ARP,0.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9981,4988,"",FEMACOVID,0.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9900,5032,"",TX FR B,83400.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9900,5036,"",TX FR SS,52500.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9900,5040,"",TX FR H,0.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,A,9999,5995,"",APP FB,1354400.0,224,Savings from earlier years,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,36102,3089,RECORDS MGMT PROJECT-NYSED,STAIDRECMG,0.0,110,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,3620,2555,BUILDING DEPT,BLONG PMTS,1125000.0,110,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,3620,2590,BUILDING DEPT,OTHER PMT,140000.0,110,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,8010,2110,ZONING BOA,ZONINGFEES,21000.0,110,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,1315,2401,"",INTERSTINC,338000.0,122,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,80102,3089,RECORDS MGMT PROJECT-NYSED,STAIDRECMG,0.0,137,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,8020,2115,PLANNG BO,PLANG FEES,7000.0,137,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,3310,2770,TRAFFC CONTROL,BUSREV,0.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,3120,1520,POLICE,POLICE FEE,300.0,174,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,3120,1529,POLICE,SPLDUTYREV,500000.0,174,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,3120,2800,POLICE,RINK SECTY,24000.0,174,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,3120,4305,POLICE,BP VESTS,3800.0,174,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,7140,2001,MEMORIAL PARK,REC FEES,52000.0,186,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,1410,1720,TOWN CLERK,LOTBPERMIT,103500.0,210,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,1410,1730,TOWN CLERK,PRMTWSALST,10000.0,210,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,1410,1740,TOWN CLERK,STPKGMETER,22000.0,210,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,1410,2545,TOWN CLERK,ALARM LIC,43000.0,210,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,1410,2611,TOWN CLERK,FALSEALRMS,8000.0,210,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,9999,1001,"",RE TAXES,12204000.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,9999,1162,"",SALES TAX,3420000.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,8989,1170,"",FRANCHISE,248000.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,8611,2165,"",ETPA FEES,3200.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,8989,2189,"",PEG,31200.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,9999,2665,"",SALE EQUP,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,9999,2680,"",INS REC,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,9999,2770,"",MISC,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,9900,5031,"",TX FR A,770500.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,9900,5033,"",TX FR DB,39000.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,9900,5034,"",TX FR SF,12300.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,9900,5040,"",TX FR H,0.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,B,9999,5995,"",APP FB,911000.0,224,Savings from earlier years,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,1315,2401,"",INTERSTINC,160000.0,122,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,5110,2650,ROAD MAINT,SCRAPREVNU,1500.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,5110,2665,ROAD MAINT,SALE EQUP,0.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,5130,2210,CENTRAL GARAGE,VEHFUELOTH,88000.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,5130,2211,CENTRAL GARAGE,VMAINTOTHR,65000.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,5130,2665,CENTRAL GARAGE,SALE EQUIP,30000.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,5130,2801,CENTRAL GARAGE,VFUELTWNWD,81700.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,5130,2808,CENTRAL GARAGE,VEHMAINTTW,295000.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,5142,2213,SNOW REMOVAL,ROAD SVCES,0.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,5142,2300,SNOW REMOVAL,SNOW REMVL,25000.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,9999,1001,"",RE TAXES,6616000.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,9999,2680,"",INS REC,10000.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,9999,2770,"",MISC,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,9900,5040,"",TX FR H,0.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,DB,9999,5995,"",APP FB,217000.0,224,Savings from earlier years,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SF,1315,2401,"",INTERSTINC,108000.0,122,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SF,3410,2660,FIRE,SALE PRTY,0.0,142,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SF,3410,2704,FIRE,PERMAFFGRN,0.0,142,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SF,9999,1001,"",RE TAXES,5491300.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SF,9999,2680,"",INS REC,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SF,9900,5040,"",TX FR H,0.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SF,9999,5995,"",APP FB,85000.0,225,Savings from earlier years,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SL,5182,2680,STREETLIGHT,INS REC,0.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SL,9999,1001,"",RE TAXES,341800.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SL,9999,5995,"",APP FB,35000.0,225,Savings from earlier years,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SM,4189,1640,PARAMEDICS,AMB CHARGE,1400000.0,98,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SM,4189,2210,PARAMEDICS,OTHR GOVT,143030.0,98,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SM,4189,2680,PARAMEDICS,INS REC,0.0,98,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SM,4189,3089,PARAMEDICS,ST AID-OTH,0.0,98,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SM,1315,2401,"",INTERSTINC,30000.0,122,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SM,9999,1001,"",RE TAXES,726300.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SM,9900,5040,"",TX FR H,0.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SM,9999,5995,"",APP FB,0.0,225,Savings from earlier years,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SR,9999,1001,"",RE TAXES,2944000.0,222,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SR,9999,2665,"",SALE EQUP,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SR,9999,2770,"",MISC,0.0,223,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SR,9999,5995,"",APP FB,84600.0,225,Savings from earlier years,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SS,8120,2120,SEWER DISTRICT,SEWER RENT,773000.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SS,8120,2374,SEWER DISTRICT,SEWER SVC-,0.0,155,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SS,9900,5040,"",TX FR H,0.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SW,1315,2401,"",INTERSTINC,32052.0,122,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SW,9900,5040,"",TX FR H,0.0,224,,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SW,9999,5995,"",APP FB,0.0,225,Savings from earlier years,town-of-mamaroneck_2026_adopted_7c325d34.pdf
+revenue,SW,8340,2773,WATER DISTRICT,WATER REVS,2891000.0,236,,town-of-mamaroneck_2026_adopted_7c325d34.pdf

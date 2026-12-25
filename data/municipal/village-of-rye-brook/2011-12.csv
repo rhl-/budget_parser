@@ -1,0 +1,306 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,101,1010,110,BOARD OF TRUSTEES,Mayor,0.0,21,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1010,120,BOARD OF TRUSTEES,Trustees,0.0,21,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1010,468,BOARD OF TRUSTEES,MUNIC ASSOC,4200.0,21,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1010,469,BOARD OF TRUSTEES,MISCELLANEOUS,5800.0,21,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1010,499,BOARD OF TRUSTEES,CONTRACTUAL,0.0,21,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1230,110,ADMINISTRATOR,Village Administrator (.8 Salary),130714.0,22,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1230,120,ADMINISTRATOR,Asst. to Admin. (.8 Salary),44990.0,22,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1230,170,ADMINISTRATOR,Admin. Secy. (.8 Salary),47700.0,22,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1230,192,ADMINISTRATOR,Health Insurance Buyout,0.0,22,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1230,199,ADMINISTRATOR,Vacation,12000.0,22,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1230,411,ADMINISTRATOR,OFFICE SUPPLIES,0.0,22,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1230,436,ADMINISTRATOR,PROF BUS EXP,4000.0,22,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1230,454,ADMINISTRATOR,TRAV/CONF,2000.0,22,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1230,469,ADMINISTRATOR,MISCELLANEOUS,50.0,22,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,110,VILLAGE TREASURER,Village Treasurer,103706.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,120,VILLAGE TREASURER,Bookkeeper,0.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,140,VILLAGE TREASURER,Dep. Treas.,89461.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,160,VILLAGE TREASURER,Int. Account Clerk,72000.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,170,VILLAGE TREASURER,Jr. Accountant,51230.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,189,VILLAGE TREASURER,Overtime/Vacation Pay,8000.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,411,VILLAGE TREASURER,OFFICE SUPPLIES,0.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,436,VILLAGE TREASURER,PROF BUS EXP,1000.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,442,VILLAGE TREASURER,BANKING SERV.,300.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,443,VILLAGE TREASURER,CREDIT CARD FEES,7000.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,454,VILLAGE TREASURER,CONF/TRAINING,4000.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,469,VILLAGE TREASURER,MISCELLANEOUS,400.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,477,VILLAGE TREASURER,AUDIT FEE,35000.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,497,VILLAGE TREASURER,GASB 45 ACTUARIAL,8500.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,498,VILLAGE TREASURER,GASB 34 COMPLIANCE,2000.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1325,499,VILLAGE TREASURER,CONTRACT(TAX COL.),70000.0,23,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1410,110,VILLAGE CLERK,Village Admin./Clerk (.2 Salary),32678.0,24,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1410,120,VILLAGE CLERK,Asst. to Admin./Clerk (.2 Salary),11248.0,24,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1410,170,VILLAGE CLERK,Admin./Clerk Secy. (.2 Salary),11925.0,24,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1410,199,VILLAGE CLERK,Minutes - BOT Meetings,4800.0,24,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1410,454,VILLAGE CLERK,TRAINING,0.0,24,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1410,462,VILLAGE CLERK,LEGAL ADVERTISING,8000.0,24,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1410,469,VILLAGE CLERK,MISCELLANEOUS,1100.0,24,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1410,484,VILLAGE CLERK,RECORDS MANAGEMENT,1500.0,24,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1410,485,VILLAGE CLERK,VITAL STATISTICS,6000.0,24,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1410,486,VILLAGE CLERK,VILLAGE ELECTION,8000.0,24,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1410,499,VILLAGE CLERK,CONTRACTUAL,5200.0,24,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1420,110,VILLAGE ATTORNEY,Village Attorney,0.0,25,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1420,411,VILLAGE ATTORNEY,SUPPLIES & BOOKS,1200.0,25,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1420,454,VILLAGE ATTORNEY,TRAVEL EXPENSE,0.0,25,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1420,458,VILLAGE ATTORNEY,SUPPLEM'L SERVICES,165000.0,25,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1420,469,VILLAGE ATTORNEY,MISCELLANEOUS,0.0,25,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1440,110,ENGINEERING/DPW,Acting Village Engine,71540.0,26,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1440,189,ENGINEERING/DPW,Overtime,0.0,26,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1440,454,ENGINEERING/DPW,TRAINING,2500.0,26,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1440,469,ENGINEERING/DPW,MISCELLANEOUS,1000.0,26,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1440,499,ENGINEERING/DPW,CONTRACTUAL,2000.0,26,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,140,VILLAGE OFFICES,Caretaker,0.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,189,VILLAGE OFFICES,Overtime/Vac,0.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,192,VILLAGE OFFICES,Health Insurance Buyout,0.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,199,VILLAGE OFFICES,Temporaries/Interns,0.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,210,VILLAGE OFFICES,OFFICE EQUIPMENT,0.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,220,VILLAGE OFFICES,FURNITURE & FIXT,0.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,230,VILLAGE OFFICES,MAINT EQUIPMENT,0.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,411,VILLAGE OFFICES,MAINT. SUPPLIES,4000.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,431,VILLAGE OFFICES,UTILITIES,45500.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,432,VILLAGE OFFICES,QUALITY TASK FORCE,0.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,441,VILLAGE OFFICES,MAINT/RPR,14000.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,452,VILLAGE OFFICES,CONTRACTUAL,31900.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1620,469,VILLAGE OFFICES,MISCELLANEOUS,0.0,27,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1640,110,CENTRAL GARAGE,Garage Mechanic,163974.0,28,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1640,120,CENTRAL GARAGE,Mechanic/Laborer,72278.0,28,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1640,189,CENTRAL GARAGE,Overtime,11000.0,28,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1640,199,CENTRAL GARAGE,Part time Mechanic,0.0,28,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1640,200,CENTRAL GARAGE,Equipment,0.0,28,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1640,411,CENTRAL GARAGE,GARAGE SUPPLIES,3200.0,28,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1640,415,CENTRAL GARAGE,FUEL,118000.0,28,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1640,430,CENTRAL GARAGE,TIRES,11000.0,28,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1640,431,CENTRAL GARAGE,UTILITIES,24500.0,28,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1640,445,CENTRAL GARAGE,REPAIR PARTS,125000.0,28,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1640,450,CENTRAL GARAGE,GARAGE REPAIR/MAINT.,5000.0,28,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1650,497,"",CENTRAL COMM.,54400.0,29,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1660,496,"",CENTRAL SUPPLIES,32000.0,29,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1670,495,"",CENTRAL PRINT/MAIL,16000.0,29,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1680,110,MGT INFO SVCES,MIS Coord.,71175.0,30,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1680,192,MGT INFO SVCES,Health Insurance Buyout,0.0,30,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1680,199,MGT INFO SVCES,Part Time Help,12000.0,30,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1680,200,MGT INFO SVCES,Equipment,5000.0,30,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1680,408,MGT INFO SVCES,TONERS,0.0,30,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1680,409,MGT INFO SVCES,SOFTWARE,1000.0,30,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1680,410,MGT INFO SVCES,AUDIO VISUAL SUPPLIES,1000.0,30,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1680,411,MGT INFO SVCES,COMP. SUPPLIES,12200.0,30,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1680,498,MGT INFO SVCES,EDUC & TRAINING,1500.0,30,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1680,499,MGT INFO SVCES,CONTRACTUAL,48000.0,30,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1910,422,"",UNALLOCATED INS.,265000.0,31,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1930,439,"",JUDGMENTS & CLAIMS,25000.0,31,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1980,423,"",CONSULTING FEES,100000.0,31,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1980,425,"",MTA TAX,35000.0,31,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1990,424,"",CONTINGENT ACCT.,167000.0,31,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,1995,426,"",BONDING EXPENSES,8000.0,31,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,110,POLICE DEPARTMENT,Police Chief,134097.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,120,POLICE DEPARTMENT,Lieutenant,116630.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,130,POLICE DEPARTMENT,Office Assistant,52461.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,140,POLICE DEPARTMENT,Sergeant,643956.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,150,POLICE DEPARTMENT,Patrolmen Det,200654.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,160,POLICE DEPARTMENT,Patrolmen,1500000.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,170,POLICE DEPARTMENT,School Crossing GuardsP/T,66000.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,189,POLICE DEPARTMENT,Overtime,175000.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,190,POLICE DEPARTMENT,Holiday Pay,54000.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,191,POLICE DEPARTMENT,Retro Pay(current yr.),0.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,192,POLICE DEPARTMENT,Health Insurance Buyout,4000.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,193,POLICE DEPARTMENT,Longevity/Cont.,32200.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,195,POLICE DEPARTMENT,In-Service Training,60000.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,200,POLICE DEPARTMENT,Equipment,0.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,410,POLICE DEPARTMENT,DET. SUPPLIES,1000.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,411,POLICE DEPARTMENT,SUPPLIES,2000.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,421,POLICE DEPARTMENT,OPTICAL,3000.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,425,POLICE DEPARTMENT,UNIFORM ALLOW,32320.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,435,POLICE DEPARTMENT,MED SUPPLIES,1500.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,444,POLICE DEPARTMENT,ELECTRONICS,3380.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,445,POLICE DEPARTMENT,MAINT./REPAIRS,50.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,450,POLICE DEPARTMENT,FIREARM REPR/AMMO/EQUIP,8176.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,455,POLICE DEPARTMENT,CONFERENCES/SEMINARS,3500.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,469,POLICE DEPARTMENT,MISCELLANEOUS,3300.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,470,POLICE DEPARTMENT,PROF.DEVE.,29500.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,471,POLICE DEPARTMENT,HEALTH/SURGEON,425.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,489,POLICE DEPARTMENT,AUXILIARY,0.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3120,499,POLICE DEPARTMENT,CONTRACTUAL,40493.0,32,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,160,FIRE PROTECTION,Firefighter,680647.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,180,FIRE PROTECTION,Firefighter 207-a,42000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,181,FIRE PROTECTION,Stipend Pay-Clerk,3000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,189,FIRE PROTECTION,Overtime,20000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,190,FIRE PROTECTION,Holiday,23000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,192,FIRE PROTECTION,Health Insurance Buyout,2000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,193,FIRE PROTECTION,Longevity,2750.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,200,FIRE PROTECTION,Equipment,0.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,411,FIRE PROTECTION,BLDG. MAINT. SUPPLIES,2000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,425,FIRE PROTECTION,UNIFORMS,5000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,426,FIRE PROTECTION,TURNOUT GEAR,2500.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,441,FIRE PROTECTION,EQUIPMENT MAINT/REPAIRS,12000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,444,FIRE PROTECTION,ELECTRONIC EQUIPMT.,1500.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,445,FIRE PROTECTION,BLDG MAINT./REPAIRS,9000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,446,FIRE PROTECTION,EQUIP TESTING,2000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,450,FIRE PROTECTION,UTILITIES,18000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,451,FIRE PROTECTION,HEATING FUEL,16000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,454,FIRE PROTECTION,TRAINING,4000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,469,FIRE PROTECTION,MISC. SUPPLIES,6000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,470,FIRE PROTECTION,EMS SUPPLIES,0.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,471,FIRE PROTECTION,HOSE REPLACEMENT,0.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,472,FIRE PROTECTION,FIRE PREVENTION,1000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,498,FIRE PROTECTION,CONTRACTUAL,5000.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3410,499,FIRE PROTECTION,CONTRACTUAL (PORT CHESTER),890070.0,33,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3510,100,CONTROL OF ANIMALS,Personal services,0.0,34,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3510,498,CONTROL OF ANIMALS,COYOTE TRAPPING,10500.0,34,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3510,499,CONTROL OF ANIMALS,DOG CONTROL,12728.0,34,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,110,SAFETY INSPECTION,Vill.Eng/DPW.,0.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,120,SAFETY INSPECTION,Bldg.Insp.,101997.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,130,SAFETY INSPECTION,Sr. Office Asst.,0.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,140,SAFETY INSPECTION,Office Assistant,47089.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,150,SAFETY INSPECTION,Int. Account Clerk,38855.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,160,SAFETY INSPECTION,Asst. Bldg. Insp.,82048.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,170,SAFETY INSPECTION,Jr. Engineer,0.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,189,SAFETY INSPECTION,Overtime,12000.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,192,SAFETY INSPECTION,Health Insurance Buyout,2000.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,199,SAFETY INSPECTION,Part time Help,0.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,200,SAFETY INSPECTION,Equipment,0.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,412,SAFETY INSPECTION,PROPERTY CLEAN-UP,0.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,469,SAFETY INSPECTION,MISC. SUPPLIES/EQUIPMENT,3000.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,470,SAFETY INSPECTION,PRINTING/REPROD.,2500.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,498,SAFETY INSPECTION,DUES/PUBLIC./CODE,3500.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,3620,499,SAFETY INSPECTION,CONTRACTUAL,0.0,35,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,4540,460,AMBULANCE SERVICE,AMBULANCE,203016.0,36,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5010,100,ADMINISTRATION,Personal services,0.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5010,400,ADMINISTRATION,Other,0.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,110,HIGHWAY MAINT,Highwy Foreman/MEO,86448.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,140,HIGHWAY MAINT,Heavy Motor Equip. Operator,0.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,150,HIGHWAY MAINT,Motor Equipment Operators,228645.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,160,HIGHWAY MAINT,Road Maintainers,338538.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,170,HIGHWAY MAINT,Sr. Office Assistant,48978.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,189,HIGHWAY MAINT,Overtime,45000.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,192,HIGHWAY MAINT,Health Insurance Buyout,0.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,199,HIGHWAY MAINT,Temp Help,25750.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,200,HIGHWAY MAINT,Equipment,0.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,411,HIGHWAY MAINT,HIGHWAY SUPPLIES/EQUIP,11500.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,412,HIGHWAY MAINT,ST MAINT SUPPLIES,31350.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,413,HIGHWAY MAINT,ROAD SIGNS,4225.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,416,HIGHWAY MAINT,ROAD STRIPING,500.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,425,HIGHWAY MAINT,UNIFORM ALLOW,4000.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,426,HIGHWAY MAINT,BOOTS,1700.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,438,HIGHWAY MAINT,EQUIP RENTAL,2000.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,469,HIGHWAY MAINT,MISC. SUPPLIES,3500.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5110,498,HIGHWAY MAINT,EDUCATION/TRAINING,1000.0,37,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5142,199,SNOW REMOVAL,Overtime/Temp Help,60000.0,38,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5142,417,SNOW REMOVAL,SAND/SALT/CAL CHL,85000.0,38,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,110,HUMAN SERVICES,Sr. Cit . Coord.,72598.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,130,HUMAN SERVICES,Caretaker,37246.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,150,HUMAN SERVICES,Driver (PT),15800.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,160,HUMAN SERVICES,Prog. Ldrs,8000.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,180,HUMAN SERVICES,Office Assistant,42624.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,189,HUMAN SERVICES,Parttime Help,900.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,192,HUMAN SERVICES,Health Insurance Buyout,2000.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,199,HUMAN SERVICES,Overtime,3000.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,200,HUMAN SERVICES,Equipment,0.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,411,HUMAN SERVICES,SUPPLIES,7200.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,445,HUMAN SERVICES,REPAIR,15000.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,446,HUMAN SERVICES,GROUNDS MAINT.,1100.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,450,HUMAN SERVICES,AJP UTILITIES,22500.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,454,HUMAN SERVICES,TRAV/CONF/DUES,1500.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,469,HUMAN SERVICES,MISCELLANEOUS,1000.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,475,HUMAN SERVICES,TRANSPORTATION,2500.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,478,HUMAN SERVICES,SPEC. EVENTS,3000.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,498,HUMAN SERVICES,NUTRITION,24000.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,6772,499,HUMAN SERVICES,CONTRACTUAL,9200.0,39,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,110,RECREATION DEPT,Superintendent,87722.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,120,RECREATION DEPT,Recreation Leader,92855.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,130,RECREATION DEPT,Sr. Office Asst.,52108.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,140,RECREATION DEPT,Recreation Attendent,260018.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,150,RECREATION DEPT,Season Maint/Attend,16000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,160,RECREATION DEPT,Program Leaders,152000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,192,RECREATION DEPT,Health Insurance Buyout,0.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,199,RECREATION DEPT,Overtime/Vacation Pay,30000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,200,RECREATION DEPT,Equipment,0.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,410,RECREATION DEPT,EXPEN./TRAINING,3000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,419,RECREATION DEPT,TOOLS,500.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,425,RECREATION DEPT,UNIFORM ALLOW,2200.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,426,RECREATION DEPT,JANITORIAL SERVICES,18000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,431,RECREATION DEPT,UTILITIES,25000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,432,RECREATION DEPT,CONCESSION STAND,3000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,445,RECREATION DEPT,EQUIPT REPAIR& SUPPLIES,101000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,458,RECREATION DEPT,SHADE TREES,20000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,469,RECREATION DEPT,MISC. SUPPLIES,0.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,470,RECREATION DEPT,DAY CAMP,45000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,471,RECREATION DEPT,TEEN TRAVEL CAMP,55000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,472,RECREATION DEPT,ICE SKATING,8000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,473,RECREATION DEPT,YOUTH ACTIVITIES,79000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,475,RECREATION DEPT,ADULT PROGRAMS,25000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,478,RECREATION DEPT,SPEC EVENTS,18000.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7140,499,RECREATION DEPT,CONTRACTUAL,7500.0,40,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7180,120,TEEN CENTER,Program Leader p/t,0.0,41,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7180,449,TEEN CENTER,MISC SUPPLIES,6000.0,41,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7180,499,TEEN CENTER,CONTRACTUAL,0.0,41,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7150,100,HANDICAPPED,Personal services,0.0,42,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7150,498,HANDICAPPED,SE CORSORTIUM,7927.0,42,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7150,499,HANDICAPPED,TR RETARDED,2000.0,42,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7410,424,LIBRARY,LIBRARY-CAPITAL,35000.0,42,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,7410,469,LIBRARY,CONTRACTUAL,457513.0,42,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8020,199,PLANNING/ZONING BOARD,Land Use Videotaping/Minutes,8175.0,43,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8020,400,PLANNING/ZONING BOARD,Other,2500.0,43,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8160,468,REFUSE COLLECTION & DISPOSAL,REFUSE/RECYCLING COLL.,864630.0,44,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8160,469,REFUSE COLLECTION & DISPOSAL,REFUSE COLLECTION,0.0,44,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8160,470,REFUSE COLLECTION & DISPOSAL,RECYCLING,0.0,44,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8160,471,REFUSE COLLECTION & DISPOSAL,DISPOSAL FEES,100000.0,44,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8560,199,SHADE TREES,Laborer p/t,0.0,45,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8560,414,SHADE TREES,SHRUBS/TREES,5000.0,45,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8560,418,SHADE TREES,CONSTR SUPPLIES,0.0,45,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8560,419,SHADE TREES,TOOLS/HARDWARE,0.0,45,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8560,458,SHADE TREES,SUPPLEM'L SERVICES,45000.0,45,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9010,428,"",STATE RETIREMENT,462000.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9010,429,"",POLICE RETIREMENT,790000.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9030,427,"",SOCIAL SECURITY,540000.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9040,800,"",WORKERS COMP.,145000.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9050,554,"",DISABILITY INSURANCE,3500.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9050,555,"",UNEMPLOYMENT INSURANCE,20000.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9050,560,"",PROFESSIONAL DEVEL.,4000.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9050,815,"",LIFE INSURANCE,24000.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9056,816,"",CONTRACTUAL RETIRE. BENEFITS,0.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9060,817,"",HEALTH INSURANCE,1425000.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9060,818,"",DENTAL INSURANCE,156000.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9060,819,"",MEDICARE REIMBURSEMENT,72000.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9060,820,"",VISION CARE,2300.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9710,600,DEBT SERVICE,PRINCIPAL,705000.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9710,301,DEBT SERVICE,INTEREST,185075.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9730,100,BOND ANTIC. NOTES,PRINCIPAL,108000.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9730,101,BOND ANTIC. NOTES,INTEREST,6062.0,46,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,9950,900,INTERFUND TRANSFER,CAPITAL,737000.0,47,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8320,400,"",Water Account,135000.0,48,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,5182,402,"",Lighting Account,125000.0,48,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+expense,101,8120,403,"",Sewer Account,170000.0,48,,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Real Property Taxes - Current,13103226.0,51,Property tax,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Real Property Taxes - Exempt Term,2500.0,51,Other property charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Interest and Penalties on Taxes,6000.0,51,Other property charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Airport Revenue,40000.0,51,Fees and charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Cell Tower Lease Revenue,88720.0,51,"Fines, interest, rent and other",village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Gross Receipts Taxes,250000.0,51,Sales and use taxes,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Sales Tax,1100000.0,51,Sales and use taxes,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Vital Statistics,6500.0,51,Fees and charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Clerk's Fees,3000.0,51,Fees and charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Police Department Fees,20000.0,51,Fees and charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Alarm Permit Renewals/Fines,90000.0,51,Fees and charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Prisoner Transportation,0.0,51,Fees and charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Inspection Fees,315000.0,51,Fees and charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",PILOTS,601000.0,51,Other property charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Parks & Recreation,489000.0,51,Fees and charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Birthday Celebration Revenue,1600.0,51,Fees and charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",AJP Rental,13000.0,51,"Fines, interest, rent and other",village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Other Government Services,20000.0,51,Fees and charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Interest Earnings,25000.0,51,"Fines, interest, rent and other",village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Sale of Equipment,5000.0,51,"Fines, interest, rent and other",village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Insurance Recovery,25000.0,51,"Fines, interest, rent and other",village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Unclassified Income,10000.0,51,"Fines, interest, rent and other",village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Per Capita State Aid,45334.0,51,State aid,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Grant Revenue,0.0,51,Fees and charges,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Mortgage Tax,177000.0,51,State aid,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Hotel Tax,420000.0,51,Sales and use taxes,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Selective Enforcement/O.T. Reimbursement,11218.0,51,State aid,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Highway Aid,59000.0,51,State aid,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Youth Funding,1500.0,51,State aid,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Cable TV Franchise Fees,180000.0,51,Sales and use taxes,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Fines & Forfeitures,50000.0,51,"Fines, interest, rent and other",village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Appropriated Fund Balance (Surplus),0.0,51,Savings from earlier years,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf
+revenue,101,"","","",Transfer of Fund Balance for Capital Projects,494000.0,17,Savings from earlier years,village-of-rye-brook_2011-12_adopted_a8b585f6.pdf

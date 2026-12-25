@@ -1,0 +1,260 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,A,1100,1.000,COMMON COUNCIL,Salaries and Wages,221326.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1100,2.000,COMMON COUNCIL,Employee Benefits,120123.0,127,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1100,3.000,COMMON COUNCIL,Materials and Supplies,11850.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1100,4.000,COMMON COUNCIL,Direct Costs,55500.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1100,9.990,COMMON COUNCIL,Reserve for Financing,4093250.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1100,9.990,COMMON COUNCIL,Position Control,0.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1200,2.000,CITY COURT,Employee Benefits,2500.0,127,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1200,3.000,CITY COURT,Materials and Supplies,16125.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1200,4.000,CITY COURT,Direct Costs,7000.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1300,1.000,BOARD OF ASSESSMENT REVIEW,Salaries and Wages,15700.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1300,2.000,BOARD OF ASSESSMENT REVIEW,Employee Benefits,1917.0,127,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1300,3.000,BOARD OF ASSESSMENT REVIEW,Materials and Supplies,960.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1300,4.000,BOARD OF ASSESSMENT REVIEW,Direct Costs,300.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1400,1.000,ZONING BOARD OF APPEALS,Salaries and Wages,63448.0,127,Community services,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1400,2.000,ZONING BOARD OF APPEALS,Employee Benefits,40454.0,127,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1400,3.000,ZONING BOARD OF APPEALS,Materials and Supplies,1100.0,127,Community services,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1500,3.000,REAL ESTATE COMMITTEE,Materials and Supplies,500.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1500,4.000,REAL ESTATE COMMITTEE,Direct Costs,4500.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1800,4.000,BOARD OF ETHICS,Direct Costs,300.0,127,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1900,1.000,WHITE PLAINS HOUSING AUTHORITY BOARD,Salaries and Wages,9500.0,127,Economic development,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1900,2.000,WHITE PLAINS HOUSING AUTHORITY BOARD,Employee Benefits,1005.0,127,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,1900,9.000,WHITE PLAINS HOUSING AUTHORITY BOARD,Other Financial Uses,1615.0,127,Transfers to other funds,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2100,1.000,OFFICE OF THE MAYOR,Salaries and Wages,525659.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2100,2.000,OFFICE OF THE MAYOR,Employee Benefits,244400.0,128,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2100,3.000,OFFICE OF THE MAYOR,Materials and Supplies,18900.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2100,4.000,OFFICE OF THE MAYOR,Direct Costs,41400.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2100,5.000,OFFICE OF THE MAYOR,Equipment,1000.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2200,1.000,CITY CLERK,Salaries and Wages,380167.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2200,2.000,CITY CLERK,Employee Benefits,201035.0,128,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2200,3.000,CITY CLERK,Materials and Supplies,26050.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2200,4.000,CITY CLERK,Direct Costs,82748.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2300,1.000,LAW,Salaries and Wages,1415793.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2300,2.000,LAW,Employee Benefits,469280.0,128,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2300,3.000,LAW,Materials and Supplies,50500.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2300,4.000,LAW,Direct Costs,707000.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2400,1.000,ASSESSOR,Salaries and Wages,430633.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2400,2.000,ASSESSOR,Employee Benefits,191659.0,128,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2400,3.000,ASSESSOR,Materials and Supplies,30235.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2400,4.000,ASSESSOR,Direct Costs,2075.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2500,1.000,FINANCE DEPARTMENT,Salaries and Wages,1284360.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2500,2.000,FINANCE DEPARTMENT,Employee Benefits,10327340.0,128,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2500,3.000,FINANCE DEPARTMENT,Materials and Supplies,61200.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2500,4.000,FINANCE DEPARTMENT,Direct Costs,8782303.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2500,5.000,FINANCE DEPARTMENT,Equipment,11200.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2500,9.000,FINANCE DEPARTMENT,Other Financial Uses,6706360.0,128,Transfers to other funds,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2520,1.000,BUDGET DEPARTMENT,Salaries and Wages,305596.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2520,2.000,BUDGET DEPARTMENT,Employee Benefits,63460.0,128,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2520,3.000,BUDGET DEPARTMENT,Materials and Supplies,11950.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2520,4.000,BUDGET DEPARTMENT,Direct Costs,560.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2520,5.000,BUDGET DEPARTMENT,Equipment,800.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2530,1.000,INFORMATION TECHNOLOGY,Salaries and Wages,623406.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2530,2.000,INFORMATION TECHNOLOGY,Employee Benefits,240227.0,128,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2530,3.000,INFORMATION TECHNOLOGY,Materials and Supplies,319330.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2530,4.000,INFORMATION TECHNOLOGY,Direct Costs,169000.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2530,5.000,INFORMATION TECHNOLOGY,Equipment,38000.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2590,1.000,PURCHASE DEPARTMENT,Salaries and Wages,412324.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2590,2.000,PURCHASE DEPARTMENT,Employee Benefits,170473.0,128,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2590,3.000,PURCHASE DEPARTMENT,Materials and Supplies,8950.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2590,5.000,PURCHASE DEPARTMENT,Equipment,7800.0,128,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2600,1.000,PLANNING DEPARTMENT,Salaries and Wages,650199.0,129,Community services,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2600,2.000,PLANNING DEPARTMENT,Employee Benefits,239562.0,129,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2600,3.000,PLANNING DEPARTMENT,Materials and Supplies,13920.0,129,Community services,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2600,4.000,PLANNING DEPARTMENT,Direct Costs,103580.0,129,Community services,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2600,5.000,PLANNING DEPARTMENT,Equipment,1500.0,129,Community services,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2700,1.000,BUILDING DEPARTMENT,Salaries and Wages,1897677.0,129,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2700,2.000,BUILDING DEPARTMENT,Employee Benefits,838145.0,129,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2700,3.000,BUILDING DEPARTMENT,Materials and Supplies,47046.0,129,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2700,4.000,BUILDING DEPARTMENT,Direct Costs,30600.0,129,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2700,5.000,BUILDING DEPARTMENT,Equipment/Rolling Stock,20000.0,129,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2900,1.000,PERSONNEL DEPARTMENT,Salaries and Wages,544476.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2900,2.000,PERSONNEL DEPARTMENT,Employee Benefits,219585.0,129,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2900,3.000,PERSONNEL DEPARTMENT,Materials and Supplies,19839.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2900,4.000,PERSONNEL DEPARTMENT,Direct Costs,51420.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,2900,5.000,PERSONNEL DEPARTMENT,Equipment,1200.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3010,1.000,PUBLIC WORKS ADMINISTRATION,Salaries and Wages,1013500.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3010,2.000,PUBLIC WORKS ADMINISTRATION,Employee Benefits,375637.0,129,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3010,3.000,PUBLIC WORKS ADMINISTRATION,Materials and Supplies,29976.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3010,4.000,PUBLIC WORKS ADMINISTRATION,Direct Costs,41800.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3100,1.000,BUREAU OF ENGINEERING,Salaries and Wages,1765772.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3100,2.000,BUREAU OF ENGINEERING,Employee Benefits,787178.0,129,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3100,3.000,BUREAU OF ENGINEERING,Materials and Supplies,31575.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3100,4.000,BUREAU OF ENGINEERING,Direct Costs,8700.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3200,1.000,BUREAU OF BUILDING MAINTENANCE,Salaries and Wages,1215335.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3200,2.000,BUREAU OF BUILDING MAINTENANCE,Employee Benefits,582450.0,129,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3200,3.000,BUREAU OF BUILDING MAINTENANCE,Materials and Supplies,1240696.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3200,4.000,BUREAU OF BUILDING MAINTENANCE,Direct Costs,647005.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3200,5.000,BUREAU OF BUILDING MAINTENANCE,Equipment/Rolling Stock,7130.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3300,1.000,BUREAU OF GARAGE AND SHOP,Salaries and Wages,1373769.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3300,2.000,BUREAU OF GARAGE AND SHOP,Employee Benefits,680563.0,129,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3300,3.000,BUREAU OF GARAGE AND SHOP,Materials and Supplies,142621.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3300,4.000,BUREAU OF GARAGE AND SHOP,Direct Costs,7250.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3300,5.000,BUREAU OF GARAGE AND SHOP,Equipment/Rolling Stock,3550.0,129,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3500,1.000,BUREAU OF STORM WATER,Salaries and Wages,66802.0,130,Sanitation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3500,2.000,BUREAU OF STORM WATER,Employee Benefits,42158.0,130,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3500,3.000,BUREAU OF STORM WATER,Materials and Supplies,12580.0,130,Sanitation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3500,4.000,BUREAU OF STORM WATER,Direct Costs,18500.0,130,Sanitation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3600,1.000,BUREAU OF HIGHWAYS,Salaries and Wages,3987491.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3600,2.000,BUREAU OF HIGHWAYS,Employee Benefits,1968211.0,130,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3600,3.000,BUREAU OF HIGHWAYS,Materials and Supplies,3474445.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3600,4.000,BUREAU OF HIGHWAYS,Direct Costs,276362.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3600,5.000,BUREAU OF HIGHWAYS,Equipment,24249.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3601,1.000,BUREAU OF PARKS MAINTENANCE,Salaries and Wages,1035653.0,130,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3601,2.000,BUREAU OF PARKS MAINTENANCE,Employee Benefits,473822.0,130,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3601,3.000,BUREAU OF PARKS MAINTENANCE,Materials and Supplies,499484.0,130,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3601,4.000,BUREAU OF PARKS MAINTENANCE,Direct Costs,81900.0,130,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3601,5.000,BUREAU OF PARKS MAINTENANCE,Equipment/Rolling Stock,10679.0,130,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3800,1.000,BUREAU OF SANITATION,Salaries and Wages,4059681.0,130,Sanitation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3800,2.000,BUREAU OF SANITATION,Employee Benefits,2182096.0,130,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3800,3.000,BUREAU OF SANITATION,Materials and Supplies,276378.0,130,Sanitation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3800,4.000,BUREAU OF SANITATION,Direct Costs,878524.0,130,Sanitation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3900,1.000,PARKING DEPARTMENT GENERAL OPERATIONS,Salaries and Wages,2313392.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3900,2.000,PARKING DEPARTMENT GENERAL OPERATIONS,Employee Benefits,1067198.0,130,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3900,3.000,PARKING DEPARTMENT GENERAL OPERATIONS,Materials and Supplies,376475.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3900,4.000,PARKING DEPARTMENT GENERAL OPERATIONS,Direct Costs,445830.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3900,5.000,PARKING DEPARTMENT GENERAL OPERATIONS,Equipment/Rolling Stock,95000.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3900,9.000,PARKING DEPARTMENT GENERAL OPERATIONS,Other Financial Uses,4235198.0,130,Transfers to other funds,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3920,1.000,GARAGES,Salaries and Wages,1001541.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3920,2.000,GARAGES,Employee Benefits,529300.0,130,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3920,3.000,GARAGES,Materials and Supplies,844800.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3920,4.000,GARAGES,Direct Costs,388793.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3930,3.000,PARKING LOTS,Materials and Supplies,186000.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3930,4.000,PARKING LOTS,Direct Costs,40590.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3950,1.000,VIOLATIONS BUREAU,Salaries and Wages,334150.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3950,2.000,VIOLATIONS BUREAU,Employee Benefits,126463.0,130,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3950,3.000,VIOLATIONS BUREAU,Materials and Supplies,80060.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3950,4.000,VIOLATIONS BUREAU,Direct Costs,576135.0,130,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3960,1.000,ENFORCEMENT GENERAL PARKING,Salaries and Wages,1802925.0,131,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3960,2.000,ENFORCEMENT GENERAL PARKING,Employee Benefits,855548.0,131,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3960,3.000,ENFORCEMENT GENERAL PARKING,Materials and Supplies,4100.0,131,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3960,5.000,ENFORCEMENT GENERAL PARKING,Equipment,1000.0,131,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3970,1.000,CITY CENTER ENFORCEMENT,Salaries and Wages,211524.0,131,Transportation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3970,2.000,CITY CENTER ENFORCEMENT,Employee Benefits,121250.0,131,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3980,1.000,TRAFFIC,Salaries and Wages,759354.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3980,2.000,TRAFFIC,Employee Benefits,370533.0,131,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3980,3.000,TRAFFIC,Materials and Supplies,225400.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,3980,4.000,TRAFFIC,Direct Costs,17200.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4100,1.000,PUBLIC SAFETY ADMINISTRATION,Salaries and Wages,688817.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4100,2.000,PUBLIC SAFETY ADMINISTRATION,Employee Benefits,247354.0,131,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4100,3.000,PUBLIC SAFETY ADMINISTRATION,Materials and Supplies,237600.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4100,4.000,PUBLIC SAFETY ADMINISTRATION,Direct Costs,521328.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4200,1.000,FIRE DEPARTMENT,Salaries and Wages,16394340.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4200,2.000,FIRE DEPARTMENT,Employee Benefits,8492390.0,131,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4200,3.000,FIRE DEPARTMENT,Materials and Supplies,265342.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4200,4.000,FIRE DEPARTMENT,Direct Costs,60825.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4200,5.000,FIRE DEPARTMENT,Equipment,45150.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4300,1.000,POLICE DEPARTMENT,Salaries and Wages,23722830.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4300,2.000,POLICE DEPARTMENT,Employee Benefits,11487956.0,131,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4300,3.000,POLICE DEPARTMENT,Materials and Supplies,599300.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4300,4.000,POLICE DEPARTMENT,Direct Costs,136072.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,4300,5.000,POLICE DEPARTMENT,Equipment/Rolling Stock,247000.0,131,Public safety,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,5100,9.000,PUBLIC LIBRARY,Contribution to Library Fund,6173871.0,131,Transfers to other funds,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,5200,1.000,RECREATION AND PARKS DEPARTMENT,Salaries and Wages,1852341.0,131,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,5200,2.000,RECREATION AND PARKS DEPARTMENT,Employee Benefits,579532.0,131,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,5200,3.000,RECREATION AND PARKS DEPARTMENT,Materials and Supplies,608710.0,131,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,5200,4.000,RECREATION AND PARKS DEPARTMENT,Direct Costs,717810.0,131,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,5200,5.000,RECREATION AND PARKS DEPARTMENT,Equipment,22500.0,131,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,5500,1.000,YOUTH BUREAU,Salaries and Wages,1907748.0,132,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,5500,2.000,YOUTH BUREAU,Employee Benefits,619533.0,132,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,5500,3.000,YOUTH BUREAU,Materials and Supplies,81475.0,132,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,5500,4.000,YOUTH BUREAU,Direct Costs,121495.0,132,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,A,5500,5.000,YOUTH BUREAU,Equipment,13800.0,132,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Debt service,400,6.100,DEBT SERVICE FUND,Principal Payments,9071948.0,153,Debt service,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Debt service,400,6.200,DEBT SERVICE FUND,Interest Payments,4179066.0,153,Debt service,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Library,5100,1.000,PUBLIC LIBRARY,Salaries and Wages,2872074.0,135,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Library,5100,2.000,PUBLIC LIBRARY,Employee Benefits,1484664.0,135,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Library,5100,3.000,PUBLIC LIBRARY,Materials and Supplies,1006965.0,135,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Library,5100,4.000,PUBLIC LIBRARY,Direct Costs,394289.0,135,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Library,5100,5.000,PUBLIC LIBRARY,Equipment,13844.0,135,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Library,5100,9.300,PUBLIC LIBRARY,Transfer to Debt Service Fund,530456.0,135,Transfers to other funds,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Library,5100,9.990,PUBLIC LIBRARY,Reserve for Financing,9907.0,135,Culture and recreation,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Self insurance,6600,1.000,SELF INSURANCE,Salaries and Wages,133889.0,137,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Self insurance,6600,2.000,SELF INSURANCE,Employee Benefits,147371.0,137,Employee benefits,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Self insurance,6600,3.000,SELF INSURANCE,Materials and Supplies,1300.0,137,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Self insurance,6600,4.000,SELF INSURANCE,Liability Insurance,1538000.0,137,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Self insurance,6600,4.000,SELF INSURANCE,Workers Compensation,2492000.0,137,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Self insurance,6600,4.000,SELF INSURANCE,Unemployment,112300.0,137,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Self insurance,6600,4.000,SELF INSURANCE,Contractual Services and Premiums,1397315.0,137,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+expense,Self insurance,6600,9.990,SELF INSURANCE,Reserve for Financing,18.0,137,General government,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Property Tax Levy,55648820.0,54,Property tax,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Prior Year Property Tax Collections,200000.0,54,Property tax,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Payments in Lieu of Taxes,3051580.0,54,Other property charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Allowance for Uncollected Taxes,-22000.0,54,Property tax,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Property Tax Interest-Penalty,360000.0,54,Other property charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",BID Assessments,665000.0,54,Other property charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Sales & Use Tax - Unrestricted,45100000.0,54,Sales and use taxes,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Sales & Use Tax - Restricted,0.0,54,Sales and use taxes,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Hotel Occupancy Tax,1150000.0,54,Sales and use taxes,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Utility Gross Receipts,1235000.0,54,Sales and use taxes,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Emergency Management Assistance,0.0,54,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Senior Citizens T-IIIB,18700.0,54,Federal aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Dept. of Justice Vest Partnership,15000.0,54,Federal aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Nutrition Title-IlIC,41200.0,54,Federal aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Federal: other,0.0,54,Federal aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",AIM,5463256.0,54,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Mental Health,53000.0,54,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Youth Program,29000.0,54,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Arterial Highway Maintenance,28050.0,54,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",NYS Unified Court System,46000.0,54,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",NYS Criminal Justice Service,0.0,54,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",NYS Power Authority Grant,0.0,54,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",State: other,10000.0,54,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Mortgage Tax,1700000.0,54,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Stop DWI/SEAS Program,0.0,54,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Community Development,121000.0,54,Federal aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",County and Local Support: other,34400.0,54,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Building Code Enforcement Fees,70320.0,54,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Civil Service Exam Fees,25750.0,54,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Community Development,34888.0,54,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Sewer Fund,120000.0,54,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Water Fund,700000.0,54,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",White Plains URA,10250.0,54,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",WP School District,60000.0,54,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",General: other,5393.0,54,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",City Clerk,108500.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Parking Department,15878174.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Public Safety,1871610.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Public Works,288470.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Recreation & Parks,1363700.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Youth Services,738000.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Building Department,3917850.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",City Clerk,17405.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",City Franchise Fees,1010593.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Office of Mayor,35000.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Planning,3500.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Public Safety,1243805.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Public Works,886250.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Recreation & Parks,2200.0,55,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Alarm Ordinance,150000.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Fines & Bail Court,1050000.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Forfeited Deposits,2200.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Overtime Parking Notices,172700.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Parking Fines,7000000.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Sale of Property,157400.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Insurance Recovery,90500.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Contributions,28100.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Tenant Emergency Protection,54440.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Rents - Commissions,1920086.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Senior Citizens,60500.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Miscellaneous: other,569005.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Interest,94700.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Transfer From- Capital Projects Fund,0.0,55,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Prior Year Encumbrances,0.0,55,Savings from earlier years,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Apprtd. Open Space Reserve,100000.0,55,Savings from earlier years,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Apprtd. Tax Certiorari Reserve,900000.0,55,Savings from earlier years,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Apprtd. Tax Stabilization Reserve,5100000.0,55,Savings from earlier years,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,A,"","","",Apprtd. Fund Balance,5100000.0,55,Savings from earlier years,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Debt service,"",02273,"",NYS Environmental Corporation,158910.0,153,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Debt service,"",09910,"",General Fund Contribution,10941558.0,153,Transfers from other funds,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Debt service,"",09921,"",Library Fund Contribution,530546.0,153,Transfers from other funds,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Debt service,"","","",Appropriation of Fund Balance,1620000.0,153,Savings from earlier years,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Library,"",02200,"",Intergovernmental Revenues,16995.0,135,State aid,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Library,"",03600,"",Charges for Services,84447.0,135,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Library,"",06600,"",Miscellaneous,22500.0,135,"Fines, interest, rent and other",city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Library,"",09910,"",General Fund Contribution,6173871.0,135,Transfers from other funds,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Library,"","","",Appropriation of Fund Balance,14386.0,135,Savings from earlier years,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Self insurance,"",03330,"",SIF Services Administration,669393.0,137,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Self insurance,"",03331,"",SIF Services Liability,2298500.0,137,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Self insurance,"",03332,"",SIF Services Workers Compensation,2742000.0,137,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf
+revenue,Self insurance,"",03333,"",SIF Services Unemployment,112300.0,137,Fees and charges,city-of-white-plains_2016-17_adopted_10041539.pdf

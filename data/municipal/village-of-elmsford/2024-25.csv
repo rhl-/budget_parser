@@ -1,0 +1,406 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,01,BOARD OF TRUSTEES,PERSONNEL,28000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1010,04,BOARD OF TRUSTEES,LEGAL NOTICES,7500.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1010,41,BOARD OF TRUSTEES,MISCELLANEOUS,18000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1010,05,BOARD OF TRUSTEES,ORDINANCES,6000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1010,06,BOARD OF TRUSTEES,COMMUNITY PUBLICITY (Inc Website),40000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1110,01,MUNICIPAL COURT,PERSONNEL - VILLAGE JUSTICE,36500.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1110,02,MUNICIPAL COURT,EQUIPMENT,3000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1110,03,MUNICIPAL COURT,PERSONNEL - COURT CLERK,70000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1110,04,MUNICIPAL COURT,PRINTING AND SUPPLIES,8500.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1110,05,MUNICIPAL COURT,STENO/INTERPRETER,32500.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1110,06,MUNICIPAL COURT,CONFERENCE & DUES,2500.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1110,08,MUNICIPAL COURT,TELEPHONE,5000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1110,09,MUNICIPAL COURT,POSTAGE,5000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1110,10,MUNICIPAL COURT,PERSONNEL - DCC,59000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1110,11,MUNICIPAL COURT,PERSONNEL - ACT.VILLAGE JUST.,15000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1110,12,MUNICIPAL COURT,COMPUTER SERVICE,1500.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1130,01,TRAFFIC BUREAU,TRAFFIC VIOLATIONS-STATE,2500.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1130,04,TRAFFIC BUREAU,POSTAGE,3000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1210,01,EXECUTIVE,PERSONNEL - ADMINISTRATOR,185820.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1210,11,EXECUTIVE,ADMINISTRATOR EXPENSES,15000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1210,02,EXECUTIVE,PERSONNEL - MAYOR,125000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1210,03,EXECUTIVE,MAYOR CONFERENCE,2500.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1210,04,EXECUTIVE,MAYOR EXPENSE,10000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1210,07,EXECUTIVE,ALLOCATED ADMIN - FIRE,-25000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1210,08,EXECUTIVE,ALLOCATED ADMIN - WATER,-10000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,01,TREASURER,PERSONNEL - TREASURER,113174.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,02,TREASURER,EQUIPMENT AND LEASING,5000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,03,TREASURER,TRAINING,2500.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,04,TREASURER,PRINTING SUPPLIES & POSTAGE,16500.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,05,TREASURER,AUDITING,70000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,06,TREASURER,DATA PROCESSING,35000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,07,TREASURER,TAX ADVERTISING EXPENSE,500.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,08,TREASURER,ALLOCATED ADMIN - WATER,-40000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,09,TREASURER,ALLOCATED ADMIN - FIRE,-10000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,11,TREASURER,PERSONNEL - ACCOUNTS,64563.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,12,TREASURER,PERSONNEL - DEPUTY TREASURER,85000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,51,TREASURER,GASB34 COMPLIANCE,7500.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,60,TREASURER,OCCUPANY ADMINISTRATION,25000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1325,61,TREASURER,COMPUTERS & COMPUTER SERVICE,1000.0,5,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1355,01,ASSESSOR,PERSONNEL,0.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1355,04,ASSESSOR,OTHER EXPENSES,2000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,01,VILLAGE CLERK,PERSONNEL CLERK,78946.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,02,VILLAGE CLERK,EQUIPMENT,1000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,20,VILLAGE CLERK,COMPUTER SERVICES,1000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,03,VILLAGE CLERK,COMPUTER EQUIPMENT,1500.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,04,VILLAGE CLERK,PRINTING AND SUPPLIES,40000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,05,VILLAGE CLERK,FISCAL OFFICERS SCHOOL,250.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,06,VILLAGE CLERK,STENO FEES,1000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,07,VILLAGE CLERK,ALLOCATED CLERKS-FIRE DEPT.,-15000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,08,VILLAGE CLERK,ALLOCATED ADMIN - WATER,0.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,09,VILLAGE CLERK,POSTAGE - UNALLOCATED,0.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,10,VILLAGE CLERK,PERSONNEL - PART TIME,2500.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,11,VILLAGE CLERK,PERSONNEL - DEPUTY CLERK,68500.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1410,40,VILLAGE CLERK,MISCELLANEOUS,2500.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1420,01,LAW,LEGAL SERVICES - V. ATTORNEY,85000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1420,04,LAW,BONDING ATTORNEY,15000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1420,05,LAW,SPECIAL COUNSEL(S),60000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1420,06,LAW,COURT FEES,500.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1440,01,ENGINEER,ENGINEERING SERVICES,10000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1440,02,ENGINEER,PRINTING & SUPPLIES,1500.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1440,03,ENGINEER,MISCELLANEOUS,5000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1450,01,ELECTIONS,SERVICES,0.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1450,04,ELECTIONS,PRINTING AND SUPPLIES,200.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1450,05,ELECTIONS,MISCELLANEOUS,200.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1460,01,RECORDS MANAGEMENT,PERSONNEL SERVICES,15000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1460,02,RECORDS MANAGEMENT,EQUIPMENT,2500.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1460,07,RECORDS MANAGEMENT,MATERIALS-STORAGE,5000.0,6,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1620,01,VILLAGE HALL,PERSONNEL SERVICES EVENTS,25500.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1620,11,VILLAGE HALL,PERSONNEL SERVICES P/T,4000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1620,02,VILLAGE HALL,EQUIPMENT,1500.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1620,03,VILLAGE HALL,MISCELLANEOUS,5000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1620,04,VILLAGE HALL,TELEPHONE-COMMUNICATIONS,18000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1620,05,VILLAGE HALL,HEAT,15000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1620,06,VILLAGE HALL,VH BUILDING SERVICE MAINT REPAIR,30000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1620,07,VILLAGE HALL,LIGHT AND WATER,25000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1620,08,VILLAGE HALL,VH BUILDING GROUNDS,3000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1620,09,VILLAGE HALL,COMPUTER SERVICES,1500.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1620,10,VILLAGE HALL,COMPUTER EQUIPMENT,2000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1620,40,VILLAGE HALL,RADIO,750.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1650,01,VILLAGE HALL,PERSONAL SERVICES,159352.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1650,02,VILLAGE HALL,EQUIPMENT,10000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1650,03,VILLAGE HALL,MISCELLANEOUS,210500.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1650,04,VILLAGE HALL,TELEPHONE-COMMUNICATIONS,1000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1650,05,VILLAGE HALL,PRINTING-POSTAGE,250.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1650,06,VILLAGE HALL,GAS & OIL,250.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1650,09,VILLAGE HALL,COMPUTER SERVICES,40000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1910,99,GENERAL GOV'T SUPPORT,UNALLOCATED INSURANCE,185000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1920,99,GENERAL GOV'T SUPPORT,MUNICIPAL ASSOC. DUES,7500.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1930,99,GENERAL GOV'T SUPPORT,JUDGMENTS AND CLAIMS,1000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1950,99,GENERAL GOV'T SUPPORT,TAX ASSESSMENT CERTIORARIS,125000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1950,04,GENERAL GOV'T SUPPORT,TAXES ON MUNICIPAL PROPERTIES,8500.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1980,99,GENERAL GOV'T SUPPORT,PROV-UNCOLLECTED TAXES,5000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,1990,99,GENERAL GOV'T SUPPORT,CONTINGENCY,255000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,01,POLICE DEPARTMENT,PERSONNEL,3200000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,10,POLICE DEPARTMENT,PERSONNEL SGC (3 P/T),42000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,11,POLICE DEPARTMENT,OVERTIME,360000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,12,POLICE DEPARTMENT,INVESTIGATION FEES,4000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,13,POLICE DEPARTMENT,MAINTENANCE OF RADIO,25000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,14,POLICE DEPARTMENT,MAINTENANCE OF CARS,30000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,15,POLICE DEPARTMENT,PERSONAL SERVICES-MATRON,1500.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,16,POLICE DEPARTMENT,PERSONAL SERVICES - CS FT,57175.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,17,POLICE DEPARTMENT,SHARE SERVICES-FIRE DEPT.,-400000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,18,POLICE DEPARTMENT,COMPUTER SERVICES & EQUIP,25000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,02,POLICE DEPARTMENT,EQUIPMENT,20000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,21,POLICE DEPARTMENT,POLICE OPERATION SUPPLIES,7500.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,20,POLICE DEPARTMENT,AUTOMOBILES,55000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,03,POLICE DEPARTMENT,TRAINING,10000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,04,POLICE DEPARTMENT,STATIONERY-PRINT & SUPPLIES,12500.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,05,POLICE DEPARTMENT,POLICE CONFERENCE,1500.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,06,POLICE DEPARTMENT,GAS AND OIL,40000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,07,POLICE DEPARTMENT,TELEPHONE-COMMUNICATIONS,25000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,08,POLICE DEPARTMENT,UNIFORM ALLOWANCE,44000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,09,POLICE DEPARTMENT,MISCELLANEOUS,5000.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3120,91,POLICE DEPARTMENT,YOUTH COURT,1500.0,7,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3320,01,ON STREET PARKING,PERSONNEL - ENFORCE 1FT 1 1/2T 1PT,92750.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3320,02,ON STREET PARKING,COST OF METERS,4000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3320,03,ON STREET PARKING,PARK ENF.VEHICLE - Repairs,2500.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3320,04,ON STREET PARKING,METER REPAIRS,2000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3320,05,ON STREET PARKING,GAS AND OIL,5000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3320,06,ON STREET PARKING,UNIFORMS,500.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3320,07,ON STREET PARKING,EQUIPMENT,500.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,01,FIRE DEPARTMENT,SHARED SERVICES-MECHANIC,60000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,02,FIRE DEPARTMENT,EQUIPMENT,155000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,2B,FIRE DEPARTMENT,EQUIPMENT - Utility Unit,2500.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,03,FIRE DEPARTMENT,MED. INOCULATIONS,18000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,04,FIRE DEPARTMENT,MAINTENANCE OF FIRE ALARM,5000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,05,FIRE DEPARTMENT,MISCELLANEOUS,4000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,06,FIRE DEPARTMENT,GAS AND OIL,30000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,07,FIRE DEPARTMENT,LIVE OAK ENGINE COMPANY,49000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,08,FIRE DEPARTMENT,ELMSFORD FIRE COMPANY #1,49000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,09,FIRE DEPARTMENT,UNIFORMS AND BADGES,4000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,10,FIRE DEPARTMENT,EXPENSES FIRE CHIEF,2500.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,11,FIRE DEPARTMENT,GARAGING OF APPARATUS,123000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,12,FIRE DEPARTMENT,HEAT,16000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,13,FIRE DEPARTMENT,REPAIRS OF APPARATUS,80000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,14,FIRE DEPARTMENT,ANNUAL INSPECTION EXPENSE,15000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,15,FIRE DEPARTMENT,FIRE PREVENTION,2500.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,16,FIRE DEPARTMENT,COMMUNICATIONS,20000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,17,FIRE DEPARTMENT,CONFERENCE,2500.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,18,FIRE DEPARTMENT,FIRE INSPECTOR,25000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,19,FIRE DEPARTMENT,ALLOCATED ADMINIST EXPENSE,50000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,20,FIRE DEPARTMENT,AUTOS LEASE,44000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,21,FIRE DEPARTMENT,INSURANCE,270000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,22,FIRE DEPARTMENT,SHARE SERV.POLICE DEPT.,400000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,23,FIRE DEPARTMENT,SHARED SERV. DPW,25000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,24,FIRE DEPARTMENT,RECRUIT TRAINING,11500.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,26,FIRE DEPARTMENT,FIRE DEPARTMENT OPERATIONS,8000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,27,FIRE DEPARTMENT,ALARM SYSTEM&RADIO,25000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,28,FIRE DEPARTMENT,SERVICE AWARDS PROGRAM,95000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,29,FIRE DEPARTMENT,TELEPHONE ALARMS,3000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,30,FIRE DEPARTMENT,REPAIRS EQUIPMENT,20000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,31,FIRE DEPARTMENT,SHARED SERV. WATER,25000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,32,FIRE DEPARTMENT,COMPUTER SERVICES,10000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,33,FIRE DEPARTMENT,PREVENTIVE MAINTENANCE,25000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3410,35,FIRE DEPARTMENT,CME TR/IN & E-PCR SYSTEM,5000.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3510,"",CONTROL OF DOGS,PERSONNEL SERVICES,0.0,8,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3620,01,SAFETY INSPECTION,PERSONNEL - VILLAGE ENGINEER/BI,176120.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3620,02,SAFETY INSPECTION,EQUIPMENT/REPAIR OF VEHICLE,2500.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3620,03,SAFETY INSPECTION,PERSONNEL - F INSPECT/CODE 11/2,29250.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3620,05,SAFETY INSPECTION,PRINTING-STATIONERY,10000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3620,06,SAFETY INSPECTION,MISCELLANEOUS,5000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3620,07,SAFETY INSPECTION,ALLOCATED ENGINEER - WATER,-5000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3620,08,SAFETY INSPECTION,ALLOCATED FIRE INSPECTOR-FIRE DEF,-25000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3620,09,SAFETY INSPECTION,COMPUTER SERVICES,7500.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3620,10,SAFETY INSPECTION,PERSONNEL - BUILDING INSPECTOR,100000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3620,11,SAFETY INSPECTION,TELEPHONE-COMMUNICATIONS,2500.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3620,12,SAFETY INSPECTION,TRAINING,2000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3621,99,SAFETY INSPECTION,EMERGENCY HOUSING,3000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3640,04,CIVIL DEFENSE,ANNUAL INSPECTION,6000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3640,05,CIVIL DEFENSE,MATERIALS AND SUPPLIES,2000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3640,06,CIVIL DEFENSE,MAINTENANCE OF RADIOS/PAGERS,5000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3640,07,CIVIL DEFENSE,UNIFORMS,2500.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3640,08,CIVIL DEFENSE,MAINTENANCE OF VEHICLE,1500.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3640,09,CIVIL DEFENSE,GAS AND OIL,3500.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3640,50,CIVIL DEFENSE,MATERIALS & SUPPLIES CERT,0.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,3640,51,CIVIL DEFENSE,MATERIALS & SUPPLIES EOC,2000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,4010,01,REGISTRAR OF VITAL STATISTICS,PERSONNEL - REGISTRAR,10000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,4540,0A,EMS,CONTRACTUAL SERVICES,15000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,4540,"",EMS,PERSONNEL SERVICES,200000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,4540,01,EMS,GARGING VEHCILES,15000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,4540,02,EMS,REPAIRS VEHCILES,5000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,4540,03,EMS,EQUIPMENT,4500.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,4540,04,EMS,INSURANCE,7000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,4540,05,EMS,RADIOS,5000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,4540,06,EMS,REPAIRS EQUIPMENT,1500.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,4540,07,EMS,GAS & OIL,5000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,4540,08,EMS,MISCELLANOUS,2000.0,9,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5010,01,STREET ADMINISTRATION,PERSONNEL - DPW FOREMAN,130000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,01,MAINTENANCE OF STREETS,PERSONNEL SERVICES,830000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,02,MAINTENANCE OF STREETS,EQUIPMENT,20000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,03,MAINTENANCE OF STREETS,DRAINAGE,4000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,04,MAINTENANCE OF STREETS,GAS AND OIL,30000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,05,MAINTENANCE OF STREETS,REPAIR OF EQUIPMENT,25000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,06,MAINTENANCE OF STREETS,MAINT. REPAIR OF STREETS,20000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,07,MAINTENANCE OF STREETS,REPAIRS-HIGHWAY GARAGE,5000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,08,MAINTENANCE OF STREETS,SHARED SERV - FIRE (General),-25000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,09,MAINTENANCE OF STREETS,HEAT,4000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,0A,MAINTENANCE OF STREETS,TRAINING,2500.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,10,MAINTENANCE OF STREETS,PERSONNEL SERVICES P/T,35000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,11,MAINTENANCE OF STREETS,OVERTIME,75000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,12,MAINTENANCE OF STREETS,COMPUTER SERVICES & EQUIPMENT,3000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,13,MAINTENANCE OF STREETS,TELEPHONE,4500.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,14,MAINTENANCE OF STREETS,RADIOS,500.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,15,MAINTENANCE OF STREETS,STREET SIGNS,5500.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,16,MAINTENANCE OF STREETS,UNIFORM MAINT C,6000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,17,MAINTENANCE OF STREETS,UNIFORM ALLOW V,5000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,18,MAINTENANCE OF STREETS,MISCELLANEOUS,7500.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,20,MAINTENANCE OF STREETS,VEHICLE LEASE,38000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,71,MAINTENANCE OF STREETS,OPERATION GARAGE,7500.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,81,MAINTENANCE OF STREETS,SHARED SERV - FIRE (Mech),-60000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5110,82,MAINTENANCE OF STREETS,SHARED SERV - WATER (Mech),-15000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5111,01,PERMANENT IMPROVEMENTS,CURBS AND SIDEWALKS,22500.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5111,02,PERMANENT IMPROVEMENTS,PAVING OF ROADS,22500.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5142,02,SNOW REMOVAL,EQUIPMENT,5000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5142,03,SNOW REMOVAL,MISCELLANEOUS,2500.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5142,04,SNOW REMOVAL,OTHER EXPENSES-SAND -SALT,50000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5142,05,SNOW REMOVAL,REPAIR EQUIPMENT,6000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5142,41,SNOW REMOVAL,OTHER EXPENSES - REMOVAL,4000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5182,04,STREET LIGHTING,MATERIALS AND SUPPLIES,7500.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5182,05,STREET LIGHTING,CURRENT,125000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,5182,06,STREET LIGHTING,REPAIR OF EQUIPMENT,5000.0,10,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,01,RECREATION,PERSONNEL SERVICES - CAMP,167000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,02,RECREATION,EQUIPMENT,2500.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,03,RECREATION,TELEPHONE-COMMUNICATIONS,3000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,04,RECREATION,SUPPLIES AND ACTIVITIES,55000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,05,RECREATION,TRANSPORTATION - CAMP,50000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,06,RECREATION,BUILDINGS MAINTENANCE,25000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,07,RECREATION,SUPPLIES AND ACTIVITIES - CAMP,65000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,08,RECREATION,COMPUTER SERVICES,1000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,09,RECREATION,PARKS REPAIRS EQUIPMENT,15000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,11,RECREATION,PERSONNEL SERVICES - Rec. Sup pt,15000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,12,RECREATION,PERSONNEL SERVICES - Spray Park,20000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,91,RECREATION,"PARKS MISC - !nsp., Cam Line Maint.",10000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7140,99,RECREATION,CONTRACTUAL SERVICES - Next,16000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7020,01,RECREATION,PERSONNEL SERVICES -REC SUPER,150000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7020,02,RECREATION,RECREATION DEPT OFFICE,50000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7160,99,RECREATION,PROGRAM FOR THE AGED,64000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7181,99,RECREATION,BINGO INSPECTOR,600.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7182,99,RECREATION,BINGO EXPENSE,600.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7161,99,SENIOR CITIZENS CENTER,COMPUTER SERVICES,500.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7162,99,SENIOR CITIZENS CENTER,TELEPHONE-COMMUNICATIONS,1000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7163,99,SENIOR CITIZENS CENTER,PERSONNEL - EVENT ATTENDANT,5000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7165,99,SENIOR CITIZENS CENTER,HEAT,12000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7166,99,SENIOR CITIZENS CENTER,MISCELLANEOUS-SUPPLIES,6500.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7167,99,SENIOR CITIZENS CENTER,LIGHT AND WATER,12500.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7168,99,SENIOR CITIZENS CENTER,PARKING,9000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7169,99,SENIOR CITIZENS CENTER,BUILDING MAINT & REPAIRS,10000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7410,99,CULTURE,LIBRARY CONTRACTUAL SERVICES,295000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7510,99,CULTURE,HIS/MONUMENTS,5000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,7550,99,CULTURE,CELEBRATIONS,140000.0,11,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8020,99,GENERAL ENVIRONMENT,PLANNING & ZONING,20000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8030,99,GENERAL ENVIRONMENT,RESEARCH,20000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8090,01,RECYCLING PROGRAM,PERSONNEL SERVICES,15000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8090,02,RECYCLING PROGRAM,EQUIPMENT,3000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8090,05,RECYCLING PROGRAM,EQUIPMENT - REPAIRS,6000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8090,07,RECYCLING PROGRAM,MATERIALS,7000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8090,08,RECYCLING PROGRAM,ORGANIC WASTE-DISPOSAL FEES,25000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8090,09,RECYCLING PROGRAM,FOOD WASTE PROGRAM,12500.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8120,04,SANITARY SEWERS,MAINTENANCE,25000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8160,01,REFUSE COLLECTION,PERSONNEL SERVICES,250000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8160,02,REFUSE COLLECTION,EQUIPMENT,20000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8160,04,REFUSE COLLECTION,DUMPING FEES,60000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8160,05,REFUSE COLLECTION,TRUCK REPAIRS,20000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8160,06,REFUSE COLLECTION,GAS AND OIL,25000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8160,07,REFUSE COLLECTION,MATERIALS AND SUPPLIES,5000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8160,08,REFUSE COLLECTION,UNIFORM MAINT C,2000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8160,09,REFUSE COLLECTION,UNIFORM ALLOW V,2000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8160,10,REFUSE COLLECTION,PERSONNEL SERVICES P/T,8000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8170,99,STREET CLEANING,CONTRACTUAL SERVICES,60000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8560,99,SHADE TREES,MAINTENANCE,20000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,8561,99,SHADE TREES,AESTHETICS - PLANTINGS,6000.0,12,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9010,08,EMPLOYEE BENEFITS,STATE RETIREMENT,400000.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9015,08,EMPLOYEE BENEFITS,POLICE RETIREMENT,1100000.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9030,08,EMPLOYEE BENEFITS,SOCIAL SECURITY,525000.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9040,08,EMPLOYEE BENEFITS,WORKMEN'S COMPENSATION,375000.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9050,08,EMPLOYEE BENEFITS,UNEMPLOYMENT INSURANCE,3000.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9055,08,EMPLOYEE BENEFITS,DISABILITY INSURANCE,5000.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9060,08,EMPLOYEE BENEFITS,HOSPITAL AND MEDICAL INSURANCE,2600000.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9070,08,EMPLOYEE BENEFITS,MTA,22000.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9711,00,DEBT SERVICE,SERIAL BOND PRINCIPAL '06 SERIES,0.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9711,02,DEBT SERVICE,SERIAL BOND PRINCIPAL 08 SERIES,0.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9711,03,DEBT SERVICE,SERIAL BOND PRINCIPAL '18 SERIES,440000.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9712,00,DEBT SERVICE,SERIAL BOND INTEREST 06 SERIES,0.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9712,02,DEBT SERVICE,SERIAL BOND INTEREST 08 SERIES,0.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9712,03,DEBT SERVICE,SERIAL BOND INTEREST 18 SERIES,150000.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9720,09,DEBT SERVICE,BOND ISSUANCE EXP,0.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9730,06,DEBT SERVICE,BAN PRINCIPLE,0.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9730,07,DEBT SERVICE,BAN INTEREST,0.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9720,06,DEBT SERVICE,INSTALLMENT BOND PRINCIPAL,0.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9720,07,DEBT SERVICE,INSTALLMENT BOND INTEREST,0.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9950,00,TRANSFERS TO GAPITAL FUND,TRANSFERS TO GAPITAL FUND,550000.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,A,9998,00,GAS PURCHASES ALL DEPTS,GAS PURCHASES ALL DEPTS,0.0,13,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,1910,"",GENERAL GOV'T SUPPORT,UNALLOCATED INSURANCE,25000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,1950,"",GENERAL GOV'T SUPPORT,TAXES AND ASSESSMENTS,1000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,1990,"",GENERAL GOV'T SUPPORT,CONTINGENCY,20000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8310,01,ADMINISTRATION,PERSONNEL - OFFICE ASS'T (1 P/T),0.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8310,11,ADMINISTRATION,PERSONNEL - GENERAL FOREMAN,130000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8310,02,ADMINISTRATION,PERSONNEL PART TIME,15000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8310,03,ADMINISTRATION,OFFICE PRINT & SUPPLY,10000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8310,04,ADMINISTRATION,LAB TESTING,20000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8310,05,ADMINISTRATION,BONDING FEES,0.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8310,06,ADMINISTRATION,COMPUTER EQUIPMENT & SERVICES,12500.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8310,07,ADMINISTRATION,ALLOCATED ADMIN EXP - ADMIN,25000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8310,08,ADMINISTRATION,ALLOCATED ADMIN EXP - TREAS.,40000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8310,09,ADMINISTRATION,ALLOCATED ADMIN EXP - CLERK,0.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8320,01,"SOURCE OF SUPPLY, POWER, PUMPING",POWER,50000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8320,02,"SOURCE OF SUPPLY, POWER, PUMPING",WATER PURCHASES,450000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8320,03,"SOURCE OF SUPPLY, POWER, PUMPING",HEAT,8000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8320,04,"SOURCE OF SUPPLY, POWER, PUMPING",TELEPHONE,6000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8320,05,"SOURCE OF SUPPLY, POWER, PUMPING",MAIN REPAIRS-PUMPS,10000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8320,06,"SOURCE OF SUPPLY, POWER, PUMPING",REPAIRS TO PUMPING STATION,10000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8320,07,"SOURCE OF SUPPLY, POWER, PUMPING",ANNUAL PERMITS & FEES,4000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,01,TRANSMISSION & DISTRIBUTION,PERSONNEL SERVICES,430000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,10,TRANSMISSION & DISTRIBUTION,ENGINEERING SERVICES,6500.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,11,TRANSMISSION & DISTRIBUTION,SHARED SERV. - Fire,-25000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,12,TRANSMISSION & DISTRIBUTION,SHARED SERV. - ENGINEER,5000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,13,TRANSMISSION & DISTRIBUTION,SHARED SERV. - MECH,15000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,02,TRANSMISSION & DISTRIBUTION,OVERTIME,50000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,21,TRANSMISSION & DISTRIBUTION,PERSONNEL SERVICES P/T (seasonal),15000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,03,TRANSMISSION & DISTRIBUTION,METER PURCHASES,3000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,04,TRANSMISSION & DISTRIBUTION,EQUIPMENT,15000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,05,TRANSMISSION & DISTRIBUTION,MAINT & REPAIR,40000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,06,TRANSMISSION & DISTRIBUTION,TRUCK & REPAIR,5000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,07,TRANSMISSION & DISTRIBUTION,GAS & OIL,7000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,08,TRANSMISSION & DISTRIBUTION,"CHEMICALS,CHLORINE",30000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,09,TRANSMISSION & DISTRIBUTION,TRUCK LEASE,20000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,14,TRANSMISSION & DISTRIBUTION,UNIFORM MAINT C,3600.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,15,TRANSMISSION & DISTRIBUTION,UNIFORM ALLOW V,3000.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,16,TRANSMISSION & DISTRIBUTION,SHOP OPERATIONS EXPENSE,3500.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,8340,18,TRANSMISSION & DISTRIBUTION,MISCELLANEOUS,2500.0,15,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9010,08,EMPLOYEE BENEFITS,STATE RETIREMENT,90000.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9030,08,EMPLOYEE BENEFITS,SOCIAL SECURITY,55000.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9040,08,EMPLOYEE BENEFITS,WORKERS COMP. INSURANCE,10000.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9050,08,EMPLOYEE BENEFITS,UNEMPLOYMENT INSURANCE,0.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9055,08,EMPLOYEE BENEFITS,DISABILITY INSURANCE,500.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9060,08,EMPLOYEE BENEFITS,HOSP. & MEDICAL INSURANCE,150000.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9060,09,EMPLOYEE BENEFITS,MTA Metro Tax,2400.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9712,00,DEBT SERVICE,SERIAL BOND PRINCIPAL - 2006 SERIES,0.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9712,01,DEBT SERVICE,SERIAL BOND INTEREST - 2006 SERIES,0.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9711,02,DEBT SERVICE,SERIAL BOND PRINCIPAL-2008 SERIES,20000.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9712,02,DEBT SERVICE,SERIAL BOND INTEREST - 2008 SERIES,500.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9711,03,DEBT SERVICE,SERIAL BOND PRINCIPAL '18 SERIES,106000.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9712,03,DEBT SERVICE,SERIAL BOND INTEREST 18 SERIES,40000.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9730,06,DEBT SERVICE,BAN PRINCIPAL,0.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9730,07,DEBT SERVICE,BAN INTEREST,0.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+expense,F,9950,"",TRANSFERS TO GAPITAL FUND,TRANSFERS TO GENERAL FUND,0.0,16,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,1002,"",OTHER TAX ITEMS,0.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,1090,"",INT./PENALTY TAXES,40000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,1113,"",TAX ON HOTEL OCCUPANCY,300000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,1120,"",COUNTY SALES TAX,1275000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,1130,"",GROSS UTILITY TAXES,115000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,1170,"",FRANCHISES,75000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,1255,"",CLERK FEES,750.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,1520,"",POLICE FEES,55000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,1640,"",AMBULANCE CHARGES,170000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,1720,"",PARKING LOTS,0.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,1740,"",ON ST.PARKING METERS,60000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2001,"","RECREATION CHARGES (Youth, Camp)",125000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2089,"",RECREATION CHARGES (Sr),40000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2130,"",REFUSE CHARGES,50000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2262,"",FIRE PROTECTION,1100000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2401,"",INTEREST-INVESTMENTS,12500.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2410,"",RENTAL-REAL PROPERTY,8000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2545-1,"",BINGO LICENSES,1000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2555,"",BLDG.&ALTERATION FEES,150000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2560,"",STREET OPENING PERMITS,15000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2590,"",OTHER LICENSES - Business,10000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2590-1,"",OTHER LICENSES,2500.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2610,"",FINES & FORFEITURES-COURT,100000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2655,"",MINOR SALES,250.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2660,"",SALE OF REAL PROPERTY,0.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2665,"",SALE OF EQUIPMENT,5000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2680,"",INSURANCE RECOVERY,20000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2701,"",REFUND OF PRIOR YEARS' EXPENSE,5000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2705,"",DONATIONS,5000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2709,"",EMPLOYEE CONTRIBUTIONS MEDICAL,25000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2710,"",MISC REIMBURSEMENT,500.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2720,"",MISC REIMBURSEMENT HOUSING,500.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2770,"",OTHER MISC.REVENUE,4000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,2770-1,"","MISC.REVENUE- Plan, Zone Fees",2500.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,3001,"",STATE REVENUE SHARING,25000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,3005,"",MORTGAGE TAX,125000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,3089,"",OTHER STATE REVENUE,0.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,3090,"",STATE GRANTS,0.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,3091,"",TAX LIEN REVENUE,0.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,3501,"",CONS.HWY.AID-CHIPS,75000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,3594,"",ADV INCOME - Bus Shelter Co.,1000.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,3600,"",TRANSFER FROM CAPITAL FUND,0.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,4089,"",FEDERAL AID,0.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,3700,"",TRANSFER FROM OTHER FUND (Water Surplus),0.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,5710,"",BOND PROCEEDS,0.0,14,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,1000,1001,"",Real property tax,13547250.0,4,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,A,0599,"","",Appropriated surplus of prior years,350000.0,4,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,F,1000,2140,"",METERED SALES,1820000.0,17,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,F,1000,2142,"",HYDRANT PERMITS - USAGE,10000.0,17,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,F,1000,2144,"",CHARGES FOR SERVICES,1000.0,17,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,F,1000,2148,"",INTEREST/PENALTIES,30000.0,17,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,F,1000,2150,"",SPRINKLERS,22000.0,17,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,F,1000,2401,"",EARNING/INVESTMENTS,1000.0,17,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,F,1000,2414,"",RENTAL-EQUIPMENT,1000.0,17,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,F,1000,2655,"",METER SALES,5000.0,17,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,F,1000,2700,"",OTHER MISC. REVENUE,50000.0,17,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,F,1000,2701,"",PERMITS,0.0,17,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,F,1000,4089,"",FEDERAL AID,0.0,17,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf
+revenue,F,0599,"","",Appropriation Of Surplus,0.0,17,village-of-elmsford_2024-25_adopted_00d4d7b4.pdf

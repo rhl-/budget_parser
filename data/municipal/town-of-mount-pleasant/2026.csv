@@ -1,0 +1,1040 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,A,1010,100,TOWN BOARD,Regular Staff,107638.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1010,110,TOWN BOARD,Liason Stipend,0.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1010,400,TOWN BOARD,Misc. Contractual,250.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1110,100,JUSTICE COURT,Regular Staff,523999.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1110,193,JUSTICE COURT,Sick Leave Incentive,1500.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1110,194,JUSTICE COURT,Longevity,500.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1110,195,JUSTICE COURT,Overtime,50000.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1110,210,JUSTICE COURT,Office Equipment,500.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1110,400,JUSTICE COURT,Misc. Contractual & Svc Contr,4000.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1110,400,JUSTICE COURT,Misc. Contractual & Svc Contr. (JCAP),0.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1110,401,JUSTICE COURT,Supplies and Materials-General,4000.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1110,402,JUSTICE COURT,Books and Publications,4000.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1110,450,JUSTICE COURT,Court Stenographer & Interpreters,70000.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1110,463,JUSTICE COURT,"Travel, Conf. & Education",1000.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1220,100,SUPERVISOR,Regular Staff,311173.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1220,101,SUPERVISOR,Community Liaison,0.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1220,150,SUPERVISOR,Permanent Part Time,0.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1220,193,SUPERVISOR,Sick Leave Incentive,1250.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1220,194,SUPERVISOR,Longevity,500.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1220,400,SUPERVISOR,Misc. Contractual & Svc Contr,4000.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1220,401,SUPERVISOR,Supplies & Materials-General,1800.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1220,441,SUPERVISOR,Printing,500.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1220,463,SUPERVISOR,"Travel, Conference & Education",1000.0,9,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1315,100,COMPTROLLER,Regular Staff,427322.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1315,150,COMPTROLLER,Permanent Part Time,0.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1315,193,COMPTROLLER,Sick Leave Incentive,4000.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1315,194,COMPTROLLER,Longevity,500.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1315,195,COMPTROLLER,Overtime,1000.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1315,400,COMPTROLLER,Misc. Contractual & Svc Contr,6000.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1315,401,COMPTROLLER,Supplies & Materials-General,2000.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1315,463,COMPTROLLER,"Travel, Conference & Education",1000.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1320,450,AUDITOR,Fees for Services - Auditors,46750.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1330,100,RECEIVER OF TAXES,Regular Staff,214067.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1330,150,RECEIVER OF TAXES,Permanent Part Time,17750.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1330,193,RECEIVER OF TAXES,Sick Leave Incentive,900.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1330,194,RECEIVER OF TAXES,Longevity,600.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1330,195,RECEIVER OF TAXES,Overtime,6750.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1330,400,RECEIVER OF TAXES,Misc. Contractual & Svc Contr,8500.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1330,401,RECEIVER OF TAXES,Supplies & Materials-General,3000.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1330,441,RECEIVER OF TAXES,Printing,7500.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1330,462,RECEIVER OF TAXES,Public Notices,800.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1330,463,RECEIVER OF TAXES,"Travel, Conference & Education",1600.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1340,100,BUDGET,Personal Services,9227.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1345,250,COMPUTER,Equipment-General,56800.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1345,299,COMPUTER,Infrastructure,70000.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1345,400,COMPUTER,Contractual,176216.0,10,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1355,100,ASSESSMENT,Regular Staff,365095.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1355,150,ASSESSMENT,Permanent Part Time,6838.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1355,190,ASSESSMENT,Seasonal Staff,0.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1355,193,ASSESSMENT,Sick Leave Incentive,500.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1355,194,ASSESSMENT,Longevity,500.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1355,400,ASSESSMENT,Misc. Contractual & Svc Contr,40000.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1355,401,ASSESSMENT,Supplies & Materials-General,2000.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1355,402,ASSESSMENT,Books & Publications,600.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1355,462,ASSESSMENT,Public Notices,300.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1355,463,ASSESSMENT,"Travel, Conference & Education",1500.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1364,400,EXPENSES ON PROPERTY ACQUIRED,Property Taxes,14500.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1410,100,TOWN CLERK,Regular Staff,267885.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1410,190,TOWN CLERK,Seasonal/Temporary,0.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1410,193,TOWN CLERK,Sick Leave Incentive,750.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1410,194,TOWN CLERK,Longevity,750.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1410,195,TOWN CLERK,Overtime,2000.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1410,400,TOWN CLERK,Misc. Contractual & Svc Contr,17000.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1410,401,TOWN CLERK,Supplies & Materials-General,4000.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1410,462,TOWN CLERK,Public Notices,5000.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1410,463,TOWN CLERK,"Travel, Conference & Education",2500.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1410,468,TOWN CLERK,Filing & Recording,10000.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1420,100,ATTORNEY,Regular Staff,35000.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1420,400,ATTORNEY,Misc. Contractual & Svc Contr,500.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1420,401,ATTORNEY,Supplies & Materials-General,300.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1420,421,ATTORNEY,Telephone,500.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1420,450,ATTORNEY,Fees for Svc-Legal,350000.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1420,462,ATTORNEY,Public Notices,2000.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1420,463,ATTORNEY,"Travel, Conference & Education",500.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1420,468,ATTORNEY,Filing & Recording,220.0,11,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1440,100,ENGINEER,Regular Staff,281773.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1440,193,ENGINEER,Sick Leave Incentive,2500.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1440,194,ENGINEER,Longevity,1000.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1440,400,ENGINEER,Misc. Contractual & Svc Contr,7500.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1440,401,ENGINEER,Supplies & Materials-General,3000.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1440,402,ENGINEER,Books & Periodicals,250.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1440,421,ENGINEER,Telephone,1200.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1440,463,ENGINEER,"Travel, Conference & Education",1500.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1440,469,ENGINEER,Reproduction Costs,500.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1450,100,GENERAL ELECTION,Regular Staff,4106.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1450,450,GENERAL ELECTION,Fees for Services - Custodians,1500.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1450,459,GENERAL ELECTION,"Technicians, Inspectors",58000.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1451,450,PRIMARY,Fees for Services - Custodians,3000.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1460,400,RECORDS MANAGEMENT,Misc. Contractual & Svc Contr,1500.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1460,401,RECORDS MANAGEMENT,Supplies & Materials,300.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1620,100,BUILDING - TOWN HALL,Regular Staff,7552.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1620,225,BUILDING - TOWN HALL,Building Improvements,10000.0,12,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1620,400,BUILDING - TOWN HALL,Contractual-General,90000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1620,401,BUILDING - TOWN HALL,Supplies & Materials-General,8000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1620,403,BUILDING - TOWN HALL,Fuel for Heat,45000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1620,420,BUILDING - TOWN HALL,Electricity,75000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1620,421,BUILDING - TOWN HALL,Telephone,31000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1620,423,BUILDING - TOWN HALL,Water,5000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1620,431,BUILDING - TOWN HALL,Insurance-Liability & Fire,19639.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1620,443,BUILDING - TOWN HALL,Building Maintenance,100000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1640,405,CENTRAL GARAGE-CAR POOL,Gas and Oil,6000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1640,430,CENTRAL GARAGE-CAR POOL,Insurance - Vehicle,6342.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1640,442,CENTRAL GARAGE-CAR POOL,"Vehicle Maint., Repair & Parts",4200.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1640,490,CENTRAL GARAGE-CAR POOL,Chgs for Central Garage B1640,24000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1670,400,CENTRAL MAILING,Postage,60000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1670,401,CENTRAL MAILING,Supplies & Materials-General,750.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1675,400,CENTRAL COPIER,Misc. Contractual & Svc Contr,3500.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1675,401,CENTRAL COPIER,Supplies & Materials-General,2000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1680,400,CENTRAL DATA PROCESSING,Misc. Contractual & Svc Contr,65000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1680,401,CENTRAL DATA PROCESSING,Supplies & Materials-General,0.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1680,431,CENTRAL DATA PROCESSING,Insurance-Liability & Fire,3002.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1910,400,"",Unallocated Insurance,991532.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1920,400,"",Municipal Association Dues,3500.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1930,499,"",Judgment and Claims,75000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1980,400,"",Metropolitan Commuter Transport Tax,0.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1990,400,"",Contingent Account,100000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1991,150,"",Special Consulting Services,17000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,1991,400,"",Special Consulting Services,165000.0,13,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,100,TRAFFIC CONTROL,Regular Staff,144822.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,190,TRAFFIC CONTROL,Seasonal/Temporary,50000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,193,TRAFFIC CONTROL,Sick Leave Incentive,1000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,194,TRAFFIC CONTROL,Longevity,1000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,195,TRAFFIC CONTROL,Overtime,15000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,220,TRAFFIC CONTROL,Motor Vehicles,0.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,250,TRAFFIC CONTROL,General Equipment,5000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,400,TRAFFIC CONTROL,Misc. Contractual & Svc Contr,3500.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,401,TRAFFIC CONTROL,Supplies & Materials-General,4000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,404,TRAFFIC CONTROL,Uniforms,1000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,405,TRAFFIC CONTROL,Gas & Oil,5000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,408,TRAFFIC CONTROL,"Sign Blank, Faces & Accessories",20000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,409,TRAFFIC CONTROL,Traffic Barrier Markings,35000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,420,TRAFFIC CONTROL,Electricity,10000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,421,TRAFFIC CONTROL,Telephone,600.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,430,TRAFFIC CONTROL,Insurance - Vehicles,1138.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,431,TRAFFIC CONTROL,Insurance-Multi-Peril,452.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,435,TRAFFIC CONTROL,Equipment Maintenance & Repair,1250.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,442,TRAFFIC CONTROL,"Vehicle Maint, Repairs & Parts",5000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,443,TRAFFIC CONTROL,"Equip, Property Maint, Repairs",6000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,457,TRAFFIC CONTROL,Preventive Medical Expenses,500.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3310,490,TRAFFIC CONTROL,Chgs for Central Garage B1640,11000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3510,100,CONTROL OF ANIMALS - ANIMAL WARDEN,Regular Staff,54540.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3510,194,CONTROL OF ANIMALS - ANIMAL WARDEN,Longevity,500.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3510,195,CONTROL OF ANIMALS - ANIMAL WARDEN,Overtime,6000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3510,401,CONTROL OF ANIMALS - ANIMAL WARDEN,Supplies & Materials-General,1000.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3510,404,CONTROL OF ANIMALS - ANIMAL WARDEN,Uniforms,550.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3510,405,CONTROL OF ANIMALS - ANIMAL WARDEN,Gas & Oil,2500.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3510,421,CONTROL OF ANIMALS - ANIMAL WARDEN,Telephone,600.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,3510,430,CONTROL OF ANIMALS - ANIMAL WARDEN,Insurance - Vehicles,1105.0,14,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,100,SUPERINTENDENT OF HIGHWAYS,Regular Staff,289782.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,190,SUPERINTENDENT OF HIGHWAYS,Seasonal & Temporary Staff,0.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,193,SUPERINTENDENT OF HIGHWAYS,Sick Leave Incentive,500.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,194,SUPERINTENDENT OF HIGHWAYS,Longevity,1000.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,195,SUPERINTENDENT OF HIGHWAYS,Overtime,500.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,400,SUPERINTENDENT OF HIGHWAYS,Misc. Contractual & Svc Contr,5000.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,401,SUPERINTENDENT OF HIGHWAYS,Supplies & Materials - General,1500.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,405,SUPERINTENDENT OF HIGHWAYS,Gas & Oil,2500.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,421,SUPERINTENDENT OF HIGHWAYS,Telephone,1500.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,430,SUPERINTENDENT OF HIGHWAYS,Insurance - Vehicles,4400.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,442,SUPERINTENDENT OF HIGHWAYS,"Vehicle Maint, Repairs & Parts",300.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,443,SUPERINTENDENT OF HIGHWAYS,"Equip, Property Maint, Repairs",250.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5010,463,SUPERINTENDENT OF HIGHWAYS,"Travel, Conference & Education",1500.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5132,100,HIGHWAY GARAGE,Regular Staff,48973.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5132,194,HIGHWAY GARAGE,Longevity,500.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5132,400,HIGHWAY GARAGE,Misc. Contractual & Svc Contr,200.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5132,401,HIGHWAY GARAGE,Supplies & Materials - General,5000.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5132,404,HIGHWAY GARAGE,Uniforms,1000.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5132,420,HIGHWAY GARAGE,Electricity,35000.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5132,422,HIGHWAY GARAGE,Consolidated Edison - Heat,50000.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5132,423,HIGHWAY GARAGE,Water,5000.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5132,431,HIGHWAY GARAGE,Insurance-Liability & Fire,6552.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5132,443,HIGHWAY GARAGE,"Equip, Property Maint, Repairs",40000.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5132,451,HIGHWAY GARAGE,Animal Removal,500.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5640,100,RAILROAD STATION BUILDINGS,Regular Staff,23046.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5640,250,RAILROAD STATION BUILDINGS,Equipment-General,0.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5640,420,RAILROAD STATION BUILDINGS,Electricity,8000.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5640,431,RAILROAD STATION BUILDINGS,Insurance-Liability & Fire,1138.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5650,100,OFF STREET PARKING,Regular Staff,54540.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5650,195,OFF STREET PARKING,Overtime,6000.0,15,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5650,400,OFF STREET PARKING,Misc. Contractual & Svc Contr,11000.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5650,420,OFF STREET PARKING,Electricity,5000.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,5650,445,OFF STREET PARKING,Rental of Property,8500.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,6411,400,INFORMATION SERVICES,Misc. Contractual & Svc Contr,22000.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,7050,400,TOWN HISTORIAN,Misc.Contractual,400.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,7550,400,CELEBRATIONS,Misc.Contractual,6000.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,8810,400,CEMETERY MAINTENANCE,Misc. Contractual,3500.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,9000,810,EMPLOYEE BENEFITS,State Retirement,606275.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,9000,830,EMPLOYEE BENEFITS,Social Security,216574.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,9000,831,EMPLOYEE BENEFITS,Medicare Contributions,49133.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,9000,840,EMPLOYEE BENEFITS,Workers Compensation,50000.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,9000,850,EMPLOYEE BENEFITS,Unemployment,0.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,9000,855,EMPLOYEE BENEFITS,Disability Insurance,3000.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,9000,860,EMPLOYEE BENEFITS,Health Insurance,1202227.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,9000,861,EMPLOYEE BENEFITS,Dental Insurance,75000.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,9700,600,DEBT SERVICE,Other Debt - Principal - NYPA Loan,44000.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,9700,610,DEBT SERVICE,Serial Bonds-Principal,184062.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,9700,700,DEBT SERVICE,Other Debt - Interest - NYPA Loan,6000.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,9700,710,DEBT SERVICE,Serial Bonds-Interest,65565.0,16,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,A,"","","",Capital Fund,126500.0,16,Transfers to other funds,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1320,450,AUDITOR,Fees for Services,46750.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1364,400,EXPENSES ON PROPERTY ACQUIRED,Property Taxes,10000.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1620,491,BUILDING - TOWN HALL,Share of Town Hall A1620,320000.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1620,492,BUILDING - TOWN HALL,Share of Highway Garage A5132,55000.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,100,CENTRAL GARAGE-CAR POOL,Regular Staff,607048.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,193,CENTRAL GARAGE-CAR POOL,Sick Leave Incentive,1200.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,194,CENTRAL GARAGE-CAR POOL,Longevity,500.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,195,CENTRAL GARAGE-CAR POOL,Overtime,30000.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,250,CENTRAL GARAGE-CAR POOL,Equipment-General,5000.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,400,CENTRAL GARAGE-CAR POOL,Contractual-general,8000.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,401,CENTRAL GARAGE-CAR POOL,Supplies and Materials,7000.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,404,CENTRAL GARAGE-CAR POOL,Uniforms,5500.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,405,CENTRAL GARAGE-CAR POOL,Gas & Oil,9500.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,421,CENTRAL GARAGE-CAR POOL,Telephone,1000.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,425,CENTRAL GARAGE-CAR POOL,Tools,5500.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,432,CENTRAL GARAGE-CAR POOL,Vehicle Accessory Parts,7500.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,442,CENTRAL GARAGE-CAR POOL,Vehicle Maint. Repairs & Parts,500.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,443,CENTRAL GARAGE-CAR POOL,Equip & Prop Maint & Repairs,500.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,463,CENTRAL GARAGE-CAR POOL,"Travel, Conference & Education",500.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,"",CENTRAL GARAGE-CAR POOL,External Entity Charge Back,0.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1640,"",CENTRAL GARAGE-CAR POOL,Police and Parks -charge back,-233275.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1670,400,CENTRAL MAILING,Postage,6000.0,18,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1930,499,"",Judgment & Claims,25000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1980,400,"",MTA Payroll Tax,0.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,1990,400,"",Contingent Account,250000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,2989,400,DARE,Dare Program,2000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,100,POLICE,Regular Staff,6652747.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,193,POLICE,Sick Leave Incentive,50000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,194,POLICE,Longevity,2500.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,195,POLICE,Overtime,750000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,196,POLICE,Holiday Pay,350000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,197,POLICE,Overtime - Billable,300000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3121,100,CIVILIAN STAFF,Regular Staff,273294.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3121,150,CIVILIAN STAFF,Permanent Part Time,130000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3121,190,CIVILIAN STAFF,Seasonal & Temporary Staff,0.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3121,193,CIVILIAN STAFF,Sick Leave Incentive,500.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3121,194,CIVILIAN STAFF,Longevity,500.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3121,195,CIVILIAN STAFF,Overtime,75000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,202,POLICE,Audio Visual Equipment,6000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,210,POLICE,Office Equipment,8400.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,220,POLICE,Motor Vehicles,0.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,250,POLICE,Equipment-General,15000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,251,POLICE,Communications Systems,5000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,252,POLICE,Emergency Equipment,2500.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,253,POLICE,Rescue Emergency Equipment,2500.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,400,POLICE,Miscellaneous Contractual,200000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,401,POLICE,Supplies & Materials-General,8000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,402,POLICE,Books & Publications,1500.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,404,POLICE,Uniforms,55000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,405,POLICE,Gas & Oil,160000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,406,POLICE,Audio Visual Materials,7500.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,410,POLICE,Youth Officer- Materials,1000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,417,POLICE,Arsenal Supplies,20000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,418,POLICE,Emergency Supplies,14000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,419,POLICE,"Video, Fingerprinting, Photo",3000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,420,POLICE,Electricity,4000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,421,POLICE,Telephone,53000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,430,POLICE,Insurance-Vehicles,87810.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,431,POLICE,Insurance-Multi-Peril,6851.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,432,POLICE,Vehicle Accessories and Parts,10000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,441,POLICE,Printing,2000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,442,POLICE,"Vehicle Maint, Repairs & Parts",100000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,443,POLICE,Equip & Prop Maint & Repairs,10000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,450,POLICE,Fees for Services,10000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,451,POLICE,Communications Expenses,3000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,457,POLICE,Preventative Medical Expenditures,4000.0,19,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,463,POLICE,"Travel, Conference & Education",15000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,477,POLICE,Incarceration of Prisoners,750.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,486,POLICE,Towing/Abandoned Cars,1000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3120,490,POLICE,Share of Central Garage B1640,131325.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3620,100,SAFETY INSPECTION,Regular Staff,599005.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3620,150,SAFETY INSPECTION,Permanent Part Time,130000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3620,193,SAFETY INSPECTION,Sick Leave Incentive,2000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3620,194,SAFETY INSPECTION,Longevity,1000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3620,195,SAFETY INSPECTION,Overtime,2000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3620,400,SAFETY INSPECTION,Misc. Contractual & Svc Contr,125000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3620,421,SAFETY INSPECTION,Telephone,3000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3620,433,SAFETY INSPECTION,Computer Supplies,5000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3620,441,SAFETY INSPECTION,Printing,500.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3620,450,SAFETY INSPECTION,Elevator Inspections,15000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,3620,463,SAFETY INSPECTION,"Travel, Conference & Education",1500.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,4020,100,REGISTRAR OF VITAL STATISTICS,Regular Staff,15992.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6410,400,PUBLICITY,Contractual - General,25000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6771,400,SENIOR CITIZEN TRIPS,Contractual-General,7500.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6771,401,SENIOR CITIZEN TRIPS,Supplies & Materials,1000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6771,446,SENIOR CITIZEN TRIPS,Hired Vehicles,15000.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6772,100,PROGRAM FOR SENIOR CITIZENS,Regular Staff,53502.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6772,150,PROGRAM FOR SENIOR CITIZENS,Permanent Part Time,0.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6772,195,PROGRAM FOR SENIOR CITIZENS,Overtime,0.0,20,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6772,401,PROGRAM FOR SENIOR CITIZENS,Supplies & Materials-General,8000.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6772,405,PROGRAM FOR SENIOR CITIZENS,Gas & Oil,5000.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6772,442,PROGRAM FOR SENIOR CITIZENS,"Vehicle Maint, Repairs & Parts",6000.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6772,446,PROGRAM FOR SENIOR CITIZENS,Hired Vehicles,3000.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6772,464,PROGRAM FOR SENIOR CITIZENS,Programs,25000.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6773,100,SENIOR CITIZENS COMMUNITY SERVICE PROGRAM,Regular Staff,139398.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6773,150,SENIOR CITIZENS COMMUNITY SERVICE PROGRAM,Permanent Part Time,0.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6773,194,SENIOR CITIZENS COMMUNITY SERVICE PROGRAM,Longevity,0.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6773,195,SENIOR CITIZENS COMMUNITY SERVICE PROGRAM,Overtime,0.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6773,401,SENIOR CITIZENS COMMUNITY SERVICE PROGRAM,Supplies & Materials-General,200.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6773,421,SENIOR CITIZENS COMMUNITY SERVICE PROGRAM,Telephone,1000.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6773,431,SENIOR CITIZENS COMMUNITY SERVICE PROGRAM,Insurance-Multi-Peril,1396.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6773,445,SENIOR CITIZENS COMMUNITY SERVICE PROGRAM,Rental of Property,2500.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6773,463,SENIOR CITIZENS COMMUNITY SERVICE PROGRAM,"Travel, Conference & Education",1500.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6774,100,SENIOR CITIZENS - TITLE III B,Regular Staff,0.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6774,150,SENIOR CITIZENS - TITLE III B,Permanent Part Time,5000.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6774,421,SENIOR CITIZENS - TITLE III B,Telephone,1000.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6774,431,SENIOR CITIZENS - TITLE III B,Insurance-Multi-Peril,1227.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6774,445,SENIOR CITIZENS - TITLE III B,Rental of Property,400.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6774,463,SENIOR CITIZENS - TITLE III B,Travel,1500.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6775,100,HOME DELIVERED MEALS - TITLE III C-2,Regular Staff,35132.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6775,150,HOME DELIVERED MEALS - TITLE III C-2,Permanent Part Time,65000.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6775,190,HOME DELIVERED MEALS - TITLE III C-2,Seasonal & Temporary Staff,0.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6775,401,HOME DELIVERED MEALS - TITLE III C-2,Supplies & Materials-General,2500.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6775,421,HOME DELIVERED MEALS - TITLE III C-2,Telephone,1000.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6775,424,HOME DELIVERED MEALS - TITLE III C-2,Food,450.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6775,431,HOME DELIVERED MEALS - TITLE III C-2,Insurance-Multi-Peril,1116.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6775,440,HOME DELIVERED MEALS - TITLE III C-2,Sub-Contractor,40000.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6775,445,HOME DELIVERED MEALS - TITLE III C-2,Rental of Property,800.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6775,463,HOME DELIVERED MEALS - TITLE III C-2,Travel,1500.0,21,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6776,100,BRADHURST PROGRAM - TITLE III C-1,Regular Staff,35132.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6776,150,BRADHURST PROGRAM - TITLE III C-1,Permanent Part Time,30000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6776,400,BRADHURST PROGRAM - TITLE III C-1,Misc. Contractual & Svc Contr,150.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6776,401,BRADHURST PROGRAM - TITLE III C-1,Supplies & Materials-General,4000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6776,421,BRADHURST PROGRAM - TITLE III C-1,Telephone,1000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6776,431,BRADHURST PROGRAM - TITLE III C-1,Insurance-Multi-Peril,1116.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6776,440,BRADHURST PROGRAM - TITLE III C-1,Sub-Contractor,30000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6776,442,BRADHURST PROGRAM - TITLE III C-1,"Vehicle Maint, Repairs & Parts",0.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6776,445,BRADHURST PROGRAM - TITLE III C-1,Rental of Property,2500.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6776,463,BRADHURST PROGRAM - TITLE III C-1,Travel,1600.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6777,100,SUPPLEMENTAL NUTRITION ASSISSTANCE PROGRAM,Regular Staff,31686.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6777,150,SUPPLEMENTAL NUTRITION ASSISSTANCE PROGRAM,Permanent Part Time,45000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6777,193,SUPPLEMENTAL NUTRITION ASSISSTANCE PROGRAM,Sick Leave Incentive,0.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6777,401,SUPPLEMENTAL NUTRITION ASSISSTANCE PROGRAM,Supplies & Printing,1000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6777,421,SUPPLEMENTAL NUTRITION ASSISSTANCE PROGRAM,Telephone,1500.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6777,424,SUPPLEMENTAL NUTRITION ASSISSTANCE PROGRAM,Food,1000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6777,431,SUPPLEMENTAL NUTRITION ASSISSTANCE PROGRAM,Insurance,1227.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6777,440,SUPPLEMENTAL NUTRITION ASSISSTANCE PROGRAM,Sub-Contractor,55000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6777,442,SUPPLEMENTAL NUTRITION ASSISSTANCE PROGRAM,Vehicle Maintenance,250.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,6777,463,SUPPLEMENTAL NUTRITION ASSISSTANCE PROGRAM,Travel,1500.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7020,100,RECREATION ADMINISTRATION,Regular Staff,508366.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7020,150,RECREATION ADMINISTRATION,Permanent Part Time,5000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7020,190,RECREATION ADMINISTRATION,Seasonal & Temporary Staff,5000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7020,193,RECREATION ADMINISTRATION,Sick Leave Incentive,3000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7020,194,RECREATION ADMINISTRATION,Longevity,500.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7020,195,RECREATION ADMINISTRATION,Overtime,5000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7020,400,RECREATION ADMINISTRATION,Contractual-General,15000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7020,401,RECREATION ADMINISTRATION,Supplies & Materials-General,9500.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7020,421,RECREATION ADMINISTRATION,Telephone,3000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7020,441,RECREATION ADMINISTRATION,Printing,15000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7020,463,RECREATION ADMINISTRATION,"Travel, Conference & Education",3000.0,22,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,100,PARKS,Regular Staff,582496.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,190,PARKS,Seasonal & Temporary Staff,65000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,193,PARKS,Sick Leave Incentive,3000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,194,PARKS,Longevity,1000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,195,PARKS,Overtime,25000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,220,PARKS,Motor Vehicles,0.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,240,PARKS,Landscaping Equipment,10000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,250,PARKS,Equipment-General,30000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,400,PARKS,Misc. Contractual & Svc Contr,185000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,401,PARKS,Supplies & Materials-General,100000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,405,PARKS,Gas & Oil,25000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,420,PARKS,Electricity,60000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,421,PARKS,Telephone,2000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,423,PARKS,Water,13500.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,430,PARKS,Insurance-Vehicles,7367.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,431,PARKS,Insurance-Multi-Peril,27657.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,442,PARKS,Vehicle Maintenance,45000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,443,PARKS,"Equip & Prop. Maint, & Repairs",20000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,445,PARKS,Rental of Property,5000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,463,PARKS,"Travel, Conference & Education",4000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7110,490,PARKS,Share of Central Garage B1640,101950.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7112,299,BRADHURST COMMUNITY CENTER,Infrastructure,0.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7112,400,BRADHURST COMMUNITY CENTER,Contractual-General,15000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7112,401,BRADHURST COMMUNITY CENTER,Supplies & Materials,2000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7112,403,BRADHURST COMMUNITY CENTER,Fuel for Heat,10000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7112,420,BRADHURST COMMUNITY CENTER,Electricity & Gas,9000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7112,423,BRADHURST COMMUNITY CENTER,Water,1000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7112,443,BRADHURST COMMUNITY CENTER,Equip & Prop Maint & Repairs,10000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7113,100,RECREATION CENTER,Regular Staff,159473.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7113,150,RECREATION CENTER,Permanent Part Time,20000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7113,190,RECREATION CENTER,Seasonal & Temporary Staff,5000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7113,193,RECREATION CENTER,Sick Leave Incentive,1000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7113,194,RECREATION CENTER,Longevity,0.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7113,195,RECREATION CENTER,Overtime,8500.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7113,400,RECREATION CENTER,Contractual-General,50000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7113,401,RECREATION CENTER,Supplies & Materials,20000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7113,403,RECREATION CENTER,Fuel for Heat,20000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7113,420,RECREATION CENTER,Electricity & Gas,45000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7113,423,RECREATION CENTER,Water,10000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7113,443,RECREATION CENTER,Equip & Prop Maint & Repairs,50000.0,23,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7114,100,AMERICAN LEGION FACILITY,Regular Staff,0.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7114,150,AMERICAN LEGION FACILITY,Permanent Part Time,40000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7114,400,AMERICAN LEGION FACILITY,Contractual-General,15000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7114,401,AMERICAN LEGION FACILITY,Supplies & Materials,5000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7114,403,AMERICAN LEGION FACILITY,Fuel for Heat,7500.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7114,420,AMERICAN LEGION FACILITY,Electricity & Gas,3000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7114,423,AMERICAN LEGION FACILITY,Water,1000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7114,443,AMERICAN LEGION FACILITY,Equip & Prop Maint & Repairs,10000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7114,464,AMERICAN LEGION FACILITY,Programs,10000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7140,100,ADULT PROGRAMS,Regular Staff,53502.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7140,150,ADULT PROGRAMS,Permanent Part Time,10000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7140,190,ADULT PROGRAMS,Seasonal & Temporary Staff,10500.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7140,401,ADULT PROGRAMS,Supplies & Materials-General,15000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7140,446,ADULT PROGRAMS,Hired Vehicles,7000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7140,464,ADULT PROGRAMS,Programs,90000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,100,POOL,Regular Staff,86816.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,190,POOL,Seasonal/Temporary,450000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,195,POOL,Overtime,20000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,250,POOL,Equipment-General,25000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,299,POOL,Infrastructure,55000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,400,POOL,Contractual General,40000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,401,POOL,Supplies & Materials-General,50000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,407,POOL,Chemicals,40000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,420,POOL,Electricity & Gas,35000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,423,POOL,Water,15000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,441,POOL,Printing,5000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,443,POOL,"Equip & Prop. Maint, & Repairs",30000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7141,464,POOL,Programs,18000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7310,150,YOUTH PROGRAMS,Permanent Part Time,40000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7310,190,YOUTH PROGRAMS,Seasonal/Temporary,35000.0,24,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7310,401,YOUTH PROGRAMS,Supplies & Materials-General,20000.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7310,445,YOUTH PROGRAMS,Property Rental,5000.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7310,446,YOUTH PROGRAMS,Hired Vehicles,1000.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7310,464,YOUTH PROGRAMS,Programs,195000.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7311,100,YOUTH-DAY CAMPS,Regular Staff,26751.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7311,190,YOUTH-DAY CAMPS,Seasonal/Temporary,550000.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7311,401,YOUTH-DAY CAMPS,Supplies & Materials-General,35000.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7311,421,YOUTH-DAY CAMPS,Telephone,5000.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7311,445,YOUTH-DAY CAMPS,Rental of Property,50000.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7311,446,YOUTH-DAY CAMPS,Hired Vehicles,160000.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7311,464,YOUTH-DAY CAMPS,Programs,175000.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7316,100,TEEN PROGRAMS,Regular Staff,53502.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7316,400,TEEN PROGRAMS,Contractual General,0.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7316,401,TEEN PROGRAMS,Supplies & Materials,1500.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,7316,464,TEEN PROGRAMS,Programs,10000.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8010,100,ZONING BOARD,Regular Staff,112480.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8010,195,ZONING BOARD,Overtime,3000.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8010,400,ZONING BOARD,Misc. Contractual & Svc Contr,200.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8010,401,ZONING BOARD,Supplies & Materials-General,500.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8010,463,ZONING BOARD,"Travel, Conference & Education",150.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8020,100,PLANNING BOARD,Regular Staff,98743.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8020,195,PLANNING BOARD,Overtime,2750.0,25,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8020,400,PLANNING BOARD,Misc. Contractual & Svc Contr,100.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8020,401,PLANNING BOARD,Supplies & Materials-General,2350.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8020,450,PLANNING BOARD,Fees for Services,12000.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8020,462,PLANNING BOARD,Public Notices,300.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8020,463,PLANNING BOARD,"Travel, Conference & Education",150.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8021,100,ARCHITECHURAL REVIEW BOARD,Regular Staff,34432.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8021,195,ARCHITECHURAL REVIEW BOARD,Overtime,1000.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8021,400,ARCHITECHURAL REVIEW BOARD,Misc. Contractual & Svc Contr,200.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8021,401,ARCHITECHURAL REVIEW BOARD,Supplies & Materials-General,300.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,8510,400,COMMUNITY BEAUTIFICATION,Misc. Contractual & Svc Contr,2500.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9000,810,EMPLOYEE BENEFITS,State Retirement,716037.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9000,815,EMPLOYEE BENEFITS,Police Retirement,3030538.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9000,830,EMPLOYEE BENEFITS,Social Security,920451.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9000,831,EMPLOYEE BENEFITS,Medicare Contributions,206000.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9000,840,EMPLOYEE BENEFITS,Workers Compensation,334750.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9000,850,EMPLOYEE BENEFITS,Unemployment Charges,0.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9000,855,EMPLOYEE BENEFITS,Disability Insurance,8000.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9000,860,EMPLOYEE BENEFITS,Health Insurance,4325250.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9000,861,EMPLOYEE BENEFITS,Dental Insurance,82400.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9000,862,EMPLOYEE BENEFITS,PBA Welfare Fund,76220.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9700,610,DEBT SERVICE,Serial Bonds-Principal,269846.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9700,710,DEBT SERVICE,Serial Bonds-Interest,235959.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9789,600,OTHER DEBT SERVICE,Other Debt - Principal,0.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,9789,700,OTHER DEBT SERVICE,Other Debt - Interest,0.0,26,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,B,"","","",Capital Fund,0.0,26,Transfers to other funds,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,1980,400,"",Metropolitan Commuter Transport Tax,0.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,1990,400,"",Contingent,75000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,100,"",Regular Staff,2590031.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,190,"",Seasonal & Temporary Staff,50000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,193,"",Sick Leave Incentive,5000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,194,"",Longevity,500.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,195,"",Overtime,50000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,400,"",Misc. Contractual,20000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,404,"",Uniforms,20000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,405,"",Gas & Oil,175000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,406,"",Forestry Contractual,10000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,411,"","Blacktop, Pipe & Metal Grates",100000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,411,"","Blacktop, Pipe & Metal Grates (CHIPS)",745000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,412,"",Gravel/Stone/Cement/Posts/etc,50000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,413,"",Yard Waste Bags & Misc. Tools,24000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,421,"",Telephone,1500.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,444,"",Rental of Equip-Hired Vehicles,50000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,451,"",Radio Communications/ maintenance,500.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,457,"",Preventive Medical Expense,500.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,463,"","Travel, Conference & Education",1500.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5110,499,"",Judgments & Claims,50000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5130,250,MACHINERY,Equipment- General,0.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5130,430,MACHINERY,Insurance-Vehicles,92055.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5130,443,MACHINERY,Equip Maint.Repairs & Parts,250000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5130,490,MACHINERY,Central Garage (B1640),365000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5142,195,SNOW REMOVAL,Overtime,200000.0,29,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5142,400,SNOW REMOVAL,Miscellaneous Contractual,25000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5142,414,SNOW REMOVAL,Sand,0.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5142,415,SNOW REMOVAL,Salt,300000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5142,446,SNOW REMOVAL,Hired Vehicles,10000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,5142,465,SNOW REMOVAL,Meal Allowance,4000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,9000,810,EMPLOYEE BENEFITS,State Retirement,529292.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,9000,830,EMPLOYEE BENEFITS,Social Security,190632.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,9000,831,EMPLOYEE BENEFITS,Medicare Contributions,42000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,9000,840,EMPLOYEE BENEFITS,Workers Compensation,250000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,9000,855,EMPLOYEE BENEFITS,Disability Insurance,2500.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,9000,860,EMPLOYEE BENEFITS,Health Insurance,1271271.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,9000,861,EMPLOYEE BENEFITS,Welfare Fund,40000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,9700,610,DEBT SERVICE,Serial Bonds-Principal,731403.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,9700,710,DEBT SERVICE,Serial Bonds-Interest,272703.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,DB,"","","",Capital Fund,0.0,30,Transfers to other funds,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,100,SPECIAL LIBRARY DISTRICT,Personnel Services,1306773.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,150,SPECIAL LIBRARY DISTRICT,Permanent Part Time,274021.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,195,SPECIAL LIBRARY DISTRICT,Overtime,0.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,196,SPECIAL LIBRARY DISTRICT,Holiday Pay,0.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,201,SPECIAL LIBRARY DISTRICT,Books,201250.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,202,SPECIAL LIBRARY DISTRICT,Audio Visual Materials,15000.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,250,SPECIAL LIBRARY DISTRICT,Equipment General,100.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,299,SPECIAL LIBRARY DISTRICT,Infrastructure,100000.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,400,SPECIAL LIBRARY DISTRICT,General Contractual,103900.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,401,SPECIAL LIBRARY DISTRICT,Supplies & Materials,9250.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,402,SPECIAL LIBRARY DISTRICT,Subscriptions & Publications,47000.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,403,SPECIAL LIBRARY DISTRICT,Fuel for Heat,24375.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,406,SPECIAL LIBRARY DISTRICT,Audio Visual Materials,9000.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,420,SPECIAL LIBRARY DISTRICT,Electricity,39375.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,421,SPECIAL LIBRARY DISTRICT,Telephone,13500.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,423,SPECIAL LIBRARY DISTRICT,Water,4275.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,427,SPECIAL LIBRARY DISTRICT,Computer Services & Maintenance,96000.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,431,SPECIAL LIBRARY DISTRICT,"Insurance - Liability, Other",34100.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,445,SPECIAL LIBRARY DISTRICT,Valhalla Branch - Rent,55000.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,450,SPECIAL LIBRARY DISTRICT,Fees for Services,15000.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,461,SPECIAL LIBRARY DISTRICT,Postage,1500.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,463,SPECIAL LIBRARY DISTRICT,"Travel, Conference & Education",7000.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,464,SPECIAL LIBRARY DISTRICT,Programs,30000.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,7410,481,SPECIAL LIBRARY DISTRICT,Building Maintenance & Repair,45000.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,9000,810,EMPLOYEE BENEFITS,State Retirement,244768.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,9000,830,EMPLOYEE BENEFITS,Social Security,100337.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,9000,831,EMPLOYEE BENEFITS,Medicare Contributions,23278.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,9000,840,EMPLOYEE BENEFITS,Workers Compensation,10500.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,9000,855,EMPLOYEE BENEFITS,Disability Insurance,1700.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,9000,860,EMPLOYEE BENEFITS,Health Insurance,409088.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,9000,861,EMPLOYEE BENEFITS,Dental Insurance,27520.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,J,1980,400,"",Metropolitan Commuter Transport Tax,5458.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SD,9700,610,DEBT SERVICE,Serial Bond Principal,13154.0,33,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SD,9700,710,DEBT SERVICE,Serial Bond Interest,801.0,33,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SD,4800,400,SPECIAL DRAINAGE DISTRICT TW,Contractual - General,250000.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SD,9700,610,DEBT SERVICE,Serial Bond Principal,78974.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SD,9700,710,DEBT SERVICE,Serial Bond Interest,146288.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SF01,3410,400,FIRE PROTECTION DISTRICTS,SOUTH HARDSCRABBLE-FD026,89570.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SF02,3410,400,FIRE PROTECTION DISTRICTS,BEAR RIDGE-FD013,82375.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SF02,3410,499,FIRE PROTECTION DISTRICTS,Judgement and Claims,0.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SF03,3410,400,FIRE PROTECTION DISTRICTS,WEST PLEASANTVILLE NO. 1-FD024,23857.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SF04,3410,400,FIRE PROTECTION DISTRICTS,WEST PLEASANTVILLE NO. 2-FD025,3160.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SF05,3410,400,FIRE PROTECTION DISTRICTS,NORTH EAST BRIARCLIFF-FD010,87364.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SF06,3410,400,FIRE PROTECTION DISTRICTS,EAST BRIARCLIFF-FD012,38122.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SF07,3410,400,FIRE PROTECTION DISTRICTS,HARDSCRABBLE-FD011,135974.0,33,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SF08,3410,400,FIRE PROTECTION DISTRICTS,KING STREET-FD016,83615.0,33,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SF09,3410,400,FIRE PROTECTION DISTRICTS,APPLE HILL-MT.PLEASANT #7-FD017,95632.0,33,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SF10,3410,400,FIRE PROTECTION DISTRICTS,EAST BEAR RIDGE-FD018,98243.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SF15,3410,400,FIRE PROTECTION DISTRICTS,THORNWOOD #1-FD028,33296.0,33,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,1980,400,"",Metropolitan Commuter Transport Tax,0.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,1990,400,"",Contingency,10000.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,100,"",Regular Staff,144822.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,190,"",Seasonal/Temporary,10000.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,193,"",Sick Leave Incentive,500.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,195,"",Overtime,5000.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,400,"",General Contractual,750.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,404,"",Uniforms,1000.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,405,"",Gas and Oil,4500.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,416,"",Lamp Accessories,30000.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,420,"",Electricity,255000.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,430,"",Insurance - Vehicles,1708.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,435,"",Equipment Maintenance & Repair,1250.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,442,"","Vehicle Maint, Repairs & Parts",3000.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,443,"",Equipment Maintenance,1000.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,463,"","Travel, Conference & Education",3500.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,490,"",Central Garage (B1640),12000.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,5182,499,"",Judgment & Claims,10000.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,9000,810,EMPLOYEE BENEFITS,Retirement,23535.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,9000,830,EMPLOYEE BENEFITS,Social Security,9013.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,9000,831,EMPLOYEE BENEFITS,Medicare Contributions,2318.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,9000,840,EMPLOYEE BENEFITS,Workers Compensation,5000.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,9000,855,EMPLOYEE BENEFITS,Disability Insurance,500.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,9000,860,EMPLOYEE BENEFITS,Health Insurance,63166.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,9000,861,EMPLOYEE BENEFITS,Dental Insurance,3200.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,9700,610,DEBT SERVICE,Serial Bonds-Principal,25799.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SL,9700,710,DEBT SERVICE,Serial Bonds-Interest,5497.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM00,4540,100,AMBULANCE DISTRICTS,Professional Services,2885.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM00,4540,400,AMBULANCE DISTRICTS,Contractual - General,437236.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM00,4540,499,AMBULANCE DISTRICTS,Judgment & Claims,7500.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM00,4540,830,AMBULANCE DISTRICTS,Social Security,0.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM00,4540,831,AMBULANCE DISTRICTS,Medicare,50.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM00,4540,610,AMBULANCE DISTRICTS,Serial Bond Principal,1142.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM00,4540,710,AMBULANCE DISTRICTS,Serial Bond Interest,35.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM01,4541,100,"",Professional Services,2885.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM01,4541,194,"",Longevity,0.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM01,4541,400,"",Contractual - General,783308.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM01,4541,499,"",Judgment & Claims,3000.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM01,4541,830,"",Social Security,0.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM01,4541,831,"",Medicare,50.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM02,4542,400,"",Contractual - General,66521.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM02,4542,610,"",Serial Bond Principal,260.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM02,4542,710,"",Serial Bond Interest,8.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM03,4543,400,"",Contractual - General,184174.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM03,4543,499,"",Judgment & Claims,3000.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM03,4543,610,"",Serial Bond Principal,568.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM03,4543,710,"",Serial Bond Interest,17.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SM04,4544,400,"",Contractual - General,157864.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SPL,7410,451,SPECIAL LIBRARY DISTRICT,Audit,6500.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SPL,7410,495,SPECIAL LIBRARY DISTRICT,Mt Pleasant's Share of Library,2038980.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SPL,7410,499,SPECIAL LIBRARY DISTRICT,Judgment & Claims,25000.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SPL,9700,610,DEBT SERVICE,Serial Bonds-Principal,6789.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SPL,9700,710,DEBT SERVICE,Serial Bonds-Interest,187.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR01,8161,400,REFUSE DISTRICTS,Westchester Co. Tonnage,66000.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR01,8161,401,REFUSE DISTRICTS,Recycling-Supplies,1000.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR01,8161,430,REFUSE DISTRICTS,Insurance - Vehicles,6548.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR01,8161,440,REFUSE DISTRICTS,Contractual,543488.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR01,8161,443,REFUSE DISTRICTS,Equip Maint.Repairs & Parts,4000.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR01,8161,444,REFUSE DISTRICTS,Rental of Equipment,5000.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR01,8161,490,REFUSE DISTRICTS,Interfund Charges - Highway,27610.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR01,8161,499,REFUSE DISTRICTS,Judgment & Claims,7500.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR01,8161,610,REFUSE DISTRICTS,Serial Bond Principal,2563.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR01,8161,710,REFUSE DISTRICTS,Serial Bond Interest,77.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR02,8162,400,"",Westchester Co. Tonnage,243000.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR02,8162,401,"",Recycling-Supplies,2000.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR02,8162,430,"",Insurance - Vehicles,23548.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR02,8162,440,"",Contractual,2173947.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR02,8162,443,"",Equip Maint.Repairs & Parts,10000.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR02,8162,444,"",Rental of Equipment,10000.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR02,8162,490,"",Interfund Charges - Highway,110330.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR02,8162,499,"",Judgment & Claims,10000.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR02,8162,610,"",Serial Bond Principal,1561.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SR02,8162,710,"",Serial Bond Interest,47.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,1980,400,"",Metropolitan Commuter Transport Tax,0.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,1990,400,"",Contingency,15000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,100,"",Regular Staff,697639.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,193,"",Sick Leave Incentive,3000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,194,"",Longevity,500.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,195,"",Overtime,20000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,250,"",Equipment-General,0.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,400,"",Contractual General,75000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,401,"",Supplies & Material,40000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,403,"",Fuel for Heat,15000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,404,"",Uniforms,6000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,405,"",Gas and Oil,15000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,420,"",Electricity,62000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,421,"",Telephone,10000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,430,"",Insurance,9315.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,442,"","Vehicle Maint, Repairs & Parts",15000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,443,"",Equipment Maintenance,45000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,445,"",Rental of Property-Easements,100.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,463,"","Travel, Conferences & Education",1500.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,470,"",Sewer Charges,45000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,490,"",Charges-Central Garage,36412.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,8000,499,"",Judgment & Claims,10000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,9000,810,EMPLOYEE BENEFITS,State Retirement,119218.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,9000,830,EMPLOYEE BENEFITS,Social Security,40815.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,9000,831,EMPLOYEE BENEFITS,Medicare Contributions,9785.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,9000,840,EMPLOYEE BENEFITS,Workers Compensation,30000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,9000,855,EMPLOYEE BENEFITS,Disability Insurance,1000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,9000,860,EMPLOYEE BENEFITS,Health Insurance,228056.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,9000,861,EMPLOYEE BENEFITS,Dental Insurance,18000.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,9700,610,DEBT SERVICE,Serial Bonds-Principal,436284.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SS,9700,710,DEBT SERVICE,Serial Bonds-Interest,81473.0,38,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,1980,400,"",Metropolitan Commuter Transport Tax,0.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,1990,400,"",Contingency,35000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,100,"",Regular Staff,1096116.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,193,"",Sick Leave Incentive,5000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,194,"",Longevity,1000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,195,"",Overtime,100000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,400,"",Contractual General,50000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,401,"",Supplies & Material,125000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,403,"",Fuel for Heat,25000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,404,"",Uniforms,8000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,405,"",Gas and Oil,25000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,420,"",Electricity,20000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,421,"",Telephone,10000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,431,"",Insurance,26135.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,442,"","Vehicle Maint, Repairs & Parts",25000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,443,"",Equipment Maintenance,10000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,447,"",Laboratory Services,1000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,461,"",Postage,15000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,463,"","Travel, Confs. & Education",3500.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,485,"",Property Taxes,1000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,490,"",Charges-Central Garage-B1640,58710.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,8300,499,"",Judgment & Claims,0.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,9000,810,EMPLOYEE BENEFITS,State Retirement,119218.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,9000,830,EMPLOYEE BENEFITS,Social Security,73398.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,9000,831,EMPLOYEE BENEFITS,Medicare Contributions,17166.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,9000,840,EMPLOYEE BENEFITS,Workers Compensation,47599.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,9000,855,EMPLOYEE BENEFITS,Disability Insurance,1000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,9000,860,EMPLOYEE BENEFITS,Health Ins. & Medicare Reimb,345030.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,9000,861,EMPLOYEE BENEFITS,Dental Insurance,27000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,9700,610,DEBT SERVICE,Serial Bonds-Principal,149901.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW,9700,710,DEBT SERVICE,Serial Bonds-Interest,23709.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW02,8320,400,"",Contractual -General,500.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW02,8320,447,"",Laboratory Services,4000.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW02,8320,449,"",Water for Resale,120000.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW02,8320,494,"",Charge For Joint Water Fund,33690.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW02,9700,610,DEBT SERVICE,Serial Bond- Principal,47003.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW02,9700,710,DEBT SERVICE,Serial Bond- Interest,29667.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW03,8330,400,"",Contractual-General,600.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW03,8330,447,"",Laboratory Services,2000.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW03,8330,449,"",Water for Resale,30000.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW03,8330,494,"",Charges For Joint Water Fund,5615.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW03,9700,610,DEBT SERVICE,Serial Bond- Principal,480.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW03,9700,710,DEBT SERVICE,Serial Bond- Interest,207.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW04,8340,400,"",Contractual-General,20000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW04,8340,403,"",Fuel for Heat,6000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW04,8340,420,"",Electricity,45000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW04,8340,421,"",Telephone & Teletype,2000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW04,8340,443,"",Equipment Maintenance,1000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW04,8340,447,"",Laboratory Services,6000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW04,8340,449,"",Water for Resale,750000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW04,8340,494,"",Charges for Joint Water Fund,228725.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW04,9700,610,DEBT SERVICE,Serial Bond- Principal,474247.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW04,9700,710,DEBT SERVICE,Serial Bond- Interest,499587.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,8350,400,"",Contractual-General,300000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,8350,401,"",Supplies & Materials,25000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,8350,403,"",Fuel for Heat,10000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,8350,407,"",Chemicals,50000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,8350,420,"",Source of Supply-Electricity,45000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,8350,421,"",Telephone,5000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,8350,431,"",Insurance Mult-Peril & Equip,12393.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,8350,443,"",Equipment Maintenance,10000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,8350,447,"",Laboratory Services,20000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,8350,449,"",Water for Resale,150000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,8350,494,"",Charge for Joint Water Fund,119216.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,9700,610,DEBT SERVICE,Serial Bonds - Principal,323333.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW05,9700,710,DEBT SERVICE,Serial Bonds - Interest,10000.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW06,8360,400,"",General Contractual,800.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW06,8360,447,"",Laboratory Services,2000.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW06,8360,449,"",Water For Resale,50000.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW06,8360,494,"",Charge for Joint Water Fund,9718.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW06,9700,610,DEBT SERVICE,Serial Bonds - Principal,1133.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW06,9700,710,DEBT SERVICE,Serial Bonds - Interest,486.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,400,"",Contractual General,325000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,401,"",Supplies & Materials,125000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,403,"",Fuel for Heat,25000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,407,"",Chemicals,175000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,420,"",Source of Supply-Electricity,375000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,421,"",Telephone,4000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,431,"",Insurance Mult-Peril & Equip,32741.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,443,"",Equipment Maintenance,5000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,447,"",Laboratory Services,40000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,449,"",Water for Resale,1600000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,485,"",Property Taxes,6000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,494,"",Charges For Joint Water Fund,1965769.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,8390,499,"",Judgment & Claims,40000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,9700,610,DEBT SERVICE,Serial Bonds-Principal,1939378.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW09,9700,710,DEBT SERVICE,Serial Bonds-Interest,839335.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW10,8361,400,"",General Contractual,2000.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW10,8361,401,"",Supplies & Materials,1000.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW10,8361,447,"",Laboratory Services,2000.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW10,8361,449,"",Water For Resale,15000.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW10,8361,494,"",Charge for Joint Water Fund,3859.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW10,9700,610,DEBT SERVICE,Serial Bonds - Principal,250.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW10,9700,710,DEBT SERVICE,Serial Bonds - Interest,106.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW11,8362,400,"",General Contractual,0.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW11,8362,447,"",Laboratory Services,2400.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW11,8362,449,"",Water for Resale,16000.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW11,8362,494,"",Charge for Joint Fund,5371.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW11,9700,610,DEBT SERVICE,Serial Bonds - Principal,499.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW11,9700,710,DEBT SERVICE,Serial Bonds - Interest,217.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW12,8312,494,NORTH EAST PLEASANTVILLE WATER DISTRICT,Charge for Joint Fund,5689.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW14,8314,400,"",General Contractual,0.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW14,8314,447,"",Laboratory Services,1000.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW14,8314,449,"",Water for Resale,300000.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW14,8314,494,"",Charge for Joint Water Fund,59330.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW14,9700,610,DEBT SERVICE,Serial Bonds - Principal,327.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW14,9700,710,DEBT SERVICE,Serial Bonds - Interest,140.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW26,8363,400,"",General Contractual,200.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW26,8363,447,"",Laboratory Services,1500.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW26,8363,449,"",Water for Resale,55000.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW26,8363,494,"",Charge for Joint Water Fund,0.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW26,9700,610,DEBT SERVICE,Serial Bonds - Principal,3169.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,SW26,9700,710,DEBT SERVICE,Serial Bonds - Interest,323.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,V,9901,"","",Town Outside Village,200000.0,47,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,V,9901,"","",Highway Fund,50000.0,47,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,V,9901,"","",Old Farm Hill Water - SW04,100000.0,47,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,V,9901,"","",Kensico Water - SW09,175000.0,47,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+expense,V,9901,"","",Bear Ridge Water - SW02,65000.0,47,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,1081,"","",Payments in Lieu of Taxes,140086.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,1090,"","",Int & Penalties on Real Prop Taxes,1600000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,1120,"","",Sales Tax-County Distribution,1230000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,1255,"","",Town Clerk Fees,3000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,1720,"","",Parking Lot Permits,200000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2229,"","",Services Other Governments,85000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2401,"","",Interest & Earnings,100000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2402,"","",Lease GASB 87,0.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2410,"","",Rental of Real Property,400000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2451,"","",Commissions Vending,300.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2501,"","",Bus/Occupational Licenses,0.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2540,"","",Bingo Licenses,2000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2544,"","",Dog Licenses,6000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2580,"","",Filming Permits,100000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2590,"","",Wetland / Stormwater Permits,10000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2610,"","",Fines & Forfeited Bail,375000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2655,"","",Minor Sales,500.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2680,"","",Insurance Recoveries,0.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2710,"","",Bounced Check Fees,500.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2750,"","",AIM Payment,191948.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2770,"","",Miscellaneous Revenues,10000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,2801,"","",Interfund Revenue-Town Outside,315000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,3005,"","",Mortgage Tax,1500000.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,3060,"","",Records Management,0.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,3087,"","",Misc state aid,0.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,4588,"","",ARP Federal Aid,0.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,"","","",Real Property Tax Levy,2963915.0,17,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,A,"","","",Appropriated Fund Balance,0.0,17,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,1081,"","",Payments in Lieu of Taxes,244611.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,1111,"","",Tax on Hotel Room Occupancy,75000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,1120,"","",Sales Tax-County Distribution,5750000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,1170,"","",Franchise,500000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,1520,"","",Police Fees,15000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,1521,"","",Dedicated Police Services,400000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,1522,"","",Dedicated Police Services SRO,500000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,1560,"","",Safety Inspection Fees,50000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,1561,"","",Search & Survey,25000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,1562,"","",Elevator Inspection Fees,40000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,1601,"","",Registrar's Fees,100000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,4998,"","",External Garage Charges,15000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2001,"","",Recreation Charges,2000000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,4501,"","",Recreation Charges CC Fees,-15000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2025,"","",Pool Revenue,800000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2110,"","",Zoning Fees,50000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2115,"","",Planning Board Fees,30000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2189,"","",Arc. Review Board,1000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2401,"","",Interest & Earnings,75000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2410,"","",Rent- Mt. Pleasant Public Library,60000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2410,"","",Rent- American Legion Facility,50000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2555,"","",Building & Alteration Permits,4200000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2556,"","",Plumbing Permits,150000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2557,"","",Electrical Permits,150000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2559,"","",Blasting Permits,0.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2650,"","",Sale of Scrap & Excess Material,0.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2660,"","",Sales of Real Property,550000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2680,"","",Insurance Recoveries,0.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2685,"","",Insurance Recoveries - Other,0.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2703,"","",Sr.Citizens Pgms-Contributions-B6773,0.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2704,"","",Sr.Citizens Pgms-Contributions-B6774,1000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2705,"","",Sr.Citizens Pgms-Contributions-B6775,7000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2706,"","",Sr.Citizens Pgms-Contributions-B6776,4000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2707,"","",Sr.Citizens Pgms-Contributions-B6777,13000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2710,"","",Bounced Check Fees,0.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2770,"","",Other Unclassified. Revenues,1500.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2801,"","",Interfund Revenue - Central Garage:,0.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2801,"","",Town wide,35000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2801,"","",Highway,365000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,2801,"","",Special Districts,117000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,3087,"","",State Aid - Misc,0.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,3089,"","",State Aid - Law Enforcement,0.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,3099,"","",Police Equipment,0.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,3777,"","",Sr.Citizen Grant SNAP B6777,50000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,3820,"","",Youth Programs,7000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,3826,"","",Bus Shelter,5000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,4772,"","",Sr.Citizen Grant IIIB B6774,5000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,4773,"","",Sr.Citizen Grant IIIC-2 B6775,10000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,4774,"","",Sr.Citizen Grant IIIC-1 B6777,25000.0,27,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,5050,"","",Transfer In From Other Funds - Capital,400000.0,28,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,5050,"","",Transfer In From Other Funds Debt,200000.0,28,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,"","","",Real Property Tax Levy,10545555.0,28,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,B,"","","",Appropriated Fund Balance,0.0,28,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,1081,"","",Payments in Lieu of Taxes,198548.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,1789,"","",Curb Cut Fees,500.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,2226,"","",Sale of Sand,7500.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,2302,"","",Snow Removal Service,75000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,2401,"","",Interest & Earnings,20000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,2560,"","",Street Opening Fees,7000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,2650,"","",Sale of Scrap,0.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,2655,"","",Minor Sales,40000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,2680,"","",Insurance Recoveries,10000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,2685,"","",Insurance Recoveries-Other,0.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,2770,"","",Miscellaneous Revenues,500.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,2801,"","",Interfund Revenue - Recycling,137940.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,3087,"","",State Aid - Multi-Modal,250000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,3501,"","",Consolidated Highway Aid,350000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,3503,"","",State Aid - PAVE NY,75000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,3504,"","",State Aid - EWR,70000.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,3505,"","",State Aid - DASNY,0.0,30,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,5050,"","",Transfer In From Other Funds,50000.0,31,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,"","","",Real Property Tax Levy,7302399.0,31,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,DB,"","","",Appropriated Fund Balance,0.0,31,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,J,2082,"","",Fines,350.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,J,2390,"","",Share of Levy-Pleasantville,1048608.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,J,2391,"","",Share of Levy-Mount Pleasant,2035532.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,J,2401,"","",Interest and Earnings,40000.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,J,2410,"","",Rental of Real Property,50.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,J,2655,"","",Minor Sales,250.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,J,2680,"","",Insurance Recoveries,0.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,J,2690,"","",Other Compensation for Loss,1000.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,J,2770,"","",Miscellaneous,100.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,J,3840,"","",State Aid - LLIA,12597.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,J,"","","",Appropriated Fund Balance,115581.0,48,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SD,"","","",Real Property Tax Levy,13955.0,33,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SD,"","","",Appropriated Fund Balance,0.0,33,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SD,"","","",Real Property Tax Levy,475262.0,34,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SD,"","","",Appropriated Fund Balance,0.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF01,"","","",Real Property Tax Levy,90070.0,32,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF01,"","","",Appropriated fund balance,-500.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF02,"","","",Real Property Tax Levy,83875.0,32,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF02,"","","",Appropriated fund balance,-1500.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF03,"","","",Real Property Tax Levy,24357.0,32,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF03,"","","",Appropriated fund balance,-500.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF04,"","","",Real Property Tax Levy,3160.0,32,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF04,"","","",Appropriated fund balance,0.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF05,"","","",Real Property Tax Levy,87864.0,32,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF05,"","","",Appropriated fund balance,-500.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF06,"","","",Real Property Tax Levy,38122.0,32,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF06,"","","",Appropriated fund balance,0.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF07,"","","",Real Property Tax Levy,135974.0,33,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF07,"","","",Appropriated fund balance,0.0,33,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF08,"","","",Real Property Tax Levy,83615.0,33,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF08,"","","",Appropriated fund balance,0.0,33,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF09,"","","",Real Property Tax Levy,95632.0,33,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF09,"","","",Appropriated fund balance,0.0,33,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF10,"","","",Real Property Tax Levy,99243.0,32,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF10,"","","",Appropriated fund balance,-1000.0,32,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF15,"","","",Real Property Tax Levy,33296.0,33,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SF15,"","","",Appropriated fund balance,0.0,33,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SL,1081,"","",In Lieu of Taxes,632.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SL,2401,"","",Interest & Earnings,2500.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SL,2680,"","",Insurance Recoveries,0.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SL,"","","",Real Property Tax Levy,628925.0,37,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SL,"","","",Appropriated Fund Balance,0.0,37,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SM00,2229,"","",Services - Other Governments,65000.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SM00,"","","",Real Property Tax Levy,383848.0,34,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SM00,"","","",Appropriated Fund Balance,0.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SM01,"","","",Real Property Tax Levy,789243.0,34,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SM01,"","","",Appropriated Fund Balance,0.0,34,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SM02,"","","",Real Property Tax Levy,66789.0,35,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SM02,"","","",Appropriated Fund Balance,0.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SM03,"","","",Real Property Tax Levy,187759.0,35,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SM03,"","","",Appropriated Fund Balance,0.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SM04,"","","",Real Property Tax Levy,157864.0,35,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SM04,"","","",Appropriated Fund Balance,0.0,35,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SPL,1081,"","",In Lieu of Taxes,2384.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SPL,2390,"","",Other Governments,6000.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SPL,2401,"","",Interest & Earnings,1000.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SPL,"","","",Real Property Tax Levy,2068072.0,36,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SPL,"","","",Appropriated Fund Balance,0.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SR01,1081,"","",In Lieu of Taxes,3880.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SR01,2401,"","",Interest,500.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SR01,"","","",Real Property Tax Levy,659406.0,36,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SR01,"","","",Appropriated Fund Balance,0.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SR02,2401,"","",Interest & Earnings,2000.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SR02,"","","",Real Property Tax Levy,2582433.0,36,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SR02,"","","",Appropriated Fund Balance,0.0,36,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SS,2401,"","",Interest Earned,1000.0,39,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SS,2650,"","",Sale of Scrap,0.0,39,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SS,2685,"","",Insurance Recoveries-Other,0.0,39,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SS,2770,"","",Miscellaneous Revenues,0.0,39,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SS,"","","",Real Property Tax Levy,2085097.0,39,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SS,"","","",Appropriated Fund Balance,0.0,39,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2800,"","",SW2 Bear Ridge Lake Water,33690.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2800,"","",SW3 Meadowbrook Water,5615.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2800,"","",SW4 Old Farm Hill Water,228725.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2800,"","",SW5 Pocantico Water District #1,119216.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2800,"","",SW6 Applehill Farm Water,9718.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2800,"","",SW9 Kensico Water,1965769.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2800,"","",SW10 Pleasantville Ext. #1,3859.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2800,"","",SW11 Pleasant Ridge Water,5371.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2800,"","",SW12 North East Pleasantville,5689.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2800,"","",SW14 Pleasantville Road Water,59330.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2800,"","",SW26 Mill River Road Water,0.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2400,"","",Interest and Earnings,5000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2650,"","",Sale of Scrap,2000.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2685,"","",Insurance Recoveries-Other,0.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW,2770,"","",Miscellaneous,500.0,40,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW02,2140,"","",Metered Sales,80000.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW02,2142,"","",Unmetered Sales- Hydrant,0.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW02,2144,"","",Water Service Charges,0.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW02,2148,"","",Penalties,0.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW02,2710,"","",Bounced Check Fees,0.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW02,5050,"","",Interfund Transfer -Debt Service,65000.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW02,"","","",Real Property Tax Levy,89860.0,41,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW02,"","","",Appropriated Fund Balance,0.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW03,2140,"","",Metered Sales,17500.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW03,2142,"","",Unmetered Sales- Hydrant,300.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW03,2144,"","",Water Service Charges,50.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW03,2148,"","",Penalties,100.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW03,"","","",Real Property Tax Levy,20952.0,41,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW03,"","","",Appropriated Fund Balance,0.0,41,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW04,2140,"","",Metered Sales,717000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW04,2142,"","",Unmetered Sales- Hydrant,20000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW04,2144,"","",Water Service Charges,5000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW04,2148,"","",Penalties,5000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW04,2710,"","",Bounced Check Fees,100.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW04,5050,"","",Interfund Transfer - Debt Service,100000.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW04,"","","",Real Property Tax Levy,1185459.0,42,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW04,"","","",Appropriated Fund Balance,0.0,42,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW05,2140,"","",Metered Sales,275000.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW05,2142,"","",Unmetered Sales- Hydrant,5000.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW05,2144,"","",Water Service Charges,1000.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW05,2148,"","",Penalties,400.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW05,2710,"","",Bounced Check Fees,50.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW05,"","","",Real Property Tax Levy,798493.0,43,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW05,"","","",Appropriated Fund Balance,0.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW06,2140,"","",Metered Sales,23000.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW06,2142,"","",Unmetered Sales- Hydrant,2000.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW06,2144,"","",Water Service Charges,200.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW06,2148,"","",Penalties,100.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW06,"","","",Real Property Tax Levy,38837.0,43,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW06,"","","",Appropriated Fund Balance,0.0,43,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW09,2140,"","",Metered Water Sales,4660000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW09,2142,"","",Unmetered Water Sales- Hydrant Rentals,150000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW09,2144,"","",Water Service Charges,55000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW09,2148,"","",Penalties,25000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW09,2402,"","",Lease Revenue GASB 87,140000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW09,2403,"","",Intrest Revenue GASB 87,35000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW09,2410,"","",Rental of Real Property,125000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW09,2710,"","",Bounced Check Fees,500.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW09,2770,"","",Miscellaneous,5000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW09,5050,"","",Inter Fund Transfer-Debt Svc.Fund,175000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW09,"","","",Real Property Tax Levy,2126723.0,46,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW09,"","","",Appropriated Fund Balance,0.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW10,2140,"","",Metered Sales,15000.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW10,2142,"","",Unmetered Sales- Hydrant,500.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW10,2144,"","",Water Service charges,50.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW10,2148,"","",Penalties,100.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW10,"","","",Real Property Tax Levy,8565.0,44,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW10,"","","",Appropriated Fund Balance,0.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW11,2140,"","",Metered Sales,6500.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW11,2142,"","",Unmetered Sales- Hydrant,300.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW11,2144,"","",Water Svc Charges,150.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW11,2148,"","",Penalties,50.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW11,2401,"","",Interest,0.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW11,2710,"","",Bounced Check Fees,0.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW11,"","","",Real Property Tax Levy,17487.0,44,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW11,"","","",Appropriated Fund Balance,0.0,44,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW12,"","","",Real Property Tax Levy,5689.0,45,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW12,"","","",Appropriated Fund Balance,0.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW14,2140,"","",Metered Sales,300000.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW14,2144,"","",Water Service charges,1000.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW14,2148,"","",Penalties,100.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW14,"","","",Real Property Tax Levy,0.0,45,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW14,"","","",Appropriated Fund Balance,59697.0,45,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW26,2140,"","",Metered Sales,21000.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW26,2144,"","",Water Service charges,0.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW26,2148,"","",Penalties,0.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW26,"","","",Real Property Tax Levy,39192.0,46,Property tax,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,SW26,"","","",Appropriated Fund Balance,0.0,46,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,V,2401,"","",Interest and Earnings,150000.0,47,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
+revenue,V,"","","",Appropriated Fund Balance,440000.0,47,,town-of-mount-pleasant_2026_adopted_c1d62f22.pdf
