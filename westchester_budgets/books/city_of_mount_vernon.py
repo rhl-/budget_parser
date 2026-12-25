@@ -200,8 +200,11 @@ ACTUAL = re.compile(r"A[CG]T?UAL", re.I)
 LIKE_DIGITS = str.maketrans("ilIOoSB$", "11100585")
 SCANNED_ACCOUNT = re.compile(r"\W*(?:[A4/|lI1]{0,3}[\W_]*A?[\W_]*)?(?P<function>[\dilIOoSB]{4})[\W_]{0,3}(?P<object>[\dilIOoSB]{1,3})?(?![\w,])[\W_]*(?P<name>.*)$")
 SCANNED_TOTAL = re.compile(r"\b(?:DEPT\W*)?TOTA\w?\b|TOTALS?\b", re.I)
+JOINED = 15  # points between the parts of an amount whose comma was lost
 SPECK = 100  # dollars; no line is this small, but a rule or a dash can be read as a digit
 MOST_CHANGES = 3
+MANY = 200  # so many figures can be combined in threes in too many ways to prove anything
+CONFUSED = {"1": "47", "4": "1", "7": "1", "3": "8", "8": "36", "5": "69", "6": "50", "9": "5", "0": "6"}  # digits that a scan takes for one another
 MOST_PAGES_AGAIN = 40
 FUNCTIONS = """1010 1030 1130 1210 1315 1316 1317 1321 1355 1356 1364 1410 1411 1420 1421 1430 1431 1432 1440 1450 1490 1620 1640 1680
     1910 1911 1912 1913 1920 1930 1950 1964 1990 3120 3150 3410 3510 3613 3620 3640 4046 4540 5110 5120 5142 5182 5410 5650 6510 6610 6772
@@ -232,13 +235,23 @@ def _table(rows) -> tuple[int, bool, bool] | None:
     return max(years, kinds), any(ACTUAL.search(w[2]) for r in head for w in r), any(re.search(r"C[O0]DE", w[2], re.I) for r in head for w in r)
 
 
+def _joined(row) -> list[tuple]:
+    """Puts back together an amount, such as 100 190,009, that was read as two words."""
+    out = []
+    for word in row:
+        if out and word[0] - out[-1][1] < JOINED and re.fullmatch(r"\d{1,3}(,\d{3})?", out[-1][2]) and re.fullmatch(r"\d{3}(,?\d{3})*", word[2]):
+            word = (out[-1][0], word[1], f"{out.pop()[2]},{word[2]}".replace(",", ""))
+        out.append(word)
+    return out
+
+
 def _seen(rows, count: int, edges) -> list[Seen]:
     """The rows of one reading of a page."""
     out = []
     for row in rows:
         if _is_heading(row):
             continue
-        label, amounts = _cells(row, edges)
+        label, amounts = _cells(_joined(row), edges)
         amounts = {n: v for n, v in amounts.items() if not 0 < abs(v) < SPECK}
         account = SCANNED_ACCOUNT.match(label)
         total = SCANNED_TOTAL.search(label)
@@ -273,6 +286,12 @@ def _together(readings: list[list[Seen]]) -> list[Seen]:
     return base
 
 
+def _options(cell: Counter) -> dict[Decimal, float]:
+    """What a cell can hold: what the readings gave, nothing, or, less likely, a reading with one digit taken for another."""
+    slips = {Decimal(f"{text[:i]}{digit}{text[i + 1:]}") for text in map(str, cell) for i, was in enumerate(text) for digit in CONFUSED.get(was, "")}
+    return {v: -1 for v in slips} | {Decimal(0): 0} | cell
+
+
 def _settle(cells: list[Counter], total: Counter) -> bool:
     """Puts the figures of one column that add up to its total first: the most common ones, with as few others as possible."""
     def ways(size):
@@ -282,8 +301,8 @@ def _settle(cells: list[Counter], total: Counter) -> bool:
                     yield sum(c[3] for c in change) - total[goal], goal, change
 
     first = [max(c, key=c.get, default=Decimal(0)) for c in cells]
-    others = [(i, v - first[i], v, c[first[i]] - n) for i, c in enumerate(cells) for v, n in [*c.items(), (Decimal(0), 0)] if v != first[i]]
-    for size in range(MOST_CHANGES + 1):
+    others = [(i, v - first[i], v, c[first[i]] - n) for i, c in enumerate(cells) for v, n in _options(c).items() if v != first[i]]
+    for size in range(MOST_CHANGES + 1 if len(others) < MANY else 3):
         found = sorted(ways(size), key=lambda w: w[0])
         if found and (len(found) == 1 or found[0][0] < found[1][0]):
             _, goal, change = found[0]
