@@ -59,7 +59,7 @@ verified budget in `documents.csv` also gets its budget, line by line.
 services. It splits the budget by what each account buys and raises each part by its own rate: raises
 and pay steps, pension rates, insurance premiums, debt schedules, busing contracts or inflation. Rates
 that no data file has are in `reference/rates/`, each with the page it was read from. `stated_rollovers.csv`
-there lists rollovers and gaps that districts published, which replace our estimate on their pages; the width of the range was set on the rows marked `tuning`, and the rows marked `test` were left for checking it.
+there lists rollovers and gaps that districts published; the width of the range was set on the rows marked `tuning`, and the rows marked `test` were left for checking it.
 For cities, towns and villages only benefits are published, because pay and purchases failed the test.
 
 ## The data model
