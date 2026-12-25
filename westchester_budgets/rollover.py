@@ -129,6 +129,7 @@ class Rollover:
             if int(r["age_months"]) <= FRESH:
                 self.debts[r["place"], int(r["fiscal_year_end"])] = r
         self.stated = _rows(rates / "stated_rollovers.csv")
+        self.bus_contracts = {r["place"]: r for r in _rows(rates / "bus_contracts.csv")}
 
         self.spent = defaultdict(lambda: defaultdict(lambda: defaultdict(float)))  # district: year: part: amount
         for r in _rows(data / "accounts/spending.csv"):
@@ -577,7 +578,7 @@ class Rollover:
         for s in stated:  # say where the district's own figure falls against ours, above all when ours missed
             ours = ranges.get(s["year"]) if s["percent"] is not None else None
             s["against"] = None if not ours else "above" if s["percent"] > ours["high"] else "below" if s["percent"] < ours["low"] else "inside"
-        return {"years": years[::-1], "last": years[-1], "rows": self._rows(years[-1]["estimate"].parts), "over": over, "stated": stated}
+        return {"years": years[::-1], "last": years[-1], "rows": self._rows(years[-1]["estimate"].parts), "over": over, "stated": stated, "bus": self.bus_contracts.get(place)}
 
     def municipal_page(self, place: str) -> dict | None:
         """Benefits only: for pay and purchases the method does no better than assuming inflation."""
