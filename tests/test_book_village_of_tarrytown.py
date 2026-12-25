@@ -129,3 +129,7 @@ def test_two_choices_that_come_to_the_total_are_no_proof():
     one, two = reading("8,000", "500", "3,000", total="11,500"), reading("3,000", "500", "8,000", total="11,500")
     one.totals[0].matches, one.totals[0].after = False, one.lines[-1]
     assert tarrytown.many_readings(one, [two], one.totals[0]) is None
+
+
+def test_digits_that_look_alike_can_each_be_right_in_another_reading():
+    assert 134832 in tarrytown.mixtures([184832, 134882]) and tarrytown.mixtures([134832, 124832]) == []

@@ -54,12 +54,15 @@ def read(path, year: str, scan=None) -> MunicipalBudget | None:
         return read_scan(path, scan, pages, year)
     budget = read_sheets(pages, year)
     if budget.problems() and (later := next_book(Path(path), year)):
-        budget = read_sheets(pages, year, later=later)
+        budget = read_sheets(pages, year, later=later[0])
     return budget
 
 
-def next_book(path: Path, year: str, scans: Path | None = None, known: Known | None = None) -> MunicipalBudget | None:
-    """This year's budget as the next year's book prints it, if that book is in the same folder. The copies of scans are in another."""
+def next_book(path: Path, year: str, scans: Path | None = None, known: Known | None = None) -> list[MunicipalBudget]:
+    """This year's budget as the next year's book prints it, if that book is in the same folder. The copies of scans are in another.
+
+    For a scan the vote of its readings comes first, and then every reading.
+    """
     after = f"{int(year[:4]) + 1}-{int(year[-2:]) + 1:02}"
     for file in sorted(path.parent.glob(path.name.replace(year, after).rsplit("_", 1)[0] + "_*.pdf")):
         if scans and (scans / file.name).exists():
@@ -67,10 +70,13 @@ def next_book(path: Path, year: str, scans: Path | None = None, known: Known | N
         with pymupdf.open(file) as doc:
             pages = [(n, page_rows(p)) for n, p in enumerate(doc, 1)]
         if file.parent == scans:
-            pages = with_other_readings(file, pages)
+            readings = with_other_readings(file, pages)
+            pages, *more = [vote(readings), *each(readings)]
+        else:
+            more = []
         if sum(bool(sheet_columns(rows, after)) for _, rows in pages) >= 20:
-            return read_sheets(pages, after, 1, known=known if file.parent == scans else None)
-    return None
+            return [read_sheets(p, after, 1, known=known if file.parent == scans else None) for p in (pages, *more)]
+    return []
 
 
 def close(stack: list, total: Total) -> None:
@@ -369,8 +375,12 @@ def many_readings(budget: MunicipalBudget, others: list[MunicipalBudget], total:
     choices = []
     for a in dict.fromkeys(a for r in (*readings[1:], readings[0]) for a in r):
         read_ = [r.get(a) for r in readings if r]
+        if None in read_ and any(x and not x.amount for x in read_):
+            read_ = [x for x in read_ if x]  # a line that has nothing makes no difference
         votes = Counter(x and x.amount for x in read_)
-        choices.append([(next(x for x in read_ if (x and x.amount) == amount), n) for amount, n in votes.items()])
+        if a in readings[0] and len(votes) > 1:
+            votes.update({amount: 0 for amount in mixtures([v for v in votes if v]) if amount not in votes})
+        choices.append([(next((x for x in read_ if (x and x.amount) == amount), None) or amount and replace(next(x for x in read_ if x), amount=amount), n) for amount, n in votes.items()])
     if prod(map(len, choices)) > MOST_CHOICES:
         return None
     printed = [t.amount for b in others for t in b.totals if t.amount and alike(t.label, total.label) >= ALIKE and {_account(x)[:3] for x in t.lines or [t.after] if x} & whose]
@@ -379,6 +389,15 @@ def many_readings(budget: MunicipalBudget, others: list[MunicipalBudget], total:
         if fits and (len(fits) == 1 or fits[0][0] > fits[1][0]):
             return Total(total.page, total.label, amount, True, None, fits[0][2])
     return None
+
+
+def mixtures(amounts: list) -> list:
+    """134,832 can be read as 184,832 and as 134,882: with digits that are taken for each other, each may have another one right."""
+    digits = [str(int(a)) for a in amounts]
+    places = [set(p) for p in zip(*digits)]
+    if len({len(d) for d in digits}) > 1 or any(len(p) > 1 and frozenset(p) not in CONFUSED for p in places):
+        return []
+    return [parse_amount("".join(p)) for p in product(*places)]
 
 
 def same_amount(one, other, scanned: bool) -> bool:
@@ -521,8 +540,8 @@ def known_accounts(folder: Path, place: str) -> Known:
     return Known(lines)
 
 
-def with_other_readings(scan: Path, pages: list) -> list:
-    """The pages of a scan, by a vote where some were read in other ways before."""
+def with_other_readings(scan: Path, pages: list) -> dict[int, list]:
+    """Every reading there is of each page of a scan."""
     readings = {n: [rows] for n, rows in pages}
     for dpi, _ in (way for ways in WAYS for way in ways):
         kept = scan.with_name(f"{scan.stem}.{dpi}-pages.pdf")  # as _again names them
@@ -530,7 +549,17 @@ def with_other_readings(scan: Path, pages: list) -> list:
             with pymupdf.open(kept) as book:
                 for n, page in zip(map(int, book.metadata["keywords"].split()), book):
                     readings[n].append(page_rows(page))
+    return readings
+
+
+def vote(readings: dict[int, list]) -> list:
     return [(n, voted(r) if len(r) > 1 else r[0]) for n, r in readings.items()]
+
+
+def each(readings: dict[int, list]) -> list[list]:
+    """The whole book once for every way of reading, where there is more than one."""
+    most = max(map(len, readings.values()))
+    return [[(n, r[min(i, len(r) - 1)]) for n, r in readings.items()] for i in range(most)] if most > 1 else []
 
 
 def read_scan(path, scan, pages, year: str) -> MunicipalBudget:
@@ -547,19 +576,22 @@ def read_scan(path, scan, pages, year: str) -> MunicipalBudget:
                 break
             for n, more in _again(path, scan, bad, ways).items():
                 readings[n] += more
-            pages = [(n, voted(r) if len(r) > 1 else r[0]) for n, r in readings.items()]
-        most = max(map(len, readings.values()))
-        others = [read_sheets([(n, r[min(i, len(r) - 1)]) for n, r in readings.items()], year, known=known) for i in range(most)] if most > 1 else []
-        budget = read_sheets(pages, year, later=later, known=known, others=others)
+            pages = vote(readings)
+        others = [read_sheets(p, year, known=known) for p in each(readings)] + later[1:]
+        budget = read_sheets(pages, year, later=later[0] if later else None, known=known, others=others)
         budget.scanned = True
         # An account that a book with text has too was not misread; these books do not list all their revenue in order.
         budget.looked_twice = all(_account(x) in known.names for x in budget.misread_codes())
         if not budget.problems():
             break
+    for x in budget.lines:  # a name spelled as the books with text spell it
+        name = known.names.get(_account(x))
+        if name and (not x.description or alike(x.description, name) >= ALIKE):
+            x.description = name
     if taken := [r.removeprefix(EXCHANGED) for r in budget.remarks if r.startswith(EXCHANGED)]:
         budget.remarks = [r for r in budget.remarks if not r.startswith(EXCHANGED)]
-        budget.remarks.append(f"pages {', '.join(dict.fromkeys(taken))}: some amounts could not be made out in the scan, or do not show a change that the totals include; "
-                              "they are taken from the next year's book, which prints this budget too, and come to the totals printed here")
+        budget.remarks.append(f"pages {', '.join(dict.fromkeys(taken))}: some amounts could not be made out in one reading of the scan, or do not show a change that the totals include; they are taken "
+                              "from other readings of it and from the next year's book, which prints this budget too, and come to the printed totals")
     return budget
 
 
