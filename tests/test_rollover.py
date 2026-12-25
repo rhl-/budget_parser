@@ -172,3 +172,18 @@ def test_an_unsettled_contract_does_not_lower_a_raise_that_was_above_the_middle(
     last = model.last_raise("new-rochelle-city-school-district", date(year - 1, 7, 1))
     if not model.raise_in("new-rochelle-city-school-district", "teachers", date(year - 1, 7, 1), date(year, 6, 30)):
         assert pay.low >= last[0]
+
+
+def test_a_district_without_its_own_levy_has_a_gap_from_aid_and_its_citys_contribution(model):
+    place = "yonkers-city-school-district"
+    for year, revenue in model.dependent[place].items():
+        assert revenue["state"] + revenue["city"] + model.cards[place][year]["savings"] == model.cards[place][year]["budget"]
+        assert abs(sum(model.books[place, year].values()) - model.cards[place][year]["budget"]) < 100
+    gap = model.school_page(place)["next"]["gap"]
+    assert gap["low"] < gap["middle"] < gap["high"]
+    assert gap["available"] == pytest.approx(gap["city"] + gap["other"] + gap["aid"])
+
+
+def test_pandemic_grants_are_not_counted_as_state_aid(model):
+    before, now = model.aid["yonkers-city-school-district"][2022]
+    assert now - before < 60_000_000
