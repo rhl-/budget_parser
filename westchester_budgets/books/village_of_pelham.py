@@ -15,7 +15,7 @@ from pathlib import Path
 
 import pymupdf
 
-from ..municipal_pdf import Line, MunicipalBudget, Total, _collapse, page_rows, parse_amount
+from ..municipal_pdf import MOST_PAGES_AGAIN, Line, MunicipalBudget, Total, _collapse, page_rows, parse_amount
 from .town_of_cortlandt import _again
 
 CODE = re.compile(r"(?P<fund>[A-Z]{1,2})\.(?P<function>\d{4})(?:\.(?P<object>\d+(?:\.\d+)?))?")
@@ -209,7 +209,7 @@ def read_scan(path, scan, pages: list[tuple[int, list[list[tuple]]]], year: str)
     for ways in WAYS:
         budget.scanned = True
         bad = budget.bad_pages() | {t.after.page for t in budget.totals if not t.matches and t.after} | {x.page for x in budget.lines if re.match(r"\d{4}", x.object)}
-        if not bad:
+        if not bad or len(bad) > MOST_PAGES_AGAIN:  # nothing to mend, or too poor a scan
             break
         for n, more in _again(Path(path), Path(scan), bad & set(readings), ways).items():
             readings[n] += [restored(rows) for rows in more]
