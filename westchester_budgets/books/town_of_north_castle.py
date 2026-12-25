@@ -43,8 +43,9 @@ SECTION = re.compile(r"^(?P<fund>[A-Z].*\S) ?- ?(?P<side>Rev|Exp)\w*\W*$")
 FUND_TOTAL = re.compile(r"\b(Revenue|Expenditur\w*)\W*$")
 HEADING = re.compile(r"^\W*(?P<name>[A-Z].*?) *\((?P<function>\d{4})\)\W*$")
 FUND = re.compile(r"^\W*Fund ?d?(?P<code>[A-Z$][A-Za-z0-9$]{0,3})(?!\S)(?P<name>.*)$")
-DEPARTMENT = re.compile(r"^\W*Dept ?(?P<function>\S{4})(?!\S) ?(?P<name>.*)$")
-TOTAL = re.compile(r"^\W*Tota\S? ?(?P<what>Dept|Fund)\b ?(?P<code>[A-Z0-9]*)")
+TABLE = re.compile(r"Accoun\S Tab\w+\W{1,3}(?:ALL )?(REV|EXP)")
+DEPARTMENT = re.compile(r"^\W*Dep[t1l] ?(?P<function>\S{4})(?!\S) ?(?P<name>.*)$")
+TOTAL = re.compile(r"^\W*To[tl]a\S? ?(?P<what>Dep|Fund)(?:[t1l](?=\W|\d)|\b)")
 DOLLARS, CENTS = re.compile(r"^\W*\$\W?(\d|[OoS]\W*$)"), re.compile(r"\d[.,]\d\d\W*$")  # what the amounts of the two kinds of report look like
 DISTRICT = re.compile(r"S[SWLMF]\d|S1B|[A-R]{1,2}")  # sewer, water, light, ambulance and fire districts, or one of the town's own funds
 KINDS = {"SEWER": "SS", "WATER": "SW", "STREET": "SL", "AMBULANCE": "SM", "FIRE": "SF"}
@@ -181,7 +182,7 @@ class Page:
         if any(map(SECTION.match, texts[:12])) and any(map(NUMBER.match, texts)) or re.search(r"Line Item Report", front):
             self.style = "line-item-report"
             self._numbered(with_signs(rows), texts, edge)
-        elif re.search(r"Account Table: ?(REV|EXP)", front):
+        elif TABLE.search(front):
             self.style = "publication"
             self._named(rows, texts)
 
@@ -216,7 +217,7 @@ class Page:
     def _named(self, rows, texts) -> None:
         """The reports up to 2023, in which accounts have only a name. Every page repeats the fund and the department."""
         front = " ".join(texts[:9])
-        side = "revenue" if re.search(r"Account Table: ?REV", front) else "expense"
+        side = "revenue" if TABLE.search(front)[1] == "REV" else "expense"
         top = next((i for i, t in enumerate(texts[:12]) if re.search(r"Description|(Actual ){3}", t)), 8)
         if (printed := re.search(r"Year: ?(20\d\d)", front)) is None or printed[1] == self.year:
             # The adopted amounts are the last ones on every page whose shaded headings can be read.
@@ -224,6 +225,9 @@ class Page:
             self.edge = next((w[1] for r in rows[:top + 1] for w in r if w[2] == "ADOPTED"), ends[len(ends) // 2] if ends else None)
         fund, function, waiting, last = "", "", None, None
         alone = None  # the first row of a department
+        front_words = Counter(t.split()[0] for r, t in zip(rows[top + 1:], texts[top + 1:]) if split(r, CENTS)[1] and DISTRICT.fullmatch(t.split()[0]))
+        coded = "" if any(map(FUND.match, texts)) or not front_words else front_words.most_common(1)[0][0]  # one year has the fund only in front of every name
+        fund = district(coded, "")
         for row, whole in zip(rows[top + 1:], texts[top + 1:]):
             label, amounts = split(row, CENTS)
             if alone and alone is self.rows[-1] and (DEPARTMENT.match(whole) or (ends := TOTAL.match(whole)) and ends["what"] == "Fund"):
@@ -250,7 +254,7 @@ class Page:
                 waiting = None
             else:
                 label = re.sub(r"^\W*\d{4} (?=\W*[A-Z])", "", label)  # one year's report repeats the department before every name
-                self._add("line", fund, side, function, "", label, amounts)
+                self._add("line", fund, side, function, "", label.removeprefix(coded + " ") if coded else label, amounts)
                 last = self.rows[-1]
                 alone = last if (function and self.rows[-2:-1] and self.rows[-2].function != function or len(self.rows) == 1) and _name(label) == self.names.get(function) else None
 
@@ -258,6 +262,8 @@ class Page:
 def merged(readings: list[Page]) -> Page:
     """The page as the reading that made out the most of it has it, with the amounts and codes of the others beside its own."""
     best = max(readings, key=lambda p: sum(bool(x.amounts) for x in p.rows))
+    if best.rows and any(p.rows and p.rows[0].kind == "department" and p.rows[0].amounts == best.rows[0].amounts != [] for p in readings):
+        best.rows[0].kind = "department"  # the total of a department from the page before, which not every reading can tell from a line
     same = [[x] for x in best.rows]
     one = best.style == "line-item-report"  # the other reports can start a new fund in the middle of a page
 
@@ -345,7 +351,7 @@ def add_up(pages: list[Page], year: str) -> tuple[MunicipalBudget, set[int]]:
         if page.style and not page.edge:
             budget.skipped.append(page.number)
 
-    sides: list[list[Row]] = []  # the rows of one side of one fund
+    sides: dict[tuple, list[Row]] = {}  # the rows of one side of one fund, whose pages can be apart
     named: dict[str, Counter] = {}
     for name, code in (f for page in pages for f in page.funds):
         named.setdefault(name, Counter())[code] += 1
@@ -356,14 +362,13 @@ def add_up(pages: list[Page], year: str) -> tuple[MunicipalBudget, set[int]]:
     for before, page in zip(pages, pages[1:]):  # a department that runs on has its number on the page before
         if (first := next((x for x in page.rows if x.kind == "department"), None)) and not first.function:
             first.function = before.heading
+    before = None
     for x in (x for page in pages for x in page.rows):
-        before = sides[-1][-1] if sides else None
         if before and not x.fund and x.side == before.side:
             x.fund = before.fund  # a page with nothing but totals names no account
-        if not before or (x.fund, x.side) != (before.fund, before.side):
-            sides.append([])
-        sides[-1].append(x)
-    tables = [Side(rows, budget.style == "line-item-report") for rows in sides]
+        sides.setdefault((x.fund, x.side), []).append(x)
+        before = x
+    tables = [Side(rows, budget.style == "line-item-report") for rows in sides.values()]
     wrong = {x.page for t in tables for x in t.rows[:1] if not DISTRICT.fullmatch(x.fund)}
     for t in tables:
         t.agree(next((o for o in tables if o.rows[0].fund == t.rows[0].fund and o.rows[0].side != t.rows[0].side), None))
@@ -393,6 +398,8 @@ class Side:
             # A row without an amount has blank cells, if the total is reached without it.
             plain = [[Way(cost, a, ()) for cost, a in cells(x)] or [Way(0, Decimal(0), ())] for x in lines]
             found = ways_to_reach(added(plain), total, numbered)[:MOST_WAYS] if total else []
+            if not total and len(self.departments) == 1:  # one year's funds have no departments for their revenue, only a total
+                found = [Way(w.cost, w.spent, w.amounts, Decimal(-1)) for w in added(plain)]
             choices.append(found or [Way(0, sum((o[0].spent for o in plain), Decimal(0)), tuple(o[0] for o in plain), Decimal(-1))])
         self.ways = added(choices)
         self.reached = ways_to_reach(self.ways, self.last, numbered) if self.last else []
@@ -416,7 +423,7 @@ class Side:
         wrong: set[int] = set()
         side: list[Line] = []
         for (lines, total), way in zip(self.departments, self.best.amounts):
-            proven = total is not None and way.printed != -1
+            proven = way.printed != -1 if total else len(self.departments) == 1 and self.balanced and bool(self.reached)
             if not proven or way.cost > SURE or not self.balanced and len(self.departments) < 20:
                 wrong |= {x.page for x in lines} | ({total.page} if total else set())
             function = next((f for f, _ in Counter(x.function for x in (*([total] if total else []), *lines) if x.function).most_common(1)), "")
@@ -429,7 +436,7 @@ class Side:
                 made.append(Line(x.page, x.fund, *account, _name(x.label), cell.spent, "", x.side, "" if self.numbered else _group(x)))
             side += made
             if not total:
-                budget.uncovered += [x for x in made if x.amount]
+                budget.uncovered += [x for x in made if x.amount and not proven]
                 continue
             printed = way.printed if proven else total.amounts[0] if total.amounts else Decimal(-1)
             budget.totals.append(Total(total.page, f"department {function} of {total.fund}".replace("  ", " "), printed, proven, made[-1] if made else None, made,
@@ -449,7 +456,7 @@ class Side:
 
 
 def _name(text: str) -> str:
-    return re.sub(r"\s+", " ", re.sub(r"\.{2,}", " ", text)).strip(" .:|-_")
+    return re.sub(r"\s+", " ", re.sub(r"\.{2,}", " ", text)).strip(" .:|-_~=\"'“”‘’*")
 
 
 def _group(row: Row) -> str:
