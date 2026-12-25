@@ -56,6 +56,7 @@ class SchoolBudget:
     printed: dict[str, set] = field(default_factory=dict)  # amounts the book prints beside a function's name
     skipped: list[int] = field(default_factory=list)
     columns: Counter = field(default_factory=Counter)
+    stated: Decimal | None = None  # the total printed in the book, for a district that reports no budget to the state
 
     @property
     def total(self) -> Decimal:
@@ -63,7 +64,10 @@ class SchoolBudget:
 
     def problems(self, reported: int | None) -> list[str]:
         out = []
-        if reported is None:
+        if reported is None and self.stated is not None:
+            if abs(self.total - self.stated) > max(ROUNDING, self.stated * CLOSE):
+                out.append(f"the lines add up to ${self.total:,.0f}, but the book's own total is ${self.stated:,.0f}")
+        elif reported is None:
             out.append("the state has no budget total for this district and year")
         elif not self.lines:
             out.append(f"no table of accounts found that adds up to the ${reported:,} the district reported to the state")
@@ -106,7 +110,8 @@ def _mend(row):
         if re.fullmatch(r"\d[\dQO]*(,[\dQO]{3})+", text):  # a scan's zeros
             text = re.sub("[QO]", "0", text)
         text = text.replace("\u2010", "-").replace("\u2013", "-").replace("\u2014", "-")
-        if out and re.fullmatch(r"\d+\.\d{3}|[nN]/[aA]|[1-9](?:/[1-9])+|\u221e", text):
+        account = len(out) == 1 and re.fullmatch(r"\W*[A4]\W*", out[0][2])  # "A 1010.400" is a code
+        if out and not account and re.fullmatch(r"\d+\.\d{3}|[nN]/[aA]|[1-9](?:/[1-9])+|\u221e", text):
             text = "*"
         if out and re.fullmatch(r",\d{3}(,\d{3})*\)?", text) and re.fullmatch(r"\(?\$?\d{1,3}(,\d{3})*", out[-1][2]):
             out[-1] = (out[-1][0], x1, out[-1][2] + text)

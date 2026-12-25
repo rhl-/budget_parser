@@ -16,7 +16,7 @@ from urllib.error import HTTPError
 import polars as pl
 import pymupdf
 
-from . import boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, scans, school_books, site, st3, staff, statements, steps, teacher_raises as teacher_table, verify, websites as directory
+from . import books as place_books, boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, scans, school_books, site, st3, staff, statements, steps, teacher_raises as teacher_table, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -98,6 +98,39 @@ def _read_school_book(job):
     return school_books.read(*job)
 
 
+def _filed_spending(data: Path) -> dict:
+    return school_books.st3_functions(pl.read_csv(data / "accounts/spending.csv", infer_schema=False).to_dicts())
+
+
+def check_book(args) -> int:
+    """Read one budget PDF, with its place's own reader if it has one, and show how it compares with the state's figures."""
+    [place] = [p for p in pl.read_csv(args.data / "places.csv", infer_schema=False).to_dicts() if p["place"] == args.place]
+    if place["kind"] == "school":
+        code = place["beds_code"][:6]
+        reported = school_books.reported_budgets(pl.read_csv(args.data / "tax_cap.csv", infer_schema=False).to_dicts())
+        reported = {year: v for (c, year), v in reported.items() if c == code}
+        book = {"place": args.place, "budget_year": args.year, "stage": "", "url": "", "file": args.file.name, "path": args.file, "why": ""}
+        if scans.is_scan(args.file):
+            book["readings"] = scans.readings(args.file, args.scans)
+        result, lines = school_books.read(book, reported, _filed_spending(args.data).get(code, {}))
+        print(json.dumps({"reported to the state": {y: reported.get(y) for y in (args.year, school_books.year_before(args.year))}} | result, indent=1))
+        if args.lines:
+            for (page, _), years in sorted(lines["lines"].items()):
+                x = years.get(args.year) or next(iter(years.values()))
+                print(page, x.code, x.description, *(f"{y}={v.amount}" for y, v in years.items()), sep="\t")
+        return 0
+    copy = scans.with_text([args.file], args.scans).get(args.file)
+    result = _read_municipal(({"place": args.place, "budget_year": args.year, "file": args.file.name, "source": "", "copy": "", "kind": place["kind"]}, args.file, copy))
+    tables = result.pop("tables", {})
+    print(json.dumps(result, indent=1))
+    for year, lines in tables.items():
+        with pl.Config(tbl_rows=100):
+            print(year, lines.group_by("side", "fund").agg(pl.len().alias("lines"), pl.col("amount").sum()).sort("side", "fund"))
+    history = pl.read_csv(args.data / "filings.csv", infer_schema_length=None).filter(pl.col("muni_code").cast(pl.String) == place["muni_code"])
+    print("all funds, as filed with the comptroller:", history.select("fiscal_year_end", "total_revenues", "total_expenditures").tail(5))
+    return 0
+
+
 def read_school_books(args) -> int:
     """Fetch and read the school budget books listed in reference/school_books.csv."""
     listed = pl.read_csv(args.books, infer_schema=False).to_dicts()
@@ -114,7 +147,8 @@ def read_school_books(args) -> int:
     for book in books:
         if book["path"] and scans.is_scan(book["path"]):
             book["readings"] = scans.readings(book["path"], args.files.parent.parent / "scans")
-    jobs = [(b, {year: v for (code, year), v in reported.items() if code == codes[b["place"]]}) for b in books]
+    filed = _filed_spending(args.data)
+    jobs = [(b, {year: v for (code, year), v in reported.items() if code == codes[b["place"]]}, filed.get(codes[b["place"]], {})) for b in books]
     with ProcessPoolExecutor() as pool:
         results = list(pool.map(_read_school_book, jobs))
     report = args.out / "report.json"
@@ -145,8 +179,15 @@ def _read_municipal(job) -> dict:
             with pymupdf.open(path) as doc:  # the county's other books, such as its capital budget, have no such tables
                 budget, *earlier = county_pdf.read(doc, row["budget_year"]) if county_pdf.is_county_book(doc) else [None]
         else:
-            budget = municipal_pdf.read(path, row["budget_year"])
-            if scan and (budget is None or budget.problems() or len(budget.lines) < MINIMUM_LINES):
+            own = place_books.reader_for(row["place"])
+            budget = own and own.read(path, row["budget_year"], scan)
+            if budget:
+                scan = scan if budget.scanned else None
+            else:
+                budget = municipal_pdf.read(path, row["budget_year"])
+            if budget and own and not budget.problems():
+                pass
+            elif scan and (budget is None or budget.problems() or len(budget.lines) < MINIMUM_LINES):
                 budget = municipal_pdf.read_scan(path, scan, row["budget_year"])
             else:
                 scan = None  # the pages that matter have text of their own
@@ -755,6 +796,15 @@ def main() -> int:
     p.add_argument("--manifest", type=Path, default=Path("documents.csv"))
     p.add_argument("--out", type=Path, default=Path("data/budgets"))
     p.set_defaults(run=budgets)
+    p = commands.add_parser("check-book", help="read one budget PDF and compare it with the state's figures")
+    p.add_argument("place")
+    p.add_argument("year", help="2026-27, or 2026 for a calendar year")
+    p.add_argument("file", type=Path)
+    p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--scans", type=Path, default=Path("raw/scans"))
+    p.add_argument("--lines", action="store_true", help="print every line of a school budget")
+    p.set_defaults(run=check_book)
+
     p = commands.add_parser("school-books", help="fetch and read the budget books of other school districts")
     p.add_argument("--books", type=Path, default=Path("reference/school_books.csv"))
     p.add_argument("--data", type=Path, default=Path("data"))
