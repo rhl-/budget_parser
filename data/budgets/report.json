@@ -48,7 +48,8 @@
    "the FY2025-26 lines come to $4 more"
   ],
   "voted": false,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "bedford-central-school-district",
@@ -65,6 +66,7 @@
   "off": [],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2023-24": {
     "book": 151542961,
@@ -101,6 +103,7 @@
   ],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2017-18": {
     "book": 47136033,
@@ -143,6 +146,7 @@
   ],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2018-19": {
     "book": 51615360,
@@ -190,6 +194,7 @@
   "off": [],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2021-22": {
     "book": 52168157,
@@ -240,7 +245,8 @@
   "notes": [],
   "off": [],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "chappaqua-central-school-district",
@@ -258,7 +264,8 @@
    "the FY2026-27 lines come to $1 more"
   ],
   "voted": false,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "croton-harmon-union-free-school-district",
@@ -274,7 +281,8 @@
   "notes": [],
   "off": [],
   "voted": false,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "dobbs-ferry-union-free-school-district",
@@ -290,7 +298,8 @@
   "notes": [],
   "off": [],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "dobbs-ferry-union-free-school-district",
@@ -306,7 +315,8 @@
   "notes": [],
   "off": [],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "edgemont-union-free-school-district",
@@ -329,7 +339,8 @@
   ],
   "off": [],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "elmsford-union-free-school-district",
@@ -345,7 +356,8 @@
   "notes": [],
   "off": [],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "hastings-on-hudson-union-free-school-district",
@@ -365,7 +377,8 @@
    "the FY2024-25 lines come to $1 more"
   ],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "irvington-union-free-school-district",
@@ -381,7 +394,8 @@
   "notes": [],
   "off": [],
   "voted": false,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "katonah-lewisboro-union-free-school-district",
@@ -398,6 +412,7 @@
   "off": [],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2013-14": {
     "book": 113957001,
@@ -454,6 +469,7 @@
   "off": [],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2014-15": {
     "book": 108076891,
@@ -510,6 +526,7 @@
   "off": [],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2015-16": {
     "book": 105533026,
@@ -566,6 +583,7 @@
   "off": [],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2016-17": {
     "book": 103821120,
@@ -622,6 +640,7 @@
   "off": [],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2017-18": {
     "book": 103983694,
@@ -678,6 +697,7 @@
   "off": [],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2018-19": {
     "book": 106560393,
@@ -736,6 +756,7 @@
   ],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2019-20": {
     "book": 105379634,
@@ -794,6 +815,7 @@
   ],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2020-21": {
     "book": 107418777,
@@ -850,6 +872,7 @@
   "off": [],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2021-22": {
     "book": 111595873,
@@ -906,6 +929,7 @@
   "off": [],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2022-23": {
     "book": 114887329,
@@ -962,6 +986,7 @@
   "off": [],
   "voted": false,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2023-24": {
     "book": 119459776,
@@ -1022,6 +1047,7 @@
   ],
   "voted": false,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2022-23": {
     "book": 188639276.91,
@@ -1094,7 +1120,8 @@
    "the FY2025-26 lines come to $1 less"
   ],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "mamaroneck-union-free-school-district",
@@ -1110,7 +1137,8 @@
   "notes": [],
   "off": [],
   "voted": false,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "mount-pleasant-central-school-district",
@@ -1128,7 +1156,8 @@
    "the FY2023-24 lines come to $1 more"
   ],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "mount-pleasant-central-school-district",
@@ -1146,7 +1175,8 @@
    "the FY2025-26 lines come to $2,001 less"
   ],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "mount-vernon-school-district",
@@ -1165,7 +1195,8 @@
    "the FY2025-26 lines come to $1 more"
   ],
   "voted": false,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "new-rochelle-city-school-district",
@@ -1184,7 +1215,8 @@
    "the FY2020-21 lines come to $3 more"
   ],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "new-rochelle-city-school-district",
@@ -1204,7 +1236,8 @@
    "the FY2022-23 lines come to $2 more"
   ],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "new-rochelle-city-school-district",
@@ -1220,7 +1253,8 @@
   "notes": [],
   "off": [],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "new-rochelle-city-school-district",
@@ -1236,7 +1270,8 @@
   "notes": [],
   "off": [],
   "voted": false,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "north-salem-central-school-district",
@@ -1256,6 +1291,7 @@
   ],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2022-23": {
     "book": 47214919.76,
@@ -1286,7 +1322,8 @@
   "notes": [],
   "off": [],
   "voted": false,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "port-chester-rye-union-free-school-district",
@@ -1306,6 +1343,7 @@
   ],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2022-23": {
     "book": 126250352,
@@ -1346,6 +1384,7 @@
   ],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {}
  },
  {
@@ -1366,6 +1405,7 @@
   ],
   "voted": true,
   "checked_against": "state",
+  "remarks": [],
   "st3": {}
  },
  {
@@ -1386,6 +1426,7 @@
   ],
   "voted": false,
   "checked_against": "state",
+  "remarks": [],
   "st3": {
    "2023-24": {
     "book": 50599104,
@@ -1444,7 +1485,8 @@
   "notes": [],
   "off": [],
   "voted": false,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "union-free-school-district-of-the-tarrytowns",
@@ -1460,7 +1502,8 @@
   "notes": [],
   "off": [],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "union-free-school-district-of-the-tarrytowns",
@@ -1473,12 +1516,13 @@
   "total": 107369986,
   "lines": 590,
   "errors": [],
-  "notes": [
-   "2026-27: the names of the lines are in Spanish, because this is the district's Spanish booklet"
-  ],
+  "notes": [],
   "off": [],
   "voted": false,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": [
+   "The names of the lines are in Spanish, because this is the district's Spanish booklet."
+  ]
  },
  {
   "place": "white-plains-city-school-district",
@@ -1497,7 +1541,8 @@
    "the FY2024-25 lines come to $1 less"
   ],
   "voted": true,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "white-plains-city-school-district",
@@ -1515,7 +1560,8 @@
    "the FY2025-26 lines come to $1 more"
   ],
   "voted": false,
-  "checked_against": "state"
+  "checked_against": "state",
+  "remarks": []
  },
  {
   "place": "yonkers-city-school-district",
@@ -1536,6 +1582,9 @@
   "off": [],
   "voted": false,
   "checked_against": "book",
+  "remarks": [
+   "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
+  ],
   "st3": {
    "2012-13": {
     "book": 506000057,
@@ -1575,6 +1624,9 @@
   "off": [],
   "voted": false,
   "checked_against": "book",
+  "remarks": [
+   "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
+  ],
   "st3": {
    "2013-14": {
     "book": 518885610,
@@ -1614,6 +1666,9 @@
   "off": [],
   "voted": false,
   "checked_against": "book",
+  "remarks": [
+   "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
+  ],
   "st3": {
    "2014-15": {
     "book": 523596316,
@@ -1653,6 +1708,9 @@
   "off": [],
   "voted": false,
   "checked_against": "book",
+  "remarks": [
+   "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
+  ],
   "st3": {
    "2015-16": {
     "book": 532435145,
@@ -1690,6 +1748,9 @@
   "off": [],
   "voted": false,
   "checked_against": "book",
+  "remarks": [
+   "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
+  ],
   "st3": {
    "2016-17": {
     "book": 554879881,
@@ -1727,6 +1788,9 @@
   "off": [],
   "voted": false,
   "checked_against": "book",
+  "remarks": [
+   "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
+  ],
   "st3": {
    "2017-18": {
     "book": 627395150,
@@ -1764,6 +1828,9 @@
   "off": [],
   "voted": false,
   "checked_against": "book",
+  "remarks": [
+   "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
+  ],
   "st3": {
    "2018-19": {
     "book": 604503839,
@@ -1801,6 +1868,9 @@
   "off": [],
   "voted": false,
   "checked_against": "book",
+  "remarks": [
+   "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
+  ],
   "st3": {
    "2019-20": {
     "book": 602749982,
@@ -1838,6 +1908,9 @@
   "off": [],
   "voted": false,
   "checked_against": "book",
+  "remarks": [
+   "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
+  ],
   "st3": {
    "2020-21": {
     "book": 607261889,
@@ -1875,6 +1948,9 @@
   "off": [],
   "voted": false,
   "checked_against": "book",
+  "remarks": [
+   "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
+  ],
   "st3": {
    "2021-22": {
     "book": 646660521,
@@ -1912,6 +1988,9 @@
   "off": [],
   "voted": false,
   "checked_against": "book",
+  "remarks": [
+   "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
+  ],
   "st3": {
    "2023-24": {
     "book": 718744147,
@@ -1949,6 +2028,9 @@
   "off": [],
   "voted": false,
   "checked_against": "book",
+  "remarks": [
+   "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
+  ],
   "st3": {
    "2024-25": {
     "book": 784605312,

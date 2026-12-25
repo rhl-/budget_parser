@@ -28,6 +28,7 @@ YEARS = re.compile(r"FY ?(?:20)?(\d\d)[-.](\d\d)\b")
 KINDS = re.compile(r"Actuals?|Adopted|Amended|Current|Projected|Projection|Proposed")
 ACCOUNT = re.compile(r"^(?:(?P<function>[1-9]\d{3}) (?:- )?(?P<title>.+?) )?B(?P<account>\d{4})\b ?(?P<name>.*)$")
 TOTAL = re.compile(r"\btotal$", re.I)
+ALL_FUNDS = "It counts money from grants too, so it is larger than the general fund, which is what the state's spending reports cover."
 
 # The state's code for what the city's account buys; the longest beginning that fits counts.
 OBJECTS = {"10": "100", "12": "120", "13": "130", "15": "150", "159": "140", "16": "160", "17": "160",
@@ -65,7 +66,7 @@ class Book:
 
     def budget(self, year: str, kind: str = "adopted") -> SchoolBudget:
         column = year, kind
-        out = Budget(year, names=self.names, stated=self.grand.get(column))
+        out = Budget(year, names=self.names, stated=self.grand.get(column), remarks=[ALL_FUNDS])
         for x in self.rows:
             if column in x.amounts:
                 out.lines.append(Line(x.page, FUNCTIONS.get(x.function, x.function), object_code(x.account), "", x.name,

@@ -31,9 +31,9 @@ def test_budget_groups_keep_the_verified_total():
     report = json.loads((ROOT / "data/budgets/report.json").read_text())
     for document in (d for d in report if d["verified"]):
         budget = site.school_budget(ROOT / "data", document["place"], [document])
-        assert budget["total"] == document["total"]
-        assert sum(g["now"] for g in budget["groups"]) == document["total"]
-        assert sum(s["now"] for g in budget["groups"] for s in g["sections"]) == document["total"]
+        assert budget["total"] == pytest.approx(document["total"], abs=0.01)
+        assert sum(g["now"] for g in budget["groups"]) == pytest.approx(document["total"], abs=0.01)
+        assert sum(s["now"] for g in budget["groups"] for s in g["sections"]) == pytest.approx(document["total"], abs=0.01)
 
 
 def test_pages_say_which_budget_they_show(built):

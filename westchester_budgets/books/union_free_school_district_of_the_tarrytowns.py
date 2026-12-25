@@ -81,5 +81,5 @@ def read(readings, year: str) -> dict[str, SchoolBudget]:
             else:
                 above = []
     if sum(bool(SPANISH.search(x.description)) for x in out[year].lines) > len(out[year].lines) / 4:
-        out[year].remarks.append("the names of the lines are in Spanish, because this is the district's Spanish booklet")
+        out[year].remarks.append("The names of the lines are in Spanish, because this is the district's Spanish booklet.")
     return out if out[year].lines else {}
