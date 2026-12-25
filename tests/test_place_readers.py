@@ -1,4 +1,5 @@
-from collections import Counter
+from collections import json
+import Counter
 from decimal import Decimal
 
 from westchester_budgets import books, change_books, school_books
@@ -55,3 +56,18 @@ def test_a_district_that_reports_no_budget_is_held_to_its_books_own_total():
     assert budget.problems(None) == []
     budget.stated = Decimal(150)
     assert "own total" in budget.problems(None)[0]
+
+
+def test_a_scan_that_added_up_is_kept(tmp_path):
+    from westchester_budgets.__main__ import SCANNED, _proven_scans
+
+    assert _proven_scans(tmp_path) == {}
+    report = [{"place": "x", "budget_year": "2020", "file": "a.pdf", "verified": True, "notes": [f"{SCANNED}; read by a program"]},
+              {"place": "x", "budget_year": "2021", "file": "b.pdf", "verified": True, "notes": []}]
+    (tmp_path / "report.json").write_text(json.dumps(report))
+    (tmp_path / "x").mkdir()
+    for name, year in (("a.pdf", 2020), ("b.pdf", 2021)):
+        (tmp_path / "x" / f"{year}.csv").write_text(f"side,fund,amount,page,file\nexpense,A,5.0,1,{name}\n")
+    kept = _proven_scans(tmp_path)
+    assert list(kept) == ["a.pdf"] and list(kept["a.pdf"]["tables"]) == ["2020"]
+    assert kept["a.pdf"]["tables"]["2020"]["amount"].to_list() == [5.0]

@@ -215,7 +215,7 @@ def _read_municipal(job) -> dict:
     notes += [f"page {t.page}: {t.label}: the book prints these lines twice; counted once" for t in budget.repeated]
     notes += [f"fund {fund} is left out, because its lines could not be matched to its totals ({'; '.join(why[:3])})" for fund, why in left_out.items()]
     if scan or getattr(budget, "scanned", False):
-        notes.append("this book is a scan; a program turned its pages into text, and the lines were then checked against its totals")
+        notes.append(f"{SCANNED}; a program turned its pages into text, and the lines were then checked against its totals")
     notes += [f"page {x.page}: account {x.fund}{x.function} {x.object} is out of order, but every reading of the scan gave the same code"
               for x in (budget.misread_codes() if isinstance(budget, municipal_pdf.MunicipalBudget) else [])]
     notes += getattr(budget, "remarks", [])
@@ -228,6 +228,31 @@ def _read_municipal(job) -> dict:
     return {**result, "layout": budget.style, "verified": not problems, "lines": len(budget.lines),
             "totals": len(budget.totals), "detail": getattr(budget, "detail", ""), "problems": problems[:5], "problem_count": len(problems),
             "notes": notes, "tables": {} if problems else {b.year: municipal_pdf.table(b) for b in (budget, *earlier)}}
+
+
+SCANNED = "this book is a scan"
+
+
+def _proven_scans(out: Path) -> dict[str, dict]:
+    """The scans that added up the last time, with their lines, by file.
+
+    A program can read a scan a little differently on another day or machine. A reading whose totals all matched
+    stays good, so a worse one does not replace it, and a machine without the scan's text need not make it again. To read every
+    book afresh, delete the folder first.
+    """
+    listing = out / "report.json"
+    if not listing.exists():
+        return {}
+    results = [r for r in json.loads(listing.read_text()) if r["verified"] and any(n.startswith(SCANNED) for n in r["notes"])]
+    years = {place: {path.stem: pl.read_csv(path, schema_overrides={"amount": pl.Float64, "page": pl.Int64}, infer_schema=False)
+                     for path in sorted((out / place).glob("*.csv"))} for place in {r["place"] for r in results}}
+    proven = {}
+    for result in results:
+        files = [result["file"], *result.get("parts", {})]
+        tables = {year: own for year, lines in years[result["place"]].items() if (own := lines.filter(pl.col("file").is_in(files))).height}
+        if tables:
+            proven[result["file"]] = {**result, "tables": tables}
+    return proven
 
 
 def municipal(args) -> int:
@@ -254,9 +279,13 @@ def municipal(args) -> int:
     with ThreadPoolExecutor(6) as pool:
         jobs = list(pool.map(get, found.to_dicts()))
     copies = {row["file"]: {"copy": row["copy"], "source": row["source"]} for row, _ in jobs}
-    text = scans.with_text([path for row, path in jobs if row["kind"] != "county"], args.files.parent / "scans")
+    copied, proven = args.files.parent / "scans", _proven_scans(args.out)
+    known = {row["file"] for row, path in jobs if row["file"] in proven and not (copied / path.name).exists()}
+    text = scans.with_text([path for row, path in jobs if row["kind"] != "county" and row["file"] not in known], copied)
     with ProcessPoolExecutor() as pool:
-        results = list(pool.map(_read_municipal, [(row, path, text.get(path)) for row, path in jobs]))
+        results = list(pool.map(_read_municipal, [(row, path, text.get(path)) for row, path in jobs if row["file"] not in known]))
+    results = [r if r["verified"] else proven.get(r["file"], r) for r in results] + [proven[f] for f in known]
+    results.sort(key=lambda r: (r["place"], r["budget_year"], r["file"]))
 
     for result in results:
         # The other files a year is put together from. Each must be one we list and keep a copy of.
