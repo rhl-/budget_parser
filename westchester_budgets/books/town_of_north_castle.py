@@ -39,10 +39,12 @@ NUMBER = re.compile(rf"^[^\w$]?([\w$./]{{1,5}}) ?- ?{FIGURES}- ?{FIGURES}- ?{FIG
 SECTION = re.compile(r"^(?P<fund>[A-Z].*\S) ?- ?(?P<side>Rev|Exp)\w*\W*$")
 FUND_TOTAL = re.compile(r"\b(Revenue|Expenditur\w*)\W*$")
 HEADING = re.compile(r"^(?P<name>[A-Z].*?) *\((?P<function>\d{4})\)$")
-FUND = re.compile(r"^\W*Fund ?d?(?P<code>[A-Z$][A-Za-z0-9]{0,2})\b(?P<name>.*)$")
-DEPARTMENT = re.compile(r"^\W*Dept ?(?P<function>\d{4})\b ?(?P<name>.*)$")
+FUND = re.compile(r"^\W*Fund ?d?(?P<code>[A-Z$][A-Za-z0-9$]{0,3})(?!\S)(?P<name>.*)$")
+DEPARTMENT = re.compile(r"^\W*Dept ?(?P<function>\S{4})(?!\S) ?(?P<name>.*)$")
 TOTAL = re.compile(r"^\W*Tota\S? ?(?P<what>Dept|Fund)\b ?(?P<code>[A-Z0-9]*)")
 DOLLARS, CENTS = re.compile(r"^\W*\$\W?(\d|[OoS]\W*$)"), re.compile(r"\d[.,]\d\d\W*$")  # what the amounts of the two kinds of report look like
+DISTRICT = re.compile(r"S[SWLMF]\d|S1B|[A-R]{1,2}")  # sewer, water, light, ambulance and fire districts, or one of the town's own funds
+KINDS = {"SEWER": "SS", "WATER": "SW", "STREET": "SL", "AMBULANCE": "SM", "FIRE": "SF"}
 NEAR = 12  # a heading and its amounts end this close to the same place
 MOST_WAYS = 400  # of adding up a department or a fund that are kept
 SURE = 1  # what is changed more than this to reach a total is read again, for a closer look
@@ -147,12 +149,12 @@ def fund_of(codes: list[str]) -> str:
 
 
 def district(code: str, name: str) -> str:
-    """The code of a fund without the letters that are digits: the districts are S1B, or two letters and the number that is in their name too."""
-    if m := re.fullmatch(r"(S[A-Z])(\w?)", code):
-        if m[2] == "B":
-            return "S1B"
-        number = re.search(r"\d", name)
-        return m[1] + ({"I": "1", "L": "1", "S": "5"}.get(m[2], m[2]) if m[2] not in ("", "4") else number[0] if number else m[2])
+    """The code of a fund, with the letters that are read for digits and $ put right. A district has its kind and its number in its name too."""
+    code = re.sub(r"^S{2,}|^S8(?=\d$)", "SS", code.replace("$", "S").upper()).replace("SIB", "S1B")
+    code = re.sub(r"(?<=^S[A-Z])[ILS]$", lambda m: {"S": "5"}.get(m[0], "1"), code)
+    kind, number = next((k for word, k in KINDS.items() if word in name.upper()), ""), re.search(r"\d", name)
+    if kind and number and code != "S1B" and (not DISTRICT.fullmatch(code) or code.endswith("4")):
+        return kind + number[0]
     return code
 
 
@@ -218,11 +220,12 @@ class Page:
             if alone and alone is self.rows[-1] and (DEPARTMENT.match(whole) or (ends := TOTAL.match(whole)) and ends["what"] == "Fund"):
                 alone.kind = "department"  # the total of a department from the page before, with the department's name in front
             if m := FUND.match(whole):
-                fund, function, waiting, last = district(m["code"].replace("$", "S").upper(), m["name"]), "", None, None
+                fund, function, waiting, last = district(m["code"], m["name"]), "", None, None
                 self.funds.append((re.sub(r"[^A-Z0-9]", "", m["name"]), fund))
             elif m := DEPARTMENT.match(whole):
                 function, waiting, last = m["function"], None, None
-                self.names[function] = _name(m["name"])
+                if function.isdigit():
+                    self.names[function] = _name(m["name"])
             elif m := TOTAL.match(whole):
                 waiting, last = ("fund" if m["what"] == "Fund" else "department", m[0]), None
                 if amounts:  # the row with its amounts, run together with this one
@@ -259,6 +262,8 @@ def merged(readings: list[Page]) -> Page:
         return [v for v, _ in Counter(v for v in values if v).most_common()] or [""]
 
     out = copy.copy(best)
+    for x in (x for rows in same for x in rows):
+        x.function = x.function if x.function.isdigit() else ""  # one that cannot be made out still says that there is a department
     fund, side = (usual(getattr(p.rows[0], name) for p in readings if p.rows)[0] for name in ("fund", "side"))
     one = best.style == "line-item-report"  # the other reports can start a new fund in the middle of a page
     out.rows = [Row(x.page, x.kind, fund if one else usual(o.fund for o in rows)[0], side, *(usual(getattr(o, name) for o in rows)[0] for name in ("function", "object")),
@@ -339,71 +344,93 @@ def add_up(pages: list[Page], year: str) -> tuple[MunicipalBudget, set[int]]:
         if not before or (x.fund, x.side) != (before.fund, before.side):
             sides.append([])
         sides[-1].append(x)
-    wrong = set().union(*(_add_side(budget, rows) for rows in sides))
-
-    for total in [t for t in budget.totals if not t.matches and t.amount == -1 and t.label.startswith("fund")]:  # one that could not be made out, but the other side of the fund must be the same
-        first = total.lines[0]
-        spent = sum(x.amount for x in total.lines)
-        if any(t.matches and t.lines and t.lines[0].fund == first.fund and t.lines[0].side != first.side and abs(t.amount - spent) <= ROUNDING
-               for t in budget.totals if t.label.startswith("fund")):
-            budget.totals.remove(total)
-    return budget, wrong | {x.page for x in budget.misread_codes()}
+    tables = [Side(rows, budget.style == "line-item-report") for rows in sides]
+    wrong = {x.page for t in tables for x in t.rows[:1] if not DISTRICT.fullmatch(x.fund)}
+    for t in tables:
+        t.agree(next((o for o in tables if o.rows[0].fund == t.rows[0].fund and o.rows[0].side != t.rows[0].side), None))
+    for t in tables:
+        wrong |= t.add_to(budget)
+    return budget, wrong | {x.page for x in budget.misread_codes()} | {p for p, _ in budget.unread}
 
 
-def _add_side(budget: MunicipalBudget, rows: list[Row]) -> set[int]:
-    """Adds one side of a fund to the budget. Returns the pages on which something is wrong."""
-    wrong: set[int] = set()
-    numbered = budget.style == "line-item-report"
-    departments: list[tuple[list[Row], Row | None]] = []
-    block: list[Row] = []
-    for x in rows:
-        if x.kind == "line":
-            block.append(x)
-        elif x.kind == "department" or block:
-            departments.append((block, x if x.kind == "department" else None))
-            block = []
-    if block:
-        departments.append((block, None))
-    last = next((x for x in reversed(rows) if x.kind == "fund"), None)
+class Side:
+    """What a fund takes in, or what it spends: its departments, and the ways to read them."""
 
-    choices = []
-    for lines, total in departments:
-        # A row without an amount has blank cells, if the total is reached without it.
-        plain = [[Way(cost, a, ()) for cost, a in cells(x)] or [Way(0, Decimal(0), ())] for x in lines]
-        found = ways_to_reach(added(plain), total, numbered)[:MOST_WAYS] if total else []
-        choices.append(found or [Way(0, sum((o[0].spent for o in plain), Decimal(0)), tuple(o[0] for o in plain), Decimal(-1))])
-        if not found or found[0].cost > SURE:
-            wrong |= {x.page for x in lines} | ({total.page} if total else set())
-    ways = added(choices)
-    reached = ways_to_reach(ways, last, numbered) if last else []
-    best = (reached or ways)[0]
+    def __init__(self, rows: list[Row], numbered: bool):
+        self.rows, self.numbered = rows, numbered
+        self.departments: list[tuple[list[Row], Row | None]] = []
+        block: list[Row] = []
+        for x in rows:
+            if x.kind == "line":
+                block.append(x)
+            elif x.kind == "department" or block:
+                self.departments.append((block, x if x.kind == "department" else None))
+                block = []
+        if block:
+            self.departments.append((block, None))
+        self.last = next((x for x in reversed(rows) if x.kind == "fund"), None)
+        choices = []
+        for lines, total in self.departments:
+            # A row without an amount has blank cells, if the total is reached without it.
+            plain = [[Way(cost, a, ()) for cost, a in cells(x)] or [Way(0, Decimal(0), ())] for x in lines]
+            found = ways_to_reach(added(plain), total, numbered)[:MOST_WAYS] if total else []
+            choices.append(found or [Way(0, sum((o[0].spent for o in plain), Decimal(0)), tuple(o[0] for o in plain), Decimal(-1))])
+        ways = added(choices)
+        self.reached = ways_to_reach(ways, self.last, numbered) if self.last else []
+        self.best = (self.reached or ways)[0]
+        self.balanced = True
+        self.other_total = False  # whether the other side adds up to the same, and to its own total
 
-    side = []
-    for (lines, total), way in zip(departments, best.amounts):
-        function = Counter(x.function for x in (*([total] if total else []), *lines) if x.function).most_common(1)
-        made = []
-        for x, cell in zip(lines, way.amounts):
-            if not x.amounts:
-                (budget.blank if way.printed >= 0 else budget.unread).append((x.page, f"{x.function} {x.object} {x.label}"))
+    def agree(self, other: Side | None) -> None:
+        """A fund takes in what it spends. Where the likeliest readings of the two sides differ, the likeliest that are the same are taken."""
+        most = 2 * ROUNDING if self.numbered else 0
+        if not other:
+            return
+        self.other_total = bool(other.reached) and self.best.spent == other.best.spent
+        if abs(self.best.spent - other.best.spent) <= most:
+            return
+        both = [(a.cost + b.cost, n, m) for n, a in enumerate(self.reached) for m, b in enumerate(other.reached) if abs(a.spent - b.spent) <= most]
+        if both:
+            _, n, m = min(both)
+            self.reached, other.reached = self.reached[n:], other.reached[m:]
+            self.best, other.best = self.reached[0], other.reached[0]
+        else:
+            self.balanced = other.balanced = False
+
+    def add_to(self, budget: MunicipalBudget) -> set[int]:
+        """Adds the lines and the totals to the budget. Returns the pages that need a closer look."""
+        wrong: set[int] = set()
+        side: list[Line] = []
+        for (lines, total), way in zip(self.departments, self.best.amounts):
+            proven = total is not None and way.printed != -1
+            if not proven or way.cost > SURE or not self.balanced and len(self.departments) < 20:
+                wrong |= {x.page for x in lines} | ({total.page} if total else set())
+            function = next((f for f, _ in Counter(x.function for x in (*([total] if total else []), *lines) if x.function).most_common(1)), "")
+            made = []
+            for x, cell in zip(lines, way.amounts):
+                if not x.amounts:
+                    (budget.blank if proven else budget.unread).append((x.page, f"{x.function} {x.object} {x.label}"))
+                    continue
+                account = (x.object[:4], x.object[5:]) if x.side == "revenue" and self.numbered else (function if x.side == "expense" else "", x.object)
+                made.append(Line(x.page, x.fund, *account, _name(x.label), cell.spent, "", x.side, "" if self.numbered else _group(x)))
+            side += made
+            if not total:
+                budget.uncovered += [x for x in made if x.amount]
                 continue
-            account = (x.object[:4], x.object[5:]) if x.side == "revenue" and numbered else (function[0][0] if x.side == "expense" and function else "", x.object)
-            made.append(Line(x.page, x.fund, *account, _name(x.label), cell.spent, "", x.side, "" if numbered else _group(x)))
-        side += made
-        if not total:
-            budget.uncovered += [x for x in made if x.amount]
-            continue
-        spent = sum((x.amount for x in made), Decimal(0))
-        right = way.printed >= 0 or way.spent < 0
-        budget.totals.append(Total(total.page, f"department {function[0][0] if function else ''} of {total.fund}", way.printed if right else total.amounts[0] if total.amounts else Decimal(-1),
-                                   right, made[-1] if made else None, made, way.printed - spent if right else Decimal(0)))
-    budget.lines += side
-    if side:
-        name = f"fund {rows[0].fund}, {rows[0].side}"
-        amount = reached[0].printed if reached else last.amounts[0] if last and last.amounts else Decimal(-1)
-        budget.totals.append(Total(last.page if last else side[-1].page, name, amount, bool(reached), side[-1], side, amount - best.spent if reached else Decimal(0)))
-        if not reached or reached[0].cost > SURE + sum(w.cost for w in best.amounts):
+            printed = way.printed if proven else total.amounts[0] if total.amounts else Decimal(-1)
+            budget.totals.append(Total(total.page, f"department {function} of {total.fund}".replace("  ", " "), printed, proven, made[-1] if made else None, made,
+                                       printed - sum((x.amount for x in made), Decimal(0)) if proven else Decimal(0)))
+        budget.lines += side
+        if not side:
+            return wrong
+        # A total of the fund that cannot be made out is no loss where the other side has the same amount, and its total.
+        proven = self.reached or self.other_total
+        printed = self.reached[0].printed if self.reached else self.best.spent if proven else self.last.amounts[0] if self.last and self.last.amounts else Decimal(-1)
+        budget.totals.append(Total(self.last.page if self.last else side[-1].page, f"fund {self.rows[0].fund}, {self.rows[0].side}", printed, bool(proven), side[-1], side,
+                                   printed - self.best.spent if proven else Decimal(0)))
+        if not self.reached or self.reached[0].cost > SURE + sum(w.cost for w in self.best.amounts):
             wrong.add(budget.totals[-1].page)
-    return wrong
+        return wrong
 
 
 def _name(text: str) -> str:
