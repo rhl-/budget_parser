@@ -4,7 +4,7 @@ import pymupdf
 
 from westchester_budgets import municipal_pdf
 from westchester_budgets.books import town_of_yorktown as book
-from westchester_budgets.books.town_of_yorktown import Row, dollars, fewest_changes, mend_accounts, mend_codes, money, most_read, parse_page, settle
+from westchester_budgets.books.town_of_yorktown import Row, add_up, dollars, fewest_changes, mend_accounts, mend_codes, misreadings, money, most_read, parse_page, settle
 
 
 def line(code, amount, label="SUPPLIES", y=100.0, **more):
@@ -82,10 +82,10 @@ def test_rows_of_a_scanned_page():
 
 def test_another_reading_counts_only_where_the_total_then_matches():
     rows = [line(("A", "1010", "0401"), 4500, y=100), line(("A", "1010", "0402"), 200, y=110), total("Total Dept 1010", 1700)]
-    settle(rows, lambda row: {Decimal(1500)} if row.y == 100 else {Decimal(900)} if row.y == 110 else set())
+    settle(rows, lambda row: [Decimal(1500)] if row.y == 100 else [Decimal(900)] if row.y == 110 else [])
     assert [r.amount for r in rows] == [1500, 200, 1700]
     rows = [line(("A", "1010", "0401"), 4600), total("Total Dept 1010", 1700)]
-    settle(rows, lambda row: {Decimal(1500)} if row.code else set())
+    settle(rows, lambda row: [Decimal(1500)] if row.code else [])
     assert [r.amount for r in rows] == [4600, 1700]
 
 
@@ -112,3 +112,20 @@ def test_an_account_out_of_order_takes_the_number_its_name_has_elsewhere():
     rows += [line(("A", "1030", "0810"), 1, "MEDICAL"), line(("A", "1030", "08114"), 1, "DENTAL INSURANCE"), line(("A", "1030", "0812"), 1, "VISION")]
     mend_accounts(rows)
     assert rows[3].code == ("A", "1030", "0811")
+
+
+def test_specks_before_an_amount_are_no_digit():
+    assert Decimal("1750") in misreadings(Decimal("24750"), 2)
+    assert misreadings(Decimal("250"), 1) == {Decimal("250")}
+    rows = [line(("A", "1010", "0401"), 24750, others=[Decimal(1750)] * 3, change=Decimal(0)), total("Total Dept 1010", 1750)]
+    settle(rows, lambda row: [])
+    assert rows[0].amount == 1750
+
+
+def test_a_department_that_does_not_add_up_is_not_hidden_by_the_grand_total():
+    rows = [line(("A", "1010", "0401"), 300), total("Total Dept 1010", 200), total("Grand Total", 200),
+            line(("A", "0000", "1001"), 200), total("Total Dept 0000", -200), total("Grand Total", -200)]
+    budget = municipal_pdf.MunicipalBudget("kvs-scan", "2031", scanned=True)
+    add_up(budget, rows)
+    assert [t.matches for t in budget.totals] == [False, False, True, True, False]
+    assert budget.problems()

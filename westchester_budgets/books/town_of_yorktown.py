@@ -35,13 +35,14 @@ FROM_THE_NEXT = "the {} budget is also read from this book, which prints it besi
 
 
 def read(path: Path, year: str, scan: Path | None) -> MunicipalBudget | None:
-    book = Scan(path, scan) if scan else None
-    def column(which: str, of: str):
-        return book.budget(which, of) if book else municipal_pdf.read(path, of, ORIGINAL if which == "Original" else KVS)
-    budget, before = column("FINAL", year), str(int(year) - 1)
-    if budget is None or book and not book.pages:
+    book, before = Scan(path, scan) if scan else None, str(int(year) - 1)
+    if book and not book.pages:
         return None
-    if not any(x.amount for x in budget.lines):
+
+    def column(heading: str, of: str) -> MunicipalBudget | None:
+        return book.budget(heading, of) if book else municipal_pdf.read(path, of, ORIGINAL if heading == "Original" else KVS)
+    budget = None if book and book.is_empty("FINAL") else column("FINAL", year)
+    if budget is None or not any(x.amount for x in budget.lines):
         budget = column("Original", before)
         budget.remarks.append(OF_THE_YEAR_BEFORE.format(year, before))
     elif before in ONLY_PRELIMINARY and not (past := column("Original", before)).problems() and past.lines:
@@ -57,7 +58,8 @@ ACCOUNT = re.compile(r"\d{4}(\.\d{4})?")
 LETTERS = str.maketrans("$§5¥1086&4", "SSSYIOBGAA")  # what the letter of a fund can be taken for
 CENTS = re.compile(r"(\(?)[^\d(]*(\d{1,3}(?:[.,:; ]?\d{3})*)[.,:;-](\d\d)\W*")
 DEPARTMENT = re.compile(r"^Dept ?(\d{4})\b\W*(.*)")
-DEPARTMENT_TOTAL = re.compile(r"^\W*Tota[l1!] ?Dept\D?(\d{4})\b")
+DEPARTMENT_TOTAL = re.compile(r"^\W*T[a-z]{2,3}[l1!]? ?D.pt\D?(\d{4})(?!\d)")
+TOTAL = re.compile(r"\W*(Tota[l1!]|T[a-z]{2,3}[l1!]? ?D.pt|Grand)")
 WAYS = ((400, True, 5), (300, True, 8), (600, True, 5), (240, True, 8), (400, False, 5))  # how a column is read again: at which size, whether without ruled lines, and with what margin
 WIDTH = 46  # points a column takes
 NEAR = 12  # points an amount may stand off the edge of its column
@@ -76,11 +78,12 @@ class Row:
     others: list[Decimal] = field(default_factory=list)  # every amount of the row
     change: Decimal | None = None  # percent, from the original budget of the year before to the new one, as the last column prints it
 
-    def fits(self, amount: Decimal) -> bool:
-        """Whether an amount, with another one of its row, makes the percentage printed there."""
-        return self.change is not None and any(
-            abs((new - old) / old * 100 - self.change) < Decimal("0.011")
-            for other in self.others for old, new in ((amount, other), (other, amount)) if old)
+    def fits(self, amount: Decimal) -> int:
+        """With how many other amounts of its row an amount makes the percentage printed there. The same misreading can happen twice."""
+        def percent(old, new):
+            return (new - old) / old * 100 if old else 0 if not new else None
+        return 0 if self.change is None else sum(any(
+            (p := percent(*pair)) is not None and abs(p - self.change) < Decimal("0.011") for pair in ((amount, other), (other, amount))) for other in self.others)
 
 
 def money(text: str) -> Decimal | None:
@@ -127,7 +130,7 @@ def parse_page(rows: list[list[tuple]], number: int, right: float) -> list[Row]:
         label = re.sub(r"(?<=\.\d{3}),(?=\d )|(?<=[A-Z]\.\d\d)\.(?=\d\d\.)", "", text_of(row[:first]))
         amounts = [(x1, y, v) for _, x1, text, y in row[first:] if (v := money(text)) is not None]
         m = CODE.match(label)
-        total = re.match(r"\W*(Tota[l1!]|Grand)", label)
+        total = re.match(TOTAL, label)
         if not (m and amounts) and not total:  # the years over the columns look like an account too
             if (named := DEPARTMENT.match(label)) or not amounts and label:
                 out.append(Row(number, 0, 0, right, label, None, ("Dept", named[1], named[2]) if named else None))
@@ -137,7 +140,7 @@ def parse_page(rows: list[list[tuple]], number: int, right: float) -> list[Row]:
         near = min(amounts, key=lambda a: abs(a[0] - right), default=(x, y, None))
         code = (m[1].upper().translate(LETTERS), m[2], m[3] + (f".{m[4]}" if m[4] else "")) if m else None
         out.append(Row(number, near[1], y, right, label[m.end():].strip() if m else label, dollars(here[0]) if len(here) == 1 else None, code,
-                       [v for *_, v in amounts], Decimal(printed[1]) if (printed := re.search(r"(-?\d+\.\d\d)%", text_of(row[-3:]))) else None))
+                       [v for *_, v in amounts], Decimal(f"{printed[1]}.{printed[2]}") if (printed := re.search(r"(-?\d+)[.:](\d\d)%", text_of(row[-3:]))) else None))
     return out
 
 
@@ -157,6 +160,11 @@ class Scan:
             return []
         return [r for n, rows in self.pages for r in parse_page(rows, n, edges[n] or usual[len(usual) // 2])]
 
+    def is_empty(self, heading: str) -> bool:
+        """Whether a column holds nothing but blanks and zeros, some of which are misread."""
+        amounts = [r.amount for r in self.rows(heading) if r.code and r.code[0] != "Dept" or r.amount is not None]
+        return sum(bool(a) for a in amounts) < len(amounts) / 10
+
     def budget(self, heading: str, year: str) -> MunicipalBudget:
         rows = self.rows(heading)
         budget = MunicipalBudget("kvs-scan", year, scanned=True, looked_twice=True)
@@ -171,13 +179,13 @@ class Scan:
         add_up(budget, rows)
         return budget
 
-    def again(self, row: Row) -> set[Decimal]:
+    def again(self, row: Row) -> list[Decimal]:
         """What other readings of its column make of one cell."""
         key = (row.page, round(row.right))
         if key not in self.cells:
             self.cells[key] = [(y, dollars(amount)) for way in WAYS for y, text in self._column(row.page, row.right - WIDTH, row.right, *way, "0123456789.,()")
                                if (amount := money(text)) is not None]
-        return {amount for y, amount in self.cells[key] if abs(y - row.y) < 4}
+        return [amount for y, amount in self.cells[key] if abs(y - row.y) < 4]
 
     def code_again(self, row: Row) -> list[tuple[str, str]]:
         """What other readings of the account codes make of one of them, without the letters of the fund."""
@@ -216,14 +224,14 @@ def level(row: Row) -> int:
     """0 for an account, more for a total: a group's is part of its department's, which is part of the grand total."""
     if row.code:
         return 0
-    return next((n for n, name in ((1, r"Group"), (2, r"Dept"), (3, r"Fund")) if re.search(rf"\b{name}", row.label[:14])), 4)
+    return next((n for n, name in ((1, r"Group"), (2, r"D.pt"), (3, r"Fund")) if re.search(name, row.label[:14])), 4)
 
 
 def blocks(rows: list[Row]):
     """(rows added up, their total), with the departments' totals standing for their lines in the grand totals."""
     stack: list[Row] = []
     for row in rows:
-        if row.code and row.code[0] == "Dept" or not row.code and not re.match(r"\W*(Tota[l1!]|Grand)", row.label):
+        if row.code and row.code[0] == "Dept" or not row.code and not re.match(TOTAL, row.label):
             continue
         parts = []
         if height := level(row):
@@ -243,25 +251,32 @@ def settle(rows: list[Row], again) -> None:
         if adds_up(parts, total):
             continue
         cells = [*(p for p in parts if not level(p)), total]
-        choices = {i: again(c) - {c.amount} for i, c in enumerate(cells)}
+        readings = [Counter([c.amount] * (c.amount is not None) + again(c)) for c in cells]
         fixed = sum((abs(p.amount or 0) for p in parts if level(p)), Decimal(0))
-        change = fewest_changes([c.amount for c in cells], choices, fixed, lambda i, amount: cells[i].fits(amount))
-        if change is None:  # in some of these scans every reading takes a 1 in front for a 4 or a 7
-            choices = {i: found | {one for a in (cells[i].amount, *found) if a is not None and (one := with_a_one(a)) != a} - {cells[i].amount}
-                       for i, found in choices.items()}
-            amounts = [c.amount for c in cells]
-            for i, cell in enumerate(cells):  # one that its row's percentage speaks for comes first, if the total then agrees
-                if (amounts[i] is None or not cell.fits(amounts[i])) and len(fitting := [a for a in choices[i] if cell.fits(a)]) == 1:
-                    amounts[i] = fitting[0]
-            change = fewest_changes(amounts, choices, fixed, lambda i, amount: cells[i].fits(amount))
+        first = [c.amount for c in cells]
+        voted = [found.most_common(1)[0][0] if found else None for found in readings]
+        change = None
+        for guess in (0, 1, 2):  # what was read, and then what it may have been taken for
+            choices = [set(found) | {b for a in found for b in misreadings(a, guess)} for found in readings]
+            # The percentage on its row speaks for one of them.
+            proven = [max(found, key=lambda a: (c.fits(a), of[a]), default=None) for c, found, of in zip(cells, choices, readings)]
+            for amounts in (first, voted, proven):
+                change = fewest_changes(amounts, {i: found - {amounts[i]} for i, found in enumerate(choices)}, fixed, lambda i, amount: cells[i].fits(amount) > cells[i].fits(amounts[i] or 0))
+                if change is not None:
+                    change = dict(enumerate(amounts)) | change
+                    break
             if change is not None:
-                change = dict(enumerate(amounts)) | change
+                break
         for i, amount in (change or {}).items():
             cells[i].amount = amount
 
 
-def with_a_one(amount: Decimal) -> Decimal:
-    return Decimal(re.sub(r"^(-?)[47](?=\d)", r"\g<1>1", str(amount)))
+def misreadings(amount: Decimal, how: int) -> set[Decimal]:
+    """What an amount may really be: a 1 in front is taken for a 4 or a 7 (1), and specks before it for a digit (2)."""
+    text = str(abs(amount))
+    likely = {text, text[1:]} if how == 2 and re.match(r"\d[1-9]\d", text) else {text}
+    sign = -1 if amount < 0 else 1
+    return {sign * Decimal(t) for t in likely | {re.sub(r"^[47](?=\d)", "1", t) for t in likely if how}}
 
 
 def adds_up(parts: list[Row], total: Row) -> bool:
@@ -358,6 +373,13 @@ def add_up(budget: MunicipalBudget, rows: list[Row]) -> None:
                 budget.lines.append(line)
         lines = [x for p in parts for x in made.get(id(p), [])]
         made[id(total)] = lines
-        budget.totals.append(Total(total.page, total.label, total.amount or Decimal(0), adds_up(parts, total), lines[-1] if lines else None, lines))
+        budget.totals.append(Total(total.page, total.label, total.amount or Decimal(0), False, lines[-1] if lines else None, lines))
+        # The totals it adds up, and the lines under them too: a wrong one must not hide behind a right one.
+        budget.totals[-1].matches = adds_up(parts, total) and abs(sum(x.amount for x in lines)) == abs(total.amount)
+    for fund in dict.fromkeys(x.fund for x in budget.lines):
+        spent, raised = ([x for x in budget.lines if x.fund == fund and x.side == side] for side in ("expense", "revenue"))
+        amount = sum(x.amount for x in spent)
+        budget.totals.append(Total(raised[-1].page if raised else 0, f"fund {fund}, whose revenue must equal its spending", amount,
+                                   amount == sum(x.amount for x in raised), (raised or spent)[-1], raised))
     covered = {id(x) for t in budget.totals for x in t.lines}
     budget.uncovered = [x for x in budget.lines if id(x) not in covered]
