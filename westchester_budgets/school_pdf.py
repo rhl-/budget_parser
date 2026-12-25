@@ -57,6 +57,7 @@ class SchoolBudget:
     skipped: list[int] = field(default_factory=list)
     columns: Counter = field(default_factory=Counter)
     stated: Decimal | None = None  # the total printed in the book, for a district that reports no budget to the state
+    remarks: list[str] = field(default_factory=list)  # what a reader of the page should know about this book
 
     @property
     def total(self) -> Decimal:
@@ -80,7 +81,7 @@ class SchoolBudget:
         sums: dict[str, Decimal] = {}
         for x in self.lines:
             sums[x.function] = sums.get(x.function, Decimal(0)) + x.amount
-        return [f"function {f}: lines add up to {sums[f]:,.0f}, printed as {', '.join(f'{v:,.0f}' for v in sorted(amounts))}"
+        return self.remarks + [f"function {f}: lines add up to {sums[f]:,.0f}, printed as {', '.join(f'{v:,.0f}' for v in sorted(amounts))}"
                 for f, amounts in sorted(self.printed.items())
                 if f in sums and any(x.object for x in self.lines if x.function == f) and all(abs(v - sums[f]) > ROUNDING for v in amounts)]
 

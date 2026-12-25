@@ -20,6 +20,7 @@ CODE = re.compile(r"(?P<function>[1-9]\d{3})(?:-(?P<object>\d{3})(?:-[\dA-Z]+)*)
 COLUMNS = 3  # this year's budget, last year's, and the change
 NEAR = 25  # how far an amount may end from the others in its column
 LEAST = 3  # rows that make a table
+SPANISH = re.compile(r"\b(?:de|del|y|para)\b", re.I)  # words that most Spanish names of accounts have
 
 
 def _amounts(row) -> list[float]:
@@ -79,4 +80,6 @@ def read(readings, year: str) -> dict[str, SchoolBudget]:
                     line.description += " " + " ".join(text for _, text in name)
             else:
                 above = []
+    if sum(bool(SPANISH.search(x.description)) for x in out[year].lines) > len(out[year].lines) / 4:
+        out[year].remarks.append("the names of the lines are in Spanish, because this is the district's Spanish booklet")
     return out if out[year].lines else {}

@@ -45,6 +45,7 @@ SCHOOL_CATEGORIES = (
     ("5", "Busing"),
     ("90", "Employee benefits"),
     ("97", "Debt payments"),
+    ("9900", "Debt payments and transfers"),  # a book that gives only one total for all of these
     ("", "Transfers and community programs"),
 )
 # State function codes mean the same in every city, town and village. The names follow the State
@@ -252,7 +253,7 @@ def school_budget(root: Path, place: str, documents: list[dict]) -> dict:
     return {
         **_compared(period, earlier), "document": documents[0], "total": totals[0], "past_total": totals[1:], "before_total": totals[1],
         "groups": with_bars(sorted(groups.values(), key=lambda g: -g["now"])), "sections": sections,
-        "changes": changes(sections, 6), "count": len(books[0]),
+        "changes": changes(sections, 6), "count": len(books[0]), "coded": books[0]["object"].fill_null("").ne("").mean() > 0.5,
     }
 
 
