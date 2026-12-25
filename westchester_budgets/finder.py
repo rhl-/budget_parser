@@ -166,10 +166,13 @@ class Browser:
         url = download_address(url)
         if not self.allowed(url):
             raise Refused("robots.txt")
-        return self._ask(url, limit)
+        parts = urllib.parse.urlsplit(url)
+        rules = self.robots[f"{parts.scheme}://{parts.netloc}"]
+        return self._ask(url, limit, float(rules.crawl_delay(USER_AGENT) or 0))
 
-    def _ask(self, url, limit):
-        time.sleep(max(0.0, self.last + self.wait - time.monotonic()))
+    def _ask(self, url, limit, pause=0.0):
+        """Ask once, after waiting as long as the site's rules want between two requests, and never less than our own wait."""
+        time.sleep(max(0.0, self.last + max(self.wait, pause) - time.monotonic()))
         request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html,application/pdf,*/*"})
         try:
             with urllib.request.urlopen(request, timeout=40) as response:

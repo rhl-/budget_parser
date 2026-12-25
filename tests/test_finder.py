@@ -95,3 +95,14 @@ def test_municipal_websites():
         {"type": "Village", "town_name": "Cortlandt", "village_name": "Croton-on-Hudson", "website": {"url": "http://b"}},
         {"type": "County", "website": {"url": "http://c"}},
     ]) == {"city-of-mount-vernon": "http://a", "village-of-croton-on-hudson": "http://b", "county-of-westchester": "http://c"}
+
+
+def test_waits_as_long_as_the_site_asks(town, monkeypatch):
+    home, _ = town
+    waits = []
+    monkeypatch.setattr(finder.time, "sleep", waits.append)
+    browser = finder.Browser(wait=1)
+    assert browser.allowed(home + "/finance")
+    browser.robots[home].parse(["User-agent: *", "Crawl-delay: 5", "Disallow: /private/"])
+    browser.get(home + "/finance")
+    assert 4 < waits[-1] <= 5
