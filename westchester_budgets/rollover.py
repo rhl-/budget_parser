@@ -2,7 +2,9 @@
 
 No government has to publish it, so this is an estimate. Last year's costs are split by what they pay for, and each part is
 raised by how its own price moves: raises and pension rates for pay, premiums for insurance, contracts for busing. The number
-of staff, students and routes stays where it was. Rates are the ones known when the budget was being written.
+of staff stays where it was. Busing, BOCES services and tuition also grow by the usual rise in need, which a district does not
+choose. Rates are the ones known when the budget was being written.
+
 The next budget, which no one has written yet, is estimated the same way from the rates that are out so far.
 
 Every part has a low, a middle and a high rate. The parts' errors are taken as independent, so the range of the whole is
@@ -31,6 +33,8 @@ FIXED_NEEDS = ("health", "busing", "tuition")  # costs that follow premiums, rou
 TEACHING = 0.75  # roughly the share of pay that goes to the professional staff whose numbers the state publishes
 AID_SURGE = {2022, 2023, 2024}  # the years in which the state phased in all of its school aid formula
 FIRST_MONEY = 2018  # the first year used to see how the money districts can count on usually moves
+NEED_YEARS = 5  # closed years, leaving out AT_REST, that show how fast need has been growing
+UNSETTLED = 0.75  # points a new teachers' contract can add over the last raise: what Hastings-on-Hudson's did in 2025
 FRESH = 18  # months after which a debt schedule is too old to use
 FEWEST_UNIONS = 3
 AT_REST = {2020, 2021, 2022}  # years in which closed schools, or their reopening, moved busing
@@ -232,6 +236,13 @@ class Rollover:
         total = sum(p for _, p, _ in found) / len(found) * dates
         return total, found[0][2]
 
+    def last_raise(self, place: str | None, start: date) -> tuple[float, str] | None:
+        """The teachers' raise of the newest year before `start`, if it is no more than three years old."""
+        for back in range(1, 4):
+            if place and (found := self.raise_in(place, "teachers", start.replace(year=start.year - back), date(start.year - back + 1, 6, 30))):
+                return found
+        return None
+
     def typical(self, group: str, start: date, end: date) -> float | None:
         """The middle raise among the unions of a kind that have one for the year."""
         found = [r[0] for (place, g) in self.raises if g == group and (r := self.raise_in(place, g, start, end))]
@@ -258,6 +269,10 @@ class Rollover:
             raise_, source = known
             told = " in the school boards association's summary" if source in self.summaries else " in their contract"
             why = f"teachers' raise of {raise_:g}%{told}, and yearly pay steps"
+        elif typical is not None and (last := self.last_raise(place, span[0])) and last[0] >= typical:
+            # Districts that have been paying more than the middle raise have gone on doing so, and those below it catch up.
+            raise_, source = last
+            why = f"no teachers' raise is on file for this year, so their last one, {raise_:g}%, and yearly pay steps"
         elif typical is not None:
             raise_, source, why = typical, "wpsba", f"the middle raise of other districts' teachers, {typical:g}%, mostly from the school boards association's summary, and yearly pay steps"
         else:
@@ -266,7 +281,7 @@ class Rollover:
         step = self.step(code or self.places[place]["beds_code"][:6], year)
         # Newer staff on lower pay replace those who leave, which over the years cancels the steps. So the cost is between
         # the raise alone and the raise with every step, and the middle is halfway.
-        return Rate(raise_, raise_ + step / 2, raise_ + step, f"{why} worth {step:.1f}% if nobody leaves", source)
+        return Rate(raise_, raise_ + step / 2, raise_ + step + (0 if known else UNSETTLED), f"{why} worth {step:.1f}% if nobody leaves", source)
 
     def premium(self, start: date, months: int, written: date) -> tuple[float, float]:
         """(change in the average state plan premium over a budget year, share of the year whose rate was not out yet)."""
@@ -340,6 +355,24 @@ class Rollover:
             self._growths[key] = sorted(over)[int(len(over) * 0.9)]
         return self._growths[key]
 
+    def need(self, cost: str, year: int) -> float:
+        """How much faster than inflation the state's districts together had been spending more on busing or on tuition and BOCES,
+        in points a year. More students needing them is not a choice of the district, so it is part of what today's budget leads to."""
+        key = "need", cost, year
+        if key not in self._growths:
+            found = []
+            for y in [y for y in range(year - 2, 2012, -1) if y not in AT_REST][:NEED_YEARS]:
+                pairs = [(d[y].get(cost, 0), d[y - 1][cost]) for d in self.state.values()
+                         if y in d and y - 1 in d and d[y - 1].get(cost, 0) > 0.01 * sum(d[y - 1].values())]
+                if pairs:
+                    found.append((sum(a for a, _ in pairs) / sum(b for _, b in pairs) - 1) * 100 - self.inflation(y - 1))
+            self._growths[key] = max(0, sum(found) / len(found)) if found else 0
+        return self._growths[key]
+
+    @staticmethod
+    def needing(more: float) -> str:
+        return f", and {more:.1f} points for the usual growth in need across the state" if round(more, 1) else ""
+
     def charter(self, place: str | None, year: int) -> Rate:
         """The state moves a district's charter rate by the average growth of its own running costs over three years."""
         years = self.state.get((self.places[place]["beds_code"] if place else "")[:6], {})
@@ -375,11 +408,16 @@ class Rollover:
         if part == "workers_comp":
             return Rate(-8, 0, 10, "charges have stayed about flat", "accounts")
         if part == "busing":
-            return Rate(0, prices, prices + self.bus_jump(year), "inflation, which limits a bus contract that is extended. A new contract can cost far more", "busing")
+            more = self.need("busing", year)
+            return Rate(0, prices + more, prices + max(more, self.bus_jump(year)),
+                        f"inflation, which limits a bus contract that is extended{self.needing(more)}. A new contract can cost far more", "busing")
         if part in ("boces", "tuition"):
-            return Rate(2, 3, 5 if part == "boces" else 4.3, "usual yearly change", "accounts")
+            more = self.need("tuition", year)
+            middle = max(3, prices + more)
+            return Rate(2, middle, middle + (2 if part == "boces" else 1.3), f"inflation{self.needing(more)}", "accounts")
         if part == "charter":
-            return self.charter(place, year)
+            rate, more = self.charter(place, year), self.need("tuition", year)
+            return Rate(rate.low, rate.middle + more, rate.high + more, rate.why + self.needing(more), rate.source)
         if part == "insurance":
             return self.school_insurance(place, year)
         if part == "plant":
@@ -593,11 +631,13 @@ class Rollover:
 
     def spending_test(self) -> dict:
         """The growth we would have estimated beside what each district's spending did a year later, corrected for the change
-        in its staff. Debt and transfers are left out. Real spending also moves with choices, so a miss is not all ours."""
+        in its staff. Debt and transfers are left out, and so are the years when schools closed and reopened. Real spending also moves with choices, so a miss is not all ours."""
         misses = []
         for place, code in ((p, c) for c, p in self.by_code.items() if p in self.cards):
             for year in range(FIRST_SCHOOL, max(self.spent[place], default=0) + 1):
                 estimate, now, before = self.school(place, year), self.spent[place].get(year), self.spent[place].get(year - 1)
+                if year in AT_REST:
+                    continue
                 staff = self.staff[code].get(year, 0) / (self.staff[code].get(year - 1) or 1)
                 if not (estimate and now and before) or abs(staff - 1) > 0.15:  # a bigger change is a change in reporting
                     continue
