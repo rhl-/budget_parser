@@ -570,9 +570,13 @@ class Rollover:
             spent, budget = sum(self.spent[place][closed].values()), self.cards[place][closed]["budget"]
             if spent > budget * (1 + OVERSPENT / 100):
                 over = {"year": Period.ending(closed, 6).fy, "end": closed, "spent": spent, "more": spent - budget}
-        stated = [{"year": Period.ending(int(r["budget_year"][:4]) + 1, 6).fy, "gap": float(r["gap"]) if r["gap"] else None, "gap_high": float(r["gap_high"]) if r["gap_high"] else None, "news": r["kind"] == "news",
+        stated = [{"year": Period.ending(int(r["budget_year"][:4]) + 1, 6).fy, "gap": float(r["gap"]) if r["gap"] else None, "note": r["note"], "news": r["kind"] == "news",
                    "percent": float(r["rollover_percent"]) if r["rollover_percent"] else None, "link": r["source"]}
                   for r in self.stated if r["place"] == place and (r["gap"] or r["rollover_percent"])]
+        ranges = {y["year"]: y["rise"] for y in years}
+        for s in stated:  # say where the district's own figure falls against ours, above all when ours missed
+            ours = ranges.get(s["year"]) if s["percent"] is not None else None
+            s["against"] = None if not ours else "above" if s["percent"] > ours["high"] else "below" if s["percent"] < ours["low"] else "inside"
         return {"years": years[::-1], "last": years[-1], "rows": self._rows(years[-1]["estimate"].parts), "over": over, "stated": stated}
 
     def municipal_page(self, place: str) -> dict | None:
