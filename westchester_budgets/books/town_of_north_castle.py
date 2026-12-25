@@ -6,7 +6,7 @@ Since 2024 an account is a long number, and the adopted amounts are the last col
     A00-1010-0110-0000-0000  SALARIES           $72,544  $72,544  $72,544  $64,174  $72,544  $72,544  $72,544
                              Total:             $87,555  $88,896  $87,862  $80,288  $89,016  $89,016  $89,020
 
-Up to 2023 accounts have only a name, and money coming in is totaled as a negative amount:
+From 2016 to 2023 accounts have only a name, and money coming in is totaled as a negative amount:
 
     Dept 7110      PARKS
     WORKERS COMPENSATION....   29,105.75  23,121.67  16,864.28  18,880.16  24,236.16  22,485.03  22,485.03  22,485.03  -7.23%
@@ -22,7 +22,10 @@ with as little change as possible to what most readings say.
 from __future__ import annotations
 
 import copy
+import math
+import os
 import re
+import subprocess
 from collections import Counter
 from dataclasses import dataclass, field
 from decimal import Decimal
@@ -35,10 +38,10 @@ from .. import scans
 from ..municipal_pdf import GROUPED, OTHER_REVENUE, ROUNDING, Line, MunicipalBudget, Total, _straighten, parse_amount
 
 FIGURES = r"((?:[\dOoQCDIl] ?){4})"
-NUMBER = re.compile(rf"^[^\w$]?([\w$./]{{1,5}}) ?- ?{FIGURES}- ?{FIGURES}- ?{FIGURES}- ?[\dOoQCDIl ]{{3,5}}(?:\W+|$)(.*)$")
+NUMBER = re.compile(rf"^[^A-Za-z0-9$]{{0,3}}([\w$./]{{1,5}}) ?- ?{FIGURES}- ?{FIGURES}- ?{FIGURES}- ?[\dOoQCDIl ]{{3,5}}(?:\W+|$)(.*)$")
 SECTION = re.compile(r"^(?P<fund>[A-Z].*\S) ?- ?(?P<side>Rev|Exp)\w*\W*$")
 FUND_TOTAL = re.compile(r"\b(Revenue|Expenditur\w*)\W*$")
-HEADING = re.compile(r"^(?P<name>[A-Z].*?) *\((?P<function>\d{4})\)$")
+HEADING = re.compile(r"^\W*(?P<name>[A-Z].*?) *\((?P<function>\d{4})\)\W*$")
 FUND = re.compile(r"^\W*Fund ?d?(?P<code>[A-Z$][A-Za-z0-9$]{0,3})(?!\S)(?P<name>.*)$")
 DEPARTMENT = re.compile(r"^\W*Dept ?(?P<function>\S{4})(?!\S) ?(?P<name>.*)$")
 TOTAL = re.compile(r"^\W*Tota\S? ?(?P<what>Dept|Fund)\b ?(?P<code>[A-Z0-9]*)")
@@ -46,7 +49,9 @@ DOLLARS, CENTS = re.compile(r"^\W*\$\W?(\d|[OoS]\W*$)"), re.compile(r"\d[.,]\d\d
 DISTRICT = re.compile(r"S[SWLMF]\d|S1B|[A-R]{1,2}")  # sewer, water, light, ambulance and fire districts, or one of the town's own funds
 KINDS = {"SEWER": "SS", "WATER": "SW", "STREET": "SL", "AMBULANCE": "SM", "FIRE": "SF"}
 WHOLE = re.compile(r"\(?\$?\d{1,3}(,\d{3})+(\.\d\d)?\)?")
-NEAR = 12  # a heading and its amounts end this close to the same place
+NEAR = 18  # a heading and its amounts end this close to the same place
+BOX = 0.4  # inches; a dotted line this long is a rule
+BOXED = ((300, "boxed"), (400, "boxed"), (240, "boxed"))  # ways of reading pages with a box around every row
 MOST_WAYS = 400  # of adding up a department or a fund that are kept
 SURE = 1  # what is changed more than this to reach a total is read again, for a closer look
 BENEFITS = re.compile(r"RETIREMENT|SOCIAL SECURITY|MTA TAX|WORKERS COMP|(HEALTH|DISABILITY) INS|DENTAL|UNEMPLOYMENT|MEDICARE|LIFE INS")
@@ -56,7 +61,7 @@ SOURCES = (  # the older books give revenue no codes, so its name decides on the
     (r"LIEU OF TAX|TAX PENALT|SPEC.*ASSESS", "Other property charges"), (r"^SALES TAX|HOTEL", "Sales and use taxes"),
     (r"FRANCHISE", "Other taxes"), (r"STATE AID|MORTGAGE TAX|PER CAPITA", "State aid"), (r"FEDERAL AID", "Federal aid"),
     (r"INTERFUND|TRANSFER", "Transfers from other funds"), (r"INTEREST EARN|RENTAL|LEASE|SALE OF|SALES$|FINES|RECOVER|REFUND|DONATION|UNCLASS|MISC|GIFT|AIM", OTHER_REVENUE),
-    (r"FEE|PERMIT|LICEN|CHARGE|METER|WATER|REC |CONCESSION|INSPECTION|REIMBURSE|REPAYMENT|PENALT|SERVICE", "Fees and charges"))
+    (r"FEE|TAX ADJUST|PERMIT|LICEN|CHARGE|METER|WATER|REC |CONCESSION|INSPECTION|REIMBURSE|REPAYMENT|PENALT|SERVICE", "Fees and charges"))
 
 
 def text_of(row) -> str:
@@ -100,7 +105,7 @@ def money(text: str) -> Decimal | None:
 
 def with_signs(rows: list[list[tuple]]) -> list[list[tuple]]:
     """In a report that prints a dollar sign on every amount, the first figure of one without it is the sign, misread."""
-    return [[(x0, x1, re.sub(r"^([-(]?)[58§](?=\d[\d,.]*\)?$)", r"\1$", t) if i > 1 else t) for i, (x0, x1, t) in enumerate(r)] for r in rows]
+    return [[(x0, x1, re.sub(r"^([-(]?)(?:[58§](?=\d[\d,.]*\)?$)|3(?=0$))", r"\1$", t) if i > 1 else t) for i, (x0, x1, t) in enumerate(r)] for r in rows]
 
 
 def split(row, like: re.Pattern) -> tuple[str, list[tuple[float, Decimal]]]:
@@ -136,17 +141,17 @@ def adopted_edge(rows, year: str) -> float | None:
     top = next((r for r in rows if text_of(r).startswith("Ledger")), None)
     if top is None:
         return None
-    pairs = [(b[1], b[2]) for a, b in zip(top, top[1:]) if a[2] == year]
+    pairs = [(b[1], b[2]) for a, b in zip(top, top[1:]) if a[2] == year and re.match(r"Ad|Re\w{3}", b[2])]
     if not pairs:
         return None
     edge, called = pairs[-1]
-    marked = any(w[2] == "Adopted" for r in rows[:4] for w in r)
-    return edge if re.match(r"Ad", called) or re.match(r"Re.uest", called) and marked else None
+    marked = any(re.fullmatch(r"Ad\w{3}[ea]d", w[2]) for r in rows[:4] for w in r)
+    return edge if called.startswith("Ad") or marked else None
 
 
 def fund_of(codes: list[str]) -> str:
     """The fund of a page, on which every account is in the same one. The general fund is printed as A00, the highway fund as DA0."""
-    code = Counter(re.sub(r"\W", "", c.replace("$", "S").replace("Q", "0")) for c in codes).most_common(1)[0][0]
+    code = Counter(re.sub(r"[\W_]", "", c.replace("$", "S").replace("Q", "0")) for c in codes).most_common(1)[0][0]
     return re.sub(r"(?<=[A-Z])[0O]+$", "", code)
 
 
@@ -163,7 +168,7 @@ def district(code: str, name: str) -> str:
 class Page:
     """What one reading of a page says: its rows, and the names of its departments."""
 
-    def __init__(self, number: int, rows: list[list[tuple]], year: str):
+    def __init__(self, number: int, rows: list[list[tuple]], year: str, edge: float | None = None):
         self.number, self.year = number, year
         self.rows: list[Row] = []
         self.names: dict[str, str] = {}
@@ -175,7 +180,7 @@ class Page:
         front = " ".join(texts[:9])
         if any(map(SECTION.match, texts[:12])) and any(map(NUMBER.match, texts)) or re.search(r"Line Item Report", front):
             self.style = "line-item-report"
-            self._numbered(with_signs(rows), texts)
+            self._numbered(with_signs(rows), texts, edge)
         elif re.search(r"Account Table: ?(REV|EXP)", front):
             self.style = "publication"
             self._named(rows, texts)
@@ -187,13 +192,13 @@ class Page:
         left = [a for x, a in amounts if self.edge and x < self.edge - NEAR][-1:]
         self.rows.append(Row(self.number, kind, fund, side, function, object_, label, here if len(here) == 1 else [], [abs(a) for a in left] if side == "revenue" and kind != "line" else left))
 
-    def _numbered(self, rows, texts) -> None:
-        """The reports with long account numbers, for 2024 and later."""
+    def _numbered(self, rows, texts, edge) -> None:
+        """The reports with long account numbers, for 2024 and later. A heading that cannot be read is where another reading of the page has it."""
         title = next(filter(None, map(SECTION.match, texts[:12])), None)
         accounts = [m[1] for t in texts if (m := NUMBER.match(t))]
         side = "revenue" if title and title["side"] == "Rev" else "expense" if title else ""
         fund = fund_of(accounts) if accounts else ""
-        self.edge = adopted_edge(rows, self.year)
+        self.edge = adopted_edge(rows, self.year) or edge
         for row in rows:
             label, amounts = split(row, DOLLARS)
             if m := NUMBER.match(label):
@@ -214,7 +219,9 @@ class Page:
         side = "revenue" if re.search(r"Account Table: ?REV", front) else "expense"
         top = next((i for i, t in enumerate(texts[:12]) if re.search(r"Description|(Actual ){3}", t)), 8)
         if (printed := re.search(r"Year: ?(20\d\d)", front)) is None or printed[1] == self.year:
-            self.edge = next((w[1] for r in rows[:top + 1] for w in r if w[2] == "ADOPTED"), None)
+            # The adopted amounts are the last ones on every page whose shaded headings can be read.
+            ends = sorted(a[-1][0] for r in rows[top + 1:] if len(a := split(r, CENTS)[1]) > 5)
+            self.edge = next((w[1] for r in rows[:top + 1] for w in r if w[2] == "ADOPTED"), ends[len(ends) // 2] if ends else None)
         fund, function, waiting, last = "", "", None, None
         alone = None  # the first row of a department
         for row, whole in zip(rows[top + 1:], texts[top + 1:]):
@@ -242,6 +249,7 @@ class Page:
                 self._add(*(waiting[:1] if waiting else ("department" if function else "fund",)), fund, side, function, "", waiting[1] if waiting else "Total", amounts)
                 waiting = None
             else:
+                label = re.sub(r"^\W*\d{4} (?=\W*[A-Z])", "", label)  # one year's report repeats the department before every name
                 self._add("line", fund, side, function, "", label, amounts)
                 last = self.rows[-1]
                 alone = last if (function and self.rows[-2:-1] and self.rows[-2].function != function or len(self.rows) == 1) and _name(label) == self.names.get(function) else None
@@ -251,14 +259,23 @@ def merged(readings: list[Page]) -> Page:
     """The page as the reading that made out the most of it has it, with the amounts and codes of the others beside its own."""
     best = max(readings, key=lambda p: sum(bool(x.amounts) for x in p.rows))
     same = [[x] for x in best.rows]
+    one = best.style == "line-item-report"  # the other reports can start a new fund in the middle of a page
+
+    def key(x: Row) -> tuple:
+        return x.kind, x.object, re.sub(r"[^A-Z]", "", x.label)[:5] if x.kind == "line" else ""
+
     for other in readings:
         if other is not best:
-            blocks = SequenceMatcher(None, *([(x.kind, x.object, re.sub(r"[^A-Z]", "", x.label)[:5] if x.kind == "line" else "") for x in p.rows] for p in (best, other)), autojunk=False)
-            for _, a, end, b, other_end in blocks.get_opcodes():
+            grown = []
+            for _, a, end, b, other_end in SequenceMatcher(None, [key(rows[0]) for rows in same], [key(x) for x in other.rows], autojunk=False).get_opcodes():
+                grown += same[a:end]
                 if end - a == other_end - b:  # the same rows, even where a name was read differently
-                    for i in range(end - a):
-                        if best.rows[a + i].kind == other.rows[b + i].kind:
-                            same[a + i].append(other.rows[b + i])
+                    for rows, x in zip(same[a:end], other.rows[b:other_end]):
+                        if rows[0].kind == x.kind:
+                            rows.append(x)
+                elif one and a == end:  # rows that only this reading has
+                    grown += [[x] for x in other.rows[b:other_end] if x.kind == "line" and x.amounts]
+            same = grown
 
     def usual(values) -> list:
         return [v for v, _ in Counter(v for v in values if v).most_common()] or [""]
@@ -267,10 +284,9 @@ def merged(readings: list[Page]) -> Page:
     for x in (x for rows in same for x in rows):
         x.function = x.function if x.function.isdigit() else ""  # one that cannot be made out still says that there is a department
     fund, side = (usual(getattr(p.rows[0], name) for p in readings if p.rows)[0] for name in ("fund", "side"))
-    one = best.style == "line-item-report"  # the other reports can start a new fund in the middle of a page
-    out.rows = [Row(x.page, x.kind, fund if one else usual(o.fund for o in rows)[0], side, *(usual(getattr(o, name) for o in rows)[0] for name in ("function", "object")),
-                    x.label, [a for a, _ in Counter(a for o in rows for a in o.amounts).most_common()],
-                    [a for o in rows for a in o.beside], usual(o.object for o in rows)) for x, rows in zip(best.rows, same)]
+    out.rows = [Row(rows[0].page, rows[0].kind, fund if one else usual(o.fund for o in rows)[0], side, *(usual(getattr(o, name) for o in rows)[0] for name in ("function", "object")),
+                    rows[0].label, [a for a, _ in Counter(a for o in rows for a in o.amounts).most_common()],
+                    [a for o in rows for a in o.beside], usual(o.object for o in rows)) for rows in same]
     for before, x, after in zip(out.rows, out.rows[1:], out.rows[2:]):  # accounts are in the order of their codes
         if before.function == x.function == after.function and before.object <= after.object and not before.object <= x.object <= after.object:
             x.object = next((c for c in x.codes if before.object <= c <= after.object), x.object)
@@ -443,14 +459,52 @@ def _group(row: Row) -> str:
     return next((g for pattern, g in SOURCES if re.search(pattern, row.label)), OTHER_REVENUE)
 
 
-def again(path: Path, scan: Path, numbers: set[int], dpi: int, wipe_rules: bool) -> dict[int, list[list[tuple]]]:
+def tilt(words: list[tuple]) -> float:
+    """How far a page lies at an angle: the slope that puts the most words at the same height."""
+    middles = [((w[1] + w[3]) / 2, w[0]) for w in words]
+
+    def tightness(slope: float) -> float:
+        heights = sorted(y - slope * x for y, x in middles)
+        return sum(max(0, 1 - b + a) for a, b in zip(heights, heights[1:]))
+    return max((n / 5000 for n in range(-125, 126)), key=lambda slope: (tightness(slope), -abs(slope)))
+
+
+def without_boxes(picture: pymupdf.Pixmap) -> bytes:
+    """The picture without the thin rules around every row, which come out of the scanner as dots and dashes."""
+    dark = bytes(255 if level < 200 else 0 for level in range(256))
+    width, stride, out = picture.width, picture.stride, bytearray(picture.samples)
+    shades = bytes(out).translate(dark)
+    rows = [int.from_bytes(shades[n * stride:n * stride + width], "big") for n in range(picture.height)]
+    run, least = re.compile(rb"(?:\xff+\x00{0,3}){3,}"), int(BOX * picture.xres)
+    for n in range(1, len(rows) - 1):
+        two = (rows[n] | rows[n + 1]).to_bytes(width, "big")  # a rule can step from one row to the next
+        for m in run.finditer(two) if two.count(255) > least / 2 else ():
+            if m.end() - m.start() >= least:
+                for near in range(max(n - 1, 0), min(n + 3, len(rows))):
+                    out[near * stride + m.start():near * stride + m.end()] = b"\xff" * (m.end() - m.start())
+    return b"P5 %d %d 255\n" % (width, picture.height) + bytes(out)
+
+
+def read_boxed(path: Path, scan: Path, number: int, dpi: int) -> bytes:
+    """One page as a PDF with its text, read from a picture that is turned upright and has no rules."""
+    with pymupdf.open(path) as doc, pymupdf.open(scan) as text:
+        turn = pymupdf.Matrix(dpi / 72, dpi / 72).prerotate(-math.degrees(math.atan(tilt(text[number].get_text("words")))))
+        picture = doc[number].get_pixmap(matrix=turn, colorspace="gray")
+        picture.set_dpi(dpi, dpi)
+        return subprocess.run(["tesseract", "-", "-", "--psm", "6", "--dpi", str(dpi), "-c", "textonly_pdf=1", "pdf"], input=without_boxes(picture),
+                              capture_output=True, check=True, env={**os.environ, "OMP_THREAD_LIMIT": "1"}, timeout=300).stdout
+
+
+def again(path: Path, scan: Path, numbers: set[int], way: tuple[int, bool | str]) -> dict[int, list[list[tuple]]]:
     """The rows of some pages in another way of reading them, which is kept in a file beside the scan's copy."""
-    kept = scan.with_name(f"{scan.stem}.{dpi}{'' if wipe_rules else '-ruled'}-pages.pdf")
+    boxed = way in BOXED
+    name = f"{way[0]}{'-boxed' if boxed else '' if way[1] else '-ruled'}"
+    kept = scan.with_name(f"{scan.stem}.{name}-pages.pdf")
     with pymupdf.open(kept) if kept.exists() else pymupdf.open() as book:
         have = [int(n) for n in (book.metadata.get("keywords") or "").split()]
         if missing := sorted(numbers - set(have)):
             for n in missing:
-                with pymupdf.open(stream=scans._read_page((path, n - 1), dpi, wipe_rules), filetype="pdf") as page:
+                with pymupdf.open(stream=read_boxed(path, scan, n - 1, way[0]) if boxed else scans._read_page((path, n - 1), *way), filetype="pdf") as page:
                     book.insert_pdf(page)
             have += missing
             book.set_metadata({"producer": scans.PRODUCER, "keywords": " ".join(map(str, have))})
@@ -466,13 +520,17 @@ def read(path, year: str, scan=None) -> MunicipalBudget | None:
         return None
     with pymupdf.open(scan) as doc:
         readings = {n: [Page(n, rows_of(p), year)] for n, p in enumerate(doc, 1)}
-    if sum(bool(r[0].style) for r in readings.values()) < 20:
+    tables = sum(bool(r[0].style) for r in readings.values())
+    if tables < 20:
         return None
-    for way in (None, *scans.SECOND):
-        if way:
-            for n, rows in again(Path(path), Path(scan), wrong, *way).items():
-                readings[n].append(Page(n, rows, year))
-        budget, wrong = add_up([merged(r) for r in readings.values()], year)
+    budget, wrong = add_up([merged(r) for r in readings.values()], year)
+    # Where most of the pages are wrong, boxes around the rows are the trouble, and the first reading of them is no help.
+    boxed = len(wrong) > 0.8 * tables
+    for way in BOXED if boxed else scans.SECOND:
         if not wrong:
             break
+        for n, rows in again(Path(path), Path(scan), wrong, way).items():
+            before = [] if way == BOXED[0] else readings[n]
+            readings[n] = [*before, Page(n, rows, year, next((p.edge for p in before if p.edge), None))]
+        budget, wrong = add_up([merged(r) for r in readings.values()], year)
     return budget
