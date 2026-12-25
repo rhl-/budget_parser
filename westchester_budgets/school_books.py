@@ -93,11 +93,23 @@ def year_before(year: str) -> str:
     return f"{int(year[:4]) - 1}-{year[2:4]}"
 
 
+def _as_printed(filed: dict[str, int], functions) -> dict[str, int]:
+    """The report's functions, added up where a book prints several as one: "1420-1480", or "2110+2280"."""
+    several = {f: [part.split("-") for part in f.split("+")] for f in functions if len(f) > 4}
+    out: dict[str, int] = {}
+    for function, amount in filed.items():
+        name = function if function in functions else next(
+            (f for f, parts in several.items() if any(p[0] <= function <= p[-1] for p in parts)), function)
+        out[name] = out.get(name, 0) + amount
+    return out
+
+
 def against_st3(budget: school_pdf.SchoolBudget, filed: dict[str, int]) -> dict:
     """How a book's column of actual spending compares with the ST-3 report, function by function."""
     sums: dict[str, int] = {}
     for x in budget.lines:
         sums[x.function] = sums.get(x.function, 0) + x.amount
+    filed = _as_printed(filed, sums)
     book, state = sum(sums.values()), sum(filed.values())
     off = {f: plain(sums.get(f, 0) - filed.get(f, 0)) for f in sums | filed if abs(sums.get(f, 0) - filed.get(f, 0)) > ST3_ROUNDING}
     agree = sum(v for f, v in filed.items() if f not in off)
