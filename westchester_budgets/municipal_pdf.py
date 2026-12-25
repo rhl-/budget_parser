@@ -40,7 +40,7 @@ STAGE = re.compile(r"\b(adopt|dopted|adpt|adopted|final|budget)\b", re.I)
 OTHER_STAGE = re.compile(
     r"actual|revised|request|tentative|recommend|propos|manager|prelim|amended|adjusted|"
     r"original|projected|ytd|to date|varian|change|incr|decr|delta|%|\bvs\b|\bvar\b", re.I)
-FURNITURE = re.compile(r"Prepared|Fiscal Year:|Alt\. Sort|Report Date|FYE |FINAL BUDGET -", re.I)
+FURNITURE = re.compile(r"Prepared|Fiscal Year:|Alt\. Sort|Report Date|FYE |FINAL BUDGET -|^VILLAGE OF [A-Z ]+ 20\d\d-20\d\d BUDGET$", re.I)
 DEPARTMENT = re.compile(r"^(?:Dept |[A-Z]{1,2} ?)(?P<function>\d{4})(?: -)? (?P<name>[A-Z].*)$")
 TOTAL = re.compile(r"\btotals?\b", re.I)
 COLUMN_NAME = re.compile(r"\b(?:actuals?|budget|adopted|revised|original)\b", re.I)
@@ -64,6 +64,7 @@ class Style:
     wraps: bool = False  # amounts can print a row, or a page, below their account code
     uncoded: str = r"(?!)"  # lines printed with no account code
     inherit: str = r"(?!)"  # an object, such as ".110 Stipend", that belongs to the account code printed above it
+    adopted: str = r"(?!)"  # the heading of the adopted column on pages where it does not name the budget year; it stands where it did on the page before
 
 
 STYLES = (
@@ -677,6 +678,9 @@ def read(path: str | Path | bytes, year: str, style: Style | None = None) -> Mun
                     column = (left + 3, *rest)
                 elif (same := adopted_column(rows, ANY_YEAR, code)) and abs(same[1] - last[1][1]) < 8:
                     column = same  # the year is only in the title of the page before
+            if column is None and last and adopted_column(rows, ANY_YEAR, code, re.compile(style.adopted)):
+                left, *rest = last[1]
+                column = (left + 3, *rest)
             first = next(i for i, t in enumerate(text) if code.search(t))
             above = [w for t, w in zip(text[:first], rows) if len(COLUMN_NAME.findall(t)) >= 2][-1:]  # the row nearest the table, not the title
             if column is None and last and above and last[2] and _same_heading(above[0], last[2][0]):
