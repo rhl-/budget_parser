@@ -102,7 +102,8 @@ def test_waits_as_long_as_the_site_asks(town, monkeypatch):
     waits = []
     monkeypatch.setattr(finder.time, "sleep", waits.append)
     browser = finder.Browser(wait=1)
-    assert browser.allowed(home + "/finance")
-    browser.robots[home].parse(["User-agent: *", "Crawl-delay: 5", "Disallow: /private/"])
+    browser.robots[home] = rules = finder.urllib.robotparser.RobotFileParser()
+    rules.parse(["User-agent: *", "Crawl-delay: 5", "Disallow: /private/"])
+    browser.get(home + "/finance")
     browser.get(home + "/finance")
     assert 4 < waits[-1] <= 5
