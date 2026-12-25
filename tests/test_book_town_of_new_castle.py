@@ -98,6 +98,6 @@ def test_a_scan_as_printed():
     assert [castle._mend(t) for t in ("$1.8130.1001", "- $W4.8310.2140.0016", "A.7310.0106.001 1", "A.7310.0450 i", "Fund $3 SEWERS", "FundA GENERAL FUND",
                                       "Sorti 600015 CONTRACTUAL", "Total Sort 400045", "E Expense", "SPECIAL PROJECTS")] == [
         "S1.8130.1001", "SW4.8310.2140.0016", "A.7310.0106.0011", "A.7310.0450", "Fund S3 SEWERS", "Fund A GENERAL FUND",
-        "Sort1 600015 CONTRACTUAL", "Total Sort1 400045", "Type E", "SPECIAL PROJECTS"]
+        "Sort1 600015 CONTRACTUAL", "Total Sort1 400045", "Type E Expense", "SPECIAL PROJECTS"]
     rows = castle._mend_rows([[(20, 40, "Dept"), (42, 60, "8310")], [(20, 40, "Total")], [(20, 60, "INSURANCE"), (640, 660, "3,323"), (662, 690, "168.00")]])
     assert [castle._text(r) for r in rows] == ["Total Dept 8310", "INSURANCE 3,323,168.00"]

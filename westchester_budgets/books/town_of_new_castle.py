@@ -23,14 +23,14 @@ from decimal import Decimal
 import pymupdf
 
 from .. import scans
-from ..municipal_pdf import ROUNDING, Line, MunicipalBudget, Total, page_rows, parse_amount
+from ..municipal_pdf import MOST_PAGES_AGAIN, ROUNDING, Line, MunicipalBudget, Total, page_rows, parse_amount
 
 REPORT = "Budget Preparation Publication"
 NEAR = 10  # points between the right edges of a heading and of its amounts
 FEWEST_PAGES = 50
 COLUMNS = 8  # last year's actuals, this year's budget twice, actuals and projection, and three stages of the new budget
 FEWEST = 4  # a row of a scan with at least this many amounts is a row of amounts
-STAGES = re.compile(r"\bDEPT ADMIN TOWNBD$")
+STAGES = re.compile(r"\bDEPT\W+ADMIN\W+TOWNBD$")
 NOT_ENTERED = re.compile(r"_{5,}$")
 CODE = re.compile(r"(?P<fund>[A-Z]{1,3}\d?)\.(?P<function>\d{4})\.(?P<object>\d{4}(?:\.\d{4})*)$")
 HEADING = re.compile(r"(?P<total>Total )?(?P<level>Fund|Type|Budget|Dept|Sort1)\b ?(?P<code>[A-Z]{1,3}\d?\b|\d+)? ?(?P<name>.*)$")
@@ -76,7 +76,7 @@ def _mend(text: str) -> str:
     if CODE.match(code):
         return code
     if side := re.match(r"([RE]) (Revenue|Expense)$", text):  # its first word is on a row of its own
-        return f"Type {side[0]}"
+        return f"Type {text}"
     return re.sub(r"^((?:Total )?)Sort[^\s\d]?1?[ .]*(?=\d{6}|$)", r"\1Sort1 ", re.sub(r"^((?:Total )?)(Fund|Type)([A-Z])", r"\1\2 \3", re.sub(r"^((?:Total )?Fund )\$", r"\1S", text))).strip()
 
 
@@ -190,7 +190,7 @@ def add_summary(budget: MunicipalBudget, pages, under: dict[int, tuple]) -> None
             if len(whole) == 1:
                 _add(budget, number, "summary: all funds", parse_amount(whole[0][0][2]), [x for x in budget.lines if x.side == "expense"], ROUNDING)
             continue
-        fund, name = next(((m["fund"], m["name"].title()) for t in texts[:4] if (m := SUMMARY_FUND.match(t))), (fund, name))
+        fund, name = next(((m["fund"], m["name"].title()) for t in texts[:4] if (m := SUMMARY_FUND.match(re.sub(r"^\$(?=\d)", "S", t) if budget.scanned else t))), (fund, name))
         edge = next((w[1] for r in rows for w in r if w[2] == "BOARD" and "BUDGET" in _text(r)), None)
         if edge is None or not fund:
             continue
@@ -252,7 +252,7 @@ def pages_in_doubt(budget: MunicipalBudget) -> set[int]:
 def read(path, year: str, scan=None) -> MunicipalBudget | None:
     with pymupdf.open(scan or path) as doc:
         budget = read_pages(doc, year)
-    if budget and budget.scanned and pages_in_doubt(budget) and not scans.looked_twice(scan):
+    if budget and budget.scanned and 0 < len(pages_in_doubt(budget)) <= MOST_PAGES_AGAIN and not scans.looked_twice(scan):
         def again(book: bytes) -> MunicipalBudget:
             with pymupdf.open(stream=book, filetype="pdf") as doc:
                 return read_pages(doc, year)
