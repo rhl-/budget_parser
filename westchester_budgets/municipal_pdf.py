@@ -143,6 +143,7 @@ class MunicipalBudget:
     scanned: bool = False
     looked_twice: bool = False  # a scan whose odd pages were read again, so an odd code that is left is printed that way
     columns: Counter = field(default_factory=Counter)
+    detail: str = ""  # "department" for a book that does not list the accounts of every department
 
     def misprints(self) -> list[Total]:
         """Subtotals the book itself has wrong: their lines are part of a later total that does match."""
