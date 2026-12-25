@@ -131,7 +131,8 @@ folder to read everything again.
 figures the books print: the change on the same row, and last year's budget in the next
 year's book. `data/checks/books.csv` counts the lines confirmed for every budget, and
 `data/checks/differences.csv` lists the ones where the other figure differs, which can be
-a change made during the year.
+a change made during the year. Its `likely` column gives the likeliest reason; compare the
+lines marked "not explained" with the printed page first.
 
 A new school document style needs a `Layout` in `westchester_budgets/budget_pdf.py`.
 
