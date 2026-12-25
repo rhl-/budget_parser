@@ -190,7 +190,7 @@ class Page:
         here = [a for x, a in amounts if self.edge and abs(x - self.edge) < NEAR]
         if side == "revenue" and kind != "line":
             here = [abs(a) for a in here]  # the older reports total money coming in as a negative amount
-        left = [a for x, a in amounts if self.edge and x < self.edge - NEAR][-1:]
+        left = [a for x, a in amounts if self.edge and x < self.edge - NEAR][-1 if kind == "line" else -2:]
         self.rows.append(Row(self.number, kind, fund, side, function, object_, label, here if len(here) == 1 else [], [abs(a) for a in left] if side == "revenue" and kind != "line" else left))
 
     def _numbered(self, rows, texts, edge) -> None:
@@ -502,11 +502,11 @@ def read_boxed(path: Path, scan: Path, number: int, dpi: int) -> bytes:
                               capture_output=True, check=True, env={**os.environ, "OMP_THREAD_LIMIT": "1"}, timeout=300).stdout
 
 
-def again(path: Path, scan: Path, numbers: set[int], way: tuple[int, bool | str]) -> dict[int, list[list[tuple]]]:
-    """The rows of some pages in another way of reading them, which is kept in a file beside the scan's copy."""
+def again(path: Path, scan: Path, beside: Path, numbers: set[int], way: tuple[int, bool | str]) -> dict[int, list[list[tuple]]]:
+    """The rows of some pages in another way of reading them, which is kept in a file beside another one."""
     boxed = way in BOXED
     name = f"{way[0]}{'-boxed' if boxed else '' if way[1] else '-ruled'}"
-    kept = scan.with_name(f"{scan.stem}.{name}-pages.pdf")
+    kept = beside.with_name(f"{beside.stem}.{name}-pages.pdf")
     with pymupdf.open(kept) if kept.exists() else pymupdf.open() as book:
         have = [int(n) for n in (book.metadata.get("keywords") or "").split()]
         if missing := sorted(numbers - set(have)):
@@ -523,8 +523,9 @@ def again(path: Path, scan: Path, numbers: set[int], way: tuple[int, bool | str]
 
 
 def read(path, year: str, scan=None) -> MunicipalBudget | None:
-    if scan is None:
-        return None
+    path = Path(path)
+    scan = Path(scan or path)  # some scans came with text of their own
+    kept = scan if scan != path else path.parents[2] / "scans" / path.name  # beside this, pages that are read again are kept
     with pymupdf.open(scan) as doc:
         readings = {n: [Page(n, rows_of(p), year)] for n, p in enumerate(doc, 1)}
     tables = sum(bool(r[0].style) for r in readings.values())
@@ -534,10 +535,20 @@ def read(path, year: str, scan=None) -> MunicipalBudget | None:
     # Where most of the pages are wrong, boxes around the rows are the trouble, and the first reading of them is no help.
     boxed = len(wrong) > 0.8 * tables
     for way in BOXED if boxed else scans.SECOND:
-        if not wrong:
+        if not wrong or not kept.parent.exists():
             break
-        for n, rows in again(Path(path), Path(scan), wrong, way).items():
+        for n, rows in again(path, scan, kept, wrong, way).items():
             before = [] if way == BOXED[0] else readings[n]
             readings[n] = [*before, Page(n, rows, year, next((p.edge for p in before if p.edge), None))]
         budget, wrong = add_up([merged(r) for r in readings.values()], year)
+    return without_lost_pages(budget)
+
+
+def without_lost_pages(budget: MunicipalBudget) -> MunicipalBudget:
+    """One scan lacks a few pages. A fund whose total is on one of them is left out, and the book says so."""
+    for fund, why in budget.drop_broken_funds().items():
+        budget.remarks.append(f"fund {fund} is left out, because its lines could not be matched to its totals ({'; '.join(why[:3])})")
+    sides = {(x.fund, x.side) for x in budget.lines if x.amount}
+    for fund in sorted({f for f, side in sides if side == "expense" and (f, "revenue") not in sides}):
+        budget.remarks.append(f"fund {fund}: only its spending is in this copy of the book; no page with its revenue was found")
     return budget

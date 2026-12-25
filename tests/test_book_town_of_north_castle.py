@@ -120,3 +120,10 @@ def test_a_dotted_rule_is_taken_out_and_letters_stay():
         Picture.samples[y * 200 + 50] = 0
     out = READER.without_boxes(Picture)[-4000:]
     assert set(out[10 * 200:11 * 200]) == {255} and [out[y * 200 + 50] for y in range(2, 7)] == [0] * 5
+
+
+def test_a_fund_whose_total_is_on_a_lost_page_is_left_out_and_named():
+    page = numbered(3, "Expenditures", row("LIBRARY (7410)"), row("L00-7410-0110-0000-0000 SALARIES", "$9", "$1", "$30"), row("Total:", "$90", "$1", "$30"))
+    budget = READER.without_lost_pages(READER.add_up([REVENUE, expense(), page], "2027")[0])
+    assert {x.fund for x in budget.lines} == {"A"} and not budget.problems()
+    assert len(budget.remarks) == 1 and "fund L is left out" in budget.remarks[0]
