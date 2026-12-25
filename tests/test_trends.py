@@ -15,7 +15,7 @@ def made():
 
 
 @pytest.mark.parametrize("account, group", [
-    ("A2110.120", "pay"), ("A2110.480", "other"), ("A2250.490", "tuition"), ("A5540.400", "busing"), ("A5510.160", "pay"),
+    ("A2110.120", "pay"), ("A2110.10", "pay"), ("A2630.100", "pay"), ("A9060.158", "health"), ("A2110.480", "other"), ("A2250.490", "tuition"), ("A5540.400", "busing"), ("A5510.160", "pay"),
     ("A9060.800", "health"), ("A9010.800", "pensions"), ("A9030.800", "benefits"), ("A9711.600", "debt"), ("A9901.950", "transfers")])
 def test_accounts_are_grouped_by_what_they_buy(account, group):
     assert trends.buys(account) == group
