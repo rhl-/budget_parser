@@ -22,7 +22,7 @@ import pymupdf
 from . import scans
 
 OTHER_REVENUE = "Fines, interest, rent and other"
-GENERAL_FUNDS = ("A", "001", "010", "A1", "101")
+GENERAL_FUNDS = ("A", "001", "010", "A1", "101", "100")
 
 
 def general_fund(funds) -> str | None:
@@ -70,7 +70,7 @@ STYLES = (
     Style("kvs", r"BUD40\d\d", r"\b(?P<fund>[A-Z]{1,3}\d?|\d{3})\.(?P<function>\d{4})\.(?P<object>\d{4}(?:\.\d{4})?)\b",
           noise=r"^[0A]{3,4}(\.[0A]{3,4}){2,}$", skip_page=r"Account Table: 100'S", wraps=True),
     Style("munis", r"\bORG\s+OBJ\s+PROJ\b", r"^(?P<fund>[A-Z]{1,2})(?P<function>\d{3,4}[A-Z]?) (?P<object>\d{3,6})\b", inherit=r"(?P<object>\d{3}) (?=[A-Z])"),
-    Style("long-numbers", r"\b\d{3}-\d{4}-\d{6}-\d{4}-\d\d\b", r"^(?P<fund>\d{3})-(?P<function>\d{4})-(?P<object>\d{6})-\d{4}-\d\d\b"),
+    Style("long-numbers", r"\b\d{3}-\d{4}-\d{6}-\d{4}-\d\d\b", r"^(?P<fund>\d{3})-(?P<function>\d{4})-(?P<object>\d{6})\d?-\d{4}-\d\d\b"),  # one book prints a digit too many
     Style("grouped-objects", r"\b[A-Z]\d{4} \.\d ", r"^(?P<fund>[A-Z]{1,2})(?P<function>\d{4})(?: ?\.(?P<object>\d{1,3}))?\b",
           inherit=r"\.(?P<object>\d{3}) "),
     Style("long-objects", r"\b[A-Z]{1,2}\d{4}\.(\d[\dA-Z]{3}|\d{3}[A-Z]) ", r"^(?P<fund>[A-Z]{1,2})(?P<function>\d{4})\.(?P<object>\d[\dA-Z]{3}|\d{3}[A-Z]?)\b",
