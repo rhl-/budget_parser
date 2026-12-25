@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import hashlib
 import heapq
+import html
 import re
 import time
 import urllib.error
@@ -45,7 +46,7 @@ PAGE_WORDS = ((r"budget", 10), (r"financ|business (office|admin|service)|comptro
 SKIP_PAGE = re.compile(r"\.(jpe?g|png|gif|svg|ics|mp[34]|docx?|xlsx?|pptx?|zip|css|js|xml)$|/(calendar|event|login|search)|"
                        r"[?&](month|day|date|sort|print|share)=", re.I)
 DOCUMENT = re.compile(r"\.pdf($|\?)|/documentcenter/view/|/resource-manager/view/|/sites/[^/]+/files/.*\.pdf|"
-                      r"drive\.google\.com/(file/d/|open\?id=|uc\?)|showpublisheddocument|/viewfile/|/home/showdocument", re.I)
+                      r"drive\.google\.com/(file/d/|open\?id=|uc\?)|showpublisheddocument|/viewfile/|/home/showdocument|archive\.aspx\?adid=|/\d+-[^/]+/file$", re.I)
 
 
 class Links(HTMLParser):
@@ -101,6 +102,21 @@ def read_links(address: str, page: str) -> list[tuple[str, str, str]]:
         known = {link for link, _, _ in found}
         found = found + [x for x in inner.links if x[0] not in known]
     return found
+
+
+def forwards_to(address: str, page: str) -> str:
+    """Where a page that only passes readers on would send them, or nothing."""
+    m = re.search(r"<meta[^>]+http-equiv=[\"']?refresh[\"']?[^>]*content=[\"']\s*\d+\s*;\s*url=([^\"']+)", page, re.I)
+    return urllib.parse.urljoin(address, m[1].strip()) if m else ""
+
+
+def site_map(home: str, browser) -> list[str]:
+    """The pages a site lists for visiting programs. Menus written by scripts are missing from the pages themselves."""
+    try:
+        body = browser.get(urllib.parse.urljoin(home, "/sitemap.xml"), 20_000_000)[2]
+    except (Refused, OSError, ValueError):
+        return []
+    return [html.unescape(x.strip()) for x in re.findall(r"<loc>(.*?)</loc>", body.decode("utf-8", "replace"), re.S)]
 
 
 def squeeze(text: str) -> str:
@@ -271,9 +287,18 @@ def explore(home: str, browser: Browser, start: str | None = None, max_pages=MAX
         report["pages"] += 1
         if kind != "text/html" or site_of(final) not in sites:
             continue
+        page = body.decode("utf-8", "replace")
+        links = read_links(final, page)
+        if (onward := forwards_to(final, page)) and site_of(onward) in sites:
+            links.append((onward, "budget", ""))  # so that it is visited next
+        if url == home:
+            named = [(x, re.sub(r"[-_/ ]+", " ", urllib.parse.unquote(urllib.parse.urlsplit(x).path)).strip(), "") for x in site_map(final, browser)]
+            links += [x for x in named if subject.document.search(x[0]) or page_score(x[0], x[1], subject.page_words) >= 5]
         on_page = bool(subject.page.search(f"{final} {url}"))
         whole = page_of_one_budget(final) if subject is BUDGETS else ""
-        for link, text, heading in read_links(final, body.decode("utf-8", "replace")):
+        for link, text, heading in links:
+            if link.endswith("/file"):  # the button only says "Download"; the address before it has the name
+                text = re.sub(r"^\d+ ", "", re.sub(r"[-_]+", " ", urllib.parse.unquote(link.split("/")[-2])))
             if subject.document.search(link):
                 if whole and names_budget(f"budget {text}", link) and not budget_year(text, link):
                     documents[link] = {"url": link, "text": text[:200], "page": final, **subject.describe(text, link, whole)}

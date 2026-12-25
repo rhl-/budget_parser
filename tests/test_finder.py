@@ -107,3 +107,34 @@ def test_waits_as_long_as_the_site_asks(town, monkeypatch):
     browser.get(home + "/finance")
     browser.get(home + "/finance")
     assert 4 < waits[-1] <= 5
+
+
+class Shelf:
+    """A site made of a few pages, for visits that need no network."""
+    def __init__(self, pages):
+        self.pages = pages
+
+    def get(self, url, limit=0):
+        if url not in self.pages:
+            raise OSError("404")
+        return url, "text/html", self.pages[url].encode()
+
+
+def test_finds_archives_through_the_site_map():
+    site = Shelf({
+        "https://x.gov/": "<a href='/news'>News</a>",
+        "https://x.gov/sitemap.xml": "<loc>https://x.gov/160/Budgets</loc><loc>https://x.gov/parks</loc>",
+        "https://x.gov/160/Budgets": "<a href='/Archive.aspx?AMID=37'>Adopted Budget Archive</a>",
+        "https://x.gov/Archive.aspx?AMID=37": "<a href='Archive.aspx?ADID=5'>Fiscal Year 2026 to 2027 Adopted Budget (PDF)</a>",
+    })
+    documents, report = finder.explore("https://x.gov/", site)
+    assert [(d["url"], d["budget_year"], d["stage"]) for d in documents] == [("https://x.gov/Archive.aspx?ADID=5", "2026-27", "adopted")]
+    assert report["pages"] == 3
+
+
+def test_follows_a_page_that_sends_readers_on():
+    button = "<a href='/cms/budgets/12-2027-adopted-budget/file'>Download (pdf, 1 MB)</a>"
+    site = Shelf({"https://x.gov/": '<meta http-equiv="Refresh" content="0;url=https://x.gov/cms/" />',
+                  "https://x.gov/cms/": "<a href='/cms/budgets'>Town Budget</a>", "https://x.gov/cms/budgets": button})
+    documents, _ = finder.explore("https://x.gov/", site)
+    assert [(d["text"], d["budget_year"], d["stage"]) for d in documents] == [("2027 adopted budget", "2027", "adopted")]
