@@ -95,3 +95,31 @@ def test_an_online_column_must_name_the_year():
 def test_a_heading_printed_twice_is_read_once():
     [cells] = pelham.online_rows([(10, 50, 40, 58, "Adopted"), (10, 50.5, 40, 58.5, "Adopted"), (45, 50, 60, 58, "Budget")])
     assert [w[2] for w in cells] == ["Adopted", "Budget"]
+
+
+def test_a_misread_account_or_amount_of_a_scan_is_mended():
+    assert pelham.mended(row("A.1230,101 PAY"))[0][2] == "A.1230.101"
+    assert pelham.mended(row("i 4.9030.935 PAY"))[0][2] == "A.9030.935"
+    assert [w[2] for w in pelham.mended(row("", "§,000.00", "($69,838.00)", "3,455,810,00"))] == ["5,000.00", "($69,838.00)", "3,455,810.00"]
+
+
+def test_an_account_whose_start_is_lost_belongs_to_the_department_beside_it():
+    rows = pelham.restored([row("A.8170.103 PAY"), row("i 70,120 STREET CLEANING"), row("70,120 GRATUITY", "1.00")])
+    assert [r[0][2] for r in rows] == ["A.8170.103", "A.8170.120", "70,120"]
+
+
+def test_readings_of_a_page_vote_on_every_word():
+    good = [row("A.1210.101 PAY"), row("", "1.00", "15.00")]
+    bad = [[(5, 12, "oS"), *row("A.1210.101 PAY")], row("", "1.00", "45.00")]
+    assert pelham.voted([bad, good, [row("dirt"), *good]]) == good
+
+
+def test_a_digit_known_to_be_misread_is_put_right_where_that_explains_a_total():
+    def scan(pay, travel="30.00", total="80.00"):
+        pages = [(1, report(*INCOME, row("A.1210.101 MAYOR.PAY"), row("", "1.00", "2.00", "3.00", "50.00", pay), row("A.1240.440 MAYOR.TRAVEL"), row("", "1.00", "2.00", "3.00", "30.00", travel),
+                            row("Totat Item 1210"), row("MAYOR", "1.00", "2.00", "3.00", "80.00", total), row("Total Type E", "1.00", "2.00", "3.00", "80.00", "80.00")))]
+        return pelham.read_report(pages, "2021-22", pelham.NEAR_SCAN)
+
+    assert scan("50.00").problems() == [] and {x.function for x in scan("50.00").lines[1:]} == {"1210"}
+    assert scan("50.00", total="60.00").totals[-2].amount == 80  # an 8 read as a 6
+    assert scan("52.00").problems()  # nothing known makes a 0 look like a 2
