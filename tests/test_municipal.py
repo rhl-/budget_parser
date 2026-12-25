@@ -137,8 +137,9 @@ def test_published_budgets_balance_or_say_why():
     known = {("city-of-mount-vernon", "A"), ("city-of-mount-vernon", "V"), ("village-of-pleasantville", "A"),
              ("village-of-tuckahoe", "L"), ("village-of-ossining", "011"), ("village-of-briarcliff-manor", "V"),
              ("town-of-north-salem", "063"),  # the 2026 book's own totals differ by $693
+             ("town-of-pelham", "A"),  # before 2027 its files hold the spending only
              ("village-of-pelham-manor", "A"),  # the levy and the use of savings are only on the summary page
-             *(("town-of-bedford", f) for f in ("120", "130", "801", "802", "804", "810", "814"))}  # small special districts
+             *(("town-of-bedford", f) for f in ("120", "130", "800", "801", "802", "804", "810", "814"))}  # small special districts
     no_revenue = ("village-of-briarcliff-manor/2019-20.csv", "village-of-briarcliff-manor/2023-24.csv",
                   "village-of-tuckahoe/2013.csv")
     for path in (DATA / "municipal").glob("*/*.csv"):

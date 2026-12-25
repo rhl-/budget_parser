@@ -16,7 +16,7 @@ from urllib.error import HTTPError
 import polars as pl
 import pymupdf
 
-from . import boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, school_books, site, st3, staff, statements, steps, teacher_raises as teacher_table, verify, websites as directory
+from . import boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, scans, school_books, site, st3, staff, statements, steps, teacher_raises as teacher_table, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -134,7 +134,7 @@ RELEASES = "https://github.com/rhl-/budget_parser/releases/download"
 
 
 def _read_municipal(job) -> dict:
-    row, path = job
+    row, path, scan = job
     result = {**row, "layout": None, "verified": False, "lines": 0, "problems": []}
     earlier = []
     try:
@@ -143,6 +143,10 @@ def _read_municipal(job) -> dict:
                 budget, *earlier = county_pdf.read(doc, row["budget_year"]) if county_pdf.is_county_book(doc) else [None]
         else:
             budget = municipal_pdf.read(path, row["budget_year"])
+            if scan and (budget is None or budget.problems() or len(budget.lines) < MINIMUM_LINES):
+                budget = municipal_pdf.read_scan(path, scan, row["budget_year"])
+            else:
+                scan = None  # the pages that matter have text of their own
     except Exception as error:  # one odd PDF must not stop the others
         return {**result, "problems": [f"could not be read: {error!r}"]}
     if budget is None:
@@ -164,9 +168,15 @@ def _read_municipal(job) -> dict:
     notes += [f"page {t.page}: {t.label}: the book prints {t.amount:,}, which is not what its lines add up to; the larger total they belong to is right"
               for t in budget.misprints()]
     notes += [f"page {t.page}: {t.label}: the book prints these lines twice; counted once" for t in budget.repeated]
-    notes += [f"fund {fund} is left out, because it does not add up in the book itself ({'; '.join(why[:3])})" for fund, why in left_out.items()]
+    notes += [f"fund {fund} is left out, because its lines could not be matched to its totals ({'; '.join(why[:3])})" for fund, why in left_out.items()]
+    if scan:
+        notes.append("this book is a scan; a program turned its pages into text, and the lines were then checked against its totals")
+    notes += [f"page {x.page}: account {x.fund}{x.function} {x.object} is out of order, but every reading of the scan gave the same code"
+              for x in (budget.misread_codes() if isinstance(budget, municipal_pdf.MunicipalBudget) else [])]
     if budget.tentative:
         notes.append(f"{budget.tentative} pages of this book are still marked \"Tentative Budget\", though its amounts are headed as adopted")
+    if budget.preliminary:
+        notes.append(f"{budget.preliminary} pages head this column \"Preliminary\", though the same pages are marked as the adopted budget")
     if budget.skipped:
         notes.append(f"pages {', '.join(map(str, budget.skipped))}: accounts listed without a column headed as adopted for this year; not read")
     return {**result, "layout": budget.style, "verified": not problems, "lines": len(budget.lines),
@@ -197,8 +207,9 @@ def municipal(args) -> int:
 
     with ThreadPoolExecutor(6) as pool:
         jobs = list(pool.map(get, found.to_dicts()))
+    text = scans.with_text([path for row, path in jobs if row["kind"] != "county"], args.files.parent / "scans")
     with ProcessPoolExecutor() as pool:
-        results = list(pool.map(_read_municipal, jobs))
+        results = list(pool.map(_read_municipal, [(row, path, text.get(path)) for row, path in jobs]))
 
     best: dict[tuple, dict] = {}  # revenue and spending can come from separate files
     for result in results:

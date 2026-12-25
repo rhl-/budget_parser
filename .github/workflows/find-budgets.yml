@@ -9,12 +9,18 @@ concurrency: find-budgets
 jobs:
   find:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240  # the first run after a change to scans.py reads about 10,000 scanned pages
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11", cache: pip, cache-dependency-path: pyproject.toml}
       - run: pip install -e ".[test]"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
+      - uses: actions/cache@v4  # scanned books already turned into text
+        with:
+          path: raw/scans
+          key: scans-${{ hashFiles('westchester_budgets/scans.py') }}-${{ github.run_id }}
+          restore-keys: scans-${{ hashFiles('westchester_budgets/scans.py') }}-
       - run: python -m westchester_budgets websites
       - run: python -m westchester_budgets find
       - name: Read the school budget books on the public file host
@@ -29,7 +35,6 @@ jobs:
         continue-on-error: true  # the budget documents do not depend on it
       - name: Read the raises in the posted contracts
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
           python -m westchester_budgets raises
           python -m westchester_budgets teacher-raises
           python -m westchester_budgets teacher-insurance

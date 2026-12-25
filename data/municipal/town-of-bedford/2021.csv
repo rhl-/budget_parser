@@ -1,0 +1,924 @@
+side,fund,function,object,department,description,amount,page,file
+expense,001,1010,60100,"",Personal Services,0.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1010,60123,"",Part-Time Labor,73772.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1010,60200,"",Equipment Over,0.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1010,60405,"",Consultant,32000.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1010,60417,"",Repairs Maintenance,0.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1010,60424,"",Special Projects,30555.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1010,60425,"",Education Training,0.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1010,60445,"",Special Events,35000.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1110,60100,"",Personal Services,361514.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1110,60101,"",Overtime,65000.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1110,60123,"",Part-Time Labor,113979.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1110,60200,"",Equipment Over,0.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1110,60201,"",Equipment Under,500.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1110,60401,"","Books,Dues Subscriptions",5000.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1110,60404,"",Education Travel,3300.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1110,60406,"",Qutsourced Contracts,39700.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1110,60413,"",Supplies,3700.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1110,60418,"",Steno Interpreter Services,45000.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1110,60419,"",Telephone,1300.0,18,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1220,60100,"",Personal Services,272194.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1220,60101,"",Overtime,0.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1220,60123,"",Part-Time Labor,28550.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1220,60401,"","Books,Dues Subscriptions",0.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1220,60404,"",Education Travel,300.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1220,60406,"",Outsourced Contracts,21000.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1220,60413,"",Supplies,850.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1220,60414,"",Copier,0.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1220,60419,"",Telephone,1000.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1220,60424,"",Special Projects.,0.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1310,60100,"",Personal Services,292823.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1310,60101,"",Overtime,8000.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1310,60123,"",Part-Time Labor,1000.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1310,60200,"","Equipment Over $5,000",0.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1310,60201,"","Equipment Under $5,000",0.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1310,60401,"","Books,Dues Subscriptions",1155.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1310,60404,"",Education Travel,5000.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1310,60406,"",Outsourced Contracts,20000.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1310,60413,"",Supplies,2800.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1310,60414,"",Copier,7500.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1310,60419,"",Telephone,600.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1310,60421,"",Contractual Expense,9000.0,19,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1320,60421,"",Contractual Expense,53000.0,20,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1330,60100,"",Personal Services,93869.0,20,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1330,60101,"",Overtime,0.0,20,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1330,60123,"",Part-Time Labor,14291.0,20,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1330,60200,"",Equipment Over,0.0,20,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1330,60201,"",Equipment Under,0.0,20,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1330,60401,"","Books,Dues Subscriptions",200.0,20,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1330,60404,"",Education Travel,0.0,20,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1330,60406,"",Outsourced Contracts,16700.0,20,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1330,60413,"",Supplies,600.0,20,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1330,60415,"",Printing Reproduction,9900.0,20,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1330,60419,"",Telephone,1200.0,20,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60100,"",Personal Services,186819.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60101,"",Overtime,750.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60123,"",Part-Time Labor,0.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60200,"",Equipment Over,0.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60201,"",Equipment Under,0.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60401,"","Books,Dues Subscriptions",1150.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60402,"",Vehicle Expense,600.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60404,"",Education Travel,1000.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60406,"",Outsourced Contracts,3500.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60413,"",Supplies,650.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60414,"",Copier,600.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60415,"",Printing Reproduction,1500.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60419,"",Telephone,1000.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1355,60421,"",Contractual Expense,8000.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1356,60400,"",Contractual Expense,2400.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1375,60422,"",Credit Card Fees,26000.0,21,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1410,60100,"",Personal Services,191544.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1410,60101,"",Overtime,1000.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1410,60123,"",Part-Time Labor,20000.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1410,60200,"",Equipment Over,0.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1410,60201,"",Equipment Under,0.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1410,60401,"","Books,Dues Subscriptions",750.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1410,60404,"",Education Travel,1350.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1410,60406,"",Outsourced Contracts,7000.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1410,60413,"",Supplies,2500.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1410,60415,"",Printing Reproduction,5000.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1410,60419,"",Telephone,1500.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1410,60461,"",Research &.Advertising,9000.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1420,60100,"",Personal Services,0.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1420,60411,"",Legal Fees,300000.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1420,60413,"",Supplies,0.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1420,60444,"",Court Prosecutors,20000.0,22,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1430,60100,"",Personal Services,104900.0,23,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1430,60401,"","Books,Dues Subscriptions",0.0,23,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1430,60404,"",Education Travel,750.0,23,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1430,60413,"",Supplies,250.0,23,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1430,60419,"",Telephone,900.0,23,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1440,60405,"",Consultant,90000.0,23,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1450,60100,"",Personal Services,6220.0,23,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1450,60101,"",Overtime,0.0,23,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1450,60123,"",Part-Time Labor,0.0,23,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1450,60426,"",Board of Elections,32603.0,23,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1460,60100,"",Personal Services,4220.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1460,60101,"",Overtime,0.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1460,60413,"",Supplies,1000.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1490,60100,"",Personal Services,0.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1490,60101,"",Overtime,0.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60100,"",Personal Services,220628.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60101,"",Overtime,32500.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60123,"",Part-Time Labor,7500.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60200,"","Equipment Over $5,000",0.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60201,"","Equipment Under $5,000",0.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60402,"",Vehicle Expense,3100.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60407,"",Electricity,29000.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60408,"",Heating Fuel,10000.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60413,"",Supplies,14500.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60417,"",Repairs Maintenance,72500.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60419,"",Telephone,7000.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60453,"",Refuse Removal,18000.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1620,60478,"",DOT Compliance,0.0,24,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1621,60200,"","Equipment Over $5,000",0.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1621,60407,"",Electricity,800.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1621,60408,"",Heating Fuel,3000.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1621,60417,"",Repairs Maintenance,6000.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1621,60419,"",Telephone,0.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1622,60407,"",Electricity,4000.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1622,60408,"",Heating Fuel,8000.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1622,60413,"",Supplies,1500.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1622,60417,"",Repairs Maintenance,4500.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1623,60417,"",Repairs Maintenance,3000.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1624,60407,"",Electricity,4250.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1624,60408,"",Heating Fuel,10000.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1624,60410,"",Water Charges,400.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1624,60413,"",Supplies,2500.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1624,60417,"",Repairs Maintenance,3000.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1624,60419,"",Telephone,1000.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1624,60453,"",Refuse Removal,480.0,25,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1670,60403,"",Equipment Lease/Rental,6000.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1670,60413,"",Supplies,0.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1670,60463,"",Postage,30000.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1670,60464,"",Paper Envelopes,7000.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1680,60406,"",Outsourced Contracts,121300.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1680,60417,"",Repairs Maintenance,31392.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1910,60421,"",Insurance,255000.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1920,60401,"","Books,Dues Subscriptions",5500.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1930,60455,"",Tax Certioraris,50000.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1950,60454,"",Property Taxes,800.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1980,60447,"",MTA Payroll Tax,35941.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1989,60421,"",Contractual Expense,0.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,1990,60456,"",Contingency,144158.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,2989,60439,"",DARE,1500.0,26,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60100,"","Personal Services $5,412,641:00",5412641.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60101,"",Overtime,700000.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60123,"",Part-Time Labor,58693.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60200,"","Equipment Over $5,000",0.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60201,"","Equipment Under $5,000",0.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60402,"",Vehicle Expense,80000.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60404,"",Education Travel,32000.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60408,"",Heating Fuel,24800.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60409,"",Radio Towers,5600.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60413,"",Supplies,47200.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60414,"",Copier,0.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60415,"",Printing Reproduction,9500.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60417,"",Repairs Maintenance,33000.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60419,"",Telephone,30000.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60420,"",Uniform Expense,67500.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60421,"",Contractual Expense,8800.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60431,"",Equipment Repair,5000.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60432,"",Computer Software-PD,62700.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60440,"",Cause Origin,0.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60446,"",DEA-Asset Forfeiture,0.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3120,60451,"",Gas Diesel,50000.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3122,60123,"",Part-Time Labor,27000.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3122,60420,"",Uniform Expense,300.0,27,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3510,60100,"",Personal Services,31575.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3510,60101,"",Overtime,0.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3510,60123,"",Part-Time Labor,0.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3510,60401,"","Books,Dues Subscriptions",800.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3510,60402,"",Vehicle Expense,2000.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3510,60404,"",Education Travel,250.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3510,60406,"",Outsourced Contracts,0.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3510,60419,"",Telephone,200.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3510,60420,"",Uniform Expense,200.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3510,60421,"",Contractual Expense,14360.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3620,60100,"",Personal Services,430377.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3620,60101,"",Overtime,5000.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3620,60123,"",Part-Time Labor,90000.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3620,60200,"","Equipment Over $5,000",0.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3620,60201,"","Equipment Under $5,000",0.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3620,60401,"","Books,Dues Subscriptions",3000.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3620,60402,"",Vehicle Expense,6500.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3620,60404,"",Education Travel,2000.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3620,60406,"",Outsourced Contracts,10000.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3620,60413,"",Supplies,2650.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3620,60419,"",Telephone,3500.0,28,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3989,60100,"",Personal Services,0.0,29,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3989,60101,"",Overtime,0.0,29,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3989,60123,"",Part-Time Labor,0.0,29,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3989,60201,"","Equipment Under $5,000",0.0,29,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,3989,60413,"",Supplies,0.0,29,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,4020,60100,"",Personal Services,4000.0,29,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,4090,60462,"","Licenses, Permits, Fees",2500.0,29,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,4091,60100,"",Personal Services,1111.0,29,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,4091,60407,"",Electricity,2000.0,29,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,4091,60419,"",Telephone,0.0,29,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,4091,60490,"",Recycling,80800.0,29,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,4189,60421,"",Contractual Expense,500.0,29,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,4210,60400,"",Contractual Expense,22000.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,4540,60421,"",Contractual Expense,15000.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5010,60100,"",Personal Services,247815.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5010,60123,"",Part-Time Labor,5000.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60100,"",Personal Services,87628.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60101,"",Overtime,9000.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60123,"",Part-Time Labor,40155.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60200,"","Equipment Over $5,000",0.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60402,"",Vehicle Expense,1000.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60403,"",Equipment Lease/Rental,5700.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60407,"",Electricity,11000.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60413,"",Supplies,0.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60415,"",Printing Reproduction,3000.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60417,"",Repairs Maintenance,3500.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60419,"",Telephone,7500.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60420,"",Uniform Expense,500.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60421,"",Contractual Expense,250000.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,5650,60453,"",Refuse Removal,900.0,30,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,6142,60421,"",Contractual Expense,6925.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,6510,60421,"",Contractual Expense,3500.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7020,60100,"",Personal Services,269552.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7020,60101,"",Overtime,1556.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7020,60200,"",Equipment Over,0.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7020,60201,"",Equipment Under,1000.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7020,60401,"","Books,Dues Subscriptions",975.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7020,60402,"",Vehicle Expense,2000.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7020,60404,"",Education Travel,1000.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7020,60406,"",Outsourced Contracts,2800.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7020,60413,"",Supplies,2000.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7020,60414,"",Copier,6000.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7020,60419,"",Telephone,6500.0,31,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60100,"",PersonalServices,18005.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60101,"",Overtime,5750.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60123,"",Part-Time Labor,84000.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60402,"",Vehicle Expense,0.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60413,"",Supplies,14000.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60415,"",Printing Reproduction,5000.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60416,"",Facility Rentals,1500.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60419,"",Telephone,936.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60421,"",Contractual Expense,43500.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60434,"",League Fees,3000.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60435,"",Baseball Basketball,800.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60437,"",Trophies Awards,800.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60438,"",Camp Shirts,0.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60443,"",Travel Program,0.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7140,60445,"",Special Events,30000.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7180,60123,"",Part-Time Labor,8960.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7180,60200,"","Equipment Over $5,000",0.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7180,60201,"","Equipment Under $5,000",350.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7180,60413,"",Supplies,3545.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7180,60417,"",Repairs Maintenance,1800.0,32,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7280,60401,"","Books,Dues Subscriptions",0.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7280,60404,"",Education Travél,100.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7280,60413,"",Supplies,1600.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7280,60420,"",Uniform Expense,250.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7280,60434,"",League Fees,100.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7280,60437,"",Trophies Awards,150.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7280,60491,"",Tennis Ouside Program,38000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60100,"",Personal Services,0.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60101,"",Overtime,4000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60123,"",Part-Time Labor,277900.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60404,"",Education Travel,1000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60415,"",Printing Reproduction,500.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60419,"",Telephone,1950.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60420,"",Uniform Expense,1800.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60426,"",Sports Supplies,1000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60433,"",Summer Services,14000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60436,"",Summer Events-Self Sustaining,24000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60438,"",Camp Shirts,3000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60443,"",Travel Program,38000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60445,"",SpecialEvents,4000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60456,"",Contingency,2000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60492,"",Day Camp Supplies,15000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60493,"",Tiny Tot Camp Supplies,6000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7310,60495,"",Transportation,15000.0,33,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7410,60496,"",Bedford Free Library,385856.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7410,60497,"",Bedford Hills Library,427579.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7410,60498,"",Katonah Library,639227.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7510,60100,"",Personal Services,0.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7510,60123,"",Part-Time Labor,16000.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7510,60401,"","Books,Dues Subscriptions",250.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7510,60413,"",Supplies,800.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7510,60419,"",Telephone,300.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7510,60421,"",Contractual Expense,2500.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7510,60499,"",Archival Restoration,8000.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7520,60123,"",Part-Time Labor,4200.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7520,60200,"","Equipment Over $5,000",0.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7520,60201,"","Equipment Under $5,000",700.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7520,60407,"",Electricity,1200.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7520,60413,"",Supplies,2000.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7520,60417,"",Repairs Maintenance,9000.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7520,60431,"",Equipment Repair,4000.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7520,60453,"",Refuse Removal,2400.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7520,60500,"",Trees Shrubs,1500.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7520,60501,"",Shop Supplies,4500.0,34,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7560,60100,"",Personal Services,0.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7560,60101,"",Overtime,1550.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7560,60123,"",Part-Time Labor,15000.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7560,60413,"",Supplies,8000.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7560,60414,"",Copier,100.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7560,60419,"",Telephone,1310.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7560,60421,"",Contractual Expense,5500.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7610,60413,"",Supplies,500.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7610,60428,"",Nutrition Program,37500.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7620,60100,"",Personal Services,20860.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7620,60101,"",Overtime,3250.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7620,60123,"",Part-Time Labor,76808.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7620,60402,"",Vehicle Expense,2500.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7620,60404,"",Education Travel,0.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7620,60413,"",Supplies,1500.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7620,60419,"",Telephone,720.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7620,60495,"",Transportation,4800.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7620,60502,"",Admission Fees,4000.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,7620,60503,"",Performers,4450.0,35,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8010,60100,"",Personal Services,19660.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8010,60101,"",Overtime,1750.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8010,60123,"",Part-Time Labor,23394.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8010,60404,"",Education Travel,150.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8010,60413,"",Supplies,150.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8010,60419,"",Telephone,200.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8010,60461,"",Research Advertising,0.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60100,"",Personal Services,237952.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60101,"",Overtime,3000.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60123,"",Part-Time Labor,45679.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60402,"",Vehicle Expense,1000.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60404,"",Education Travel,0.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60405,"",Consultant,0.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60407,"",Electricity,3000.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60413,"",Supplies,400.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60414,"",Copier,0.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60419,"",Telephone,1400.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60423,"",Master Plan Expenses,0.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60442,"",Septic Repair Program,0.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60449,"",Antioch-West County,0.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60450,"",Antioch-CDBG,0.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8020,60461,"",Research Advertising,400.0,36,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8025,60123,"",Part-Time Labor,21000.0,37,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8025,60405,"",Consultant,0.0,37,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8025,60421,"",Contractual Expense,6000.0,37,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8045,60490,"",Recycling,9500.0,37,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8080,60400,"",Contractual Expense,500.0,37,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8080,60421,"",Contractual Expense,500.0,37,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8080,60500,"",Trees Shrubs,1000.0,37,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8080,60504,"",Bedford Oak,6500.0,37,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8090,60400,"",Contractual Expense,500.0,37,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8090,60415,"",Printing Reproduction,500.0,37,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8090,60505,"",Programs,1000.0,37,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8091,60100,"",Personal Services,31399.0,38,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8091,60101,"",Overtime,1500.0,38,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8091,60123,"",Part-Time Labor,23394.0,38,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8091,60201,"","Equipment Under $5,000",150.0,38,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8091,60405,"",Consultant,0.0,38,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8091,60413,"",Supplies,400.0,38,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8091,60419,"",Telephone,200.0,38,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8091,60421,"",Contractual Expense,9000.0,38,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8093,60100,"",Personal Services,0.0,38,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8093,60101,"",Overtime,7420.0,38,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8093,60453,"",Refuse Removal,17600.0,38,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8160,60453,"",Refuse Removal,4000.0,39,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8810,60123,"",Part-Time Labor,4200.0,39,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8810,60201,"",Equipment Under,900.0,39,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8810,60413,"",Supplies,7000.0,39,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,8810,60421,"",Contractual Expense,10000.0,39,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9010,60800,"",State Retirement,807569.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9015,60801,"",Police Retirement,1288533.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9030,60802,"",Social Security,617844.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9031,60803,"",Medicare,149803.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9040,60804,"",Worker's Compensation,175000.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9041,60805,"",Safety Program,0.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9050,60806,"",Unemployment Insurance,0.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9060,60807,"",Health Insurance,3707132.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9061,60808,"",Teamsters Welfare Fund,29450.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9062,60809,"",PBA Welfare Fund,29000.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9063,60810,"",Dental Insurance,86434.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9064,60811,"",Optical Insurance,3976.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9065,60812,"",PBA Dental Insurance,87241.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9085,60813,"",Flexible Spending,2000.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9089,60814,"",Employee Assitance Program,3296.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9760,60732,"",Bond Anticipation Note Int,0.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9901,60900,"",Transfer to Debt Svc,1291490.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9949,60901,"",Transfer to Capital,0.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,001,9950,60902,"",Transfer to Other Funds,0.0,40,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,1910,60421,"",Insurance Expense,102000.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,1930,60455,"",Tax Certioraris,10000.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,1980,60447,"",MTA Payroll Tax,8231.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,1990,60456,"",Contingency,48500.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60100,"",Persona! Services,1680717.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60101,"",Overtime,162473.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60123,"",Part-Time Labor,38000.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60421,"",Contractual Expense,0.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60429,"",Major Repairs-Stone Gravel,125000.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60430,"",Major Repairs-Serices,286799.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60451,"",Gas Diesel,180902.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60457,"",TrafficSigns,27000.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60458,"",Street Light Maintenance,0.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60459,"",Pavement Marking,0.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60465,"",Liquid Asphalt,611486.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60466,"",Bituminous Concrete,45000.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60467,"",Calcium Chloride,25000.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60468,"",Drainage Supplies,50000.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60469,"","Lumber,Paint, Etc.",50000.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5110,60470,"",Storm Damage,25000.0,47,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5112,60421,"",Contractual Expense,65000.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5112,60452,"",Engineering Fees,15000.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5112,60471,"",Guide Rail,12000.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60100,"",Personal Services,265701.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60101,"",Overtime,10753.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60123,"",Part-Time Labor,0.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60200,"",Equipment Over,0.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60201,"",Equipment Under,6000.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60403,"",Equipment Lease/Rental,24000.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60472,"",Parts,142000.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60473,"","Lubricants, Chemicals",10000.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60474,"",Springs,4300.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60475,"",Hardware,6400.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60476,"",Tools,4650.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60477,"",Welding Supplies,1300.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60506,"",Tires,40000.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5130,60507,"",Services,115000.0,48,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60100,"",Personal Services,0.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60101,"",Overtime,0.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60123,"",Part-Time Labor,0.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60200,"",Equipment Over,0.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60201,"",Equipment Under,2700.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60401,"","Books,Dues Subscriptions",0.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60404,"",Education Travel,1500.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60407,"",Electricity,11000.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60408,"",Heating Fuel,12000.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60410,"",Water Charges,3000.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60413,"",Supplies,5400.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60414,"",Copier,4000.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60417,"",Repairs Maintenance,10000.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60419,"",Telephone,6000.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60421,"",Contractual Expense,2500.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60453,"",Refuse Removal,6500.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5140,60478,"",DOT Compliance,5800.0,49,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5142,60100,"",Personal Services,0.0,50,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5142,60101,"",Overtime,315069.0,50,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5142,60123,"",Part-Time Labor,0.0,50,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5142,60200,"",Equipment Over,0.0,50,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5142,60201,"",Equipment Under,0.0,50,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5142,60467,"",Calcium Chloride,27200.0,50,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5142,60479,"",Salt,425400.0,50,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5142,60480,"",Sand,100000.0,50,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5142,60507,"",Services,60000.0,50,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5182,60407,"",Electricity,10790.0,50,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5182,60458,"",Street Light Maintenance,1000.0,50,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,5182,60481,"",Emergency Lights,2000.0,50,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,9010,60800,"",State Retirement,395893.0,51,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,9030,60802,"",Social Security,140444.0,51,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,9031,60303,"",Medicare,35655.0,51,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,9040,60804,"",Worker's Compensation,500000.0,51,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,9041,60805,"",Safety Program,0.0,51,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,9060,60807,"",Health tnsurance,970603.0,51,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,9061,60808,"",Teamsters Welfare Fund,34950.0,51,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,9063,60810,"",Dental Insurance,1914.0,51,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,9760,60732,"",BAN Interest,0.0,51,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,9901,60900,"",Transfer to Debt Svc,1103953.0,51,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,9949,60901,"",Transfer to Capital,0.0,51,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,010,9950,60902,"",Transfer to Other Funds,0.0,51,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,015,1930,60455,"",Tax Certioraris,0.0,56,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,015,8025,60421,"",Contractual Expense,373320.0,56,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,015,9901,60900,"",Transfer to Debt Svc,18235.0,56,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,1375,60422,"",Credit Card Fees,0.0,69,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,1910,60421,"",Contractual Expense,5243.0,69,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,1964,60455,"",Tax Certioraris,0.0,69,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,1980,60447,"",MTA Payroll Tax,1343.0,69,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60100,"",Personal Services,317404.0,69,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60101,"",Overtime,17000.0,69,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60123,"",Part-Time Labor,107070.0,69,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60200,"",Equipment Over,0.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60201,"",Equipment Under,6000.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60402,"",Vehicle Expense,20000.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60404,"",Education Travel,1000.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60406,"",Outsourced Contracts,1000.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60407,"",Electricity,20000.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60410,"",Water Charges,30000.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60413,"",Supplies,20000.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60415,"",Printing Reproduction,1000.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60417,"",Repairs Maintenance,16500.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60419,"",Telephone,3600.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60420,"",Uniform Expense,2000.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60424,"",Special Projects,5000.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60453,"",Refuse Removal,5500.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60456,"",Contingency,6500.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60478,"",DOT Compliance,0.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60488,"",Chemicals,9500.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60489,"",Plantings,1500.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,7110,60491,"",Tennis Outside Program,0.0,70,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,9010,60800,"",State Retirement,69306.0,71,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,9030,60802,"",Social Security,27268.0,71,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,9031,60803,"",Medicare,6377.0,71,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,9040,60804,"",Worker's Compensation,16000.0,71,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,9041,60805,"",Safety Program,0.0,71,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,9060,60807,"",Health Insurance,116029.0,71,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,9061,60808,"",Teamsters Welfare Fund,4544.0,71,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,9760,60732,"",BAN Interest,0.0,71,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,9901,60900,"",Transfer to Debt Svc,79308.0,71,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,9949,60901,"",Transfer to Capital,0.0,71,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,050,9950,60902,"",Transfer to Other Funds,0.0,71,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,070,1964,60455,"",Tax Certioraris,500.0,81,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,070,5182,60407,"",Electricity,7407.0,81,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,070,5182,60421,"",Contractual Expense,1500.0,81,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,070,9901,60900,"",Transfer to Debt Svc,5127.0,81,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,080,1964,60455,"",s- Tax Certioraris,500.0,83,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,080,5182,60407,"",Electricity,15464.0,83,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,080,5182,60421,"",Contractual Expense,6000.0,83,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,080,9901,60900,"",Transfer to Debt Svc,12245.0,83,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,090,1964,60455,"",Tax Certioraris,500.0,85,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,090,5182,60407,"",Electricity,14540.0,85,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,090,5182,60421,"",Contractual Expense,1580.0,85,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,090,9901,60900,"",Transfer to Debt Svc,11106.0,85,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,1910,60421,"",Contractual Expense,755.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8320,60200,"","Equipment Over $5,000",0.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8320,60201,"","Equipment Under $5,000",0.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8320,60407,"",Electricity,9000.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8320,60413,"",Supplies,0.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8320,60417,"",Repairs Maintenance,4000.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8320,60419,"",Telephone,2300.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8320,60452,"",Engineering Fees,2000.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8320,60462,"","Licenses, Permits, Fees",300.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8320,60472,"",Parts,300.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8320,60483,"",Laboratory Tests,4000.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8320,60486,"",Due to Consolidated Water,18162.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8320,60487,"",Purchase of Water,2000.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8340,60421,"",Contractual Expense,7471.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,8340,60460,"",Leak Detection,400.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,9760,60732,"",Bond Anticipation Note Int,0.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,9901,60900,"",Transfer to Debt Svc,4592.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,9949,60901,"",Transfer to Capital,0.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,130,9950,60902,"",Transfer to Other Funds,0.0,100,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,1910,60421,"",Contractual Expense,900.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,8320,60200,"",Equipment Over,0.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,8320,60201,"",Equipment Under,0.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,8320,60407,"",Electricity,9000.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,8320,60413,"",Supplies,0.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,8320,60417,"",Repairs Maintenance,5000.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,8320,60419,"",Telephone,600.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,8320,60452,"",Engineering Fees,2798.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,8320,60462,"","Licenses, Permits, Fees",300.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,8320,60483,"",Laboratory Tests,3700.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,8320,60486,"",Due to Consolidated Water,40960.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,8340,60421,"",Contractual Expense,12986.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,8340,60460,"",Leak Detection,400.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,9760,60732,"",Bond Anticipation Note Int,0.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,9901,60900,"",Transfer to Debt Svc,15113.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,9949,60901,"",Transfer to Capital,0.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,140,9950,60902,"",Transfer to Other Funds,0.0,106,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,1910,60421,"",Contractual Expense,6095.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,1964,60455,"",Tax Certioraris,0.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,8320,60200,"","Equipment Over $5,000",0.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,8320,60201,"","Equipment Under $5,000",0.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,8320,60407,"",Electricity,9000.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,8320,60413,"",Supplies,0.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,8320,60417,"",Repairs Maintenance,5000.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,8320,60419,"",Telephone,600.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,8320,60452,"",Engineering Fees,585.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,8320,60462,"","Licenses, Permits, Fees",300.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,8320,60483,"",Laboratory Tests,3400.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,8320,60486,"",Due to Consolidated Water,62450.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,8340,60421,"",Contractual Expense,6154.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,8340,60460,"",Leak Detection,0.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,9760,60732,"",Bond Anticipation Note Int,0.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,9901,60900,"",Transfer to Debt Svc,9981.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,9949,60901,"",Transfer to Capital,0.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,150,9950,60902,"",Transfer to Other Funds,0.0,112,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,1980,60447,"",MTA Payroll Tax,203.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,1990,60456,"",Contingency,12939.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,8310,60100,"",Personal Services,59720.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,8320,60407,"",Electricity,40000.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,8340,60508,"",Contract Operations,579000.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,8340,60509,"",Administration,0.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,9010,60800,"",State Retirement,9615.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,9030,60802,"",Social Security,3703.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,9031,60803,"",Medicare,866.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,9040,60804,"",Worker's Compensation,1000.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,9060,60807,"",Health Insurance,16860.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,9063,60810,"",Dental Insurance,1379.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,9901,60900,"",Transfer to Debt Svc,0.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,9949,60901,"",Transfer to Capital,0.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,110,9950,60902,"",Transfer to Other Funds,0.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,100,3410,60421,"",Contractual Expense,112673.0,117,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,1980,60447,"",MTA Payroll Tax,35.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,4210,60123,"",Part-Time Labor,24296.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,4210,60402,"",Vehicle Expense,450.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,4210,60404,"",Education Travel,0.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,4210,60413,"",Supplies,350.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,4210,60415,"",Printing Reproduction,4000.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,4210,60416,"",Facility Rentals,2000.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,4210,60419,"",Telephone,850.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,4210,60421,"",Contractual Expense,3520.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,4210,60463,"",Postage,4140.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,9010,60800,"",State Retirement,3790.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,9030,60802,"",Social Security,1506.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,9031,60803,"",Medicare,352.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,160,9040,60804,"",Worker's Compensation,211.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,230,1964,60455,"",Tax Certioraris,500.0,121,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,230,2341,60400,"",Contractual,419998.0,121,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60635,"",2007 Bond Principal,26000.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60636,"",2010 Bond Principal,0.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60637,"",2011 Bond Principal,94351.05,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60639,"",2013 (2004 Ref) Bond Principal,0.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60640,"",2014 (2007 Ref) Bond Principal,0.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60641,"",2015A Bond Principal,35043.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60643,"",2017 Bond Principal,395660.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60644,"",2019 Bond Principal,392718.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60735,"",2007 Bond Interest,1950.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60736,"",2010 Bond Interest,0.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60737,"",2011 Bond Interest,10017.48,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60739,"",2013 (2004 Ref) Bond Interest,0.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60740,"",2014 (2007 Ref) Bond Interest,0.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60741,"",2015A Bond Interest,9865.58,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60743,"",2017 Bond Interest,211395.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,800,9710,60744,"",2019 Bond Interest,114488.89,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60633,"",EFC Bond-Truck-Principal,15000.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60635,"",2007 Bond Principal,78000.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60636,"",2010 Bond Principal,0.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60637,"",2011 Bond Principal,149320.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60639,"",2013 (2004 Ref) Bond Principal,0.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60640,"",2014 (2007 Ref) Bond Principal,0.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60641,"",2015A Bond Principal,346071.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60643,"",2017 Bond Principal,84550.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60644,"",2019 Bond Principal,177964.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60733,"",EFC Bond-Truck-Interest,1111.18,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60735,"",2007 Bond Interest,6675.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60736,"",2010 Bond Interest,0.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60737,"",2011 Bond Interest,17220.82,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60739,"",2013 (2004 Ref) Bond Interest,0.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60740,"",2014 (2007 Ref) Bond Interest,0.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60741,"",2015A Bond Interest,117350.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60743,"",2017 Bond interest,35874.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,801,9710,60744,"",2019 Bond Interest,74817.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60634,"",EFC Bond-Filt Plant-Principal,1065000.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60635,"",2007 Bond Principal,32000.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60636,"",2010 Bond Principal,0.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60639,"",2013 (2004 Ref) Bond Principal,0.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60640,"",2014 (2007 Ref) Bond Principal,0.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60641,"",2015A Bond Principal,3243.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60642,"",2015B Bond Principal-Roosevelt,25000.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60644,"",2019 Bond Principal,4386.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60734,"",EFC Bond-Filt Plant-Interest,352158.05,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60735,"",2007 Bond Interest,2512.5,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60736,"",2010 Bond Interest,0.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60739,"",2013 (2004 Ref) Bond Interest,0.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60740,"",2014 (2007 Ref) Bond Interest,0.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60741,"",2015A Bond Interest,800.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60742,"",2015B Bond Interest-Roosevelt,31063.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,802,9710,60744,"",2019 Bond Interest,1776.45,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,803,9710,60635,"",2007 Bond Principal,0.0,128,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,803,9710,60636,"",2010 Bond Principal,0.0,128,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,803,9710,60637,"",2011 Bond Principal,4050.0,128,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,803,9710,60639,"",2013 (2004 Ref) Bond Principal,0.0,128,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,803,9710,60735,"",2007 Bond Interest,0.0,128,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,803,9710,60736,"",2010 Bond Interest,0.0,128,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,803,9710,60737,"",2011 Bond Interest,542.0,128,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,803,9710,60739,"",2013 (2004 Ref) Bond Interest,0.0,128,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60635,"",2007 Bond Principal,7000.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60636,"",2010 Bond-Principal,0.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60637,"",2011 Bond Principal,13548.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60639,"",2013 (2004 Ref} Bond Principal,0.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60640,"",2014 (2007 Ref) Bond Principal,0.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60641,"",2015A Bond Principal,32463.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60643,"",2017 Bond Principal,7153.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60644,"",2019 Bond Principal,15111.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60735,"",2007 Bond Interest,525.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60736,"",2010 Bond Interest,0.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60737,"",2011 Bond Interest,1813.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60739,"",2013 (2004 Ref) Bond Interest,0.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60740,"",2014 (2007 Ref) Bond Interest,0.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60741,"",2015A Bond Interest,8590.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60743,"",2017 Bond Interest,3294.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,804,9710,60744,"",2019 Bond Interest,5010.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60635,"",2007 Bond Principal,10000.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60636,"",2010 Bond Principal,0.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60637,"",2011 Bond Principal,7599.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60639,"",2013 (2004 Ref) Bond Principal,0.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60640,"",2014 (2007 Ref) Bond Principal,0.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60641,"",2015A Bond Principal,0.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60643,"",2017 Bond Principal,10710.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60644,"",2019 Bond Principal,33538.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60735,"",2007 Bond Interest,750.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60736,"",2010 Bond Interest,0.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60737,"",2011 Bond Interest,1016.78,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60739,"",2013 (2004 Ref) Bond Interest,0.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60740,"",2014 (2007 Ref) Bond Interest,0.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60741,"",2015A Bond Interest,0.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60743,"",2017 Bond Interest,3220.67,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,805,9710,60744,"",2019 Bond Interest,12473.55,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,807,9710,60644,"",2019 Bond Principal,3649.0,132,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,807,9710,60744,"",2019 Bond Interest,1478.0,132,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,808,9710,60644,"",2019 Bond Principal,8715.0,133,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,808,9710,60744,"",2019 Bond Interest,3530.0,133,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,809,9710,60644,"",2019 Bond Principal,7904.13,134,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,809,9710,60744,"",2019 Bond interest,3201.87,134,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,814,9710,60635,"",2007 Bond Principal,9000.0,135,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,814,9710,60637,"",2011 Bond Principal,4938.0,135,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,814,9710,60639,"",2013 (2004 Ref) Bond Principal,0.0,135,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,814,9710,60735,"",2007 Bond Interest,675.0,135,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,814,9710,60737,"",2011 Bond Interest,500.0,135,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,814,9710,60739,"",2013 (2004 Ref) Bond Interest,0.0,135,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,815,9710,60637,"",2011 Bond Principal,9063.0,136,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,815,9710,60639,"",2013 (2004 Ref) Bond Principal,0.0,136,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,815,9710,60737,"",2011 Bond Interest,918.0,136,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,815,9710,60739,"",2013 (2004 Ref) Bond Interest,0.0,136,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,825,9710,60639,"",2013 (2004 Ref) Bond Principal,0.0,137,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,825,9710,60640,"",2014 (2007 Ref) Bond Principal,0.0,137,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,825,9710,60641,"",2015A Bond Principal,14626.0,137,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,825,9710,60739,"",2013 (2004 Ref) Bond Interest,0.0,137,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,825,9710,60740,"",2014 (2007 Ref) Bond Interest,0.0,137,town-of-bedford_2021_adopted_f9fcb74e.pdf
+expense,825,9710,60741,"",2015A Bond Interest,3609.0,137,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41001,"",Real Property Taxes,14466900.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41081,"",Pmt in Lieu of Taxes,37666.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41090,"",Penalty Fees,625000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41120,"",Sales Tax,3242000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41132,"",CC Fees-Receiver's,18000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41133,"",CC/Parking Permit Fees,0.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41170,"",Franchise Fees,365000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41175,"",PEG Grant,0.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41232,"",Memo Bill Fees,1000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41233,"",ACH Fees,0.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41235,"",Tax Advertising Exp Fees,2000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41255,"",Clerk Fees,24750.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41256,"",Elections Reimbursement,32200.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41520,"",Police Fees,77500.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41522,"",Alarm Fees,178000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41523,"",Prisoner Transport Fees,0.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41524,"",SEAS/DWI Fees,7500.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41525,"",Mulit-Enforcement Grant,4000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41550,"",Dog Pound/Control Fees,1500.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41560,"",Safety Inspection Fees,650000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41603,"",Vital Statistics Fees,3000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41720,"",Parking-Lot 1,182500.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41721,"","Parking-Lot 2,4,5 7",327450.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,41722,"",Parking-Lot 3,349200.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42001,"",Park Recreation Fees,188600.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42012,"",Tennis Fees,45125.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42025,"",Summer Camp Fees,428800.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42035,"",TriFesta,0.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42089,"",Performing Arts,20000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42100,"",Sr. Nutrition,12500.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42110,"",Zoning Fees,20000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42111,"",Wetlands Fees,5500.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42115,"",Planning Board Fees,20000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42117,"",Escrow,0.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42200,"",Intergovernmental Revenue,0.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42250,"",Antioch Housing Project,0.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42376,"",Refuse Garbage Services,5000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42389,"",Recycling,7000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42401,"",Interest Earnings,22000.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42402,"",Unemployment Interest,100.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42410,"",Rental-Post Office/Other,147576.0,14,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42411,"",Rental-BH Comm House/Museur,4000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42412,"",Rental-Train Station,4800.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42540,"",Bingo-Games of Chance,50.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42544,"",Dog Licenses,20375.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42545,"",Other Licenses,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42610,"",Fines Forfeited Bail,523000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42611,"",Fines Penalties-Dog Cases,250.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42620,"",Forfeiture of Deposits,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42652,"",Clean Up Days,10000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42665,"",Sales of Equipment,30000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42680,"",Insurance Recoveries,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42681,"",Worker's Comp Reimbursement.,140000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42700,"",Medicare D Reimbursement,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42701,"",Refund of PY Expense,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42705,"",Gifts Donations,6000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42706,"",DARE Donations,3000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42707,"",Explorer's Donations,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42711,"",Other Financing Sources,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42770,"",Miscellaneous Revenues,27500.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42771,"",Historians Revenue,5000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42772,"",Historic Bldg Preservation Fee,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42775,"",Supervisor's Special Projects,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42776,"",Filming Permits,75000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,42777,"",Bounced Check Fees,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43001,"",State Revenue Sharing,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43005,"",Mortgage Tax,990000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43040,"",STAR Program,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43050,"",Theatre Arts Grant,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43060,"",Records Mgmt Grant,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43089,"",Other Gen Government Aid,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43389,"",Other Pub Safety,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43392,"",NYS Archive Grant,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43396,"",Law Enforcement Block Grant,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43397,"",Police Grant-Buckle Up NY-STEP,5000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43399,"",Police-Youth-DCSF,5000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43483,"",Drug Abuse-OASAS,5000.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43484,"",Drug Abuse Grant-BCSD,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43820,"",Youth Programs,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43821,"",Crusher Rd Remediation,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43822,"",Millers/Narrows.Beaver Dam EO,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,43960,"",State Aid Emergency,0.0,15,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,44389,"",Other Public Safety-COPS,3000.0,16,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,44486,"",DEA-Asset Forfeiture,0.0,16,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,44960,"",Federal! Aid Emergency,0.0,16,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,001,1000,45041,"",Interfund Transfer,0.0,16,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,41001,"",Real Property Taxes,7907643.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,42301,"",Snow Ice,50000.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,42389,"",Recycling,97000.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,42401,"",Interest Earnings,10000.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,42650,"",Sale of Scrap Metal,1400.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,42665,"",Sales of Equipment,30000.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,42680,"",Insurance Recoveries,20000.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,42681,"",Worker's Comp Reimbursement,0.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,42700,"",Medicare D Reimbursement,0.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,42701,"",Refund of PY Expense,0.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,42711,"",Other Financing Sources,0.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,42770,"","Miscellaneous Revenues ($3,000.00",3000.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,42774,"",Street Opening Fees,15000.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,43501,"","CHIPS ($259,440.00",259440.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,43960,"",State Aid Emergency,0.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,44960,"",Federal Aid Emergency,0.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,010,1000,45041,"",Interfund Transer,0.0,45,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,015,1000,41001,"",Real Property Taxes,391555.0,56,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,015,1000,42403,"",Open Space Interest,0.0,56,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,015,1000,45041,"",Interfund Transfer,0.0,56,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,050,1000,41001,"",Real Property Taxes,793742.0,68,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,050,1000,42001,"",Park Recreation Fees,113250.0,68,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,050,1000,42401,"",Interest Earnings,600.0,68,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,050,1000,42665,"",Sales of Equipment,5200.0,68,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,050,1000,42680,"",Insurance Recoveries,0.0,68,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,050,1000,42681,"",Worker's Comp Reimbursement,700.0,68,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,050,1000,42701,"",Refund of PY Expense,0.0,68,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,050,1000,42770,"",Miscellaneous Revenues,2500.0,68,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,050,1000,45041,"",Interfund Transfer,0.0,68,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,070,1000,41001,"",Real Property Taxes,14459.0,81,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,070,1000,42401,"",Interest Earnings,75.0,81,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,070,1000,42701,"",Refund of PY Expense,0.0,81,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,070,1000,45041,"",Interfund Transfer,0.0,81,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,080,1000,41001,"",Real Property Taxes,34089.0,83,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,080,1000,42401,"",Interest Earnings,120.0,83,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,080,1000,42701,"",Refund of PY Expense,0.0,83,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,080,1000,45041,"",Interfund Transfer,0.0,83,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,090,1000,41001,"",Real Property Taxes,27626.0,85,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,090,1000,42401,"",Interest Earnings,100.0,85,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,090,1000,42701,"",Refund of PY Expense,0.0,85,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,090,1000,45041,"",Interfund Transfer,0.0,85,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,130,1000,41001,"",Real Property Taxes,21229.0,98,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,130,1000,41090,"",Penalty Fees,0.0,98,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,130,1000,42140,"",Metered Sales,33208.0,98,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,130,1000,42145,"",Meter Rentals,296.0,98,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,130,1000,42148,"",Water Relevy Penalty,47.0,98,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,130,1000,42401,"",Interest Earnings,500.0,98,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,130,1000,42680,"",Insurance Recoveries,0.0,98,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,130,1000,42770,"",Miscellaneous Revenues,0.0,98,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,130,1000,45041,"",Interfund Transfer,0.0,98,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,140,1000,41001,"",Real Property Taxes,61288.0,104,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,140,1000,41090,"",Penalty Fees,0.0,104,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,140,1000,42140,"",Metered Sales,29747.0,104,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,140,1000,42145,"",Meter Rentals,375.0,104,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,140,1000,42148,"",Water Relevy Penalty,47.0,104,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,140,1000,42401,"",interest Earnings,300.0,104,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,140,1000,45041,"",Interfund Transfer,0.0,104,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,150,1000,41001,"",Real Property Taxes,45699.0,110,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,150,1000,41090,"",Penalty Fees,0.0,110,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,150,1000,42140,"",Metered Sales,56850.0,110,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,150,1000,42145,"",Meter Rentals,791.0,110,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,150,1000,42148,"",Water Relevy Penalty,25.0,110,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,150,1000,42401,"",Interest Earnings,200.0,110,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,150,1000,45041,"",Interfund Transfer,0.0,110,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,110,1000,41001,"",Real Property Taxes,0.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,110,1000,42120,"",Sewer Rents-Inside District,376635.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,110,1000,42143,"",DOCS NYC,348650.0,114,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,100,1000,41001,"",Real Property Taxes,112673.0,117,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,160,1000,41681,"",Shared Svcs-Lewisboro,6500.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,160,1000,41682,"",Shared Svcs-Pound Ridge,13000.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,160,1000,41683,"",Shared Svcs-Bedford,22000.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,160,1000,43483,"",Drug Abuse-OASAS,4000.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,160,1000,45041,"",Interfund Transfer,0.0,119,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,230,1000,41001,"",Real Property Taxes,367498.0,121,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,230,1000,42773,"",Fly Car Revenue,53000.0,121,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,800,1000,42401,"",Interest Earnings,0.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,800,1000,45030,"",Interfund Transfer-General,1291489.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,800,1000,45720,"",Refunding Issuance Premium,0.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,800,1000,45721,"",Bond Premium,0.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,800,1000,45791,"",Advance Refunding Proceeds,0.0,125,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,801,1000,41062,"",Town Pmt to Reduce Levy,0.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,801,1000,42401,"",Interest Earnings,0.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,801,1000,45031,"",Interfund Transfer-Highway,1103953.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,801,1000,45721,"",Bond Premium,0.0,126,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,802,1000,42401,"",Interest Earnings,0.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,802,1000,45032,"",Interfund Transfer-Consolidate,1517939.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,802,1000,45721,"",Bond Premium,0.0,127,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,803,1000,42401,"",interest Earnings,0.0,128,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,803,1000,45033,"",Interfund Transfer-Cedar Downs,4592.0,128,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,804,1000,42401,"",Interest Earnings,0.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,804,1000,45034,"",Interfund Transfer-BVP,94507.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,804,1000,45721,"",Bond Premium,0.0,129,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,805,1000,41062,"",Twm Pmt to Reduce Levy,0.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,805,1000,42401,"",Interest Earnings,0.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,805,1000,45035,"",Interfund Transfer-BHP,79308.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,805,1000,45721,"",Bond Premium,0.0,130,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,1000,42401,"",Interest Earnings,0.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,1000,45036,"",Interfund Transfer-KMP,-89977.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,1000,45721,"",Bond Premium,0.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60635,"",2007 Bond Principal,13000.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60636,"",2010 Bond Principal,0.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60637,"",2011 Bond Principal,7132.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60639,"",2013 (2004 Ref) Bond Principal,0.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60640,"",2014 (2007 Ref) Bond Principal,0.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60641,"",2015A Bond Principal,28554.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60643,"",2017 Bond Principal,11927.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60644,"",2019 Bond Principal,11007.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60735,"",2007 Bond Interest,975.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60736,"",2010 Bond Interest,0.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60737,"",2011 Bond Interest,955.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60739,"",2013 (2004 Ref) Bond Interest,0.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60740,"",2014 (2007 Ref) Bond Interest,0.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60741,"",2015A Bond Interest,7574.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60743,"",2017 Bond Interest,5493.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,806,9710,60744,"",2019 Bond tnterest,3360.0,131,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,807,1000,45042,"",Interfund Transfer-BVL,5127.0,132,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,807,1000,45721,"",Bond Premium,0.0,132,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,808,1000,45043,"",Interfund Transfer-BHL,12245.0,133,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,809,1000,45044,"",Interfund Transfer-KL,11106.0,134,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,809,1000,45721,"",Bond Premium,0.0,134,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,814,1000,42401,"",Interest Earnings,0.0,135,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,814,1000,45039,"",Interfund Transfer-BVP,15113.0,135,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,815,1000,42401,"",Interest Earnings,0.0,136,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,815,1000,45040,"",Interfund Transfer-Old Post,9981.0,136,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,825,1000,42401,"",Interest Earnings,0.0,137,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,825,1000,45037,"",Interfund Transfer-Open Space,18235.0,137,town-of-bedford_2021_adopted_f9fcb74e.pdf
+revenue,825,1000,45721,"",Bond Premium,0.0,137,town-of-bedford_2021_adopted_f9fcb74e.pdf

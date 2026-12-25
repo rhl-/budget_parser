@@ -1,0 +1,225 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,1010,"",Legis-Personal Service,4000.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1010,4010,"",Legis-Supplies Misc.,3000.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1010,4030,"",Legis-Travel Other,1000.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,1010,"",Judicial-Personal Service,46205.38,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,1020,"",Judicial-Personal Service,43703.78,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,1030,"",Judicial-Court Clerk,80200.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,1040,"",Judicial-Court Clerk2,68200.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,1050,"",Judicial-Asst Court Clerk,53840.68,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,1060,"",Judicial-Asst CourtClerk2,6140.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,1070,"",Consulting Fees,11000.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,1080,"",Judicial Stipend,0.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,2000,"",Village Justice Equipment,1903.5,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,4000,"",Judicial-Telephone,0.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,4010,"",Judicial-Supply Misc.,11671.5,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,4020,"",Judicial-Travel/Conventn,2000.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,4040,"",Judicial-StenoFee/Trial/H,9500.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1110,8000,"",Judicial-Hospitilization,157535.88,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1220,1010,"",Super.-Personal Services,5500.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1220,1020,"",Super-Confident.Secretary,50000.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1220,1030,"",OFFICE MANGER,0.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1220,1040,"",Administrative Assignment Stipenc,32390.89,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1220,4000,"",Super-Telephone,0.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1220,4010,"",Super-Supply Misc Expns,2000.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1220,4030,"",Super-Membership Dues,3300.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1220,4050,"",Super-Travel Conventn,1600.0,6,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1315,1010,"",Comptroller-Pers Serv,85500.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1315,1020,"",Comptroller-PerServ/Deput,60000.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1315,1030,"",Comptroller-Payroll Contr,0.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1315,4000,"",Comptroller-Telephone,0.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1315,4010,"",Comptroller-Supply/Misc,5500.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1315,4020,"",Comptroller-Payroll Chrgs,20000.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1315,4040,"",Comptroller-Training,2000.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1315,8000,"",Hospitalization,0.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1315,800A,"",Comptroller Hosp opt out,4000.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1320,4010,"",Auditor-Auditor Fees,30105.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,1010,"",Tax Reciever Salary,0.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,1020,"",Deputy Tax Reciever,88228.49,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,1030,"",Tax-Part Time Asst,31800.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,2000,"",Tax Collect-Equipment,1000.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,2010,"",Tax-Computer/Consult CV,15000.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,2020,"",COMPUTER SERV COORDINATO,1000.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,4000,"",Tax Collect-Telephone,0.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,4010,"",Tax Collect-Supply Misc,5000.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,4030,"",Tax-ETC Printing Supply,5500.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,4040,"",Tax Lien Advertising,400.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,4070,"",Tax Collect-Training,1300.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,407A,"",Dues Subscriptions,900.0,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1330,8000,"",Tax Coll-Hospitalization,45825.48,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,1010,"",Assessor-Salary-Full Time,140967.41,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,1020,"",Assess-Clerk's Salary,82446.01,7,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,1030,"",Tax Coll-Temporary Help,0.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,2000,"",Assessor-Equipment,3000.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,4000,"",Assess-Telephone,0.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,4010,"",Assessor-Supply Misc,2000.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,4020,"",Assessor-Board of Review,1600.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,4030,"",Assess-ComputerServ/Print,9000.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,4040,"",Assess-Dues Conferences,3400.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,4050,"",Assessor-Tax Mapping,3900.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,408A,"",SUSTAINING EQUITY EXPENSE,1000.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,4090,"",Consulting Services,25000.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1355,8000,"",Assessor-Hospitalization,40118.88,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1410,1010,"",Clerk-Salary-Full Time,5000.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1410,1020,"",Deputy Town Clerk,68236.13,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1410,1030,"",DEPUTY TOWN CLERK,2631.76,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1410,4000,"",TwnClerk-Telephone,0.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1410,400A,"",LEGAL NOTICES,4500.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1410,4010,"",TwnClerk-Supply Misc.,2900.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1410,401A,"",EZ PASS,2625.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1410,401B,"",BAS SOSTWARE LICENSING,2500.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1410,4030,"",TwnClerk-Travel Convent,4500.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1410,4040,"",DOG LICENSING,13100.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1410,800A,"",HOSPITALIZATION OPT-OUT,4000.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1420,1000,"",Law/Attomey Pers Serv.,6000.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1420,4010,"",Law-Certiorari Legal,28000.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1420,4020,"",Law-Certiorari Appraisals,10000.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1420,4040,"","PROF. ASSNS., TRAVEL CON",500.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1420,4050,"",Law-Special Counsel Fees,15000.0,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1420,8000,"",HOSPITALIZATION,45825.48,8,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1440,1010,"",Engineer-Salary,27318.18,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1440,1020,"",ENGINEER ASSISTANT,2631.76,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1440,4010,"",Engineer-Supply Exp.,1000.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1440,4020,"",Engineer-Print Tax Maps,250.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1450,1010,"",Election-Custodial Salary,8254.75,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1450,4010,"",Comp Elec Ins Gen Elec,32200.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1450,4160,"",Elections-Messenger,300.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1450,4180,"",Elect-Party Representativ,300.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1460,4510,"",Histor-Record Mgmt Grant,26900.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,1010,"",Bldg-Caretaker's Salary,61532.2,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,1020,"",Blids-Part Time Caretaker,44453.03,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,1030,"",Bldg-Groundskeeper,5500.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,3000,"",Bld-Capital Improvements,340000.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,4010,"",Bldg-Supplies Materials,28000.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,4020,"",Bldgs-Fuel,18100.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,4030,"",Bldgs-Light Power,23000.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,4050,"",Bld-Repair/Maintenance,57000.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,4060,"",Bldg-Snow Removal,16500.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,4070,"",Bldg-Exterminator (5),2800.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,4080,"",Bldg-Landscaping,54000.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,4090,"",Website Maintenance Licenses,5000.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,4091,"",SERVER,10000.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,4100,"",POSTAGE,15000.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,4110,"",PITNEY BOWES COPIERS,15000.0,9,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,4120,"",Bldg-Telephone,24000.0,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1620,8000,"",Bldgs-Hospitalization,20059.44,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1910,4000,"",Allocated Insurance,221364.44,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1930,4000,"",Allocated Judgemts&Claims,12000.0,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1930,4010,"",Scar,2000.0,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1950,4000,"",Tax Assess on Property,3300.0,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1989,4500,"",Miscellaneous,0.0,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,1990,4000,"",Contingent Account,80000.0,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,3120,1000,"",Constable-Part time,71066.47,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,3120,1010,"",CONSTABLES' SALARY-CHIEF,4978.12,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,3120,1020,"",CROSSING GUARD SALARY,5150.0,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,3120,2000,"",Constables-Equipment,9000.0,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,3120,2001,"",OC - TRAINING,2300.0,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,3120,2002,"",UNIFORMS,3700.0,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,3120,4000,"",Constables-Car Expenses,4000.0,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,3120,4010,"",Constable-Supply/Misc Exp,3000.0,10,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,4210,401A,"",PACT - EXPS,38000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,4540,0040,"",Ambulance-Allocated,2001181.26,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,4540,4020,"",AMBULANCE - FUEL,12000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,4540,4030,"",AMBULANCE-LIGHT POWER,0.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,4540,4070,"",AMBULANCE - REPAIRS MAIN,6000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,4540,407A,"",AMBULANCE - ZOLL MAINT. CON,5425.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,4540,4080,"",Proclaim Services,45000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,4540,4090,"",Ambulance-EVAC,250000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7010,4000,"",Council-Pelham Art Center,3500.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,1010,"",Rec-Supt.Salary,100425.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,1020,"",Rec-Secretary Salary,51679.6,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,1030,"",Rec Supv/Senior Citizen,57504.08,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,103B,"",REC. ASSISTANT,79693.11,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,1040,"",Non Contractual Employees,50000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,1041,"",Juliannes Tennis Courts,9000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,1050,"",Glover Security,50000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,1060,"",Winter Basketball,65000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,1080,"",Rec-Summer Camp P/S,198000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,1120,"",Salaries Youth Bureau,5000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,2000,"",EQUIPMENT,6000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4000,"","Rec-Tele-Off,Glover/6thSt",0.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4010,"",Rec-Office Expense,35000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4020,"",Rec-Awards,1000.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4040,"",Rec-Cont.Youth Program,0.0,11,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4050,"",Rec-Custodial Youth Centr,0.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4080,"",Southeast Consortium,17000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4120,"",Rec-Van Allow/Expenses,6500.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4150,"",Rec-Summer Concerts,16000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4160,"",Rec-Fields Maint-Schools,22000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4161,"",LIGHTING-GLOVER FIELD,45000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4180,"",Rec-Senior Citizens,7000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4200,"",Rec-Softball Officials,10000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4210,"",Rec-Special Youth,22000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4211,"",RECREATION INSTRUCTOR CON,465000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4212,"",REC EXPENSES (CAMP TINY E,48000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4220,"",Rec-Special Adult,5000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,4230,"",Rec-Summer Day Camp,90000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,5000,"",REC. SOCCER EXPENSE,40000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,5030,"",RUGBY,5000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,5040,"",YOUTH FOOTBALL,17000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,8000,"",Rec-Hospitalization,157535.88,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7140,800A,"",REC - HOSPITALIZATION OPT Ol,0.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7310,4010,"","",0.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7510,1000,"",Historian-Pers.Services,600.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7510,4010,"",Historian-Supply/Misc Exp,300.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7510,4030,"",Historian-Microfilming,1000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7550,4000,"",Celebrations-Memorial Day,4500.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7550,4010,"",Celebrations-Special,10000.0,12,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7610,1020,"",Senior-PersServ-Advocate,10148.75,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7610,4000,"",Senior-Tele/SupplyDrop In,2400.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7610,4010,"",Senior-Supply Expenses,0.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7610,4020,"",Senior-Expanded Projects,10000.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7610,4030,"",Senior-Van Allow/Repairs,7800.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,7610,4040,"",SENIOR CITIZEN GRANT,20860.82,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,8025,4000,"",Library-Board,87151.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,8025,4010,"",Library-Payroll,568781.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,8025,4020,"",Library-Payroll Taxes,51191.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,8025,4030,"",Library-Landscaping/Snow Remov,28400.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,8025,4040,"",Library-Auditor,7550.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,8025,4050,"",Library-Gas Electric,36800.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,8025,4060,"",Library-NY State Retirement,78989.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,8025,8000,"",Library-Hospitalization,100297.2,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,9010,8000,"",EmpBenefit-Health Insur.,105170.28,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,9010,8010,"",EmpBenefit-NYS Retire Sys,211666.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,9010,8030,"",EmpBenefit-SocialSecurity,96488.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,9010,8040,"",EmpBenefit-Workers'Comp.,14346.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+expense,A,9010,8050,"",EmpBenefit-UnEmploy.Ins.,0.0,13,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,1090,0000,"",Int/Pen on Real Property,100000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,1232,0000,"",Tax Collection Fees,12000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,1232,1000,"",FEES SCHOOL TAX,614000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,1232,2000,"",CREDIT CARD FEE,0.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,1255,0000,"",Clerk Fees,5000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,1520,0000,"","Fines, Fees, Forf",255174.86,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,1521,0000,"",MISC. BILLINGS,3000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2001,1000,"",Day Camp,330000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2001,2000,"",Special Adult Athletics,14000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2001,3000,"",Concert Sponsorships,2500.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2001,4000,"",Special Youth Program,75000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2001,4A00,"",SPECIAL YOUTH PROGRAM C,670000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2001,4B00,"",SPECIAL YOUTH TINY BIG T,210000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2001,4C00,"",Rec-Winter Basketball,80000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2001,5000,"",RECREATION SOCCER,145000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2001,6000,"",RECREATION BOYS LACROSS,3000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2001,8000,"",RECREATION - FOOTBALL,23000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2001,9000,"",RECREATION - RUGBY,12000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2095,0000,"",Tennis ID Program,12000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2401,0000,"",Interest Eamings,110000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2412,0000,"",Rentals of Real Property,0.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2680,0000,"",Insurance Recoveries,0.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2683,0000,"",Self-Insurance Recoveries,0.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2709,2000,"",Health Insurance Contributions,91650.96,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2770,0000,"",Pelham Day Care Center,45083.28,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2770,1000,"",Ambulance- Revenue,500000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2770,2000,"",EVAC Fuel/Zoll Reimbursement,12000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2771,0000,"",Unclassified Rev-Gen,20000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2771,2000,"",GLOVER FIELD LGT REIIMBUF,35000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2771,3000,"",BOARD OF ELECTIONS,9500.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2771,8000,"",REC YOUTH FOOTBALL,0.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,2771,9000,"",SENIOR CITIZEN GRANT,20576.58,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,3001,0000,"",State Aid - Per Capita,85000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,3002,0000,"",Dept of Correction/Reimb.,8000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,3005,0000,"",Mortgage Tax,375000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,3089,1000,"",GRANT REVENUES,286000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,3484,0000,"",Pelham Together,8000.0,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,1001,0000,"",Real Property Tax,3986856.94,14,town-of-pelham_2027_adopted_7129b860.pdf
+revenue,A,"","","",Fund Balance Allocation,125000.0,14,town-of-pelham_2027_adopted_7129b860.pdf

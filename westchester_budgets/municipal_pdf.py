@@ -19,6 +19,8 @@ from pathlib import Path
 
 import pymupdf
 
+from . import scans
+
 OTHER_REVENUE = "Fines, interest, rent and other"
 GENERAL_FUNDS = ("A", "001", "010", "A1", "101")
 
@@ -29,6 +31,7 @@ def general_fund(funds) -> str | None:
     return next((f for f in GENERAL_FUNDS if f in present), None)
 
 
+MOST_PAGES_AGAIN = 25  # a scan with more bad pages than this is too poor, or in a layout not known
 CENTS = Decimal("0.05")  # the same for books that print cents
 ROUNDING = 2  # dollars a printed total may miss its lines by; reported, not hidden
 AMOUNT = re.compile(r"^(-?)\$?(\(?)(-?)\$?([1-9]\d{0,2}(?:,\d{3})+|0|[1-9]\d*)(\.\d\d)?(\)?)$")
@@ -44,6 +47,7 @@ COLUMN_NAME = re.compile(r"\b(?:actuals?|budget|adopted|revised|original)\b", re
 FLAGS = re.compile(r"^([a-z]{1,2} )+(?=[A-Z])")  # small letters some books print beside the account code
 MARK = re.compile(r"\b\d{4}\.\d{3} ([RE])\b")  # revenue or expense, after the account code
 SIDE_TOTAL = re.compile(r"\b(Revenue|Expense) Total\b")
+PRELIMINARY = re.compile(r"\bpreliminary\b", re.I)
 ANY_YEAR = re.compile("")
 ADOPTED = re.compile(r"\badopted\b", re.I)
 SIDE = re.compile(r"(REVENUES?|EXPENDITURES?|APPROPRIATIONS?)$")  # a heading of its own, in the middle of a page
@@ -69,8 +73,11 @@ STYLES = (
     Style("long-numbers", r"\b\d{3}-\d{4}-\d{6}-\d{4}-\d\d\b", r"^(?P<fund>\d{3})-(?P<function>\d{4})-(?P<object>\d{6})-\d{4}-\d\d\b"),
     Style("grouped-objects", r"\b[A-Z]\d{4} \.\d ", r"^(?P<fund>[A-Z]{1,2})(?P<function>\d{4})(?: ?\.(?P<object>\d{1,3}))?\b",
           inherit=r"\.(?P<object>\d{3}) "),
+    Style("long-objects", r"\b[A-Z]{1,2}\d{4}\.(\d[\dA-Z]{3}|\d{3}[A-Z]) ", r"^(?P<fund>[A-Z]{1,2})(?P<function>\d{4})\.(?P<object>\d[\dA-Z]{3}|\d{3}[A-Z]?)\b",
+          uncoded=r"^Fund Balance Allocation"),
+    Style("name-first", r"[A-Za-z)] [A-Z]\d{4}-\d\d [\d-]", r"\b(?P<fund>[A-Z]{1,2})(?P<function>\d{4})\d?-(?P<object>\d{2,3})\b"),
     Style("dashed", r"\b[A-Z]\d?-\d{4}-\d{4}-\d{3}-\d\d\b", r"^(?P<fund>[A-Z]\d?)-(?P<function>\d{4})-(?P<object>\d{4})(?:-\d{3}-\d\d)?\b"),
-    Style("org-object", r"\b0\d{6} [45]\d{4} ", r"^(?P<fund>\d{3})(?P<function>\d{4}) (?P<object>\d{5})\b"),
+    Style("org-object", r"\b0\d{6} [4-6]\d{4} ", r"^(?P<fund>\d{3})(?P<function>\d{4}) (?P<object>\d{5})\b"),
     Style("org-numbers", r"TOTAL ORG [A-Z]\d{4}", r"^(?P<fund>[A-Z]{1,2})(?P<function>\d{4}) (?P<object>\d{3})\b"),
     Style("numbered-funds", r"\b0\d\d\.\d{4}\.\d{3}\b", r"\b(?P<fund>\d{3})\.(?P<function>\d{4})\.(?P<object>\d{3}|xxx)\b"),
     Style("dotted-objects", r"\b[A-Z]{1,2}\d{4} \.\d{3}\b",
@@ -128,8 +135,11 @@ class MunicipalBudget:
     uncovered: list[Line] = field(default_factory=list)
     skipped: list[int] = field(default_factory=list)  # pages with accounts but no adopted column
     tentative: int = 0  # pages with accounts whose footer still calls the budget tentative
+    preliminary: int = 0  # pages whose adopted amounts are headed "Preliminary"
     repeated: list[Total] = field(default_factory=list)  # totals whose lines the book prints a second time
     names: dict[str, str] = field(default_factory=dict)  # department names by function code
+    scanned: bool = False
+    looked_twice: bool = False  # a scan whose odd pages were read again, so an odd code that is left is printed that way
     columns: Counter = field(default_factory=Counter)
 
     def misprints(self) -> list[Total]:
@@ -163,7 +173,24 @@ class MunicipalBudget:
         departments = {x.function for x in self.lines if x.object and re.fullmatch(r"[1-9]\d{3}", x.function)}
         if len(departments) > 5 and not any(x.side == "expense" for x in self.lines):
             out.append("lists departments, but no line is marked as spending")
-        return out + self._printed_twice()
+        return out + self._printed_twice() + [f"page {x.page}: account code {x.fund}{x.function} is out of order, so it may be misread"
+                                              for x in self.misread_codes() if not self.looked_twice]
+
+    def misread_codes(self) -> list[Line]:
+        """In a scan, one line whose fund or department code falls out of an order that the lines around it keep.
+
+        Totals prove the amounts, but a misread code would file the money under another department unnoticed.
+        """
+        if not self.scanned:
+            return []
+        return [b for a, b, c in zip(self.lines, self.lines[1:], self.lines[2:])
+                if (a.fund, a.side) == (c.fund, c.side) and a.function <= c.function
+                and (a.fund != b.fund or a.side == b.side and not a.function <= b.function <= c.function)]
+
+    def bad_pages(self) -> set[int]:
+        """The pages on which something does not add up."""
+        return ({p for p, _ in self.unread} | {x.page for x in self.uncovered}
+                | {t.page for t in self.totals if not t.matches or t.off_by} | {x.page for x in self.misread_codes()})
 
     def _printed_twice(self) -> list[str]:
         """Books that print accounts once by department and again in a salary list would count that pay twice."""
@@ -189,13 +216,96 @@ def page_rows(page) -> list[list[tuple]]:
     for w in page.get_text("words"):
         box = pymupdf.Rect(w[:4]) * page.rotation_matrix
         words.append(((box.y0 + box.y1) / 2, box.x0, box.x1, w[4].translate(MISMAPPED)))
+    scanned = page.parent.metadata.get("producer") == scans.PRODUCER
+    if scanned:
+        words = _straighten(words)
     rows, middle = [], None
     for y, x0, x1, text in sorted(words):
         if middle is None or y - middle >= 4:
             rows.append([])
             middle = y
         rows[-1].append((x0, x1, text))
-    return [sorted(r) for r in rows]
+    rows = [sorted(r) for r in rows]
+    if not scanned:
+        return rows
+    money = [text for r in rows for _, _, text in r if CENTS_PRINTED.search(text)]
+    if sum("$" in text for text in money) > 0.7 * len(money) and len(money) > 20:
+        # Every amount here has a dollar sign, so where one is missing, its first "digit" is the sign, misread.
+        rows = [[(x0, x1, MISREAD_SIGN.sub(r"\1$", text)) for x0, x1, text in r] for r in rows]
+    return [clean for r in rows if (clean := _clean_scan(r))]
+
+
+CENTS_PRINTED = re.compile(r"\d\.\d\d\W?$")
+MISREAD_SIGN = re.compile(r"^(\(?)[S589](?=\d[\d,]*\.\d\d\)?$)")
+
+
+def _straighten(words: list[tuple]) -> list[tuple]:
+    """A page can lie at an angle on the scanner. The right tilt is the one that packs the words into the tightest lines."""
+    def tightness(tilt):
+        heights = sorted(y - tilt * x0 for y, x0, *_ in words)
+        return sum((b - a) ** 2 for a, b in zip(heights, heights[1:]) if b - a < 30)
+    tilt = max(((tightness(n / 1000), -abs(n), n / 1000) for n in range(-25, 26)), default=(0, 0, 0))[2] if len(words) > 30 else 0
+    return [(y - tilt * x0, x0, *rest) for y, x0, *rest in words]
+
+
+SPECKS = re.compile(r"^[^A-Za-z0-9$(-]+|[^A-Za-z0-9)%]+$")  # dirt and table rules around a number, read as punctuation
+SPLIT = re.compile(r",\d{3}(?:,\d{3})*(?:\.\d\d)?")
+GROUPED = re.compile(r"(\$?\d{1,3})((?:[.,]\d{3})+)((?:\.\d\d)?)")
+
+
+def _apart(row: list[tuple]):
+    """Splits amounts that a line of dots or a rule between them has run together into one word."""
+    for x0, x1, text in row:
+        amounts = list(WHOLE_AMOUNT.finditer(text))
+        if len(amounts) < 2:
+            yield x0, x1, text
+            continue
+        wide = (x1 - x0) / len(text)
+        for m in amounts:
+            yield x0 + m.start() * wide, x0 + m.end() * wide, m[0]
+
+
+WHOLE_AMOUNT = re.compile(r"\(?\$\d{1,3}(?:,\d{3})*\.\d\d\)?")
+
+
+def _clean_scan(row: list[tuple]) -> list[tuple]:
+    """Removes the marks that text recognition adds to amounts. It never changes a digit; the totals prove the result."""
+    out = []
+    for x0, x1, text in _apart(row):
+        if text not in ("-", "$", "$-") and not re.search(r"[A-Za-z0-9]", text):
+            continue
+        if not out and (m := re.fullmatch(r"\W*([A-Za-z]{1,2}\d{4}\.\d\w*?|\d{7})_*", text)):
+            text = m[1].upper()  # an account code
+        text = re.sub(r"^Ad[ao]pted\b", "Adopted", text)
+        if re.fullmatch(r"[A-Z][\dilIO]{4}-\d\d", text):
+            text = text[0] + text[1:].translate(str.maketrans("ilIO", "1110"))
+        elif len(out) == 1 and re.fullmatch(r"\d{4}S", text):
+            text = text[:4] + "5"  # an object code
+        bare = SPECKS.sub("", text)
+        if re.fullmatch(r"0?[.,]0+", bare):
+            bare = "0"
+        bare = re.sub(r"(?<=\d{4})\.000$", ".00", bare)
+        if m := GROUPED.fullmatch(bare):
+            bare = m[1] + m[2].replace(".", ",") + m[3]
+        if out and out[-1][2] == "-" and bare == "0" and x0 - out[-1][1] < 60:
+            out.pop()  # a speck before a zero, not an amount of its own
+        if out and SPLIT.fullmatch(bare) and re.fullmatch(r"\$?\d{1,3}", out[-1][2]) and x0 - out[-1][1] < 6:
+            before = out.pop()
+            out.append((before[0], x1, before[2] + bare))
+        elif out and re.fullmatch(r"\d\d", bare) and re.fullmatch(r"\$?\d{3,}|\$?\d{1,3}(,\d{3})+", out[-1][2]) and x0 - out[-1][1] < 9:
+            before = out.pop()
+            out.append((before[0], x1, f"{before[2]}.{bare}"))  # the point before the cents was too faint to see
+        else:
+            out.append((x0, x1, bare if parse_amount(bare) is not None else text))
+    # The rule under a column of figures is often read as letters between them, or as the same figure twice.
+    amounts = [parse_amount(w[2]) is not None for w in out]
+    kept = []
+    for i, word in enumerate(out):
+        between = kept and re.fullmatch(r"-?\$?\(?-?\$?(0|[\d,]+\.\d\d|\d{1,3}(,\d{3})+)\)?", kept[-1][2]) and any(amounts[i + 1:])
+        if between and (not amounts[i] or word[0] < kept[-1][1] - 3):
+            continue
+        kept.append(word)
+    return kept
 
 
 def year_pattern(year: str) -> re.Pattern:
@@ -229,7 +339,7 @@ def _is_data(row, code: re.Pattern) -> bool:
     return len(amounts) >= 2 and not _is_heading(row)
 
 
-def adopted_column(rows, year: re.Pattern, code: re.Pattern):
+def adopted_column(rows, year: re.Pattern, code: re.Pattern, called: re.Pattern | None = None):
     """(left, right, heading, first amount) of the adopted column on this page, or None."""
     coded = [i for i, r in enumerate(rows) if code.search(" ".join(w[2] for w in r))]
     first = coded[0] if coded else next((i for i, r in enumerate(rows) if _is_data(r, code)), None)
@@ -250,7 +360,7 @@ def adopted_column(rows, year: re.Pattern, code: re.Pattern):
         right = max(g)
         left = max(groups[i - 1]) if i else right - 75
         text = " ".join(t for x0, x1, t in header if left - 2 < (x0 + x1) / 2 <= right + 8 and x1 - x0 < 120)
-        if year.search(text) and STAGE.search(text) and not OTHER_STAGE.search(text):
+        if year.search(text) and (called.search(text) if called else STAGE.search(text) and not OTHER_STAGE.search(text)):
             found.append((left, right + 5, text, min(groups[0]) - 25))
     return found[0] if len(found) == 1 else None
 
@@ -424,8 +534,8 @@ def find_style(doc) -> Style | None:
     return next((s for s in STYLES if counts[s] >= 5), None)
 
 
-def read(path: str | Path, year: str) -> MunicipalBudget | None:
-    with pymupdf.open(path) as doc:
+def read(path: str | Path | bytes, year: str) -> MunicipalBudget | None:
+    with pymupdf.open(stream=path, filetype="pdf") if isinstance(path, bytes) else pymupdf.open(path) as doc:
         if sum("BUDGET - APPROPRIATIONS - " in p.get_text() for p in doc) >= 5:
             return read_department_pages(doc, year)
         if sum(len(ONLINE_CODE.findall(p.get_text())) for p in doc) >= 500:
@@ -433,7 +543,8 @@ def read(path: str | Path, year: str) -> MunicipalBudget | None:
         style = find_style(doc)
         if style is None:
             return None
-        budget = MunicipalBudget(style.name, year)
+        budget = MunicipalBudget(style.name, year, scanned=doc.metadata.get("producer") == scans.PRODUCER,
+                                 looked_twice=doc.metadata.get("subject") == scans.TWICE)
         wanted, code = year_pattern(year), re.compile(style.code)
         stack: list[tuple[Decimal, list[Line]]] = []
         heading = side = department = account_table = ""
@@ -447,8 +558,12 @@ def read(path: str | Path, year: str) -> MunicipalBudget | None:
             text = [" ".join(w[2] for w in r) for r in rows]
             if re.search(style.skip_page, " ".join(text[:6]), re.I) or not any(code.search(t) for t in text):
                 continue
-            titled = re.search(r"\bFiscal Year (20\d\d)\b", " ".join(text[:12]))
+            titled = re.search(r"\bFiscal Year (20\d\d)\b", " ".join(text[:12])) or next(
+                filter(None, (re.fullmatch(r"(20\d\d)", t) for t in text[:6])), None)
             column = adopted_column(rows, wanted, code)
+            if column is None and any(re.search(r"\badopted budget\b", t, re.I) for t in text[-2:]):
+                column = adopted_column(rows, wanted, code, PRELIMINARY)  # adopted unchanged, with the old heading left in
+                budget.preliminary += column is not None
             if column is None and titled and titled[1][2:] == year[-2:]:
                 column = adopted_column(rows, ADOPTED, code)  # the year stands above the table instead
             if column is None and last and number == last[0] + 1:
@@ -559,7 +674,7 @@ def read(path: str | Path, year: str) -> MunicipalBudget | None:
                     if coded and not here[0] and re.search(r"[A-Z]\d{4}(\.\d)? ·", label):
                         continue  # the heading of an account, not an amount
                     line = Line(number, m["fund"], m["function"], m["object"] or "",
-                                label[m.end():].strip() if m.end() < len(label) else "", here[0], heading, side)
+                                label[m.end():].strip() or label[:m.start()].strip(), here[0], heading, side)
                     budget.lines.append(line)
                     stack.append((here[0], [line]))
                 elif not here:
@@ -615,11 +730,37 @@ def _collapse(stack, total: Total) -> None:
     stack[best:] = [(amount, lines + [None])]
 
 
+def read_scan(path: Path, copy: Path, year: str) -> MunicipalBudget | None:
+    """A scanned book, from its copy with text. Pages that do not add up are read a second time."""
+    budget = read(copy, year)
+    if budget is None or len(budget.lines) < 50 or not budget.problems() or scans.looked_twice(copy) or len(budget.bad_pages()) > MOST_PAGES_AGAIN:
+        return budget
+
+    def check(book):
+        now = read(book, year)
+        return (now.problems(), len(now.lines)) if now else (["cannot be read"] * 10_000, 0)
+
+    scans.second_look(path, copy, lambda book: read(book, year).bad_pages(), check)
+    return read(copy, year)
+
+
+def clean_description(text: str) -> str:
+    """Without the marks that text recognition makes of dots and rules around a scanned description."""
+    text = re.sub(r"^[Ss]_?—_?\s*", "", re.sub(r"\s*[‘“”]+", " ", text).strip())
+    start = re.match(r"[^A-Za-z0-9(#$]*", text)[0]
+    text = text[len(start):]
+    if re.search(r"[—_~-]", start):
+        text = re.sub(r"^[Ss]{1,2}(?:[_\s]+|(?=[A-Z]))", "", text)  # "—s_ Office" is a dotted line, then "Office"
+    text = re.sub(r"\s*(?:_+\S{0,2}|§.*)$", "", text)
+    return re.sub(r"[^\w.)%#']+$", "", text).strip()
+
+
 def table(budget: MunicipalBudget):
     import polars as pl
 
+    tidy = clean_description if budget.scanned else str
     return pl.DataFrame([{
         "side": x.side, "fund": x.fund, "function": x.function, "object": x.object,
-        "department": budget.names.get(x.function, ""), "description": re.sub(r"^(- |[RE] )", "", re.sub(FLAGS, "", x.description) if budget.style == "numbered-funds" else x.description),
+        "department": tidy(budget.names.get(x.function, "")), "description": tidy(re.sub(r"^(- |[RE] )", "", re.sub(FLAGS, "", x.description) if budget.style == "numbered-funds" else x.description)),
         "amount": float(x.amount), "page": x.page, **({"group": x.group} if x.group else {}),
     } for x in budget.lines], infer_schema_length=None)

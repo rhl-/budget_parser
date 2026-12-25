@@ -92,7 +92,7 @@
   "totals": 59,
   "problem_count": 1,
   "notes": [
-   "fund V is left out, because it does not add up in the book itself (page 70: TOTAL: printed 2,420,294)"
+   "fund V is left out, because its lines could not be matched to its totals (page 70: TOTAL: printed 2,420,294)"
   ]
  },
  {
@@ -816,11 +816,15 @@
   "file": "town-of-bedford_2019_adopted_cf3fc2ac.pdf",
   "source": "https://www.bedfordny.gov/DocumentCenter/View/145/2019-Adopted-Budget-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-bedford_2019_adopted_cf3fc2ac.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "org-object",
+  "verified": true,
+  "lines": 1045,
+  "problems": [],
+  "totals": 219,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 49: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -829,11 +833,17 @@
   "file": "town-of-bedford_2020_adopted_fe6cf17b.pdf",
   "source": "https://www.bedfordny.gov/DocumentCenter/View/1141/2020-Adopted-Town-Budget---Final",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-bedford_2020_adopted_fe6cf17b.pdf",
-  "layout": null,
+  "layout": "org-object",
   "verified": false,
-  "lines": 0,
+  "lines": 8,
   "problems": [
-   "no known layout"
+   "only 8 lines found under a heading that says adopted"
+  ],
+  "totals": 2,
+  "problem_count": 1,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 43, 45, 46, 47, 48, 49, 54, 59, 61, 62, 63, 67, 69, 70, 71, 75, 77, 78, 79, 84, 86, 89, 99, 104, 106, 107, 108, 112, 114, 118, 120, 124, 126, 128, 130, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -842,11 +852,16 @@
   "file": "town-of-bedford_2021_adopted_f9fcb74e.pdf",
   "source": "https://www.bedfordny.gov/DocumentCenter/View/1140/2021-Adopted-Town-Budget---Final",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-bedford_2021_adopted_f9fcb74e.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "org-object",
+  "verified": true,
+  "lines": 923,
+  "problems": [],
+  "totals": 207,
+  "problem_count": 0,
+  "notes": [
+   "fund 040 is left out, because its lines could not be matched to its totals (some lines are in no total)",
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 64, 75, 76, 77, 78, 90, 92, 93, 94: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -855,11 +870,15 @@
   "file": "town-of-bedford_2022_adopted_4587b011.pdf",
   "source": "https://www.bedfordny.gov/DocumentCenter/View/1142/2022-Adopted-Town-Budget---Final",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-bedford_2022_adopted_4587b011.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "org-object",
+  "verified": true,
+  "lines": 1132,
+  "problems": [],
+  "totals": 225,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 84: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -868,11 +887,21 @@
   "file": "town-of-bedford_2023_adopted_be6aaa6f.pdf",
   "source": "https://www.bedfordny.gov/DocumentCenter/View/153/2023-Adopted-Town-Budget-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-bedford_2023_adopted_be6aaa6f.pdf",
-  "layout": null,
+  "layout": "org-object",
   "verified": false,
-  "lines": 0,
+  "lines": 818,
   "problems": [
-   "no known layout"
+   "page 13: Total Revenues: printed -25,852,512.00 does not match the lines above it",
+   "page 11: 0011000.41001 15,726,645.00 is in no total",
+   "page 11: 0011000.41081 47,722.00 is in no total",
+   "page 11: 0011000.41090 625,000.00 is in no total",
+   "page 11: 0011000.41120 3,872,000.00 is in no total"
+  ],
+  "totals": 115,
+  "problem_count": 54,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -881,11 +910,17 @@
   "file": "town-of-bedford_2024_adopted_76125ea2.pdf",
   "source": "https://www.bedfordny.gov/DocumentCenter/View/1456/2024-Adopted-Budget-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-bedford_2024_adopted_76125ea2.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "org-object",
+  "verified": true,
+  "lines": 1193,
+  "problems": [],
+  "totals": 237,
+  "problem_count": 0,
+  "notes": [
+   "page 62: Total Personal Services: the book prints 476,370.00, which is not what its lines add up to; the larger total they belong to is right",
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "page 142: account 8019710 60646 is out of order, but every reading of the scan gave the same code",
+   "page 142: account 8019710 60746 is out of order, but every reading of the scan gave the same code"
   ]
  },
  {
@@ -1280,7 +1315,7 @@
   "totals": 329,
   "problem_count": 1,
   "notes": [
-   "fund V is left out, because it does not add up in the book itself (page 192: Total Officers: LIEUTENANT: printed 145,965; page 193: Total: ASSISTANT BUILDING INSPECTOR XIA /: printed 91,502; page 194: Total: SEWER MAINTENANCE FOREMAN IV /: printed 77,538)"
+   "fund V is left out, because its lines could not be matched to its totals (page 192: Total Officers: LIEUTENANT: printed 145,965; page 193: Total: ASSISTANT BUILDING INSPECTOR XIA /: printed 91,502; page 194: Total: SEWER MAINTENANCE FOREMAN IV /: printed 77,538)"
   ]
  },
  {
@@ -1491,8 +1526,8 @@
    "page 16: Total A9000 \u00b7 EMPLOYEE BENEFITS: printed total differs from its lines by $0.01",
    "page 19: Total DA9000 \u00b7 EMPLOYEE BENEFITS: printed total differs from its lines by $0.01",
    "page 20: Expense Total:: printed total differs from its lines by $0.01",
-   "fund 040 is left out, because it does not add up in the book itself (the book does not say which lines are revenue)",
-   "fund 061 is left out, because it does not add up in the book itself (the book does not say which lines are revenue)"
+   "fund 061 is left out, because its lines could not be matched to its totals (the book does not say which lines are revenue)",
+   "fund 040 is left out, because its lines could not be matched to its totals (the book does not say which lines are revenue)"
   ]
  },
  {
@@ -1509,8 +1544,8 @@
   "problem_count": 0,
   "notes": [
    "page 19: 411 Expense Total:: printed total differs from its lines by $0.01",
-   "fund 061 is left out, because it does not add up in the book itself (the book does not say which lines are revenue)",
-   "fund 064 is left out, because it does not add up in the book itself (the book does not say which lines are revenue)"
+   "fund 064 is left out, because its lines could not be matched to its totals (the book does not say which lines are revenue)",
+   "fund 061 is left out, because its lines could not be matched to its totals (the book does not say which lines are revenue)"
   ]
  },
  {
@@ -1527,7 +1562,7 @@
   "problem_count": 0,
   "notes": [
    "page 16: 319 Total A8810 \u00b7 CEMETERY: the book prints 73,357.07, which is not what its lines add up to; the larger total they belong to is right",
-   "fund 061 is left out, because it does not add up in the book itself (the book does not say which lines are revenue)"
+   "fund 061 is left out, because its lines could not be matched to its totals (the book does not say which lines are revenue)"
   ]
  },
  {
@@ -1536,11 +1571,21 @@
   "file": "town-of-pelham_2020_adopted_1763b59c.pdf",
   "source": "https://files.heygov.com/townofpelham.com/file_01kz82htv7gj7pn55emzqa2h0h/Budget-2020.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-pelham_2020_adopted_1763b59c.pdf",
-  "layout": null,
+  "layout": "long-objects",
   "verified": false,
-  "lines": 0,
+  "lines": 140,
   "problems": [
-   "no known layout"
+   "page 6: unread row: TOTALS SUPERVISOR oo 43113.7043817.38, 4817.38 448 17.38",
+   "page 11: unread row: TOTAL TOTAL a SY re 11000.00 11000.00 21000.00 11000.00 11000.00",
+   "page 12: unread row: A3120.100 PartTime 3641400 37142.28 3 7142.28",
+   "page 6: TOTALS FINANCE/COMPTROLLER i a\u2014( \u2014\u2014st\u2014\u2018t\u2018s*SCS*C\u00e9iN3GHBB: printed 137,725.28 does not match the lines above it",
+   "page 8: TOTAL ASSESSOR: printed 240,138.03 does not match the lines above it"
+  ],
+  "totals": 10,
+  "problem_count": 102,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 5, 9, 14, 15, 17: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -1549,11 +1594,14 @@
   "file": "town-of-pelham_2021_adopted_ed87a610.pdf",
   "source": "https://files.heygov.com/townofpelham.com/file_01kz82we4p2q47en7aw89a31a4/Adopted-Budget-2021-1.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-pelham_2021_adopted_ed87a610.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "long-objects",
+  "verified": true,
+  "lines": 261,
+  "problems": [],
+  "totals": 29,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals"
   ]
  },
  {
@@ -1562,11 +1610,21 @@
   "file": "town-of-pelham_2022_adopted_42d3a92d.pdf",
   "source": "https://files.heygov.com/townofpelham.com/file_01kz82rvnsfn6rtbr6gjjr9asp/2022-Adopted-Budget.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-pelham_2022_adopted_42d3a92d.pdf",
-  "layout": null,
+  "layout": "long-objects",
   "verified": false,
-  "lines": 0,
+  "lines": 128,
   "problems": [
-   "no known layout"
+   "page 8: TOTAL ASSESSOR) a: printed -251,368.75 does not match the lines above it",
+   "page 9: TOTAL ELECTIONS: printed 40,843.20 does not match the lines above it",
+   "page 10: TOTAL BUILDINGS se: printed 381,139.06 does not match the lines above it",
+   "page 15: TOTAL RECREATION: printed 974,487.19 does not match the lines above it",
+   "page 8: A1355.403 9,000.00 is in no total"
+  ],
+  "totals": 8,
+  "problem_count": 78,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 5, 6, 7, 16: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -1575,11 +1633,22 @@
   "file": "town-of-pelham_2023_adopted_084fe105.pdf",
   "source": "https://files.heygov.com/townofpelham.com/file_01kz82rxtnw5n4qqtzhhmgwtfw/Adopted-Budget-2023.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-pelham_2023_adopted_084fe105.pdf",
-  "layout": null,
+  "layout": "long-objects",
   "verified": false,
-  "lines": 0,
+  "lines": 244,
   "problems": [
-   "no known layout"
+   "page 6: : printed 2,023 does not match the lines above it",
+   "page 17: TOTAL APPROPRIATIONS: printed 4,657,434.49 does not match the lines above it",
+   "page 7: A1330.101 5,000.00 is in no total",
+   "page 7: A1330.103 25,000.00 is in no total",
+   "page 7: A1330.200 1,000.00 is in no total"
+  ],
+  "totals": 25,
+  "problem_count": 12,
+  "notes": [
+   "page 7: TOTAL TAX COLLECTION: the book prints 183,140.50, which is not what its lines add up to; the larger total they belong to is right",
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 11: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -1588,11 +1657,14 @@
   "file": "town-of-pelham_2024_adopted_967b7723.pdf",
   "source": "https://files.heygov.com/townofpelham.com/file_01kz82t9me8bq7637t624g0znt/2024-adopted-budget.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-pelham_2024_adopted_967b7723.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "long-objects",
+  "verified": true,
+  "lines": 263,
+  "problems": [],
+  "totals": 28,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals"
   ]
  },
  {
@@ -1601,11 +1673,14 @@
   "file": "town-of-pelham_2025_adopted_a96ac014.pdf",
   "source": "https://files.heygov.com/townofpelham.com/file_01kz82v797a9m0pqvswnr5ssy2/Adopted-Budget-2025-1.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-pelham_2025_adopted_a96ac014.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "long-objects",
+  "verified": true,
+  "lines": 264,
+  "problems": [],
+  "totals": 28,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals"
   ]
  },
  {
@@ -1614,11 +1689,14 @@
   "file": "town-of-pelham_2026_adopted_5f1f7bfb.pdf",
   "source": "https://files.heygov.com/townofpelham.com/file_01kz82xve2f8xxpj48hfw8akbz/Adopted-Budget-2026.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-pelham_2026_adopted_5f1f7bfb.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "long-objects",
+  "verified": true,
+  "lines": 259,
+  "problems": [],
+  "totals": 29,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals"
   ]
  },
  {
@@ -1627,11 +1705,15 @@
   "file": "town-of-pelham_2027_adopted_7129b860.pdf",
   "source": "https://files.heygov.com/townofpelham.com/file_01m9bb10jqazpb914jymsem95r/2027-adopted-budget.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-pelham_2027_adopted_7129b860.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "long-objects",
+  "verified": true,
+  "lines": 224,
+  "problems": [],
+  "totals": 32,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "9 pages head this column \"Preliminary\", though the same pages are marked as the adopted budget"
   ]
  },
  {
@@ -2595,11 +2677,21 @@
   "file": "village-of-elmsford_2023-24_adopted_bb6a0534.pdf",
   "source": "https://www.elmsford.gov/DocumentCenter/View/3555/Elmsford-Adopted-2023-2024-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-elmsford_2023-24_adopted_bb6a0534.pdf",
-  "layout": null,
+  "layout": "name-first",
   "verified": false,
-  "lines": 0,
+  "lines": 168,
   "problems": [
-   "no known layout"
+   "page 13: unread row: TOTALS: 24,900 40,000",
+   "page 9: TOTALS:: printed 102,000 does not match the lines above it",
+   "page 9: TOTALS: 1228,742: printed 1,481,000 does not match the lines above it",
+   "page 10: TOTALS:: printed 229,500 does not match the lines above it",
+   "page 11: TOTALS:: printed 130,000 does not match the lines above it"
+  ],
+  "totals": 22,
+  "problem_count": 59,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 6, 7, 8, 16, 17, 19: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -2608,11 +2700,17 @@
   "file": "village-of-elmsford_2024-25_adopted_00d4d7b4.pdf",
   "source": "https://www.elmsford.gov/DocumentCenter/View/3554/Elmsford-Adopted-2024-2025-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-elmsford_2024-25_adopted_00d4d7b4.pdf",
-  "layout": null,
+  "layout": "name-first",
   "verified": false,
   "lines": 0,
   "problems": [
-   "no known layout"
+   "only 0 lines found under a heading that says adopted"
+  ],
+  "totals": 0,
+  "problem_count": 1,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 18, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 36: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -2621,11 +2719,17 @@
   "file": "village-of-elmsford_2025-26_adopted_65d4c6d6.pdf",
   "source": "https://www.elmsford.gov/DocumentCenter/View/3553/Elmsford-Adopted-2025-2026-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-elmsford_2025-26_adopted_65d4c6d6.pdf",
-  "layout": null,
+  "layout": "name-first",
   "verified": false,
   "lines": 0,
   "problems": [
-   "no known layout"
+   "only 0 lines found under a heading that says adopted"
+  ],
+  "totals": 0,
+  "problem_count": 1,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 19: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -2634,11 +2738,17 @@
   "file": "village-of-elmsford_2026-27_adopted_8512421c.pdf",
   "source": "https://www.elmsford.gov/DocumentCenter/View/3572/Elmsford-Adopted-2026-2027-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-elmsford_2026-27_adopted_8512421c.pdf",
-  "layout": null,
+  "layout": "name-first",
   "verified": false,
   "lines": 0,
   "problems": [
-   "no known layout"
+   "only 0 lines found under a heading that says adopted"
+  ],
+  "totals": 0,
+  "problem_count": 1,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 30, 31, 32, 33, 34, 35, 36, 37, 38, 42, 43, 62, 75, 98, 107, 111, 112, 114, 116, 118, 119: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -4012,7 +4122,7 @@
   "problem_count": 0,
   "notes": [
    "page 12: : printed total differs from its lines by $1",
-   "fund L is left out, because it does not add up in the book itself (page 24: : printed 500,000)"
+   "fund L is left out, because its lines could not be matched to its totals (page 24: : printed 500,000)"
   ]
  },
  {
