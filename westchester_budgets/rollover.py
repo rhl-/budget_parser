@@ -3,6 +3,7 @@
 No government has to publish it, so this is an estimate. Last year's costs are split by what they pay for, and each part is
 raised by how its own price moves: raises and pension rates for pay, premiums for insurance, contracts for busing. The number
 of staff, students and routes stays where it was. Rates are the ones known when the budget was being written.
+The next budget, which no one has written yet, is estimated the same way from the rates that are out so far.
 
 Every part has a low, a middle and a high rate. The parts' errors are taken as independent, so the range of the whole is
 narrower than the sum of the parts' ranges. Costs that follow pay move together with it.
@@ -28,6 +29,8 @@ MUNICIPAL_STEPS = (0.0, 0.25, 1.0)
 NEW_YORK_CITY = "300000"
 FIXED_NEEDS = ("health", "busing", "tuition")  # costs that follow premiums, routes and placements more than choices
 TEACHING = 0.75  # roughly the share of pay that goes to the professional staff whose numbers the state publishes
+AID_SURGE = {2022, 2023, 2024}  # the years in which the state phased in all of its school aid formula
+FIRST_MONEY = 2018  # the first year used to see how the money districts can count on usually moves
 FRESH = 18  # months after which a debt schedule is too old to use
 FEWEST_UNIONS = 3
 AT_REST = {2020, 2021, 2022}  # years in which closed schools, or their reopening, moved busing
@@ -120,7 +123,12 @@ class Rollover:
         rates = reference / "rates"
         self.places = {r["place"]: r for r in _rows(data / "places.csv")}
         self.by_code = {r["beds_code"][:6]: r["place"] for r in self.places.values() if r["beds_code"]}
-        self.pensions = {(r["system"], int(r["year"])): (float(r["percent"]), r["source"]) for r in _rows(rates / "pensions.csv")}
+        self.pensions = {}
+        self.expected = {}  # rates the state has only given a range for: (low, high)
+        for r in _rows(rates / "pensions.csv"):
+            self.pensions[r["system"], int(r["year"])] = float(r["percent"]), r["source"]
+            if r["low"]:
+                self.expected[r["system"], int(r["year"])] = float(r["low"]), float(r["high"])
         self.plans = {r["place"]: r for r in _rows(rates / "health_plans.csv")}
         self.premiums = defaultdict(list)
         for r in _rows(rates / "health_premiums.csv"):
@@ -197,6 +205,9 @@ class Rollover:
 
     def inflation(self, year: int, month: int = 2) -> float:
         """The latest yearly change in consumer prices that was out when a budget was written in `year`."""
+        year, month = min((year, month), max(self.prices))
+        while (year, month) not in self.prices or (year - 1, month) not in self.prices:  # October 2025 was never published
+            year, month = (year, month - 1) if month > 1 else (year - 1, 12)
         return (self.prices[year, month] / self.prices[year - 1, month] - 1) * 100
 
     def growths(self, cost: str, year: int, county: bool = True) -> float:
@@ -310,9 +321,11 @@ class Rollover:
     def pension(self, system: str, year: int, pay: Rate) -> Rate:
         """The state sets the share of pay an employer owes, so the cost moves with that share and with pay."""
         now, source = self.pensions[system, year]
-        turn = now / self.pensions[system, year - 1][0]
-        moved = [((1 + p / 100) * turn - 1) * 100 for p in (pay.low, pay.middle, pay.high)]
-        return Rate(*moved, f"employers pay {now:g}% of pay, was {self.pensions[system, year - 1][0]:g}%", source)
+        before = self.pensions[system, year - 1][0]
+        low, high = self.expected.get((system, year), (now, now))
+        moved = [((1 + p / 100) * share / before - 1) * 100 for p, share in ((pay.low, low), (pay.middle, now), (pay.high, high))]
+        paid = f"are expected to pay {low:g}% to {high:g}%" if low < high else f"pay {now:g}%"
+        return Rate(*moved, f"employers {paid} of pay, was {before:g}%", source)
 
     def bus_jump(self, year: int) -> float:
         """How far one district in ten had seen busing outrun prices in a year. A new contract has no limit."""
@@ -396,8 +409,8 @@ class Rollover:
             return None
         if book and abs(sum(book.values()) / card["budget"] - 1) < 0.001:
             mix = book
-        elif self.spent[place].get(year - 2):
-            mix = self.spent[place][year - 2]
+        elif self.spent[place].get(self.closed(year)):
+            mix = self.spent[place][self.closed(year)]
         else:
             return None
         scale = card["budget"] / sum(mix.values())
@@ -420,10 +433,17 @@ class Rollover:
         return Estimate(place, year, card["budget"], parts, *together(parts, WIDER), notes)
 
     def already_spent(self, part: str, place: str, year: int, pay: Rate) -> float:
-        """The newest closed year's spending on a cost the district has little say over, moved up one year at its own rate."""
+        """The newest closed year's spending on a cost the district has little say over, moved up to last year at its own rate."""
         if part not in FIXED_NEEDS:
             return 0
-        return self.spent[place].get(year - 2, {}).get(part, 0) * (1 + self.school_rate(part, place, year - 1, pay).middle / 100)
+        spent = self.spent[place].get(self.closed(year), {}).get(part, 0)
+        for y in range(self.closed(year) + 1, year):
+            spent *= 1 + self.school_rate(part, place, y, pay).middle / 100
+        return spent
+
+    def closed(self, year: int) -> int:
+        """The newest year whose accounts are on file when a budget is written: two years before, or one more for a budget still ahead."""
+        return min(year - 2, max(max(years) for years in self.spent.values() if years))
 
     def anywhere(self, code: str, year: int) -> tuple[float, float, float] | None:
         """The same estimate for any New York district, from the state's broad cost groups, in percent. Debt and transfers are held."""
@@ -459,6 +479,37 @@ class Rollover:
         return {"available": money, "allowed": allowed, "other": other, "aid": change if aid else None, "savings": before["savings"],
                 "adopted": now["budget"], "low": estimate.low - money, "middle": estimate.middle - money, "high": estimate.high - money}
 
+    def money_moves(self) -> tuple[float, float, float]:
+        """How far the levy the cap allowed and state aid together moved beyond the cap's own percentage, in percent of the budget:
+        the low, middle and high of past years, one in ten falling outside each end. For a year whose filings are not out."""
+        if "money" not in self._growths:
+            found = []
+            for place, filed in self.filed.items():
+                for year, now in filed.items():
+                    before, aid = self.cards[place].get(year - 1), self.aid[place].get(year) if place in self.aid else None
+                    if year in AID_SURGE or year < FIRST_MONEY or not before or not aid or None in (now["limit"], now["levy_counted"]):
+                        continue
+                    allowed = now["levy"] + now["limit"] - now["levy_counted"]
+                    found.append((allowed - before["levy"] * (1 + self.cap(year) / 100) + aid[1] - aid[0]) / before["budget"] * 100)
+            found.sort()
+            self._growths["money"] = tuple(found[int(len(found) * at)] for at in (0.1, 0.5, 0.9))
+        return self._growths["money"]
+
+    def cap(self, year: int) -> float:
+        """The yearly growth the tax cap starts from: inflation, but no more than 2% and no less than none."""
+        return max(0, min(2, self.inflation(year - 1)))
+
+    def next_gap(self, estimate: Estimate) -> dict | None:
+        """The gap of a budget still ahead: the levy limit is not filed and state aid not proposed, so both move as they usually have."""
+        before = self.cards[estimate.place][estimate.year - 1]
+        if before["savings"] is None:
+            return None
+        cap = self.cap(estimate.year)
+        low, middle, high = (before["budget"] - before["savings"] + before["levy"] * cap / 100 + before["budget"] * move / 100 for move in self.money_moves())
+        gap = estimate.middle - middle
+        return {"available": middle, "cap": cap, "savings": before["savings"], "middle": gap,
+                "low": gap - math.hypot(estimate.middle - estimate.low, high - middle), "high": gap + math.hypot(estimate.high - estimate.middle, middle - low)}
+
     # Cities, towns and villages
 
     def municipal_pay(self, place: str, group: str, start: date, end: date) -> Rate | None:
@@ -470,8 +521,15 @@ class Rollover:
         return Rate(*(raise_ + s for s in MUNICIPAL_STEPS), why + ", and pay steps", known[1] if known else "contracts")
 
     def municipality(self, place: str, year: int) -> Estimate | None:
-        """What last year's actual spending would cost a year later. Few adopted budgets can be read, so this starts from spending."""
+        """What last year's actual spending would cost a year later. Few adopted budgets can be read, so this starts from spending.
+        Where last year is not reported yet, it starts from the estimate for that year, and the ranges add up."""
         costs, ended = self.municipal[place].get(year - 1), self.ends.get((place, year - 1))
+        earlier = None
+        if not costs and (newest := max(self.municipal[place], default=year)) < year - 1 <= newest + 2:
+            earlier = self.municipality(place, year - 1)
+            if earlier:
+                costs, ended = {p["part"]: p["next"] for p in earlier.parts}, self.ends[place, newest]
+                ended = ended.replace(year=ended.year + year - 1 - newest)
         if year < FIRST_MUNICIPAL or not costs or not costs.get("pay"):
             return None
         start = date(ended.year + (ended.month == 12), ended.month % 12 + 1, 1)
@@ -482,7 +540,7 @@ class Rollover:
         rates = {"pay": self.municipal_pay(place, "civilian", start, end), "protection_pay": self.municipal_pay(place, "protection", start, end)}
         if not all(rates[p] for p in rates if costs.get(p)) or ("ERS", bill) not in self.pensions:
             return None
-        prices = self.inflation(written.year, 10 if december and (written.year, 10) in self.prices else 9 if december else 2)
+        prices = self.inflation(written.year, 10 if december else 2)
         cpi = lambda low, high, why="inflation (CPI, New York area)": Rate(prices - low, prices, prices + high, why, "cpi")
         rates["pensions"] = self.pension("ERS", bill, rates["pay"])
         if rates["protection_pay"]:
@@ -510,6 +568,11 @@ class Rollover:
                 parts.append(self.priced(part, amount, rates[part]))
             else:
                 parts.append(self.priced(part, amount, cpi(2, 2)))
+        if earlier:
+            was = {p["part"]: p for p in earlier.parts}
+            for p in parts:
+                for side in ("low", "high"):
+                    p[side] *= was[p["part"]][side] / p["base"] if p["base"] else 1
         parts.sort(key=lambda p: -p["base"])
         base = sum(costs.values())
         return Estimate(place, year, base, parts, *together(parts, WIDER_BENEFITS))
@@ -597,6 +660,11 @@ class Rollover:
                                        (("low", estimate.low), ("middle", estimate.middle), ("high", estimate.high), ("budget", card["budget"]))}})
         if not years:
             return None
+        year = years[-1]["end"] + 1
+        ahead = self.school(place, year) if year - 1 == max(self.cards[place]) else None
+        if ahead:
+            years.append({"end": year, "year": Period.ending(year, 6).fy, "before": Period.ending(year - 1, 6).fy, "estimate": ahead, "budget": None, "spent": None, "gap": self.next_gap(ahead),
+                          "rise": {k: (v / ahead.base - 1) * 100 for k, v in (("low", ahead.low), ("middle", ahead.middle), ("high", ahead.high))}})
         ends = [v for y in years for v in y["rise"].values()]
         low, high = min(0, *ends), max(ends)
         at = lambda v: 2 + 96 * (v - low) / (high - low)
@@ -617,20 +685,32 @@ class Rollover:
         for s in stated:  # say where the district's own figure falls against ours, above all when ours missed
             ours = ranges.get(s["year"]) if s["percent"] is not None else None
             s["against"] = None if not ours else "above" if s["percent"] > ours["high"] else "below" if s["percent"] < ours["low"] else "inside"
-        return {"years": years[::-1], "last": years[-1], "rows": self._rows(years[-1]["estimate"].parts), "over": over, "stated": stated, "bus": self.bus_contracts.get(place)}
+        return {"years": years[::-1], "last": [y for y in years if y["budget"]][-1], "next": years[-1] if ahead else None, "rows": self._rows(years[-1]["estimate"].parts), "over": over, "stated": stated, "bus": self.bus_contracts.get(place)}
 
     def municipal_page(self, place: str) -> dict | None:
         """Benefits only: for pay and purchases the method does no better than assuming inflation."""
         years = []
-        for year in range(FIRST_MUNICIPAL, max(self.municipal[place], default=0) + 2):
+        newest = max(self.municipal[place], default=0)
+        for year in range(FIRST_MUNICIPAL, max(newest + 1, self.coming(place, newest)) + 1):
             estimate = self.municipality(place, year)
             if estimate and (parts := self.benefits(estimate)):
-                base, month = sum(p["base"] for p in parts), self.ends[place, year - 1].month
+                base, month = sum(p["base"] for p in parts), self.ends[place, newest].month
                 low, middle, high = together(parts, WIDER_BENEFITS)
                 spent = self.municipal[place].get(year)
-                years.append({"year": Period.ending(year, month).fy, "before": Period.ending(year - 1, month).fy, "before_end": year - 1, "base": base, "low": low, "middle": middle, "high": high,
+                years.append({"year": Period.ending(year, month).fy, "before": Period.ending(year - 1, month).fy, "before_end": year - 1, "ahead": year > newest + 1, "base": base, "low": low, "middle": middle, "high": high,
                               "growth": (middle / base - 1) * 100, "parts": parts, "spent": sum(spent.get(p, 0) for p in BENEFITS) if spent else None})
-        return {"years": years[::-1], "last": years[-1], "rows": self._rows(years[-1]["parts"])} if years else None
+        if not years:
+            return None
+        reported = [y for y in years if not y["ahead"]]
+        return {"years": years[::-1], "last": reported[-1], "ahead": years[len(reported):], "rows": self._rows(years[-1]["parts"])}
+
+    def coming(self, place: str, newest: int) -> int:
+        """The first fiscal year still to start, by the newest month of prices on file, if the last reported year is near enough."""
+        if (place, newest) not in self.ends:
+            return 0
+        year, month = max(self.prices)
+        coming = year + 1 + (month > self.ends[place, newest].month)
+        return coming if coming <= newest + 3 else 0
 
     def export(self, path: Path) -> None:
         """Every estimate by part, as a table."""
@@ -639,7 +719,8 @@ class Rollover:
             out.writerow(["place", "year_ending", "part", "last_year", "low", "middle", "high", "how", "source"])
             for places, estimate_for, wanted in ((self.cards, self.school, None), (self.municipal, self.municipality, BENEFITS)):
                 for place in sorted(places):
-                    for year in range(FIRST_SCHOOL, max(places[place]) + (1 if wanted is None else 2)):
+                    newest = max(places[place])
+                    for year in range(FIRST_SCHOOL, max(newest + 1, 0 if wanted is None else self.coming(place, newest)) + 1):
                         estimate = estimate_for(place, year)
                         for p in estimate.parts if estimate else []:
                             if wanted is None or p["part"] in wanted:
