@@ -525,7 +525,8 @@ def again(path: Path, scan: Path, beside: Path, numbers: set[int], way: tuple[in
 def read(path, year: str, scan=None) -> MunicipalBudget | None:
     path = Path(path)
     scan = Path(scan or path)  # some scans came with text of their own
-    kept = scan if scan != path else path.parents[2] / "scans" / path.name  # beside this, pages that are read again are kept
+    folder = next((p / "scans" for p in path.parents if (p / "scans").is_dir()), None)
+    kept = scan if scan != path or folder is None else folder / path.name  # beside this, pages that are read again are kept
     with pymupdf.open(scan) as doc:
         readings = {n: [Page(n, rows_of(p), year)] for n, p in enumerate(doc, 1)}
     tables = sum(bool(r[0].style) for r in readings.values())
@@ -535,7 +536,7 @@ def read(path, year: str, scan=None) -> MunicipalBudget | None:
     # Where most of the pages are wrong, boxes around the rows are the trouble, and the first reading of them is no help.
     boxed = len(wrong) > 0.8 * tables
     for way in BOXED if boxed else scans.SECOND:
-        if not wrong or not kept.parent.exists():
+        if not wrong or kept == path:
             break
         for n, rows in again(path, scan, kept, wrong, way).items():
             before = [] if way == BOXED[0] else readings[n]
