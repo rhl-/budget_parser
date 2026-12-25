@@ -1,11 +1,11 @@
 place,website,pages,status,detail,failed_pages,links,documents
-city-of-mount-vernon,https://www.mountvernonny.gov/,40,ok,"",0,23,22
-city-of-new-rochelle,https://www.newrochelleny.gov/,40,ok,"",0,24,23
-city-of-peekskill,https://www.cityofpeekskillny.gov/,17,ok,"",22,0,0
+city-of-mount-vernon,https://www.mountvernonny.gov/,37,ok,"",0,25,24
+city-of-new-rochelle,https://www.newrochelleny.gov/,39,ok,"",0,32,31
+city-of-peekskill,https://www.cityofpeekskillny.gov/,33,ok,"",0,47,47
 city-of-rye,http://www.ryeny.gov,0,refused,HTTP 403 for robots.txt,0,0,0
-city-of-white-plains,http://www.cityofwhiteplains.com,18,ok,"",0,23,22
+city-of-white-plains,http://www.cityofwhiteplains.com,20,ok,"",0,37,36
 city-of-yonkers,http://www.yonkersny.gov,0,refused,HTTP 403 for robots.txt,0,0,0
-county-of-westchester,https://www.westchestercountyny.gov/,5,ok,"",0,0,14
+county-of-westchester,https://www.westchestercountyny.gov/,40,ok,"",0,15,14
 ardsley-union-free-school-district,http://www.ardsleyschools.org,0,refused,HTTP 403,0,0,1
 bedford-central-school-district,http://www.bcsdny.org,0,refused,HTTP 403,0,0,1
 blind-brook-rye-union-free-school-district,http://www.blindbrook.org,0,refused,HTTP 403,0,0,1
@@ -23,66 +23,66 @@ harrison-central-school-district,http://www.harrisoncsd.org,0,refused,HTTP 403,0
 hastings-on-hudson-union-free-school-district,http://www.hohschools.org,0,refused,HTTP 403,0,0,1
 hendrick-hudson-central-school-district,http://www.henhudschools.org,0,refused,HTTP 403,0,0,0
 irvington-union-free-school-district,http://www.irvingtonschools.org,0,refused,HTTP 403,0,0,1
-katonah-lewisboro-union-free-school-district,http://www.klschools.org,8,ok,"",9,0,11
-lakeland-central-school-district,http://www.lakelandschools.org,40,ok,"",267,115,56
+katonah-lewisboro-union-free-school-district,http://www.klschools.org,40,ok,"",0,0,11
+lakeland-central-school-district,http://www.lakelandschools.org,31,ok,"",248,115,56
 mamaroneck-union-free-school-district,http://www.mamkschools.org,0,refused,HTTP 403,0,0,2
 mount-pleasant-central-school-district,http://www.mtplcsd.org,0,refused,HTTP 403,0,0,2
 mount-vernon-school-district,https://www.mtvernoncsd.org/,0,refused,HTTP 403,0,0,1
-new-rochelle-city-school-district,https://www.nred.org/,32,ok,"",168,0,4
+new-rochelle-city-school-district,https://www.nred.org/,40,ok,"",1,0,4
 north-salem-central-school-district,http://www.northsalemschools.org,0,refused,HTTP 403,0,0,1
 ossining-union-free-school-district,http://www.ossiningufsd.org,0,refused,HTTP 403,0,0,0
-peekskill-city-school-district,http://www.peekskillcsd.org,18,ok,"",1,60,0
+peekskill-city-school-district,http://www.peekskillcsd.org,40,ok,"",0,67,0
 pelham-union-free-school-district,http://www.pelhamschools.org,0,refused,HTTP 403,0,0,1
-pleasantville-union-free-school-district,http://www.pleasantvilleschools.com,0,failed,HTTP Error 522: <none>,0,0,0
-pocantico-hills-central-school-district,https://www.pocanticohills.org/,33,ok,"",0,0,0
+pleasantville-union-free-school-district,https://www.pleasantvilleschools.org/,40,ok,"",3,42,0
+pocantico-hills-central-school-district,https://www.pocanticohills.org/,36,ok,"",1,0,0
 port-chester-rye-union-free-school-district,http://www.portchesterschools.org,0,refused,HTTP 403,0,0,1
 rye-city-school-district,http://www.ryeschools.org,0,refused,HTTP 403,0,0,0
 rye-neck-union-free-school-district,https://www.ryeneck.org/,0,refused,HTTP 403,0,0,3
-scarsdale-union-free-school-district,http://www.scarsdaleschools.org,40,ok,"",1,9,0
+scarsdale-union-free-school-district,http://www.scarsdaleschools.org,40,ok,"",5,48,0
 somers-central-school-district,http://www.somersschools.org,0,refused,HTTP 403,0,0,1
 tuckahoe-union-free-school-district,http://www.tuckahoeschools.org,16,ok,"",0,30,4
 union-free-school-district-of-the-tarrytowns,http://www.tufsd.org,0,refused,HTTP 403,0,0,2
 valhalla-union-free-school-district,http://www.valhallaschools.org/,0,refused,robots.txt,0,0,0
 white-plains-city-school-district,http://www.whiteplainspublicschools.org,0,refused,HTTP 403,0,0,2
-yonkers-city-school-district,http://www.yonkerspublicschools.org,2,ok,"",2,0,12
+yonkers-city-school-district,http://www.yonkerspublicschools.org,40,ok,"",0,0,12
 yorktown-central-school-district,http://www.yorktown.org,10,ok,"",0,21,0
-town-of-bedford,http://www.bedfordny.gov,39,ok,"",1,16,15
+town-of-bedford,http://www.bedfordny.gov,38,ok,"",1,16,15
 town-of-cortlandt,https://www.townofcortlandtny.gov/,17,ok,"",0,13,13
 town-of-eastchester,https://www.eastchester.gov/,40,ok,"",0,13,13
 town-of-greenburgh,http://www.greenburghny.com/,0,refused,HTTP 403 for robots.txt,0,0,0
-town-of-lewisboro,http://www.lewisborogov.com,0,refused,HTTP 403,0,0,0
-town-of-mamaroneck,https://www.townofmamaroneckny.gov/,31,ok,"",8,14,14
-town-of-mount-pleasant,https://www.mtpleasantny.gov/,37,ok,"",2,4,4
-town-of-new-castle,https://www.mynewcastleny.gov/,29,ok,"",10,1,1
-town-of-north-castle,https://www.northcastleny.gov/,28,ok,"",11,0,0
+town-of-lewisboro,https://www.lewisborony.gov/,0,refused,HTTP 403,0,0,0
+town-of-mamaroneck,https://www.townofmamaroneckny.gov/,39,ok,"",0,14,14
+town-of-mount-pleasant,https://www.mtpleasantny.gov/,37,ok,"",0,14,14
+town-of-new-castle,https://www.mynewcastleny.gov/,37,ok,"",0,20,20
+town-of-north-castle,https://www.northcastleny.gov/,39,ok,"",0,22,22
 town-of-north-salem,https://www.northsalemny.gov/,14,ok,"",7,5,7
-town-of-ossining,https://www.townofossiningny.gov/,1,ok,"",0,0,0
-town-of-pelham,https://townofpelhamny.gov/,8,ok,"",0,12,12
-town-of-pound-ridge,https://www.townofpoundridge.gov/,0,failed,Remote end closed connection without response,0,0,0
+town-of-ossining,https://www.townofossiningny.gov/,40,ok,"",0,56,51
+town-of-pelham,https://townofpelhamny.gov/,15,ok,"",1,13,13
+town-of-pound-ridge,https://www.townofpoundridge.gov/,0,failed,broken answer: RemoteDisconnected('Remote end closed connection without response'),0,0,0
 town-of-rye,https://www.ryetownny.gov/,40,ok,"",0,32,30
-town-of-scarsdale,http://www.scarsdale.com,30,ok,"",9,5,5
+town-of-scarsdale,http://www.scarsdale.com,39,ok,"",0,52,25
 town-of-somers,https://www.somersny.gov/,31,ok,"",0,4,0
-town-of-yorktown,https://www.yorktownny.gov/,40,ok,"",0,2,1
-village-of-ardsley,http://www.ardsleyvillage.com,0,refused,HTTP 403,0,0,0
-village-of-briarcliff-manor,http://www.briarcliffmanor.org,37,ok,"",3,54,52
-village-of-bronxville,https://www.villageofbronxville.gov/,31,ok,"",8,11,11
-village-of-buchanan,https://www.buchananny.gov/,1,ok,"",0,0,0
-village-of-croton-on-hudson,https://www.crotononhudson-ny.gov/,36,ok,"",3,374,203
+town-of-yorktown,https://www.yorktownny.gov/,40,ok,"",0,21,20
+village-of-ardsley,https://www.ardsleyvillage.gov/,0,refused,HTTP 403,0,0,0
+village-of-briarcliff-manor,http://www.briarcliffmanor.org,36,ok,"",3,19,52
+village-of-bronxville,https://www.villageofbronxville.gov/,15,ok,"",0,11,11
+village-of-buchanan,https://www.buchananny.gov/,2,ok,"",0,19,11
+village-of-croton-on-hudson,https://www.crotononhudson-ny.gov/,36,ok,"",3,374,321
 village-of-dobbs-ferry,http://www.dobbsferry.com,0,refused,HTTP 403,0,0,0
-village-of-elmsford,https://www.elmsford.gov/,37,ok,"",0,4,4
+village-of-elmsford,https://www.elmsford.gov/,18,ok,"",0,4,4
 village-of-harrison,http://www.harrison-ny.gov,0,refused,HTTP 403,0,0,0
 village-of-hastings-on-hudson,https://www.hohny.gov/,34,ok,"",0,0,0
 village-of-irvington,http://www.irvingtonny.gov,34,ok,"",2,0,0
 village-of-larchmont,http://www.villageoflarchmont.org,40,ok,"",0,12,12
-village-of-mamaroneck,https://www.villageofmamaroneckny.gov/,39,ok,"",2,47,44
+village-of-mamaroneck,https://www.villageofmamaroneckny.gov/,38,ok,"",2,47,44
 village-of-mount-kisco,https://www.mountkiscony.gov/,40,ok,"",0,37,18
 village-of-ossining,https://www.villageofossiningny.gov/,15,ok,"",0,19,17
-village-of-pelham,https://www.pelhamny.gov/,32,ok,"",7,1,1
+village-of-pelham,https://www.pelhamny.gov/,38,ok,"",0,50,25
 village-of-pelham-manor,https://www.pelhammanor.gov/,7,ok,"",0,10,10
-village-of-pleasantville,http://www.pleasantville-ny.gov,39,ok,"",1,4,4
-village-of-port-chester,https://www.portchesterny.gov/,28,ok,"",11,0,0
+village-of-pleasantville,http://www.pleasantville-ny.gov,25,ok,"",1,12,12
+village-of-port-chester,https://www.portchesterny.gov/,35,ok,"",0,23,23
 village-of-rye-brook,https://ryebrookny.gov/,40,ok,"",0,21,21
-village-of-scarsdale,https://www.scarsdale.gov/,29,ok,"",9,25,24
-village-of-sleepy-hollow,http://www.sleepyhollowny.gov,35,ok,"",4,20,17
-village-of-tarrytown,http://www.tarrytowngov.com,0,refused,HTTP 403,0,0,0
+village-of-scarsdale,https://www.scarsdale.gov/,39,ok,"",0,72,25
+village-of-sleepy-hollow,http://www.sleepyhollowny.gov,39,ok,"",0,57,19
+village-of-tarrytown,https://www.tarrytownny.gov/,24,ok,"",16,31,26
 village-of-tuckahoe,https://www.tuckahoe.gov/,9,ok,"",0,17,17
