@@ -1227,7 +1227,7 @@
   "layout": "school-book",
   "verified": true,
   "total": 316135242,
-  "lines": 560,
+  "lines": 561,
   "errors": [],
   "notes": [
    "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"
@@ -1487,6 +1487,57 @@
   "voted": false,
   "checked_against": "state",
   "remarks": []
+ },
+ {
+  "place": "tuckahoe-union-free-school-district",
+  "budget_year": "2024-25",
+  "stage": "proposed",
+  "url": "https://media.edlio.net/72408058/64d45c31/dcaea653/b6b5d4f28aa9402bbee3390eba6f6117?_=2024-25%20Tuckahoe%20UFSD%20Budget%20Statement.pdf",
+  "file": "tuckahoe-union-free-school-district_2024-25_unlabeled_15a94251.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 41795300,
+  "lines": 181,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state",
+  "remarks": [],
+  "st3": {
+   "2021-22": {
+    "book": 35117086,
+    "st3": 35117086,
+    "share_matching": 0.9207,
+    "off": {
+     "9750": 307355,
+     "9731": -307355,
+     "9901": 250000,
+     "9950": -250000,
+     "5550": -14159,
+     "5510+5540": 14158,
+     "1670": -5406,
+     "1680": 5405
+    }
+   },
+   "2022-23": {
+    "book": 36975204,
+    "st3": 36975205,
+    "share_matching": 0.8575,
+    "off": {
+     "9950": -1000000,
+     "9901": 999999,
+     "9750": 294000,
+     "9731": -294000,
+     "5510+5540": 33174,
+     "2855": -19012,
+     "5550": -14163,
+     "1680": 5973,
+     "1670": -5973,
+     "2630": 9
+    }
+   }
+  }
  },
  {
   "place": "union-free-school-district-of-the-tarrytowns",
