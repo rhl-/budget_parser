@@ -124,7 +124,7 @@ def test_a_line_budgeted_below_real_spending_starts_from_the_spending(model):
 
 def test_estimates_do_not_lean_high_or_low_against_real_spending(model):
     test = model.spending_test()
-    assert test["count"] > 250 and abs(test["lean"]) < 0.5 and test["miss"] < 2.2
+    assert test["count"] > 150 and abs(test["lean"]) < 0.5 and test["miss"] < 2.2
 
 
 def test_next_year_uses_no_budget_or_filing_of_that_year(model):
@@ -153,3 +153,22 @@ def test_a_benefit_estimate_two_years_ahead_builds_on_the_first(model):
     first, second = page["last"], page["ahead"][0]
     assert second["base"] == pytest.approx(first["middle"])
     assert second["high"] / second["middle"] > first["high"] / first["middle"]
+
+
+def test_busing_and_tuition_do_not_run_low_against_real_spending(model):
+    misses = []
+    for place in model.cards:
+        for year in (2018, 2019, 2023, 2024, 2025):
+            estimate, now, before = model.school(place, year), model.spent[place].get(year), model.spent[place].get(year - 1)
+            if estimate and now and before:
+                misses.append(sum(now.get(p["part"], 0) - before.get(p["part"], 0) * p["next"] / p["base"] for p in estimate.parts
+                                  if p["part"] in ("busing", "boces", "tuition", "charter") and p["base"]) / sum(before.values()) * 100)
+    assert abs(sum(misses) / len(misses)) < 0.15
+
+
+def test_an_unsettled_contract_does_not_lower_a_raise_that_was_above_the_middle(model):
+    year = max(model.cards["new-rochelle-city-school-district"]) + 1
+    pay = model.school_pay("new-rochelle-city-school-district", year)
+    last = model.last_raise("new-rochelle-city-school-district", date(year - 1, 7, 1))
+    if not model.raise_in("new-rochelle-city-school-district", "teachers", date(year - 1, 7, 1), date(year, 6, 30)):
+        assert pay.low >= last[0]

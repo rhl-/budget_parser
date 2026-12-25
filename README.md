@@ -64,7 +64,9 @@ For cities, towns and villages only benefits are published, because pay and purc
 
 Where a district's line budget has been read, health insurance, busing and tuition start from the newest real
 spending if the budget line was lower. `spending_test` compares the estimates with what districts spent a year later.
-A district's own published rollover is never an input.
+A district's own published rollover is never an input. Busing, BOCES services and tuition also grow by the usual rise in need across the
+state (`need`), because held to price alone they came out low in most years. Where no teachers' raise is on file for a year, the
+district's last raise is used if it was above the middle one.
 
 The newest year is the budget still ahead. Its levy limit and state aid are not filed yet, so `next_gap` moves this year's money
 by the cap and by what limits and aid have usually brought beyond it. A rate the state has only given a range for has `low` and
