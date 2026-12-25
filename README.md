@@ -127,6 +127,12 @@ published. Totals that miss by $1 or $2 are treated as rounding and noted.
 read with, so the next run reads only the places where one of them changed. Delete the
 folder to read everything again.
 
+`python -m westchester_budgets crosscheck` then checks single lines against the other
+figures the books print: the change on the same row, and last year's budget in the next
+year's book. `data/checks/books.csv` counts the lines confirmed for every budget, and
+`data/checks/differences.csv` lists the ones where the other figure differs, which can be
+a change made during the year.
+
 A new school document style needs a `Layout` in `westchester_budgets/budget_pdf.py`.
 
 `budget_parser.py`, `pilot.py` and `assesment_history.py` are the original

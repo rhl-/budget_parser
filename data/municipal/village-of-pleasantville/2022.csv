@@ -497,116 +497,118 @@ expense,P,9730,720,Bond Anticipations Notes,BAN Interest/Transfer Out,765.0,21,v
 expense,P,9950,901,Transfer to Capital Fund,Transfer To Capital,0.0,21,village-of-pleasantville_2022_adopted_31a81fa3.pdf
 expense,V,9710,600,Serial Bonds,Principal/Transfer Out,855000.0,22,village-of-pleasantville_2022_adopted_31a81fa3.pdf
 expense,V,9710,700,Serial Bonds,Interest/Transfer Out,203380.0,22,village-of-pleasantville_2022_adopted_31a81fa3.pdf
-revenue,A,010,1001,"",Real Property Taxes,11890491.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,010,1003,"",Delinquent Water Trans. To Tax,0.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,010,1030,"",Special Assessments,7738.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,010,1081,"",Payments In Lieu of Taxes,3459.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,010,1090,"",Interest & Penalties on Taxes,40000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,011,1120,"",Non-Property Sales Tax County,1000000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,011,1128,"",Tax -Utility Gr Rcpts-Electric,55000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,011,1129,"",Tax -Utility Gr Rcpts - Gas,40000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,011,1130,"",Tax -Utility Gr Rcpts - Phone,8000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,011,1170,"",Franchise Cable - CSC,70000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,011,1170,"",Vrzn Franchise Cable - Verizon,55000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,011,1172,"",PEG - Cablevision,12600.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,011,1172,"",Verzn PEG - Verizon,10000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,012,1232,"",Tax Collector Fees,70.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,012,1255,"",Clerk Fees,500.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,012,1256,"",Fees Games of Chance,0.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,012,1257,"",Clerk-Foil Fees,0.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,014,1560,"",Fees Safety Inspection,215000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,015,1520,"",Fees - Police,20.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,015,1522,"",Fees Police Prisoner Movement,500.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,015,1523,"",Fees Alarm Reg & Renewals,10000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,015,1524,"",Fees Police - Traffic Control,0.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,017,1721,"",Fees Parking Permits,125000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,017,1741,"",Fees Parking Meters,150000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,017,1742,"",Fees E-Z Park Cards,5000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,017,1743,"",Fees Pango Parking,9600.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,019,2035,"",Fees Misc Senior Programs,10000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,019,2039,"",Senior Meals,31600.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,019,2040,"",Senior Trips,4000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,019,2041,"",Senior Transportation - Van,2000.0,1,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2005,"",Fees Panther Club,480000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2005,"",Custd Custodial Fees - Panther Club,27000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2006,"",Fees Summer Day Camp,197650.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2008,"",Fees Adult Programs,19950.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2012,"",Fees Rental Snack Bar,1600.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2017,"",Fees Youth Programs,75000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2022,"",Fees Pre-school Programs,5000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2023,"",Fees - Music Festival,0.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2024,"",Fees Pleasantville Day,4000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2025,"",Fees Swimming Pool,185000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2026,"",Fees Swim Team,13000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2032,"",Fees Field Lights,3500.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,020,2088,"",Fees - Farmer's Market,10000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,021,2110,"",Fees Zoning Applications,3000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,021,2115,"",Fees Planning Board,2000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,021,2122,"",Fees Sewer Connection,34050.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,021,2165,"",Fees - E.T.P.A.,500.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,022,2260,"",Police Selective Enforcement,0.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,023,2302,"",Charges Snow Removal,25000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,024,2401,"",Interest & Earnings,8000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,024,2410,"",LakeS Rental of Real Property-LakeSt,12000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,024,2410,"",Rec Rental of Real Property - Rec,300.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,024,2415,"",Rental of Real Prop (Wireless),174243.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,025,2501,"","Licenses-Business,Taxi,Peddler",300.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,025,2503,"","LicensesCabaret,Amusement,Film",500.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,025,2560,"",Street Opening Permits,12000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,025,2590,"","Licenses Permits -Plumbing,etc",20000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,026,2610,"",Fines & Forfeited Bail,30000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,026,2610,"",Prkng Fines - Parking,185000.0,2,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,0261,2655,Sale of Property/Comp for Loss,Sale of Minor Items,0.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,0261,2665,Sale of Property/Comp for Loss,Sale of Equipment,0.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,0261,2668,Sale of Property/Comp for Loss,Fire Sale of Unleaded/Diesel-Fire,8000.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,0261,2668,Sale of Property/Comp for Loss,Schl Sale of Unleaded/Diesel-School,1500.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,0261,2680,Sale of Property/Comp for Loss,Insurance Recoveries-Prop Dmg.,0.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,0261,2681,Sale of Property/Comp for Loss,Insurance Recoveries-WrkrsComp,0.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,027,2701,"",Refund Prior Year Expenditures,0.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,027,2750,"",Aim-Related Payments,50999.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,027,2770,"",Miscellaneous Revenue,0.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,027,2774,"",Health Ins - Employee Contrib,120520.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,027,2776,"",Health Ins - Retirees' Contrib,37370.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,027,2777,"",Dental/Vision Retirees Contrib,40709.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,027,2778,"",Dental/Vision Employee Contrib,33630.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,030,3005,"",Mortgage Tax,125000.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,030,3021,"",JCP21 JCP21 StAid-Court PPE+OfficeEq,0.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,030,3388,"",State Aid -OthPubSafety-Police,4000.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,035,3589,"",StateAid -Other Transportation,0.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,044,4401,"",DFC Fed Aid: Public Health,0.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,050,5033,"",Transfer In- From Water Fund,300000.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,A,050,5034,"",Transfer In- From Capital Fund,0.0,3,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2139,"",Bulk Water Sales,190000.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2140,"",Res-Metered Sales,1740000.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2141,"",Non-Res Metered Sales,490000.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2142,"",Res-Ready to Serve,732000.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2143,"",Non-Res Ready to Serve,169580.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2144,"",Res Repair,0.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2145,"",Non-Res Repair,15000.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2148,"",Water Penalties,60000.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2150,"",Sprinkler System,89000.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2151,"",Cross Connection Fee/RPV,1200.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2152,"",Meter-Remove/Install/Test/Repl,4000.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2153,"",Service On/Off/Discontinue,2500.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2154,"",Special/Final Read,4000.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,021,2155,"",Water Taps,2000.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,024,2401,"",Interest & Earnings,1250.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,024,2414,"",Hydrant Rental,95580.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,0261,2650,Sale of Property/Comp for Loss,Sales of Scrap/Excess Material,0.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,0261,2665,Sale of Property/Comp for Loss,Sale of Equipment,0.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,0261,2680,Sale of Property/Comp for Loss,Insurance Recoveries-Prop Dmg.,0.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,027,2770,"",Miscellaneous Revenue,0.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,F,027,2774,"",Health Ins - Employee Contrib,12640.0,4,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,P,010,1002,"",Special Refuse Tax,1164803.0,5,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,P,017,1711,"",Fees Recycling Glass/Metal,5000.0,5,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,P,017,1714,"",Fees Cloth/Tires,140.0,5,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,P,024,2401,"",Interest & Earnings,1050.0,5,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,P,0261,2655,Sale of Property/Comp for Loss,Sale of Minor Items-Composting,1500.0,5,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,P,0261,2665,Sale of Property/Comp for Loss,Sale of Equipment,0.0,5,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,P,027,2701,"",Refund Prior Year Expenditures,0.0,5,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,P,027,2770,"",Miscellaneous Revenue,0.0,5,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,P,027,2774,"",Health Ins - Employee Contrib,9840.0,5,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,V,024,2401,"",Interest & Earnings,0.0,6,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,V,050,5032,"",Transfer In- From General Fund,659086.0,6,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,V,050,5033,"",Transfer In- From Water Fund,380647.0,6,village-of-pleasantville_2022_adopted_14007aa1.pdf
-revenue,V,050,5036,"",Transfer In- From Refuse Fund,18647.0,6,village-of-pleasantville_2022_adopted_14007aa1.pdf
+revenue,A,010,1001,"",Real Property Taxes,11890491.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,010,1030,"",Special Assessments,7738.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,010,1081,"",Payments In Lieu of Taxes,3459.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,010,1090,"",Interest & Penalties on Taxes,40000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,011,1120,"",Non-Property Sales Tax County,1000000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,011,1128,"",Tax -Utility Gr Rcpts-Electric,55000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,011,1129,"",Tax -Utility Gr Rcpts - Gas,40000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,011,1130,"",Tax -Utility Gr Rcpts - Phone,8000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,011,1170,"",Franchise Cable - CSC,70000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,011,1170,"",Vrzn Franchise Cable - Verizon,55000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,011,1172,"",PEG - Cablevision,12600.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,011,1172,"",Verzn PEG - Verizon,10000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,012,1232,"",Tax Collector Fees,70.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,012,1255,"",Clerk Fees,500.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,012,1257,"",Clerk-Foil Fees,0.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,014,1560,"",Fees Safety Inspection,215000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,015,1520,"",Fees - Police,20.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,015,1522,"",Fees Police Prisoner Movement,500.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,015,1523,"",Fees Alarm Reg & Renewals,10000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,017,1721,"",Fees Parking Permits,125000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,017,1741,"",Fees Parking Meters,150000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,017,1742,"",Fees E-Z Park Cards,5000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,017,1743,"",Fees Pango Parking,9600.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,019,2035,"",Fees Misc Senior Programs,10000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,019,2039,"",Senior Meals,31600.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,019,2040,"",Senior Trips,4000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,019,2041,"",Senior Transportation - Van,2000.0,1,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2005,"",Fees Panther Club,480000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2005,"",Custd Custodial Fees - Panther Club,27000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2006,"",Fees Summer Day Camp,197650.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2008,"",Fees Adult Programs,19950.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2012,"",Fees Rental Snack Bar,1600.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2017,"",Fees Youth Programs,75000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2022,"",Fees Pre-school Programs,5000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2023,"",Fees - Music Festival,0.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2024,"",Fees Pleasantville Day,4000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2025,"",Fees Swimming Pool,185000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2026,"",Fees Swim Team,13000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2032,"",Fees Field Lights,3500.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,020,2088,"",Fees - Farmer's Market,10000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,021,2110,"",Fees Zoning Applications,3000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,021,2115,"",Fees Planning Board,2000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,021,2122,"",Fees Sewer Connection,34050.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,021,2165,"",Fees - E.T.P.A.,500.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,022,2260,"",Police Selective Enforcement,0.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,023,2302,"",Charges Snow Removal,25000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,024,2401,"",Interest & Earnings,8000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,024,2410,"",LakeS Rental of Real Property-LakeSt,12000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,024,2410,"",Rec Rental of Real Property - Rec,300.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,024,2415,"",Rental of Real Prop (Wireless),174243.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,025,2501,"","Licenses-Business,Taxi,Peddler",300.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,025,2503,"","LicensesCabaret,Amusement,Film",500.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,025,2560,"",Street Opening Permits,12000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,025,2590,"","Licenses Permits -Plumbing,etc",20000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,026,2610,"",Fines & Forfeited Bail,30000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,026,2610,"",Prkng Fines - Parking,185000.0,2,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,0261,2655,Sale of Property/Comp for Loss,Sale of Minor Items,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,0261,2665,Sale of Property/Comp for Loss,Sale of Equipment,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,0261,2668,Sale of Property/Comp for Loss,Fire Sale of Unleaded/Diesel-Fire,8000.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,0261,2668,Sale of Property/Comp for Loss,Schl Sale of Unleaded/Diesel-School,1500.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,0261,2680,Sale of Property/Comp for Loss,Insurance Recoveries-Prop Dmg.,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,0261,2681,Sale of Property/Comp for Loss,Insurance Recoveries-WrkrsComp,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,027,2701,"",Refund Prior Year Expenditures,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,027,2750,"",Aim-Related Payments,50999.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,027,2770,"",Miscellaneous Revenue,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,027,2774,"",Health Ins - Employee Contrib,120520.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,027,2776,"",Health Ins - Retirees' Contrib,37370.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,027,2777,"",Dental/Vision Retirees Contrib,40709.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,027,2778,"",Dental/Vision Employee Contrib,33630.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,030,3005,"",Mortgage Tax,125000.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,030,3021,"",JCP20 State Aid - Court Facilities,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,030,3021,"",JCP21 JCP21 StAid-Court PPE+OfficeEq,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,030,3388,"",State Aid -OthPubSafety-Police,4000.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,030,3397,"",DCJ20 DCJS State Grant/Police Equip,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,035,3589,"",StateAid -Other Transportation,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,043,4389,"",DOJ20 DOJ Fed Grant/Police Vests,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,044,4401,"",DFC Fed Aid: Public Health,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,050,5033,"",Transfer In- From Water Fund,300000.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,A,050,5034,"",Transfer In- From Capital Fund,0.0,3,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2139,"",Bulk Water Sales,190000.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2140,"",Res-Metered Sales,1740000.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2141,"",Non-Res Metered Sales,490000.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2142,"",Res-Ready to Serve,732000.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2143,"",Non-Res Ready to Serve,169580.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2144,"",Res Repair,0.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2145,"",Non-Res Repair,15000.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2148,"",Water Penalties,60000.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2150,"",Sprinkler System,89000.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2151,"",Cross Connection Fee/RPV,1200.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2152,"",Meter-Remove/Install/Test/Repl,4000.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2153,"",Service On/Off/Discontinue,2500.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2154,"",Special/Final Read,4000.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,021,2155,"",Water Taps,2000.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,024,2401,"",Interest & Earnings,1250.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,024,2414,"",Hydrant Rental,95580.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,0261,2650,Sale of Property/Comp for Loss,Sales of Scrap/Excess Material,0.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,0261,2665,Sale of Property/Comp for Loss,Sale of Equipment,0.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,0261,2680,Sale of Property/Comp for Loss,Insurance Recoveries-Prop Dmg.,0.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,0261,2690,Sale of Property/Comp for Loss,Other Compensation for Loss,0.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,027,2770,"",Miscellaneous Revenue,0.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,F,027,2774,"",Health Ins - Employee Contrib,12640.0,4,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,P,010,1002,"",Special Refuse Tax,1164803.0,5,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,P,017,1711,"",Fees Recycling Glass/Metal,5000.0,5,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,P,017,1714,"",Fees Cloth/Tires,140.0,5,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,P,024,2401,"",Interest & Earnings,1050.0,5,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,P,0261,2655,Sale of Property/Comp for Loss,Sale of Minor Items-Composting,1500.0,5,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,P,0261,2665,Sale of Property/Comp for Loss,Sale of Equipment,0.0,5,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,P,027,2701,"",Refund Prior Year Expenditures,0.0,5,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,P,027,2770,"",Miscellaneous Revenue,0.0,5,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,P,027,2774,"",Health Ins - Employee Contrib,9840.0,5,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,V,024,2401,"",Interest & Earnings,0.0,6,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,V,050,5032,"",Transfer In- From General Fund,659086.0,6,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,V,050,5033,"",Transfer In- From Water Fund,380647.0,6,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,V,050,5034,"",Transfer In- From Capital Fund,0.0,6,village-of-pleasantville_2021_adopted_55d41e6f.pdf
+revenue,V,050,5036,"",Transfer In- From Refuse Fund,18647.0,6,village-of-pleasantville_2021_adopted_55d41e6f.pdf

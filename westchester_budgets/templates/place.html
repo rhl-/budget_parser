@@ -262,6 +262,20 @@
 </section>
 {% endif %}
 
+{% if page.checks %}
+<section class="band" id="checks">
+<h2>How each budget line is checked</h2>
+<p>A program reads the budgets and adds the lines back up. A budget is shown only if the lines match the totals {{ "reported to the state or printed in the book" if page.is_school else "printed in the book" }}. As a second check, it compares single lines with other figures the books print: the change on the same row, or the next year's book, which often repeats this year's budget.</p>
+<details><summary>Lines confirmed by a second figure, by year</summary>
+<table>
+<thead><tr><th>Budget</th><th class="n">Lines with an amount</th><th class="n">Confirmed</th><th class="n">The other figure differs</th></tr></thead>
+<tbody>{% for c in page.checks %}<tr><td style="white-space:nowrap">{{ c.budget_year | fy }}</td><td class="n" data-fact="lines|{{ page.slug }}|{{ c.budget_year }}">{{ "{:,}".format(c.lines) }}</td><td class="n" data-fact="checked|{{ page.slug }}|{{ c.budget_year }}">{{ "{:,}".format(c.confirmed) }}</td><td class="n" data-fact="differ|{{ page.slug }}|{{ c.budget_year }}">{{ "{:,}".format(c.differs) }}</td></tr>
+{% endfor %}</tbody></table>
+<p class="note">Lines that are not confirmed had nothing to compare with, for example because the next year's book is not here or prints no earlier budget. A figure can differ because the budget was changed during the year, or because a digit in the other column of a scan was misread.</p></details>
+<p class="note cite">Source: the budget books linked below. <a href="data/line_checks.csv">Every check as a table</a>, and <a href="data/line_differences.csv">every line where the other figure differs</a>.</p>
+</section>
+{% endif %}
+
 <section class="band" id="documents">
 <h2>Documents and sources</h2>
 {% if m %}<ul><li><a href="{{ m.url }}">{{ m.year | fy }} adopted budget (PDF)</a>, from the <a href="{{ m.source }}">official website</a>{% if m.notes %}

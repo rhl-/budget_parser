@@ -17,7 +17,7 @@ from urllib.error import HTTPError
 import polars as pl
 import pymupdf
 
-from . import books as place_books, boundaries, comptroller, contracts, costs, council, county_pdf, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, scans, school_books, site, st3, staff, statements, steps, teacher_raises as teacher_table, verify, websites as directory
+from . import books as place_books, boundaries, comptroller, contracts, costs, council, county_pdf, crosscheck, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, scans, school_books, site, st3, staff, statements, steps, teacher_raises as teacher_table, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -345,6 +345,15 @@ def municipal(args) -> int:
     print(f"{len(everything)} adopted budgets, {len(good)} add up")
     for r in results:
         print(" ", "ok " if r["verified"] else "-- ", r["file"], r["layout"], r["lines"], r.get("problem_count", ""), *r["problems"][:1])
+    return 0
+
+
+def cross_check(args) -> int:
+    """Check the lines of every published budget against the other figures the books print."""
+    found = crosscheck.run(args.data, args.files, args.files.parent / "scans", args.data / "checks")
+    print(f"{found['checked']} places checked again:", ", ".join(f"{k} {v:,}" for k, v in found["totals"].items()))
+    for line in found["missing"]:
+        print("note:", line)
     return 0
 
 
@@ -875,6 +884,10 @@ def main() -> int:
     p.add_argument("--out", type=Path, default=Path("data/municipal"))
     p.add_argument("--since", default="2011")
     p.set_defaults(run=municipal)
+    p = commands.add_parser("crosscheck", help="check single budget lines against the other figures in the books")
+    p.add_argument("--data", type=Path, default=Path("data"))
+    p.add_argument("--files", type=Path, default=Path("raw/municipal"))
+    p.set_defaults(run=cross_check)
     p = commands.add_parser("budgets", help="parse every PDF in documents.csv")
     p.add_argument("--manifest", type=Path, default=Path("documents.csv"))
     p.add_argument("--out", type=Path, default=Path("data/budgets"))

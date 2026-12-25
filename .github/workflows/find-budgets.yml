@@ -75,6 +75,8 @@ jobs:
             echo "::error::The new municipal budgets failed their checks; keeping the last good ones"
             git checkout -- data/municipal && git clean -fdq data/municipal
           }
+      - name: Check single lines against the other figures in the books
+        run: python -m westchester_budgets crosscheck
       - uses: actions/cache/save@v4
         if: always()  # a run that is out of time keeps what it has read, and the next one goes on from there
         with:

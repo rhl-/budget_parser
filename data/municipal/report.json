@@ -16117,21 +16117,6 @@
  {
   "place": "village-of-pleasantville",
   "budget_year": "2021",
-  "file": "village-of-pleasantville_2021_adopted_55d41e6f.pdf",
-  "source": "https://www.pleasantville-ny.gov/Archive.aspx?ADID=99",
-  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pleasantville_2021_adopted_55d41e6f.pdf",
-  "layout": "munis",
-  "verified": true,
-  "lines": 115,
-  "problems": [],
-  "totals": 36,
-  "detail": "",
-  "problem_count": 0,
-  "notes": []
- },
- {
-  "place": "village-of-pleasantville",
-  "budget_year": "2021",
   "file": "village-of-pleasantville_2021_adopted_b5f53da7.pdf",
   "source": "https://www.pleasantville-ny.gov/Archive.aspx?ADID=97",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pleasantville_2021_adopted_b5f53da7.pdf",
@@ -16147,6 +16132,21 @@
  {
   "place": "village-of-pleasantville",
   "budget_year": "2022",
+  "file": "village-of-pleasantville_2021_adopted_55d41e6f.pdf",
+  "source": "https://www.pleasantville-ny.gov/Archive.aspx?ADID=99",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pleasantville_2021_adopted_55d41e6f.pdf",
+  "layout": "munis",
+  "verified": true,
+  "lines": 115,
+  "problems": [],
+  "totals": 36,
+  "detail": "",
+  "problem_count": 0,
+  "notes": []
+ },
+ {
+  "place": "village-of-pleasantville",
+  "budget_year": "2023",
   "file": "village-of-pleasantville_2022_adopted_14007aa1.pdf",
   "source": "https://www.pleasantville-ny.gov/Archive.aspx?ADID=103",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pleasantville_2022_adopted_14007aa1.pdf",
@@ -16161,7 +16161,7 @@
  },
  {
   "place": "village-of-pleasantville",
-  "budget_year": "2022",
+  "budget_year": "2023",
   "file": "village-of-pleasantville_2022_adopted_31a81fa3.pdf",
   "source": "https://www.pleasantville-ny.gov/Archive.aspx?ADID=98",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pleasantville_2022_adopted_31a81fa3.pdf",
@@ -16176,7 +16176,7 @@
  },
  {
   "place": "village-of-pleasantville",
-  "budget_year": "2023",
+  "budget_year": "2024",
   "file": "village-of-pleasantville_2023_adopted_1fe248a8.pdf",
   "source": "https://www.pleasantville-ny.gov/Archive.aspx?ADID=105",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pleasantville_2023_adopted_1fe248a8.pdf",
@@ -16187,11 +16187,13 @@
   "totals": 131,
   "detail": "",
   "problem_count": 0,
-  "notes": []
+  "notes": [
+   "page 14: TOTAL FUND A: printed total differs from its lines by $1"
+  ]
  },
  {
   "place": "village-of-pleasantville",
-  "budget_year": "2023",
+  "budget_year": "2024",
   "file": "village-of-pleasantville_2023_adopted_74e4b119.pdf",
   "source": "https://www.pleasantville-ny.gov/Archive.aspx?ADID=106",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pleasantville_2023_adopted_74e4b119.pdf",
@@ -16206,7 +16208,7 @@
  },
  {
   "place": "village-of-pleasantville",
-  "budget_year": "2024",
+  "budget_year": "2025",
   "file": "village-of-pleasantville_2024_adopted_8ce21977.pdf",
   "source": "https://www.pleasantville-ny.gov/Archive.aspx?ADID=101",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pleasantville_2024_adopted_8ce21977.pdf",
@@ -16221,7 +16223,7 @@
  },
  {
   "place": "village-of-pleasantville",
-  "budget_year": "2024",
+  "budget_year": "2025",
   "file": "village-of-pleasantville_2024_adopted_cd9c1fb0.pdf",
   "source": "https://www.pleasantville-ny.gov/Archive.aspx?ADID=108",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pleasantville_2024_adopted_cd9c1fb0.pdf",
@@ -16233,7 +16235,9 @@
   "detail": "",
   "problem_count": 0,
   "notes": [
-   "page 14: TOTAL FUND A: printed total differs from its lines by $1"
+   "page 14: TOTAL ORG A9710: printed total differs from its lines by $1",
+   "page 14: TOTAL FUND A: printed total differs from its lines by $1",
+   "page 18: TOTAL FUND F: printed total differs from its lines by $1"
   ]
  },
  {

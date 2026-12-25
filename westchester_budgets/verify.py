@@ -16,6 +16,7 @@ from collections import defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
 
+from .crosscheck import with_money
 from .headcount import steady
 from .municipal_pdf import general_fund
 
@@ -204,8 +205,14 @@ def expected(data: Path) -> dict[str, float]:
             town, school = towns_by_code[r["swis_code"][:4]], codes[r["school_code"]]
             for k, payee in (("school", school), ("municipal", town), ("county", county)):
                 out[f"share|{town}|{school}|{payee}|{r['fiscal_year_ending']}"] = rates[k] / sum(rates.values()) * 100
+    for r in _read(data / "checks/books.csv"):
+        out[f"checked|{r['place']}|{r['budget_year']}"] = int(r["confirmed"])
+        out[f"differ|{r['place']}|{r['budget_year']}"] = int(r["differs"])
+    for path in (data / "budgets").glob("*/*.csv"):
+        out[f"lines|{path.parent.name}|{path.stem}"] = with_money(_read(path), path.stem)
     for path in (data / "municipal").glob("*/*.csv"):
         book = _read(path)
+        out[f"lines|{path.parent.name}|{path.stem}"] = with_money(book)
         general = general_fund(r["fund"] for r in book)
         out[f"budget|{path.parent.name}|20{path.stem[-2:]}"] = sum(
             float(r["amount"]) for r in book if r["side"] == "expense" and r["fund"] == general)

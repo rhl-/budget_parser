@@ -12,7 +12,7 @@ from pathlib import Path
 import jinja2
 import polars as pl
 
-from . import prices
+from . import crosscheck, prices
 from .cites import SOURCES
 from .holdings import Holdings
 from .model import PROPERTY_TAX, Model, Period, same_kind
@@ -267,6 +267,21 @@ def municipal_category(function: str, object_: str, group: str | None = None) ->
     if kind == "9" and function == "9999":
         return "Transfers to other funds"
     return next(name for prefix, name in MUNICIPAL_CATEGORIES if function.startswith(prefix))
+
+
+def line_checks(data: Path, place: str, is_school: bool) -> list[dict]:
+    """For each budget year, newest first, how many lines a second printed figure confirms. A budget read since the last check is left out."""
+    folder = data / ("budgets" if is_school else "municipal") / place
+    with (data / "checks/books.csv").open() as handle:
+        rows = [{**r, **{k: int(r[k]) for k in ("lines", "row", "next", "confirmed", "differs")}} for r in csv.DictReader(handle) if r["place"] == place]
+    out = []
+    for r in sorted(rows, key=lambda r: r["budget_year"], reverse=True):
+        path = folder / f"{r['budget_year']}.csv"
+        if path.exists():
+            with path.open() as handle:
+                if crosscheck.with_money(list(csv.DictReader(handle)), r["budget_year"] if is_school else "amount") == r["lines"]:
+                    out.append(r)
+    return out
 
 
 def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) -> dict | None:
@@ -539,6 +554,8 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
     out.mkdir(parents=True)
     shutil.copytree(HERE / "static", out / "static")
     model.export(out / "data")
+    shutil.copy(data / "checks/books.csv", out / "data/line_checks.csv")
+    shutil.copy(data / "checks/differences.csv", out / "data/line_differences.csv")
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(HERE / "templates"), autoescape=True,
                              trim_blocks=True, lstrip_blocks=True, undefined=jinja2.StrictUndefined)
     env.filters.update(money=money, short=short, fy=lambda label: f"FY{label}", sections=lambda rows: [[r["name"], round(r["now"]), [round(p) for p in r["past"]]] for r in rows],
@@ -595,7 +612,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
             "budget": school_budget(data, slug_, read) if read and is_school else None,
             "adopted": None if is_school else municipal_budget(model, data, slug_, municipal),
             "actual": actual_spending(model, slug_), "revenue": actual_revenue(model, slug_),
-            "holdings": holdings.table(slug_, docs) if is_school else None,
+            "holdings": holdings.table(slug_, docs) if is_school else None, "checks": line_checks(data, slug_, is_school),
             "category_notes": [note for (g, _, figure), note in model.issues.items() if (g, figure) == (slug_, "categories")],
             "accounts": account_spending(spending, dictionary, place["beds_code"]) if place["beds_code"] else None,
             "school_taxes": [places[d] for d in districts.get(slug_, [])], "since": since(years),
