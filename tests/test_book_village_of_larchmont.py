@@ -114,6 +114,7 @@ def test_report():
 def test_code_run_into_its_name():
     code = re.compile(larchmont.RUN_TOGETHER.code)
     assert code.match("A1-0000-1001-000-00Real Property Taxes").end() == len("A1-0000-1001-000-00")
+    assert code.match("A1-1900-1911-000-003rd Party").end() == len("A1-1900-1911-000-00")
     assert code.match("A1-0000-1001-000-00 Real Property Taxes")["object"] == "1001"
 
 

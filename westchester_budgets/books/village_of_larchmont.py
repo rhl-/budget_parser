@@ -24,7 +24,7 @@ from .. import municipal_pdf, scans
 from ..municipal_pdf import MOST_PAGES_AGAIN, ROUNDING, Line, MunicipalBudget, Style, Total, _collapse, _straighten, parse_amount
 
 # The 2020-21 book has text, but its account codes run into the names after them: A1-0000-1162-000-00Sales Tax.
-RUN_TOGETHER = Style("dashed", r"\b[A-Z]\d-\d{4}-\d{4}-\d{3}-\d\d(?!\d)", r"^(?P<fund>[A-Z]\d)-(?P<function>\d{4})-(?P<object>\d{4})(?:-\d{3}-\d\d(?!\d)|\b)")
+RUN_TOGETHER = Style("dashed", r"\b[A-Z]\d-\d{4}-\d{4}-\d{3}-\d\d(?!\d)", r"^(?P<fund>[A-Z]\d)-(?P<function>\d{4})-(?P<object>\d{4})(?:-\d{3}-\d\d|\b)")
 ONE = r"[\dlI|!\]O]"  # a digit, or what a scan makes of a 1 or a 0
 ACCOUNT = re.compile(rf"^({ONE}{{4}})(?:[ .,]+({ONE}{{1,3}}))?(?= )")
 # A1-3120-4072-000-00, though a scan can put a space anywhere and read the 1 of the fund as other strokes.
@@ -405,7 +405,7 @@ def _most_said(budget: MunicipalBudget, line: Line, first: str, seen: Counter) -
 def read(path: Path, year: str, scan: Path | None) -> MunicipalBudget | None:
     if scan is None:
         with pymupdf.open(path) as doc:
-            front = page_lines(doc[0])
+            front = municipal_pdf.page_rows(doc[0])
             if municipal_pdf.find_style(doc) or sum(bool(re.search(RUN_TOGETHER.sign, page.get_text())) for page in doc) < 5:
                 return None  # the shared reader reads the other books that have text
         budget = municipal_pdf.read(path, year, RUN_TOGETHER)
