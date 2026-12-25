@@ -1,5 +1,5 @@
-from collections import json
-import Counter
+import json
+from collections import Counter
 from decimal import Decimal
 
 from westchester_budgets import books, change_books, school_books
