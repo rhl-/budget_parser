@@ -100,3 +100,4 @@ def test_a_district_figure_our_range_missed_is_said_to_be_outside_it(model):
     stated = model.school_page("new-rochelle-city-school-district")["stated"]
     own = next(s for s in stated if s["year"] == "FY2025-26" and s["percent"])
     assert own["percent"] == 9.6 and own["against"] == "above" and not own["news"]
+    assert next(s for s in stated if s["year"] == "FY2026-27")["against"] == "above"
