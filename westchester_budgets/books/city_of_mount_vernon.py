@@ -204,7 +204,6 @@ JOINED = 15  # points between the parts of an amount whose comma was lost
 SPECK = 100  # dollars; no line is this small, but a rule or a dash can be read as a digit
 MOST_CHANGES = 3
 MANY = 200  # so many figures can be combined in threes in too many ways to prove anything
-CONFUSED = {"1": "47", "4": "1", "7": "1", "3": "8", "8": "36", "5": "69", "6": "50", "9": "5", "0": "6"}  # digits that a scan takes for one another
 MOST_PAGES_AGAIN = 40
 FUNCTIONS = """1010 1030 1130 1210 1315 1316 1317 1321 1355 1356 1364 1410 1411 1420 1421 1430 1431 1432 1440 1450 1490 1620 1640 1680
     1910 1911 1912 1913 1920 1930 1950 1964 1990 3120 3150 3410 3510 3613 3620 3640 4046 4540 5110 5120 5142 5182 5410 5650 6510 6610 6772
@@ -219,6 +218,19 @@ class Seen:
     codes: Counter
     names: Counter
     cells: list[Counter]
+    page: int = 0
+    side: str = ""
+    name: str = ""
+    function: str = ""
+    object: str = ""
+
+
+@dataclass
+class Scanned:
+    years: list[str]  # of the columns, as in Book
+    rows: list[Seen]
+    summary: list[Row]
+    proposed: bool = False
 
 
 def _key(text: str) -> str:
@@ -256,7 +268,7 @@ def _seen(rows, count: int, edges) -> list[Seen]:
         account = SCANNED_ACCOUNT.match(label)
         total = SCANNED_TOTAL.search(label)
         if total and len(_key(label)) < 20:
-            kind = "grand" if re.search(r"GRAND|TOTALS", label, re.I) else "total"
+            kind = "grand" if re.search(r"GRAND|^\W*TOTALS", label, re.I) else "total"
         elif amounts and (len(_key(label)) > 3 or account) or account and account["object"]:
             kind = "line"
         else:
@@ -286,12 +298,6 @@ def _together(readings: list[list[Seen]]) -> list[Seen]:
     return base
 
 
-def _options(cell: Counter) -> dict[Decimal, float]:
-    """What a cell can hold: what the readings gave, nothing, or, less likely, a reading with one digit taken for another."""
-    slips = {Decimal(f"{text[:i]}{digit}{text[i + 1:]}") for text in map(str, cell) for i, was in enumerate(text) for digit in CONFUSED.get(was, "")}
-    return {v: -1 for v in slips} | {Decimal(0): 0} | cell
-
-
 def _settle(cells: list[Counter], total: Counter) -> bool:
     """Puts the figures of one column that add up to its total first: the most common ones, with as few others as possible."""
     def ways(size):
@@ -301,7 +307,7 @@ def _settle(cells: list[Counter], total: Counter) -> bool:
                     yield sum(c[3] for c in change) - total[goal], goal, change
 
     first = [max(c, key=c.get, default=Decimal(0)) for c in cells]
-    others = [(i, v - first[i], v, c[first[i]] - n) for i, c in enumerate(cells) for v, n in _options(c).items() if v != first[i]]
+    others = [(i, v - first[i], v, c[first[i]] - n) for i, c in enumerate(cells) for v, n in [*c.items(), *[(Decimal(0), 0)] * (0 not in c)] if v != first[i]]
     for size in range(MOST_CHANGES + 1 if len(others) < MANY else 3):
         found = sorted(ways(size), key=lambda w: w[0])
         if found and (len(found) == 1 or found[0][0] < found[1][0]):
@@ -345,7 +351,7 @@ def _tables(readings: list[list], years: list[str]) -> list[tuple[int, str, list
         out.append((number, side, read))
         if side == "revenue" and any(r.kind != "line" for r in read[0]):
             side = "expense"
-        elif any(r.kind == "grand" for rows in read for r in rows):
+        elif 2 * sum(any(r.kind == "grand" for r in rows) for rows in read) > len(read):
             break
     return out
 
@@ -376,43 +382,85 @@ def _like(printed: str, read: str) -> bool:
     return difflib.SequenceMatcher(None, a, b[:len(a) + 3], autojunk=False).ratio() > 0.75
 
 
-def load_scan(readings: list[list]) -> Book:
+def _scanned(readings: list[list]) -> Scanned:
     """readings holds, for every page, its rows in each way it was read."""
-    book = Book()
     heads = [h for pages in readings if (h := _headings(pages[0]))]
     if not heads:
-        return book
+        return Scanned([], [], [])
     years = Counter(tuple(y[:3]) for y, _ in heads).most_common(1)[0][0]
     actual = sum(kinds[2] == "ACTUAL" for _, kinds in heads) > 3
-    book.years = [*years[:2], "" if actual else years[2]]
-    waiting: list[Seen] = []
-    made: list[tuple[int, str, Seen]] = []
-    for number, side, read in _tables(readings, book.years):
+    out = Scanned([*years[:2], "" if actual else years[2]], [], _summary(readings), any(k[0] == "PROPOSED" for _, k in heads))
+    near = ""
+    for number, side, read in _tables(readings, out.years):
         for r in _together(read):
-            made.append((number, side, r))
-            if r.kind == "line":
-                waiting.append(r)
-                continue
-            if r.kind == "total":
-                for column in range(3):
-                    _settle([w.cells[column] for w in waiting], r.cells[column])
-            waiting = []
-    book.summary = _summary(readings)
-    function = ""
-    for number, side, r in made:
-        code, name = max(r.codes, key=r.codes.get, default=("", "")), r.names.most_common(1)[0][0]
-        if side == "expense" and r.kind == "line":
-            found = _function(r.codes, function) if not OVERLAY.match(name) else ""
-            function, code = found or function, (found, code[1])
+            r.page, r.side, r.name = number, side, max(r.names, key=r.names.get)
+            r.function, r.object = max(r.codes, key=r.codes.get, default=("", ""))
+            if side == "expense" and r.kind == "line":
+                r.function = _function(r.codes, near) if not OVERLAY.match(r.name) else ""
+                near = r.function or near
+            out.rows.append(r)
+    return out
+
+
+def _pool(own: Scanned, other: Scanned) -> None:
+    """Counts what a later book prints for the same years into the cells of this one."""
+    def by_code(rows):
+        out = {}
+        for block in _blocks(rows):
+            functions = Counter(r.function for r in block if r.function)
+            total = (block[-1].side, "total", functions.most_common(1)[0][0] if functions else "")
+            out |= {(r.side, r.function, r.object) if r.kind == "line" else total: r for r in block}
+        return out
+
+    theirs = by_code(other.rows)
+    pairs = [(n, other.years.index(y)) for n, y in enumerate(own.years) if y and y in other.years]
+    for code, r in by_code(own.rows).items():
+        same = theirs.get(code)
+        if r.kind == "line" and (not same or not _like(same.name, r.name) and len(_key(r.name)) > 4):
+            near = [t for (side, function, _), t in theirs.items() if t.kind == "line" and (side, function) == code[:2] and _like(t.name, r.name)]
+            same = near[0] if len(near) == 1 else None
+            if same and sum(same.codes.values()) >= sum(r.codes.values()):
+                r.object = same.object
+        if same:
+            for n, m in pairs:
+                if m < len(same.cells) and n < len(r.cells):
+                    r.cells[n].update(same.cells[m])
+
+
+def _blocks(rows: list[Seen]) -> list[list[Seen]]:
+    """The lines of every total, with the total at their end."""
+    out = [[]]
+    for r in rows:
+        out[-1].append(r)
+        if r.kind != "line":
+            out.append([])
+    return [b for b in out if b]
+
+
+def load_scan(readings: list[list], later: list[list[list]] = ()) -> Book:
+    """The book from every reading of its pages. Later books print some of the same years, which settles what was misread."""
+    scanned = _scanned(readings)
+    book = Book(scanned.years, scanned.proposed, summary=scanned.summary)
+    for other in later:
+        _pool(scanned, _scanned(other))
+    for *lines, total in _blocks(scanned.rows):
+        if total.kind == "total":
+            for column in range(len(book.years)):
+                _settle([r.cells[column] for r in lines], total.cells[column])
+    for r in scanned.rows:
         amounts = {n: max(c, key=c.get) for n, c in enumerate(r.cells[:3]) if c}
         if amounts or r.kind != "line":
-            book.rows.append(Row(number, r.kind, side, *(code if r.kind == "line" else ("", "")), name, amounts))
+            book.rows.append(Row(r.page, r.kind, r.side, *((r.function, r.object) if r.kind == "line" else ("", "")), r.name, amounts))
     return _inherit(book)
+
+
+def _copy(path: Path, scan: Path, number: int, dpi: int, wipe_rules: bool) -> Path:
+    return scan.parent / "pages" / f"{path.stem}.{number}.{dpi}{'' if wipe_rules else '-ruled'}.pdf"
 
 
 def _again(path: Path, scan: Path, number: int, dpi: int, wipe_rules: bool) -> list:
     """The rows of one page of a scan, read in another way. What was read is kept beside the copy with text."""
-    copy = scan.parent / "pages" / f"{path.stem}.{number}.{dpi}{'' if wipe_rules else '-ruled'}.pdf"
+    copy = _copy(path, scan, number, dpi, wipe_rules)
     if not copy.exists():
         copy.parent.mkdir(exist_ok=True)
         copy.write_bytes(scans._read_page((path, number - 1), dpi, wipe_rules))
@@ -442,24 +490,41 @@ def _budgets(book: Book, scanned: bool = False) -> list[MunicipalBudget]:
     return out
 
 
+def _rows_of(path: Path) -> list:
+    with pymupdf.open(path) as doc:
+        return [page_rows(page) for page in doc]
+
+
+def _later(path: Path, scan: Path, year: str) -> list[tuple[Path, Path]]:
+    """The scans of the next two books, which print this year again."""
+    place, *_ = path.name.partition("_")
+    return [(p, copy) for n in (1, 2) for p in sorted(path.parent.glob(f"{place}_{int(year) + n}_adopted_*.pdf")) if (copy := scan.with_name(p.name)).exists()]
+
+
+def _read_before(path: Path, scan: Path) -> list[list]:
+    """A scanned book with every other reading of its pages that is already there."""
+    readings = [[rows] for rows in _rows_of(scan)]
+    for number, ways in enumerate(readings, 1):
+        ways += [_again(path, scan, number, *way) for way in scans.SECOND if _copy(path, scan, number, *way).exists()]
+    return readings
+
+
 def read(path: Path, year: str, scan: Path | None) -> MunicipalBudget | None:
-    with pymupdf.open(scan or path) as doc:
-        pages = [page_rows(page) for page in doc]
     if scan:
-        readings = [[rows] for rows in pages]
+        readings, later = [[rows] for rows in _rows_of(scan)], []
         found = _budgets(load_scan(readings), True)
         for way in scans.SECOND:
             bad = _bad_pages(found[:1]) | ({x.page for x in found[0].misread_codes()} if found and way == scans.SECOND[0] else set())
             if not bad or len(bad) > MOST_PAGES_AGAIN:
                 break
+            later = later or [_read_before(*book) for book in _later(path, scan, year)]
             for number in bad:
                 readings[number - 1].append(_again(path, scan, number, *way))
-            found = _budgets(load_scan(readings), True)
+            found = _budgets(load_scan(readings, later), True)
             for b in found:
                 b.looked_twice = True
     else:
-        book = load(pages)
-        found = _budgets(book)
+        found = _budgets(load(_rows_of(path)))
     if not found:
         return None
     first, *first.earlier = found
