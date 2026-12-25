@@ -1,5 +1,5 @@
 place,website,pages,status,detail,failed_pages,links,documents
-city-of-mount-vernon,https://www.mountvernonny.gov/,37,ok,"",0,25,24
+city-of-mount-vernon,https://www.mountvernonny.gov/,38,ok,"",0,25,24
 city-of-new-rochelle,https://www.newrochelleny.gov/,39,ok,"",0,32,31
 city-of-peekskill,https://www.cityofpeekskillny.gov/,33,ok,"",0,47,47
 city-of-rye,http://www.ryeny.gov,0,refused,HTTP 403 for robots.txt,0,0,0
@@ -24,14 +24,14 @@ hastings-on-hudson-union-free-school-district,http://www.hohschools.org,0,refuse
 hendrick-hudson-central-school-district,http://www.henhudschools.org,0,refused,HTTP 403,0,0,0
 irvington-union-free-school-district,http://www.irvingtonschools.org,0,refused,HTTP 403,0,0,1
 katonah-lewisboro-union-free-school-district,http://www.klschools.org,40,ok,"",0,0,11
-lakeland-central-school-district,http://www.lakelandschools.org,31,ok,"",248,115,56
+lakeland-central-school-district,http://www.lakelandschools.org,40,ok,"",267,115,56
 mamaroneck-union-free-school-district,http://www.mamkschools.org,0,refused,HTTP 403,0,0,2
 mount-pleasant-central-school-district,http://www.mtplcsd.org,0,refused,HTTP 403,0,0,2
 mount-vernon-school-district,https://www.mtvernoncsd.org/,0,refused,HTTP 403,0,0,1
 new-rochelle-city-school-district,https://www.nred.org/,40,ok,"",1,0,4
 north-salem-central-school-district,http://www.northsalemschools.org,0,refused,HTTP 403,0,0,1
 ossining-union-free-school-district,http://www.ossiningufsd.org,0,refused,HTTP 403,0,0,0
-peekskill-city-school-district,http://www.peekskillcsd.org,40,ok,"",0,67,0
+peekskill-city-school-district,http://www.peekskillcsd.org,40,ok,"",1,67,0
 pelham-union-free-school-district,http://www.pelhamschools.org,0,refused,HTTP 403,0,0,1
 pleasantville-union-free-school-district,https://www.pleasantvilleschools.org/,40,ok,"",3,42,0
 pocantico-hills-central-school-district,https://www.pocanticohills.org/,36,ok,"",1,0,0
@@ -60,14 +60,13 @@ town-of-ossining,https://www.townofossiningny.gov/,40,ok,"",0,56,51
 town-of-pelham,https://townofpelhamny.gov/,15,ok,"",1,13,13
 town-of-pound-ridge,https://www.townofpoundridge.gov/,0,failed,broken answer: RemoteDisconnected('Remote end closed connection without response'),0,0,0
 town-of-rye,https://www.ryetownny.gov/,40,ok,"",0,32,30
-town-of-scarsdale,http://www.scarsdale.com,39,ok,"",0,52,25
 town-of-somers,https://www.somersny.gov/,31,ok,"",0,4,0
 town-of-yorktown,https://www.yorktownny.gov/,40,ok,"",0,21,20
 village-of-ardsley,https://www.ardsleyvillage.gov/,0,refused,HTTP 403,0,0,0
 village-of-briarcliff-manor,http://www.briarcliffmanor.org,36,ok,"",3,19,52
 village-of-bronxville,https://www.villageofbronxville.gov/,15,ok,"",0,11,11
 village-of-buchanan,https://www.buchananny.gov/,2,ok,"",0,19,11
-village-of-croton-on-hudson,https://www.crotononhudson-ny.gov/,36,ok,"",3,374,321
+village-of-croton-on-hudson,https://www.crotononhudson-ny.gov/,36,ok,"",3,374,371
 village-of-dobbs-ferry,http://www.dobbsferry.com,0,refused,HTTP 403,0,0,0
 village-of-elmsford,https://www.elmsford.gov/,18,ok,"",0,4,4
 village-of-harrison,http://www.harrison-ny.gov,0,refused,HTTP 403,0,0,0
