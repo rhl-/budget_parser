@@ -242,8 +242,8 @@ def _words(page) -> list[tuple]:
             elif words[-1] is None:
                 words[-1] = (*box, c)
             else:
-                x0, y0, _, y1, text = words[-1]
-                words[-1] = (x0, y0, box[2], y1, text + c)
+                x0, y0, x1, y1, text = words[-1]  # on a turned page the letters follow each other up or down
+                words[-1] = (min(x0, box[0]), min(y0, box[1]), max(x1, box[2]), max(y1, box[3]), text + c)
     return [w for w in words if w]
 
 
@@ -739,6 +739,8 @@ def read(path: str | Path | bytes, year: str) -> MunicipalBudget | None:
                     label = f"{account['fund']}{account['function']}{'.' if label[0] == '.' else ' '}{part['object']} {label[part.end():]}"
                     m = code.search(label)
                 here = [v for x, v in amounts if left < x <= right]
+                if len(here) > 1:  # a total can stand a hair to the right of the lines, so its amount before this one just crosses over
+                    here = [v for x, v in amounts if left + 0.5 < x <= right]
                 if budget.scanned and len(here) > 1:
                     here = [v for v in here if not 0 < abs(v) < 10] or here  # a speck beside the amount, read as a digit
                 coded = style.name == "numbered-funds" and m and m.start() == 0  # its lines can be named "SALARY-TOTAL"
