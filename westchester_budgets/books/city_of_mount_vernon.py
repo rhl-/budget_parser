@@ -513,11 +513,13 @@ def read(path: Path, year: str, scan: Path | None) -> MunicipalBudget | None:
     if scan:
         readings, later = [[rows] for rows in _rows_of(scan)], []
         found = _budgets(load_scan(readings), True)
+        if found and _bad_pages(found[:1]):
+            later = [_read_before(*book) for book in _later(path, scan, year)]
+            found = _budgets(load_scan(readings, later), True)
         for way in scans.SECOND:
             bad = _bad_pages(found[:1]) | ({x.page for x in found[0].misread_codes()} if found and way == scans.SECOND[0] else set())
             if not bad or len(bad) > MOST_PAGES_AGAIN:
                 break
-            later = later or [_read_before(*book) for book in _later(path, scan, year)]
             for number in bad:
                 readings[number - 1].append(_again(path, scan, number, *way))
             found = _budgets(load_scan(readings, later), True)
