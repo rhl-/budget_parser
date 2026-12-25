@@ -212,10 +212,41 @@ class MunicipalBudget:
 MISMAPPED = str.maketrans("ĐŽŵĞŶĚƉƚƌ", "comendptr")
 
 
+# Other PDFs do not say which letters they show, only the numbers of the letters in the font. Arial numbers them
+# in the usual order from 3, the space, so a digit reads as one of these control characters.
+UNNAMED_DIGIT = re.compile("[\x13-\x1c]")
+
+
+def _words(page) -> list[tuple]:
+    """(x0, y0, x1, y1, text) of every word."""
+    if not UNNAMED_DIGIT.search(page.get_text()):
+        return page.get_text("words")
+    lines = [line for block in page.get_text("rawdict", flags=pymupdf.TEXT_CID_FOR_UNKNOWN_UNICODE)["blocks"] for line in block["lines"]]
+    spans = [(s["font"], [(c["bbox"], c["c"]) for c in s["chars"]]) for line in lines for s in line["spans"]]
+    text = {font: "".join(c for f, chars in spans if f == font for _, c in chars) for font, _ in spans if font.startswith("Arial")}
+    unnamed = {font for font, t in text.items() if "\x03" in t and UNNAMED_DIGIT.search(t) and sum(c < " " for c in t) > len(t) / 10}
+    if not unnamed:
+        return page.get_text("words")
+    words = []
+    for font, chars in spans:
+        words.append(None)
+        for box, c in chars:
+            if font in unnamed and ord(c) < 98:
+                c = "&" if c == " " else chr(ord(c) + 29)  # its number is that of a tab, which arrives as a space
+            if c.isspace():
+                words.append(None)
+            elif words[-1] is None:
+                words[-1] = (*box, c)
+            else:
+                x0, y0, _, y1, text = words[-1]
+                words[-1] = (x0, y0, box[2], y1, text + c)
+    return [w for w in words if w]
+
+
 def page_rows(page) -> list[list[tuple]]:
     """Words as (x0, x1, text), grouped into printed rows, on turned pages too."""
     words = []
-    for w in page.get_text("words"):
+    for w in _words(page):
         box = pymupdf.Rect(w[:4]) * page.rotation_matrix
         words.append(((box.y0 + box.y1) / 2, box.x0, box.x1, w[4].translate(MISMAPPED)))
     scanned = page.parent.metadata.get("producer") == scans.PRODUCER
