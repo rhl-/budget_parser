@@ -182,6 +182,8 @@ def expected(data: Path) -> dict[str, float]:
         out[f"cap-budget|{name}"], out[f"cap-levy|{name}"] = float(r["budget"]), float(r["levy"])
         out[f"cap-most|{name}"] = float(r["levy"]) + float(r["limit"]) - float(r["levy_counted"])
         out[f"cap-room|{name}"] = float(r["limit"]) - float(r["levy_counted"])
+    for r in _read(data.parent / "reference/rates/dependent_revenue.csv"):
+        out[f"cap-budget|{r['place']}|{int(r['school_year'][:4]) + 1}"] = float(r["budget"])
     for r in _read(data / "municipal_costs.csv"):
         if r["part"] in ("health", "pensions", "police_pensions", "social_security", "workers_comp", "benefits"):
             name = f"benefits|{r['place']}|{r['year']}"

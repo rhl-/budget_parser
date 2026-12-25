@@ -29,8 +29,9 @@ FIRST_SCHOOL = 2015  # the first budget year with two earlier years of spending 
 FIRST_MUNICIPAL = 2020  # the first with raises from at least three unions of each kind
 MUNICIPAL_STEPS = (0.0, 0.25, 1.0)
 NEW_YORK_CITY = "300000"
-FIXED_NEEDS = ("health", "busing", "tuition")  # costs that follow premiums, routes and placements more than choices
+FIXED_NEEDS = ("health", "busing")  # costs that follow premiums and routes more than choices. Tuition was tried: it did no better
 TEACHING = 0.75  # roughly the share of pay that goes to the professional staff whose numbers the state publishes
+RELIEF = re.compile("ARPA|CRRSA|Learning Loss")  # federal pandemic grants in the 2021-22 aid file, which are not general fund revenue
 AID_SURGE = {2022, 2023, 2024}  # the years in which the state phased in all of its school aid formula
 FIRST_MONEY = 2018  # the first year used to see how the money districts can count on usually moves
 NEED_YEARS = 5  # closed years, leaving out AT_REST, that show how fast need has been growing
@@ -168,10 +169,15 @@ class Rollover:
                 self.cards[place][year] = card
                 if r["filed_for"] == r["school_year"]:
                     self.filed[place][year] = card
+        self.dependent = defaultdict(dict)  # place: year: revenue of a district whose city levies its taxes, so no tax cap report has it
+        for r in _rows(rates / "dependent_revenue.csv"):
+            year = int(r["school_year"][:4]) + 1
+            self.dependent[r["place"]][year] = {"state": int(r["state_and_other"]), "city": int(r["city"]), "source": r["source"], "note": r["note"], "note_source": r["note_source"]}
+            self.cards[r["place"]][year] = {"budget": int(r["budget"]), "levy": None, "limit": None, "levy_counted": None, "savings": int(r["fund_balance"])}
         self.aid = defaultdict(lambda: defaultdict(lambda: [0.0, 0.0]))  # place: year: [the year before, this year]
         for r in _rows(data / "school_aid.csv"):
             place = self.by_code.get(r["beds_code"][:6])
-            if place and not r["aid_category"].startswith("Total"):
+            if place and not r["aid_category"].startswith("Total") and not RELIEF.search(r["aid_category"]):
                 pair = self.aid[place][int(r["school_year"][:4]) + 1]
                 pair[0] += float(r["base_year_amount"] or 0)
                 pair[1] += float(r["amount"] or 0)
@@ -506,6 +512,8 @@ class Rollover:
         """What is left to find: the rollover less the money there would be without new savings: last year's other revenue
         without the savings that went into it, the change in state aid, and the highest levy the tax cap allowed.
         The limit is the one the district filed before the vote."""
+        if estimate.place in self.dependent:
+            return self.dependent_gap(estimate)
         now, before = self.filed[estimate.place].get(estimate.year), self.cards[estimate.place].get(estimate.year - 1)
         if not now or not before or None in (now["limit"], now["levy_counted"], before["savings"]):
             return None
@@ -516,6 +524,23 @@ class Rollover:
         money = other + change + allowed
         return {"available": money, "allowed": allowed, "other": other, "aid": change if aid else None, "savings": before["savings"],
                 "adopted": now["budget"], "low": estimate.low - money, "middle": estimate.middle - money, "high": estimate.high - money}
+
+    def dependent_gap(self, estimate: Estimate) -> dict:
+        """The gap of a district that cannot levy taxes: its city's contribution stays at last year's level, which state law makes
+        the least it can pay, and state aid changes as enacted, or as it usually has where that is not on file yet."""
+        place, year = estimate.place, estimate.year
+        before, budget = self.dependent[place][year - 1], self.cards[place][year - 1]
+        moves = {y: a[1] - a[0] for y, a in self.aid[place].items()}
+        if year in moves:
+            low = middle = high = moves[year]
+        else:
+            usual = sorted(m / self.cards[place][y - 1]["budget"] for y, m in moves.items() if y - 1 in self.cards[place] and y not in AID_SURGE)
+            low, middle, high = (budget["budget"] * share for share in (usual[0], statistics.median(usual), usual[-1]))
+        money = before["state"] + before["city"] + middle
+        gap = estimate.middle - money
+        return {"available": money, "city": before["city"], "other": before["state"], "aid": middle, "enacted": year in moves, "note": before["note"] if before["note_source"] else "", "note_source": before["note_source"], "source": before["source"],
+                "savings": budget["savings"], "middle": gap,
+                "low": gap - math.hypot(estimate.middle - estimate.low, high - middle), "high": gap + math.hypot(estimate.high - estimate.middle, middle - low)}
 
     def money_moves(self) -> tuple[float, float, float]:
         """How far the levy the cap allowed and state aid together moved beyond the cap's own percentage, in percent of the budget:
@@ -539,6 +564,8 @@ class Rollover:
 
     def next_gap(self, estimate: Estimate) -> dict | None:
         """The gap of a budget still ahead: the levy limit is not filed and state aid not proposed, so both move as they usually have."""
+        if estimate.place in self.dependent:
+            return self.dependent_gap(estimate)
         before = self.cards[estimate.place][estimate.year - 1]
         if before["savings"] is None:
             return None
@@ -725,7 +752,7 @@ class Rollover:
         for s in stated:  # say where the district's own figure falls against ours, above all when ours missed
             ours = ranges.get(s["year"]) if s["percent"] is not None else None
             s["against"] = None if not ours else "above" if s["percent"] > ours["high"] else "below" if s["percent"] < ours["low"] else "inside"
-        return {"years": years[::-1], "last": [y for y in years if y["budget"]][-1], "next": years[-1] if ahead else None, "rows": self._rows(years[-1]["estimate"].parts), "over": over, "stated": stated, "bus": self.bus_contracts.get(place)}
+        return {"years": years[::-1], "last": [y for y in years if y["budget"]][-1], "next": years[-1] if ahead else None, "rows": self._rows(years[-1]["estimate"].parts), "over": over, "stated": stated, "dependent": place in self.dependent, "bus": self.bus_contracts.get(place)}
 
     def municipal_page(self, place: str) -> dict | None:
         """Benefits only: for pay and purchases the method does no better than assuming inflation."""
