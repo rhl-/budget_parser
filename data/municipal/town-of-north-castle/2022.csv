@@ -121,7 +121,7 @@ expense,A,1355,"",TOWN ASSESSOR,HEALTH INSURANCE,51405.56,19,Employee benefits,t
 expense,A,1355,"",TOWN ASSESSOR,RETIREE HEALTH INSURANCE,20271.13,19,Employee benefits,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,1355,"",TOWN ASSESSOR,DENTAL VISION & LIFE INS,6288.12,19,Employee benefits,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,1380,"",FISCAL AGENT,CONT. OTHER - BANK FEES,22000.0,19,,town-of-north-castle_2022_adopted_e8f53a42.pdf
-expense,A,1410,"",TOWN CLERK,SALARIES,237048.72,19,,town-of-north-castle_2022_adopted_e8f53a42.pdf
+expense,A,1410,"",TOWN CLERK,SALARIES,237018.72,19,,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,1410,"",TOWN CLERK,STIPEND,10000.0,19,,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,1410,"",TOWN CLERK,LONGEVITY,1600.0,19,,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,1410,"",TOWN CLERK,SAL. PART TIME,0.0,19,,town-of-north-castle_2022_adopted_e8f53a42.pdf
@@ -138,7 +138,7 @@ expense,A,1410,"",TOWN CLERK,MTA TAX,861.61,20,Employee benefits,town-of-north-c
 expense,A,1410,"",TOWN CLERK,WORKERS COMPENSATION,380.28,20,Employee benefits,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,1410,"",TOWN CLERK,HEALTH INSURANCE,61230.07,20,Employee benefits,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,1410,"",TOWN CLERK,RETIREE HEALTH INSURANCE,40071.3,20,Employee benefits,town-of-north-castle_2022_adopted_e8f53a42.pdf
-expense,A,1410,"",TOWN CLERK,DENTAL VISION & LIFE INS,7755.35,20,Employee benefits,town-of-north-castle_2022_adopted_e8f53a42.pdf
+expense,A,1410,"",TOWN CLERK,DENTAL VISION & LIFE INS,7785.35,20,Employee benefits,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,1420,"",TOWN ATTORNEY,TOWN ATTORNEY RETAINER,90000.0,20,,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,1420,"",TOWN ATTORNEY,TOWN ATTORNEY DISBURSEMENTS,1000.0,20,,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,1420,"",TOWN ATTORNEY,BOND COUNSEL,2000.0,20,,town-of-north-castle_2022_adopted_e8f53a42.pdf
@@ -478,9 +478,9 @@ expense,A,8710,"",CONSERVATION,LONGEVITY,875.0,36,,town-of-north-castle_2022_ado
 expense,A,8710,"",CONSERVATION,SAL. PART TIME,35391.0,36,,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,8710,"",CONSERVATION,SUPPLIES & EXPENSES,500.0,36,,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,8710,"",CONSERVATION,CONTRACTUAL PROFESS.SERV,4000.0,36,,town-of-north-castle_2022_adopted_e8f53a42.pdf
-expense,A,8710,"",CONSERVATION,PROF. EXP. ED. & SEMINARS,4000.0,36,,town-of-north-castle_2022_adopted_e8f53a42.pdf
+expense,A,8710,"",CONSERVATION,PROF. EXP. ED. & SEMINARS,1000.0,36,,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,8710,"",CONSERVATION,PROF.EXP. DUES,200.0,36,,town-of-north-castle_2022_adopted_e8f53a42.pdf
-expense,A,8710,"",CONSERVATION,NYS RETIREMENT SYSTEM,1806.6,36,Employee benefits,town-of-north-castle_2022_adopted_e8f53a42.pdf
+expense,A,8710,"",CONSERVATION,NYS RETIREMENT SYSTEM,4806.6,36,Employee benefits,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,8710,"",CONSERVATION,SOCIAL SECURITY,2828.5,36,Employee benefits,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,8710,"",CONSERVATION,MTA TAX,125.71,36,Employee benefits,town-of-north-castle_2022_adopted_e8f53a42.pdf
 expense,A,8710,"",CONSERVATION,WORKERS COMPENSATION,54.48,36,Employee benefits,town-of-north-castle_2022_adopted_e8f53a42.pdf

@@ -41,6 +41,15 @@ def test_the_next_book_repeats_a_budget_and_a_change_is_listed():
     assert books[1]["confirmed"] == 0  # nothing newer to compare with
 
 
+def test_why_the_other_book_differs():
+    assert c.one_digit(1200, 4200) and not c.one_digit(1200, 4300) and not c.one_digit(200, 1200)
+    assert c.reason(1200, None, True, 4200, (90.0, 1200.0), True) == c.OTHER_COLUMN
+    assert c.reason(1200, ((1200.0, 1200.0), 1, None), True, 4200, (90.0,), True) == c.OWN_ROW
+    assert c.reason(1200, None, False, 4200, (90.0,), True) == c.OTHER_DIGIT
+    assert c.reason(1200, None, False, 1500, (90.0,), False) == c.TYPED
+    assert c.reason(1200, None, True, 4200, (90.0,), True) == c.OPEN  # ours may be the misread one
+
+
 def test_a_book_does_not_confirm_itself():
     old, new = [line(1, 100, "both.pdf")], [line(1, 120, "both.pdf")]
     assert c.pairs_of(old, new) == []

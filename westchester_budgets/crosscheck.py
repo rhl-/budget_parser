@@ -171,7 +171,28 @@ def with_money(lines: list[dict], column: str = "amount") -> int:
     return sum(abs(float(x[column] or 0)) > 0.004 for x in lines)
 
 
-def check_place(place: str, budgets: dict[str, list[dict]], located: dict[str, list]) -> tuple[list[dict], list[dict]]:
+def one_digit(a: float, b: float) -> bool:
+    """Whether two amounts are the same but for one digit, as when a 1 in a scan is read as a 4."""
+    a, b = (f"{abs(x):.2f}" for x in (a, b))
+    return len(a) == len(b) and sum(x != y for x, y in zip(a, b)) == 1
+
+
+OWN_ROW, OTHER_COLUMN, OTHER_DIGIT = "our amount is printed more than once on its row", "the other book has our amount in another column", "one digit differs, and the other book is a scan"
+TYPED, OPEN = "our book is not a scan, so the budget was probably changed later", "not explained"
+
+
+def reason(ours: float, own: tuple | None, own_scan: bool, printed: float, other: Row, other_scan: bool) -> str:
+    """The likeliest reason why the next book prints something else, strongest evidence for our figure first."""
+    if any(abs(abs(v) - abs(ours)) <= CLOSE for v in other):
+        return OTHER_COLUMN
+    if own and sum(abs(abs(v) - abs(ours)) < 0.01 for v in own[0]) > 1:
+        return OWN_ROW
+    if not own_scan:
+        return OTHER_DIGIT if other_scan and one_digit(ours, printed) else TYPED
+    return OPEN
+
+
+def check_place(place: str, budgets: dict[str, list[dict]], located: dict[str, list], scanned: frozenset = frozenset()) -> tuple[list[dict], list[dict]]:
     """(one row for each budget year, the lines another figure does not agree with)."""
     books, differ = [], []
     for year, lines in sorted(budgets.items()):
@@ -193,12 +214,15 @@ def check_place(place: str, budgets: dict[str, list[dict]], located: dict[str, l
                 if told:
                     (row if any(told) else wrong).add(n)
                     if not any(told):
-                        differ.append(_difference(place, year, lines[n], "row", None))
+                        amount = abs(float(lines[n]["amount"]))
+                        twice = sum(abs(abs(v) - amount) < 0.01 for v in numbers_) > 1
+                        why = OWN_ROW if twice else OPEN if lines[n]["file"] in scanned else "our book is not a scan, so the book's own change is off or counts from another amount"
+                        differ.append(_difference(place, year, lines[n], "row", None, why))
         later = next((y for y in budgets if int(y[:4]) == int(year[:4]) + 1), None)
         if later:
-            pairs = [(n, located[later][m]) for n, m in pairs_of(lines, budgets[later]) if n in real and located[later][m]]
-            rules = repeats([(*x[:2], float(lines[n]["amount"])) for n, x in pairs])
-            for n, (numbers_, i, _) in pairs:
+            pairs = [(n, located[later][m], budgets[later][m]["file"]) for n, m in pairs_of(lines, budgets[later]) if n in real and located[later][m]]
+            rules = repeats([(*x[:2], float(lines[n]["amount"])) for n, x, _ in pairs])
+            for n, (numbers_, i, _), other in pairs:
                 if (len(numbers_), i) not in rules:
                     continue
                 printed = numbers_[rules[len(numbers_), i]]
@@ -206,15 +230,17 @@ def check_place(place: str, budgets: dict[str, list[dict]], located: dict[str, l
                     after.add(n)
                 else:
                     wrong.add(n)
-                    differ.append(_difference(place, year, lines[n], "next", printed))
+                    why = reason(float(lines[n]["amount"]), located[year][n], lines[n]["file"] in scanned, printed,
+                                 numbers_[:i] + numbers_[i + 1:], other in scanned)
+                    differ.append(_difference(place, year, lines[n], "next", printed, why))
         books.append({"place": place, "budget_year": year, "lines": len(real), "row": len(row), "next": len(after),
                       "confirmed": len(row | after), "differs": len(wrong - row - after)})
     return books, differ
 
 
-def _difference(place, year, line, check, printed) -> dict:
+def _difference(place, year, line, check, printed, why) -> dict:
     return {"place": place, "budget_year": year, "check": check, **{k: line[k] for k in ("side", "fund", "function", "object", "description", "amount")},
-            "other_book_says": "" if printed is None else printed, "page": line["page"], "file": line["file"]}
+            "other_book_says": "" if printed is None else printed, "likely": why, "page": line["page"], "file": line["file"]}
 
 
 def check_school(place: str, budgets: dict[str, list[dict]]) -> tuple[list[dict], list[dict]]:
@@ -243,7 +269,7 @@ def check_school(place: str, budgets: dict[str, list[dict]]) -> tuple[list[dict]
                     (after if same else wrong).add(n)
                     if not same and x["code"] not in told:
                         told.add(x["code"])
-                        differ.append(_difference(place, year, {**x, "side": "expense", "fund": "", "amount": ours[x["code"]], "file": ""}, "next", theirs[x["code"]]))
+                        differ.append(_difference(place, year, {**x, "side": "expense", "fund": "", "amount": ours[x["code"]], "file": ""}, "next", theirs[x["code"]], "the budget was probably changed between the two books"))
         books.append({"place": place, "budget_year": year, "lines": len(real), "row": len(row), "next": len(after),
                       "confirmed": len(row | after), "differs": len(wrong - row)})
     return books, differ
@@ -266,7 +292,7 @@ def _municipal(job) -> tuple[list[dict], list[dict]] | None:
     if any(not any(found.values()) for found in rows.values()):
         return None
     located = {y: [locate(x, rows[x["file"]].get(int(x["page"]), [])) for x in lines] for y, lines in budgets.items()}
-    return check_place(folder.name, budgets, located)
+    return check_place(folder.name, budgets, located, frozenset(f for f in pages if (copies / f).exists()))
 
 
 def run(data: Path, files: Path, copies: Path, out: Path) -> dict:

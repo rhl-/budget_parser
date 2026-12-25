@@ -89,6 +89,14 @@ def test_another_reading_counts_only_where_the_total_then_matches():
     assert [r.amount for r in rows] == [4600, 1700]
 
 
+def test_an_amount_its_percentage_bears_out_is_not_changed_to_reach_a_total():
+    # 9,500 is right, and the 500 below it has a speck before it that reads as a 1.
+    same = {"change": Decimal("0.00")}
+    rows = [line(("A", "6772", "0402"), 9500, y=100, others=[Decimal(9500)], **same), line(("A", "6772", "0406"), 1500, y=110, others=[Decimal(500)], **same), total("Total Dept 6772", 10000)]
+    settle(rows, lambda row: [Decimal(8500)] if row.y == 100 else [])
+    assert [r.amount for r in rows] == [9500, 500, 10000]
+
+
 def test_a_total_that_two_changes_could_explain_is_left_alone():
     cells, choices = [Decimal(4000), Decimal(4000), Decimal(5000)], {0: {Decimal(1000)}, 1: {Decimal(1000)}, 2: set()}
     assert fewest_changes(cells, choices) is None

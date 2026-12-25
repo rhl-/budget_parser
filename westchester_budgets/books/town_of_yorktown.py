@@ -261,7 +261,7 @@ def settle(rows: list[Row], again) -> None:
         fixed = sum((abs(p.amount or 0) for p in parts if level(p)), Decimal(0))
         first = [c.amount for c in cells]
         voted = [found.most_common(1)[0][0] if found else None for found in readings]
-        change = None
+        change = doubtful = None
         for guess in (0, 1, 2):  # what was read, and then what it may have been taken for
             choices = [set(found) | {b for a in found for b in misreadings(a, guess)} for found in readings]
             # The percentage on its row speaks for one of them.
@@ -270,10 +270,13 @@ def settle(rows: list[Row], again) -> None:
                 change = fewest_changes(amounts, {i: found - {amounts[i]} for i, found in enumerate(choices)}, fixed, lambda i, amount: cells[i].fits(amount) > cells[i].fits(amounts[i] or 0))
                 if change is not None:
                     change = dict(enumerate(amounts)) | change
-                    break
+                    if not any(old is not None and c.fits(change[i]) < c.fits(old) for i, (c, old) in enumerate(zip(cells, first))):
+                        break
+                    doubtful = doubtful or change  # it takes an amount that its row's percentage bears out for a wrong one
+                    change = None
             if change is not None:
                 break
-        for i, amount in (change or {}).items():
+        for i, amount in (change or doubtful or {}).items():
             cells[i].amount = amount
 
 

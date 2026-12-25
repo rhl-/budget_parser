@@ -75,6 +75,14 @@ def test_a_1_that_is_read_as_a_4_is_put_right_only_to_reach_every_total():
     assert [x.amount for x in budget.lines][1:] == [64, 40]
 
 
+def test_the_percentage_of_a_row_says_which_4_is_a_1():
+    def kinds(*lines):
+        return [READER.Row(1, "line", "A", "expense", "1410", "", label, [Decimal(a)], grown=[(Decimal(before), Decimal(change))]) for label, a, before, change in lines]
+    retirement, education = kinds(("RETIREMENT", 4806, 4806, 0), ("EDUCATION", 4000, 1000, 0))
+    assert READER.cells(retirement)[0][1] == 4806 and READER.cells(education)[0][1] == 1000
+    assert READER.growth([*row("DUES"), *((40 * n, 40 * n + 30, "1,880.00") for n in range(5, 13)), (520, 550, "0.00%")], 510) == [(Decimal(1880), Decimal("0.00"))]
+
+
 NAMED = (
     named(2, "EXP", row("Fund A GENERAL FUND"), row("Dept 1010 TOWN BOARD"), row("SALARIES....", "8.00", "60.00", "60.00", "0.00%"), row("MTA TAX", "1.00", "40.00", "40.00", "0.00%"), row("Total Dept 1010")),
     # The total is on the next page, with the name of the department in front.

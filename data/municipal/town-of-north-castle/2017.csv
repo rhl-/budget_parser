@@ -600,7 +600,7 @@ expense,L,7410,"",LIBRARY,LIBRARY-BOOKS,0.0,47,,town-of-north-castle_2017_adopte
 expense,L,7410,"",LIBRARY,LIBRARY-BOOKS-ADULT,25000.0,47,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,L,7410,"",LIBRARY,LIBRARY-BOOKS-TEEN,5500.0,47,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,L,7410,"",LIBRARY,LIBRARY-BOOKS-CHILDRENS,23000.0,47,,town-of-north-castle_2017_adopted_ce3b0349.pdf
-expense,L,7410,"",LIBRARY,LIBRARY-BOOKS-DIGITAL,48000.0,47,,town-of-north-castle_2017_adopted_ce3b0349.pdf
+expense,L,7410,"",LIBRARY,LIBRARY-BOOKS-DIGITAL,18000.0,47,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,L,7410,"",LIBRARY,LIBRARY-BOOKS-NWP,19000.0,47,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,L,7410,"",LIBRARY,SUPPLIES & EXPENSES,0.0,47,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,L,7410,"",LIBRARY,LIBRARY-A.V.MATERIALS,0.0,47,,town-of-north-castle_2017_adopted_ce3b0349.pdf
@@ -621,7 +621,7 @@ expense,L,7410,"",LIBRARY,LIBRARY-POSTAGE,500.0,48,,town-of-north-castle_2017_ad
 expense,L,7410,"",LIBRARY,LIBRARY-PUBLICITY/PRINTG,3000.0,48,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,L,7410,"",LIBRARY,LIBRARY-TRAVEL,1000.0,48,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,L,7410,"",LIBRARY,LIBRARY WLS:EQUIPMENT,3000.0,48,,town-of-north-castle_2017_adopted_ce3b0349.pdf
-expense,L,7410,"",LIBRARY,LIBRARY-WLS:MAINTENANCE,19000.0,48,,town-of-north-castle_2017_adopted_ce3b0349.pdf
+expense,L,7410,"",LIBRARY,LIBRARY-WLS:MAINTENANCE,49000.0,48,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,L,7410,"",LIBRARY,LIBRARY-WLS:TELECOMN,8000.0,48,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,L,7410,"",LIBRARY,LIBRARY-PROFESSIONAL FEES,0.0,48,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,L,7410,"",LIBRARY,LIBRARY-DUES/CONFERENCES,1000.0,48,,town-of-north-castle_2017_adopted_ce3b0349.pdf
@@ -886,7 +886,7 @@ expense,SW1,9950,"",TRANSFER OUT,TRANSFER TO CAPITAL PROJ FUND,0.0,98,,town-of-n
 expense,SW2,1930,"",JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,1004.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,SW2,1980,"",PAYMENT OF MTA PAYROLL TAX,CONTRACTUAL PROFESS.SERV,0.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,SW2,8310,"",WATER ADMINISTRATION,SALARIES-FULL TIME,159887.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
-expense,SW2,8310,"",WATER ADMINISTRATION,STIPEND,434.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
+expense,SW2,8310,"",WATER ADMINISTRATION,STIPEND,134.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,SW2,8310,"",WATER ADMINISTRATION,LONGEVITY,2286.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,SW2,8310,"",WATER ADMINISTRATION,SAL. OVERTIME,9472.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,SW2,8310,"",WATER ADMINISTRATION,MEDICAL BUY OUT,1898.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
@@ -904,7 +904,7 @@ expense,SW2,8310,"",WATER ADMINISTRATION,PROF. EXP. COUNTY LABS,0.0,100,,town-of
 expense,SW2,8310,"",WATER ADMINISTRATION,UTILITY TELEPHONE,1150.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,SW2,8310,"",WATER ADMINISTRATION,UTILITY ELECTRIC & GAS,27500.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,SW2,8310,"",WATER ADMINISTRATION,UTILITY - HEAT & FUEL,3300.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
-expense,SW2,8310,"",WATER ADMINISTRATION,LEGAL NOTICES,100.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
+expense,SW2,8310,"",WATER ADMINISTRATION,LEGAL NOTICES,400.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,SW2,8310,"",WATER ADMINISTRATION,VEHICLE FUEL & OIL,3122.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,SW2,8310,"",WATER ADMINISTRATION,VEHICLE REPAIRS,1004.0,100,,town-of-north-castle_2017_adopted_ce3b0349.pdf
 expense,SW2,8310,"",WATER ADMINISTRATION,SOCIAL SECURITY,13141.0,100,Employee benefits,town-of-north-castle_2017_adopted_ce3b0349.pdf

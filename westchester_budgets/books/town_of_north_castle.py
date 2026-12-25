@@ -17,7 +17,8 @@ From 2016 to 2023 accounts have only a name, and money coming in is totaled as a
 Every department and both sides of every fund have a total, and a fund takes in what it spends. Pages that do not add up
 are read again in other ways, so that a row has a few possible amounts. In this type a 1 often comes out as a 4 in every
 reading, so a 4 may also be a 1. The amounts that reach the total of the department and the total of the fund are taken,
-with as little change as possible to what most readings say.
+with as little change as possible to what most readings say. More than one row can often make up the difference, so the
+percentage at the end of a row, which counts from the budget of the year before, tells which of them it is.
 """
 from __future__ import annotations
 
@@ -115,6 +116,15 @@ def split(row, like: re.Pattern) -> tuple[str, list[tuple[float, Decimal]]]:
     return text_of(row[:cut]).strip(" |~_—=-"), [(x1, a) for _, x1, t in row[cut:] if "%" not in t and (a := money(t)) is not None]
 
 
+def growth(row, edge: float | None) -> list[tuple[Decimal, Decimal]]:
+    """The budget of the year before and the change from it in percent, in the older reports: 4,200.00 4,200.00 4,200.00 4,200.00 0.00%."""
+    amounts = split(row, CENTS)[1]
+    printed = re.search(r"(-?)(\d[\d,]*\.\d\d) ?%\W*$", text_of(row))
+    if not printed or not edge or len(amounts) != 8 or abs(amounts[-1][0] - edge) >= NEAR:
+        return []
+    return [(amounts[-4][1], Decimal(printed[1] + printed[2].replace(",", "")))]
+
+
 def _figures(text: str) -> str:
     return text.replace(" ", "").translate(str.maketrans("OoQCDIl", "0000011"))
 
@@ -132,6 +142,7 @@ class Row:
     amounts: list[Decimal]  # what the readings of the page say, the usual one first; none where the amount is missing
     beside: list[Decimal] = field(default_factory=list)  # what the column to the left says, which is often the same
     codes: list[str] = field(default_factory=list)  # what the readings say the code of the account is, the usual one first
+    grown: list[tuple[Decimal, Decimal]] = field(default_factory=list)  # the budget of the year before and the change in percent, as each reading has them
 
 
 def adopted_edge(rows, year: str) -> float | None:
@@ -255,6 +266,7 @@ class Page:
             else:
                 label = re.sub(r"^\W*\d{4} (?=\W*[A-Z])", "", label)  # one year's report repeats the department before every name
                 self._add("line", fund, side, function, "", label.removeprefix(coded + " ") if coded else label, amounts)
+                self.rows[-1].grown = growth(row, self.edge)
                 last = self.rows[-1]
                 alone = last if (function and self.rows[-2:-1] and self.rows[-2].function != function or len(self.rows) == 1) and _name(label) == self.names.get(function) else None
 
@@ -292,22 +304,35 @@ def merged(readings: list[Page]) -> Page:
     fund, side = (usual(getattr(p.rows[0], name) for p in readings if p.rows)[0] for name in ("fund", "side"))
     out.rows = [Row(rows[0].page, rows[0].kind, fund if one else usual(o.fund for o in rows)[0], side, *(usual(getattr(o, name) for o in rows)[0] for name in ("function", "object")),
                     rows[0].label, [a for a, _ in Counter(a for o in rows for a in o.amounts).most_common()],
-                    [a for o in rows for a in o.beside], usual(o.object for o in rows)) for rows in same]
+                    [a for o in rows for a in o.beside], usual(o.object for o in rows), [g for o in rows for g in o.grown]) for rows in same]
     for before, x, after in zip(out.rows, out.rows[1:], out.rows[2:]):  # accounts are in the order of their codes
         if before.function == x.function == after.function and before.object <= after.object and not before.object <= x.object <= after.object:
             x.object = next((c for c in x.codes if before.object <= c <= after.object), x.object)
     return out
 
 
+def with_ones(amount: Decimal) -> list[Decimal]:
+    """What an amount is when one of its 4s is a 1."""
+    text = str(amount)
+    return [Decimal(text[:m.start()] + "1" + text[m.end():]) for m in re.finditer("4", text)]
+
+
 def cells(row: Row) -> list[tuple[int, Decimal]]:
-    """The amounts a row can have, each with how far it is from what most readings say."""
+    """The amounts a row can have, each with how far it is from what most readings say, and from the percentage of its row."""
     out = {a: int(n > 0) for n, a in enumerate(row.amounts)}
     for a in row.amounts:
-        text = str(a)
-        for m in re.finditer("4", text):
-            one = Decimal(text[:m.start()] + "1" + text[m.end():])
+        for one in with_ones(a):
             if one in row.beside or row.kind == "line":  # a total must be what it seems, or it would prove nothing
                 out.setdefault(one, 2 if one in row.beside else 5)
+
+    def fits(a: Decimal, before: Decimal, change: Decimal) -> bool:
+        return before != 0 and abs((a / before - 1) * 100 - change) <= Decimal("0.011")
+
+    # The year before can have the same misread 1, so it proves less when one has to be put back there too.
+    plain = {a for a in out for before, change in row.grown if fits(a, before, change)}
+    mended = {a for a in out for before, change in row.grown for one in with_ones(before) if fits(a, one, change)} - plain
+    if plain or mended:
+        out = {a: 0 if a in plain and a not in row.amounts else min(cost, 2) if a in mended else cost if a in plain else cost + 4 for a, cost in out.items()}
     return sorted((cost, a) for a, cost in out.items())
 
 
