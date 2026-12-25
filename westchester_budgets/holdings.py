@@ -74,6 +74,7 @@ class Holdings:
     def table(self, place: str, documents: list[dict]) -> dict:
         """The rows and years for one district. `documents` are its budget books on this site."""
         books = {int(d["budget_year"][:4]) + 1: d["url"] for d in documents if d["verified"]}
+        books = {year - 1: url for year, url in books.items()} | books  # each prints the year before beside its own
         saved = {**self.saved[place], **{int(d["budget_year"][:4]) + 1: d["url"] for d in documents if not d["verified"]}}
         special = self.model.compare_group(place) == "special"
         listed = []

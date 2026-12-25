@@ -127,6 +127,31 @@ def second_look(path: Path, copy: Path, bad_pages, check) -> None:
     partial.replace(copy)
 
 
+def is_scan(path: Path) -> bool:
+    """Whether most pages are pictures."""
+    blank = _without_text(path)
+    with pymupdf.open(path) as doc:
+        return len(blank) > len(doc) / 2
+
+
+def readings(path: Path, folder: Path) -> list[Path]:
+    """Copies of a scan with text, each read in another way, so that they can be compared. Made once and kept."""
+    out = []
+    for number, (dpi, wipe_rules) in enumerate(((DPI, True), *SECOND)):
+        copy = folder / (f"{path.stem}.{dpi}{'' if wipe_rules else '-ruled'}.pdf" if number else path.name)
+        out.append(copy)
+        if copy.exists():
+            continue
+        if not shutil.which("tesseract"):
+            raise SystemExit("Some budgets are scans. Install tesseract-ocr to read them.")
+        blank = _without_text(path)
+        with ProcessPoolExecutor() as pool:
+            pages = pool.map(_read_page, [(path, n) for n in blank], [dpi] * len(blank), [wipe_rules] * len(blank))
+            _assemble(path, dict(zip(blank, pages)), copy)
+        print(f"read {len(blank)} scanned pages of {path.name}, reading {number + 1} of {1 + len(SECOND)}", flush=True)
+    return out
+
+
 def with_text(paths: list[Path], folder: Path) -> dict[Path, Path]:
     """For each scanned book, a copy with text, made once and kept in the folder. Other books are not listed."""
     out = {}

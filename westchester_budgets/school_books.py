@@ -18,6 +18,9 @@ from . import finder, five_columns, school_pdf
 RELEASE = "https://github.com/rhl-/budget_parser/releases/download/documents-school"
 
 
+SCAN = "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"
+
+
 def fetch(books: list[dict], found: list[dict], fresh: Path, cache: Path) -> tuple[list[dict], list[dict]]:
     """Each book with the path of its PDF, and the rows to add to the list of documents.
 
@@ -75,10 +78,15 @@ def read(book: dict, reported: dict[str, dict[str, int]]) -> tuple[dict, dict]:
               "layout": "school-book", "verified": False, "total": None, "lines": 0, "errors": [], "notes": [], "off": []}
     if not book["path"]:
         return {**result, "errors": [f"could not be downloaded: {book['why']}"]}, {}
-    pages = school_pdf.load(book["path"])
+    readings = [school_pdf.load(p) for p in book.get("readings") or [book["path"]]]
+    pages = readings[0]
     lines: dict[tuple[int, int], dict] = {}
     own = None
-    wide = five_columns.read(pages) if five_columns.is_five_columns(pages) else None
+    wide = None
+    if five_columns.is_five_columns(pages):
+        wide = five_columns.read_scan(readings) if len(readings) > 1 else five_columns.read(pages)
+    if len(readings) > 1:
+        result["notes"].append(SCAN)
     for year in (book["budget_year"], year_before(book["budget_year"])):
         filed = reported.get(year, {})
         # The later report comes first: a budget can change between the first report and the vote.

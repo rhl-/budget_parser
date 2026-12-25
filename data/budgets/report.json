@@ -221,6 +221,25 @@
  },
  {
   "place": "new-rochelle-city-school-district",
+  "budget_year": "2023-24",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2207/Nrps/2d5dd9cf-66a7-4168-91e8-efa4c65a9817/May_16_2023_Approved_Budget.pdf",
+  "file": "new-rochelle-city-school-district_2023-24_adopted_fb9222f4.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 316135242,
+  "lines": 561,
+  "errors": [],
+  "notes": [
+   "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"
+  ],
+  "off": [
+   "the FY2022-23 lines come to $2 more"
+  ],
+  "voted": true
+ },
+ {
+  "place": "new-rochelle-city-school-district",
   "budget_year": "2025-26",
   "stage": "adopted",
   "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2207/Nrps/f5c20f77-d6f8-4d89-bc40-0d089c42cfa6/Approved_Budget_Book_5-20-25.pdf",

@@ -111,6 +111,9 @@ def read_school_books(args) -> int:
     codes = {p["place"]: p["beds_code"][:6] for p in pl.read_csv(args.data / "places.csv", infer_schema=False).to_dicts() if p["beds_code"]}
     reported = school_books.reported_budgets(pl.read_csv(args.data / "tax_cap.csv", infer_schema=False).to_dicts())
     names = {r["account"][1:5]: r["function"] for r in pl.read_csv(args.data / "accounts/codes.csv", infer_schema=False).to_dicts() if r["function"]}
+    for book in books:
+        if book["path"] and scans.is_scan(book["path"]):
+            book["readings"] = scans.readings(book["path"], args.files.parent.parent / "scans")
     jobs = [(b, {year: v for (code, year), v in reported.items() if code == codes[b["place"]]}) for b in books]
     with ProcessPoolExecutor() as pool:
         results = list(pool.map(_read_school_book, jobs))

@@ -76,3 +76,40 @@ def test_storage_without_robots_rules(monkeypatch, server, body, allowed):
     else:
         with pytest.raises(finder.Refused):
             browser.allowed("https://files.example.org/a.pdf")
+
+
+def scan(supplies="5,000", total="19,000", last="0"):
+    return [page(row("1010 - BOARD OF EDUCATION"),
+                 row("400 CONTRACTUAL EXPENSES", "10,000", "11,000", "12,000", "13,000", "14,000"),
+                 row("501 SUPPLIES AND MATERIALS", "1,000", "2,000", "3,000", "4,000", supplies),
+                 row("DUES", "0", "0", "0", "0", last),
+                 row("TOTAL", "11,000", "13,000", "15,000", "17,000", total)),
+            page(row("TOTAL BUDGET", "11,000", "13,000", "15,000", "17,000", "19,000"))]
+
+
+@pytest.mark.parametrize("readings", [
+    [scan("8,000"), scan("8,000"), scan()],  # most readings are wrong, but one makes the total come out
+    [scan(total="10,000"), scan(total="10,000"), scan()],
+    [scan(last="7"), scan(last="7"), scan()],  # a dash read as a digit
+])
+def test_a_scan_is_settled_by_its_totals(readings):
+    book = five_columns.read_scan(readings)
+    assert book.sums()[4] == 19_000 and not book.off
+
+
+def test_a_figure_no_reading_got_right_stays_wrong():
+    offs = five_columns.read_scan([scan("8,000"), scan("6,000")]).off
+    assert offs and {x.column for x in offs} == {4}
+
+
+def test_new_rochelle_2023_scan():
+    """The scanned 2023-24 book against the 2024-25 book, which has text and prints 2023-24 beside its own year."""
+    folder = ROOT / "data/budgets/new-rochelle-city-school-district"
+    books = []
+    for name in ("2023-24", "2024-25"):
+        with (folder / f"{name}.csv").open() as handle:
+            books.append(list(csv.DictReader(handle)))
+    for function in ("2110", "2250", "5540", "9020", "9060"):
+        a, b = (sum(Decimal(r["2023-24"] or 0) for r in rows if r["function"] == function) for rows in books)
+        assert a == b, function
+    assert abs(sum(Decimal(r["2022-23"] or 0) for r in books[0]) - 298_760_957) <= 3
