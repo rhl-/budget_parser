@@ -20,7 +20,7 @@ from .trends import Trends
 from .words import listing, money, moved, percent, short
 from .municipal_pdf import general_fund
 from .places import slug
-from .rollover import Rollover
+from .rollover import AID_SURGE, Rollover
 
 HERE = Path(__file__).parent
 CODES = {c: pl.String for c in ("account", "muni_code", "beds_code", "tax_school_code", "tax_swis_prefix",
@@ -549,7 +549,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
     trends = Trends(data, model, prices.load(data / "prices.csv"))
     rollover = Rollover(data, data.parent / "reference", prices.load(data / "prices.csv"))
     rollover.export(out / "data" / "rollover.csv")
-    env.globals["rollover_test"] = {"stated": rollover.stated_test(), "spending": rollover.spending_test(), "municipal": rollover.municipal_test()}
+    env.globals["rollover_test"] = {"stated": rollover.stated_test(), "spending": rollover.spending_test(), "surge": f"{Period.ending(min(AID_SURGE), 6).fy} to {Period.ending(max(AID_SURGE), 6).fy}", "municipal": rollover.municipal_test()}
     pages = {}
     for slug_, place in places.items():
         is_school = place["kind"] == "school"

@@ -66,6 +66,10 @@ Where a district's line budget has been read, health insurance, busing and tuiti
 spending if the budget line was lower. `spending_test` compares the estimates with what districts spent a year later.
 A district's own published rollover is never an input.
 
+The newest year is the budget still ahead. Its levy limit and state aid are not filed yet, so `next_gap` moves this year's money
+by the cap and by what limits and aid have usually brought beyond it. A rate the state has only given a range for has `low` and
+`high` in `pensions.csv`. When the filings appear in the state's file, the year switches to the filed limit by itself.
+
 ## The data model
 
 The files in `data/` keep each source as its agency publishes it. `model.py` turns them into one

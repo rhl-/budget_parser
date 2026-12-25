@@ -125,3 +125,31 @@ def test_a_line_budgeted_below_real_spending_starts_from_the_spending(model):
 def test_estimates_do_not_lean_high_or_low_against_real_spending(model):
     test = model.spending_test()
     assert test["count"] > 250 and abs(test["lean"]) < 0.5 and test["miss"] < 2.2
+
+
+def test_next_year_uses_no_budget_or_filing_of_that_year(model):
+    place = "new-rochelle-city-school-district"
+    page = model.school_page(place)
+    ahead = page["next"]
+    assert ahead["end"] == max(model.cards[place]) + 1 and ahead["budget"] is None
+    assert ahead["estimate"].base == model.cards[place][ahead["end"] - 1]["budget"]
+    gap = ahead["gap"]
+    assert gap["low"] < gap["middle"] < gap["high"]
+    assert ahead["estimate"].middle - gap["available"] == pytest.approx(gap["middle"])
+
+
+def test_the_early_gap_is_near_the_one_made_after_districts_file(model):
+    inside = []
+    for place in model.cards:
+        for year in (2025, 2026):
+            estimate = model.school(place, year)
+            if estimate and (later := model.gap(estimate)) and (early := model.next_gap(estimate)):
+                inside.append(early["low"] <= later["middle"] <= early["high"])
+    assert len(inside) > 60 and sum(inside) / len(inside) > 0.8
+
+
+def test_a_benefit_estimate_two_years_ahead_builds_on_the_first(model):
+    page = model.municipal_page("city-of-new-rochelle")
+    first, second = page["last"], page["ahead"][0]
+    assert second["base"] == pytest.approx(first["middle"])
+    assert second["high"] / second["middle"] > first["high"] / first["middle"]
