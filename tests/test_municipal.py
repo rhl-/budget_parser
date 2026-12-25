@@ -25,7 +25,7 @@ BOOK = [
 ]
 
 
-def book(path, rows, head=HEAD, title="GENERAL FUND - EXPENDITURES", pages=5, rotate=0):
+def book(path, rows, head=HEAD, title="GENERAL FUND - EXPENDITURES", pages=5, rotate=0, filler="A9999.100 NOTE"):
     """Style detection needs five pages, so the other pages list accounts under no adopted column."""
     doc = pymupdf.open()
     for number in range(pages):
@@ -33,7 +33,7 @@ def book(path, rows, head=HEAD, title="GENERAL FUND - EXPENDITURES", pages=5, ro
         page.insert_text((40, 30), title)
         for i, row in enumerate((("", *h) for h in head)) if number == 0 else ():
             _row(page, 50 + 12 * i, row)
-        for i, row in enumerate(rows if number == 0 else [("A9999.100 NOTE",)]):
+        for i, row in enumerate(rows if number == 0 else [(filler,)]):
             _row(page, 90 + 14 * i, row)
         page.set_rotation(rotate)
     doc.save(path)
@@ -115,7 +115,7 @@ def test_the_year_must_match(tmp_path):
 
 
 @pytest.mark.parametrize("year,text,expected", [
-    ("2027", "ADOPTED 2027", True), ("2027", "BUDGET 2026", False),
+    ("2027", "ADOPTED 2027", True), ("2027", "BUDGET 2026", False), ("2027", "2026-27 BUDGET", True),
     ("2026-27", "BUDGET 2026-2027", True), ("2026-27", "2026/27", True), ("2026-27", "2027 ADOPT", True),
     ("2026-27", "BUDGET 2025-2026", False), ("2026-27", "2027-2028", False),
 ])
@@ -224,6 +224,22 @@ def test_amounts_adopted_by_group_leave_out_the_proposed_details(tmp_path):
     budget = m.read(paged_book(tmp_path / "a.pdf", pages), "2026-27")
     assert budget.problems() == [] and [(x.object, int(x.amount)) for x in budget.lines] == [("1", 3000), ("4", 700)] * 5
     assert budget.names["1320"] == "Treasurer"
+
+
+HYPHENS = [
+    ("HIGHWAY (5110.0)",),
+    ("101-5110-160 LABORER", "100", "200", "300"),
+    ("PERSONAL SERVICES", "100", "200", "300"),  # a subtotal by kind, not called a total
+    ("101-5110-411 SUPPLIES", "10", "20", "30"),
+    ("TOTAL DEPARTMENT 5110", "110", "220", "330"),
+]
+
+
+def test_a_hyphenated_book_without_titles_on_its_spending_pages(tmp_path):
+    budget = m.read(book(tmp_path / "a.pdf", HYPHENS, title="PAGE", filler="101-9999-100 NOTE"), "2027")
+    assert budget.style == "hyphens" and budget.problems() == []
+    assert {x.side for x in budget.lines} == {"expense"}
+    assert [x.amount for x in budget.lines[:2]] == [300, 30]
 
 
 def online_book(path, fee="300"):

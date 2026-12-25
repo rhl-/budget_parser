@@ -1,0 +1,321 @@
+side,fund,function,object,department,description,amount,page,file
+expense,101,1010,199,"",PART TIME HELP,3900.0,28,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1010,468,"",MUNIC ASSOCIATIONS,15350.0,28,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1010,469,"",MATERIALS SUPPLIES,5100.0,28,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1010,470,"",COMMUNITY EVENTS,8550.0,28,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1230,110,"",VILLAGE ADMINISTRATOR,164365.0,29,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1230,120,"",ADMINISTRATIVE AIDE,32000.0,29,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1230,170,"",SECY TO VILLAGE ADMINISTRATOR,56689.0,29,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1230,189,"",OVERTIME,0.0,29,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1230,192,"",HEALTH INSURANCE BUYOUT,1600.0,29,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1230,193,"",LONGEVITY,4440.0,29,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1230,196,"",SICK INCENTIVE,2915.0,29,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1230,197,"",VACATION BUY BACK,11031.0,29,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1230,199,"",PART TIME HELP,0.0,29,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1230,436,"",PROFESSIONAL BUSINESS EXPS,2800.0,29,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1230,454,"",TRAVEL CONFERENCE,4900.0,29,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1230,469,"",MATERIALS SUPPLIES,750.0,29,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,110,"",VILLAGE TREASURER,123000.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,140,"",DEPUTY TREASURER,79500.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,160,"",INTERMEDIATE ACCT CLERK,45000.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,170,"",JUNIOR ACCOUNTANT,62000.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,181,"",STIPEND PAY,0.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,189,"",OVERTIME,12000.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,192,"",HEALTH INSURANCE BUYOUT,2000.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,193,"",LONGEVITY,600.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,196,"",SICK INCENTIVE,3586.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,197,"",VACATION BUY BACK,7635.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,199,"",PART TIME HELP,35000.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,411,"",OFFICE SUPPLIES,3000.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,436,"",PROFESSIONAL BUSINESS EXI,1700.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,442,"",BANKING SERVICES,1800.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,443,"",CREDIT CARD FEES,17000.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,454,"",TRAVEL CONFERENCE,5300.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,469,"",MATERIALS SUPPLIES,700.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,477,"",AUDIT FEE,35750.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,496,"",AFFORDABLE CARE ACT,6000.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,497,"",GASB 45 ACTUARIAL,500.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,498,"",CONTRACTUAL,50000.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1325,499,"",CONTRACTUAL-TAX COLLECTION,80000.0,30,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1410,110,"",VILLAGE ADMIN/CLERK,41091.0,31,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1410,120,"",ADMINISTRATIVE AIDE,8000.0,31,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1410,170,"",SECY TO ADMIN/CLERK,14172.0,31,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1410,189,"",OVERTIME,0.0,31,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1410,192,"",HEALTH INSURANCE BUYOUT,400.0,31,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1410,193,"",LONGEVITY,1110.0,31,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1410,196,"",SICK INCENTIVE,729.0,31,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1410,197,"",VACATION BUY BACK,2758.0,31,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1410,199,"",MINUTES - BOT MEETINGS,3400.0,31,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1410,462,"",LEGAL ADVERTISING,3800.0,31,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1410,469,"",MATERIALS SUPPLIES,850.0,31,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1410,499,"",CONTRACTUAL,17665.0,31,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1420,458,"",SUPPLEMENTAL SERVICES,210000.0,32,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1440,110,"",SUPT. OF PUBLIC WORKS,115794.0,33,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1440,193,"",LONGEVITY,550.0,33,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1440,196,"",SICK INCENTIVE,1527.0,33,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1440,197,"",VACATION BUY BACK,4453.0,33,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1440,454,"",TRAINING CONFERENCE,3000.0,33,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1440,469,"",MATERIALS SUPPLIES,200.0,33,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1440,499,"",CONTRACTUAL,0.0,33,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1620,199,"",INTERNS,0.0,34,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1620,411,"",MAINTENANCE SUPPLIES,4250.0,34,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1620,431,"",UTILITIES,31000.0,34,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1620,441,"",MAINTENANCE REPAIRS,11600.0,34,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1620,452,"",CONTRACTUAL,53605.0,34,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1620,469,"",MATERIALS SUPPLIES,0.0,34,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1640,110,"",LEAD MAINT. MECHANIC,93001.0,35,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1640,120,"",MECHANIC/LABORER,68913.0,35,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1640,189,"",OVERTIME,1500.0,35,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1640,200,"",EQUIPMENT,0.0,35,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1640,411,"",GARAGE SUPPLIES,6800.0,35,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1640,415,"",FUEL,100000.0,35,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1640,430,"",TIRES,20000.0,35,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1640,431,"",UTILITIES,10000.0,35,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1640,445,"",REPAIR PARTS,150000.0,35,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1640,450,"",GARAGE MAINT/REPAIRS,3000.0,35,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1640,499,"",CONTRACTUAL REPAIRS,50000.0,35,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1650,497,"",CENTRAL COMMUNICATIONS,56500.0,36,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1660,496,"",CENTRAL SUPPLIES,25000.0,36,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1670,495,"",CENTRAL PRINT MAIL,16000.0,36,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,110,"",MIS COORDINATOR,90213.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,189,"",OVERTIME,0.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,193,"",LONGEVITY,800.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,196,"",SICK INCENTIVE,1195.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,197,"",WACATION BUY BACK,0.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,199,"",PART TIME HELP,0.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,200,"",EQUIPMENT,4000.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,408,"",TONERS,5000.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,409,"",SOFTWARE,550.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,410,"",AUDIO VISUAL SUPPLIES,500.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,411,"",COMPUTER SUPPLIES,3750.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,490,"",CONTRACTUAL P.D.,20400.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,498,"",EDUCATION TRAINING,750.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1680,499,"",CONTRACTUAL,138200.0,37,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1910,422,"",UNALLOCATED INSURANCE,270000.0,38,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1930,439,"",JUDGMENT CLAIMS,10000.0,38,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1950,407,"",TAX ON PROPERTY,19000.0,38,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1980,425,"",MTA PAYROLLTAX,28053.0,38,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1985,423,"",CONSULTING FEES,115000.0,38,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1990,424,"",CONTINGENCY,200000.0,38,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,1995,426,"",BONDING EXPENSES,12000.0,38,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,110,"",POLICE CHIEF,165155.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,120,"",POLICE LIEUTENANT,138566.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,130,"",OFFICE ASST -AUTOMATED SYSTEMS,55656.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,140,"",POLICE SERGEANT,769401.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,150,"",POLICE OFFICER - DETECTIVE,239743.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,160,"",POLICE OFFICER,1770777.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,170,"",SCHOOL CROSSING GUARDS,77000.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,189,"",OVERTIME,245000.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,190,"",HOLIDAY PAY,65000.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,192,"",HEALTH INSURANCE BUYOUT,2000.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,193,"",LONGEVITY,36500.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,195,"",IN-SERVICE TRAINING,79168.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,196,"",SICK INCENTIVE,4005.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,410,"",DETECTIVE SUPPLIES,1000.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,411,"",OFFICE SUPPLIES,2000.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,421,"",OPTICAL,3000.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,425,"",UNIFORM ALLOW,33000.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,435,"",MEDICAL SUPPLIES,1500.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,444,"",ELECTRONICS,8000.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,445,"",MAINTENANCE REPAIRS,0.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,450,"",FIREARM REPR/AMMO/EQUIP,10800.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,454,"",SPECIALIZED TRAINING,0.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,455,"",CONFERENCE SEMINARS,4000.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,469,"",MATERIALS SUPPLIES,3500.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,470,"",PROFESSIONAL DEVELOPMENT,29500.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3120,499,"",CONTRACTUAL,69000.0,39,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,160,"",FIREFIGHTER,1081138.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,180,"",FIREFIGHTER 207-A,68005.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,181,"",STIPEND PAY-CLERK,3000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,189,"",OVERTIME,65000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,190,"",HOLIDAY PAY,43300.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,192,"",HEALTH BUYOUT,2000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,193,"",LONGEVITY,5850.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,200,"",EQUIPMENT,9000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,411,"",BUILDING MAINT. SUPPLIES,1000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,425,"",UNIFORMS,9000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,426,"",TURNOUT GEAR,6000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,441,"",EQUIPMENT MAINT/REPAIRS,13000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,444,"",ELECTRONICS,6000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,445,"",BUILDING MAINT./REPAIRS,13000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,446,"",EQUIPMENT TESTING,6500.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,447,"",FIRE TRUCK REPAIRS,10000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,450,"",UTILITIES,14000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,451,"",HEATING FUEL,7000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,453,"",PHYSICALS,1400.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,454,"",TRAINING,20000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,469,"",MATERIALS SUPPLIES,10000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,472,"",FIRE PREVENTION,500.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,498,"",CONTRACTUAL,18725.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3410,499,"",CONTRACTUAL (PORT CHESTER),625000.0,40,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3510,499,"",DOG CONTROL,14195.0,41,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,120,"",BUILDING INSPECTOR,121477.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,130,"",SENIOR OFFICE ASSISTANT,52000.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,140,"",OFFICE ASSISTANT,0.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,150,"",INTERMEDITATE ACCOUNT CLERK.,0.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,160,"",ASSISTANT BUILDING INSPECTOR,97481.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,181,"",STIPEND PAY,0.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,189,"",OVERTIME,17000.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,192,"",HEALTH INSURANCE BUYOUT,0.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,193,"",LONGEVITY,1650.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,196,"",SICK INCENTIVE,0.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,197,"",VACATION BUY BACK,4673.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,199,"",PART TIME HELP,23000.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,411,"",OFFICE SUPPLIES,500.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,454,"",TRAINING CONFERENCES,750.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,469,"",MATERIALS AND SUPPLIES,2500.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,470,"",PRINTING REPRODUCTION,1200.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,498,"",DUES/PUBLICATIONS/CODE,2000.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,3620,499,"",CONTRACTUAL,0.0,42,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,4540,460,"",AMBULANCE,200500.0,43,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,110,"",GENERAL FOREMAN,104213.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,120,"",ASSISTANT FOREMAN,82714.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,150,"",MOTOR EQUIPMENT OPERATOR,266308.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,160,"",LABORER,288031.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,170,"",SENIOR OFFICE ASSISTANT,58049.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,189,"",OVERTIME,40000.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,193,"",LONGEVITY,800.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,196,"",SICK INCENTIVE - SR. OFFC ASST.,765.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,197,"",VACATION BUY BACK,10127.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,199,"",TEMP HELP,30000.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,411,"",HIGHWAY SUPPLIES,16000.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,412,"",STREET MAINT. SUPPLIES,45000.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,413,"",ROAD SIGNS,6500.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,416,"",ROAD STRIPING,7000.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,425,"",UNIFORM ALLOWANCE,5600.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,426,"",BOOTS,1200.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,438,"",EQUIPMENT RENTAL,0.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,469,"",MATERIALS SUPPLIES,2000.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5110,498,"",EDUCATION TRAINING,2000.0,44,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5142,189,"",OVERTIME,60000.0,45,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5142,417,"",SALT,85000.0,45,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,110,"",SENIOR CITIZENS COORD.,86589.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,130,"",CARETAKER,43970.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,150,"",DRIVER (PART TIME),26930.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,160,"",PROGRAM LEADERS,0.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,180,"",RECREATION ASSISTANT,50778.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,189,"",OVERTIME,0.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,192,"",HEALTH INSURANCE BUYOUT,2000.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,193,"",LONGEVITY,1100.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,196,"",SICK INCENTIVE,580.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,197,"",VACATION BUY BACK,3331.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,199,"",PART TIME HELP,13500.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,200,"",EQUIPMENT,0.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,411,"",SUPPLIES,6000.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,445,"",REPAIRS,15880.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,446,"",GROUNDS MAINTENANCE,1000.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,450,"",UTILITIES,18000.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,454,"",TRAVEL/CONFERENCE/DUES,3000.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,469,"",MATERIALS SUPPLIES,0.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,475,"",TRANSPORTATION,1500.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,478,"",SPECIAL EVENTS,2500.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,497,"",PART TIME INSTRUCTION,21098.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,498,"",NUTRITION,16500.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,6772,499,"",CONTRACTUAL,11000.0,46,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,110,"",SUPT. PARKS RECREATION,103917.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,120,"",RECREATION LEADER,97066.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,130,"",SENIOR OFFICE ASSISTANT,56130.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,140,"",PARKS GROUNDKEEPER,205687.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,150,"",SEASONAL MAINT./ATItENDANTS,28000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,160,"",PROGRAM LEADERS,140000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,170,"",AFTERSCHOOL PROGRAM LEADERS,53000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,189,"",OVERTIME,29822.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,192,"",HEALTH INSURANCE BUYOUT,0.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,193,"",LONGEVITY,2150.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,196,"",SICK INCENTIVE,4432.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,197,"",VACATION BUY BACK,9180.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,200,"",EQUIPMENT,0.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,410,"",EXPENSES - TRAINING,3000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,410,"",OFFICE SUPPLIES,0.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,419,"",TOOLS,300.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,425,"",UNIFORM ALLOWANCE,3000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,426,"",JANITORIAL SERVICES,20000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,431,"",UTILITIES,27000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,432,"",CONCESSION STAND,3000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,445,"",EQUIPMENT REPAIRS,35000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,446,"",GENERAL MAINTENANCE - PARKS,56000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,447,"",PARKS SUPPLIES,10000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,458,"",SHADE TREES,8500.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,469,"",MATERIALS SUPPLIES,0.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,470,"",DAY CAMP,30000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,471,"",TEEN TRAVEL CAMP,45000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,472,"",ICE SKATING,10000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,473,"",YOUTH ACTIVITIES,75000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,475,"",ADULT PROGRAMS,9000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,478,"",SPECIAL EVENTS,19000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7140,499,"",CONTRACTUAL,10000.0,47,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7180,449,"",MATERIALS SUPPLIES,1000.0,48,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7150,498,"",SOUTHEAST CONSORTIUM,7381.0,49,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7410,424,"",LIBRARY CAPITAL,25000.0,49,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7410,469,"",LIBRARY CONTRACTUAL,534000.0,49,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7410,477,"",AUDIT FEE (1/2 SHARE),3500.0,49,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,7410,479,"",MAINTENANCE (1/2 SHARE),11000.0,49,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,8020,199,"",VIDEOTAPE-MINUTES,3200.0,50,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,8020,469,"",PLANNING BOARD - MISC,200.0,50,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,8160,467,"",FOOD COMPOSTING,5500.0,51,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,8160,468,"",REFUSE RECYCLING COLLECTION,823900.0,51,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,8160,471,"",DISPOSAL FEES,92000.0,51,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,8160,498,"",CONTRACTUAL - GPS,4000.0,51,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,8560,414,"",SHRUBS &TREES,1250.0,52,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,8560,458,"",SUPPLEMENTAL SERVICES,68000.0,52,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9010,428,"",STATE RETIREMENT,495000.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9010,429,"",POLICE FIRE RETIREMENT,1057000.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9030,427,"",SOCIAL SECURITY MEDICARE TAX,631189.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9040,800,"",WORKERS COMPENSATION,295000.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9050,554,"",DISABILITY INSURANCE,2100.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9050,555,"",UNEMPLOYMENT INSURANCE,10000.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9050,560,"",PROFESSIONAL DEVELOPMENT,2500.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9050,815,"",LIFE INSURANCE,24177.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9060,817,"",HEALTH INSURANCE,2183900.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9060,818,"",DENTAL INSURANCE,220000.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9060,819,"",MEDICARE REIMBURSEMENT,75074.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9060,820,"",VISION CARE,2300.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9710,600,"",PRINCIPAL,822381.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9710,301,"",INTEREST,550555.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9730,100,"",PRINCIPAL,2512058.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9730,101,"",INTEREST,45154.0,53,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,9950,900,"",INTERFUND TRANSFER,682000.0,54,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,5182,402,"",STREET LIGHTING,110000.0,55,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+expense,101,8120,403,"",SEWER ACCOUNT,200000.0,55,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,1120,101,"",Real Property Taxes - Current,16300275.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,1120,102,"",Real Property Taxes - Exempt,0.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,1120,109,"",Interest and Penalties on Taxes,10000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,158,"",PILOTS,0.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,113,"",Gross Receipts Taxes,225000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,117,"",Cable TV Franchise Fees,250000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,307,"",Sales Tax,1360000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,308,"",Hotel Tax,700000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,112,"",Compost Site Revenue,25000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,125,"",Clerk's Fees,8500.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,152,"",Police Department Fees,2000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,153,"",Alarm Permit Renewals/Fines,95000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,200,"",Parks Recreation,381000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,202,"",Birthday Celebration Revenue,1500.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,203,"",After School Program,170000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2389,238,"",Other Government Services,18000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2655,000,"",Minor Sales- Public Works,30900.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,110,"",Airport Revenue,40000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,119,"",Grant Revenue,0.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,154,"",Prisoner Transportation,4000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,155,"",Police Contractual Fees,30000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,111,"",Cell Tower Lease Revenue,120076.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,114,"",Rental Fees,1200.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,201,"",Posillipo Center Rentals,10000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,240,"",Interest Earnings,20000.0,21,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,156,"",Inspection Fees,776230.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,261,"",Fines Forfeitures,45000.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,265,"",Sale of Equipment,7500.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,268,"",Insurance Recovery,30000.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,301,"",Per Capita State Aid,54000.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,305,"",Mortgage Tax,330000.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,312,"","Selective Enforcement 642 $,097",13232.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,350,"",Highway Aid,0.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,382,"",Youth Funding,2000.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,385,"",State Aid - Snow Removal,24000.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2200,277,"",Unclassified Income,0.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,2701,000,"",Refund for Prior Year Expense,0.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,5710,100,"",Bond Revenue,1523808.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,5730,100,"",Bond Anticipation Note,0.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,"","","",Transfer Fund Balance-Designated for Capital Projects,682000.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,"","","",Debt Service Reserve,45000.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf
+revenue,101,"","","",Life Insurance Reserve,22000.0,22,village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf

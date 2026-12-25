@@ -888,20 +888,15 @@
   "source": "https://www.bedfordny.gov/DocumentCenter/View/153/2023-Adopted-Town-Budget-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-bedford_2023_adopted_be6aaa6f.pdf",
   "layout": "org-object",
-  "verified": false,
-  "lines": 818,
-  "problems": [
-   "page 13: Total Revenues: printed -25,852,512.00 does not match the lines above it",
-   "page 11: 0011000.41001 15,726,645.00 is in no total",
-   "page 11: 0011000.41081 47,722.00 is in no total",
-   "page 11: 0011000.41090 625,000.00 is in no total",
-   "page 11: 0011000.41120 3,872,000.00 is in no total"
-  ],
-  "totals": 115,
-  "problem_count": 54,
+  "verified": true,
+  "lines": 1203,
+  "problems": [],
+  "totals": 239,
+  "problem_count": 0,
   "notes": [
    "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
-   "pages 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39: accounts listed without a column headed as adopted for this year; not read"
+   "page 18: account 0012355 60421 is out of order, but every reading of the scan gave the same code",
+   "page 24: account 0013220 60409 is out of order, but every reading of the scan gave the same code"
   ]
  },
  {
@@ -1634,21 +1629,13 @@
   "source": "https://files.heygov.com/townofpelham.com/file_01kz82rxtnw5n4qqtzhhmgwtfw/Adopted-Budget-2023.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-pelham_2023_adopted_084fe105.pdf",
   "layout": "long-objects",
-  "verified": false,
-  "lines": 244,
-  "problems": [
-   "page 6: : printed 2,023 does not match the lines above it",
-   "page 17: TOTAL APPROPRIATIONS: printed 4,657,434.49 does not match the lines above it",
-   "page 7: A1330.101 5,000.00 is in no total",
-   "page 7: A1330.103 25,000.00 is in no total",
-   "page 7: A1330.200 1,000.00 is in no total"
-  ],
-  "totals": 25,
-  "problem_count": 12,
+  "verified": true,
+  "lines": 261,
+  "problems": [],
+  "totals": 29,
+  "problem_count": 0,
   "notes": [
-   "page 7: TOTAL TAX COLLECTION: the book prints 183,140.50, which is not what its lines add up to; the larger total they belong to is right",
-   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
-   "pages 11: accounts listed without a column headed as adopted for this year; not read"
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals"
   ]
  },
  {
@@ -1659,7 +1646,7 @@
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-pelham_2024_adopted_967b7723.pdf",
   "layout": "long-objects",
   "verified": true,
-  "lines": 263,
+  "lines": 264,
   "problems": [],
   "totals": 28,
   "problem_count": 0,
@@ -3707,11 +3694,17 @@
   "file": "village-of-pelham-manor_2020-21_adopted_4ab9a61e.pdf",
   "source": "https://www.pelhammanor.gov/DocumentCenter/View/560/2020-21-Adopted-Budget---VPM-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-pelham-manor_2020-21_adopted_4ab9a61e.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "grouped-objects",
+  "verified": true,
+  "lines": 103,
+  "problems": [],
+  "totals": 49,
+  "problem_count": 0,
+  "notes": [
+   "page 10: TOTAL TRANSPORTATION: printed total differs from its lines by $1",
+   "page 13: TOTAL COMMUNITY SVCS: printed total differs from its lines by $1",
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 19, 20, 21, 22: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -3953,11 +3946,17 @@
   "file": "village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf",
   "source": "https://storage.googleapis.com/proudcity/ryebrookny/uploads/2019/06/2018-2019AdoptedBudget.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-rye-brook_2018-19_adopted_ac7f88f8.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "hyphens",
+  "verified": true,
+  "lines": 320,
+  "problems": [],
+  "totals": 54,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "page 48: account 1017180 449 is out of order, but every reading of the scan gave the same code",
+   "page 49: account 1017150 498 is out of order, but every reading of the scan gave the same code",
+   "pages 68, 69, 70, 71, 72, 73: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -3966,11 +3965,16 @@
   "file": "village-of-rye-brook_2019-20_adopted_d75469ec.pdf",
   "source": "https://storage.googleapis.com/proudcity/ryebrookny/uploads/2019/06/2019-2020AdoptedBudget.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-rye-brook_2019-20_adopted_d75469ec.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "hyphens",
+  "verified": true,
+  "lines": 331,
+  "problems": [],
+  "totals": 55,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "page 25: account 1013300 389 is out of order, but every reading of the scan gave the same code",
+   "pages 78, 79, 80, 81, 82, 83, 84: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -3979,11 +3983,17 @@
   "file": "village-of-rye-brook_2020-21_adopted_63ec7519.pdf",
   "source": "https://storage.googleapis.com/proudcity/ryebrookny/uploads/2020/05/2020-2021_Adopted_Budget.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-rye-brook_2020-21_adopted_63ec7519.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "hyphens",
+  "verified": true,
+  "lines": 334,
+  "problems": [],
+  "totals": 56,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "page 25: account 1012701 000 is out of order, but every reading of the scan gave the same code",
+   "page 25: account 1013300 389 is out of order, but every reading of the scan gave the same code",
+   "pages 76, 77, 78, 79, 80, 81, 82: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -3992,11 +4002,17 @@
   "file": "village-of-rye-brook_2021-22_adopted_4f931aa6.pdf",
   "source": "https://storage.googleapis.com/proudcity/ryebrookny/uploads/2021/05/2021-2022-Adopted_Budget.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-rye-brook_2021-22_adopted_4f931aa6.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "hyphens",
+  "verified": true,
+  "lines": 331,
+  "problems": [],
+  "totals": 56,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "page 25: account 1012701 000 is out of order, but every reading of the scan gave the same code",
+   "page 25: account 1013300 389 is out of order, but every reading of the scan gave the same code",
+   "pages 74, 75, 76, 77, 78, 79, 80: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -4005,11 +4021,17 @@
   "file": "village-of-rye-brook_2022-23_adopted_239efa11.pdf",
   "source": "https://storage.googleapis.com/proudcity/ryebrookny/uploads/2022/05/2022-2023-Adopted-Budget.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-rye-brook_2022-23_adopted_239efa11.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "hyphens",
+  "verified": true,
+  "lines": 331,
+  "problems": [],
+  "totals": 56,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "page 22: account 1012701 000 is out of order, but every reading of the scan gave the same code",
+   "page 22: account 1013300 389 is out of order, but every reading of the scan gave the same code",
+   "pages 68, 69, 70, 71, 72, 73, 74: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -4161,11 +4183,15 @@
   "file": "village-of-tuckahoe_2014_adopted_6190fae0.pdf",
   "source": "https://www.tuckahoe.gov/DocumentCenter/View/253/FYE-2014-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-tuckahoe_2014_adopted_6190fae0.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "lettered-funds",
+  "verified": true,
+  "lines": 312,
+  "problems": [],
+  "totals": 47,
+  "problem_count": 0,
+  "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 25: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -4174,11 +4200,18 @@
   "file": "village-of-tuckahoe_2015_adopted_ca4e9ad7.pdf",
   "source": "https://www.tuckahoe.gov/DocumentCenter/View/254/FYE-2015-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-tuckahoe_2015_adopted_ca4e9ad7.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
+  "layout": "lettered-funds",
+  "verified": true,
+  "lines": 318,
+  "problems": [],
+  "totals": 47,
+  "problem_count": 0,
+  "notes": [
+   "page 14: : printed total differs from its lines by $1",
+   "page 19: GRAND TOTAL: printed total differs from its lines by $1",
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "page 17: account A1741 102 is out of order, but every reading of the scan gave the same code",
+   "pages 25: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {

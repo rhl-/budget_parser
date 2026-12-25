@@ -79,6 +79,8 @@ STYLES = (
     Style("dashed", r"\b[A-Z]\d?-\d{4}-\d{4}-\d{3}-\d\d\b", r"^(?P<fund>[A-Z]\d?)-(?P<function>\d{4})-(?P<object>\d{4})(?:-\d{3}-\d\d)?\b"),
     Style("org-object", r"\b0\d{6} [4-6]\d{4} ", r"^(?P<fund>\d{3})(?P<function>\d{4}) (?P<object>\d{5})\b"),
     Style("org-numbers", r"TOTAL ORG [A-Z]\d{4}", r"^(?P<fund>[A-Z]{1,2})(?P<function>\d{4}) (?P<object>\d{3})\b"),
+    Style("hyphens", r"\b\d{3}-\d{4}-\d{3} [A-Z]", r"^(?P<fund>\d{3})-(?P<function>\d{4})-(?P<object>\d{3})[_.,]*(?![\d-])",
+          uncoded=r"^(?!Total).*(Reserve\b|Fund Balance-|Designated)"),
     Style("numbered-funds", r"\b0\d\d\.\d{4}\.\d{3}\b", r"\b(?P<fund>\d{3})\.(?P<function>\d{4})\.(?P<object>\d{3}|xxx)\b"),
     Style("dotted-objects", r"\b[A-Z]{1,2}\d{4} \.\d{3}\b",
           r"^(?P<fund>[A-Z]{1,2})(?P<function>\d{4})(?: ?\.(?P<object>\d{3}))?\b", inherit=r"\.(?P<object>\d{3}) "),
@@ -232,7 +234,50 @@ def page_rows(page) -> list[list[tuple]]:
     if sum("$" in text for text in money) > 0.7 * len(money) and len(money) > 20:
         # Every amount here has a dollar sign, so where one is missing, its first "digit" is the sign, misread.
         rows = [[(x0, x1, MISREAD_SIGN.sub(r"\1$", text)) for x0, x1, text in r] for r in rows]
-    return [clean for r in rows if (clean := _clean_scan(r))]
+    if any(HYPHENED.match("".join(w[2] for w in r[:2])) for r in rows):
+        # These books print no dollar signs, so what looks like one is a 5.
+        rows = [[(x0, x1, re.sub(r"^\$(?=\d)", "5", text)) for x0, x1, text in _join_code(r)] for r in rows]
+        # A code at the edge of the page can lose its first digit; the fund of the codes around it gives it back.
+        funds = {r[0][2][:3] for r in rows if HYPHENED.match(r[0][2])}
+        for r in rows:
+            if re.match(r"\d{2}-\d{4}-\d{3}$", code := r[0][2]) and len(whole := [f for f in funds if f[1:] == code[:2]]) == 1:
+                r[0] = (*r[0][:2], whole[0] + code[2:])
+    return _mend_codes([clean for r in rows if (clean := _clean_scan(r))])
+
+
+HYPHENED = re.compile(r"\d{3}-\d{4}-?\d{3}")
+
+
+def _join_code(row: list[tuple]) -> list[tuple]:
+    """Puts back together an account code, such as 101-3120-444, that was read as two words."""
+    for between in ("", "-"):
+        if len(row) > 2 and re.fullmatch(r"\d{3}-\d{4}-\d{3}", code := row[0][2] + between + row[1][2]):
+            return [(row[0][0], row[1][1], code), *row[2:]]
+    return row
+
+
+SCANNED_CODE = re.compile(r"([A-Z])(\d)(\d{3})(\.\d{3})?")
+
+
+def _mend_codes(rows: list[list[tuple]]) -> list[list[tuple]]:
+    """A9030 is often read as A5030. Where the code above is A9030, that is what it was. The letters can turn into 4 and 1."""
+    above = None
+    for row in rows:
+        if (m := re.fullmatch(r"([41])(\d{4}\.\d{3})", row[0][2])) and above and above[1] == {"4": "A", "1": "L"}[m[1]]:
+            row[0] = (*row[0][:2], above[1] + m[2])
+        code = SCANNED_CODE.fullmatch(row[0][2])
+        if code and above and code[2] == "5" and above[2] == "9" and (code[1], code[3]) == (above[1], above[3]):
+            code = SCANNED_CODE.fullmatch(f"{code[1]}9{code[3]}{code[4] or ''}")
+            row[0] = (*row[0][:2], code[0])
+        above = code or above
+    # 0041355 among the lines of 0011355 is the same account: a page's own fund is the one nearly all its codes have.
+    joined = [(r, m) for r in rows if (m := re.fullmatch(r"(\d{3})(\d{4})", r[0][2]))]
+    funds = Counter(m[1] for _, m in joined)
+    for row, m in joined:
+        same = Counter(o[1] for _, o in joined if o[2] == m[2] and o[1] != m[1])
+        if funds[m[1]] == 1 and same and (other := same.most_common(1)[0])[1] >= 2:
+            row[0] = (*row[0][:2], other[0] + m[2])
+    return rows
 
 
 CENTS_PRINTED = re.compile(r"\d\.\d\d\W?$")
@@ -240,10 +285,10 @@ MISREAD_SIGN = re.compile(r"^(\(?)[S589](?=\d[\d,]*\.\d\d\)?$)")
 
 
 def _straighten(words: list[tuple]) -> list[tuple]:
-    """A page can lie at an angle on the scanner. The right tilt is the one that packs the words into the tightest lines."""
+    """A page can lie at an angle on the scanner. The right tilt is the one that puts the most words at the same height."""
     def tightness(tilt):
         heights = sorted(y - tilt * x0 for y, x0, *_ in words)
-        return sum((b - a) ** 2 for a, b in zip(heights, heights[1:]) if b - a < 30)
+        return sum(max(0, 1 - b + a) for a, b in zip(heights, heights[1:]))
     tilt = max(((tightness(n / 1000), -abs(n), n / 1000) for n in range(-25, 26)), default=(0, 0, 0))[2] if len(words) > 30 else 0
     return [(y - tilt * x0, x0, *rest) for y, x0, *rest in words]
 
@@ -254,7 +299,11 @@ GROUPED = re.compile(r"(\$?\d{1,3})((?:[.,]\d{3})+)((?:\.\d\d)?)")
 
 
 def _apart(row: list[tuple]):
-    """Splits amounts that a line of dots or a rule between them has run together into one word."""
+    """Splits words that were run together, such as amounts with a line of dots or a rule between them."""
+    if row and (m := re.fullmatch(r"([A-Z]\d{4})_*([A-Z][A-Z-]+)", row[0][2])):  # a code and the name after it
+        (x0, x1, text), *rest = row
+        middle = x0 + (x1 - x0) * 5 / len(text)
+        row = [(x0, middle, m[1]), (middle, x1, m[2]), *rest]
     for x0, x1, text in row:
         amounts = list(WHOLE_AMOUNT.finditer(text))
         if len(amounts) < 2:
@@ -272,11 +321,19 @@ def _clean_scan(row: list[tuple]) -> list[tuple]:
     """Removes the marks that text recognition adds to amounts. It never changes a digit; the totals prove the result."""
     out = []
     for x0, x1, text in _apart(row):
+        if not out and text == "-" and len(row) > 4:
+            continue  # a speck in the margin
         if text not in ("-", "$", "$-") and not re.search(r"[A-Za-z0-9]", text):
             continue
         if not out and (m := re.fullmatch(r"\W*([A-Za-z]{1,2}\d{4}\.\d\w*?|\d{7})_*", text)):
             text = m[1].upper()  # an account code
+        if not out and (m := re.fullmatch(r"([A-Z])S?(\d{4}|(?<=S)\d{3})(\.\d{3})?[\W_]*", text)):
+            text = m[1] + m[2].rjust(4, "5") + (m[3] or "")  # AS5010.404, and AS010.404: both are A5010.404
+        if re.fullmatch(r"[.,]\d{1,3}", text) and (not out or len(out) == 1 and SCANNED_CODE.fullmatch(out[0][2])):
+            out.append((x0, x1, "." + text[1:]))  # an object, such as .416
+            continue
         text = re.sub(r"^Ad[ao]pted\b", "Adopted", text)
+        text = re.sub(r"^[\W_]+(?=[A-Z][\dilIO]{4}-\d\d)|(?<=\d-\d\d)[\W_]+$", "", text)
         if re.fullmatch(r"[A-Z][\dilIO]{4}-\d\d", text):
             text = text[0] + text[1:].translate(str.maketrans("ilIO", "1110"))
         elif len(out) == 1 and re.fullmatch(r"\d{4}S", text):
@@ -309,9 +366,9 @@ def _clean_scan(row: list[tuple]) -> list[tuple]:
 
 
 def year_pattern(year: str) -> re.Pattern:
-    """'2027' matches 2027; '2026-27' matches 2026-2027, 2026/27 and FY 2027."""
+    """'2027' matches 2027 and 2026-27; '2026-27' matches 2026-2027, 2026/27 and FY 2027."""
     if "-" not in year:
-        return re.compile(rf"\b{year}\b")
+        return re.compile(rf"\b{year}\b|(?<![\d-]){int(year) - 1}-{year[2:]}\b(?!-)")
     start, end = year[:4], year[:2] + year[-2:]
     return re.compile(rf"(?<![\d-])(?:{start}|{start[2:]})\s*[-/]\s*(?:{end}|{end[2:]})\b(?!\s*[-/])|(?<![-/\d]){end}\b(?!\s*[-/])")
 
@@ -339,8 +396,11 @@ def _is_data(row, code: re.Pattern) -> bool:
     return len(amounts) >= 2 and not _is_heading(row)
 
 
-def adopted_column(rows, year: re.Pattern, code: re.Pattern, called: re.Pattern | None = None):
-    """(left, right, heading, first amount) of the adopted column on this page, or None."""
+def adopted_column(rows, year: re.Pattern, code: re.Pattern, called: re.Pattern | None = None, last: bool = False):
+    """(left, right, heading, first amount) of the adopted column on this page, or None.
+
+    With last, the last column, provided that the columns before it name other years.
+    """
     coded = [i for i, r in enumerate(rows) if code.search(" ".join(w[2] for w in r))]
     first = coded[0] if coded else next((i for i, r in enumerate(rows) if _is_data(r, code)), None)
     if first is None:
@@ -355,13 +415,17 @@ def adopted_column(rows, year: re.Pattern, code: re.Pattern, called: re.Pattern 
     groups = [g for g in groups if len(g) >= max(1, len(table) // 8)]
     header = [w for r in rows[max(0, first - 9):first] for w in r
               if not FURNITURE.search(" ".join(w[2] for w in r))]
-    found = []
+    found, headings = [], []
     for i, g in enumerate(groups):
         right = max(g)
         left = max(groups[i - 1]) if i else right - 75
         text = " ".join(t for x0, x1, t in header if left - 2 < (x0 + x1) / 2 <= right + 8 and x1 - x0 < 120)
+        headings.append((left, right + 5, text, min(groups[0]) - 25))
         if year.search(text) and (called.search(text) if called else STAGE.search(text) and not OTHER_STAGE.search(text)):
-            found.append((left, right + 5, text, min(groups[0]) - 25))
+            found.append(headings[-1])
+    if last and len(headings) > 2 and all(re.search(r"\d\d/(20)?\d\d", h[2]) for h in headings[:-1]):
+        left, right, *rest = headings[-1]
+        return max(left, right - 75), right, *rest
     return found[0] if len(found) == 1 else None
 
 
@@ -440,7 +504,9 @@ def _printed_before(lines: list[Line], total: Total) -> list[Line]:
 
 
 def _same_heading(one, other) -> bool:
-    return [w[2] for w in one] == [w[2] for w in other] and all(abs(a[1] - b[1]) < 3 for a, b in zip(one, other))
+    """The same words in the same places. In a scan, specks can stick to the front of a word."""
+    return len(one) == len(other) and all(
+        (a[2].endswith(b[2]) or b[2].endswith(a[2])) and abs(a[1] - b[1]) < 6 for a, b in zip(one, other))
 
 
 def balanced(lines: list[Line]) -> dict[str, Decimal]:
@@ -559,13 +625,15 @@ def read(path: str | Path | bytes, year: str) -> MunicipalBudget | None:
             if re.search(style.skip_page, " ".join(text[:6]), re.I) or not any(code.search(t) for t in text):
                 continue
             titled = re.search(r"\bFiscal Year (20\d\d)\b", " ".join(text[:12])) or next(
-                filter(None, (re.fullmatch(r"(20\d\d)", t) for t in text[:6])), None)
+                filter(None, (re.fullmatch(r"(20\d\d)( BUDGET)?", t) for t in text[:6])), None)
             column = adopted_column(rows, wanted, code)
             if column is None and any(re.search(r"\badopted budget\b", t, re.I) for t in text[-2:]):
                 column = adopted_column(rows, wanted, code, PRELIMINARY)  # adopted unchanged, with the old heading left in
                 budget.preliminary += column is not None
             if column is None and titled and titled[1][2:] == year[-2:]:
                 column = adopted_column(rows, ADOPTED, code)  # the year stands above the table instead
+            if column is None and budget.scanned and any(ADOPTED.search(t) and re.search(rf"\b{int(year[2:4])}/{year[-2:]}\b", t) for t in text[:3]):
+                column = adopted_column(rows, wanted, code, last=True)  # the title names the year, and its shaded heading cannot be read
             if column is None and last and number == last[0] + 1:
                 above = text[:next(i for i, t in enumerate(text) if code.search(t))]
                 if code.search(" ".join(text[:2])) or not any(len(COLUMN_NAME.findall(t)) >= 2 for t in above):
@@ -573,7 +641,8 @@ def read(path: str | Path | bytes, year: str) -> MunicipalBudget | None:
                     column = (left + 3, *rest)
                 elif (same := adopted_column(rows, ANY_YEAR, code)) and abs(same[1] - last[1][1]) < 8:
                     column = same  # the year is only in the title of the page before
-            above = [w for t, w in zip(text, rows) if len(COLUMN_NAME.findall(t)) >= 2][:1]
+            first = next(i for i, t in enumerate(text) if code.search(t))
+            above = [w for t, w in zip(text[:first], rows) if len(COLUMN_NAME.findall(t)) >= 2][-1:]  # the row nearest the table, not the title
             if column is None and last and above and last[2] and _same_heading(above[0], last[2][0]):
                 column = last[1]  # too few amounts here to find the columns, but the headings have not moved
             elif column and last and above and last[2] and _same_heading(above[0], last[2][0]) and column[1] - column[0] > last[1][1] - last[1][0] + 6 and any(
@@ -591,6 +660,8 @@ def read(path: str | Path | bytes, year: str) -> MunicipalBudget | None:
             if re.search(r"revenue|\bREV(ENU)?\b", title, re.I):
                 side = "revenue"
             elif re.search(r"expen|appropriation|\bEXP\b", title, re.I):
+                side = "expense"
+            elif budget.style == "hyphens":  # only its revenue pages have a title
                 side = "expense"
             elif budget.style == "kvs" and (first := next(filter(None, map(code.search, text)), None)):
                 now = re.search(r"Account Table: (.*?) Budget Prep", title)
@@ -633,6 +704,8 @@ def read(path: str | Path | bytes, year: str) -> MunicipalBudget | None:
                     label = f"{account['fund']}{account['function']}{'.' if label[0] == '.' else ' '}{part['object']} {label[part.end():]}"
                     m = code.search(label)
                 here = [v for x, v in amounts if left < x <= right]
+                if budget.scanned and len(here) > 1:
+                    here = [v for v in here if not 0 < abs(v) < 10] or here  # a speck beside the amount, read as a digit
                 coded = style.name == "numbered-funds" and m and m.start() == 0  # its lines can be named "SALARY-TOTAL"
                 kind = "total" if TOTAL.search(label) and not coded else "line" if m else None
                 if here and re.search(style.uncoded, label):
@@ -640,7 +713,8 @@ def read(path: str | Path | bytes, year: str) -> MunicipalBudget | None:
                     budget.lines.append(line)
                     stack.append((here[0], [line]))
                     continue
-                if kind is None and waiting is None and not named_totals and label in ("", department) and len(amounts) >= max(usual - 1, 2):
+                if kind is None and waiting is None and not named_totals and label in ("", department) and len(amounts) >= max(usual - 1, 2) and len(
+                        {w[2] for w in row if re.fullmatch(r"20\d\d", w[2])}) < 2:  # not the years above the columns
                     kind = "total"  # some totals carry no name, or only the department's
                 if kind and not (kind == "line" and m["object"] is None and not here):
                     if waiting and waiting[0] == "line":
@@ -746,7 +820,7 @@ def read_scan(path: Path, copy: Path, year: str) -> MunicipalBudget | None:
 
 def clean_description(text: str) -> str:
     """Without the marks that text recognition makes of dots and rules around a scanned description."""
-    text = re.sub(r"^[Ss]_?—_?\s*", "", re.sub(r"\s*[‘“”]+", " ", text).strip())
+    text = re.sub(r"^[—_~-]*[Ss]_?—_?\s*", "", re.sub(r"\s*[‘“”]+", " ", text).strip())
     start = re.match(r"[^A-Za-z0-9(#$]*", text)[0]
     text = text[len(start):]
     if re.search(r"[—_~-]", start):
