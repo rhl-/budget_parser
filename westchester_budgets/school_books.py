@@ -154,7 +154,8 @@ def read(book: dict, reported: dict[str, dict[str, int]], st3: dict[str, dict[st
             lines.setdefault((x.page, x.row), {})[year] = x
     if place and hasattr(place, "actuals"):
         result["st3"] = {year: against_st3(spent, st3[year]) for year, spent in place.actuals(readings, book["budget_year"]).items() if (st3 or {}).get(year)}
-    names = own.names if any(x.object for x in own.lines) else {}  # a book without objects prints line names, not function names
+    # In the shared reader, a book without objects prints line names, not function names. A place's own reader knows which it has.
+    names = own.names if own_books or any(x.object for x in own.lines) else {}
     return {**result, "verified": not result["errors"]}, {"lines": lines, "names": names}
 
 
