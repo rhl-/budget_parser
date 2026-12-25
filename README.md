@@ -123,6 +123,9 @@ adopted column by its own heading and requires every printed total to equal the
 lines above it. A budget with any unexplained total, or any line in no total, is
 listed in `data/municipal/report.json` with its first problems and is not
 published. Totals that miss by $1 or $2 are treated as rounding and noted.
+`data/municipal/read.json` remembers which list of budgets and which code each place was
+read with, so the next run reads only the places where one of them changed. Delete the
+folder to read everything again.
 
 A new school document style needs a `Layout` in `westchester_budgets/budget_pdf.py`.
 

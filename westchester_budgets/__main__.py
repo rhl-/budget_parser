@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
+import inspect
 import json
 import shutil
 import sys
@@ -255,8 +256,23 @@ def _proven_scans(out: Path) -> dict[str, dict]:
     return proven
 
 
+def _reading_keys(rows: list[dict]) -> dict[str, str]:
+    """For each place, a fingerprint of its list of budgets and of the code that reads them."""
+    shared = inspect.getsource(_read_municipal) + county_pdf.GROUPS.read_text()
+    keys = {}
+    for place in {r["place"] for r in rows}:
+        code = [shared, *(path.read_text() for path in place_books.code_for(place))]
+        files = sorted([r["file"], r["budget_year"], r["url"]] for r in rows if r["place"] == place)
+        keys[place] = hashlib.sha256(json.dumps([code, files]).encode()).hexdigest()
+    return keys
+
+
 def municipal(args) -> int:
-    """Read the adopted city, town, village and county budgets the finder has stored."""
+    """Read the adopted city, town, village and county budgets the finder has stored.
+
+    A place whose list of budgets and readers are the same as the last time keeps its results. To read everything afresh, delete
+    the folder first.
+    """
     kinds = dict(pl.read_csv(args.data / "places.csv", infer_schema=False).select("place", "kind").rows())
     found = pl.read_csv(args.data / "documents/found.csv", infer_schema=False).filter(
         (pl.col("result") == "ok") & (pl.col("stage") == "adopted")
@@ -264,6 +280,12 @@ def municipal(args) -> int:
         & pl.col("place").replace_strict(kinds).is_in(["city", "town", "village", "county"])
     ).unique("file").sort("place", "budget_year", "file")
     args.files.mkdir(parents=True, exist_ok=True)
+    keys, listing, reading = _reading_keys(found.to_dicts()), args.out / "report.json", args.out / "read.json"
+    before = json.loads(reading.read_text()) if reading.exists() and listing.exists() else {}
+    same = {place for place, key in keys.items() if before.get(place) == key}
+    unchanged = [r for r in json.loads(listing.read_text()) if r["place"] in same] if same else []
+    print(f"{len(same)} places are as they were the last time; reading the budgets of {len(keys) - len(same)}", flush=True)
+    found = found.filter(~pl.col("place").is_in(list(same)))
 
     def get(row):
         path = args.files / row["file"]
@@ -279,11 +301,13 @@ def municipal(args) -> int:
     with ThreadPoolExecutor(6) as pool:
         jobs = list(pool.map(get, found.to_dicts()))
     copies = {row["file"]: {"copy": row["copy"], "source": row["source"]} for row, _ in jobs}
-    copied, proven = args.files.parent / "scans", _proven_scans(args.out)
+    copied = args.files.parent / "scans"
+    proven = {file: r for file, r in _proven_scans(args.out).items() if file in copies}
     known = {row["file"] for row, path in jobs if row["file"] in proven and not (copied / path.name).exists()}
     text = scans.with_text([path for row, path in jobs if row["kind"] != "county" and row["file"] not in known], copied)
     with ProcessPoolExecutor() as pool:
         results = list(pool.map(_read_municipal, [(row, path, text.get(path)) for row, path in jobs if row["file"] not in known]))
+    broken = {r["place"] for r in results if any(p.startswith("could not be read") for p in r["problems"])}  # try again the next time
     results = [r if r["verified"] else proven.get(r["file"], r) for r in results] + [proven[f] for f in known]
     results.sort(key=lambda r: (r["place"], r["budget_year"], r["file"]))
 
@@ -307,15 +331,18 @@ def municipal(args) -> int:
                 key = (result["place"], year, side, fund)
                 if key not in best or (own, part.height) > (best[key][0], best[key][1].height):
                     best[key] = own, part
-    if args.out.exists():
-        shutil.rmtree(args.out)
-    args.out.mkdir(parents=True)
+    args.out.mkdir(parents=True, exist_ok=True)
+    for folder in args.out.iterdir():
+        if folder.is_dir() and folder.name not in same:
+            shutil.rmtree(folder)
     for place, year in sorted({k[:2] for k in best}):
         (args.out / place).mkdir(exist_ok=True)
         pl.concat((best[k][1] for k in sorted(best) if k[:2] == (place, year)), how="diagonal").write_csv(args.out / place / f"{year}.csv")
-    (args.out / "report.json").write_text(json.dumps(results, indent=1) + "\n")
-    good = [r for r in results if r["verified"]]
-    print(f"{len(results)} adopted budgets, {len(good)} add up")
+    everything = sorted(unchanged + results, key=lambda r: (r["place"], r["budget_year"], r["file"]))
+    listing.write_text(json.dumps(everything, indent=1) + "\n")
+    reading.write_text(json.dumps({p: k for p, k in sorted(keys.items()) if p not in broken}, indent=1) + "\n")
+    good = [r for r in everything if r["verified"]]
+    print(f"{len(everything)} adopted budgets, {len(good)} add up")
     for r in results:
         print(" ", "ok " if r["verified"] else "-- ", r["file"], r["layout"], r["lines"], r.get("problem_count", ""), *r["problems"][:1])
     return 0
@@ -603,6 +630,13 @@ def find(args) -> int:
     listed = pl.read_csv(args.books, infer_schema=False).to_dicts() if args.books.exists() else []
 
     def visit(site):
+        try:
+            return look(site)
+        except Exception as error:  # one odd website must not stop the others
+            report = {"pages": 0, "status": "failed", "detail": f"stopped: {error!r}"[:200], "failed_pages": 0, "links": 0}
+            return [], {"place": site["place"], "website": site["website"], **report}
+
+    def look(site):
         place = site["place"]
         browser = finder.Browser()
         documents, report = finder.explore(site["website"], browser, site["start"])

@@ -20,11 +20,34 @@ and returns None for a book it does not know, which then goes to the shared read
 """
 from __future__ import annotations
 
+import ast
 import importlib
 import importlib.util
+from pathlib import Path
 
 
 def reader_for(place: str):
     """The place's own module, or None."""
     name = f"{__name__}.{place.replace('-', '_')}"
     return importlib.import_module(name) if importlib.util.find_spec(name) else None
+
+
+def code_for(place: str) -> list[Path]:
+    """The files that decide how a place's municipal budgets are read: the shared readers, its own, and what those import from here."""
+    package = Path(__file__).parent.parent
+    waiting = [package / f"{n}.py" for n in ("municipal_pdf", "county_pdf", "scans")] + [Path(__file__)]
+    waiting += [own] if (own := Path(__file__).parent / f"{place.replace('-', '_')}.py").exists() else []
+    seen = set()
+    while waiting:
+        path = waiting.pop()
+        if path in seen or not path.exists():
+            continue
+        seen.add(path)
+        for node in ast.walk(ast.parse(path.read_text())):
+            if isinstance(node, ast.ImportFrom) and node.level:
+                folder = path.parents[node.level - 1]
+                if node.module:
+                    waiting.append(folder / f"{node.module.replace('.', '/')}.py")
+                else:
+                    waiting += [folder / f"{n.name}.py" for n in node.names]
+    return sorted(seen)

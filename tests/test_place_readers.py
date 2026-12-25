@@ -71,3 +71,22 @@ def test_a_scan_that_added_up_is_kept(tmp_path):
     kept = _proven_scans(tmp_path)
     assert list(kept) == ["a.pdf"] and list(kept["a.pdf"]["tables"]) == ["2020"]
     assert kept["a.pdf"]["tables"]["2020"]["amount"].to_list() == [5.0]
+
+
+def test_only_a_place_that_changed_is_read_again():
+    from westchester_budgets.__main__ import _reading_keys
+
+    row = {"place": "village-of-tarrytown", "file": "a.pdf", "budget_year": "2024-25", "url": "https://example.org/a"}
+    other = row | {"place": "village-of-tuckahoe"}
+    keys = _reading_keys([row, other])
+    assert _reading_keys([other, row]) == keys
+    changed = _reading_keys([row, row | {"file": "b.pdf"}, other])
+    assert changed["village-of-tarrytown"] != keys["village-of-tarrytown"] and changed["village-of-tuckahoe"] == keys["village-of-tuckahoe"]
+
+
+def test_the_code_a_place_is_read_with():
+    from westchester_budgets import books
+
+    names = {p.name for p in books.code_for("village-of-tarrytown")}  # it borrows from two other places' readers
+    assert {"municipal_pdf.py", "scans.py", "village_of_tarrytown.py", "village_of_pelham.py", "town_of_cortlandt.py"} <= names
+    assert "village_of_pelham.py" not in {p.name for p in books.code_for("village-of-larchmont")}
