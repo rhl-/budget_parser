@@ -3,6 +3,7 @@ from decimal import Decimal
 
 from westchester_budgets.books import city_of_mount_vernon as mount_vernon
 
+D = Decimal
 EDGES = (400, 500, 600)
 
 
@@ -67,12 +68,11 @@ def test_books_with_a_year_in_two_columns_are_left_to_the_shared_reader():
 
 
 def test_misread_figures_are_settled_only_when_one_way_fits():
-    D = Decimal
     cells = [Counter({D(4000): 2, D(1000): 1}), Counter({D(500): 3})]
-    assert mount_vernon._settle(cells, Counter({D(1500): 3}))
+    assert mount_vernon._settle(cells, Counter({D(1500): 3})) == 0
     assert max(cells[0], key=cells[0].get) == 1000
     unsure = [Counter({D(4000): 2, D(1000): 1}), Counter({D(4000): 2, D(1000): 1})]
-    assert not mount_vernon._settle(unsure, Counter({D(5000): 3}))
+    assert mount_vernon._settle(unsure, Counter({D(5000): 3})) is None
 
 
 def test_scanned_codes():
@@ -95,6 +95,20 @@ def test_a_later_book_outvotes_a_misreading():
 
     own = mount_vernon.Scanned(["2013"], seen([("101", "Salaries", 40000), ("110", "Overtime Pay", 2500)], 12500), [])
     later = mount_vernon.Scanned(["2013"], seen([("101", "Salaries", 10000), ("110", "Overtime Pay", 2500)], 12500), [])
-    mount_vernon._pool(own, later)
+    mount_vernon._pool(own, [later])
     mount_vernon._settle([r.cells[0] for r in own.rows[:2]], own.rows[2].cells[0])
-    assert [max(r.cells[0], key=r.cells[0].get) for r in own.rows] == [10000, 2500, 12500]
+    assert [mount_vernon._commonest(r.cells[0]) for r in own.rows] == [10000, 2500, 12500]
+
+
+def test_a_1_that_every_reading_has_as_a_4_is_put_back():
+    cells = [Counter({D(75000): 5}), Counter({D(4000): 5}), Counter({D(2500): 5})]
+    assert mount_vernon._settle(cells, Counter({D(78500): 5})) is None
+    assert mount_vernon._settle(cells, Counter({D(78500): 5}), ones=True) == 1
+    assert [mount_vernon._commonest(c) for c in cells] == [75000, 1000, 2500]
+    twice = [Counter({D(4000): 5}), Counter({D(4000): 5})]
+    assert mount_vernon._settle(twice, Counter({D(5000): 5}), ones=True) is None  # which of the two is it?
+
+
+def test_the_years_above_the_columns_are_not_a_line():
+    row = [(40, 60, "cove"), (500, 520, "2012"), (600, 625, "20114"), (700, 720, "2010")]
+    assert mount_vernon._seen([row], 3, [520, 625, 720]) == []

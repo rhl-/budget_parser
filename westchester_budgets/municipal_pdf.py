@@ -247,15 +247,15 @@ def _words(page) -> list[tuple]:
     return [w for w in words if w]
 
 
-def page_rows(page) -> list[list[tuple]]:
-    """Words as (x0, x1, text), grouped into printed rows, on turned pages too."""
+def page_rows(page, most_tilt: int = 25) -> list[list[tuple]]:
+    """Words as (x0, x1, text), grouped into printed rows, on turned pages too. A scan is straightened up to most_tilt thousandths."""
     words = []
     for w in _words(page):
         box = pymupdf.Rect(w[:4]) * page.rotation_matrix
         words.append(((box.y0 + box.y1) / 2, box.x0, box.x1, w[4].translate(MISMAPPED)))
     scanned = page.parent.metadata.get("producer") == scans.PRODUCER
     if scanned:
-        words = _straighten(words)
+        words = _straighten(words, most_tilt)
     rows, middle = [], None
     for y, x0, x1, text in sorted(words):
         if middle is None or y - middle >= 4:
@@ -319,12 +319,12 @@ CENTS_PRINTED = re.compile(r"\d\.\d\d\W?$")
 MISREAD_SIGN = re.compile(r"^(\(?)[S589](?=\d[\d,]*\.\d\d\)?$)")
 
 
-def _straighten(words: list[tuple]) -> list[tuple]:
+def _straighten(words: list[tuple], most: int = 25) -> list[tuple]:
     """A page can lie at an angle on the scanner. The right tilt is the one that puts the most words at the same height."""
     def tightness(tilt):
         heights = sorted(y - tilt * x0 for y, x0, *_ in words)
         return sum(max(0, 1 - b + a) for a, b in zip(heights, heights[1:]))
-    tilt = max(((tightness(n / 1000), -abs(n), n / 1000) for n in range(-25, 26)), default=(0, 0, 0))[2] if len(words) > 30 else 0
+    tilt = max(((tightness(n / 1000), -abs(n), n / 1000) for n in range(-most, most + 1)), default=(0, 0, 0))[2] if len(words) > 30 else 0
     return [(y - tilt * x0, x0, *rest) for y, x0, *rest in words]
 
 
