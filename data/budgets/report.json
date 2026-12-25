@@ -152,6 +152,80 @@
   "voted": false
  },
  {
+  "place": "lakeland-central-school-district",
+  "budget_year": "2026-27",
+  "stage": "adopted",
+  "url": "https://www.lakelandschools.org/Proposed 2026-27 Budget Book.pdf?t=202604271314590",
+  "file": "lakeland-central-school-district_2026-27_adopted_a52a431a.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 202072582,
+  "lines": 470,
+  "errors": [],
+  "notes": [
+   "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"
+  ],
+  "off": [
+   "the FY2025-26 lines come to $1 less"
+  ],
+  "voted": false,
+  "st3": {
+   "2022-23": {
+    "book": 188639276.91,
+    "st3": 188641713,
+    "share_matching": 0.6801,
+    "off": {
+     "2022": 442781.87,
+     "2020": -442779.96,
+     "1622": 160712.76,
+     "1621": -160712.14,
+     "2330": -51673,
+     "2520": 51669.77,
+     "2110": -1268.94,
+     "2610": -999.98,
+     "1040": -135,
+     "1310": -31.34
+    }
+   },
+   "2023-24": {
+    "book": 174394523.76,
+    "st3": 174478244,
+    "share_matching": 0.5352,
+    "off": {
+     "9785": -496880,
+     "9789": 496879.66,
+     "2022": 430621.5,
+     "2020": -430612.63,
+     "2110": -125528.86,
+     "2520": 95868.82,
+     "2805": -60000,
+     "2250": 27070.13,
+     "1930": -22897.28,
+     "2850": 1762.24
+    }
+   },
+   "2024-25": {
+    "book": 175606341.54,
+    "st3": 182972670,
+    "share_matching": 0.4705,
+    "off": {
+     "2630": -4422776.7,
+     "2020": -3374996.66,
+     "2022": 423140.89,
+     "2110": -103087.94,
+     "2520": 60378.62,
+     "2250": 53944.17,
+     "5510": -53629,
+     "5540": 53628.5,
+     "1480": -1470.69,
+     "1622": -645.22,
+     "2070": -449.37,
+     "1430": -364.51
+    }
+   }
+  }
+ },
+ {
   "place": "mamaroneck-union-free-school-district",
   "budget_year": "2025-26",
   "stage": "proposed",
