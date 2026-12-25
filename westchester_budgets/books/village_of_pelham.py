@@ -19,7 +19,6 @@ STATED_NEAR = 25  # on that page the year is centered over its amounts
 NEAR = 5  # points an amount may end from the right edge of its column
 
 REPORT = re.compile(r"\bBUD40\d\d\b.*Account Table: A\b")  # the head of the report's pages
-LAST_HEADING = re.compile(r"Account Description\b")
 REPORT_TOTAL = re.compile(r"Total (?P<what>Group|Item|Type)\b ?(?P<code>\w+)?|Grand Total")
 SIDES = {"R": "revenue", "E": "expense"}
 
@@ -69,7 +68,7 @@ def _uncovered(stack: list) -> list[Line]:
 
 def report_columns(rows: list[list[tuple]], year: str) -> tuple[int, list[float], float] | None:
     """The row the table starts at, the right edges of its columns, and that of the adopted budget: ADOPTED under the year it ends in."""
-    start = next((i for i, r in enumerate(rows[:12], 1) if LAST_HEADING.match(_text(r))), 0)
+    start = next((i for i, r in enumerate(rows[:12], 1) if _text(r).count("Stage") > 1), 0)
     heads = [w for r in rows[:start] for w in r]
     named = sorted((x1, text) for _, x1, text in heads if re.fullmatch(r"20\d\d", text))
     years = [x1 for x1, text in named if text == "20" + year[-2:]]
@@ -147,7 +146,9 @@ def read_report(pages: list[tuple[int, list[list[tuple]]]], year: str) -> Munici
 def online_rows(words) -> list[list[tuple]]:
     """Rows as (x0, x1, text, line), with all the lines of a wrapped name in one row."""
     rows, last = [], None
-    for middle, x0, x1, text in sorted({(round((w[1] + w[3]) / 2, 1), round(w[0], 1), round(w[2], 1), w[4]) for w in words}):  # headings can be printed twice
+    for middle, x0, x1, text in sorted(((w[1] + w[3]) / 2, w[0], w[2], w[4]) for w in words):
+        if rows and any(t == text and abs(a - x0) < 1 and abs(m - middle) < 1 for a, _, t, m in rows[-1]):
+            continue  # a heading printed twice, one a hair below the other
         if last is None or middle - last >= ROW_GAP:
             rows.append([])
         rows[-1].append((x0, x1, text, middle))
