@@ -101,3 +101,8 @@ def test_a_district_figure_our_range_missed_is_said_to_be_outside_it(model):
     own = next(s for s in stated if s["year"] == "FY2025-26" and s["percent"])
     assert own["percent"] == 9.6 and own["against"] == "above" and not own["news"]
     assert next(s for s in stated if s["year"] == "FY2026-27")["against"] == "above"
+
+
+def test_every_bus_contract_names_a_real_place_and_its_source(model):
+    assert set(model.bus_contracts) <= set(model.by_code.values())
+    assert all(r["source"].startswith("https://") and r["said"] for r in model.bus_contracts.values())
