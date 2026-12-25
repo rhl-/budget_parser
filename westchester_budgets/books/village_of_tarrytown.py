@@ -10,10 +10,13 @@ To 2023-24  the village's own worksheets: a table for every department, with its
 from __future__ import annotations
 
 import re
+from collections import Counter
 from dataclasses import replace
 from decimal import Decimal
 from difflib import SequenceMatcher
 from functools import lru_cache
+from itertools import product
+from math import prod
 from pathlib import Path
 
 import pymupdf
@@ -34,7 +37,7 @@ SOURCE = re.compile(r"(\d),?(\d{3})(?:[.-](\d{1,2}))?")  # one is printed as 2,4
 YEARS = re.compile(r"[\d§$]{4}-[\d§$]{2,4}")  # 2021-2022 and 2021-22; a digit of a scan can be misread
 FOOT = re.compile(r"(Page )?\d{1,3}|(Page \d+ )?(Expenditure|Estimated Revenue|Revenue) (Detail|Summary)", re.I)
 ABOVE = re.compile(r"Total\b[^\d]*:? \$[\d,]+$")  # what a department comes to, printed in the title of each of its pages
-SUBTOTAL = re.compile(r"(sub-?)?total\b|use of various fund balances", re.I)
+SUBTOTAL = re.compile(r"(sub-?)?tota[li1]\b|use of various fund balances", re.I)
 
 
 def read(path, year: str, scan=None) -> MunicipalBudget | None:
@@ -63,6 +66,8 @@ def next_book(path: Path, year: str, scans: Path | None = None, known: Known | N
             file = scans / file.name
         with pymupdf.open(file) as doc:
             pages = [(n, page_rows(p)) for n, p in enumerate(doc, 1)]
+        if file.parent == scans:
+            pages = with_other_readings(file, pages)
         if sum(bool(sheet_columns(rows, after)) for _, rows in pages) >= 20:
             return read_sheets(pages, after, 1, known=known if file.parent == scans else None)
     return None
@@ -219,6 +224,8 @@ class Sheets:
     def code(self, words: list[tuple]) -> tuple[tuple, str] | None:
         """The account a row starts with, as (fund, function, object), and the name after it."""
         text = _text(words)
+        if self.known:
+            text = re.sub(r"(?<=\d)[({[](?=[A-Z])", " ", text)  # what is left of a zero before the name
         first, _, name = text.partition(" ")
         if self.known and (found := self.known.account(self.fund, self.function, first, name, self.revenue)):
             return found, name
@@ -298,7 +305,7 @@ class Sheets:
         close(self.stack, total)
         self.budget.totals.append(total)
 
-    def result(self, pages, later: MunicipalBudget | None = None) -> MunicipalBudget:
+    def result(self, pages, later: MunicipalBudget | None = None, others=()) -> MunicipalBudget:
         budget = self.budget
         taken: set[int] = set()
         for t in reversed(budget.totals):  # the largest totals: of what they hold, the last one printed comes first
@@ -311,11 +318,11 @@ class Sheets:
         stated += levy_summary(pages)
         if later and stated:
             budget.scanned = bool(self.known)
-            take_changes(budget, later, {fund: amount for *_, amounts in reversed(stated) for fund, amount in amounts.items()}, budget.scanned)
+            take_changes(budget, later, {fund: amount for *_, amounts in reversed(stated) for fund, amount in amounts.items()}, others, budget.scanned)
         return finish(budget, self.parts, stated)
 
 
-def take_changes(budget: MunicipalBudget, later: MunicipalBudget, funds: dict, scanned: bool) -> None:
+def take_changes(budget: MunicipalBudget, later: MunicipalBudget, funds: dict, others: list[MunicipalBudget], scanned: bool) -> None:
     """Changes made at the adoption can be in the total of a table, or of a fund, but not in its lines.
 
     The next year's book prints the adopted budget of the year before beside its own. Where a table there comes to the very
@@ -325,7 +332,11 @@ def take_changes(budget: MunicipalBudget, later: MunicipalBudget, funds: dict, s
     """
     exact = [t for t in later.totals if t.matches and t.lines and abs(t.amount - sum(x.amount for x in t.lines)) <= ROUNDING]
     for total in (t for t in budget.totals if not t.matches and t.after):
-        if same := next((t for t in exact if same_amount(t.amount, total.amount, scanned) and _account(total.after)[:3] in {_account(x)[:3] for x in t.lines}), None):
+        after, held = _account(total.after)[:3], {_account(x)[:3] for x in budget.lines}
+        if same := next((t for t in exact if same_amount(t.amount, total.amount, scanned) and (after in (whose := {_account(x)[:3] for x in t.lines})
+                         or scanned and alike(t.label, total.label) >= ALIKE and not whose & held and {a[:2] for a in whose} == {after[:2]})), None):  # or its number could not be read
+            _exchange(budget, total, same)
+        elif scanned and (same := many_readings(budget, [later, *others], total)):
             _exchange(budget, total, same)
     for fund, side, amount in ((f, side, amount) for f, amount in funds.items() for side in ("expense", "revenue")):
         gap = amount - sum(x.amount for x in budget.lines if (x.fund, x.side) == (fund, side))
@@ -335,6 +346,39 @@ def take_changes(budget: MunicipalBudget, later: MunicipalBudget, funds: dict, s
                 and {_account(x) for x in ours.lines} == {_account(x) for x in theirs.lines} and (ours.lines[0].fund, ours.lines[0].side) == (fund, side)]
         if len(fits) == 1:
             _exchange(budget, *fits[0])
+
+
+def many_readings(budget: MunicipalBudget, others: list[MunicipalBudget], total: Total) -> Total | None:
+    """A table that adds up in no reading: for every line one of the amounts that were read, if they come to a printed total.
+
+    The others are this book read in other ways, and the next year's. Of several choices that come to the total, the one
+    that most readings have is taken; where two have as many, none is.
+    """
+    end = next((i for i, x in enumerate(budget.lines) if x is total.after), None)
+    if end is None:  # already exchanged
+        return None
+    # The table starts below the one before, whether that one adds up or not.
+    covered = {id(x) for t in budget.totals if t.matches for x in t.lines} | {id(t.after) for t in budget.totals if t is not total}
+    start = end
+    while start and id(budget.lines[start - 1]) not in covered and _account(budget.lines[start - 1])[:2] == _account(total.after)[:2]:
+        start -= 1
+    whose = {_account(x)[:3] for x in budget.lines[start:end + 1]}
+    readings = [{_account(x): x for x in lines if _account(x)[:3] in whose} for lines in (budget.lines[start:end + 1], *(b.lines for b in others))]
+    if len(readings[0]) != end + 1 - start:
+        return None
+    choices = []
+    for a in dict.fromkeys(a for r in (*readings[1:], readings[0]) for a in r):
+        read_ = [r.get(a) for r in readings if r]
+        votes = Counter(x and x.amount for x in read_)
+        choices.append([(next(x for x in read_ if (x and x.amount) == amount), n) for amount, n in votes.items()])
+    if prod(map(len, choices)) > MOST_CHOICES:
+        return None
+    printed = [t.amount for b in others for t in b.totals if t.amount and alike(t.label, total.label) >= ALIKE and {_account(x)[:3] for x in t.lines or [t.after] if x} & whose]
+    for amount, _ in Counter([total.amount, *printed]).most_common():
+        fits = sorted(((sum(n for _, n in c), i, [x for x, _ in c if x]) for i, c in enumerate(product(*choices)) if sum(x.amount for x, _ in c if x) == amount), reverse=True)
+        if fits and (len(fits) == 1 or fits[0][0] > fits[1][0]):
+            return Total(total.page, total.label, amount, True, None, fits[0][2])
+    return None
 
 
 def same_amount(one, other, scanned: bool) -> bool:
@@ -350,7 +394,10 @@ def _exchange(budget: MunicipalBudget, total: Total, same: Total) -> None:
     """Puts the lines of the next year's book in the place of a table's own."""
     whose = {_account(x)[:3] for x in same.lines}
     old = {_account(x): x for x in budget.lines if _account(x)[:3] in whose}
-    first = next(i for i, x in enumerate(budget.lines) if _account(x)[:3] in whose)
+    first = next((i for i, x in enumerate(budget.lines) if _account(x)[:3] in whose), None)
+    if first is None:
+        first = next(i for i, x in enumerate(budget.lines) if _account(x)[:3] == _account(total.after)[:3]) + 1
+        first += sum(_account(x)[:3] == _account(total.after)[:3] for x in budget.lines[first:])
     lines, changed = [], []
     for x in same.lines:
         own = old.get(_account(x))
@@ -370,7 +417,7 @@ def _exchange(budget: MunicipalBudget, total: Total, same: Total) -> None:
     budget.remarks.append(f"page {total.page}: this table does not show a change that the book's totals include; the next year's book, which prints this budget too, has {'; '.join(changed)}")
 
 
-def read_sheets(pages, year: str, column: int = 2, later: MunicipalBudget | None = None, known: Known | None = None) -> MunicipalBudget:
+def read_sheets(pages, year: str, column: int = 2, later: MunicipalBudget | None = None, known: Known | None = None, others=()) -> MunicipalBudget:
     before = f"{int(year[:4]) - 1}-{year[2:4]}"
     sheets = Sheets(year if column == 2 else before, column, known)
     last = (0, None)
@@ -381,7 +428,7 @@ def read_sheets(pages, year: str, column: int = 2, later: MunicipalBudget | None
         if columns:
             sheets.page(number, rows, columns)
             last = (number, columns)
-    return sheets.result(pages, later) if column == 2 else sheets.result([])
+    return sheets.result(pages, later, others) if column == 2 else sheets.result([])
 
 
 EXCHANGED = "taken from the next book: page "
@@ -406,7 +453,7 @@ class Known:
             return None
         mine = [a for a in self.names if a[1] == side]
         ending = re.search(r"[A-Z]{2}$", first)  # 122DC
-        if not revenue and re.match(r"\W?[A-Z14]\W{0,2}\d{4}", first) and len(self.bare(first)) >= 6:  # a whole account, such as A-9010.800
+        if not revenue and re.match(r"\W?[A-Z14]\W{0,2}[\d$§]{4}", first) and len(self.bare(first)) >= 6:  # a whole account, such as A-9010.800
             read_ = self.bare(first[1:])
             options = {a[2] + self.printed(a[3]): a for a in mine if a[3] and a[0] == self.letters(first[0])}
         elif revenue:
@@ -444,6 +491,7 @@ class Known:
         return near[0] if len(near) == 1 else (fund, number) if len(number) == 4 and fund in FUNDS.values() and not near else None
 
 
+MOST_CHOICES = 50_000  # ways to choose among the readings of a table; more is a poor scan
 ALIKE, UNLIKE = 0.75, 0.5  # how much two names of an account have in common, from 0 to 1
 CONFUSED = {frozenset(pair) for pair in ("38", "56", "68", "17", "14")}  # digits that are taken for each other
 
@@ -473,6 +521,18 @@ def known_accounts(folder: Path, place: str) -> Known:
     return Known(lines)
 
 
+def with_other_readings(scan: Path, pages: list) -> list:
+    """The pages of a scan, by a vote where some were read in other ways before."""
+    readings = {n: [rows] for n, rows in pages}
+    for dpi, _ in (way for ways in WAYS for way in ways):
+        kept = scan.with_name(f"{scan.stem}.{dpi}-pages.pdf")  # as _again names them
+        if kept.exists():
+            with pymupdf.open(kept) as book:
+                for n, page in zip(map(int, book.metadata["keywords"].split()), book):
+                    readings[n].append(page_rows(page))
+    return [(n, voted(r) if len(r) > 1 else r[0]) for n, r in readings.items()]
+
+
 def read_scan(path, scan, pages, year: str) -> MunicipalBudget:
     """A scanned book. Pages with something odd are read again in other ways, and the readings vote."""
     path, scan = Path(path), Path(scan)
@@ -488,7 +548,9 @@ def read_scan(path, scan, pages, year: str) -> MunicipalBudget:
             for n, more in _again(path, scan, bad, ways).items():
                 readings[n] += more
             pages = [(n, voted(r) if len(r) > 1 else r[0]) for n, r in readings.items()]
-        budget = read_sheets(pages, year, later=later, known=known)
+        most = max(map(len, readings.values()))
+        others = [read_sheets([(n, r[min(i, len(r) - 1)]) for n, r in readings.items()], year, known=known) for i in range(most)] if most > 1 else []
+        budget = read_sheets(pages, year, later=later, known=known, others=others)
         budget.scanned = True
         # An account that a book with text has too was not misread; these books do not list all their revenue in order.
         budget.looked_twice = all(_account(x) in known.names for x in budget.misread_codes())

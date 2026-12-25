@@ -110,3 +110,22 @@ def test_the_online_book_takes_each_account_once_and_finds_the_lines_a_table_lea
 def test_an_account_printed_with_two_amounts_is_a_problem():
     pages = [(2, SUMMARY), (4, online(*SPENDING)), (8, online(("PAY", "A.1010.101", "$1", "$2", "$3,100", "5%")))]
     assert any("also printed as" in p for p in tarrytown.read_online(pages, "2024-25").problems())
+
+
+def reading(*amounts, total):
+    """One table as a program made it out of a scan."""
+    rows = (*heading("WATER", "A-8320"), *(row(f"{o} {n}", "1", "1", a) for (o, n), a in zip((("101", "Pay"), ("103", "Overtime"), ("409", "Supplies")), amounts)), row("Total Water", "3", "3", total))
+    return tarrytown.read_sheets([(4, sheet("2023 - 2024 Adopted Budget", *rows))], "2023-24")
+
+
+def test_a_table_misread_in_every_way_is_put_together_from_the_readings():
+    one, two, three = reading("8,000", "500", "3,000", total="6,500"), reading("3,000", "500", "8,000", total="6,500"), reading("3,000", "500", "8,000", total="6,500")
+    found = tarrytown.many_readings(one, [two, three], one.totals[0])
+    assert [int(x.amount) for x in found.lines] == [3000, 500, 3000]
+    assert tarrytown.many_readings(two, [three], two.totals[0]) is None
+
+
+def test_two_choices_that_come_to_the_total_are_no_proof():
+    one, two = reading("8,000", "500", "3,000", total="11,500"), reading("3,000", "500", "8,000", total="11,500")
+    one.totals[0].matches, one.totals[0].after = False, one.lines[-1]
+    assert tarrytown.many_readings(one, [two], one.totals[0]) is None
