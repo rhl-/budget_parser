@@ -47,7 +47,181 @@
    "the FY2026-27 lines come to $1 less",
    "the FY2025-26 lines come to $4 more"
   ],
-  "voted": false
+  "voted": false,
+  "checked_against": "state"
+ },
+ {
+  "place": "bedford-central-school-district",
+  "budget_year": "2025-26",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1746547893/bcsdnyorg/ftfh9qswchftpg0meiz6/2025-26BudgetBook.pdf",
+  "file": "bedford-central-school-district_2025-26_proposed_20876ea2.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 160905500,
+  "lines": 87,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2023-24": {
+    "book": 151542961,
+    "st3": 151579616,
+    "share_matching": 0.4857,
+    "off": {
+     "2250": 41877,
+     "2010-2070": -29595,
+     "9700-9799": -26823,
+     "9901": -15054,
+     "2110+2280": -12331,
+     "2610-2630": 5267
+    }
+   }
+  }
+ },
+ {
+  "place": "blind-brook-rye-union-free-school-district",
+  "budget_year": "2019-20",
+  "stage": "adopted",
+  "url": "https://resources.finalsite.net/images/v1718052775/blindbrookorg/ccenqhoninwqvhtek9jy/2019-2020adoptedbudgetbookfinal.pdf",
+  "file": "blind-brook-rye-union-free-school-district_2019-20_adopted_a8cbabdf.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 46289621,
+  "lines": 215,
+  "errors": [],
+  "notes": [
+   "2018-19: function 1310: lines add up to 405,384, printed as 407,384"
+  ],
+  "off": [
+   "the FY2019-20 lines come to $3,003 more",
+   "the FY2018-19 lines come to $2,000 less"
+  ],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2017-18": {
+    "book": 47136033,
+    "st3": 47136043,
+    "share_matching": 0.8138,
+    "off": {
+     "1964": 4842707,
+     "1930": -4842707,
+     "9711": 245282,
+     "9789": -245282,
+     "1310": 143396,
+     "1325": -106945,
+     "1981": 46569,
+     "1983": -46569,
+     "1320": -32500,
+     "9950": 29438,
+     "9901": -29438,
+     "5510": 17423
+    }
+   }
+  }
+ },
+ {
+  "place": "briarcliff-manor-union-free-school-district",
+  "budget_year": "2021-22",
+  "stage": "adopted",
+  "url": "https://resources.finalsite.net/images/v1619794470/briarcliffschoolsorg/uj7giqxri1fejbdgottl/2021-22BriarcliffManorUFSDBudgetBook.pdf",
+  "file": "briarcliff-manor-union-free-school-district_2021-22_adopted_d1e0f71f.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 53692287,
+  "lines": 169,
+  "errors": [],
+  "notes": [
+   "2021-22: function 2250: lines add up to 5,123,523, printed as 5,108,476"
+  ],
+  "off": [
+   "the FY2021-22 lines come to $4 more",
+   "the FY2020-21 lines come to $3 more"
+  ],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2018-19": {
+    "book": 51615360,
+    "st3": 51615357,
+    "share_matching": 0.8639,
+    "off": {
+     "9060": -279885,
+     "9070": 279884,
+     "9080": 67859,
+     "9089": -67859,
+     "5510": 3150,
+     "5540": -3150
+    }
+   },
+   "2019-20": {
+    "book": 50249147,
+    "st3": 50249142,
+    "share_matching": 0.8616,
+    "off": {
+     "9060": -268706,
+     "9070": 268706,
+     "9080": 92500,
+     "9089": -92500,
+     "5510": 3121,
+     "5540": -3120
+    }
+   }
+  }
+ },
+ {
+  "place": "briarcliff-manor-union-free-school-district",
+  "budget_year": "2024-25",
+  "stage": "adopted",
+  "url": "https://resources.finalsite.net/images/v1714495559/briarcliffschoolsorg/nelgv8gsh0m9ixrk235d/2024-25BriarcliffManorUFSDBudgetBook.pdf",
+  "file": "briarcliff-manor-union-free-school-district_2024-25_adopted_fa9fe97c.pdf",
+  "layout": "school-book",
+  "verified": false,
+  "total": 59381631,
+  "lines": 169,
+  "errors": [
+   "2024-25: the lines add up to $59,381,631, but the district reported $59,293,785 to the state",
+   "2023-24: the lines add up to $57,786,718, but the district reported $57,719,409 to the state"
+  ],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2021-22": {
+    "book": 52168157,
+    "st3": 52126443,
+    "share_matching": 0.737,
+    "off": {
+     "9060": -306211,
+     "9070": 306211,
+     "9080": 161800,
+     "9089": -161800,
+     "1620": 52597,
+     "2850": -8856,
+     "2250": -1561,
+     "2815": -450,
+     "2820": -19
+    }
+   },
+   "2022-23": {
+    "book": 56068869,
+    "st3": 55978886,
+    "share_matching": 0.7568,
+    "off": {
+     "9060": -293248,
+     "9070": 293248,
+     "9080": 142780,
+     "9089": -142780,
+     "1620": 88758,
+     "2850": 3469,
+     "2250": -2244
+    }
+   }
+  }
  },
  {
   "place": "chappaqua-central-school-district",
@@ -65,7 +239,8 @@
   ],
   "notes": [],
   "off": [],
-  "voted": true
+  "voted": true,
+  "checked_against": "state"
  },
  {
   "place": "chappaqua-central-school-district",
@@ -82,7 +257,8 @@
   "off": [
    "the FY2026-27 lines come to $1 more"
   ],
-  "voted": false
+  "voted": false,
+  "checked_against": "state"
  },
  {
   "place": "croton-harmon-union-free-school-district",
@@ -97,7 +273,40 @@
   "errors": [],
   "notes": [],
   "off": [],
-  "voted": false
+  "voted": false,
+  "checked_against": "state"
+ },
+ {
+  "place": "dobbs-ferry-union-free-school-district",
+  "budget_year": "2019-20",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1740388638/dfsdorg/u5yo8whyhjsahd0tqkxl/2019-2020detailedbudgetaccounts.pdf",
+  "file": "dobbs-ferry-union-free-school-district_2019-20_proposed_b9dff4f1.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 46482888,
+  "lines": 475,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state"
+ },
+ {
+  "place": "dobbs-ferry-union-free-school-district",
+  "budget_year": "2023-24",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1740388877/dfsdorg/jvhr1hzpktdnlzfhme59/2023-24detailedbudgetreport.pdf",
+  "file": "dobbs-ferry-union-free-school-district_2023-24_proposed_7132d330.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 55205235,
+  "lines": 469,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state"
  },
  {
   "place": "edgemont-union-free-school-district",
@@ -119,7 +328,8 @@
    "2024-25: function 9712: lines add up to 811,613, printed as 1,350,708"
   ],
   "off": [],
-  "voted": true
+  "voted": true,
+  "checked_against": "state"
  },
  {
   "place": "elmsford-union-free-school-district",
@@ -134,7 +344,28 @@
   "errors": [],
   "notes": [],
   "off": [],
-  "voted": true
+  "voted": true,
+  "checked_against": "state"
+ },
+ {
+  "place": "hastings-on-hudson-union-free-school-district",
+  "budget_year": "2024-25",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1715714458/hohschoolsorg/pijtm3jbswknrfwfdk0e/2024-25HastingsonHudsonUFSDBudgetBook.pdf",
+  "file": "hastings-on-hudson-union-free-school-district_2024-25_proposed_f4aae5f6.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 59645878,
+  "lines": 252,
+  "errors": [],
+  "notes": [
+   "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"
+  ],
+  "off": [
+   "the FY2024-25 lines come to $1 more"
+  ],
+  "voted": true,
+  "checked_against": "state"
  },
  {
   "place": "irvington-union-free-school-district",
@@ -149,7 +380,628 @@
   "errors": [],
   "notes": [],
   "off": [],
-  "voted": false
+  "voted": false,
+  "checked_against": "state"
+ },
+ {
+  "place": "katonah-lewisboro-union-free-school-district",
+  "budget_year": "2016-17",
+  "stage": "proposed",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4885/Klsd/99d94287-863d-4867-b07c-a7720a723c58/2016-2017_Budget_Book.pdf",
+  "file": "katonah-lewisboro-union-free-school-district_2016-17_proposed_4631cbe2.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 105994936,
+  "lines": 315,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2013-14": {
+    "book": 113957001,
+    "st3": 113957002,
+    "share_matching": 0.7841,
+    "off": {
+     "9060": -874109,
+     "9061": 587885,
+     "1621": -410888,
+     "1622": 371957,
+     "9065": 286224,
+     "1620": 38933,
+     "1010": -12904,
+     "1060": 12904,
+     "9050": 763,
+     "9045": -763,
+     "1310": -744,
+     "1325": 744
+    }
+   },
+   "2014-15": {
+    "book": 108076891,
+    "st3": 108076895,
+    "share_matching": 0.7996,
+    "off": {
+     "9060": -933100,
+     "9061": 676487,
+     "1621": -416642,
+     "1622": 406125,
+     "9065": 256612,
+     "1010": -11144,
+     "1060": 11144,
+     "1620": 10517,
+     "9050": 763,
+     "9045": -763,
+     "1325": 583,
+     "1310": -582
+    }
+   }
+  }
+ },
+ {
+  "place": "katonah-lewisboro-union-free-school-district",
+  "budget_year": "2017-18",
+  "stage": "proposed",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4885/Klsd/d3d992ef-8214-4943-94e9-2d44c18fb5b1/2017-2018_Board_of_Education_Budget.pdf",
+  "file": "katonah-lewisboro-union-free-school-district_2017-18_proposed_d594e7b5.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 106809945,
+  "lines": 305,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2014-15": {
+    "book": 108076891,
+    "st3": 108076895,
+    "share_matching": 0.7996,
+    "off": {
+     "9060": -933100,
+     "9061": 676487,
+     "1621": -416642,
+     "1622": 406125,
+     "9065": 256612,
+     "1010": -11144,
+     "1060": 11144,
+     "1620": 10517,
+     "9050": 763,
+     "9045": -763,
+     "1325": 583,
+     "1310": -582
+    }
+   },
+   "2015-16": {
+    "book": 105533026,
+    "st3": 105533018,
+    "share_matching": 0.7922,
+    "off": {
+     "9060": -993662,
+     "9061": 736206,
+     "1621": -473720,
+     "1622": 415335,
+     "9065": 257457,
+     "1620": 58388,
+     "1010": -11178,
+     "1060": 11178,
+     "1310": -1539,
+     "1325": 1539,
+     "9050": 1290,
+     "9045": -1290
+    }
+   }
+  }
+ },
+ {
+  "place": "katonah-lewisboro-union-free-school-district",
+  "budget_year": "2018-19",
+  "stage": "proposed",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4885/Klsd/434bee36-5842-43ed-a2c2-57b98a16f953/2018-2019_Budget_Book.pdf",
+  "file": "katonah-lewisboro-union-free-school-district_2018-19_proposed_56eb1f9b.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 108692382,
+  "lines": 300,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2015-16": {
+    "book": 105533026,
+    "st3": 105533018,
+    "share_matching": 0.7922,
+    "off": {
+     "9060": -993662,
+     "9061": 736206,
+     "1621": -473720,
+     "1622": 415335,
+     "9065": 257457,
+     "1620": 58388,
+     "1010": -11178,
+     "1060": 11178,
+     "1310": -1539,
+     "1325": 1539,
+     "9050": 1290,
+     "9045": -1290
+    }
+   },
+   "2016-17": {
+    "book": 103821120,
+    "st3": 103821121,
+    "share_matching": 0.7785,
+    "off": {
+     "9060": -1117718,
+     "9061": 889879,
+     "1621": -476159,
+     "1622": 458785,
+     "9065": 227839,
+     "1620": 17374,
+     "1060": 10553,
+     "1010": -10552,
+     "9050": 1290,
+     "9045": -1290,
+     "1310": -200,
+     "1325": 200
+    }
+   }
+  }
+ },
+ {
+  "place": "katonah-lewisboro-union-free-school-district",
+  "budget_year": "2019-20",
+  "stage": "proposed",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4885/Klsd/6a78ea24-2af9-4f78-bdb4-909261ae9a08/BOES_budget_book.pdf",
+  "file": "katonah-lewisboro-union-free-school-district_2019-20_proposed_793ae1cb.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 110169072,
+  "lines": 286,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2016-17": {
+    "book": 103821120,
+    "st3": 103821121,
+    "share_matching": 0.7785,
+    "off": {
+     "9060": -1117718,
+     "9061": 889879,
+     "1621": -476159,
+     "1622": 458785,
+     "9065": 227839,
+     "1620": 17374,
+     "1060": 10553,
+     "1010": -10552,
+     "9050": 1290,
+     "9045": -1290,
+     "1310": -200,
+     "1325": 200
+    }
+   },
+   "2017-18": {
+    "book": 103983694,
+    "st3": 103983693,
+    "share_matching": 0.4501,
+    "off": {
+     "9060": -1244514,
+     "9061": 1014555,
+     "1621": -474225,
+     "1622": 429420,
+     "9065": 229959,
+     "2110": -50540,
+     "2850": 50540,
+     "1620": 44808,
+     "1010": -10680,
+     "1060": 10680,
+     "2630": -1552,
+     "9785": 1552
+    }
+   }
+  }
+ },
+ {
+  "place": "katonah-lewisboro-union-free-school-district",
+  "budget_year": "2020-21",
+  "stage": "proposed",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4885/Klsd/3465b10e-cca3-4009-82f1-c0585482ee01/2020-2021_Budget_Book.pdf",
+  "file": "katonah-lewisboro-union-free-school-district_2020-21_proposed_b3d22422.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 111472680,
+  "lines": 287,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2017-18": {
+    "book": 103983694,
+    "st3": 103983693,
+    "share_matching": 0.4501,
+    "off": {
+     "9060": -1244514,
+     "9061": 1014555,
+     "1621": -474225,
+     "1622": 429420,
+     "9065": 229959,
+     "2110": -50540,
+     "2850": 50540,
+     "1620": 44808,
+     "1010": -10680,
+     "1060": 10680,
+     "2630": -1552,
+     "9785": 1552
+    }
+   },
+   "2018-19": {
+    "book": 106560393,
+    "st3": 106560393,
+    "share_matching": 0.4751,
+    "off": {
+     "9060": -1385350,
+     "9061": 1156895,
+     "1621": -579881,
+     "1622": 510480,
+     "9065": 228456,
+     "1620": 69400,
+     "2110": -52029,
+     "2850": 52027,
+     "1060": 10826,
+     "1010": -10825,
+     "9050": 1290,
+     "9045": -1290
+    }
+   }
+  }
+ },
+ {
+  "place": "katonah-lewisboro-union-free-school-district",
+  "budget_year": "2021-22",
+  "stage": "proposed",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4885/Klsd/1cec2972-5d69-4828-9469-108271fc1f93/2021_-_2022_BOE_Budget_1_.pdf",
+  "file": "katonah-lewisboro-union-free-school-district_2021-22_proposed_210d71a2.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 113242880,
+  "lines": 288,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2018-19": {
+    "book": 106560393,
+    "st3": 106560393,
+    "share_matching": 0.4751,
+    "off": {
+     "9060": -1385350,
+     "9061": 1156895,
+     "1621": -579881,
+     "1622": 510480,
+     "9065": 228456,
+     "1620": 69400,
+     "2110": -52029,
+     "2850": 52027,
+     "1060": 10826,
+     "1010": -10825,
+     "9050": 1290,
+     "9045": -1290
+    }
+   },
+   "2019-20": {
+    "book": 105379635,
+    "st3": 105379630,
+    "share_matching": 0.4777,
+    "off": {
+     "9060": -1498661,
+     "9061": 1276443,
+     "1621": -1013613,
+     "1622": 972230,
+     "9065": 222218,
+     "2110": -60186,
+     "2850": 60186,
+     "1620": 41382,
+     "1010": -10825,
+     "1060": 10825,
+     "1310": -933,
+     "1325": 933
+    }
+   }
+  }
+ },
+ {
+  "place": "katonah-lewisboro-union-free-school-district",
+  "budget_year": "2022-23",
+  "stage": "proposed",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4885/Klsd/abfdd7f7-ce42-4dd3-b22a-256a7f4a024e/2022-2023_Budget_Book.pdf",
+  "file": "katonah-lewisboro-union-free-school-district_2022-23_proposed_aecb43b1.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 115778989,
+  "lines": 289,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2022-23 lines come to $1 less"
+  ],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2019-20": {
+    "book": 105379634,
+    "st3": 105379630,
+    "share_matching": 0.4777,
+    "off": {
+     "9060": -1498661,
+     "9061": 1276443,
+     "1621": -1013613,
+     "1622": 972230,
+     "9065": 222218,
+     "2110": -60186,
+     "2850": 60186,
+     "1620": 41382,
+     "1010": -10825,
+     "1060": 10825,
+     "1310": -933,
+     "1325": 933
+    }
+   },
+   "2020-21": {
+    "book": 107418778,
+    "st3": 107418778,
+    "share_matching": 0.4891,
+    "off": {
+     "9060": -1712709,
+     "9061": 1457604,
+     "1621": -1048013,
+     "1622": 977923,
+     "9065": 255105,
+     "1620": 70090,
+     "2850": 28375,
+     "2110": -28374,
+     "1010": -10835,
+     "1060": 10835,
+     "9040": 957,
+     "9045": -957
+    }
+   }
+  }
+ },
+ {
+  "place": "katonah-lewisboro-union-free-school-district",
+  "budget_year": "2023-24",
+  "stage": "proposed",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4885/Klsd/1df24571-f06c-4d35-b4f9-6d6fdfb558b2/2023-2024_BOE_Budget_Book.pdf",
+  "file": "katonah-lewisboro-union-free-school-district_2023-24_proposed_73f16acc.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 119988980,
+  "lines": 286,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2022-23 lines come to $1 less"
+  ],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2020-21": {
+    "book": 107418777,
+    "st3": 107418778,
+    "share_matching": 0.4891,
+    "off": {
+     "9060": -1712709,
+     "9061": 1457604,
+     "1621": -1048013,
+     "1622": 977923,
+     "9065": 255105,
+     "1620": 70090,
+     "2850": 28375,
+     "2110": -28374,
+     "1010": -10835,
+     "1060": 10835,
+     "9040": 957,
+     "9045": -957
+    }
+   },
+   "2021-22": {
+    "book": 111595872,
+    "st3": 111595873,
+    "share_matching": 0.4729,
+    "off": {
+     "9060": -1830398,
+     "9061": 1571587,
+     "1621": -1274474,
+     "1622": 1248591,
+     "9065": 258811,
+     "2850": 67281,
+     "2110": -67280,
+     "1620": 25882,
+     "1010": -10835,
+     "1060": 10835,
+     "1310": -742,
+     "1325": 741
+    }
+   }
+  }
+ },
+ {
+  "place": "katonah-lewisboro-union-free-school-district",
+  "budget_year": "2024-25",
+  "stage": "proposed",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4885/Klsd/2d9558d4-b4cb-42ce-a30a-21bdbf801ff4/2024-2025_Board_of_Education_Budget.pdf",
+  "file": "katonah-lewisboro-union-free-school-district_2024-25_proposed_844e3ca9.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 124318762,
+  "lines": 294,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2021-22": {
+    "book": 111595873,
+    "st3": 111595873,
+    "share_matching": 0.4681,
+    "off": {
+     "9060": -1830398,
+     "9061": 1571587,
+     "1621": -1274474,
+     "1622": 1248591,
+     "9065": 258811,
+     "2110": -73480,
+     "2850": 67281,
+     "9785": 45389,
+     "1310": -39931,
+     "1620": 25882,
+     "1010": -10835,
+     "1060": 10835
+    }
+   },
+   "2022-23": {
+    "book": 114887329,
+    "st3": 114887328,
+    "share_matching": 0.445,
+    "off": {
+     "9060": -1876664,
+     "9061": 1618437,
+     "1621": -709157,
+     "1622": 682670,
+     "9785": 581991,
+     "9789": -534318,
+     "9065": 258227,
+     "2110": -84098,
+     "2850": 71290,
+     "1310": -35784,
+     "1620": 26490,
+     "1010": -19462
+    }
+   }
+  }
+ },
+ {
+  "place": "katonah-lewisboro-union-free-school-district",
+  "budget_year": "2025-26",
+  "stage": "proposed",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4885/Klsd/38d95527-1b57-4b19-b070-6c704c3feeda/2025-2026_BOE_Proposed_Budget_FINAL_Post.pdf",
+  "file": "katonah-lewisboro-union-free-school-district_2025-26_proposed_e0459e27.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 127410469,
+  "lines": 295,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2022-23": {
+    "book": 114887329,
+    "st3": 114887328,
+    "share_matching": 0.445,
+    "off": {
+     "9060": -1876664,
+     "9061": 1618437,
+     "1621": -709157,
+     "1622": 682670,
+     "9785": 534318,
+     "9789": -534318,
+     "9065": 258227,
+     "2850": 71290,
+     "2110": -71287,
+     "1620": 26490,
+     "1010": -19462,
+     "1060": 19462
+    }
+   },
+   "2023-24": {
+    "book": 119459776,
+    "st3": 119459776,
+    "share_matching": 0.4252,
+    "off": {
+     "9060": -1904226,
+     "9061": 1705206,
+     "1621": -780639,
+     "1622": 716218,
+     "9785": 534318,
+     "9789": -534318,
+     "2259": -517549,
+     "2110": 435266,
+     "9065": 199020,
+     "2850": 82281,
+     "1620": 64421,
+     "1010": -16171
+    }
+   }
+  }
+ },
+ {
+  "place": "katonah-lewisboro-union-free-school-district",
+  "budget_year": "2026-27",
+  "stage": "proposed",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4885/Klsd/85f5fa45-af16-4274-8570-1c7831f187c1/2026-2027-Board-Proposed-Budget.pdf",
+  "file": "katonah-lewisboro-union-free-school-district_2026-27_proposed_7da8a53b.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 131816402,
+  "lines": 296,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false,
+  "checked_against": "state",
+  "st3": {
+   "2023-24": {
+    "book": 119459776,
+    "st3": 119459776,
+    "share_matching": 0.4252,
+    "off": {
+     "9060": -1904226,
+     "9061": 1705206,
+     "1621": -780639,
+     "1622": 716218,
+     "9785": 534318,
+     "9789": -534318,
+     "2259": -517549,
+     "2110": 435266,
+     "9065": 199020,
+     "2850": 82281,
+     "1620": 64421,
+     "1010": -16171
+    }
+   },
+   "2024-25": {
+    "book": 122383345,
+    "st3": 122383346,
+    "share_matching": 0.2865,
+    "off": {
+     "9730": 2490651,
+     "9060": -1963141,
+     "9061": 1797642,
+     "9950": -1490651,
+     "9731": -1000000,
+     "1621": -735399,
+     "1622": 695845,
+     "2259": -549106,
+     "2110": 534537,
+     "9785": 435852,
+     "9789": -435852,
+     "9065": 165499
+    }
+   }
+  }
  },
  {
   "place": "lakeland-central-school-district",
@@ -169,6 +1021,7 @@
    "the FY2025-26 lines come to $1 less"
   ],
   "voted": false,
+  "checked_against": "state",
   "st3": {
    "2022-23": {
     "book": 188639276.91,
@@ -240,7 +1093,8 @@
   "off": [
    "the FY2025-26 lines come to $1 less"
   ],
-  "voted": true
+  "voted": true,
+  "checked_against": "state"
  },
  {
   "place": "mamaroneck-union-free-school-district",
@@ -255,7 +1109,44 @@
   "errors": [],
   "notes": [],
   "off": [],
-  "voted": false
+  "voted": false,
+  "checked_against": "state"
+ },
+ {
+  "place": "mount-pleasant-central-school-district",
+  "budget_year": "2024-25",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1711052573/mtplcsdorg/shs5ymsdqdqlmztxkp0e/InstructionalPresentation20240320FINAL.pdf",
+  "file": "mount-pleasant-central-school-district_2024-25_proposed_4c4e3e90.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 79769660,
+  "lines": 18,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2023-24 lines come to $1 more"
+  ],
+  "voted": true,
+  "checked_against": "state"
+ },
+ {
+  "place": "mount-pleasant-central-school-district",
+  "budget_year": "2025-26",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1742849818/mtplcsdorg/jt3h0kzhzqvwzebvrxff/InstructionalPresentation20250319FINAL.pdf",
+  "file": "mount-pleasant-central-school-district_2025-26_proposed_de057d3c.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 79525211,
+  "lines": 17,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2025-26 lines come to $2,001 less"
+  ],
+  "voted": true,
+  "checked_against": "state"
  },
  {
   "place": "mount-vernon-school-district",
@@ -273,7 +1164,8 @@
    "the FY2026-27 lines come to $5,002 less",
    "the FY2025-26 lines come to $1 more"
   ],
-  "voted": false
+  "voted": false,
+  "checked_against": "state"
  },
  {
   "place": "new-rochelle-city-school-district",
@@ -291,7 +1183,8 @@
    "the FY2021-22 lines come to $1 less",
    "the FY2020-21 lines come to $3 more"
   ],
-  "voted": true
+  "voted": true,
+  "checked_against": "state"
  },
  {
   "place": "new-rochelle-city-school-district",
@@ -310,7 +1203,8 @@
   "off": [
    "the FY2022-23 lines come to $2 more"
   ],
-  "voted": true
+  "voted": true,
+  "checked_against": "state"
  },
  {
   "place": "new-rochelle-city-school-district",
@@ -325,7 +1219,8 @@
   "errors": [],
   "notes": [],
   "off": [],
-  "voted": true
+  "voted": true,
+  "checked_against": "state"
  },
  {
   "place": "new-rochelle-city-school-district",
@@ -340,7 +1235,42 @@
   "errors": [],
   "notes": [],
   "off": [],
-  "voted": false
+  "voted": false,
+  "checked_against": "state"
+ },
+ {
+  "place": "north-salem-central-school-district",
+  "budget_year": "2024-25",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1727728396/northsalemschoolsorg/iurc5b2gx4f72d6nzydg/aprilbudgetdetail.pdf",
+  "file": "north-salem-central-school-district_2024-25_proposed_9804a2d4.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 50536388.08,
+  "lines": 673,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2024-25 lines come to $0 more",
+   "the FY2023-24 lines come to $0 less"
+  ],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2022-23": {
+    "book": 47214919.76,
+    "st3": 47214920,
+    "share_matching": 0.9687,
+    "off": {
+     "9901": -964341.98,
+     "9711": 964341.67,
+     "1622": -429815,
+     "1625": 429814.62,
+     "9789": 3500,
+     "9781": -3500
+    }
+   }
+  }
  },
  {
   "place": "pelham-union-free-school-district",
@@ -355,7 +1285,147 @@
   "errors": [],
   "notes": [],
   "off": [],
-  "voted": false
+  "voted": false,
+  "checked_against": "state"
+ },
+ {
+  "place": "port-chester-rye-union-free-school-district",
+  "budget_year": "2024-25",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1775721704/portchesterschoolsorg/cseytfcti7ld2yp4s1mx/032224_Superintendent_s_Update_and_Budget_Presentation_March_21_2024.pdf",
+  "file": "port-chester-rye-union-free-school-district_2024-25_proposed_c84b80f0.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 147538046,
+  "lines": 483,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2024-25 lines come to $1 less",
+   "the FY2023-24 lines come to $10 less"
+  ],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {
+   "2022-23": {
+    "book": 126250352,
+    "st3": 125755112,
+    "share_matching": 0.3969,
+    "off": {
+     "2110": 294651,
+     "2250": 81177,
+     "1621": 39009,
+     "2855": 31928,
+     "2620": 28686,
+     "2070": 7200,
+     "1320": 4375,
+     "2610": 2038,
+     "1620": 1799,
+     "2630": 1708,
+     "1910": 964,
+     "2010": 782
+    }
+   }
+  }
+ },
+ {
+  "place": "rye-neck-union-free-school-district",
+  "budget_year": "2021-22",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1717720386/ryeneckk12nyus/dnlhenp6lhsbqu1y7erz/official_budget_presentation_2021-2022_final.pdf",
+  "file": "rye-neck-union-free-school-district_2021-22_proposed_ea1696b9.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 46069998,
+  "lines": 274,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2021-22 lines come to $4 more",
+   "the FY2020-21 lines come to $4 more"
+  ],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {}
+ },
+ {
+  "place": "rye-neck-union-free-school-district",
+  "budget_year": "2022-23",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1717720385/ryeneckk12nyus/eesnh1prqpyufglbzqcp/officialbudgetpresentation-2023.pdf",
+  "file": "rye-neck-union-free-school-district_2022-23_proposed_9a698750.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 47570143,
+  "lines": 228,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2022-23 lines come to $4 more",
+   "the FY2021-22 lines come to $3 more"
+  ],
+  "voted": true,
+  "checked_against": "state",
+  "st3": {}
+ },
+ {
+  "place": "rye-neck-union-free-school-district",
+  "budget_year": "2026-27",
+  "stage": "proposed",
+  "url": "https://resources.finalsite.net/images/v1777920193/ryeneckk12nyus/tcngf0r7kjlgkyvvbdwy/BudgetPresentationAprilUpdated2026_1.pdf",
+  "file": "rye-neck-union-free-school-district_2026-27_proposed_3cff17c7.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 53812233,
+  "lines": 207,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2026-27 lines come to $7 more",
+   "the FY2025-26 lines come to $4 more"
+  ],
+  "voted": false,
+  "checked_against": "state",
+  "st3": {
+   "2023-24": {
+    "book": 50599104,
+    "st3": 49608203,
+    "share_matching": 0.3375,
+    "off": {
+     "1620": 477609,
+     "2818": 361043,
+     "1622": 289371,
+     "2110": -284957,
+     "2820": 257435,
+     "2855": 253406,
+     "9711": 228928,
+     "2240": 228672,
+     "2250": -228336,
+     "2805": -227084,
+     "5540": -220608,
+     "1310": 174370
+    }
+   },
+   "2024-25": {
+    "book": 53132332,
+    "st3": 51975250,
+    "share_matching": 0.3595,
+    "off": {
+     "1620": 523803,
+     "2110": -329965,
+     "2855": 314697,
+     "2240": 261442,
+     "2250": -261128,
+     "2818": 253204,
+     "2820": 252139,
+     "2630": 239732,
+     "5540": -232125,
+     "9711": 229031,
+     "2805": -228360,
+     "1622": 214873
+    }
+   }
+  }
  },
  {
   "place": "somers-central-school-district",
@@ -373,7 +1443,42 @@
   ],
   "notes": [],
   "off": [],
-  "voted": false
+  "voted": false,
+  "checked_against": "state"
+ },
+ {
+  "place": "union-free-school-district-of-the-tarrytowns",
+  "budget_year": "2025-26",
+  "stage": "adopted",
+  "url": "https://resources.finalsite.net/images/v1745850235/tufsdorg/ozzli7y8vlpwoljgwbij/25-26BudgetStatement.pdf",
+  "file": "union-free-school-district-of-the-tarrytowns_2025-26_adopted_02f0d82a.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 101350265,
+  "lines": 67,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true,
+  "checked_against": "state"
+ },
+ {
+  "place": "union-free-school-district-of-the-tarrytowns",
+  "budget_year": "2026-27",
+  "stage": "adopted",
+  "url": "https://resources.finalsite.net/images/v1779047928/tufsdorg/paff4mk5assgrksaqch7/BudgetBooklet2026-27sp.pdf",
+  "file": "union-free-school-district-of-the-tarrytowns_2026-27_adopted_3d118227.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 107369986,
+  "lines": 590,
+  "errors": [],
+  "notes": [
+   "2026-27: the names of the lines are in Spanish, because this is the district's Spanish booklet"
+  ],
+  "off": [],
+  "voted": false,
+  "checked_against": "state"
  },
  {
   "place": "white-plains-city-school-district",
@@ -391,7 +1496,8 @@
    "the FY2025-26 lines come to $1 more",
    "the FY2024-25 lines come to $1 less"
   ],
-  "voted": true
+  "voted": true,
+  "checked_against": "state"
  },
  {
   "place": "white-plains-city-school-district",
@@ -408,6 +1514,461 @@
   "off": [
    "the FY2025-26 lines come to $1 more"
   ],
-  "voted": false
+  "voted": false,
+  "checked_against": "state"
+ },
+ {
+  "place": "yonkers-city-school-district",
+  "budget_year": "2014-15",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5371/Yps/2810bd9c-4677-4619-bae9-272e1ccbd8f6/2014-2015-Adopted-Budget.pdf",
+  "file": "yonkers-city-school-district_2014-15_adopted_2edebbfc.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 531948372,
+  "lines": 1031,
+  "errors": [],
+  "notes": [
+   "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget",
+   "2013-14: Instructional Support Department: lines add up to 2,053,466, printed as 2,083,466",
+   "2013-14: Foxfire School: lines add up to 4,995,657, printed as 4,995,687"
+  ],
+  "off": [],
+  "voted": false,
+  "checked_against": "book",
+  "st3": {
+   "2012-13": {
+    "book": 506000057,
+    "st3": 491605636,
+    "share_matching": 0.0019,
+    "off": {
+     "9901": -20496003,
+     "9710": 19930854,
+     "2110": 5066251,
+     "2259": 3913576,
+     "9020": 2935714,
+     "9010": -2170799,
+     "2250": 1716791,
+     "9785": 1651544,
+     "9789": -1651544,
+     "9030": 909481,
+     "9791": 796126,
+     "1620": 578435
+    }
+   }
+  }
+ },
+ {
+  "place": "yonkers-city-school-district",
+  "budget_year": "2015-16",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5371/Yps/c18af5ca-0ef6-4392-8663-a17b7c0b1913/2015-2016-Adopted-Budget.pdf",
+  "file": "yonkers-city-school-district_2015-16_adopted_6c20c882.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 550499408,
+  "lines": 930,
+  "errors": [],
+  "notes": [
+   "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"
+  ],
+  "off": [],
+  "voted": false,
+  "checked_against": "book",
+  "st3": {
+   "2013-14": {
+    "book": 518885610,
+    "st3": 524382812,
+    "share_matching": 0.0749,
+    "off": {
+     "9710": 19819407,
+     "9901": -18242921,
+     "2110": -3826114,
+     "2259": 3485776,
+     "1310": -3441602,
+     "9785": 1661423,
+     "9789": -1661423,
+     "1430": -1527659,
+     "9791": 1206792,
+     "1620": -1014880,
+     "2815": 798202,
+     "1420": -770286
+    }
+   }
+  }
+ },
+ {
+  "place": "yonkers-city-school-district",
+  "budget_year": "2016-17",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5371/Yps/ff9503e6-ef70-4743-9841-67359a95868a/2016-2017-Adopted-Budget.pdf",
+  "file": "yonkers-city-school-district_2016-17_adopted_498b0556.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 570251729,
+  "lines": 942,
+  "errors": [],
+  "notes": [
+   "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"
+  ],
+  "off": [],
+  "voted": false,
+  "checked_against": "book",
+  "st3": {
+   "2014-15": {
+    "book": 523596316,
+    "st3": 513181299,
+    "share_matching": 0.1708,
+    "off": {
+     "9710": 21424353,
+     "9901": -17027678,
+     "2259": 3277088,
+     "9789": -2116296,
+     "9785": 1680850,
+     "2815": 797258,
+     "9701": 550715,
+     "9060": 542176,
+     "9020": 412517,
+     "1997": 328440,
+     "9030": 284341,
+     "2250": -222957
+    }
+   }
+  }
+ },
+ {
+  "place": "yonkers-city-school-district",
+  "budget_year": "2017-18",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5371/Yps/70c1375b-7197-4482-b59f-c4570cc9932c/2017-2018-Adopted-Budget.pdf",
+  "file": "yonkers-city-school-district_2017-18_adopted_b389066a.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 590740767,
+  "lines": 943,
+  "errors": [],
+  "notes": [
+   "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"
+  ],
+  "off": [],
+  "voted": false,
+  "checked_against": "book",
+  "st3": {
+   "2015-16": {
+    "book": 532435145,
+    "st3": 527511679,
+    "share_matching": 0.1456,
+    "off": {
+     "9901": -24469261,
+     "9710": 21988990,
+     "2259": 3215531,
+     "9793": 1696548,
+     "2815": 765343,
+     "9060": 658624,
+     "9020": 399806,
+     "9030": 275036,
+     "2250": -233373,
+     "9701": 220453,
+     "9790": 200000,
+     "9010": 100505
+    }
+   }
+  }
+ },
+ {
+  "place": "yonkers-city-school-district",
+  "budget_year": "2018-19",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5371/Yps/033466e8-b7b0-4af2-a93c-5e9979f64ca3/2018-2019-Adopted-Budget.pdf",
+  "file": "yonkers-city-school-district_2018-19_adopted_142987e6.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 615616351,
+  "lines": 947,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false,
+  "checked_against": "book",
+  "st3": {
+   "2016-17": {
+    "book": 554879881,
+    "st3": 548768050,
+    "share_matching": 0.1048,
+    "off": {
+     "9901": -28637780,
+     "9710": 23746160,
+     "9793": 5215050,
+     "2259": 3778132,
+     "2815": 763831,
+     "9060": 724942,
+     "2110": -463632,
+     "9020": 413283,
+     "9030": 282567,
+     "2250": -236776,
+     "9701": 212767,
+     "9790": 200000
+    }
+   }
+  }
+ },
+ {
+  "place": "yonkers-city-school-district",
+  "budget_year": "2019-20",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5371/Yps/a506ed15-8320-4b04-9c08-940024e3f176/Adopted-Budget.pdf",
+  "file": "yonkers-city-school-district_2019-20_adopted_8dec60e8.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 628450499,
+  "lines": 939,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false,
+  "checked_against": "book",
+  "st3": {
+   "2017-18": {
+    "book": 627395150,
+    "st3": 577942013,
+    "share_matching": 0.1644,
+    "off": {
+     "9991": 45105846,
+     "9901": -31473036,
+     "9710": 27489354,
+     "9793": 4137550,
+     "2259": 3788554,
+     "2110": -1392376,
+     "2815": 786644,
+     "9060": 473023,
+     "9790": 200000,
+     "9030": 179016,
+     "9020": 156505,
+     "9010": 102543
+    }
+   }
+  }
+ },
+ {
+  "place": "yonkers-city-school-district",
+  "budget_year": "2020-21",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5371/Yps/9d91f662-8498-403c-80d5-9208798f292d/Adopted-Budget.pdf",
+  "file": "yonkers-city-school-district_2020-21_adopted_cf93f532.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 641247726,
+  "lines": 262,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false,
+  "checked_against": "book",
+  "st3": {
+   "2018-19": {
+    "book": 604503839,
+    "st3": 599531897,
+    "share_matching": 0.1698,
+    "off": {
+     "9901": -31398516,
+     "9710": 26554958,
+     "9793": 4647790,
+     "2110": 3162894,
+     "2815": 754862,
+     "9060": 659040,
+     "9020": 275919,
+     "2250": -257762,
+     "9030": 256759,
+     "9790": 200000,
+     "9010": 111383,
+     "2020": -91712
+    }
+   }
+  }
+ },
+ {
+  "place": "yonkers-city-school-district",
+  "budget_year": "2021-22",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5371/Yps/e684c94b-e6d4-479d-8527-4aed6d75e2be/Adopted-Budget.pdf",
+  "file": "yonkers-city-school-district_2021-22_adopted_289067ca.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 663977376,
+  "lines": 259,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false,
+  "checked_against": "book",
+  "st3": {
+   "2019-20": {
+    "book": 602749982,
+    "st3": 590802941,
+    "share_matching": 0.1051,
+    "off": {
+     "9901": -22253252,
+     "9710": 17013833,
+     "2110": 7906781,
+     "9793": 5205780,
+     "9060": 2029586,
+     "2815": 754390,
+     "9030": 559648,
+     "9020": 532210,
+     "2250": -260136,
+     "9790": 200000,
+     "9010": 192924,
+     "9070": 100373
+    }
+   }
+  }
+ },
+ {
+  "place": "yonkers-city-school-district",
+  "budget_year": "2022-23",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5371/Yps/199aa07f-28f6-4fa2-acd2-236b6510d58b/Adopted-Budget.pdf",
+  "file": "yonkers-city-school-district_2022-23_adopted_e4c040ac.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 693044776,
+  "lines": 257,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false,
+  "checked_against": "book",
+  "st3": {
+   "2020-21": {
+    "book": 607261889,
+    "st3": 594902268,
+    "share_matching": 0.1029,
+    "off": {
+     "9901": -24279051,
+     "9710": 18969394,
+     "2110": 10983704,
+     "9793": 5206260,
+     "2815": 760173,
+     "9060": -712515,
+     "9020": 639425,
+     "9030": 604635,
+     "2250": -268602,
+     "9790": 200000,
+     "9010": 177209,
+     "9070": 114793
+    }
+   }
+  }
+ },
+ {
+  "place": "yonkers-city-school-district",
+  "budget_year": "2023-24",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5371/Yps/33ffde4e-4271-40f9-8434-6f688189c2dd/Adopted-Budget.pdf",
+  "file": "yonkers-city-school-district_2023-24_adopted_82e05c07.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 735902832,
+  "lines": 259,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false,
+  "checked_against": "book",
+  "st3": {
+   "2021-22": {
+    "book": 646660521,
+    "st3": 627599560,
+    "share_matching": 0.111,
+    "off": {
+     "9901": -27231706,
+     "9710": 20271071,
+     "2110": 9380099,
+     "9991": 7600711,
+     "9793": 5050000,
+     "9060": 1747486,
+     "2815": 762034,
+     "9020": 662609,
+     "9030": 622954,
+     "2250": -281927,
+     "9010": 205069,
+     "9790": 200000
+    }
+   }
+  }
+ },
+ {
+  "place": "yonkers-city-school-district",
+  "budget_year": "2025-26",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5371/Yps/5d8b8e79-fd85-422a-b787-46f634d1945a/2025-2026-adopted-budget.pdf",
+  "file": "yonkers-city-school-district_2025-26_adopted_4527285b.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 810723013,
+  "lines": 252,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false,
+  "checked_against": "book",
+  "st3": {
+   "2023-24": {
+    "book": 718744147,
+    "st3": 705722773,
+    "share_matching": 0.1925,
+    "off": {
+     "9901": -26461272,
+     "9710": 23317777,
+     "2110": 7254201,
+     "9793": 5053750,
+     "9060": 1945330,
+     "2815": 721201,
+     "9020": 547926,
+     "9030": 517404,
+     "2250": -300032,
+     "9790": 200000,
+     "9010": 146902,
+     "9070": 111415
+    }
+   }
+  }
+ },
+ {
+  "place": "yonkers-city-school-district",
+  "budget_year": "2026-27",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5371/Yps/c5409917-c52c-48e9-9143-0de8f6efd02b/2026-27-Adopted-Budget.pdf",
+  "file": "yonkers-city-school-district_2026-27_adopted_8c56257c.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 822451205,
+  "lines": 247,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": false,
+  "checked_against": "book",
+  "st3": {
+   "2024-25": {
+    "book": 784605312,
+    "st3": 773529518,
+    "share_matching": 0.1245,
+    "off": {
+     "9901": -29119170,
+     "9710": 24015275,
+     "2110": 7163819,
+     "9793": 5053250,
+     "9060": 2010852,
+     "2815": 714049,
+     "9020": 548639,
+     "9030": 507541,
+     "2250": -314675,
+     "9790": 200000,
+     "9010": 179481,
+     "9070": 148897
+    }
+   }
+  }
  }
 ]

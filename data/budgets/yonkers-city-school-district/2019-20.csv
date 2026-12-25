@@ -1,0 +1,953 @@
+code,function,object,section,description,2019-20,2018-19,printed_change,page
+1010 B1600,1010,160,Board of Education,Non-Instructional Salaries (Board of Education),108319,107252,,37
+1010 B1750,1010,160,Board of Education,Non-Instr. Overtime (Board of Education),20000,20000,,37
+1010 B2300,1010,400,Board of Education,Contractual Expense-Purchased Services (Board of Education),160400,155400,,37
+1010 B2315,1010,400,Board of Education,Travel (Board of Education),1000,1500,,37
+1010 B2520,1010,450,Board of Education,Materials & Supplies (Board of Education),1600,1487,,37
+1320 B2300,1320,400,Auditing,Contractual Expense-Purchased Services (Board of Education),153600,154000,,37
+1240 B1500,1240,150,Chief school administrator,Cert Staff except Reg Teachers (Superintendent of Schools),265000,265000,,39
+1240 B1555,1240,150,Chief school administrator,Instruc. Sal.-Extra Pay (Superintendent of Schools),100000,100000,,39
+1240 B1600,1240,160,Chief school administrator,Non-Instructional Salaries (Superintendent of Schools),376103,480133,,39
+1240 B1750,1240,160,Chief school administrator,Non-Instr. Overtime (Superintendent of Schools),22500,30000,,39
+1240 B2300,1240,400,Chief school administrator,Contractual Expense-Purchased Services (Superintendent of Schools),33628,37013,,39
+1240 B2315,1240,400,Chief school administrator,Travel (Superintendent of Schools),5000,5000,,39
+1240 B2520,1240,450,Chief school administrator,Materials & Supplies (Superintendent of Schools),12000,15000,,39
+2110 B1600,2110,160,Teaching - Regular School,Non-Instructional Salaries (Superintendent of Schools),0,0,,39
+2110 B1750,2110,160,Teaching - Regular School,Non-Instr. Overtime (Superintendent of Schools),18000,83880,,39
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Superintendent of Schools),2300,5000,,39
+2010 B1600,2010,160,Curriculum Development and Supervision,Non-Instructional Salaries (Service Quality Management),287858,,,41
+2110 B1600,2110,160,Teaching - Regular School,Non-Instructional Salaries (Service Quality Management),87394,,,41
+2705 B1500,2805,150,Attendance - Regular School,"Cert Staff except Reg Teachers (Attendance, Service Quality Management)",287109,,,41
+2705 B1555,2805,150,Attendance - Regular School,"Instruc. Sal.-Extra Pay (Attendance, Service Quality Management)",31492,,,41
+2705 B1750,2805,160,Attendance - Regular School,"Non-Instr. Overtime (Attendance, Service Quality Management)",52327,,,41
+2705 B1600,2805,160,Attendance - Regular School,"Non-Instructional Salaries (Attendance, Service Quality Management)",307337,,,41
+2705 B2300,2805,400,Attendance - Regular School,"Contractual Expense-Purchased Services (Attendance, Service Quality Management)",319983,,,41
+2705 B2520,2805,450,Attendance - Regular School,"Materials & Supplies (Attendance, Service Quality Management)",5020,,,41
+2020 B1500,2020,150,Supervision - Regular School,"Cert Staff except Reg Teachers (Registration, Placement / Community Liaison)",140241,132461,,43
+2020 B1555,2020,150,Supervision - Regular School,"Instruc. Sal.-Extra Pay (Registration, Placement / Community Liaison)",14904,15300,,43
+2020 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (Registration, Placement / Community Liaison)",545803,581720,,43
+2020 B1750,2020,160,Supervision - Regular School,"Non-Instr. Overtime (Registration, Placement / Community Liaison)",62370,51000,,43
+2020 B1760,2020,160,Supervision - Regular School,"Non-Instr. Extra Pay (Registration, Placement / Community Liaison)",5580,5950,,43
+2020 B2300,2020,400,Supervision - Regular School,"Contractual Expense-Purchased Services (Registration, Placement / Community Liaison)",18982,18282,,43
+2020 B2520,2020,450,Supervision - Regular School,"Materials & Supplies (Registration, Placement / Community Liaison)",4800,5100,,43
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (School Security/Safety),162884,153303,,45
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, School Security/Safety)",269721,248915,,45
+2021 B1750,2020,160,Supervision - Regular School,"Non-Instr. Overtime (School Based Security, School Security/Safety)",67500,80000,,45
+2021 B2300,2020,400,Supervision - Regular School,"Contractual Expense-Purchased Services (School Based Security, School Security/Safety)",500,500,,45
+2021 B2520,2020,450,Supervision - Regular School,"Materials & Supplies (School Based Security, School Security/Safety)",10000,16235,,45
+2900 B2307,2855,400,Interscholastic Athletics - Regular School,"Transportation (Athletics & Extra Curricular, Transportation)",2006889,1324280,,47
+5510 B1600,5510,160,District Transportation Services,Non-Instructional Salaries (Transportation),833071,813498,,47
+5510 B1701,5510,160,District Transportation Services,Bus Monitors (Transportation),1668024,1680366,,47
+5510 B1750,5510,160,District Transportation Services,Non-Instr. Overtime (Transportation),81000,90000,,47
+5510 B2000,5510,200,District Transportation Services,Equipment (Transportation),0,3000,,47
+5510 B2300,5510,400,District Transportation Services,Contractual Expense-Purchased Services (Transportation),105295,55036,,47
+5510 B2520,5510,450,District Transportation Services,Materials & Supplies (Transportation),5080,2125,,47
+5511 B1701,5510,160,District Transportation Services,"Bus Monitors (Dist Trans Special Ed - Out of Dist, Transportation)",420000,394969,,47
+5512 B1701,5510,160,District Transportation Services,"Bus Monitors (Dist Trans Double Run, Transportation)",300000,277356,,47
+5513 B1701,5510,160,District Transportation Services,"Bus Monitors (Dist Trans - Regular - In Dist, Transportation)",1480000,1423184,,47
+5514 B1701,5510,160,District Transportation Services,"Bus Monitors (Dist Trans Special Ed - Double Run, Transportation)",45000,40338,,47
+5540 B2300,5540,400,Contract Transportation,Contractual Expense-Purchased Services (Transportation),1268807,1252632,,47
+5540 B2307,5540,400,Contract Transportation,Transportation,16638270,15759457,,47
+5541 B2307,5540,400,Contract Transportation,"Transportation (Contract Transportation - Charters, Transportation)",21967,21630,,47
+5542 B2300,5540,400,Contract Transportation,"Contractual Expense-Purchased Services (Contract Transportation - Regular, Transportation)",10000,389290,,47
+5542 B2307,5540,400,Contract Transportation,"Transportation (Contract Transportation - Regular, Transportation)",14591467,13937384,,47
+5551 B2307,5550,400,Public Transportation,"Transportation (Public Transportation - Regular, Transportation)",1000000,1000000,,47
+5581 B2590,5581,490,Transportation from BOCES,BOCES (Transportation),66480,21630,,47
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Facilities - Ops Admin),2698924,2432231,,49
+1620 B1750,1620,160,Operation of Plant,Non-Instr. Overtime (Facilities - Ops Admin),1545000,1700000,,49
+1620 B1790,1620,160,Operation of Plant,Student Trainees (Facilities - Ops Admin),0,0,,49
+1620 B2000,1620,200,Operation of Plant,Equipment (Facilities - Ops Admin),0,50000,,49
+1620 B2300,1620,400,Operation of Plant,Contractual Expense-Purchased Services (Facilities - Ops Admin),3000000,3749009,,49
+1620 B2520,1620,450,Operation of Plant,Materials & Supplies (Facilities - Ops Admin),1414788,1604601,,49
+1625 B1650,1621,160,Maintenance of Plant,"Non-Instr. Maintenance Sal. (Maintenance of Plant, Facilities - Ops Admin)",2504429,2405099,,49
+1625 B2316,1621,400,Maintenance of Plant,"Building Repairs (Maintenance of Plant, Facilities - Ops Admin)",1763300,2058300,,49
+1672 B1600,1670,160,Central Printing and Mailing,"Non-Instructional Salaries (Mail Room Services, Facilities - Ops Admin)",75605,71887,,49
+1672 B2522,1670,450,Central Printing and Mailing,"Postage (Mail Room Services, Facilities - Ops Admin)",200000,200000,,49
+1675 B1600,1670,160,Central Printing and Mailing,"Non-Instructional Salaries (Communication Services, Facilities - Ops Admin)",66947,62994,,49
+1680 B1500,1680,150,Central Data Processing,Cert Staff except Reg Teachers (Accountability and Data Support),0,0,,51
+1680 B1555,1680,150,Central Data Processing,Instruc. Sal.-Extra Pay (Accountability and Data Support),9000,13600,,51
+1680 B1600,1680,160,Central Data Processing,Non-Instructional Salaries (Accountability and Data Support),418061,511228,,51
+1680 B1750,1680,160,Central Data Processing,Non-Instr. Overtime (Accountability and Data Support),0,8075,,51
+1680 B2300,1680,400,Central Data Processing,Contractual Expense-Purchased Services (Accountability and Data Support),777779,786388,,51
+1680 B2315,1680,400,Central Data Processing,Travel (Accountability and Data Support),0,0,,51
+1680 B2520,1680,450,Central Data Processing,Materials & Supplies (Accountability and Data Support),1600,14500,,51
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Infrastructure Support),83093,78148,,53
+1620 B1750,1620,160,Operation of Plant,Non-Instr. Overtime (Infrastructure Support),27000,30000,,53
+1620 B2300,1620,400,Operation of Plant,Contractual Expense-Purchased Services (Infrastructure Support),13459,21615,,53
+1620 B2520,1620,450,Operation of Plant,Materials & Supplies (Infrastructure Support),6800,8500,,53
+1680 B1600,1680,160,Central Data Processing,Non-Instructional Salaries (Infrastructure Support),1622671,1564467,,53
+1680 B2000,1680,200,Central Data Processing,Equipment (Infrastructure Support),0,0,,53
+2070 B2300,2070,400,Inservice Training - Instruction,Contractual Expense-Purchased Services (Infrastructure Support),12600,14000,,53
+2630 B1600,2630,160,Computer Assisted Instruction,Non-Instructional Salaries (Infrastructure Support),291839,275553,,53
+2630 B1750,2630,160,Computer Assisted Instruction,Non-Instr. Overtime (Infrastructure Support),45000,50000,,53
+2630 B2000,2630,200,Computer Assisted Instruction,Equipment (Infrastructure Support),0,0,,53
+2630 B2020,2630,200,Computer Assisted Instruction,Equipment - CAI (Infrastructure Support),0,0,,53
+2630 B2300,2630,400,Computer Assisted Instruction,Contractual Expense-Purchased Services (Infrastructure Support),290775,391850,,53
+2630 B2520,2630,450,Computer Assisted Instruction,Materials & Supplies (Infrastructure Support),34000,42500,,53
+2631 B2020,2630,200,Computer Assisted Instruction,"Equipment - CAI (Computer Assisted Instrtn NonPub, Infrastructure Support)",0,0,,53
+2010 B1500,2010,150,Curriculum Development and Supervision,Cert Staff except Reg Teachers (Deputy Superintendent),66640,195433,,55
+2010 B1600,2010,160,Curriculum Development and Supervision,Non-Instructional Salaries (Deputy Superintendent),274474,205999,,55
+2010 B1750,2010,160,Curriculum Development and Supervision,Non-Instr. Overtime (Deputy Superintendent),4500,0,,55
+2010 B2300,2010,400,Curriculum Development and Supervision,Contractual Expense-Purchased Services (Deputy Superintendent),2070,2000,,55
+2010 B2315,2010,400,Curriculum Development and Supervision,Travel (Deputy Superintendent),0,1000,,55
+2010 B2520,2010,450,Curriculum Development and Supervision,Materials & Supplies (Deputy Superintendent),160,425,,55
+2110 B1790,2110,160,Teaching - Regular School,Student Trainees (Deputy Superintendent),40000,40000,,55
+2110 B2000,2110,200,Teaching - Regular School,Equipment (Deputy Superintendent),0,0,,55
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Deputy Superintendent),176000,250000,,55
+2110 B2580,2110,480,Teaching - Regular School,Textbooks (Deputy Superintendent),0,0,,55
+2116 B1555,2110,150,Teaching - Regular School,"Instruc. Sal.-Extra Pay (Reserve Accounts, Deputy Superintendent)",9000,9035,,55
+2116 B1750,2110,160,Teaching - Regular School,"Non-Instr. Overtime (Reserve Accounts, Deputy Superintendent)",9000,0,,55
+2116 B2300,2110,400,Teaching - Regular School,"Contractual Expense-Purchased Services (Reserve Accounts, Deputy Superintendent)",4500,0,,55
+2116 B2520,2110,450,Teaching - Regular School,"Materials & Supplies (Reserve Accounts, Deputy Superintendent)",1600,2423,,55
+2705 B1500,2805,150,Attendance - Regular School,"Cert Staff except Reg Teachers (Attendance, Deputy Superintendent)",0,274344,,55
+2705 B1555,2805,150,Attendance - Regular School,"Instruc. Sal.-Extra Pay (Attendance, Deputy Superintendent)",0,20000,,55
+2705 B1600,2805,160,Attendance - Regular School,"Non-Instructional Salaries (Attendance, Deputy Superintendent)",0,264957,,55
+2705 B1750,2805,160,Attendance - Regular School,"Non-Instr. Overtime (Attendance, Deputy Superintendent)",0,20000,,55
+2705 B2300,2805,400,Attendance - Regular School,"Contractual Expense-Purchased Services (Attendance, Deputy Superintendent)",0,308587,,55
+2705 B2520,2805,450,Attendance - Regular School,"Materials & Supplies (Attendance, Deputy Superintendent)",0,1275,,55
+2280 B1555,2280,150,Occupational Education,Instruc. Sal.-Extra Pay (Occupational Education),7200,10000,,57
+2280 B1750,2280,160,Occupational Education,Non-Instr. Overtime (Occupational Education),2772,3080,,57
+2280 B2300,2280,400,Occupational Education,Contractual Expense-Purchased Services (Occupational Education),39150,38000,,57
+2280 B2315,2280,400,Occupational Education,Travel (Occupational Education),0,0,,57
+2280 B2520,2280,450,Occupational Education,Materials & Supplies (Occupational Education),29572,44200,,57
+2280 B2580,2280,480,Occupational Education,Textbooks (Occupational Education),0,0,,57
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (District Guidance),204696,197089,,59
+2810 B1555,2810,150,Guidance - Regular School,Instruc. Sal.-Extra Pay (District Guidance),57240,44355,,59
+2810 B1600,2810,160,Guidance - Regular School,Non-Instructional Salaries (District Guidance),83093,78148,,59
+2810 B1760,2810,160,Guidance - Regular School,Non-Instr. Extra Pay (District Guidance),1710,3200,,59
+2810 B2300,2810,400,Guidance - Regular School,Contractual Expense-Purchased Services (District Guidance),14950,14950,,59
+2810 B2315,2810,400,Guidance - Regular School,Travel (District Guidance),0,0,,59
+2810 B2520,2810,450,Guidance - Regular School,Materials & Supplies (District Guidance),167722,152298,,59
+2060 B1555,2060,150,"Research, Planning, and Evaluation",Instruc. Sal.-Extra Pay (Research and Evaluation),42300,55500,,61
+2060 B1600,2060,160,"Research, Planning, and Evaluation",Non-Instructional Salaries (Research and Evaluation),542794,558912,,61
+2060 B1750,2060,160,"Research, Planning, and Evaluation",Non-Instr. Overtime (Research and Evaluation),12150,21200,,61
+2060 B2300,2060,400,"Research, Planning, and Evaluation",Contractual Expense-Purchased Services (Research and Evaluation),380591,404759,,61
+2060 B2315,2060,400,"Research, Planning, and Evaluation",Travel (Research and Evaluation),0,0,,61
+2060 B2520,2060,450,"Research, Planning, and Evaluation",Materials & Supplies (Research and Evaluation),11600,0,,61
+2900 B1500,2855,150,Interscholastic Athletics - Regular School,"Cert Staff except Reg Teachers (Athletics & Extra Curricular, Health / Phys Ed Interscholastic)",349992,345533,,63
+2900 B1555,2855,150,Interscholastic Athletics - Regular School,"Instruc. Sal.-Extra Pay (Athletics & Extra Curricular, Health / Phys Ed Interscholastic)",126537,138528,,63
+2900 B1556,2855,150,Interscholastic Athletics - Regular School,"Instruc. Sal.-Athletics (Athletics & Extra Curricular, Health / Phys Ed Interscholastic)",735192,613699,,63
+2900 B1600,2855,160,Interscholastic Athletics - Regular School,"Non-Instructional Salaries (Athletics & Extra Curricular, Health / Phys Ed Interscholastic)",180079,162821,,63
+2900 B1750,2855,160,Interscholastic Athletics - Regular School,"Non-Instr. Overtime (Athletics & Extra Curricular, Health / Phys Ed Interscholastic)",252631,238538,,63
+2900 B2000,2855,200,Interscholastic Athletics - Regular School,"Equipment (Athletics & Extra Curricular, Health / Phys Ed Interscholastic)",0,0,,63
+2900 B2300,2855,400,Interscholastic Athletics - Regular School,"Contractual Expense-Purchased Services (Athletics & Extra Curricular, Health / Phys Ed Interscholastic)",296989,296925,,63
+2900 B2315,2855,400,Interscholastic Athletics - Regular School,"Travel (Athletics & Extra Curricular, Health / Phys Ed Interscholastic)",0,0,,63
+2900 B2520,2855,450,Interscholastic Athletics - Regular School,"Materials & Supplies (Athletics & Extra Curricular, Health / Phys Ed Interscholastic)",267611,270950,,63
+2900 B2590,2855,490,Interscholastic Athletics - Regular School,"BOCES (Athletics & Extra Curricular, Health / Phys Ed Interscholastic)",347042,315554,,63
+2010 B1500,2010,150,Curriculum Development and Supervision,Cert Staff except Reg Teachers (Division of Teaching and Learning),156985,233332,,65
+2010 B1600,2010,160,Curriculum Development and Supervision,Non-Instructional Salaries (Division of Teaching and Learning),261094,250880,,65
+2027 B1500,2010,150,Curriculum Development and Supervision,"Cert Staff except Reg Teachers (Sch Program Improvement, Division of Teaching and Learning)",90774,94676,,65
+2070 B1555,2070,150,Inservice Training - Instruction,Instruc. Sal.-Extra Pay (Division of Teaching and Learning),69060,0,,65
+2070 B2300,2070,400,Inservice Training - Instruction,Contractual Expense-Purchased Services (Division of Teaching and Learning),18000,13000,,65
+2070 B2520,2070,450,Inservice Training - Instruction,Materials & Supplies (Division of Teaching and Learning),400,850,,65
+2110 B1500,2110,150,Teaching - Regular School,Cert Staff except Reg Teachers (Division of Teaching and Learning),356628,425037,,65
+2110 B1555,2110,150,Teaching - Regular School,Instruc. Sal.-Extra Pay (Division of Teaching and Learning),64600,173600,,65
+2110 B1600,2110,160,Teaching - Regular School,Non-Instructional Salaries (Division of Teaching and Learning),108205,95341,,65
+2110 B1750,2110,160,Teaching - Regular School,Non-Instr. Overtime (Division of Teaching and Learning),6000,34000,,65
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Division of Teaching and Learning),3200,9600,,65
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Division of Teaching and Learning),2000,15000,,65
+2141 B1555,2110,150,Teaching - Regular School,"Instruc. Sal.-Extra Pay (Gifted and Talented, Division of Teaching and Learning)",17280,15000,,65
+2141 B1750,2110,160,Teaching - Regular School,"Non-Instr. Overtime (Gifted and Talented, Division of Teaching and Learning)",900,1000,,65
+2141 B2300,2110,400,Teaching - Regular School,"Contractual Expense-Purchased Services (Gifted and Talented, Division of Teaching and Learning)",273000,273000,,65
+2141 B2520,2110,450,Teaching - Regular School,"Materials & Supplies (Gifted and Talented, Division of Teaching and Learning)",2400,3000,,65
+2180 B1500,2259,150,Programs for ELL,"Cert Staff except Reg Teachers (Language Other Than English, Division of Teaching and Learning)",152945,145184,,65
+2180 B1555,2259,150,Programs for ELL,"Instruc. Sal.-Extra Pay (Language Other Than English, Division of Teaching and Learning)",45000,50000,,65
+2180 B1600,2259,160,Programs for ELL,"Non-Instructional Salaries (Language Other Than English, Division of Teaching and Learning)",62300,59236,,65
+2180 B1760,2259,160,Programs for ELL,"Non-Instr. Extra Pay (Language Other Than English, Division of Teaching and Learning)",5850,6500,,65
+2180 B2300,2259,400,Programs for ELL,"Contractual Expense-Purchased Services (Language Other Than English, Division of Teaching and Learning)",5850,6500,,65
+2180 B2520,2259,450,Programs for ELL,"Materials & Supplies (Language Other Than English, Division of Teaching and Learning)",4000,6375,,65
+2181 B1555,2259,150,Programs for ELL,"Instruc. Sal.-Extra Pay (International School, Division of Teaching and Learning)",30024,33360,,65
+2181 B2300,2259,400,Programs for ELL,"Contractual Expense-Purchased Services (International School, Division of Teaching and Learning)",89732,172045,,65
+2183 B1555,2110,150,Teaching - Regular School,"Instruc. Sal.-Extra Pay (Curric Align - Classroom Materials, Division of Teaching and Learning)",147500,263000,,65
+2183 B1750,2110,160,Teaching - Regular School,"Non-Instr. Overtime (Curric Align - Classroom Materials, Division of Teaching and Learning)",6940,30000,,65
+2183 B2300,2110,400,Teaching - Regular School,"Contractual Expense-Purchased Services (Curric Align - Classroom Materials, Division of Teaching and Learning)",4500,5000,,65
+2183 B2315,2110,400,Teaching - Regular School,"Travel (Curric Align - Classroom Materials, Division of Teaching and Learning)",0,2000,,65
+2183 B2520,2110,450,Teaching - Regular School,"Materials & Supplies (Curric Align - Classroom Materials, Division of Teaching and Learning)",20000,25000,,65
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Division of Teaching and Learning),72711,72467,,65
+2610 B1555,2610,150,School Library and Audiovisual,Instruc. Sal.-Extra Pay (Division of Teaching and Learning),1350,1500,,65
+2610 B1600,2610,160,School Library and Audiovisual,Non-Instructional Salaries (Division of Teaching and Learning),78138,74294,,65
+2610 B1750,2610,160,School Library and Audiovisual,Non-Instr. Overtime (Division of Teaching and Learning),810,900,,65
+2610 B2000,2610,200,School Library and Audiovisual,Equipment (Division of Teaching and Learning),0,0,,65
+2610 B2300,2610,400,School Library and Audiovisual,Contractual Expense-Purchased Services (Division of Teaching and Learning),1013,1125,,65
+2610 B2520,2610,450,School Library and Audiovisual,Materials & Supplies (Division of Teaching and Learning),4080,5100,,65
+2610 B2530,2610,460,School Library and Audiovisual,Library Books (Division of Teaching and Learning),0,0,,65
+2618 B2530,2610,460,School Library and Audiovisual,"Library Books (Schl Library & AV - Digital, Division of Teaching and Learning)",0,0,,65
+2117 B1555,2110,150,Teaching - Regular School,"Instruc. Sal.-Extra Pay (Arts Education, Arts Education)",13019,14398,,67
+2117 B1760,2110,160,Teaching - Regular School,"Non-Instr. Extra Pay (Arts Education, Arts Education)",1879,2400,,67
+2117 B2300,2110,400,Teaching - Regular School,"Contractual Expense-Purchased Services (Arts Education, Arts Education)",54207,44887,,67
+2117 B2315,2110,400,Teaching - Regular School,"Travel (Arts Education, Arts Education)",0,6324,,67
+2117 B2520,2110,450,Teaching - Regular School,"Materials & Supplies (Arts Education, Arts Education)",14000,14025,,67
+1681 B1555,1680,150,Central Data Processing,"Instruc. Sal.-Extra Pay (Student Information Systems, Data Management)",0,5000,,69
+1681 B1600,1680,160,Central Data Processing,"Non-Instructional Salaries (Student Information Systems, Data Management)",305880,545042,,69
+1681 B1750,1680,160,Central Data Processing,"Non-Instr. Overtime (Student Information Systems, Data Management)",900,1000,,69
+1681 B2300,1680,400,Central Data Processing,"Contractual Expense-Purchased Services (Student Information Systems, Data Management)",178755,192241,,69
+1681 B2315,1680,400,Central Data Processing,"Travel (Student Information Systems, Data Management)",0,0,,69
+1681 B2520,1680,450,Central Data Processing,"Materials & Supplies (Student Information Systems, Data Management)",5101,6376,,69
+2705 B1500,2805,150,Attendance - Regular School,"Cert Staff except Reg Teachers (Attendance, Data Management)",0,0,,69
+2705 B1555,2805,150,Attendance - Regular School,"Instruc. Sal.-Extra Pay (Attendance, Data Management)",0,0,,69
+2705 B1600,2805,160,Attendance - Regular School,"Non-Instructional Salaries (Attendance, Data Management)",0,0,,69
+2705 B1750,2805,160,Attendance - Regular School,"Non-Instr. Overtime (Attendance, Data Management)",0,0,,69
+2705 B2300,2805,400,Attendance - Regular School,"Contractual Expense-Purchased Services (Attendance, Data Management)",0,0,,69
+2705 B2520,2805,450,Attendance - Regular School,"Materials & Supplies (Attendance, Data Management)",0,0,,69
+2010 B1500,2010,150,Curriculum Development and Supervision,Cert Staff except Reg Teachers (Pupil Support Services),126690,127203,,71
+2010 B1600,2010,160,Curriculum Development and Supervision,Non-Instructional Salaries (Pupil Support Services),742298,686696,,71
+2010 B1750,2010,160,Curriculum Development and Supervision,Non-Instr. Overtime (Pupil Support Services),8921,9408,,71
+2010 B2520,2010,450,Curriculum Development and Supervision,Materials & Supplies (Pupil Support Services),3514,2550,,71
+2141 B1555,2110,150,Teaching - Regular School,"Instruc. Sal.-Extra Pay (Gifted and Talented, Pupil Support Services)",164171,180676,,71
+2141 B1750,2110,160,Teaching - Regular School,"Non-Instr. Overtime (Gifted and Talented, Pupil Support Services)",24197,24654,,71
+2141 B2300,2110,400,Teaching - Regular School,"Contractual Expense-Purchased Services (Gifted and Talented, Pupil Support Services)",4950,6000,,71
+2141 B2520,2110,450,Teaching - Regular School,"Materials & Supplies (Gifted and Talented, Pupil Support Services)",6000,6375,,71
+2251 B1555,2250,150,Program for Students with Disabilities - School Age-School Year,"Instruc. Sal.-Extra Pay (Home & Hospital, Pupil Support Services)",1045998,1150000,,71
+2251 B2300,2250,400,Program for Students with Disabilities - School Age-School Year,"Contractual Expense-Purchased Services (Home & Hospital, Pupil Support Services)",174393,313650,,71
+2251 B2590,2250,490,Program for Students with Disabilities - School Age-School Year,"BOCES (Home & Hospital, Pupil Support Services)",252927,240000,,71
+2830 B1555,2815,150,Health Services - Regular School,"Instruc. Sal.-Extra Pay (Health Services, Pupil Support Services)",25151,29300,,71
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Pupil Support Services)",820260,784265,,71
+2830 B1760,2815,160,Health Services - Regular School,"Non-Instr. Extra Pay (Health Services, Pupil Support Services)",144900,161000,,71
+2830 B2300,2815,400,Health Services - Regular School,"Contractual Expense-Purchased Services (Health Services, Pupil Support Services)",173173,26980,,71
+2830 B2312,2815,400,Health Services - Regular School,"Health Services (Health Services, Pupil Support Services)",1787900,1748517,,71
+2830 B2520,2815,450,Health Services - Regular School,"Materials & Supplies (Health Services, Pupil Support Services)",52900,38507,,71
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Pupil Support Services)",660815,533190,,71
+2870 B1555,2820,150,Psychological Services - Regular School,"Instruc. Sal.-Extra Pay (Psychological Services, Pupil Support Services)",264060,228100,,71
+2870 B2300,2820,400,Psychological Services - Regular School,"Contractual Expense-Purchased Services (Psychological Services, Pupil Support Services)",328617,371130,,71
+2870 B2520,2820,450,Psychological Services - Regular School,"Materials & Supplies (Psychological Services, Pupil Support Services)",38185,45458,,71
+2118 B1555,2110,150,Teaching - Regular School,"Instruc. Sal.-Extra Pay (Summer School, Special Education)",258840,230000,,73
+2118 B1760,2110,160,Teaching - Regular School,"Non-Instr. Extra Pay (Summer School, Special Education)",30060,32000,,73
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Special Education),2909286,4131349,,73
+2250 B1555,2250,150,Program for Students with Disabilities - School Age-School Year,Instruc. Sal.-Extra Pay (Special Education),270000,250000,,73
+2250 B1600,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instructional Salaries (Special Education),628294,582148,,73
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Special Education),67024,158721,,73
+2250 B1760,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Extra Pay (Special Education),13500,20000,,73
+2250 B2000,2250,200,Program for Students with Disabilities - School Age-School Year,Equipment (Special Education),0,15000,,73
+2250 B2300,2250,400,Program for Students with Disabilities - School Age-School Year,Contractual Expense-Purchased Services (Special Education),5351579,4970146,,73
+2250 B2520,2250,450,Program for Students with Disabilities - School Age-School Year,Materials & Supplies (Special Education),112800,63344,,73
+2252 B1555,2250,150,Program for Students with Disabilities - School Age-School Year,"Instruc. Sal.-Extra Pay (Comm on Special Education, Special Education)",385056,95000,,73
+2252 B1760,2250,160,Program for Students with Disabilities - School Age-School Year,"Non-Instr. Extra Pay (Comm on Special Education, Special Education)",27000,29000,,73
+2252 B2300,2250,400,Program for Students with Disabilities - School Age-School Year,"Contractual Expense-Purchased Services (Comm on Special Education, Special Education)",122812,91357,,73
+2252 B2315,2250,400,Program for Students with Disabilities - School Age-School Year,"Travel (Comm on Special Education, Special Education)",0,0,,73
+2252 B2520,2250,450,Program for Students with Disabilities - School Age-School Year,"Materials & Supplies (Comm on Special Education, Special Education)",12000,9393,,73
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Special Education)",749963,751465,,73
+9010 B2800,9010,800,State Retirement,Employee Benefits (Special Education),,0,,73
+9030 B2800,9030,800,Social Security,Employee Benefits (Special Education),,0,,73
+9045 B2800,9045,800,Life Insurance,Employee Benefits (Special Education),,0,,73
+9060 B2800,9060,800,"Hospital, Medical, and Dental Insurance",Employee Benefits (Special Education),,0,,73
+2010 B1500,2010,150,Curriculum Development and Supervision,Cert Staff except Reg Teachers (Secondary Administration),185900,190562,,75
+2010 B1600,2010,160,Curriculum Development and Supervision,Non-Instructional Salaries (Secondary Administration),73065,63210,,75
+2010 B1750,2010,160,Curriculum Development and Supervision,Non-Instr. Overtime (Secondary Administration),3825,4250,,75
+2010 B2300,2010,400,Curriculum Development and Supervision,Contractual Expense-Purchased Services (Secondary Administration),765,850,,75
+2010 B2315,2010,400,Curriculum Development and Supervision,Travel (Secondary Administration),0,760,,75
+2010 B2520,2010,450,Curriculum Development and Supervision,Materials & Supplies (Secondary Administration),408,510,,75
+2010 B2590,2010,490,Curriculum Development and Supervision,BOCES (Secondary Administration),850,850,,75
+2070 B1555,2070,150,Inservice Training - Instruction,Instruc. Sal.-Extra Pay (Secondary Administration),37109,23916,,75
+2070 B2300,2070,400,Inservice Training - Instruction,Contractual Expense-Purchased Services (Secondary Administration),11408,12675,,75
+2070 B2520,2070,450,Inservice Training - Instruction,Materials & Supplies (Secondary Administration),160,255,,75
+2110 B1555,2110,150,Teaching - Regular School,Instruc. Sal.-Extra Pay (Secondary Administration),4230,2975,,75
+2110 B1556,2110,150,Teaching - Regular School,Instruc. Sal.-Athletics (Secondary Administration),101938,156140,,75
+2110 B1750,2110,160,Teaching - Regular School,Non-Instr. Overtime (Secondary Administration),0,3400,,75
+2110 B1760,2110,160,Teaching - Regular School,Non-Instr. Extra Pay (Secondary Administration),23130,25895,,75
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Secondary Administration),78000,63300,,75
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Secondary Administration),1200,2125,,75
+2251 B1555,2250,150,Program for Students with Disabilities - School Age-School Year,"Instruc. Sal.-Extra Pay (Home & Hospital, Secondary Administration)",112500,144616,,75
+2331 B1555,2330,150,Teaching - Special Schools,"Instruc. Sal.-Extra Pay (Evening High School, Secondary Administration)",316800,346800,,75
+2331 B1760,2330,160,Teaching - Special Schools,"Non-Instr. Extra Pay (Evening High School, Secondary Administration)",81000,86275,,75
+2705 B1750,2805,160,Attendance - Regular School,"Non-Instr. Overtime (Attendance, Secondary Administration)",16317,14540,,75
+2010 B1500,2010,150,Curriculum Development and Supervision,Cert Staff except Reg Teachers (Elementary Administration),177500,182191,,77
+2010 B1600,2010,160,Curriculum Development and Supervision,Non-Instructional Salaries (Elementary Administration),78138,73912,,77
+2010 B1750,2010,160,Curriculum Development and Supervision,Non-Instr. Overtime (Elementary Administration),6885,7650,,77
+2010 B2300,2010,400,Curriculum Development and Supervision,Contractual Expense-Purchased Services (Elementary Administration),450,850,,77
+2010 B2315,2010,400,Curriculum Development and Supervision,Travel (Elementary Administration),0,850,,77
+2010 B2520,2010,450,Curriculum Development and Supervision,Materials & Supplies (Elementary Administration),400,510,,77
+2010 B2590,2010,490,Curriculum Development and Supervision,BOCES (Elementary Administration),0,850,,77
+2070 B1555,2070,150,Inservice Training - Instruction,Instruc. Sal.-Extra Pay (Elementary Administration),4500,8500,,77
+2070 B1750,2070,160,Inservice Training - Instruction,Non-Instr. Overtime (Elementary Administration),225,425,,77
+2070 B2300,2070,400,Inservice Training - Instruction,Contractual Expense-Purchased Services (Elementary Administration),4500,3400,,77
+2070 B2520,2070,450,Inservice Training - Instruction,Materials & Supplies (Elementary Administration),3200,10000,,77
+2110 B1556,2110,150,Teaching - Regular School,Instruc. Sal.-Athletics (Elementary Administration),48846,60616,,77
+2110 B1760,2110,160,Teaching - Regular School,Non-Instr. Extra Pay (Elementary Administration),32580,38250,,77
+2510 B1000,2110,100,Teaching - Regular School,"Instruc. Salary Pre-K (NYS Teaching Pre-K, Elementary Administration)",6022480,2622321,,77
+2510 B1500,2110,150,Teaching - Regular School,"Cert Staff except Reg Teachers (NYS Teaching Pre-K, Elementary Administration)",407369,107043,,77
+2510 B1555,2110,150,Teaching - Regular School,"Instruc. Sal.-Extra Pay (NYS Teaching Pre-K, Elementary Administration)",35911,10000,,77
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, Elementary Administration)",664254,,,77
+2510 B1760,2110,160,Teaching - Regular School,"Non-Instr. Extra Pay (NYS Teaching Pre-K, Elementary Administration)",5000,5000,,77
+2510 B2300,2110,400,Teaching - Regular School,"Contractual Expense-Purchased Services (NYS Teaching Pre-K, Elementary Administration)",1720000,426938,,77
+2510 B2315,2110,400,Teaching - Regular School,"Travel (NYS Teaching Pre-K, Elementary Administration)",2000,0,,77
+2510 B2520,2110,450,Teaching - Regular School,"Materials & Supplies (NYS Teaching Pre-K, Elementary Administration)",7820,36860,,77
+2705 B1750,2805,160,Attendance - Regular School,"Non-Instr. Overtime (Attendance, Elementary Administration)",45198,34000,,77
+9010 B2800,9010,800,State Retirement,Employee Benefits (Elementary Administration),,0,,77
+9020 B2800,9020,800,Teachers' Retirement,Employee Benefits (Elementary Administration),,0,,77
+9030 B2800,9030,800,Social Security,Employee Benefits (Elementary Administration),,0,,77
+9045 B2800,9045,800,Life Insurance,Employee Benefits (Elementary Administration),,0,,77
+9060 B2800,9060,800,"Hospital, Medical, and Dental Insurance",Employee Benefits (Elementary Administration),,0,,77
+9070 B2800,9070,800,Union Welfare Benefits,Employee Benefits (Elementary Administration),,0,,77
+9010 B2800,9010,800,State Retirement,Employee Benefits,11533271,11306223,,79
+9020 B2800,9020,800,Teachers' Retirement,Employee Benefits,24603092,27923250,,79
+9030 B2800,9030,800,Social Security,Employee Benefits,23628186,22520690,,79
+9045 B2800,9045,800,Life Insurance,Employee Benefits,66872,69133,,79
+9050 B2800,9050,800,Unemployment Insurance,Employee Benefits,81000,50000,,79
+9060 B2800,9060,800,"Hospital, Medical, and Dental Insurance",Employee Benefits,97619375,95963005,,79
+9070 B2800,9070,800,Union Welfare Benefits,Employee Benefits,4438844,4282916,,79
+9080 B2800,9089,800,Other Employee Benefits,"Employee Benefits (Administration - 403b, Employee Benefits)",2760,3012,,79
+2010 B1555,2010,150,Curriculum Development and Supervision,Instruc. Sal.-Extra Pay (Salary Related),252322,269575,,81
+2010 B1750,2010,160,Curriculum Development and Supervision,Non-Instr. Overtime (Salary Related),302695,322524,,81
+2020 B1660,2020,160,Supervision - Regular School,Non-Instr. Sal.-Vac. Pay (Salary Related),379725,364140,,81
+2110 B1550,2110,150,Teaching - Regular School,Teacher Aid Support (Salary Related),1147000,1147000,,81
+2110 B1555,2110,150,Teaching - Regular School,Instruc. Sal.-Extra Pay (Salary Related),632541,403338,,81
+2110 B1590,2110,140,Teaching - Regular School,Substitute Teachers (Salary Related),3803880,3953880,,81
+2110 B1670,2110,160,Teaching - Regular School,Non-Instr. Sal.-Sub. Pay (Salary Related),77426,74248,,81
+2110 B1760,2110,160,Teaching - Regular School,Non-Instr. Extra Pay (Salary Related),146465,156060,,81
+1620 B2314,1620,400,Operation of Plant,Fuel Oil (District Wide Instructional Support Services),3433350,3520000,,83
+1620 B2317,1620,400,Operation of Plant,Electricity (District Wide Instructional Support Services),3723000,3469000,,83
+1620 B2318,1620,400,Operation of Plant,Gas (District Wide Instructional Support Services),618236,523425,,83
+1620 B2319,1620,400,Operation of Plant,Telephone (District Wide Instructional Support Services),674750,663711,,83
+1910 B2310,1910,400,Unallocated Insurance,Contractual-Insurance (District Wide Instructional Support Services),1122751,1048646,,83
+2010 B2315,2010,400,Curriculum Development and Supervision,Travel (District Wide Instructional Support Services),30000,30000,,83
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (District Wide Instructional Support Services),581433,555634,,83
+2110 B2550,2110,471,Teaching - Regular School,Tuition - Foster (District Wide Instructional Support Services),3128298,3007979,,83
+2110 B2570,2110,473,Teaching - Regular School,Payments To Charter Schools (District Wide Instructional Support Services),13358193,11091923,,83
+2110 B2580,2110,480,Teaching - Regular School,Textbooks (District Wide Instructional Support Services),0,0,,83
+2184 B2300,2110,400,Teaching - Regular School,"Contractual Expense-Purchased Services (District Wide Copiers, District Wide Instructional Support Services)",982553,940031,,83
+2184 B2520,2110,450,Teaching - Regular School,"Materials & Supplies (District Wide Copiers, District Wide Instructional Support Services)",350000,305500,,83
+2250 B2551,2250,471,Program for Students with Disabilities - School Age-School Year,"Tuition-Special Ed, Public-NYS (District Wide Instructional Support Services)",4171377,3298087,,83
+2250 B2552,2250,471,Program for Students with Disabilities - School Age-School Year,"Special Ed Related Svc, Public (District Wide Instructional Support Services)",380000,200000,,83
+2250 B2560,2250,472,Program for Students with Disabilities - School Age-School Year,"Tuition-Special Ed, Other (District Wide Instructional Support Services)",16673069,15455310,,83
+2250 B2561,2250,472,Program for Students with Disabilities - School Age-School Year,Local Share Residential Cost (District Wide Instructional Support Services),1106239,1095287,,83
+2250 B2590,2250,490,Program for Students with Disabilities - School Age-School Year,BOCES (District Wide Instructional Support Services),14215915,13279447,,83
+2630 B2540,2630,460,Computer Assisted Instruction,Computer Software (District Wide Instructional Support Services),0,0,,83
+2631 B2540,2630,460,Computer Assisted Instruction,"Computer Software (Computer Assisted Instrtn NonPub, District Wide Instructional Support Services)",0,0,,83
+9720 B2600,9710,600,Serial Bonds - Other,"Debt Service - Principal (Debt Service, Interfund Transfers)",12463654,21068504,,85
+9720 B2700,9710,700,Serial Bonds - Other,"Debt Service - Interest (Debt Service, Interfund Transfers)",4550179,5486455,,85
+9790 B2600,9790,600,Other Debt- State Loan,Debt Service - Principal (Interfund Transfers),200000,200000,,85
+9792 B2600,9785,600,Installment Purchase Debt - Other,"Debt Service - Principal (Other Debt - ESCO, Interfund Transfers)",1378339,1320596,,85
+9792 B2700,9785,700,Installment Purchase Debt - Other,"Debt Service - Interest (Other Debt - ESCO, Interfund Transfers)",237454,277859,,85
+9793 B2600,9793,600,Other Debt - Deficit Financing,Debt Service - Principal (Interfund Transfers),3891000,3300000,,85
+9793 B2700,9793,700,Other Debt - Deficit Financing,Debt Service - Interest (Interfund Transfers),1314780,1347790,,85
+9903 B2950,9901,930,Transfer to Debt Service Fund for Other Than School Construction,"Transfer to School Lunch (Transfer to School Lunch Fund, Interfund Transfers)",,350000,,85
+9904 B2960,9901,950,Transfer to Debt Service Fund for Other Than School Construction,"Transfer to Special Aid Fund (Summer) (Transfer to Special Aid Fund, Interfund Transfers)",1495200,1495200,,85
+9991 B2044,9991,400,Payment to Escrow Agent,Debt Service - Bond Fees (Interfund Transfers),,0,,85
+9991 B2309,9991,600,Payment to Escrow Agent,Debt Service - Advance Refunding Bonds (Interfund Transfers),,0,,85
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (P. S. # 5),260065,236058,,87
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (P. S. # 5),362750,347293,,87
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (P. S. # 5),88734,96210,,87
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, P. S. # 5)",46230,60846,,87
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (P. S. # 5),195914,183390,,87
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (P. S. # 5),2375792,2264175,,87
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (P. S. # 5),757535,723978,,87
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (P. S. # 5),219444,210362,,87
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (P. S. # 5),918,1500,,87
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (P. S. # 5),6055,7421,,87
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, P. S. # 5)",148992,139266,,87
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (P. S. # 5),963515,960728,,87
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (P. S. # 5),188982,216701,,87
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, P. S. # 5)",20258,18207,,87
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (P. S. # 5),0,28271,,87
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, P. S. # 5)",54124,52122,,87
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, P. S. # 5)",18508,17028,,87
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (William Boyce Thompson),337216,332328,,89
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (William Boyce Thompson),352766,337012,,89
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (William Boyce Thompson),114428,108749,,89
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, William Boyce Thompson)",65344,62102,,89
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (William Boyce Thompson),60466,41997,,89
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (William Boyce Thompson),3036675,2869119,,89
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (William Boyce Thompson),222485,186339,,89
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (William Boyce Thompson),459,750,,89
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (William Boyce Thompson),5150,6311,,89
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, William Boyce Thompson)",150079,144501,,89
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (William Boyce Thompson),1490532,1482601,,89
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (William Boyce Thompson),133324,115267,,89
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, William Boyce Thompson)",86682,82380,,89
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, William Boyce Thompson)",58568,57227,,89
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, William Boyce Thompson)",58718,56535,,89
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (DiChiaro School),206650,180095,,91
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (DiChiaro School),337153,316161,,91
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (DiChiaro School),120370,114398,,91
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, DiChiaro School)",49952,45716,,91
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (DiChiaro School),138095,274315,,91
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (DiChiaro School),2743895,2645298,,91
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (DiChiaro School),215342,203739,,91
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (DiChiaro School),270163,258972,,91
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (DiChiaro School),459,750,,91
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (DiChiaro School),5410,6630,,91
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, DiChiaro School)",30233,29110,,91
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (DiChiaro School),1208940,1145487,,91
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (DiChiaro School),112010,101611,,91
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, DiChiaro School)",22369,19536,,91
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, DiChiaro School)",93411,86323,,91
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, DiChiaro School)",49553,56398,,91
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, DiChiaro School)",18508,28691,,91
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (P. S. # 9),202312,192654,,93
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (P. S. # 9),172267,162450,,93
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (P. S. # 9),108789,99980,,93
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, P. S. # 9)",54459,50752,,93
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (P. S. # 9),2250628,2210667,,93
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (P. S. # 9),259280,254360,,93
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (P. S. # 9),459,750,,93
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (P. S. # 9),2464,3020,,93
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (P. S. # 9),634700,621631,,93
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (P. S. # 9),171597,178429,,93
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, P. S. # 9)",20258,18207,,93
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, P. S. # 9)",0,0,,93
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, P. S. # 9)",48551,50592,,93
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, P. S. # 9)",35371,32466,,93
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Thomas Cornell Academy),195528,180794,,95
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Thomas Cornell Academy),192397,181438,,95
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Thomas Cornell Academy),120129,108584,,95
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Thomas Cornell Academy)",0,0,,95
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (Thomas Cornell Academy),439123,0,,95
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Thomas Cornell Academy),1936632,1908893,,95
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Thomas Cornell Academy),211699,195922,,95
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Thomas Cornell Academy),459,750,,95
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Thomas Cornell Academy),2411,2955,,95
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Thomas Cornell Academy),84979,212349,,95
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Thomas Cornell Academy),64457,57587,,95
+2510 B1000,2110,100,Teaching - Regular School,"Instruc. Salary Pre-K (NYS Teaching Pre-K, Thomas Cornell Academy)",0,80184,,95
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, Thomas Cornell Academy)",18862,16723,,95
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Thomas Cornell Academy)",62099,57056,,95
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Thomas Cornell Academy)",32367,58073,,95
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Thomas Cornell Academy)",26895,0,,95
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Yonkers Montessori Academy),651606,666719,,97
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Yonkers Montessori Academy),991061,900086,,97
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Yonkers Montessori Academy),279731,312804,,97
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Yonkers Montessori Academy)",256089,242123,,97
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (Yonkers Montessori Academy),519643,507339,,97
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Yonkers Montessori Academy),2732640,2570482,,97
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Yonkers Montessori Academy),5379603,5210826,,97
+2110 B1600,2110,160,Teaching - Regular School,Non-Instructional Salaries (Yonkers Montessori Academy),87955,83629,,97
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Yonkers Montessori Academy),570173,522000,,97
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Yonkers Montessori Academy),918,1500,,97
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Yonkers Montessori Academy),15519,19019,,97
+2180 B1300,2259,130,Programs for ELL,"Instruc. Salary 7 - 12 (Language Other Than English, Yonkers Montessori Academy)",98736,171271,,97
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Yonkers Montessori Academy),3387564,3206092,,97
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Yonkers Montessori Academy),626753,525110,,97
+2280 B1500,2280,150,Occupational Education,Cert Staff except Reg Teachers (Yonkers Montessori Academy),43486,41875,,97
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Yonkers Montessori Academy),74496,71727,,97
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Yonkers Montessori Academy),401974,370314,,97
+2810 B1600,2810,160,Guidance - Regular School,Non-Instructional Salaries (Yonkers Montessori Academy),54785,51037,,97
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Yonkers Montessori Academy)",195181,190563,,97
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Yonkers Montessori Academy)",90463,58073,,97
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Yonkers Montessori Academy)",90700,87329,,97
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (P. S. # 13),263048,241129,,99
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (P. S. # 13),350082,333262,,99
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (P. S. # 13),65344,62102,,99
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, P. S. # 13)",48104,47472,,99
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (P. S. # 13),2480604,2393105,,99
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (P. S. # 13),547956,497975,,99
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (P. S. # 13),310664,293083,,99
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (P. S. # 13),459,750,,99
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (P. S. # 13),6232,7637,,99
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (P. S. # 13),818281,771673,,99
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (P. S. # 13),115353,84637,,99
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, P. S. # 13)",22369,19536,,99
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (P. S. # 13),50258,0,,99
+2810 B1600,2810,160,Guidance - Regular School,Non-Instructional Salaries (P. S. # 13),48121,44835,,99
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, P. S. # 13)",24292,0,,99
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, P. S. # 13)",37143,33728,,99
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, P. S. # 13)",37016,34056,,99
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (School 14 Rosemarie Siragusa),180140,121774,,101
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (School 14 Rosemarie Siragusa),204696,197089,,101
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (School 14 Rosemarie Siragusa),121212,107449,,101
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, School 14 Rosemarie Siragusa)",46230,45716,,101
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (School 14 Rosemarie Siragusa),142460,,,101
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (School 14 Rosemarie Siragusa),2685106,2695287,,101
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (School 14 Rosemarie Siragusa),247957,225777,,101
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (School 14 Rosemarie Siragusa),459,750,,101
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (School 14 Rosemarie Siragusa),3945,4834,,101
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, School 14 Rosemarie Siragusa)",90488,81165,,101
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (School 14 Rosemarie Siragusa),688255,621816,,101
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (School 14 Rosemarie Siragusa),135117,141543,,101
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, School 14 Rosemarie Siragusa)",42627,37743,,101
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, School 14 Rosemarie Siragusa)",88513,84123,,101
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, School 14 Rosemarie Siragusa)",60310,58076,,101
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, School 14 Rosemarie Siragusa)",29359,28268,,101
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Paideia School 15),257946,255208,,103
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Paideia School 15),340812,318852,,103
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Paideia School 15),182826,158102,,103
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (Paideia School 15),0,139266,,103
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Paideia School 15),2698961,2520015,,103
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Paideia School 15),627405,551462,,103
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Paideia School 15),158063,151863,,103
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Paideia School 15),781,1275,,103
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Paideia School 15),5837,7153,,103
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Paideia School 15),1684366,1876277,,103
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Paideia School 15),261391,261743,,103
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, Paideia School 15)",18862,16723,,103
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Paideia School 15),0,56541,,103
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Paideia School 15)",73862,68839,,103
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Paideia School 15)",37143,53586,,103
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Paideia School 15)",60466,58219,,103
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (P. S. # 16),260986,244811,,105
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (P. S. # 16),363839,350434,,105
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (P. S. # 16),205701,191523,,105
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (P. S. # 16),140285,272923,,105
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (P. S. # 16),2875747,2679153,,105
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (P. S. # 16),626853,589535,,105
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (P. S. # 16),308436,293138,,105
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (P. S. # 16),390,637,,105
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (P. S. # 16),6866,8415,,105
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, P. S. # 16)",144642,137172,,105
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (P. S. # 16),459317,434320,,105
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (P. S. # 16),116175,70874,,105
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, P. S. # 16)",88513,92271,,105
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, P. S. # 16)",58568,57227,,105
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, P. S. # 16)",29359,28268,,105
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (P. S. # 17),187255,176360,,107
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (P. S. # 17),194333,187111,,107
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (P. S. # 17),112321,97181,,107
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (P. S. # 17),2385823,2120261,,107
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (P. S. # 17),155678,144335,,107
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (P. S. # 17),391,638,,107
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (P. S. # 17),3990,4890,,107
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, P. S. # 17)",138095,132962,,107
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (P. S. # 17),892218,602112,,107
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (P. S. # 17),198233,122092,,107
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, P. S. # 17)",20258,18207,,107
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, P. S. # 17)",72436,64898,,107
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, P. S. # 17)",57698,55561,,107
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, P. S. # 17)",56987,57381,,107
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Scholastic Academy),328112,305854,,109
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Scholastic Academy),306887,288956,,109
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Scholastic Academy),122537,116458,,109
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Scholastic Academy)",62697,59585,,109
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Scholastic Academy),2166008,2170994,,109
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Scholastic Academy),433926,407100,,109
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Scholastic Academy),261942,268235,,109
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Scholastic Academy),781,1275,,109
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Scholastic Academy),5421,6643,,109
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, Scholastic Academy)",342089,322087,,109
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Scholastic Academy),630944,522273,,109
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Scholastic Academy),154226,118570,,109
+2280 B1500,2280,150,Occupational Education,Cert Staff except Reg Teachers (Scholastic Academy),55238,51791,,109
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, Scholastic Academy)",22369,19536,,109
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Scholastic Academy),0,28271,,109
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Scholastic Academy),49225,82695,,109
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Scholastic Academy)",69052,61398,,109
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Scholastic Academy)",86548,,,109
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Scholastic Academy)",35371,32466,,109
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (DeHostos Microsociety School),306740,242394,,111
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (DeHostos Microsociety School),333916,312404,,111
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (DeHostos Microsociety School),106986,100319,,111
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, DeHostos Microsociety School)",53404,47472,,111
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (DeHostos Microsociety School),2337103,2348790,,111
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (DeHostos Microsociety School),454850,486642,,111
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (DeHostos Microsociety School),332096,337902,,111
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (DeHostos Microsociety School),391,638,,111
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (DeHostos Microsociety School),5785,7089,,111
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, DeHostos Microsociety School)",241533,228595,,111
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (DeHostos Microsociety School),347359,337711,,111
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (DeHostos Microsociety School),109160,93538,,111
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, DeHostos Microsociety School)",63150,80641,,111
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, DeHostos Microsociety School)",60309,55558,,111
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, DeHostos Microsociety School)",53790,51791,,111
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (P. S. # 21),189285,173809,,113
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (P. S. # 21),269724,261182,,113
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (P. S. # 21),114428,107272,,113
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, P. S. # 21)",181965,153534,,113
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (P. S. # 21),2651441,2610999,,113
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (P. S. # 21),265594,270436,,113
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (P. S. # 21),391,638,,113
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (P. S. # 21),3441,4217,,113
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, P. S. # 21)",148992,143454,,113
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (P. S. # 21),343028,326641,,113
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (P. S. # 21),90321,67499,,113
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, P. S. # 21)",84853,80641,,113
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, P. S. # 21)",34431,31171,,113
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, P. S. # 21)",30010,77686,,113
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (P. S. # 22),185381,214076,,115
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (P. S. # 22),185634,261182,,115
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (P. S. # 22),111434,102935,,115
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, P. S. # 22)",48104,43934,,115
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (P. S. # 22),138809,127368,,115
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (P. S. # 22),2341610,2300851,,115
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (P. S. # 22),193967,204282,,115
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (P. S. # 22),390,637,,115
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (P. S. # 22),3449,4226,,115
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, P. S. # 22)",148992,143454,,115
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (P. S. # 22),771722,735301,,115
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (P. S. # 22),136842,190023,,115
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, P. S. # 22)",88513,82380,,115
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, P. S. # 22)",58257,53654,,115
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, P. S. # 22)",58718,56535,,115
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (P. S. # 23),248699,234748,,117
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (P. S. # 23),426247,326511,,117
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (P. S. # 23),105666,93600,,117
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, P. S. # 23)",65344,60846,,117
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (P. S. # 23),2428191,2455921,,117
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (P. S. # 23),602159,561790,,117
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (P. S. # 23),250537,244775,,117
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (P. S. # 23),781,1275,,117
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (P. S. # 23),5951,7293,,117
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, P. S. # 23)",73880,66827,,117
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (P. S. # 23),624257,579318,,117
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (P. S. # 23),170801,186956,,117
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (P. S. # 23),0,0,,117
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (P. S. # 23),49225,0,,117
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, P. S. # 23)",86543,55558,,117
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, P. S. # 23)",58718,56535,,117
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Paideia School 24),200025,188370,,119
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Paideia School 24),268912,178736,,119
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Paideia School 24),118809,112472,,119
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Paideia School 24)",65344,62102,,119
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Paideia School 24),2828130,2654484,,119
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Paideia School 24),247136,251574,,119
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Paideia School 24),391,638,,119
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Paideia School 24),3434,4208,,119
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Paideia School 24),200536,266150,,119
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Paideia School 24),37583,18207,,119
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Paideia School 24)",36082,34748,,119
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Paideia School 24)",18508,17028,,119
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Museum Elementary School),195021,178705,,121
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Museum Elementary School),326292,294998,,121
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Museum Elementary School),66669,57645,,121
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Museum Elementary School)",65344,60846,,121
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Museum Elementary School),1490812,1493290,,121
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Museum Elementary School),141720,148325,,121
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Museum Elementary School),391,638,,121
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Museum Elementary School),2404,2945,,121
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Museum Elementary School),709411,672747,,121
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Museum Elementary School),164607,155397,,121
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Museum Elementary School),28928,27853,,121
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Museum Elementary School),68119,90832,,121
+2810 B1600,2810,160,Guidance - Regular School,Non-Instructional Salaries (Museum Elementary School),52616,50005,,121
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Museum Elementary School)",65705,130209,,121
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Museum Elementary School)",59070,54499,,121
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Museum Elementary School)",56987,54869,,121
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Pulaski School),184878,172283,,123
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Pulaski School),365775,345899,,123
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Pulaski School),164380,166984,,123
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (Pulaski School),282737,270134,,123
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Pulaski School),2338268,2227707,,123
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Pulaski School),645114,591098,,123
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Pulaski School),259629,254817,,123
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Pulaski School),781,1275,,123
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Pulaski School),5764,7064,,123
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Pulaski School),325581,284583,,123
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Pulaski School),17325,0,,123
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Pulaski School),0,28271,,123
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Pulaski School)",57698,55561,,123
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Pulaski School)",53790,57381,,123
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Montessori School 27),191219,180095,,125
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Montessori School 27),154224,145738,,125
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Montessori School 27),117725,111883,,125
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Montessori School 27)",62697,59585,,125
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Montessori School 27),1733232,1699024,,125
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Montessori School 27),391226,399599,,125
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Montessori School 27),391,638,,125
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Montessori School 27),2602,3188,,125
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Montessori School 27),593047,431408,,125
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Montessori School 27),97442,64981,,125
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Montessori School 27)",12000,76490,,125
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Montessori School 27)",42876,39958,,125
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Gibran Early School),177131,162992,,127
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Gibran Early School),335083,317252,,127
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Gibran Early School),99052,93294,,127
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Gibran Early School)",0,0,,127
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (Gibran Early School),136649,129476,,127
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Gibran Early School),2791864,2680099,,127
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Gibran Early School),229955,224686,,127
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Gibran Early School),391,638,,127
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Gibran Early School),5618,6885,,127
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, Gibran Early School)",74496,71727,,127
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Gibran Early School),283016,238694,,127
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Gibran Early School),0,0,,127
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Gibran Early School)",65705,85863,,127
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Gibran Early School)",34431,31171,,127
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Gibran Early School)",28493,27434,,127
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Westchester Hills),377202,351504,,129
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Westchester Hills),640997,629560,,129
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Westchester Hills),107462,98845,,129
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Westchester Hills)",110801,103519,,129
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Westchester Hills),2347732,2336249,,129
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Westchester Hills),580814,533518,,129
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Westchester Hills),194682,187514,,129
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Westchester Hills),781,1275,,129
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Westchester Hills),6347,7778,,129
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, Westchester Hills)",104924,97051,,129
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Westchester Hills),2984125,2830487,,129
+2250 B1600,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instructional Salaries (Westchester Hills),820587,802044,,129
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Westchester Hills),1574887,1489396,,129
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Westchester Hills),28928,27853,,129
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Westchester Hills)",38764,36117,,129
+2830 B1630,2815,160,Health Services - Regular School,"Non-Instr. Aides/Monitors (Health Services, Westchester Hills)",17325,25097,,129
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Westchester Hills)",89161,57238,,129
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Westchester Hills)",30233,29110,,129
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (P. S. # 30),191346,183620,,131
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (P. S. # 30),155054,345289,,131
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (P. S. # 30),120129,114168,,131
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, P. S. # 30)",65344,55685,,131
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (P. S. # 30),155521,0,,131
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (P. S. # 30),2802579,2815142,,131
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (P. S. # 30),253011,248702,,131
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (P. S. # 30),391,638,,131
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (P. S. # 30),5733,7025,,131
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, P. S. # 30)",0,0,,131
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (P. S. # 30),445908,424392,,131
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (P. S. # 30),92104,103499,,131
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, P. S. # 30)",49553,56398,,131
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, P. S. # 30)",17685,16233,,131
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Montessori School 31),185483,186839,,133
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Montessori School 31),197833,190599,,133
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Montessori School 31),101805,95721,,133
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Montessori School 31),1870005,1728784,,133
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Montessori School 31),422276,400687,,133
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Montessori School 31),391,638,,133
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Montessori School 31),2548,3123,,133
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, Montessori School 31)",151166,145548,,133
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Montessori School 31),592537,575255,,133
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Montessori School 31),277849,276599,,133
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Montessori School 31)",88513,84123,,133
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Montessori School 31)",31025,29875,,133
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Montessori School 31)",29798,28691,,133
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Family School 32),233442,181767,,135
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Family School 32),348993,333379,,135
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Family School 32),181749,172289,,135
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Family School 32),2409395,2197285,,135
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Family School 32),599999,565325,,135
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Family School 32),155584,147264,,135
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Family School 32),781,1275,,135
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Family School 32),6086,7459,,135
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, Family School 32)",293633,280828,,135
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Family School 32),1451372,1338614,,135
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Family School 32),113650,74233,,135
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Family School 32),28928,27853,,135
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Family School 32)",88513,84123,,135
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Family School 32)",34431,31171,,135
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Family School 32)",59597,57381,,135
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Martin Luther King Jr.),268500,261731,,137
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Martin Luther King Jr.),283189,265694,,137
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Martin Luther King Jr.),150936,142652,,137
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Martin Luther King Jr.)",49952,45716,,137
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Martin Luther King Jr.),2446680,2608929,,137
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Martin Luther King Jr.),386674,354454,,137
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Martin Luther King Jr.),273923,267905,,137
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Martin Luther King Jr.),781,1275,,137
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Martin Luther King Jr.),4952,6069,,137
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Martin Luther King Jr.),352774,345306,,137
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Martin Luther King Jr.),50181,25721,,137
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, Martin Luther King Jr.)",40516,36414,,137
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Martin Luther King Jr.),125532,58782,,137
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Martin Luther King Jr.)",98681,72404,,137
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Martin Luther King Jr.)",51646,46757,,137
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Martin Luther King Jr.)",58718,56535,,137
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Cross Hill Academy),530737,563883,,139
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Cross Hill Academy),424651,536041,,139
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Cross Hill Academy),36979,53097,,139
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Cross Hill Academy)",106808,109574,,139
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Cross Hill Academy),2952930,2862685,,139
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Cross Hill Academy),887200,835550,,139
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Cross Hill Academy),270327,257603,,139
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Cross Hill Academy),781,1275,,139
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Cross Hill Academy),6419,7867,,139
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Cross Hill Academy),1296247,1182569,,139
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Cross Hill Academy),280099,280556,,139
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, Cross Hill Academy)",42627,37743,,139
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Cross Hill Academy),71234,68047,,139
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Cross Hill Academy),0,151471,,139
+2810 B1600,2810,160,Guidance - Regular School,Non-Instructional Salaries (Cross Hill Academy),106883,99524,,139
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Cross Hill Academy)",76440,108399,,139
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Cross Hill Academy)",54124,83341,,139
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Cross Hill Academy)",56987,54869,,139
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Early Childhood Academy),405816,376533,,141
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Early Childhood Academy),391,638,,141
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Early Childhood Academy),733,898,,141
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Early Childhood Academy),515351,481852,,141
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Early Childhood Academy),158062,133893,,141
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Early Childhood Academy)",18041,55561,,141
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Early Childhood Academy)",28493,17028,,141
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Cedar Place),253008,282826,,143
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Cedar Place),342004,321708,,143
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Cedar Place),105666,98623,,143
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Cedar Place)",62697,55685,,143
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Cedar Place),2311453,2386952,,143
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Cedar Place),765567,673367,,143
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Cedar Place),125381,125074,,143
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Cedar Place),391,638,,143
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Cedar Place),6264,7676,,143
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, Cedar Place)",100798,95066,,143
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Cedar Place),2378157,2251644,,143
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Cedar Place),513854,443008,,143
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Cedar Place)",0,80641,,143
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Cedar Place)",59440,57238,,143
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Cedar Place)",28493,27434,,143
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Enrico Fermi),465641,388681,,145
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Enrico Fermi),719042,616528,,145
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Enrico Fermi),162247,145889,,145
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Enrico Fermi)",115296,122948,,145
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (Enrico Fermi),49342,44529,,145
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Enrico Fermi),4426098,4167003,,145
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Enrico Fermi),890241,894088,,145
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Enrico Fermi),427149,396665,,145
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Enrico Fermi),781,1275,,145
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Enrico Fermi),10123,12406,,145
+2180 B1200,2259,120,Programs for ELL,"Instruc. Salary K - 6 (Language Other Than English, Enrico Fermi)",290943,267321,,145
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Enrico Fermi),644150,538091,,145
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Enrico Fermi),83059,61356,,145
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Enrico Fermi),28928,27853,,145
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Enrico Fermi),0,0,,145
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Enrico Fermi)",100513,100599,,145
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Enrico Fermi)",60309,55130,,145
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Enrico Fermi)",58718,56535,,145
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (PEARLS),387002,426348,,147
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (PEARLS),631236,604458,,147
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (PEARLS),159521,147247,,147
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, PEARLS)",110801,106036,,147
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (PEARLS),148992,143454,,147
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (PEARLS),4391227,4139967,,147
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (PEARLS),1267106,1282304,,147
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (PEARLS),378918,368611,,147
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (PEARLS),781,1275,,147
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (PEARLS),8365,10251,,147
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (PEARLS),1082435,859115,,147
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (PEARLS),333143,273405,,147
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (PEARLS),71234,68047,,147
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, PEARLS)",0,0,,147
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, PEARLS)",85229,82072,,147
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, PEARLS)",38944,36703,,147
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Robert C. Dodson School),428051,350213,,149
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Robert C. Dodson School),618810,574897,,149
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Robert C. Dodson School),132013,124769,,149
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Robert C. Dodson School)",62697,59585,,149
+2110 B1000,2110,100,Teaching - Regular School,Instruc. Salary Pre-K (Robert C. Dodson School),132284,261362,,149
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Robert C. Dodson School),4670240,4455735,,149
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Robert C. Dodson School),936592,992826,,149
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Robert C. Dodson School),315007,266639,,149
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Robert C. Dodson School),781,1275,,149
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Robert C. Dodson School),8895,10901,,149
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Robert C. Dodson School),709173,724440,,149
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Robert C. Dodson School),120828,98729,,149
+2510 B1630,2110,160,Teaching - Regular School,"Non-Instr. Aides/Monitors (NYS Teaching Pre-K, Robert C. Dodson School)",20258,18207,,149
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Robert C. Dodson School),28928,27853,,149
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Robert C. Dodson School),0,0,,149
+2810 B1600,2810,160,Guidance - Regular School,Non-Instructional Salaries (Robert C. Dodson School),41642,38217,,149
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Robert C. Dodson School)",107303,105596,,149
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Robert C. Dodson School)",123511,90289,,149
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Palisade Preparatory School),399978,464235,,151
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Palisade Preparatory School),625456,623290,,151
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Palisade Preparatory School),157674,145652,,151
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Palisade Preparatory School)",168700,152278,,151
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Palisade Preparatory School),4804353,4591064,,151
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Palisade Preparatory School),81384,78388,,151
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Palisade Preparatory School),1561,2550,,151
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Palisade Preparatory School),9807,12019,,151
+2180 B1300,2259,130,Programs for ELL,"Instruc. Salary 7 - 12 (Language Other Than English, Palisade Preparatory School)",209842,273616,,151
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Palisade Preparatory School),1117726,970146,,151
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Palisade Preparatory School),245445,200479,,151
+2280 B1500,2280,150,Occupational Education,Cert Staff except Reg Teachers (Palisade Preparatory School),99935,94545,,151
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Palisade Preparatory School),56114,54028,,151
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Palisade Preparatory School),179368,226349,,151
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Palisade Preparatory School)",86682,82380,,151
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Palisade Preparatory School)",93614,86430,,151
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Palisade Preparatory School)",28493,27434,,151
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Yonkers IB School),761892,691970,,153
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Yonkers IB School),1029555,966222,,153
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Yonkers IB School),419973,404839,,153
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Yonkers IB School)",181965,156549,,153
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Yonkers IB School),11372881,11083209,,153
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Yonkers IB School),54028,52043,,153
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Yonkers IB School),1561,2550,,153
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Yonkers IB School),23860,29240,,153
+2140 B1300,2110,130,Teaching - Regular School,"Instruc. Salary 7 - 12 (IB/ESL - Yonkers, Yonkers IB School)",247728,234541,,153
+2180 B1300,2259,130,Programs for ELL,"Instruc. Salary 7 - 12 (Language Other Than English, Yonkers IB School)",376658,343244,,153
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Yonkers IB School),2381220,2253879,,153
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Yonkers IB School),212278,208769,,153
+2280 B1500,2280,150,Occupational Education,Cert Staff except Reg Teachers (Yonkers IB School),290151,278526,,153
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Yonkers IB School),72321,69633,,153
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Yonkers IB School),574017,539396,,153
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Yonkers IB School)",84853,60014,,153
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Yonkers IB School)",155126,149377,,153
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Yonkers IB School)",45015,82303,,153
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Riverside High School),599433,524117,,155
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Riverside High School),802212,795039,,155
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Riverside High School),239174,275616,,155
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Riverside High School)",308160,291612,,155
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Riverside High School),5976975,5633156,,155
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Riverside High School),108688,104687,,155
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Riverside High School),1561,2550,,155
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Riverside High School),13470,16507,,155
+2180 B1300,2259,130,Programs for ELL,"Instruc. Salary 7 - 12 (Language Other Than English, Riverside High School)",103543,137143,,155
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Riverside High School),1389764,1263752,,155
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Riverside High School),17325,22005,,155
+2280 B1500,2280,150,Occupational Education,Cert Staff except Reg Teachers (Riverside High School),224022,214858,,155
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Riverside High School),74496,71727,,155
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Riverside High School),583486,561868,,155
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Riverside High School)",111691,69824,,155
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Riverside High School)",118881,114476,,155
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Riverside High School)",60466,58219,,155
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Lincoln High School),591484,570854,,157
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Lincoln High School),828504,779485,,157
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Lincoln High School),343470,323695,,157
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Lincoln High School)",291969,291610,,157
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Lincoln High School),6925366,6670731,,157
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Lincoln High School),103379,98150,,157
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Lincoln High School),1561,2550,,157
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Lincoln High School),15828,19397,,157
+2180 B1300,2259,130,Programs for ELL,"Instruc. Salary 7 - 12 (Language Other Than English, Lincoln High School)",0,40092,,157
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Lincoln High School),2294775,2027550,,157
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Lincoln High School),252931,294648,,157
+2280 B1500,2280,150,Occupational Education,Cert Staff except Reg Teachers (Lincoln High School),1216036,1378992,,157
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Lincoln High School),84171,81043,,157
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Lincoln High School),583443,557636,,157
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Lincoln High School)",0,70195,,157
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Lincoln High School)",95795,91730,,157
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Lincoln High School)",59597,57381,,157
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Gorton High School),630983,584926,,159
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Gorton High School),609066,606414,,159
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Gorton High School),234122,221159,,159
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Gorton High School)",240947,216136,,159
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Gorton High School),6218728,5768499,,159
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Gorton High School),1561,2550,,159
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Gorton High School),14399,17646,,159
+2180 B1300,2259,130,Programs for ELL,"Instruc. Salary 7 - 12 (Language Other Than English, Gorton High School)",140270,213146,,159
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Gorton High School),1907127,1840215,,159
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Gorton High School),185628,178164,,159
+2280 B1500,2280,150,Occupational Education,Cert Staff except Reg Teachers (Gorton High School),886392,835654,,159
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Gorton High School),72321,69633,,159
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Gorton High School),426184,545087,,159
+2810 B1600,2810,160,Guidance - Regular School,Non-Instructional Salaries (Gorton High School),54785,52066,,159
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Gorton High School)",119998,75579,,159
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Gorton High School)",115397,111121,,159
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Gorton High School)",88076,84803,,159
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Roosevelt HS - Early College Studies),656892,622476,,161
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Roosevelt HS - Early College Studies),727497,714113,,161
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Roosevelt HS - Early College Studies),203068,188680,,161
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Roosevelt HS - Early College Studies)",264962,249479,,161
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Roosevelt HS - Early College Studies),103543,95066,,161
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Roosevelt HS - Early College Studies),6150010,5939690,,161
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Roosevelt HS - Early College Studies),103095,97300,,161
+2110 B2300,2110,400,Teaching - Regular School,Contractual Expense-Purchased Services (Roosevelt HS - Early College Studies),1561,2550,,161
+2110 B2520,2110,450,Teaching - Regular School,Materials & Supplies (Roosevelt HS - Early College Studies),12887,15793,,161
+2180 B1300,2259,130,Programs for ELL,"Instruc. Salary 7 - 12 (Language Other Than English, Roosevelt HS - Early College Studies)",0,80184,,161
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Roosevelt HS - Early College Studies),1677658,1484513,,161
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Roosevelt HS - Early College Studies),305364,237823,,161
+2280 B1500,2280,150,Occupational Education,Cert Staff except Reg Teachers (Roosevelt HS - Early College Studies),135920,130869,,161
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Roosevelt HS - Early College Studies),74496,71727,,161
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Roosevelt HS - Early College Studies),627176,549260,,161
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Roosevelt HS - Early College Studies)",17336,16476,,161
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Roosevelt HS - Early College Studies)",89161,85857,,161
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Saunders Trades Technical HS),576373,615450,,163
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Saunders Trades Technical HS),723522,853064,,163
+2020 B1600,2020,160,Supervision - Regular School,Non-Instructional Salaries (Saunders Trades Technical HS),282556,320601,,163
+2021 B1600,2020,160,Supervision - Regular School,"Non-Instructional Salaries (School Based Security, Saunders Trades Technical HS)",305520,267884,,163
+2110 B1300,2110,130,Teaching - Regular School,Instruc. Salary 7 - 12 (Saunders Trades Technical HS),5942738,5739363,,163
+2110 B1630,2110,160,Teaching - Regular School,Non-Instr. Aides/Monitors (Saunders Trades Technical HS),36916,37070,,163
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Saunders Trades Technical HS),1833632,1768115,,163
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Saunders Trades Technical HS),135412,218150,,163
+2280 B1500,2280,150,Occupational Education,Cert Staff except Reg Teachers (Saunders Trades Technical HS),3631126,3500328,,163
+2280 B1630,2280,160,Occupational Education,Non-Instr. Aides/Monitors (Saunders Trades Technical HS),31923,29298,,163
+2280 B2300,2280,400,Occupational Education,Contractual Expense-Purchased Services (Saunders Trades Technical HS),1561,2550,,163
+2280 B2520,2280,450,Occupational Education,Materials & Supplies (Saunders Trades Technical HS),15870,19448,,163
+2610 B1500,2610,150,School Library and Audiovisual,Cert Staff except Reg Teachers (Saunders Trades Technical HS),74496,71727,,163
+2810 B1500,2810,150,Guidance - Regular School,Cert Staff except Reg Teachers (Saunders Trades Technical HS),594354,559730,,163
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Saunders Trades Technical HS)",79528,74096,,163
+2870 B1500,2820,150,Psychological Services - Regular School,"Cert Staff except Reg Teachers (Psychological Services, Saunders Trades Technical HS)",93076,89626,,163
+2880 B1500,2825,150,Social Work Services - Regular School,"Cert Staff except Reg Teachers (Social Work, Saunders Trades Technical HS)",90700,87329,,163
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (Yonkers Pathways to Success),283638,199012,,165
+2020 B1500,2020,150,Supervision - Regular School,Cert Staff except Reg Teachers (Yonkers Pathways to Success),181720,251662,,165
+2110 B1200,2110,120,Teaching - Regular School,Instruc. Salary K - 6 (Yonkers Pathways to Success),372103,449711,,165
+2150 B1555,2110,150,Teaching - Regular School,"Instruc. Sal.-Extra Pay (Equivalent Attendance, Yonkers Pathways to Success)",63308,71342,,165
+2150 B1760,2110,160,Teaching - Regular School,"Non-Instr. Extra Pay (Equivalent Attendance, Yonkers Pathways to Success)",18000,19000,,165
+2150 B2300,2110,400,Teaching - Regular School,"Contractual Expense-Purchased Services (Equivalent Attendance, Yonkers Pathways to Success)",0,2550,,165
+2150 B2520,2110,450,Teaching - Regular School,"Materials & Supplies (Equivalent Attendance, Yonkers Pathways to Success)",2000,0,,165
+2340 B1600,2330,160,Teaching - Special Schools,"Non-Instructional Salaries (Employment Prep Education, Yonkers Pathways to Success)",16397,0,,165
+1620 B1600,1620,160,Operation of Plant,Non-Instructional Salaries (VIVE),0,64946,,167
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Intensive Day Treatment at Pathways),287410,272557,,169
+2250 B1630,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr. Aides/Monitors (Intensive Day Treatment at Pathways),83059,64169,,169
+2250 B1500,2250,150,Program for Students with Disabilities - School Age-School Year,Cert Staff except Reg Teachers (Non Public Schools),29001,27329,,171
+2830 B1600,2815,160,Health Services - Regular School,"Non-Instructional Salaries (Health Services, Non Public Schools)",373008,349792,,171
