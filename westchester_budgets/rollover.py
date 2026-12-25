@@ -569,8 +569,10 @@ class Rollover:
         over = None
         if closed:
             spent, budget = sum(self.spent[place][closed].values()), self.cards[place][closed]["budget"]
-            if spent > budget * (1 + OVERSPENT / 100):
-                over = {"year": Period.ending(closed, 6).fy, "end": closed, "spent": spent, "more": spent - budget}
+            # A sudden transfer to another fund, usually for a building project, is not a running cost.
+            moved = max(0, self.spent[place][closed].get("transfers", 0) - self.spent[place].get(closed - 1, {}).get("transfers", 0))
+            if spent - moved > budget * (1 + OVERSPENT / 100):
+                over = {"year": Period.ending(closed, 6).fy, "end": closed, "spent": spent, "more": spent - moved - budget, "moved": moved}
         stated = [{"year": Period.ending(int(r["budget_year"][:4]) + 1, 6).fy, "gap": float(r["gap"]) if r["gap"] else None, "note": r["note"], "news": r["kind"] == "news",
                    "percent": float(r["rollover_percent"]) if r["rollover_percent"] else None, "link": r["source"]}
                   for r in self.stated if r["place"] == place and (r["gap"] or r["rollover_percent"])]
