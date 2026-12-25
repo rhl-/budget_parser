@@ -1,0 +1,617 @@
+side,fund,function,object,department,description,amount,page,file
+expense,100,1010,100000,"",PERS SVCE-REGULAR,53368.0,14,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1010,409000,"",PROFESSIONAL DUES & MEETINGS,800.0,14,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,100000,"",PERS SVCE-REGULAR,472355.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,101000,"",PERS SVCE-OVERTIME,18000.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,102000,"",LONGEVITY,3300.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,104000,"",SICK PAY INCENTIVE,5000.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,106000,"",HEALTH STIPEND,2500.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,110000,"",PART TIME,28754.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,201000,"",EQUIPMENT,300.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,402000,"",TELEPHONE/INTERNET,4500.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,405000,"",PRINTING AND POSTAGE,7000.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,406000,"",OFFICE AND SUPPLIES EXPENSE,9300.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,407000,"",MAINT/RPR OFFICE EQPT & LEASES,12249.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,408000,"",CONSTABLE/SECURITY SERVICES,11500.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,409000,"",PROFESSIONAL DUES & MEETINGS,800.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,409010,"",CONFERENCES,500.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,435000,"",UNIFORMS,800.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,446000,"",CONSULTING SERVICES,0.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,453000,"",STENOGRAPHER/TRANSLATOR SRVCS,28000.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1110,490000,"",BOOKS,1500.0,15,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1130,100000,"",PERS SVCE-REGULAR,47435.0,16,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1130,101000,"",PERS SVCE-OVERTIME,7000.0,16,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1130,104000,"",SICK PAY INCENTIVE,500.0,16,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1130,106000,"",HEALTH STIPEND,2500.0,16,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1130,110000,"",PART TIME,13454.0,16,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1130,400000,"",CONTRACTUAL,0.0,16,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1130,405000,"",PRINTING AND POSTAGE,5000.0,16,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1130,406000,"",OFFICE AND SUPPLIES EXPENSE,4300.0,16,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1130,407000,"",MAINT/RPR OFFICE EQPT & LEASES,250.0,16,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1130,408000,"",CONSTABLE/SECURITY SERVICES,5000.0,16,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1130,453000,"",STENOGRAPHER/TRANSLATOR SRVCS,2500.0,16,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1220,100000,"",PERS SVCE-REGULAR,184993.0,17,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1220,102000,"",LONGEVITY,575.0,17,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1220,110000,"",PART TIME,0.0,17,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1220,201000,"",EQUIPMENT,2500.0,17,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1220,400000,"",CONTRACTUAL-CONSULTING,28760.0,17,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1220,406000,"",OFFICE AND SUPPLIES EXPENSE,3000.0,17,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1220,409000,"",PROFESSIONAL DUES & MEETINGS,920.0,17,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1220,409010,"",CONFERENCES,1275.0,17,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1220,452000,"",TRAINING SCHOOL/EDUCATION,300.0,17,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1320,450000,"",CONTRACTUAL-AUDITOR,27000.0,18,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,100000,"",PERS SVCE-REGULAR,168780.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,102000,"",LONGEVITY,775.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,104000,"",SICK PAY INCENTIVE,500.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,106000,"",HEALTH STIPEND,5000.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,110000,"",PART TIME,18564.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,201000,"",EQUIPMENT,3500.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,400000,"",CONTRACTUAL,750.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,405000,"",PRINTING AND POSTAGE,16200.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,406000,"",OFFICE AND SUPPLIES EXPENSE,1500.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,407000,"",MAINT/RPR OFFICE EQPT & LEASES,4770.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,409000,"",PROFESSIONAL DUES & MEETINGS,500.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,409010,"",CONFERENCES,1700.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,446000,"",CONSULTING SERVICES,0.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,409020,"",MILEAGE,0.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1330,452000,"",TRAINING SCHOOL/EDUCATION,0.0,19,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,100000,"",PERS SVCE-REGULAR,393579.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,101000,"",PERS SVCE-OVERTIME,1000.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,102000,"",LONGEVITY,2350.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,104000,"",SICK PAY INCENTIVE,1500.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,106000,"",HEALTH STIPEND,2500.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,110000,"",PART TIME,34580.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,201000,"",EQUIPMENT,1500.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,400000,"",CONTRACTUAL,58181.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,405000,"",PRINTING AND POSTAGE,15400.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,406000,"",OFFICE AND SUPPLIES EXPENSE,2500.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,407000,"",MAINT/RPR OFFICE EQPT & LEASES,1800.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,409000,"",PROFESSIONAL DUES & MEETINGS,850.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,409020,"",MILEAGE,400.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,446000,"",CONSULTING SERVICES,0.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1355,452000,"",TRAINING SCHOOL/EDUCATION,2500.0,20,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1356,400000,"",CONTRACTUAL,15277.0,21,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1356,406000,"",OFFICE AND SUPPLIES EXPENSE,500.0,21,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,100000,"",PERS SVCE-REGULAR,183702.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,101000,"",PERS SVCE-OVERTIME,800.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,104000,"",SICK PAY INCENTIVE,1000.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,106000,"",HEALTH STIPEND,0.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,110000,"",PART TIME,32760.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,201000,"",EQUIPMENT,1000.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,400000,"",CONTRACTUAL,13970.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,401000,"",PUBLICATION OF LEGAL NOTICES,2000.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,405000,"",PRINTING AND POSTAGE,250.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,406000,"",OFFICE AND SUPPLIES EXPENSE,3000.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,407000,"",MAINT/RPR OFFICE EQPT & LEASES,3460.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,409000,"",PROFESSIONAL DUES & MEETINGS,1000.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,409010,"",CONFERENCES,500.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1410,452000,"",TRAINING SCHOOL/EDUCATION,1000.0,22,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1420,400000,"",CONTRACTUAL,0.0,23,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1420,425000,"",LABOR COUNSEL,30000.0,23,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1420,457000,"",LEGAL SERVICES,35058.0,23,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1420,458000,"",SPECIAL LEGAL SERVICES,22000.0,23,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1420,458010,"",APPRAISALS,0.0,23,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1420,468000,"",PROPERTY AUCTION EXPENSES,5000.0,23,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1420,520000,"",INTER MUNICIPAL CONTRACTUAL,14438.0,23,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1430,406000,"",OFFICE AND SUPPLIES EXPENSE,3000.0,24,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1440,520000,"",INTER MUNICIPAL CONTRACTUAL,5968.0,25,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1450,100000,"",PERS SVCE-REGULAR,3000.0,26,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1450,101000,"",PERS SVCE-OVERTIME,1200.0,26,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1450,110000,"",PERS SVCE-PART TIME,500.0,26,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1450,406000,"",OFFICE AND SUPPLIES EXPENSE,0.0,26,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1450,434010,"",WEST.CNTY ELECTION COST RMB,90423.0,26,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1450,434020,"",ELECTION - STORAGE,0.0,26,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1620,201000,"",EQUIPMENT,0.0,27,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1620,405000,"",PRINTING AND POSTAGE,10100.0,27,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1620,406000,"",OFFICE AND SUPPLIES EXPENSE,4500.0,27,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1620,407000,"",MAINT/RPR OFFICE EQPT & LEASES,6590.0,27,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1620,409000,"",PROFESSIONAL DUES & MEETINGS,9250.0,27,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1620,446010,"",SUSTAINABILITY INITIATIVES,3000.0,27,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1620,521000,"",INTER MUNICIPAL RENT,215805.0,27,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1650,400000,"",CONTRACTUAL,12100.0,28,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1650,402000,"",TELEPHONE,23040.0,28,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1680,520000,"",INTER MUNICIPAL CONTRACTUAL,189295.0,29,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1680,553000,"",CONTRACTUAL-RECORDS RETENTION,13194.0,29,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1910,427000,"",GENERAL LIABILITY INS PREM,75660.0,30,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1910,427010,"",AUTO INSURANCE,12610.0,30,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1910,427020,"",SURETY BONDS,500.0,30,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1910,460000,"",OTHER,650.0,30,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1930,458020,"",CERTIORARIS,25000.0,31,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1950,419000,"",TAXES & ASSESSMNTS ON PROP,6000.0,32,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1980,400000,"",CONTRACTUAL,0.0,33,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1989,400000,"",CONTRACTUAL,0.0,34,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,1990,400000,"",CONTRACTUAL,37000.0,35,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6410,413000,"",MATERIALS AND SUPPLIES,500.0,36,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6510,413000,"",MATERIALS AND SUPPLIES,5000.0,37,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6770,201000,"",EQUIPMENT,750.0,38,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6770,406000,"",OFFICE AND SUPPLIES EXPENSE,1500.0,38,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6770,441000,"",CONTRACTUAL FOOD,62000.0,38,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6770,460000,"",OTHER,46370.0,38,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6771,201000,"",EQUIPMENT,1500.0,39,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6771,441000,"",CONTRACTUAL FOOD,85610.0,39,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,100000,"",PERS SVCE-REGULAR,396376.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,101000,"",PERS SVCE-OVERTIME,500.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,102000,"",LONGEVITY,5075.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,104000,"",SICK PAY INCENTIVE,6000.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,110000,"",HEALTH STIPEND,10000.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,110000,"",PART TIME,0.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,201000,"",EQUIPMENT,1000.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,400000,"",CONTRACTUAL,29495.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,402000,"",TELEPHONE,0.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,405000,"",PRINTING AND POSTAGE,1000.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,407000,"",MAINT/RPR OFFICE EQPT & LEASES,1620.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,409000,"",PROFESSIONAL DUES & MEETINGS,0.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,411000,"",UNLEADED FUEL,4000.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,429000,"",CALL A CAB,38000.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,435000,"",UNIFORMS,2000.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,452000,"",TRAINING SCHOOL/EDUCATION,700.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6772,455000,"",REPAIRS TO AUTOMOTIVE EQUIP,3000.0,40,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6773,406000,"",OFFICE AND SUPPLIES EXPENSE,3500.0,41,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6773,423000,"",FOOD SUPPLIES,24000.0,41,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6774,101000,"",PERS SVCE-OVERTIME,4000.0,42,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,6774,110000,"",PART TIME,0.0,42,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,100000,"",PERS SVCE-REGULAR,373107.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,101000,"",PERS SVCE-OVERTIME,40000.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,102000,"",LONGEVITY,2100.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,103000,"",OUT OF TITLE,7000.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,104000,"",SICK PAY INCENTIVE,4000.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,106000,"",PARKS-HEALTH STIPEND,1250.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,110000,"",PART TIME,30540.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,111000,"",CUSTODIAL,3960.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,201000,"",EQUIPMENT,3500.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,402000,"",TELEPHONE,4380.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,403000,"",ELECTRICITY,56845.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,404000,"",HEAT,8500.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,411000,"",UNLEADED FUEL,14900.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,413000,"",MATERIALS AND SUPPLIES,5000.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,435000,"",UNIFORMS,2400.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,446000,"",CONSULTING SERVICES,10000.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,451000,"",IN SERVICE TRAINING,3000.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,455000,"",REPAIRS TO AUTOMOTIVE EQUIP,17000.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,483000,"",WATER CHARGES,50000.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,484000,"",MAINT OF BALLS FIELDS&LIGHTS,14000.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,485000,"",REPAIR/MAINT OF PARK FACILITY,125000.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,498000,"",TREE SERVICE,16000.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7110,515000,"",CAPITAL IMPROVEMENTS EXPENSE,0.0,43,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7112,101000,"",PERS SVCE-OVERTIME,0.0,44,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7112,402000,"",TELEPHONE,0.0,44,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7112,403000,"",ELECTRICITY,4000.0,44,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7112,456000,"",REPAIRS & MAINTENACE EQUIP,8300.0,44,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7310,400000,"",CONTRACTUAL,42000.0,45,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,7550,413000,"",MATERIALS AND SUPPLIES,43000.0,46,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,8160,110000,"",PART TIME-FOOD SCRAPS,19667.0,47,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,8160,400000,"",CONTRACTUAL-FOOD SCRAPS,2000.0,47,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,8160,413000,"",MATERIALS AND SUPPLIES-FOODSCR,2000.0,47,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,8160,523000,"",CONTRACTUAL REFUSE SCRAPS,3500.0,47,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9010,800000,"",EMPLOYEE BENEFITS,392852.0,48,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9030,800000,"",EMPLOYEE BENEFITS,194998.0,48,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9040,800000,"",EMPLOYEE BENEFITS,14000.0,48,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9050,800000,"",EMPLOYEE BENEFITS,500.0,48,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9060,800000,"",EMPLOYEE BENEFITS,977710.0,48,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9070,800000,"",EMPLOYEE BENEFITS,48000.0,48,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9080,800000,"",EMPLOYEE BENEFITS,3000.0,48,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9090,800000,"",EMPLOYEE BENEFITS,2500.0,48,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9550,905000,"",INTERFUND TRANSFER CAPITAL,0.0,49,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9730,417000,"",BOND & NOTE EXPENSE,5000.0,50,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9730,600000,"",DEBT SERVICE PRINCIPAL,42000.0,50,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9730,700000,"",DEBT SERVICE INTEREST,13866.0,50,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9901,600000,"",I/F TRANSFR-DEBT/GENERAL DBT PRIN,169453.0,51,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9901,700000,"",DEBT SERVICE INTEREST,8952.0,51,town-of-ossining_2026_adopted_875230e2.pdf
+expense,100,9902,932000,"",I/F TRANSFER-CEMETERY/GENERAL I/F T,250314.0,52,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1220,100000,"",PERS SVCE-REGULAR,46247.0,54,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1220,110000,"",PART TIME,0.0,54,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1220,400000,"",CONTRACTUAL-CONSULTING,17840.0,54,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1320,450000,"",CONTRACTUAL-AUDITOR,17000.0,55,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1420,425000,"",LABOR COUNSEL,3000.0,56,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1420,457000,"",LEGAL SERVICES,35058.0,56,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1420,458000,"",SPECIAL LEGAL SERVICES,22000.0,56,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1430,406000,"",OFFICE AND SUPPLIES EXPENSE,1000.0,57,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1440,520000,"",INTER MUNICIPAL CONTRACTUAL,101447.0,58,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1440,400000,"",ENGINEER CONSULTANTS,0.0,58,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1650,203000,"",EQUIPMENT GOV'T ACCESS,0.0,59,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1650,400000,"",CONTRACTUAL,12100.0,59,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1680,520000,"",FINANCE/IT IMA-TOWN UNINCRPTD,141656.0,60,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1680,553000,"",CONTRACTUAL-RECORDS RETENTION,10697.0,60,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1910,427000,"",GENERAL LIABILITY INS PREM,34275.0,61,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1910,427010,"",AUTO INSURANCE,945.0,61,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1910,460000,"",OTHER,500.0,61,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1930,458020,"",CERTIORARIS,11000.0,62,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1950,419000,"",TAXES & ASSESSMNTS ON PROP,0.0,63,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1980,400000,"",CONTRACTUAL,0.0,64,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1989,446000,"",CONSULTING SERVICES,35000.0,65,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,1990,400000,"",CONTRACTUAL,17517.0,66,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3120,520000,"",INTER MUNICIPAL CONTRACTUAL,2710991.0,67,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3510,430000,"",S.P.C.A. FEES,12657.0,68,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,100000,"",PERS SVCE-REGULAR,125060.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,101000,"",PERS SVCE-OVERTIME,0.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,102000,"",LONGEVITY,1950.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,104000,"",SICK PAY INCENTIVE,2000.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,106000,"",HEALTH STIPEND,5000.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,110000,"",PART TIME,73318.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,201000,"",EQUIPMENT,2000.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,207000,"",EQUIPMENT-VEHICLES,0.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,400000,"",TREES-CONTRACTUAL,2000.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,402000,"",TELEPHONE,1200.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,405000,"",PRINTING AND POSTAGE,550.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,406000,"",OFFICE AND SUPPLIES EXPENSE,1000.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,407000,"",MAINT/RPR OFFICE EQPT & LEASES,12200.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,408000,"",CONSTABLE/SECURITY SERVICES,200.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,409000,"",PROFESSIONAL DUES & MEETINGS,800.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,409010,"",CONFERENCES,150.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,411000,"",UNLEADED FUEL,500.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,451000,"",IN SERVICE TRAINING,1000.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,461100,"",BUILDING INSPECTOR VEHCL PARTS,800.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,490000,"",BOOKS,0.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,3620,521000,"",INTER MUNICIPAL RENT,21360.0,69,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,7310,520000,"",INTER MUNICIPAL CONTRACTUAL,455232.0,70,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8015,100000,"",PERS SVCE-REGULAR,13467.0,71,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8015,101000,"",PERS SVCE-OVERTIME,1000.0,71,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8015,401000,"",ZONING-CONTRACTUAL,3000.0,71,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8015,401000,"",PUBLICATION OF LEGAL NOTICES,500.0,71,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8015,405000,"",PRINTING AND POSTAGE,400.0,71,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8015,409010,"",CONFERENCES,1000.0,71,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8015,453000,"",STENOGRAPHER/TRANSLATOR SRVCS,500.0,71,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8020,100000,"",PERS SVCE-REGULAR,11147.0,72,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8020,101000,"",PERS SVCE-OVERTIME,4000.0,72,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8020,201000,"",EQUIPMENT,150.0,72,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8020,400000,"",CONTRACTUAL,0.0,72,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8020,401000,"",PUBLICATION OF LEGAL NOTICES,600.0,72,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8020,405000,"",PRINTING AND POSTAGE,2385.0,72,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8020,406000,"",OFFICE AND SUPPLIES EXPENSE,500.0,72,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8020,409000,"",PROFESSIONAL DUES & MEETINGS,500.0,72,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8020,409010,"",CONFERENCES,1000.0,72,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8020,446000,"",CONSULTING SERVICES,11500.0,72,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8020,453000,"",STENOGRAPHER/TRANSLATOR SRVCS,500.0,72,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8020,446020,"",CONSULTING SERV.RMBRS-PLANNING,0.0,72,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8730,460000,"",OTHER,500.0,73,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8740,401000,"",PUBLICATION OF LEGAL NOTICES,500.0,74,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8740,405000,"",PRINTING AND POSTAGE,500.0,74,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,8740,446000,"",CONSULTING SERVICES,6456.0,74,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9010,800000,"",EMPLOYEE BENEFITS,54052.0,75,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9030,800000,"",EMPLOYEE BENEFITS,24245.0,75,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9040,800000,"",EMPLOYEE BENEFITS,8000.0,75,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9060,800000,"",EMPLOYEE BENEFITS,330644.0,75,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9070,800000,"",EMPLOYEE BENEFITS,4400.0,75,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9080,800000,"",EMPLOYEE BENEFITS,1000.0,75,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9080,800310,"",EMPL.BENEFITS-PUBLIC SAFETY,0.0,75,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9090,800000,"",EMPLOYEE BENEFITS,500.0,75,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9730,417000,"",BOND & NOTE EXPENSE,0.0,76,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9901,600000,"",DEBT SERVICE PRINCIPAL,24826.0,77,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9901,700000,"",DEBT SERVICE INTEREST,1435.0,77,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9901,905000,"",INTERFUND TRANSFER CAPITAL,0.0,77,town-of-ossining_2026_adopted_875230e2.pdf
+expense,200,9901,931000,"",INTERFUND TRANSFER HIGHWAY,385000.0,77,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,1320,450000,"",CONTRACTUAL-AUDITOR,12000.0,79,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,1430,406000,"",OFFICE AND SUPPLIES EXPENSE,1900.0,80,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,1680,520000,"",INTER MUNICIPAL CONTRACTUAL,98643.0,81,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,1680,553000,"",CONTRACTUAL-RECORDS RETENTION,10697.0,81,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,1910,427000,"",GENERAL LIABILITY INS PREM,61130.0,82,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,1910,427010,"",AUTO INSURANCE,28900.0,82,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,1910,460000,"",OTHER,1050.0,82,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,1930,458020,"",CERTIORARIS,10000.0,83,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,1980,400000,"",CONTRACTUAL,0.0,84,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,100000,"",PERS SVCE-REGULAR,142443.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,104000,"",SICK PAY INCENTIVE,1000.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,106000,"",HEALTH STIPEND,5000.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,110000,"",PART TIME,0.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,201000,"",EQUIPMENT,4000.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,400000,"",CONTRACTUAL,4980.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,402000,"",TELEPHONE,3520.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,403000,"",ELECTRICITY,8000.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,405000,"",PRINTING AND POSTAGE,200.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,406000,"",OFFICE AND SUPPLIES EXPENSE,3000.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,407000,"",MAINT/RPR OFFICE EQPT & LEASES,1920.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,409000,"",PROFESSIONAL DUES & MEETINGS,900.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,409010,"",CONFERENCES,750.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,425000,"",LABOR COUNSEL,11500.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,483000,"",WATER CHARGES,500.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5010,515000,"",CAPITAL IMPROVEMENTS EXPENSE,1000.0,85,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,100000,"",PERS SVCE-REGULAR,674522.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,101000,"",PERS SVCE-OVERTIME,29980.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,102000,"",LONGEVITY,5900.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,103000,"",OUT OF TITLE,13000.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,104000,"",SICK PAY INCENTIVE,4000.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,106000,"",HEALTH STIPEND,0.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,110000,"",PART TIME,43520.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,402000,"",TELEPHONE,480.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,411000,"",UNLEADED FUEL,18000.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,412000,"",DIESEL FUEL,23000.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,432000,"",MAINT & REPAIR BLDG/GRNDS,15000.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,433000,"",EQUIPMENT OR TRUCK RENTAL,17000.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,439000,"",ROAD MATERIAL & MAINTENANCE,25000.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,439010,"",ROAD PAVING,25000.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,451000,"",IN SERVICE TRAINING,6500.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,483000,"",WATER CHARGES,2500.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5110,515000,"",CAPITAL IMPROVEMENTS EXPENSE,0.0,86,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5130,100000,"",PERS SVCE-REGULAR,195556.0,87,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5130,101000,"",PERS SVCE-OVERTIME,1000.0,87,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5130,102000,"",LONGEVITY,900.0,87,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5130,103000,"",OUT OF TITLE,0.0,87,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5130,104000,"",SICK INCENTIVE,1000.0,87,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5130,201000,"",EQUIPMENT,25000.0,87,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5130,461000,"",PARTS AND LABOR,125000.0,87,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5132,403000,"",ELECTRICITY,5000.0,88,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5132,404000,"",HEAT,15700.0,88,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5132,413000,"",MATERIALS AND SUPPLIES,2500.0,88,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5132,432000,"",MAINT & REPAIR BLDG/GRNDS,14000.0,88,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5132,483000,"",WATER CHARGES,0.0,88,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5140,201000,"",EQUIPMENT,2000.0,89,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5140,435000,"",UNIFORMS,5400.0,89,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5140,456000,"",REPAIRS & MAINTENACE EQUIP,2500.0,89,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5140,499000,"",TREE PLANTING AND MAINTENANCE,50000.0,89,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5142,101000,"",PERS SVCE-OVERTIME,80000.0,90,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5142,103000,"",OUT OF TITLE,6000.0,90,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5142,400000,"",CONTRACTUAL,1000.0,90,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5142,413000,"",MATERIALS AND SUPPLIES,400.0,90,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5142,415000,"",SALT,80000.0,90,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5142,415010,"",SAND,1500.0,90,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,5142,415020,"",LIQUID CALCIUM,6000.0,90,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9010,800000,"",EMPLOYEE BENEFITS,214590.0,91,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9030,800000,"",EMPLOYEE BENEFITS,92093.0,91,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9040,800000,"",EMPLOYEE BENEFITS,80000.0,91,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9050,800500,"",EMPL.BENEFITS-TRANSPORTATION,2000.0,91,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9060,800000,"",EMPLOYEE BENEFITS,503849.0,91,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9070,800000,"",EMPLOYEE BENEFITS,15000.0,91,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9080,800000,"",EMPLOYEE BENEFITS,1500.0,91,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9090,800000,"",EMPLOYEE BENEFITS,1000.0,91,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9730,417000,"",BOND & NOTE EXPENSE,7500.0,92,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9730,600000,"",DEBT SERVICE PRINCIPAL,308102.0,92,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9730,700000,"",DEBT SERVICE INTEREST,101438.0,92,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9901,600000,"",I/F TRANSFR-DEBT/HIGHWAY DBT PRIN,89297.0,93,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9901,700000,"",I/F TRANSFR-DEBT/HIGHWAY DEBT INT,11098.0,93,town-of-ossining_2026_adopted_875230e2.pdf
+expense,310,9901,905000,"",I/F TRANSFR-DEBT/HIGHWAY I/F TRANS,0.0,93,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,1320,450000,"",CONTRACTUAL-AUDITOR,1400.0,95,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,1680,520000,"",FINANCE/IT IMA-CEMETERY,16463.0,96,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,1680,553000,"",CONTRACTUAL-RECORDS RETENTION,8645.0,96,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,1910,427000,"",GENERAL LIABILITY INS PREM,8065.0,97,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,1910,427010,"",AUTO INSURANCE,1200.0,97,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,1980,400000,"",CONTRACTUAL,0.0,98,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,100000,"",PERS SVCE-REGULAR,217074.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,101000,"",PERS SVCE-OVERTIME,13267.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,102000,"",LONGEVITY,1400.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,103000,"",OUT OF TITLE,2000.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,104000,"",SICK PAY INCENTIVE,2000.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,106000,"",HEALTH STIPEND,0.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,110000,"",PART TIME,20168.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,201000,"",EQUIPMENT,4450.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,400000,"",CONTRACTUAL,3620.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,402000,"",TELEPHONE,1200.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,403000,"",ELECTRICITY,2500.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,404000,"",HEAT,3500.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,405000,"",PRINTING AND POSTAGE,100.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,406000,"",OFFICE AND SUPPLIES EXPENSE,1500.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,409000,"",PROFESSIONAL DUES & MEETINGS,150.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,409010,"",CONFERENCES,900.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,411000,"",UNLEADED FUEL,8900.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,413000,"",MATERIALS AND SUPPLIES,4500.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,432000,"",MAINT & REPAIR BLDG/GRNDS,25000.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,435000,"",UNIFORMS,1200.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,451000,"",IN SERVICE TRAINING,500.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,460000,"",TREES,20000.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,462000,"",COLUMBARIUM PLAQUES,1800.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,483000,"",WATER CHARGES,1200.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,8810,515000,"",CAPITAL IMPROVEMENTS EXPENSE,17500.0,99,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9010,800000,"",EMPLOYEE BENEFITS,41608.0,100,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9030,800000,"",EMPLOYEE BENEFITS,19578.0,100,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9040,800000,"",EMPLOYEE BENEFITS,13000.0,100,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9060,800000,"",EMPLOYEE BENEFITS,63430.0,100,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9070,800000,"",EMPLOYEE BENEFITS,4000.0,100,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9080,800000,"",EMPLOYEE BENEFITS,1000.0,100,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9090,800000,"",EMPLOYEE BENEFITS,500.0,100,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9730,417000,"",BOND & NOTE EXPENSE,0.0,101,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9730,600000,"",DEBT SERVICE PRINCIPAL,0.0,101,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9730,700000,"",DEBT SERVICE INTEREST,0.0,101,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9901,600000,"",I/F TRANSFR-DEBT/CEMETERY DBT PRIN,26000.0,101,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9901,700000,"",I/F TRANSFR-DEBT/CEMETERY DBT INT,2990.0,101,town-of-ossining_2026_adopted_875230e2.pdf
+expense,320,9901,905000,"",INTERFUND TRANSFER CAPITAL,0.0,101,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,1320,450000,"",CONTRACTUAL-AUDITOR,2000.0,103,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,1440,520000,"",TOWN ENGINEER-SEWER,11935.0,104,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,1680,520000,"",FINANCE/IT IMA-SEWER,13452.0,105,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,1930,458020,"",CERTIORARIS,5474.0,106,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,1980,400000,"",CONTRACTUAL,0.0,107,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,8120,100000,"",PERS SVCE-REGULAR,26658.0,108,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,8120,101000,"",PERS SVCE-OVERTIME,5000.0,108,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,8120,103000,"",OUT OF TITLE,0.0,108,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,8120,110000,"",PART TIME,0.0,108,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,8120,112000,"",STANDBY-PERSONNEL,7800.0,108,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,8120,201000,"",EQUIPMENT,7924.0,108,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,8120,402000,"",TELEPHONE,0.0,108,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,8120,403000,"",ELECTRICITY,30025.0,108,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,8120,446000,"",CONSULTING SERVICES,0.0,108,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,8120,456000,"",REPAIRS & MAINTENACE EQUIP,80000.0,108,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,8120,520000,"",INTER MUNICIPAL CONTRACTUAL,150000.0,108,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,9010,800000,"",EMPLOYEE BENEFITS,6607.0,109,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,9030,800000,"",EMPLOYEE BENEFITS,3019.0,109,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,9040,800000,"",EMPLOYEE BENEFITS,0.0,109,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,9730,417000,"",BOND & NOTE EXPENSE,2500.0,110,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,9730,600000,"",DEBT SERVICE PRINCIPAL,16274.0,110,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,9730,700000,"",DEBT SERVICE INTEREST,2858.0,110,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,9901,600000,"",DEBT SERVICE PRINCIPAL,79839.0,111,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,9901,700000,"",DEBT SERVICE INTEREST,8093.0,111,town-of-ossining_2026_adopted_875230e2.pdf
+expense,450,9901,905000,"",INTERFUND TRANSFER CAPITAL,0.0,111,town-of-ossining_2026_adopted_875230e2.pdf
+expense,500,1320,450000,"",CONTRACTUAL-AUDITOR,118.0,113,town-of-ossining_2026_adopted_875230e2.pdf
+expense,500,1680,520000,"",FINANCE/IT IMA-WATER,1014.0,114,town-of-ossining_2026_adopted_875230e2.pdf
+expense,500,1930,458020,"",CERTIORARIS,1005.0,115,town-of-ossining_2026_adopted_875230e2.pdf
+expense,500,9901,600000,"",DEBT SERVICE PRINCIPAL,31700.0,116,town-of-ossining_2026_adopted_875230e2.pdf
+expense,500,9901,700000,"",DEBT SERVICE INTEREST,798.0,116,town-of-ossining_2026_adopted_875230e2.pdf
+expense,630,1320,450000,"",CONTRACTUAL-AUDITOR,299.0,118,town-of-ossining_2026_adopted_875230e2.pdf
+expense,630,1680,520000,"",FINANCE/IT IMA-LIGHTING,1725.0,119,town-of-ossining_2026_adopted_875230e2.pdf
+expense,630,1930,458020,"",CERTIORARIS,1281.0,120,town-of-ossining_2026_adopted_875230e2.pdf
+expense,630,5182,403000,"",ELECTRICITY,49592.0,121,town-of-ossining_2026_adopted_875230e2.pdf
+expense,630,5182,456000,"",REPAIRS & MAINTENACE EQUIP,5500.0,121,town-of-ossining_2026_adopted_875230e2.pdf
+expense,630,9730,417000,"",BOND & NOTE EXPENSE,0.0,122,town-of-ossining_2026_adopted_875230e2.pdf
+expense,630,9730,600000,"",DEBT SERVICE PRINCIPAL,0.0,122,town-of-ossining_2026_adopted_875230e2.pdf
+expense,630,9730,700000,"",DEBT SERVICE INTEREST,0.0,122,town-of-ossining_2026_adopted_875230e2.pdf
+expense,630,9901,600000,"",DEBT SERVICE PRINCIPAL,489.0,123,town-of-ossining_2026_adopted_875230e2.pdf
+expense,630,9901,700000,"",DEBT SERVICE INTEREST,28.0,123,town-of-ossining_2026_adopted_875230e2.pdf
+expense,630,9901,905000,"",INTERFUND TRANSFER CAPITAL,0.0,123,town-of-ossining_2026_adopted_875230e2.pdf
+expense,640,1320,450000,"",CONTRACTUAL-AUDITOR,2484.0,125,town-of-ossining_2026_adopted_875230e2.pdf
+expense,640,1680,520000,"",FINANCE/IT IMA-FIRE,26304.0,126,town-of-ossining_2026_adopted_875230e2.pdf
+expense,640,1930,458020,"",CERTIORARIS,2800.0,127,town-of-ossining_2026_adopted_875230e2.pdf
+expense,640,3410,400000,"",CONTRACTUAL,198487.0,128,town-of-ossining_2026_adopted_875230e2.pdf
+expense,640,3410,446000,"",CONTRACTUAL - FIRE HOUSE STUDY,0.0,128,town-of-ossining_2026_adopted_875230e2.pdf
+expense,640,3410,520000,"",INTER MUNICIPAL CONTRACTUAL,663662.0,128,town-of-ossining_2026_adopted_875230e2.pdf
+expense,640,9901,600000,"",DEBT SERVICE PRINCIPAL,4455.0,129,town-of-ossining_2026_adopted_875230e2.pdf
+expense,640,9901,700000,"",DEBT SERVICE INTEREST,239.0,129,town-of-ossining_2026_adopted_875230e2.pdf
+expense,640,9901,905000,"",INTERFUND TRANSFER CAPITAL,0.0,129,town-of-ossining_2026_adopted_875230e2.pdf
+expense,650,1320,450000,"",CONTRACTUAL-AUDITOR,2315.0,131,town-of-ossining_2026_adopted_875230e2.pdf
+expense,650,1680,520000,"",FINANCE/IT IMA-REFUSE & RECY,23061.0,132,town-of-ossining_2026_adopted_875230e2.pdf
+expense,650,1930,458020,"",CERTIORARIS,2000.0,133,town-of-ossining_2026_adopted_875230e2.pdf
+expense,650,8160,405000,"",PRINTING AND POSTAGE,1800.0,134,town-of-ossining_2026_adopted_875230e2.pdf
+expense,650,8160,520000,"",INTER MUNICIPAL CONTRACTUAL,27400.0,134,town-of-ossining_2026_adopted_875230e2.pdf
+expense,650,8160,522000,"",REFUSE COUNTY OF WESTCHESTER,60000.0,134,town-of-ossining_2026_adopted_875230e2.pdf
+expense,650,8160,523000,"",CONTRACTUAL REFUSE,651240.0,134,town-of-ossining_2026_adopted_875230e2.pdf
+expense,650,8160,524000,"",RECYCLING&ENVIR.WASTE DISPOSAL,12000.0,134,town-of-ossining_2026_adopted_875230e2.pdf
+expense,650,9901,600000,"",DEBT SERVICE PRINCIPAL,4298.0,135,town-of-ossining_2026_adopted_875230e2.pdf
+expense,650,9901,700000,"",DEBT SERVICE INTEREST,238.0,135,town-of-ossining_2026_adopted_875230e2.pdf
+expense,650,9901,905000,"",INTERFUND TRANSFER CAPITAL,0.0,135,town-of-ossining_2026_adopted_875230e2.pdf
+expense,660,1320,450000,"",CONTRACTUAL-AUDITOR,3000.0,137,town-of-ossining_2026_adopted_875230e2.pdf
+expense,660,1680,520000,"",FINANCE/IT IMA-FIRE,42741.0,137,town-of-ossining_2026_adopted_875230e2.pdf
+expense,660,1930,458020,"",CERTIORARIS,3000.0,137,town-of-ossining_2026_adopted_875230e2.pdf
+expense,660,4540,520000,"",AMBULANCE,1409499.0,137,town-of-ossining_2026_adopted_875230e2.pdf
+expense,660,9901,600000,"",DEBT SERVICE PRINCIPAL,1595.0,137,town-of-ossining_2026_adopted_875230e2.pdf
+expense,660,9901,700000,"",DEBT SERVICE INTEREST,59.0,137,town-of-ossining_2026_adopted_875230e2.pdf
+expense,660,9901,905000,"",INTERFUND TRANSFER CAPITAL,0.0,137,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0100,100100,"",REAL PROPERTY TAXES,4531533.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0110,105100,"",GAIN ON SALE OF PROPERTY,0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0110,108200,"",PILOT - PINES AT NARRAGANSETT,847.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0110,108300,"",PILOT - SNOWDEN HOUSE,1212.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0110,108400,"",PILOT - 30 WATER STREET,4666.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0110,108500,"",PILOT - 136-140 CROTON AVE,1167.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0110,108600,"",PILOT - MAPLE HOUSE,1197.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0110,108700,"",PILOT - HARBOR SQUARE,0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0110,108800,"",PILOTS,181.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0110,109000,"",INTEREST & PENALTIES ON TAXES,500000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0201,123500,"",CHARGES-TAX ADVERTISING & EXP,8000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0201,125500,"",CLERK FEES,7500.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0201,160100,"",PUBLIC HEALTH FEES,15000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0201,171100,"",CHARGING STATION REVENUE,5000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0201,200100,"",PARK AND RECREATION CHARGES,38000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0201,204000,"",MARINA FEES,1500.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0201,278000,"",MEALS-SNAP FEES,3000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0201,278100,"",CALL A CAB FEES,18000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0201,278200,"",C-1 CONG MEAL FEES,8000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0201,278300,"",C-2 HOME DEL.MEAL FEES,10000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0201,278400,"",TRANSPORTATION FEES,1000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0201,278500,"","NUTRITION PROG, EISEP COUNTY POR",0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0208,213000,"",RESIDENTIAL KIT SALES (FOODSC),2000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0220,235300,"",CLERK IMA SVCS-VILLAGE,220756.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0220,235400,"",PARKING IMA SVCS-VILLAGE,98682.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0220,235500,"",ELECTIONS IMA SVCS-COUNTY,7300.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0240,240100,"",INTEREST EARNINGS,90000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0240,241000,"",RENTAL OF PROPERTY-INDIVIDUAL,14000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0250,254300,"",DOG REDEMPTION FEES,0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0250,254400,"",DOG LICENSE FEE,5000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0250,255500,"",FILMING PERMITS,0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0260,261000,"",FINES AND FORFEITURES,230000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0260,262000,"",FORFEITURE OF DEPOSITS,0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0265,265500,"",MINOR SALES/RECYCLABLES,0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0265,266500,"",SALE OF SURPLUS EQUIPMENT,0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0265,268000,"",INSURANCE RECOVERIES,0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0270,270100,"",REFUND OF PRIOR YEARS EXPEND.,0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0270,270500,"",GIFTS AND DONATIONS,3000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0270,275000,"",AIM RELATED PAYMENTS,0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0270,277000,"",UNCLASSIFIED REVENUES,2000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0270,277500,"",MEMO BILL/ADMIN CHARGES,9000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0300,300100,"",STATE AID PER CAPITAL,151000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0300,300500,"",STATE AID MORTGAGE TAX,461488.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0300,308900,"",STATE AID-OTHER GENERAL GOVT,5000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0300,378800,"",NYS TRANSPORTATION REVENUE,0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0300,378900,"",STATE AID-WIN,38000.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0300,382000,"",STATE AID-YOUTH PROGRAMS,0.0,12,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0300,396000,"",STATE AID-EMERG DISASTER ASST,0.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0300,398900,"",ST AID-OTHER HOME&COMM SVCS,0.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0400,408900,"",FEDERAL - ARPA,0.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0400,477200,"",FEDERAL-3B PROGRAM/AGING,10000.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0400,477300,"",FEDERAL-C1 CONG.MEALS,49038.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0400,477400,"",FEDERAL-C2 HOME DEL.MEALS,20041.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0400,477600,"",FEDERAL-COMMODITY FUNDING,38633.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0400,477700,"",FEDERAL-3B TRANSPORTATION,3000.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0400,477800,"",FEDERAL-HDC2 FFCR ACT HDC3 CARE,0.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0400,496000,"",FEDERAL-EMERG DISASTER ASST,0.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0500,503137,"",I/F TRANS IN-CAPITAL FUND,0.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0500,503136,"",I/F TRANS IN-DEBT SVCE FUND,13916.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,100,0600,479500,"",APPROPRIATED FUND BALANCE,0.0,13,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0100,100100,"",REAL PROPERTY TAXES,3186164.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0110,108800,"",PILOTS,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0120,111000,"",SALES TAX DISTRIBUTION,1200000.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0120,117000,"",CABLE T.V. FRANCHISE FEES,140000.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0201,128900,"",PEG ACCESS FEE,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0203,155000,"",FALSE ALARM FINES,500.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0203,155100,"",ALARM REGISTRATION,9000.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0203,156000,"",SAFETY INSPECTION FEES,120000.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0203,158900,"",OTHER PUBLIC SAFTY DEPT INC,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0208,211000,"",ZONING FEES,1000.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0208,211500,"",PLANNING BOARD FEES,2000.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0208,211600,"",PLANNING CONSULTANT FEES,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0220,238900,"",BUS SHELTER IMA-COUNTY,1000.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0240,240100,"",INTEREST EARNINGS,37000.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0240,240105,"",INT EARNED-PEG CAPITAL CABLE,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0250,255500,"",FILMING PERMITS,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0265,266500,"",SALE OF SURPLUS EQUIPMENT,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0265,268200,"",NYMIR INSURANCE REIMBRMT,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0265,268000,"",INSURANCE RECOVERIES,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0270,270100,"",REFUND OF PRIOR YEARS EXPEND.,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0270,277000,"",UNCLASSIFIED REVENUES,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0280,503136,"",I/F TRANS IN-DEBT SVCE FUND,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0300,300500,"",STATE AID MORTGAGE TAX,84793.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0300,308900,"",STATE AID-OTHER GENERAL GOVT,0.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,200,0600,479500,"",APPROPRIATED FUND BALANCE,50000.0,53,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0100,100100,"",REAL PROPERTY TAXES,2944877.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0110,108800,"",PILOTS,0.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0220,226800,"",SNOW REMOVAL-COUNTY & STATE,1000.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0240,240100,"",INTEREST EARNINGS,20000.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0250,256000,"",ROAD OPENING PERMITS,6481.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0265,265500,"",MINOR SALES/RECYCLABLES,1000.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0265,266500,"",SALE OF SURPLUS EQUIPMENT,0.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0265,268200,"",NYMIR INSURANCE REIMBRMT,0.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0265,268300,"",WORKER'S COMP INS RECOVERIES,6000.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0270,270100,"",REFUND OF PRIOR YEARS EXPEND.,0.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0270,277000,"",UNCLASSIFIED REVENUES,0.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0300,396000,"",STATE AID-EMERG DISASTER ASST,0.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0400,496000,"",FEDERAL-EMERG DISASTER ASST,0.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0500,503120,"",I/F TRANS IN-TOWN OUTSIDE,385000.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0500,503136,"",I/F TRANS IN-DEBT SVCE FUND,0.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0500,503137,"",I/F TRANS IN-CAPITAL FUND,0.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,310,0600,479500,"",APPROPRIATED FUND BALANCE,0.0,78,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0208,219000,"",SALE OF CEMETERY PLOTS,90000.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0208,219100,"",INTERMENTS,100000.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0208,219200,"",INSCRIPTIONS,350.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0208,219300,"",FOUNDATION FOR PLOT,20000.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0208,219400,"",DONATIONS,0.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0208,219500,"",COLUMBARIUM PLAQUES,2000.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0240,240100,"",INTEREST EARNINGS,200.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0265,265500,"",MINOR SALES/RECYCLABLES,0.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0265,266500,"",SALE OF SURPLUS EQUIPMENT,0.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0265,268000,"",INSURANCE RECOVERIES,0.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0265,268200,"",NYMIR INSURANCE REIMBRMT,0.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0270,270100,"",REFUND OF PRIOR YEARS EXPEND.,0.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0270,277000,"",UNCLASSIFIED REVENUES,0.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0280,503100,"",I/F TRANS IN-GENERAL FUND,250314.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0280,503137,"",I/F TRANS IN-CAPITAL FUND,0.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,320,0600,479500,"",APPROPRIATED FUND BALANCE,99444.0,94,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,450,0100,100100,"",REAL PROPERTY TAXES,283983.0,102,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,450,0208,212200,"",SEWER UNIT CHARGES,147975.0,102,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,450,0208,221100,"",PARKER BALE IMA CHRG-VILL,21000.0,102,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,450,0208,237900,"",SEWER SERVICE-IBM,5000.0,102,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,450,0240,240100,"",INTEREST EARNINGS,1500.0,102,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,450,0265,266500,"",SALE OF SURPLUS EQUIPMENT,0.0,102,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,450,0265,268200,"",NYMIR INSURANCE REIMBRMT,0.0,102,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,450,0270,270100,"",REFUND OF PRIOR YEARS EXPEND.,0.0,102,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,450,0300,396000,"",STATE-EMERGENCY DISASTER ASSIST,0.0,102,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,450,0400,496000,"",FEDERAL-EMERGENCY DISASTER ASSIST,0.0,102,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,450,0280,503136,"",I/F TRANS IN-DEBT SVCE FUND,0.0,102,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,500,0100,100100,"",REAL PROPERTY TAXES,34615.0,112,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,500,0240,240100,"",INTEREST EARNINGS,20.0,112,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,500,0280,503136,"",I/F TRANS IN-DEBT SVCE FUND,0.0,112,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,630,0100,100100,"",REAL PROPERTY TAXES,58889.0,117,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,630,0240,240100,"",INTEREST EARNINGS,25.0,117,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,640,0100,100100,"",REAL PROPERTY TAXES,895810.0,124,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,640,0240,240100,"",INTEREST EARNINGS,2621.0,124,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,650,0100,100100,"",REAL PROPERTY TAXES,781852.0,130,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,650,0240,240100,"",INTEREST EARNINGS,2500.0,130,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,650,0270,270100,"",REFUND OF PRIOR YEAR EXPEND,0.0,130,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,660,0100,100100,"",REAL PROPERTY TAXES,758478.0,136,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,660,0110,108800,"",PILOTS,216.0,136,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,660,0204,235100,"",AMBULANCE SERVICES-OTH GOV,700000.0,136,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,660,0240,240100,"",INTEREST EARNINGS,1200.0,136,town-of-ossining_2026_adopted_875230e2.pdf
+revenue,660,0600,479500,"",APPROPRIATED FUND BALANCE,0.0,136,town-of-ossining_2026_adopted_875230e2.pdf

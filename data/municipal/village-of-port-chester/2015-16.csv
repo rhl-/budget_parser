@@ -1,0 +1,588 @@
+side,fund,function,object,department,description,amount,page,file
+expense,001,1010,100,VILLAGE BOARD,PERSONNEL SERVICES,31200.0,159,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1010,403,VILLAGE BOARD,EDUCATION & TRAINING,1500.0,159,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1010,406,VILLAGE BOARD,OFFICE SUPPLIES,500.0,159,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,100,VILLAGE JUSTICE,PERSONNEL SERVICES,683655.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,101,VILLAGE JUSTICE,OVERTIME,12000.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,105,VILLAGE JUSTICE,OUT OF TITLE,1500.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,111,VILLAGE JUSTICE,PERSONNEL - PART TIME,26455.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,200,VILLAGE JUSTICE,EQUIPMENT,0.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,400,VILLAGE JUSTICE,CONTRACTUAL,1500.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,403,VILLAGE JUSTICE,EDUCATION & TRAINING,10000.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,406,VILLAGE JUSTICE,OFFICE SUPPLIES,4000.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,407,VILLAGE JUSTICE,INTERPRETER,40000.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,408,VILLAGE JUSTICE,O/S COURT REPORTER,10000.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,410,VILLAGE JUSTICE,PRINTING,1500.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,411,VILLAGE JUSTICE,COMPUTER SERVICES,0.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,462,VILLAGE JUSTICE,SOFTWARE & SYST SUP,950.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,491,VILLAGE JUSTICE,TICKET COLLECTION CHG,200000.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,492,VILLAGE JUSTICE,AUDITORS FEES,1200.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1110,499,VILLAGE JUSTICE,JURY TERM,600.0,160,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1210,100,MAYOR,PERSONNEL SERVICES,12633.0,161,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1210,111,MAYOR,PERSONNEL P/T,0.0,161,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1210,197,MAYOR,VAC BUYOUT-PS,0.0,161,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1210,199,MAYOR,FINAL RETIREMT PAYOUT,0.0,161,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1210,400,MAYOR,CONTRACTUAL,0.0,161,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1210,403,MAYOR,EDUCATION & TRAINING,1000.0,161,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1210,406,MAYOR,OFFICE SUPPLIES,2000.0,161,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1230,100,VILLAGE MANAGER,PERSONNEL SERVICES,308444.0,162,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1230,101,VILLAGE MANAGER,PERSONNEL O/T,1500.0,162,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1230,111,VILLAGE MANAGER,PERSONNEL - P/T,0.0,162,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1230,197,VILLAGE MANAGER,VACATION BUYOUT,0.0,162,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1230,400,VILLAGE MANAGER,CONTRACTUAL,8500.0,162,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1230,403,VILLAGE MANAGER,EDUCATION & TRAINING,5500.0,162,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1230,406,VILLAGE MANAGER,OFFICE SUPPLIES,3200.0,162,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1240,111,HUMAN RESOURCES,PERSONNEL P/T,30000.0,163,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1240,404,HUMAN RESOURCES,EMPLOYEE TRAINING,10000.0,163,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,100,FINANCE,PERSONNEL SERVICES,352236.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,101,FINANCE,OVERTIME,2500.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,111,FINANCE,PART TIME,23000.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,197,FINANCE,VACATION BUYOUT,0.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,200,FINANCE,EQUIPMENT,1000.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,400,FINANCE,CONTRACTUAL,5000.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,403,FINANCE,EDUCATION & TRAINING,7000.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,406,FINANCE,OFFICE SUPPLIES,5500.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,411,FINANCE,COMPUTER SERVICES,0.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,422,FINANCE,LEASE & MAINT. CONTR,2000.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,462,FINANCE,APP/SYS SUPPORT,51400.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,477,FINANCE,BOND/BAN FILING,20000.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1320,492,FINANCE,AUDITORS FEES,45685.0,164,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1350,445,ASSESSMENT,TAX COLLECTION FEE,118000.0,165,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1410,100,VILLAGE CLERK,PERSONNEL SERVICES,150909.0,166,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1410,101,VILLAGE CLERK,OVERTIME,1500.0,166,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1410,111,VILLAGE CLERK,PERSONNEL - P/T,17850.0,166,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1410,200,VILLAGE CLERK,EQUIPMENT,5000.0,166,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1410,400,VILLAGE CLERK,CONTRACTUAL,5000.0,166,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1410,403,VILLAGE CLERK,EDUCATION & TRAINING,3500.0,166,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1410,405,VILLAGE CLERK,DECALS,500.0,166,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1410,406,VILLAGE CLERK,OFFICE SUPPLIES,8500.0,166,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1410,407,VILLAGE CLERK,INTERPRETER,500.0,166,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1410,411,VILLAGE CLERK,CODE BOOK SUBSCRIPT,5000.0,166,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1410,422,VILLAGE CLERK,LEASE & MAINT. CONTR,0.0,166,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1410,476,VILLAGE CLERK,PUBLICATION OF NOTICES,15000.0,166,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1420,100,LAW,PERSONNEL SERVICES,186939.0,167,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1420,111,LAW,PERSONNEL - P/T,0.0,167,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1420,197,LAW,VACATION BUYOUT- PS,0.0,167,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1420,400,LAW,CONTRACTUAL,25000.0,167,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1420,401,LAW,SPECIALIZED LITIGATION,10000.0,167,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1420,403,LAW,EDUCATION & TRAINING,4000.0,167,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1420,406,LAW,OFFICE SUPPLIES,2200.0,167,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1420,468,LAW,LABOR COUNSEL,70000.0,167,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1420,493,LAW,CONTR. PROSEC SRV.,106000.0,167,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1420,498,LAW,LAW BOOKS/COMP RES.,7000.0,167,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1440,100,ENGINEERING,PERSONNEL SERVICES,120000.0,168,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1440,400,ENGINEERING,CONTRACTUAL,20000.0,168,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1450,100,ELECTIONS,PERSONNEL SERVICES,30000.0,169,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1450,101,ELECTIONS,PERSONNEL - OVERTIME,3000.0,169,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1450,111,ELECTIONS,PERSONNEL - PART TIME,2000.0,169,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1450,400,ELECTIONS,CONTRACTUAL EXPENSE,10000.0,169,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1450,406,ELECTIONS,OFFICE SUPPLIES,20000.0,169,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1450,410,ELECTIONS,PRINTING,15000.0,169,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1450,423,ELECTIONS,ELECTION INSP./TECHNIC.,40000.0,169,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1450,424,ELECTIONS,ELECTION RENTALS,6000.0,169,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1450,425,ELECTIONS,ELECTION MOVING,10000.0,169,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1450,476,ELECTIONS,PUBLICATION OF NOTICES,14000.0,169,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1460,111,RECORDS MGT.,PART TIME,12000.0,170,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1460,200,RECORDS MGT.,EQUIPMENT,0.0,170,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1460,400,RECORDS MGT.,CONTRACTUAL,9500.0,170,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1620,100,BLDGS.-VLG OWN,PERSONNEL SERVICES,78874.0,171,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1620,111,BLDGS.-VLG OWN,PERSONNEL P/T,0.0,171,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1620,200,BLDGS.-VLG OWN,EQUIPMENT,3500.0,171,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1620,400,BLDGS.-VLG OWN,CONTRACTUAL,15000.0,171,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1620,413,BLDGS.-VLG OWN,LIGHT & POWER,30000.0,171,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1620,415,BLDGS.-VLG OWN,WATER CHARGES,2600.0,171,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1620,416,BLDGS.-VLG OWN,HEATING FUEL,23000.0,171,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1620,417,BLDGS.-VLG OWN,BLDG REPAIRS & MAINT.,65000.0,171,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1620,422,BLDGS.-VLG OWN,LEASE & MAINT. CONTR.,6500.0,171,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1620,446,BLDGS.-VLG OWN,POSTAGE (350 N. MAIN),4000.0,171,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1621,100,BLDGS. (VLG HALL),PERSONNEL SERV,95342.0,172,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1621,101,BLDGS. (VLG HALL),PERSONNEL O/T,150.0,172,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1621,111,BLDGS. (VLG HALL),PERSONNEL P/T,0.0,172,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1621,200,BLDGS. (VLG HALL),EQUIPMENT,4000.0,172,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1621,400,BLDGS. (VLG HALL),CONTRACTUAL,27000.0,172,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1621,401,BLDGS. (VLG HALL),MATERIALS & SUPPLIES,16000.0,172,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1621,413,BLDGS. (VLG HALL),LIGHT & POWER,107000.0,172,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1621,414,BLDGS. (VLG HALL),NATURAL GAS,23000.0,172,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1621,415,BLDGS. (VLG HALL),WATER CHARGES,9000.0,172,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1621,417,BLDGS. (VLG HALL),BLDG REPAIRS & MAINT.,40000.0,172,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1621,439,BLDGS. (VLG HALL),POSTAGE 222 GC),15000.0,172,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,100,CENTRAL GARAGE,PERSONNEL SERVICES,354724.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,101,CENTRAL GARAGE,OVERTIME,15000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,250,CENTRAL GARAGE,EQUIPMENT,4000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,405,CENTRAL GARAGE,TIRES,75000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,406,CENTRAL GARAGE,OFFICE SUPPLIES,5000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,411,CENTRAL GARAGE,COMPUTER SERVICES,0.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,413,CENTRAL GARAGE,LIGHT & POWER,24000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,415,CENTRAL GARAGE,WATER CHARGES,2500.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,416,CENTRAL GARAGE,HEATING FUEL,13000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,417,CENTRAL GARAGE,BLDG. REPAIRS & MAINT.,22000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,418,CENTRAL GARAGE,TRANSPORTATION,300.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,420,CENTRAL GARAGE,GASOLINE USAGE,195000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,421,CENTRAL GARAGE,MOTOR OIL & LUBRICANT,40000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,431,CENTRAL GARAGE,PARTS - VEHICLE EQUIP,190000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,432,CENTRAL GARAGE,COLLISION & PAINTING,20000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,444,CENTRAL GARAGE,UNIFORMS,6000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,462,CENTRAL GARAGE,SFTWR/SYS SUPPORT,5200.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1640,503,CENTRAL GARAGE,DIESEL FUEL,187000.0,173,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1650,100,INFORMATION TECH. & COMMUNICATIONS,PERSONNEL SERVICES,5233.0,174,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1650,200,INFORMATION TECH. & COMMUNICATIONS,EQUIPMENT,40000.0,174,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1650,400,INFORMATION TECH. & COMMUNICATIONS,CONTRACTUAL EXPENSE,24000.0,174,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1650,402,INFORMATION TECH. & COMMUNICATIONS,VOICE & DATA SYSTEMS,117000.0,174,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1650,411,INFORMATION TECH. & COMMUNICATIONS,COMPUTER SERVICES,60300.0,174,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1650,462,INFORMATION TECH. & COMMUNICATIONS,WEBSITE- SYSTEM SUPP.,16500.0,174,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1910,400,INSURANCE,CONTRACTUAL EXP,613000.0,175,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1920,400,MUN. ASSOC. DUES,CONTRACTUAL EXP,13500.0,176,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1930,400,JUDGMENT/CLAIMS,CONTRACTUAL EXP,50000.0,177,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1950,479,TAXES & ASSESS.,TAXES (VILLAGE PROP.),122000.0,178,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1960,480,TAX CERTIORARI'S,REFUND-REAL PROP. TAX,55000.0,179,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1980,474,METRO COM TRANSP,MTA PAYROLL TAX,56000.0,180,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1989,400,SCH-STUDIO SVCS.,CONTRACTUAL EXP,0.0,181,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,1990,400,CONTINGENCY,CONTINGENCY (BUDGET),300000.0,182,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,100,POLICE,PERSONNEL SERVICES,6579984.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,101,POLICE,OVERTIME,500000.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,102,POLICE,LONGEVITY PAY,138150.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,105,POLICE,OUT OF TITLE PAY,22615.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,106,POLICE,HOLIDAY PAY,168100.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,124,POLICE,SICK INCENTIVE PAY,14709.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,125,POLICE,OVERTIME (VLG. COURT),10506.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,126,POLICE,OVERTIME (CTY. COURT),26266.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,143,POLICE,IN SERVICE TRAINING,183137.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,197,POLICE,VACATION BUYOUT,52531.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,198,POLICE,SUPER HOLIDAY PAY,42025.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,199,POLICE,FINAL RETIREMENT(LUMP,109601.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,200,POLICE,EQUIPMENT,12000.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,203,POLICE,VEHICLES,0.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,220,POLICE,SERVICE EQUIPMENT,0.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,402,POLICE,VOICE & DATA SYSTEM,28000.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,404,POLICE,HEALTH CLUB REIMB.,16000.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,405,POLICE,TIRES,0.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,406,POLICE,OFFICE SUPPLIES,16000.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,409,POLICE,SERVICE SUPPLIES,30000.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,411,POLICE,COMPUTER SERVICES,30000.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,412,POLICE,MEDICAL SERVICES,4000.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,418,POLICE,TRANSPORTATION,450.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,422,POLICE,LEASE & MAINT. CONTR,16000.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,428,POLICE,INVESTIGATIONS,10000.0,183,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,430,POLICE,IN SERVICE TRAINING,0.0,184,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,431,POLICE,PARTS (VEHICLE EQUIP.),75000.0,184,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,432,POLICE,COLLISION & PAINT CHGS,17000.0,184,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,435,POLICE,ABANDONED VEH. TOW,1400.0,184,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,441,POLICE,POLICE SCHOOLING,10000.0,184,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,442,POLICE,PROFESSIONAL DEVELOP,15000.0,184,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,444,POLICE,UNIFORMS,85000.0,184,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,482,POLICE,RADIO REPAIRS,5000.0,184,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,491,POLICE,TICKET PRINTING CHGS.,0.0,184,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3120,497,POLICE,911/NIXLE,7700.0,184,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3127,100,POLICE (CIVILIAN),PERSONNEL SERVICES,144854.0,185,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3127,101,POLICE (CIVILIAN),PERSONNEL OVERTIME,1000.0,185,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3127,110,POLICE (CIVILIAN),PARK PATROL,12000.0,185,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3127,111,POLICE (CIVILIAN),PART TIME,100625.0,185,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3127,112,POLICE (CIVILIAN),SCH. CROSSING GUARDS,98000.0,185,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3127,138,POLICE (CIVILIAN),COURT SECURITY (P/T),45000.0,185,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3127,197,POLICE (CIVILIAN),VACATION BUYOUT,1700.0,185,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3127,400,POLICE (CIVILIAN),CONTRACTUAL (AUX.),0.0,185,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3127,444,POLICE (CIVILIAN),UNIFORMS,1500.0,185,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3127,565,POLICE (CIVILIAN),UNIFORMS-PARK PATROL,500.0,185,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3127,566,POLICE (CIVILIAN),UNIFORM-COURT SECURIT,1000.0,185,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3127,567,POLICE (CIVILIAN),UNIFORMS AUX POLICE,2500.0,185,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3150,484,VILLAGE JAIL,JAIL - FOOD,1800.0,186,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3320,100,STREET PARKING,PERSONNEL SERVICES,109570.0,187,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3320,201,STREET PARKING,PARKING METERS,7000.0,187,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3320,400,STREET PARKING,METER REPAIRS,165000.0,187,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3320,401,STREET PARKING,MATERIAL & SUPPLIES,54000.0,187,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,100,FIRE DEPARTMENT,PERSONNEL SERVICES,638190.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,101,FIRE DEPARTMENT,OVERTIME,75000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,102,FIRE DEPARTMENT,LONGEVITY,7700.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,106,FIRE DEPARTMENT,HOLIDAY PAY,31000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,111,FIRE DEPARTMENT,CLEANERS (P/T),2000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,114,FIRE DEPARTMENT,FIREMEN CLERK DUTY,2000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,123,FIRE DEPARTMENT,I.T. STIPEND,2000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,143,FIRE DEPARTMENT,IN SERVICE TRAINING,42000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,144,FIRE DEPARTMENT,UNIFORM ALLOWANCE,6000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,145,FIRE DEPARTMENT,EMT STIPEND,2000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,198,FIRE DEPARTMENT,SUPER HOLIDAY PAY,6000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,199,FIRE DEPARTMENT,FINAL RTRMNT PAYOUT,0.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,200,FIRE DEPARTMENT,EQUIPMENT,60000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,201,FIRE DEPARTMENT,TOOLS & SUPPLIES,12500.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,202,FIRE DEPARTMENT,FIRE HOUSE SUPPLIES,6000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,252,FIRE DEPARTMENT,HOSE REPLACEMENT,11500.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,400,FIRE DEPARTMENT,CONTRACTUAL,500.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,403,FIRE DEPARTMENT,EDUCATION & TRAINING,2500.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,404,FIRE DEPARTMENT,HLTH CLUB REIMBURSEM,1250.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,406,FIRE DEPARTMENT,OFFICE SUPPLIES,3000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,411,FIRE DEPARTMENT,COMPUTER SERVICES,0.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,413,FIRE DEPARTMENT,LIGHT & POWER,48000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,414,FIRE DEPARTMENT,NATURAL GAS CHGS,20000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,415,FIRE DEPARTMENT,WATER CHARGES,5000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,416,FIRE DEPARTMENT,HEATING FUEL,24000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,417,FIRE DEPARTMENT,BLDG. REPAIRS & MAINT.,55000.0,188,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,419,FIRE DEPARTMENT,FIRE HYDRANTS,0.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,422,FIRE DEPARTMENT,LEASE & MAINT. CONTR,0.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,429,FIRE DEPARTMENT,CHIEF'S EMERG. PLAN,1500.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,430,FIRE DEPARTMENT,FIRE INSPECTION,17000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,431,FIRE DEPARTMENT,PARTS (VEHICLES),55000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,432,FIRE DEPARTMENT,COLLISION & PAINTING,20000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,442,FIRE DEPARTMENT,VOLUNTEER TRAINING,10000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,443,FIRE DEPARTMENT,PAID UNIFORM ALLOW,9000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,444,FIRE DEPARTMENT,VOLUNTEER UNIFORM,3000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,445,FIRE DEPARTMENT,TURNOUT GEAR (VOL.),70000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,447,FIRE DEPARTMENT,TURNOUT GEAR (PAID),10000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,451,FIRE DEPARTMENT,SCOTT AIR PAC MAINT,20000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,452,FIRE DEPARTMENT,HOSE & LADDER TESTING,13000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,481,FIRE DEPARTMENT,PHYSICALS,14000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,482,FIRE DEPARTMENT,RADIO CONTR & REPAIR,21000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,504,FIRE DEPARTMENT,FIRE PREVENTION,6000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,511,FIRE DEPARTMENT,VACCINATIONS,9158.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3410,512,FIRE DEPARTMENT,REHABILITATION,5000.0,189,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3510,400,ANIMAL CONTROL,CONTRACTUAL,6000.0,190,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,100,BUILDING DEPARTMENT,PERSONNEL SERVICES,465768.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,101,BUILDING DEPARTMENT,OVERTIME,15000.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,111,BUILDING DEPARTMENT,PART TIME,104950.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,197,BUILDING DEPARTMENT,VACATION BUYOUT,0.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,199,BUILDING DEPARTMENT,FINAL RTRMT PAYOUT,0.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,200,BUILDING DEPARTMENT,EQUIPMENT,6000.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,400,BUILDING DEPARTMENT,CONTRACTUAL,0.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,403,BUILDING DEPARTMENT,EDUCATION & TRAINING,12500.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,406,BUILDING DEPARTMENT,OFFICE SUPPLIES,8000.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,411,BUILDING DEPARTMENT,COMPUTER SERVICES,0.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,422,BUILDING DEPARTMENT,LEASE & MAINT. CONTR.,1500.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,440,BUILDING DEPARTMENT,POSTAGE (222 GC),2500.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,462,BUILDING DEPARTMENT,SOFTWARE & SYS SUP,4000.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3620,485,BUILDING DEPARTMENT,CODE ENFORCEMENT,5000.0,191,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,100,CODE ENFORCEMENT,PERSONNEL SERVICES,569642.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,101,CODE ENFORCEMENT,OVERTIME,20000.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,105,CODE ENFORCEMENT,OUT OF TITLE,0.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,111,CODE ENFORCEMENT,P/T PERSONNEL,32000.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,197,CODE ENFORCEMENT,VACATION BUYOUT,0.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,199,CODE ENFORCEMENT,FINAL RTRMT PAYOUT,0.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,200,CODE ENFORCEMENT,EQUIPMENT,0.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,400,CODE ENFORCEMENT,CONTRACTUAL,2000.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,403,CODE ENFORCEMENT,EDUCATION & TRAINING,3000.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,406,CODE ENFORCEMENT,OFFICE SUPPLIES,8000.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,410,CODE ENFORCEMENT,PRINTING,2000.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,411,CODE ENFORCEMENT,COMPUTER SERVICES,0.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,440,CODE ENFORCEMENT,POSTAGE,2000.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,462,CODE ENFORCEMENT,SOFTWARE & SYS SUP,4000.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,3989,485,CODE ENFORCEMENT,CODE ENFORCEMENT,3000.0,192,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,4540,436,AMBULANCE,VOLUNTEER,261723.0,193,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5010,100,STREET ADMIN.,PERSONNEL SERVICES,265044.0,194,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5010,111,STREET ADMIN.,PERSONNEL P/T,13650.0,194,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5010,197,STREET ADMIN.,VACATION BUYOUT,0.0,194,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5010,200,STREET ADMIN.,EQUIPMENT,1500.0,194,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5010,403,STREET ADMIN.,EDUCATION & TRAINING,750.0,194,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5010,406,STREET ADMIN.,OFFICE SUPPLIES,1500.0,194,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5110,100,STREET MAINT.,PERSONNEL SERVICES,440558.0,195,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5110,101,STREET MAINT.,OVERTIME,40000.0,195,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5110,105,STREET MAINT.,OUT OF TITLE PAY,6000.0,195,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5110,199,STREET MAINT.,FINAL RETIREMENT PAY,0.0,195,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5110,201,STREET MAINT.,TOOLS & SUPPLIES,2100.0,195,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5110,400,STREET MAINT.,CONTRACTUAL,0.0,195,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5110,401,STREET MAINT.,MATERIALS & SUPPLIES,60000.0,195,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5110,444,STREET MAINT.,UNIFORMS,22000.0,195,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5110,472,STREET MAINT.,TREES,10000.0,195,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5110,481,STREET MAINT.,PHYSICALS,2000.0,195,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5110,482,STREET MAINT.,RADIO CONTR. & REPAIRS,5000.0,195,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5140,101,SNOW REMOVAL,OVERTIME,80000.0,196,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5140,201,SNOW REMOVAL,TOOLS & SUPPLIES,300.0,196,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5140,400,SNOW REMOVAL,CONTRACTUAL,5000.0,196,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5140,487,SNOW REMOVAL,SAND & SALT,90000.0,196,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5180,200,STREET LIGHTING,EQUIPMENT,5000.0,197,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5180,201,STREET LIGHTING,TOOLS & SUPPLIES,30000.0,197,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5180,238,STREET LIGHTING,TRAFFIC SIGNAL MAINT.,30000.0,197,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5180,413,STREET LIGHTING,LIGHT & POWER,387000.0,197,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5190,100,STREET CLEANING,PERSONNEL SERVICES,65918.0,198,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5190,101,STREET CLEANING,OVERTIME,6500.0,198,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,5190,434,STREET CLEANING,ST. SWEEPER BROOMS,12000.0,198,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6720,100,NUTRITION (C1),PERSONNEL SERVICES,0.0,199,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6720,111,NUTRITION (C1),PERSONNEL P/T,13650.0,199,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6720,200,NUTRITION (C1),EQUIPMENT,2500.0,199,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6720,203,NUTRITION (C1),VEHICLES,0.0,199,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6720,401,NUTRITION (C1),MATERIALS & SUPPLIES,6000.0,199,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6720,426,NUTRITION (C1),NUTRITION FOOD CONTR.,100245.0,199,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6720,459,NUTRITION (C1),AGING ART WORKSHOPS,8000.0,199,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6730,100,NUTRITION (SNAP),PERSONNEL SERVICES,91961.0,200,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6730,101,NUTRITION (SNAP),OVERTIME,400.0,200,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6730,111,NUTRITION (SNAP),PERSONNEL P/T,20020.0,200,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6730,401,NUTRITION (SNAP),MATERIALS & SUPPLIES,2000.0,200,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6730,426,NUTRITION (SNAP),NUTRITION FOOD CONTR.,31000.0,200,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6730,490,NUTRITION (SNAP),BUS RENTALS,13000.0,200,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6740,100,NUTRITION (C2),PERSONNEL SERVICES,0.0,201,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6740,111,NUTRITION (C2),PERSONNEL P/T,10010.0,201,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6740,401,NUTRITION (C2),MATERIALS & SUPPLIES,1000.0,201,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6740,426,NUTRITION (C2),NUTRITION FOOD CONTR.,16415.0,201,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6750,100,NUTRITION (TRANS),PERSONNEL SERVICES,50284.0,202,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6750,101,NUTRITION (TRANS),OVERTIME,400.0,202,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6750,111,NUTRITION (TRANS),PERSONNEL P/T,31650.0,202,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,6750,466,NUTRITION (TRANS),CALL A CAB,3380.0,202,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7110,100,PARKS,PERSONNEL SERVICES,114194.0,203,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7110,101,PARKS,OVERTIME,25000.0,203,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7110,108,PARKS,SEASONAL,125000.0,203,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7110,109,PARKS,PARK ATTENDANTS,60000.0,203,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7110,250,PARKS,OTHER EQUIPMENT,15000.0,203,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7110,400,PARKS,CONTRACTUAL,32000.0,203,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7110,401,PARKS,MATERIALS & SUPPLIES,45000.0,203,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7110,413,PARKS,LIGHT & POWER,33290.0,203,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7110,414,PARKS,NATURAL GAS CHARGES,7000.0,203,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7110,415,PARKS,WATER CHARGES,23000.0,203,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7110,417,PARKS,BLDG. REPAIRS & MAINT.,10000.0,203,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7230,110,MARINA,HARBOR MASTER-P/T,10000.0,204,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7230,400,MARINA,CONTRACTUAL,5500.0,204,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7230,401,MARINA,MATERIALS & SUPPLIES,4500.0,204,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,100,YOUTH PROGRAMS,PERSONNEL SERVICES,135409.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,101,YOUTH PROGRAMS,OVERTIME,4000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,107,YOUTH PROGRAMS,SEASONAL HELP,0.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,199,YOUTH PROGRAMS,FINAL RTRMT PAYOUT,0.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,400,YOUTH PROGRAMS,CONTRACTUAL,1500.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,401,YOUTH PROGRAMS,MATERIALS & SUPPLIES,300.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,403,YOUTH PROGRAMS,EDUCATION & TRAINING,800.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,406,YOUTH PROGRAMS,OFFICE SUPPLIES,4000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,410,YOUTH PROGRAMS,PRINTING,7000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,411,YOUTH PROGRAMS,COMPUTER SERVICES,0.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,432,YOUTH PROGRAMS,DAY CAMP,66500.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,434,YOUTH PROGRAMS,YOUTH SVC. (READING),11000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,435,YOUTH PROGRAMS,REC SVC(PERFORM ARTS),11000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,437,YOUTH PROGRAMS,COUNCIL OF THE ARTS,32000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,439,YOUTH PROGRAMS,POSTAGE,0.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,455,YOUTH PROGRAMS,HANDICAP CONSORTIUM,22600.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,460,YOUTH PROGRAMS,YOUTH BASEBALL,22000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,483,YOUTH PROGRAMS,CLAY ART CENTER,5000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,490,YOUTH PROGRAMS,NEW YOUTH PROGRAMS,13000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,502,YOUTH PROGRAMS,SOCCER,31000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,509,YOUTH PROGRAMS,SPEC CITIZEN CAMP SUPP,16000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,510,YOUTH PROGRAMS,COLUMBUS PK SUPPLIES,6000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7310,514,YOUTH PROGRAMS,CUB CAMP,6000.0,205,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7330,149,REC.SUMMER & PT,SPRAY PARK (P/T),17000.0,206,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7330,150,REC.SUMMER & PT,DAY CAMP PERSONNEL,85000.0,206,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7330,151,REC.SUMMER & PT,BASKETBALL,1000.0,206,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7330,152,REC.SUMMER & PT,SPEC CITIZEN DAY CAMP,10500.0,206,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7330,170,REC.SUMMER & PT,YOUTH SOCCER,25000.0,206,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7330,172,REC.SUMMER & PT,NEW YOUTH PROGRAMS,10000.0,206,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7330,174,REC.SUMMER & PT,CUB CAMP - PART TIME,7800.0,206,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7410,400,LIBRARY,CONTRACTUAL,990000.0,207,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7550,550,CELEBRATIONS,MEMORIAL DAY,1000.0,208,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7550,551,CELEBRATIONS,4TH OF JULY,5000.0,208,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7550,552,CELEBRATIONS,COLUMBUS DAY,2500.0,208,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7550,553,CELEBRATIONS,DEC. HOLIDAY EVENTS,3000.0,208,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7550,554,CELEBRATIONS,EASTER EGG HUNT,1500.0,208,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7550,555,CELEBRATIONS,SPECIAL EVENTS,7500.0,208,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7550,556,CELEBRATIONS,HALLOWEEN,2500.0,208,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7550,557,CELEBRATIONS,CONCERTS,6000.0,208,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7550,559,CELEBRATIONS,VETERANS DAY,1000.0,208,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7550,562,CELEBRATIONS,PORT CHESTER DAY,12000.0,208,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7550,568,CELEBRATIONS,WATERFRONT,5000.0,208,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7620,456,ADULT RECREATION,MENS SOFTBALL,5000.0,209,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7620,459,ADULT RECREATION,SENIOR PROGRAMS,1500.0,209,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7620,558,ADULT RECREATION,MIDDLE SCHOOL LIGHTS,0.0,209,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,7630,161,ADULT REC. (P/T),SOFTBALL,4200.0,210,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8010,115,COMMISSIONS,PLANNING COMMISSION,1500.0,211,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8010,116,COMMISSIONS,RECREATION COMMISSIO,400.0,211,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8010,117,COMMISSIONS,PARKS COMMISSION,900.0,211,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8010,118,COMMISSIONS,TRAFFIC COMMISSION,500.0,211,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8010,119,COMMISSIONS,ARCHITECTURAL COM,2000.0,211,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8010,121,COMMISSIONS,TAXI COMMISSION,500.0,211,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8010,122,COMMISSIONS,ZONING BOARD,500.0,211,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8010,139,COMMISSIONS,WATERFRONT COMMISSIO,500.0,211,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8010,400,COMMISSIONS,CONTRACTUAL EXPENSE,1500.0,211,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8010,406,COMMISSIONS,OFFICE SUPPLIES,700.0,211,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8010,462,COMMISSIONS,SOFTWARE & SYS. SUPP.,1500.0,211,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8010,498,COMMISSIONS,"ZONING, VEH & TRAF BKS",600.0,211,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8020,100,PLANNING,PERSONNEL,249894.0,212,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8020,100,PLANNING,VACATION BUYOUT,0.0,212,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8020,200,PLANNING,EQUIPMENT,5000.0,212,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8020,400,PLANNING,CONTRACTUAL,24000.0,212,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8020,401,PLANNING,CONSULTANTS,3500.0,212,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8020,403,PLANNING,EDUCATION & TRAINING,7000.0,212,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8020,406,PLANNING,OFFICE SUPPLIES,4000.0,212,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8020,411,PLANNING,COMPUTER SERVICES,0.0,212,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8020,440,PLANNING,POSTAGE (222 GC),500.0,212,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8020,462,PLANNING,SOFTWARE & SYS SUP.,4500.0,212,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8050,400,ETPA,CONTRACTUAL,4500.0,213,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8120,101,SEWER & PUMP ST,OVERTIME,0.0,214,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8120,400,SEWER & PUMP ST,CONTRACTUAL,0.0,214,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8120,401,SEWER & PUMP ST,MATERIALS & SUPPLIES,0.0,214,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8120,413,SEWER & PUMP ST,LIGHT & POWER,0.0,214,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8120,417,SEWER & PUMP ST,BLDG REPAIR & MAINT.,0.0,214,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8120,475,SEWER & PUMP ST,STORMWATER,4500.0,214,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8160,100,REFUSE/GARBAGE,PERSONNEL SERVICES,1211296.0,215,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8160,101,REFUSE/GARBAGE,OVERTIME,74000.0,215,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8160,106,REFUSE/GARBAGE,HOLIDAY PAY,75000.0,215,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8160,108,REFUSE/GARBAGE,SEASONAL,100000.0,215,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8160,199,REFUSE/GARBAGE,FINAL RTRMT PAYOUT,0.0,215,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8160,237,REFUSE/GARBAGE,WORK BARRELS,4000.0,215,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8160,250,REFUSE/GARBAGE,OTHER EQUIPMENT,20000.0,215,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8160,401,REFUSE/GARBAGE,MATERIALS & SUPPLIES,2500.0,215,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8160,418,REFUSE/GARBAGE,TRANSPORTATION,400.0,215,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8160,481,REFUSE/GARBAGE,PHYSIICALS,500.0,215,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8180,448,TRANSFER STATION,FEES - SOLID WASTE,375000.0,216,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,8180,449,TRANSFER STATION,FEES - ORGANIC WASTE,200000.0,216,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9000,801,EMPLOYEE RETIRE,NYS RETIREMENT (ERS),1150000.0,217,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9010,801,POLICE & FIRE RETIRE,NYS RETIREMENT(PFRS),1950000.0,218,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9020,825,POLICE PENSION,POLICE PENSION FUND,6720.0,219,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9030,802,SOCIAL SECURITY,SOCIAL SECURITY,893242.0,220,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9030,810,SOCIAL SECURITY,MEDICARE,236060.0,220,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9040,803,WORKERS COMP,WORKERS COMP,1450000.0,221,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9050,805,UNEMPLOYMENT,UNEMPLOYMENT INS.,48000.0,222,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9060,807,HOSPITALIZATION,HOSPITAL & MEDICAL,3900000.0,223,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9060,809,HOSPITALIZATION,HOSPITAL & MED BUYOUT,130000.0,223,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9060,811,HOSPITALIZATION,MEDICARE REIMB.,170100.0,223,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9060,813,HOSPITALIZATION,EMPLOYEE ASST PROG,7200.0,223,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9060,818,HOSPITALIZATION,SELF PAY MED INS,0.0,223,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9060,821,HOSPITALIZATION,SELF-PAY FINGER PRINT,0.0,223,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9060,822,HOSPITALIZATION,HEALTH CLUB REIMB.,8000.0,223,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9070,804,"LIFE,DENTAL,VISION",LIFE INSURANCE,28000.0,224,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9070,808,"LIFE,DENTAL,VISION",DENTAL INSURANCE,155000.0,224,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9070,812,"LIFE,DENTAL,VISION",VISION PLAN,12200.0,224,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9070,819,"LIFE,DENTAL,VISION",SELF-PAY DNTL INS. (RET),0.0,224,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9080,826,207A RETIREMENT,SEC 207A PYMTS,27000.0,225,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9720,600,CAPITAL B.A.N.,BAN (PRINCIPAL),465000.0,226,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9720,700,CAPITAL B.A.N.,BAN (INTEREST),40750.0,226,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9901,600,CAPITAL SERIAL BOND,BOND PRINCIPAL,2795650.0,227,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9901,700,CAPITAL SERIAL BOND,BOND INTEREST,884798.0,227,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,001,9900,900,TRANSFERS OUT,TO CAPITAL,50000.0,228,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,002,1990,400,CONTINGENCY,CONTRACTUAL,140551.0,269,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,002,8120,101,SEWER & PUMP ST,PERSONNEL SERVICES,15000.0,269,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,002,8120,200,SEWER & PUMP ST,EQUIPMENT,10000.0,269,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,002,8120,400,SEWER & PUMP ST,CONTRACTUAL,291027.0,269,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,002,8120,401,SEWER & PUMP ST,MATERIAL & SUPPLIES,10000.0,269,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,002,8120,413,SEWER & PUMP ST,LIGHT & POWER,8240.0,269,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,002,8120,417,SEWER & PUMP ST,BUILDING REPAIRS & MAINT.,10000.0,269,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,002,8120,462,SEWER & PUMP ST,SOFTWARE SUPPORT (KVS),1591.0,269,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,002,8120,477,SEWER & PUMP ST,BOND/BAN FILING FEES,2652.0,269,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,002,8120,492,SEWER & PUMP ST,AUDITORS FEES,3713.0,269,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+expense,002,9900,901,TRANSFERS OUT,TRANSFER TO GENERAL FUND,1023592.0,269,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1001,"","",REAL PROPERTY TAX,22913160.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1030,"","",SPECIAL ASSESSMENT-DEMO/OTHER,30070.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1081,"","",PILOT,844377.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1087,"","",SIDEWALK BETTERMENT PROG-PH 1,8943.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1088,"","",SWLK BETTERMENT PROG-PH 2,17842.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1090,"","",REAL PROPERTY TAX INT & PEN.,30000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1120,"","",SALES TAX REVENUE,4310000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1128,"","",GROSS RECEIPTS - ELECTRIC,385000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1129,"","",GROSS RECEIPTS - TELEPHONE,24000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1130,"","",GROSS RECEIPTS - WATER,62000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1131,"","",GROSS RECEIPTS TAX - CABLE TV,445000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1256,"","",ZONING BOOKS & MAPS FEES,250.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1258,"","",CAFÉ LICENSE,900.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1260,"","",REGISTRAR OF VITAL STATISTICS,14000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1520,"","",POLICE REPORT FEES,6000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1522,"","",REIMB PRISONER TRANS FEES,65000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1524,"","",DWI REIMBURSEMENT,4000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1525,"","",TOWING & ABANDONED VEHICLE,8000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1540,"","",FIRE INSPECTION FEES,185000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1543,"","",STOP WORK ORDER FEE,0.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1560,"","",SAFETY INSPECT/BLDG PERMITS,355000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1561,"","",SAFETY INSPECTION/SEARCHES,75000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1562,"","",SAFETY INSPECT/CO TEMPORARY,25000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1563,"","",SAFETY INSPECTION/OCCUPANCY,53000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1564,"","",LANDLORD REGISTRY,0.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1565,"","",RE-INSPECTION FEES (BLDG PERMITS),2000.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1567,"","",PERMITS/TANK,2400.0,153,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1568,"","",PERMITS/FIRE ALARM,1000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1589,"","",INCOME FROM DEVELOPER,0.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1740,"","",PARKING METER FEES,1434600.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,1741,"","",DECAL FEES,60000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2000,"","",YOUTH BASEBALL PROGRAMS,2000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2002,"","",SOFTBALL FEES & OTHER ADULT PRG,6000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2004,"","",INSTRUCTIONAL PROGRAMS,9000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2005,"","",BOCCE,500.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2008,"","",DAY CAMP FEES,105000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2009,"","",CUB CAMP FEES,6000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2011,"","",PARK FEES - RECREATION,10000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2013,"","",REC BROCHURE ADVERTISEMENTS,800.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2014,"","",SOCCER REVENUE,25000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2019,"","",LOCAL NUTRITION CONTRI - 3C1,15532.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2020,"","",LOCAL NUTRITION CONTRI - 3C2,521.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2021,"","",LOCAL NUTRITION CONTRI - 3B,1200.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2022,"","",SNAP - LOCAL NUTRITION CONTRI,1400.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2040,"","",MARINA CHARGES,39000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2081,"","",AT&T/BELL CELL TOWER LEASE,76000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2082,"","",NEXTEL - H/S ANTENNA LEASE,39143.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2110,"","",BOARD OF APPEALS,14500.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2111,"","",SPEC EXCEPTION USE,3000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2112,"","",SUBDIVISION,1000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2113,"","",SITE APPLICATIONS,23879.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2114,"","",MAP CHANGE,1000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2115,"","",PLANNING FEES,50000.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2120,"","",ARCHITECTUAL BOARD OF REVIEW,3500.0,154,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2121,"","",ENVIRONMENTAL FEES,1000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2130,"","",REFUSE & GARBAGE CHARGES,22700.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2131,"","",SCRAP METAL RECOVERY,10000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2132,"","",GREEN WASTE TIP FEES,380000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2165,"","",ETPA CHARGES,4000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2262,"","",FIRE PROTECTION/RYE BROOK,970997.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2302,"","",SNOW REMOVAL OTHER GOVERN,7000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2303,"","",SNOW REMOVAL NY STATE,20000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2304,"","",GAS-OTHER GOVERNMENT,27000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2305,"","",DIESEL-OTHER GOVERNMENT,28000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2401,"","",INTEREST EARNING,9000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2409,"","",RENT - VILLAGE HALL (HORTON),235000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2410,"","",RENTAL OF REAL PROPERTY,500.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2411,"","",PARK PROPERTY RENTAL,2200.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2412,"","",YACHT CLUB RENT,17000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2503,"","",ROOMING HOUSE BUSINESS LICENSE,1242.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2506,"","",HAWKER & PEDDLER,2400.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2511,"","",TAXI OWNER'S LIC FEE,37250.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2512,"","",TAXI COMPANY'S LIC FEE,2475.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2540,"","",BINGO/RECEIPTS,1500.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2541,"","",BINGO/LICENSES,300.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2542,"","",GAMES OF CHANCE,80.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2545,"","",DANCING/ENT. LICENSES,9600.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2546,"","",AUTO DEV/LAUNDRY LICENSES,4050.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2547,"","",AMUSEMENT DEV/VIDEO LICENSES,3000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2589,"","",MISC. DOCUMENT COPY FEES,1000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2590,"","",PERMITS/ELECTRICAL,25000.0,155,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2591,"","",PERMITS/PLUMBING,30000.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2592,"","",PERMITS/DEMOLITION,1000.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2593,"","",PERMITS/SIGNS,3500.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2594,"","",PERMITS/SIDEWALK OBSTRUCTION,50000.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2595,"","",PERMITS/CURB CUTS,60.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2596,"","",PERMITS/STREET OPENINGS,60000.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2598,"","",PERMITS/ROLL-OFF BOXES,1500.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2599,"","",PERMITS/SIDEWALK OPENINGS,10000.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2600,"","",ALARM PERMITS,23100.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2601,"","",ALARM PERMIT - FINES,11000.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2602,"","",FILMING PRODUCTION PERMITS,2000.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2603,"","",PERMITS/FIRE SPRINKLER,500.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2610,"","",FINES FEES & FORFEITED BAIL,2550000.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2611,"","",BAIL RELATED FORFEITURES,0.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2613,"","",USE OF DERRED REV - DEA,0.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2614,"","",JUSTICE CT. CNTY TRANSLATOR,4000.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2615,"","",FINES & PENALTIES - CODE ENF,0.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2665,"","",SALE OF SURPLUS EQUIPMENT,0.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2680,"","",INSURANCE RECOVERY,10000.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2681,"","",WORKERS COMP RECOVERIES,75000.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2690,"","",OTHER COMPENSATION FOR LOSS,0.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2700,"","",MEDICARE PART D REIMBURSEMENT,0.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2701,"","",REFUNDS OF PRIOR YEARS EXPEND,0.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2705,"","",GIFTS & DONATIONS,0.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2772,"","",MISCELLANEOUS REV.,1000.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,2773,"","",POLICE FINGERPRINGING/MISC,100.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,3001,"","",STATE PER CAPITA AID,399935.0,156,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,3005,"","",MORTGAGE TAX,240000.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,3089,"","",STATE AID -OTHER,0.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,3389,"","",NYS OTHER PUBLIC SAFETY ITEMS,10000.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,3776,"","",STATE - SNAP NUTRITION PROG,64796.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,3778,"","",STATE - NUTRITION TRANSP,3380.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,3820,"","",STATE - YOUTH & REC SERV PROG,6200.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,3821,"","",YOUTH ADVOCATE PC SCHOOLS,0.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,3826,"","",COUNTY BUS SHELTER PROGRAM,0.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,4389,"","",OTHER PUBLIC SAFETY,10000.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,4771,"","",FED NUTRITION - 3C-1,41582.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,4772,"","",FED COMMODITY FUND -3C-1,34510.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,4773,"","",FED NUTRITION - 3C-2,7689.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,4774,"","",FED COMMODITY FUND -3C-2,4918.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,4775,"","",FEDERAL NUTRITION - 3B,16274.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,4776,"","",FED SNAP COMMODITY FUNDING,14538.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,4989,"","",FEMA -FEDERAL,0.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,4990,"","",FEMA - STATE,0.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,4995,"","",APPROPRIATED FUND BALANCE,135636.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,4996,"","",APPROPRIATED W.C. RESERVES,150000.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,4997,"","",APPROPRIATED DEBT RESERVES,50000.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,5994,"","",TRANSFER FROM SEWER FUND,1023592.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,5995,"","",TRANSFER FROM CAPITAL FUND,0.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,001,5996,"","",TRANSFER FROM DEBT SERVICE,250000.0,157,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,002,2122,"","",SEWER USER FEES,1466057.0,267,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,002,2128,"","",INT & PEN ON SEWER ACCOUNTS,12809.0,267,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,002,2140,"","",INTEREST EARNINGS,0.0,267,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,002,2597,"","",SEWER SRV/CONNECTION CHRG,37500.0,267,village-of-port-chester_2015-16_adopted_cf83d50c.pdf
+revenue,002,4995,"","",APPROPRIATED FUND BALANCE,0.0,267,village-of-port-chester_2015-16_adopted_cf83d50c.pdf

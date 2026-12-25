@@ -1,0 +1,759 @@
+side,fund,function,object,department,description,amount,page,file
+expense,001,1010,100,COMMON COUNCIL,PERSONNEL SERVICES,72972.0,19,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1010,400,COMMON COUNCIL,OTHER EXPENSES,1000.0,19,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1010,446,COMMON COUNCIL,TRAVEL,500.0,19,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1010,803,COMMON COUNCIL,SOCIAL SECURITY,4000.0,19,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1130,100,PARKING VOILATIONS BUREAU,PERSONNEL SERVICES,55640.0,19,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1130,402,PARKING VOILATIONS BUREAU,POSTAGE,8000.0,19,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1130,466,PARKING VOILATIONS BUREAU,COMPUTER SERVICES,70000.0,19,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1130,475,PARKING VOILATIONS BUREAU,CONTRACTS,5000.0,19,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1130,803,PARKING VOILATIONS BUREAU,SOCIAL SECURITY,5000.0,19,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1162,100,UNIFIED COURT,PERSONNEL SERVICES,59619.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1162,103,UNIFIED COURT,LONGEVITY,1900.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1162,428,UNIFIED COURT,CLEANING SUPPLIES,3500.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1162,459,UNIFIED COURT,BUILDING MAINT,5000.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1162,467,UNIFIED COURT,EXTERMINATOR,250.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1162,803,UNIFIED COURT,SOCIAL SECURITY,5500.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1210,100,MAYOR,PERSONNEL SERVICES,18224.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1210,400,MAYOR,OTHER EXPENSES,1500.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1210,402,MAYOR,POSTAGE,150.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1210,410,MAYOR,OFFICE SUPPLIES,2000.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1210,803,MAYOR,SOCIAL SECURITY,1000.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1230,100,CITY MANAGER,PERSONNEL SERVICES,272284.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1230,103,CITY MANAGER,LONGEVITY,1200.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1230,400,CITY MANAGER,OTHER EXPENSES,4600.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1230,402,CITY MANAGER,POSTAGE,300.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1230,410,CITY MANAGER,OFFICE SUPPLIES,1500.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1230,412,CITY MANAGER,PUBLICATION,150.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1230,440,CITY MANAGER,TELEPHONE,0.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1230,445,CITY MANAGER,CONFERENCE & ED,1000.0,20,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1230,471,CITY MANAGER,MEMBERSHIP DUES,1250.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1230,803,CITY MANAGER,SOCIAL SECURITY,24000.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1230,808,CITY MANAGER,ALTERNATIVE INS,1500.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,100,COMPTROLLER,PERSONNEL SERVICES,468609.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,103,COMPTROLLER,LONGEVITY,5400.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,104,COMPTROLLER,PART-TIME,0.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,402,COMPTROLLER,POSTAGE,14000.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,410,COMPTROLLER,OFFICE SUPPLIES,5000.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,411,COMPTROLLER,PRINTING,3000.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,440,COMPTROLLER,TELEPHONE,5000.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,445,COMPTROLLER,CONFERENCE & ED,3000.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,446,COMPTROLLER,TRAVEL,1000.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,463,COMPTROLLER,CITY/SCHOOL COLLECTN,800.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,465,COMPTROLLER,AUDITING,73000.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,468,COMPTROLLER,BOND & NOTE EXP,6000.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,471,COMPTROLLER,MEMBERSHIP DUES,1300.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1315,803,COMPTROLLER,SOCIAL SECURITY,37000.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,100,ASSESSOR,PERSONNEL SERVICES,210707.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,103,ASSESSOR,LONGEVITY,1650.0,21,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,104,ASSESSOR,PART-TIME,0.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,402,ASSESSOR,POSTAGE,750.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,410,ASSESSOR,OFFICE SUPPLIES,3500.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,440,ASSESSOR,TELEPHONE,1000.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,444,ASSESSOR,ADVERTISING,400.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,445,ASSESSOR,CONFERENCE & ED,2500.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,446,ASSESSOR,TRAVEL,2000.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,452,ASSESSOR,MAINT OF EQUIPMENT,1000.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,471,ASSESSOR,MEMBERSHIP DUES,1750.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,475,ASSESSOR,CONTRACTS,38100.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1355,803,ASSESSOR,SOCIAL SECURITY,21000.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1356,400,TAX REVIEW BOARD,OTHER EXPENSES,2100.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1364,400,IN REM PROPERTY,OTHER EXPENSES,10000.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,100,CITY CLERK,PERSONNEL SERVICES,337170.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,101,CITY CLERK,PERSONNEL-OVERTIME,0.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,103,CITY CLERK,LONGEVITY,1200.0,22,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,104,CITY CLERK,PART-TIME,1500.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,402,CITY CLERK,POSTAGE,900.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,410,CITY CLERK,OFFICE SUPPLIES,2000.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,411,CITY CLERK,PRINTING,2000.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,412,CITY CLERK,PUBLICATIONS,325.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,440,CITY CLERK,TELEPHONE,2000.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,444,CITY CLERK,ADVERTISING,2500.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,445,CITY CLERK,CONFERENCE & ED,2500.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,452,CITY CLERK,MAINT OF EQUIP,5000.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,470,CITY CLERK,UNCLASSIFIED,3500.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1410,803,CITY CLERK,SOCIAL SECURITY,26000.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,100,CORPORATION COUNSEL,PERSONNEL SERVICES,294254.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,103,CORPORATION COUNSEL,LONGEVITY,1200.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,402,CORPORATION COUNSEL,POSTAGE,1200.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,410,CORPORATION COUNSEL,OFFICE SUPPLIES,1000.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,412,CORPORATION COUNSEL,PUBLICATIONS,4000.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,433,CORPORATION COUNSEL,LEGAL EXP & APPRAISA,0.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,440,CORPORATION COUNSEL,TELEPHONE,1000.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,445,CORPORATION COUNSEL,CONFERENCE & ED,2100.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,446,CORPORATION COUNSEL,TRAVEL,1000.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,452,CORPORATION COUNSEL,MAINT OF EQUIP,2000.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,466,CORPORATION COUNSEL,COMPUTER SERVCIES,0.0,23,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,470,CORPORATION COUNSEL,UNCLASSIFIED,0.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,475,CORPORATION COUNSEL,CONTRACTS,0.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,484,CORPORATION COUNSEL,TRANSCRIPTS,5000.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,485,CORPORATION COUNSEL,LEGAL SERVICES,125000.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1420,803,CORPORATION COUNSEL,SOCIAL SECURITY,26000.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,100,HUMAN RESOURCES,PERSONNEL SERVICES,154599.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,104,HUMAN RESOURCES,PART TIME,3000.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,402,HUMAN RESOURCES,POSTAGE,850.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,410,HUMAN RESOURCES,OFFICE SUPPLIES,2000.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,411,HUMAN RESOURCES,PRINTING,3000.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,440,HUMAN RESOURCES,TELEPHONE,0.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,445,HUMAN RESOURCES,CONFERENCE & ED,1000.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,446,HUMAN RESOURCES,TRAVEL,200.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,450,HUMAN RESOURCES,MEDICAL EXPENSES,9000.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,452,HUMAN RESOURCES,MAINT OF EQUIP,900.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,470,HUMAN RESOURCES,UNCLASSIFIED,9000.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,471,HUMAN RESOURCES,MEMBERSHIP DUES,550.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,475,HUMAN RESOURCES,CONTRACTS,13000.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,803,HUMAN RESOURCES,SOCIAL SECURITY,14000.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1430,808,HUMAN RESOURCES,ALTERNATIVE INS,3000.0,24,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1450,100,ELECTIONS,PERSONNEL SERVICES,3525.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1450,101,ELECTIONS,PERSONNEL-OVERTIME,0.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1450,475,ELECTIONS,CONTRACTS,38000.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1450,803,ELECTIONS,SOCIAL SECURITY,0.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1470,100,ETHICS BOARD,PERSONNEL SERVICES,3600.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1470,475,ETHICS BOARD,CONTRACTS,0.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1480,200,PUBLIC INFORMATION & SERVICES,EQUIP & CAPITAL,0.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1480,475,PUBLIC INFORMATION & SERVICES,CONTRACTS.MINER,85000.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1490,100,PUBLIC WORKS ADMINISTRATION,PERSONNEL SERVICES,215907.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1490,103,PUBLIC WORKS ADMINISTRATION,LONGEVITY,1900.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1490,402,PUBLIC WORKS ADMINISTRATION,POSTAGE,1000.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1490,410,PUBLIC WORKS ADMINISTRATION,OFFICE SUPPLIES,1500.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1490,414,PUBLIC WORKS ADMINISTRATION,"GAS, OIL, A/F",2000.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1490,440,PUBLIC WORKS ADMINISTRATION,TELEPHONE,0.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1490,444,PUBLIC WORKS ADMINISTRATION,ADVERTISING,1000.0,25,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1490,471,PUBLIC WORKS ADMINISTRATION,MEMBERSHIP DUES,550.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1490,803,PUBLIC WORKS ADMINISTRATION,SOCIAL SECURITY,19000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1620,414,CITY HALL AND NEIGHBORHOOD CENTER,"GAS, OIL, A/F",250.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1620,428,CITY HALL AND NEIGHBORHOOD CENTER,CLEANING SUPPLIES,8000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1620,440,CITY HALL AND NEIGHBORHOOD CENTER,TELEPHONE,3500.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1620,441,CITY HALL AND NEIGHBORHOOD CENTER,LIGHT & POWER,18000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1620,442,CITY HALL AND NEIGHBORHOOD CENTER,HEAT,15000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1620,459,CITY HALL AND NEIGHBORHOOD CENTER,BUILDING MAINT,50000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1620,467,CITY HALL AND NEIGHBORHOOD CENTER,EXTERMINATOR,500.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1620,475,CITY HALL AND NEIGHBORHOOD CENTER,CONTRACTS,40000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1630,100,BUILDING MAINTENANCE,PERSONNEL SERVICES,334717.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1630,101,BUILDING MAINTENANCE,PERSONNEL-OVERTIME,25000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1630,103,BUILDING MAINTENANCE,LONGEVITY,4700.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1630,417,BUILDING MAINTENANCE,PAINT & SUPPLIES,1000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1630,423,BUILDING MAINTENANCE,SMALL TOOLS/EQUIP,2000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1630,428,BUILDING MAINTENANCE,CLEANING SUPPLIES,8000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1630,440,BUILDING MAINTENANCE,TELEPHONE,8000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1630,441,BUILDING MAINTENANCE,LIGHT & POWER,40000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1630,442,BUILDING MAINTENANCE,HEAT,25000.0,26,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1630,459,BUILDING MAINTENANCE,BUILDING MAINT,40000.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1630,467,BUILDING MAINTENANCE,EXTERMINATOR,1000.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1630,803,BUILDING MAINTENANCE,SOCIAL SECURITY,27000.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1650,100,INFORMATION TECHNOLOGIES,PERSONNEL SERVICES,82061.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1650,200,INFORMATION TECHNOLOGIES,EQUIPMENT,40000.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1650,410,INFORMATION TECHNOLOGIES,OFFICE SUPPLIES,2000.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1650,440,INFORMATION TECHNOLOGIES,TELEPHONE,4000.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1650,446,INFORMATION TECHNOLOGIES,TRAVEL,1000.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1650,452,INFORMATION TECHNOLOGIES,MAINT OF EQUIP,2550.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1650,475,INFORMATION TECHNOLOGIES,CONTRACTS,142500.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1650,803,INFORMATION TECHNOLOGIES,SOCIAL SECURITY,8000.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1650,808,INFORMATION TECHNOLOGIES,ALTERNATIVE INS,3000.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1660,400,CENTRAL EXPENSES,CENTRAL COPYING,25000.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1660,400,CENTRAL EXPENSES,CENTRAL MAILING,15000.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1900,1910,SPECIAL ITEMS,UNALLOCATED INSUR,425000.0,27,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1900,1920,SPECIAL ITEMS,ASSOCIATION DUES,6500.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1900,1930,SPECIAL ITEMS,JUDGMENT & CLAIMS,100000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1900,1930,SPECIAL ITEMS,JUDGMENT-TAX CERT,0.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1900,1931,SPECIAL ITEMS,INSURANCE CLAIMS,0.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1900,1950,SPECIAL ITEMS,TAXES-CITY PROP,85000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1900,1971,SPECIAL ITEMS,SPECIAL COUNSEL,100000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,1900,1990,SPECIAL ITEMS,CONTINGENT,66435.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,100,POLICE,PERSONNEL SERVICES,6238077.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,101,POLICE,PERSONNEL-OVERTIME,400000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,102,POLICE,PERSONNEL SERV-HOLID,225000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,103,POLICE,LONGEVITY,68450.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,104,POLICE,PART-TIME,48000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,105,POLICE,PRISONER TRANSPORT,200000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,106,POLICE,DIFFERENTIAL,140000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,107,POLICE,COURT,50000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,119,POLICE,SPECIAL EVENT OVERTIM,20000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,120,POLICE,REIMBURSABLE OVERTIM,65000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,200,POLICE,EQUIPMENT,31000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,400,POLICE,OTHER EXPENSES DRUG,10000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,402,POLICE,POSTAGE,1600.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,408,POLICE,ABANDONED VEHICLE,600.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,410,POLICE,OFFICE SUPPLIES,6000.0,28,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,411,POLICE,PRINTING,1400.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,412,POLICE,PUBLICATIONS,1000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,413,POLICE,"TIRES, TUBES, CHAINS",6000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,414,POLICE,"GAS, OIL, A/F",65000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,415,POLICE,VEHICLE PARTS,25000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,426,POLICE,FOOD FOR PRISONERS,3000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,428,POLICE,CLEANING SUPPLIES,3500.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,430,POLICE,AMMUNITION,14000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,431,POLICE,POLICE DEPT. SUPPLIES,30000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,440,POLICE,TELEPHONE,50000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,441,POLICE,LIGHT & POWER,40000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,442,POLICE,HEAT,15000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,445,POLICE,CONFERENCE & ED,12000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,446,POLICE,TRAVEL,2000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,447,POLICE,CONTRACT EDUCA. ALLO,10000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,448,POLICE,UNIFORM ALLOWANCE,95000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,452,POLICE,MAINT OF EQUIP,72000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,453,POLICE,VEHICLE MAINT,16000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,456,POLICE,RADIO MAINT,28000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,459,POLICE,BUILDING MAINT,30000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,467,POLICE,EXTERMINATOR,1200.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,471,POLICE,MEMBERSHIP DUES,1500.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,475,POLICE,CONTRACTS,0.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,801,POLICE,STATE RETIREMENT,0.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,803,POLICE,SOCIAL SECURITY,550000.0,29,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,804,POLICE,WORKMENS COMP,150000.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,807,POLICE,DENTAL,70000.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,808,POLICE,ALTERNATIVE INS,6000.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3120,814,POLICE,POLICE LIFE INSURANCE,2500.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3310,100,STREET SIGNS & HIGHWAY MARKINGS,PERSONNEL SERVICES,70077.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3310,103,STREET SIGNS & HIGHWAY MARKINGS,LONGEVITY,1650.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3310,400,STREET SIGNS & HIGHWAY MARKINGS,OTHER EXPENSES,40000.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3310,448,STREET SIGNS & HIGHWAY MARKINGS,CLOTHING,500.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3310,803,STREET SIGNS & HIGHWAY MARKINGS,SOCIAL SECURITY,7000.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,100,FIRE,PERSONNEL SERVICES,2399908.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,101,FIRE,PERSONNEL-OVERTIME,250000.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,102,FIRE,PERSONNEL SERV-HOLID,96000.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,103,FIRE,LONGEVITY,37100.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,115,FIRE,SCHEDULED QUARTERLY,110000.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,116,FIRE,CONTRACTUAL O/T,0.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,117,FIRE,PARAMEDIC STIPENDS,36000.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,200,FIRE,EQUIPMENT,40000.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,402,FIRE,POSTAGE,0.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,410,FIRE,OFFICE SUPPLIES,2000.0,30,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,413,FIRE,"TIRES, TUBES, CHAINS",7000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,414,FIRE,"GAS, OIL, A/F",20000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,415,FIRE,VEHICLE PARTS,15000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,428,FIRE,CLEANING SUPPLIES,3000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,432,FIRE,FIRE DEPARTMENT SUPP,22000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,440,FIRE,TELEPHONE,8000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,441,FIRE,LIGHT & POWER,28000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,442,FIRE,HEAT,25000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,443,FIRE,RENT,0.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,445,FIRE,CONFERENCE & ED,10000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,446,FIRE,TRAVEL,1500.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,447,FIRE,CONTRACT EDUCA. ALLO,5000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,448,FIRE,UNIFORM ALLOWANCE,31000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,450,FIRE,MEDICAL EXPENSES,5000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,452,FIRE,MAINT OF EQUIP,30000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,453,FIRE,VEHICLE MAINT,45000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,456,FIRE,RADIO MAINT,28000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,459,FIRE,BUILDING MAINT,15000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,466,FIRE,COMPUTER SERVICES,5000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,467,FIRE,EXTERMINATOR,2000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,471,FIRE,MEMBERSHIP DUES,400.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,803,FIRE,SOCIAL SECURITY,220000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,804,FIRE,WORKMENS COMP,25000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,806,FIRE,WELFARE,24000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,808,FIRE,ALTERNATIVE INS,9000.0,31,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3410,811,FIRE,VOL FIREPERSON SER AW,107000.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3510,100,ANIMAL CONTROL,PERSONNEL SERVICES,88311.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3510,101,ANIMAL CONTROL,PERSONNEL-OVERTIME,3000.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3510,103,ANIMAL CONTROL,LONGEVITY,1900.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3510,200,ANIMAL CONTROL,EQUIPMENT,2000.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3510,425,ANIMAL CONTROL,ANIMAL FOOD,1500.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3510,443,ANIMAL CONTROL,SPCA CONTRACT,25000.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3510,448,ANIMAL CONTROL,UNIFORM ALLOWANCE,500.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3510,450,ANIMAL CONTROL,MEDICAL EXPENSES,1500.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3510,803,ANIMAL CONTROL,SOCIAL SECURITY,9000.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,100,BUILDING & PLUMBING INSPECTION,PERSONNEL SERVICES,554154.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,103,BUILDING & PLUMBING INSPECTION,LONGEVITY,5450.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,104,BUILDING & PLUMBING INSPECTION,PART-TIME,0.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,200,BUILDING & PLUMBING INSPECTION,EQUIPMENT,0.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,402,BUILDING & PLUMBING INSPECTION,POSTAGE,1150.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,410,BUILDING & PLUMBING INSPECTION,OFFICE SUPPLIES,4500.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,411,BUILDING & PLUMBING INSPECTION,PRINTING,500.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,412,BUILDING & PLUMBING INSPECTION,PUBLICATIONS,6500.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,414,BUILDING & PLUMBING INSPECTION,"GAS, OIL, A/F",2000.0,32,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,415,BUILDING & PLUMBING INSPECTION,VEHICLE PARTS,0.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,440,BUILDING & PLUMBING INSPECTION,TELEPHONE,5000.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,445,BUILDING & PLUMBING INSPECTION,CONFERENCE & ED,7800.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,453,BUILDING & PLUMBING INSPECTION,VEHICLE MAINT,1200.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,471,BUILDING & PLUMBING INSPECTION,MEMBERSHIP DUES,2150.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3622,803,BUILDING & PLUMBING INSPECTION,SOCIAL SECURITY,46000.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3640,100,EMERGENCY MANAGEMENT,PERSONNEL SERVICES,140135.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3640,101,EMERGENCY MANAGEMENT,PERSONNEL-OVERTIME,5000.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3640,102,EMERGENCY MANAGEMENT,PERSONNEL-DOUBLE TIM,0.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3640,103,EMERGENCY MANAGEMENT,LONGEVITY,2600.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3640,200,EMERGENCY MANAGEMENT,EQUIPMENT & CAPITAL,4700.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3640,448,EMERGENCY MANAGEMENT,UNIFORM ALLOWANCE,2031.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,3640,803,EMERGENCY MANAGEMENT,SOCIAL SECURITY,15000.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,4540,400,AMBULANCE,OTHER EXPENSES..BLS,80000.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,4540,475,AMBULANCE,CONTRACTS ALS,250000.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,4540,813,AMBULANCE,VOL AMBULANCE SERV,42000.0,33,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,100,STREET MAINTENANCE,PERSONNEL SERVICES,866604.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,101,STREET MAINTENANCE,PERSONNEL-OVERTIME,25000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,103,STREET MAINTENANCE,LONGEVITY,7250.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,104,STREET MAINTENANCE,PART-TIME,25000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,200,STREET MAINTENANCE,EQUIPMENT,60000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,410,STREET MAINTENANCE,OFFICE SUPPLIES,500.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,413,STREET MAINTENANCE,"TIRES, TUBES, CHAINS",3000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,414,STREET MAINTENANCE,"GAS, OIL, A/F",50000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,415,STREET MAINTENANCE,VEHICLE PARTS,25000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,418,STREET MAINTENANCE,STREET REPAIR MATERIA,45000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,419,STREET MAINTENANCE,STREETS & SIDEWALKS,35000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,420,STREET MAINTENANCE,"MANHOLE COVERS, BASI",3000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,428,STREET MAINTENANCE,CLEANING SUPPLIES,0.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,440,STREET MAINTENANCE,TELEPHONE,2000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,448,STREET MAINTENANCE,CLOTHING,0.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,453,STREET MAINTENANCE,VEHICLE MAINT,10000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,459,STREET MAINTENANCE,BUILDING MAINT,10000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,464,STREET MAINTENANCE,RENTAL,7000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,467,STREET MAINTENANCE,EXTERMINATOR,1200.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,475,STREET MAINTENANCE,CONTRACTS,25000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,498,STREET MAINTENANCE,LANDSCAPING,30000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,803,STREET MAINTENANCE,SOCIAL SECURITY,78000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5110,804,STREET MAINTENANCE,WORKMENS COMP,25000.0,34,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,100,CENTRAL GARAGE,PERSONNEL SERVICES,319021.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,101,CENTRAL GARAGE,PERSONNEL-OVERTIME,10000.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,103,CENTRAL GARAGE,LONGEVITY,3750.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,200,CENTRAL GARAGE,EQUIPMENT,0.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,415,CENTRAL GARAGE,VEHICLE PARTS,500.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,423,CENTRAL GARAGE,SMALL TOOLS/EQUIPMEN,5000.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,428,CENTRAL GARAGE,CLEANING SUPPLIES,0.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,429,CENTRAL GARAGE,"GAS,OIL,A/F HOLDING A",0.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,440,CENTRAL GARAGE,TELEPHONE,5000.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,441,CENTRAL GARAGE,LIGHT & POWER,16000.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,442,CENTRAL GARAGE,HEAT,11000.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,448,CENTRAL GARAGE,CLOTHING,0.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,453,CENTRAL GARAGE,VEHICLE MAINT,500.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,459,CENTRAL GARAGE,BUILDING MAINT,3000.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,467,CENTRAL GARAGE,EXTERMINATOR,1000.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,470,CENTRAL GARAGE,UNCLASSIFIED,0.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,487,CENTRAL GARAGE,CHEMICALS,1500.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5132,803,CENTRAL GARAGE,SOCIAL SECURITY,29000.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5142,101,SNOW REMOVAL,PERSONNEL-OVERTIME,100000.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5142,200,SNOW REMOVAL,EQUIPMENT,0.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5142,413,SNOW REMOVAL,"TIRES, TUBES, CHAINS",15000.0,35,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5142,414,SNOW REMOVAL,"GAS, OIL, A/F",3000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5142,415,SNOW REMOVAL,VEHICLE PARTS,30000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5142,422,SNOW REMOVAL,ABRASIVES,150000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5142,453,SNOW REMOVAL,VEHICLE MAINT,10000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5142,803,SNOW REMOVAL,SOCIAL SECURITY,12000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5182,100,STREET LIGHTING,PERSONNEL SERVICES,20000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5182,101,STREET LIGHTING,PERSONNEL-OVERTIME,0.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5182,414,STREET LIGHTING,"GAS, OIL, A/F",1000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5182,427,STREET LIGHTING,LIGHT BULBS,5000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5182,441,STREET LIGHTING,LIGHT & POWER,250000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5182,803,STREET LIGHTING,SOCIAL SECURITY,2000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5650,100,PARKING LOT MAINTENANCE,PERSONNEL SERVICES,73654.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5650,101,PARKING LOT MAINTENANCE,PERSONNEL-OVERTIME,0.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5650,103,PARKING LOT MAINTENANCE,LONGEVITY,1250.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5650,410,PARKING LOT MAINTENANCE,OPERATING SUPPLIES,2000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5650,441,PARKING LOT MAINTENANCE,LIGHT & POWER,25000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5650,459,PARKING LOT MAINTENANCE,BUILDING MAINT,12000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5650,475,PARKING LOT MAINTENANCE,CONTRACTS,53000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5650,495,PARKING LOT MAINTENANCE,METER PARTS,5000.0,36,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,5650,803,PARKING LOT MAINTENANCE,SOCIAL SECURITY,0.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,100,RECREATION ADMINISTRATION,PERSONNEL SERVICES,336181.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,103,RECREATION ADMINISTRATION,LONGEVITY,1200.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,104,RECREATION ADMINISTRATION,PART TIME,15000.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,402,RECREATION ADMINISTRATION,POSTAGE,1500.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,410,RECREATION ADMINISTRATION,OFFICE SUPPLIES,5000.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,414,RECREATION ADMINISTRATION,"GAS, OIL, A/F",1200.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,440,RECREATION ADMINISTRATION,TELEPHONE,8000.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,452,RECREATION ADMINISTRATION,MAINT OF EQUIP,6500.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,459,RECREATION ADMINISTRATION,BUILDING MAINT,2000.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,466,RECREATION ADMINISTRATION,COMPUTER SERVICES,3000.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,470,RECREATION ADMINISTRATION,UNCLASSIFIED,5000.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,471,RECREATION ADMINISTRATION,MEMBERSHIP DUES,2800.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,803,RECREATION ADMINISTRATION,SOCIAL SECURITY,29000.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7020,808,RECREATION ADMINISTRATION,ALTERNATIVE INS,7500.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,100,PARK MAINTENANCE,PERSONNEL SERVICES,429242.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,101,PARK MAINTENANCE,PERSONNEL-OVERTIME,35000.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,103,PARK MAINTENANCE,LONGEVITY,6250.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,200,PARK MAINTENANCE,EQUIPMENT,0.0,37,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,413,PARK MAINTENANCE,"TIRES, TUBES, CHAINS",2500.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,414,PARK MAINTENANCE,"GAS, OIL, A/F",15000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,415,PARK MAINTENANCE,VEHICLE PARTS,10000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,423,PARK MAINTENANCE,SMALL TOOLS/EQUIP,2000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,428,PARK MAINTENANCE,CLEANING SUPPLIES,5000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,435,PARK MAINTENANCE,STADIUM MAINT,15000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,440,PARK MAINTENANCE,TELEPHONE,3000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,441,PARK MAINTENANCE,LIGHT & POWER,15000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,442,PARK MAINTENANCE,HEAT,11000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,443,PARK MAINTENANCE,LOUISA BALLFIELD LGT,28000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,445,PARK MAINTENANCE,CONFERENCE & ED..,0.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,448,PARK MAINTENANCE,CLOTHING..,0.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,453,PARK MAINTENANCE,VEHICLE MAINT..,5000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,457,PARK MAINTENANCE,PARK MAINT..,40000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,459,PARK MAINTENANCE,BUILDING MAINT..,8000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,487,PARK MAINTENANCE,CHEMICALS..,3500.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7110,803,PARK MAINTENANCE,SOCIAL SECURITY..,36000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7140,104,RECREATION PROGRAM,PART-TIME,255000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7140,440,RECREATION PROGRAM,TELEPHONE,200.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7140,459,RECREATION PROGRAM,BUILDING MAINT,0.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7140,488,RECREATION PROGRAM,RECREATION SUPPLIES,60000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7140,499,RECREATION PROGRAM,BUS RENTAL,50000.0,38,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7140,803,RECREATION PROGRAM,SOCIAL SECURITY,22000.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7141,100,KILEY SPORTS PROGRAM,PERSONNEL SERVICES,115594.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7141,101,KILEY SPORTS PROGRAM,PERSONNEL-OVERTIME,1800.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7141,103,KILEY SPORTS PROGRAM,LONGEVITY,1500.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7141,104,KILEY SPORTS PROGRAM,PART-TIME,89900.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7141,410,KILEY SPORTS PROGRAM,OFFICE SUPPLIES,1000.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7141,428,KILEY SPORTS PROGRAM,CLEANING SUPPLIES,1500.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7141,440,KILEY SPORTS PROGRAM,TELEPHONE,700.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7141,441,KILEY SPORTS PROGRAM,LIGHT & POWER,15000.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7141,459,KILEY SPORTS PROGRAM,BUILDING MAINT,1500.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7141,488,KILEY SPORTS PROGRAM,RECREATION SUPPLIES,7200.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7141,803,KILEY SPORTS PROGRAM,SOCIAL SECURITY,16000.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,100,YOUTH BUREAU,PERSONNEL SERVICES,154464.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,104,YOUTH BUREAU,PART-TIME,30000.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,200,YOUTH BUREAU,EQUIPMENT & CAPITAL,0.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,402,YOUTH BUREAU,POSTAGE,750.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,410,YOUTH BUREAU,OFFICE SUPPLIES,1500.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,412,YOUTH BUREAU,PUBLICATIONS,350.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,414,YOUTH BUREAU,"GAS, OIL, A/F",0.0,39,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,440,YOUTH BUREAU,TELEPHONE,1500.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,441,YOUTH BUREAU,LIGHT & POWER,5000.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,442,YOUTH BUREAU,HEAT,10000.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,443,YOUTH BUREAU,RENT,0.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,445,YOUTH BUREAU,CONFERENCE & ED,600.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,446,YOUTH BUREAU,TRAVEL,600.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,452,YOUTH BUREAU,MAINT OF EQUIP,2400.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,453,YOUTH BUREAU,VEHICLE MAINT,0.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,459,YOUTH BUREAU,BUILDING MAINT,0.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,467,YOUTH BUREAU,EXTERMINATOR,4000.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,471,YOUTH BUREAU,MEMBERSHIP DUES,200.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,475,YOUTH BUREAU,CONTRACTS,0.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,477,YOUTH BUREAU,T.O.P.S. PROJECT,6000.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,803,YOUTH BUREAU,SOCIAL SECURITY,16000.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7143,808,YOUTH BUREAU,ALTERNATIVE MEDICL,3000.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7144,100,ABSTINENANCE PROGRAM,PERSONNEL SERVICES,67907.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7144,101,ABSTINENANCE PROGRAM,PERSONNEL-OVERTIME,3000.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7144,103,ABSTINENANCE PROGRAM,LONGEVITY,1250.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7144,410,ABSTINENANCE PROGRAM,OFFICE SUPPLIES,1000.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7144,446,ABSTINENANCE PROGRAM,TRAVEL,300.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7144,475,ABSTINENANCE PROGRAM,CONTRACTS,4000.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7144,803,ABSTINENANCE PROGRAM,SOCIAL SECURITY,7000.0,40,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7147,104,SUMMER YOUTH EMPLOYMENT,PT YOUTH EMPLOY GRAN,0.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7147,803,SUMMER YOUTH EMPLOYMENT,SOCIAL SECURITY,0.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7150,104,SUMMER BASKETBALL,PART-TIME,8500.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7150,410,SUMMER BASKETBALL,PROGRAM SUPPLIES,2500.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7150,803,SUMMER BASKETBALL,SOCIAL SECURITY,650.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7180,104,POOL,PART-TIME,102000.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7180,401,POOL,PERMIT (WC HLTH),1200.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7180,411,POOL,PRINTING,500.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7180,441,POOL,LIGHT & POWER,18000.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7180,448,POOL,UNIFORMS,2200.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7180,458,POOL,POOL MAINT,6000.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7180,459,POOL,BUILDING MAINT,3000.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7180,471,POOL,MEMBERSHIP DUES,725.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7180,487,POOL,CHEMICALS,14000.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7180,803,POOL,SOCIAL SECURITY,8500.0,41,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7230,104,MARINA,PART-TIME,13400.0,42,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7230,400,MARINA,OTHER EXPENSES,700.0,42,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7230,803,MARINA,SOCIAL SECURITY,1000.0,42,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7240,400,RIVERFRONT,OTHER EXPENSES,14000.0,42,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7540,441,PARAMOUNT THEATRE,LIGHT & POWER,40000.0,42,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7540,442,PARAMOUNT THEATRE,HEAT,20000.0,42,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7540,459,PARAMOUNT THEATRE,BUILDING MAINT,20000.0,42,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7550,101,CELEBRATIONS,OVERTIME,37500.0,42,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7550,400,CELEBRATIONS,OTHER EXPENSES,2500.0,42,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7550,404,CELEBRATIONS,CELEBRATIONS,30000.0,42,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7621,100,SENIOR SERVICES,PERSONNEL SERVICES,86531.0,42,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7621,103,SENIOR SERVICES,LONGEVITY,1900.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7621,104,SENIOR SERVICES,PART-TIME,36000.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7621,414,SENIOR SERVICES,"GAS, OIL, A/F",1000.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7621,440,SENIOR SERVICES,TELEPHONE,500.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7621,445,SENIOR SERVICES,CONFERENCE,0.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7621,446,SENIOR SERVICES,TRAVEL,100.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7621,464,SENIOR SERVICES,RENTAL,500.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7621,470,SENIOR SERVICES,UNCLASSIFIED,5500.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7621,488,SENIOR SERVICES,RECREATION SUPPLIES,10500.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7621,803,SENIOR SERVICES,SOCIAL SECURITY,12000.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,7989,400,NORWEST PROGRAM,OTHER EXPENSES,50000.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,100,REFUSE COLLECTION,PERSONNEL SERVICES,1047330.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,101,REFUSE COLLECTION,PERSONNEL-OVERTIME,50000.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,103,REFUSE COLLECTION,LONGEVITY,10750.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,402,REFUSE COLLECTION,POSTAGE,100.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,413,REFUSE COLLECTION,"TIRES, TUBES, CHAINS",20000.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,414,REFUSE COLLECTION,"GAS, OIL, A/F",30000.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,415,REFUSE COLLECTION,VEHICLE PARTS,25000.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,428,REFUSE COLLECTION,CLEANING SUPPLIES,0.0,43,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,448,REFUSE COLLECTION,CLOTHING,0.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,453,REFUSE COLLECTION,VEHICLE MAINT,20000.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,475,REFUSE COLLECTION,CONTRACTS,5000.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,490,REFUSE COLLECTION,DISPOSAL FEES,0.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,498,REFUSE COLLECTION,DOWNTOWN MAINT,8000.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,801,REFUSE COLLECTION,STATE RETIREMENT,0.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8160,803,REFUSE COLLECTION,SOCIAL SECURITY,85000.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8161,490,REFUSE DISPOSAL,DISPOSAL FEES,230000.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8162,100,REFUSE ADMIN,PERSONNEL SERVICES,82144.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8162,101,REFUSE ADMIN,PERSONNEL-OVERTIME,0.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8162,103,REFUSE ADMIN,LONGEVITY,1500.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8162,448,REFUSE ADMIN,CLOTHING..,0.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8162,803,REFUSE ADMIN,SOCIAL SECURITY,8000.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8170,100,STREET CLEANING,PERSONNEL SERVICES,78959.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8170,101,STREET CLEANING,PERSONNEL-OVERTIME,4000.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8170,103,STREET CLEANING,LONGEVITY,1250.0,44,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8170,413,STREET CLEANING,"TIRES, TUBES, CHAINS",0.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8170,414,STREET CLEANING,"GAS, OIL, A/F",0.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8170,415,STREET CLEANING,VEHICLE PARTS,3000.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8170,448,STREET CLEANING,CLOTHING,0.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8170,475,STREET CLEANING,CONTRACTS,0.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8170,803,STREET CLEANING,SOCIAL SECURITY,8000.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,100,PLANNING & DEVELOPMENT ADMIN,PERSONNEL SERVICES,371162.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,103,PLANNING & DEVELOPMENT ADMIN,LONGEVITY,2600.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,402,PLANNING & DEVELOPMENT ADMIN,POSTAGE,500.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,407,PLANNING & DEVELOPMENT ADMIN,PLANNING SERVICES,40000.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,409,PLANNING & DEVELOPMENT ADMIN,MARKETING & COMM,0.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,410,PLANNING & DEVELOPMENT ADMIN,OFFICE SUPPLIES,4000.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,411,PLANNING & DEVELOPMENT ADMIN,PRINTING,800.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,412,PLANNING & DEVELOPMENT ADMIN,PUBLICATIONS,300.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,440,PLANNING & DEVELOPMENT ADMIN,TELEPHONE,8000.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,444,PLANNING & DEVELOPMENT ADMIN,ADVERTISING,1500.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,445,PLANNING & DEVELOPMENT ADMIN,CONFERENCE & ED,1500.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,446,PLANNING & DEVELOPMENT ADMIN,TRAVEL,700.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,464,PLANNING & DEVELOPMENT ADMIN,RENTAL,0.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,466,PLANNING & DEVELOPMENT ADMIN,COMPUTER SERVICES,8000.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,471,PLANNING & DEVELOPMENT ADMIN,MEMBERSHIP DUES,7060.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8686,803,PLANNING & DEVELOPMENT ADMIN,SOCIAL SECURITY,30000.0,45,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8687,100,ECONOMIC DEVELOPMENT,PERSONNEL SERVICES,215709.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8687,103,ECONOMIC DEVELOPMENT,LONGEVITY,1200.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8687,402,ECONOMIC DEVELOPMENT,POSTAGE,800.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8687,409,ECONOMIC DEVELOPMENT,MARKETING AND COMM,55000.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8687,411,ECONOMIC DEVELOPMENT,PRINTING,0.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8687,445,ECONOMIC DEVELOPMENT,CONFERENCE & ED,400.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8687,446,ECONOMIC DEVELOPMENT,TRAVEL,500.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8687,803,ECONOMIC DEVELOPMENT,SOCIAL SECURITY,18000.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8687,808,ECONOMIC DEVELOPMENT,ALTERNATIVE INS,6000.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,100,CONGREGATE MEAL,PERSONNEL SERVICES,260796.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,103,CONGREGATE MEAL,LONGEVITY,0.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,104,CONGREGATE MEAL,PART-TIME,54000.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,200,CONGREGATE MEAL,EQUIPMENT,10000.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,400,CONGREGATE MEAL,OTHER EXPENSES,6000.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,414,CONGREGATE MEAL,"GAS, OIL, A/F",4000.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,428,CONGREGATE MEAL,CLEANING SUPPLIES,17000.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,440,CONGREGATE MEAL,TELEPHONE,2000.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,452,CONGREGATE MEAL,MAINT OF EQUIP,8000.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,453,CONGREGATE MEAL,VEHICLE MAINT,2500.0,46,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,459,CONGREGATE MEAL,BUILDING MAINT,1000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,492,CONGREGATE MEAL,LAUNDRY SERVICES,2000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,497,CONGREGATE MEAL,FOOD,170000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,8989,803,CONGREGATE MEAL,SOCIAL SECURITY,22000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9000,801,EMPLOYEE BENEFITS,STATE RETIRE ERS,1255000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9000,801,EMPLOYEE BENEFITS,STATE RETIRE PFRS,2525000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9000,804,EMPLOYEE BENEFITS,WORKMENS COMP,920000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9000,800,EMPLOYEE BENEFITS,UNEMPLOYMENT,5000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9000,805,EMPLOYEE BENEFITS,HOSPITALIZATION,3465000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9000,809,EMPLOYEE BENEFITS,RETIREE INSURANCE,2735000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9000,810,EMPLOYEE BENEFITS,MEDICARE PAYMENT,225000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9000,806,EMPLOYEE BENEFITS,TEAMSTER WELFARE,150000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9000,807,EMPLOYEE BENEFITS,MANAGEMT DENTAL,22000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9000,800,EMPLOYEE BENEFITS,SICK BONUS,20000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9000,812,EMPLOYEE BENEFITS,MTA MOBILITY TAX,64000.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9700,600,DEBT SERVICE,PRINCIPAL ON BONDS,2361638.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9700,700,DEBT SERVICE,INTEREST ON BONDS,878521.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9700,600,DEBT SERVICE,PRINCIPAL ON BANS,0.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9700,700,DEBT SERVICE,INTEREST ON BANS,0.0,47,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9700,600,DEBT SERVICE,PRINCIPAL ON LEASE,338767.0,48,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9700,700,DEBT SERVICE,INTEREST ON LEASE,0.0,48,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9900,907,TRANSFERS TO OTHER FUNDS,TRANS-CAPITAL,900000.0,48,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,001,9900,907,TRANSFERS TO OTHER FUNDS,TRANS-RESTRICTED FB,0.0,48,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,1900,1910,SPECIAL ITEMS,UNALLOCATED INSURNC,38000.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,1900,1930,SPECIAL ITEMS,JUDGEMENTS & CLAIMS,25000.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,1900,1970,SPECIAL ITEMS,CONSULTANT SERVICES,25000.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,1900,1971,SPECIAL ITEMS,SPECIAL COUNSEL,75000.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,1900,1990,SPECIAL ITEMS,CONTINGENT,25000.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,100,SANITARY SEWERS,PERSONNEL SERVICES,220790.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,101,SANITARY SEWERS,PERSONNE-OVERTIME,10000.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,103,SANITARY SEWERS,LONGEVITY,3000.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,200,SANITARY SEWERS,EQUIP & CAPITAL OUTLAY,60000.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,402,SANITARY SEWERS,POSTAGE,6000.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,413,SANITARY SEWERS,"TIRES, TUBES, CHAINS",0.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,414,SANITARY SEWERS,"GAS, OIL, A/F",18000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,415,SANITARY SEWERS,VEHICLE PARTS,4000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,420,SANITARY SEWERS,"MANHOLE COVERS, BASINS",2500.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,421,SANITARY SEWERS,PIPE : SEWER & DRAIN,5000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,423,SANITARY SEWERS,SMALL TOOLS OR EQUIP,38000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,436,SANITARY SEWERS,SAFETY SUPPLIES,1000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,448,SANITARY SEWERS,CLOTHING,2000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,452,SANITARY SEWERS,MAINTENANCE OF EQUIP,25000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,459,SANITARY SEWERS,LABORATORY SERVICES,0.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,464,SANITARY SEWERS,RENTAL,0.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,465,SANITARY SEWERS,AUDITING,6000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,487,SANITARY SEWERS,CHEMICALS,3000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,803,SANITARY SEWERS,SOCIAL SECURITY,24000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8120,806,SANITARY SEWERS,TEAMSTERS WELFARE,7000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8130,101,SEWAGE PUMPING STATION,PERSONNEL-OVERTIME,4000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8130,423,SEWAGE PUMPING STATION,SMALL TOOLS OR EQUIP,10000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8130,440,SEWAGE PUMPING STATION,TELEPHONE,2500.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8130,441,SEWAGE PUMPING STATION,LIGHT & POWER,65000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8130,452,SEWAGE PUMPING STATION,MAINTENANCE OF EQUIP,55000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8130,453,SEWAGE PUMPING STATION,VEHICLE MAINTENANCE,5000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8130,459,SEWAGE PUMPING STATION,BUILDING MAINTENANCE,5000.0,65,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8130,464,SEWAGE PUMPING STATION,RENTAL,3000.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8130,487,SEWAGE PUMPING STATION,CHEMICALS,1000.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,8130,803,SEWAGE PUMPING STATION,SOCIAL SECURITY,0.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,9000,801,EMPLOYEE BENEFITS,STATE RETIREMENT,170000.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,9000,804,EMPLOYEE BENEFITS,WORKMENS COMP,71000.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,9000,805,EMPLOYEE BENEFITS,HOSPITALIZATION,80000.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,9000,812,EMPLOYEE BENEFITS,MTA MOBILITY TAX,5000.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,9700,600,DEBT SERVICE,PRINCIPAL ON BONDS,124100.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,9700,700,DEBT SERVICE,INTEREST,11110.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,9700,600,DEBT SERVICE,PRINCIPAL ON LEASE,0.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,9700,700,DEBT SERVICE,INTEREST ON LEASE,0.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,9950,901,TRANSFERS TO OTHER FUNDS,TRANSFERS TO GENERAL,310000.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,9950,906,TRANSFERS TO OTHER FUNDS,TRANSFERS TO CAPITAL,0.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,003,9950,907,TRANSFERS TO OTHER FUNDS,TRANSFERS TO CAPITAL,150000.0,66,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,1900,1910,SPECIAL ITEMS,UNALLOCATED INSURANCE,20000.0,72,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,100,SECTION 8 VOUCHER PAYMENT,PERSONNEL SERVICES,406600.0,72,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,101,SECTION 8 VOUCHER PAYMENT,PERSONNEL SERV-OVERTIME,0.0,72,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,103,SECTION 8 VOUCHER PAYMENT,LONGEVITY,1650.0,72,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,200,SECTION 8 VOUCHER PAYMENT,EQUIPMENT & CAPITAL,1500.0,72,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,401,SECTION 8 VOUCHER PAYMENT,ADMINISTRATIVE COSTS,15000.0,72,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,401,SECTION 8 VOUCHER PAYMENT,ADMINISTRATIVE FEES,12000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,402,SECTION 8 VOUCHER PAYMENT,POSTAGE,5500.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,410,SECTION 8 VOUCHER PAYMENT,OFFICE SUPPLIES,3000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,411,SECTION 8 VOUCHER PAYMENT,PRINTING,0.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,414,SECTION 8 VOUCHER PAYMENT,"GAS, OIL, A/F",1500.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,440,SECTION 8 VOUCHER PAYMENT,TELEPHONE,2500.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,445,SECTION 8 VOUCHER PAYMENT,CONFERENCES & EDUC,5000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,446,SECTION 8 VOUCHER PAYMENT,TRAVEL,1000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,452,SECTION 8 VOUCHER PAYMENT,MAINTENANCE OF EQUIP,2000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,465,SECTION 8 VOUCHER PAYMENT,AUDITING,8000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,466,SECTION 8 VOUCHER PAYMENT,COMPUTER SERVICES,2000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,475,SECTION 8 VOUCHER PAYMENT,CONTRACTS,10000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,801,SECTION 8 VOUCHER PAYMENT,STATE RETIREMENT,115000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,803,SECTION 8 VOUCHER PAYMENT,SOCIAL SECURITY,52000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,804,SECTION 8 VOUCHER PAYMENT,WORKMENS COMP,80000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,805,SECTION 8 VOUCHER PAYMENT,HOSPITALIZATION,140000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,806,SECTION 8 VOUCHER PAYMENT,TEAMSTERS WELFARE,10000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,809,SECTION 8 VOUCHER PAYMENT,RETIREE INSURANCE PMT,92000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8610,810,SECTION 8 VOUCHER PAYMENT,MEDICARE PAYMENTS,4000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,8611,400,HAP PAYMENTS,RENTAL PAYMENTS,8000000.0,73,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,9000,805,EMPLOYEE BENEFITS,HOSPITALIZATION,0.0,74,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,9000,806,EMPLOYEE BENEFITS,TEAMSTERS WELFARE,0.0,74,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,9000,812,EMPLOYEE BENEFITS,MTA MOBILITY TAX,1000.0,74,city-of-peekskill_2020_adopted_075e0ab2.pdf
+expense,018,9900,901,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL FD,130000.0,74,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1001,"",REAL PROPERTY TAX,17260000.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1080,"",RESCO PILOT,5920835.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1081,"",PILOT,254449.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1082,"",PILOT-ARTLOFT,71765.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1083,"",PILOT-PKS HOUSNG A,38500.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1084,"",HOLEL LLC PILOT,0.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1085,"",PILOT IMPACT FEES,269721.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1086,"",COURTYARD HOUSING,20365.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1090,"",INTEREST/PENALTIES,300000.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1091,"",PKS SCHOOL PENALTY,175000.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1092,"",HEN HUD PENALTY,5000.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1101,"",TRANSFER TAX,500000.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1110,"",SALES TAX,4600000.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1113,"",HOTEL TAX,160000.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1130,"",UTIL GROSS RECEIPTS TA,300000.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1170,"",CABLE FRANCHISE,300000.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1201,"",PRECONF APP FEE,2500.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1202,"",TOW APPLICATION FEE,3000.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1240,"",COMPTROLLERS FEES,50000.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1241,"",IN REM FEE,3000.0,14,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1242,"",RETURNED CHECK FEE,1000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1250,"",ASSESSOR'S FEES,500.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1255,"",CITY CLERK FEES,3500.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1256,"",PUBLIC INFORMATION SE,0.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1520,"",POLICE FEES,20000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1521,"",POLICE SERVICES,21115.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1522,"",ALARM FEES,25000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1603,"",VITAL STAT. FEES,9000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1640,"",AMBULANCE CHARGES,60000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1710,"",PUB WORKS SERVICES,20000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1712,"",SAT DROP OFF CARDS,8000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1721,"",NELSON AVE GARAGE,90000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1722,"",SITE J-METRO NORTH,11000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1727,"",FRANCISCAN PARKING,9600.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1728,"",PERMIT SORRENTO'S,27000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1729,"",BOAT RAMP RFI,35000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1730,"",PERMITS WATER ST,110000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1731,"",MAIN STREET ANNUAL,4300.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1732,"",PERMITS SOUTH ST,20000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1734,"",PERMIT JAMES RAMP,125000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1735,"",RFII,10000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1736,"",PERMITS BROWN ST,7500.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1737,"",PERMITS JAMES ST,13000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1738,"",RAILROAD AVENUE,7500.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1739,"",METRO NO. NORTH LOT-S,5000.0,15,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1740,"",METERED PARKING,725000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1741,"",MISC. CLERK FEES,14400.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,1745,"",ENTRY CARD FEE,250.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2001,"",PARK/RECREATN CHG,292000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2012,"",CONCESSIONS,4200.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2015,"",SENIOR TRIP REIMB,10000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2025,"",POOL CHARGES,85000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2035,"",RENTALS-BOCES,24000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2036,"",STADIUM RENTAL,29000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2040,"",MARINA,21000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2089,"",OTHER REC. INCOME,22000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2110,"",ZONING BOARD,0.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2150,"",SALE ELECTRIC POWR,735000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2151,"",EXCESS ELECTRIC PWR,1150000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2187,"",DUMPSTER/TRASH FEES,360000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2189,"",SITE PLANNING FEES,25000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2190,"",HISTORIC BOARD FEES,1500.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2191,"",SPECIAL PERMITS/P.C.,10000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2192,"",SPECIAL PERMITS/C.C.,0.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2193,"",SUBDIVISION REVIEWS,0.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2194,"",AREA/PARKING VAR,1000.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2195,"",LWRP,0.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2196,"",SITE PLAN INSP FEE,0.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2197,"",ARTIST CERT FEE,0.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2215,"",W/C ELECTION REIMB,0.0,16,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2260,"",PRISONER TRANSPORT,200000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2302,"",SNOW REMOVAL,30000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2303,"",RECYLING FEES,110000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2304,"",PARAMOUNT UTILITY,0.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2305,"",PARAMOUNT RENT,0.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2401,"",INTEREST EARNINGS,60000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2402,"",APPROPRIATED FND BL,1537000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2410,"",RENTAL REAL PROP,295000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2440,"",ZIP CARS,2500.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2504,"",TAXI DRIVER LICENSE,45000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2505,"",VENDORS LICENSES,3500.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2506,"",AUCTIONEER LICENSE,0.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2507,"",LEPORE PK SUMMER BB,3000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2540,"",BINGO LICENSES,1500.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2544,"",DOG LICENSES,5500.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2545,"",MARRIAGE LICENSES,7000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2546,"",OTHER LICENSES,1000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2553,"",SIGN PERMITS,4000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2554,"",DEMOLITION PERMITS,1000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2555,"",EXPLOSIVE PERMITS,0.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2559,"",BUILDING PERMITS,200000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2560,"",STREET OPENING PERMIT,20000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2565,"",PLUMBING PERMITS,110000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2570,"",ELECTRICIAL PERMITS,15000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2590,"",OTHER PERMITS,135000.0,17,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2591,"",FILMING PERMITS,2000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2609,"",MOVING TRAFFIC VIOLA,275000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2610,"",FINES PARKING,750000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2611,"",HANDICAP SURCHARGE,0.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2612,"",CODE ENFORCEMENT FIN,50000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2613,"",COURT FINES,25000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2615,"",TAXI DRUG SCREENING,1500.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2650,"",SALE OF SCRAP MATERIA,10000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2660,"",SALE OF REAL PROPERTY,300000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2665,"",SALE OF EQUIPMENT,20000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2680,"",INSURANCE RECOVERIES,50000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2770,"",MISCELLANEOUS..,3000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2701,"",REFUND OF PRIOR YEAR,0.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2704,"",GIFTS AND DONATIONS-F,0.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2772,"",RESCO-ANTENNA INCOM,16000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2777,"",POLICE OT REIMBURSEM,100000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,2778,"",DPW OT REIMBURSEMEN,15000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,3001,"","STATE AID, PER CAPITA",2219000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,3005,"","STATE AID, MORTGAGE T",500000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,3021,"",ST. AID COURT FACILITY,93000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,3088,"",STOP DWI PATROL,5000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,4793,"",EMPLOYMENT GRANT,25000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,4798,"",PAHC-ABSTINENCE PROG,0.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,4820,"",YOUTH PROGRAMS FEDE,0.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,5031,"",INTERFUND TRANSFERS,700000.0,18,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,5034,"",OTHER INTERFUND TRAN,98000.0,19,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,6001,"",CONG ANTIC INCOME,60000.0,19,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,001,0001,6002,"",CONG FEDERAL FUNDS,180000.0,19,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,003,0003,2120,"",SEWER RENTS,1650000.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,003,0003,2148,"",SEWER PENALTIES,45000.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,003,0003,2770,"",UNCLASSIFIED REV,0.0,64,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,018,0018,2401,"",INTEREST EARNINGS,250.0,72,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,018,0018,4911,"",RECOUPMENTS,40000.0,72,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,018,0018,4912,"",INCOMING PORTABLES-HAP,25000.0,72,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,018,0018,4913,"",INCOMING PORTABLES-ADMIN,10000.0,72,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,018,0018,4914,"",ADMINISTRATION,1046000.0,72,city-of-peekskill_2020_adopted_075e0ab2.pdf
+revenue,018,0018,4915,"",RENTAL ASSISTANCE,8000000.0,72,city-of-peekskill_2020_adopted_075e0ab2.pdf

@@ -1,0 +1,1715 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,0110,TOWN BOARD,SALARIES,72544.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0116,TOWN BOARD,STIPEND,4500.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0120,TOWN BOARD,SAL. PART TIME,0.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0121.0101,TOWN BOARD,SAL - P.T. INTERN,0.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0211,TOWN BOARD,EQUIPT.OFFICE & FURN,0.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0411,TOWN BOARD,SUPPLIES & EXPENSES,600.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0420,TOWN BOARD,INSURANCE,0.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0432,TOWN BOARD,CONTRACTUAL PROFESS.SERV,0.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0441,TOWN BOARD,PROF. EXP. ED. & SEMINARS,200.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0460,TOWN BOARD,LEGAL NOTICES,3000.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0810,TOWN BOARD,NYS RETIREMENT SYSTEM,4099.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0820,TOWN BOARD,SOCIAL SECURITY,5894.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0825,TOWN BOARD,MTA TAX,262.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0830,TOWN BOARD,WORKERS COMPENSATION,103.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0840,TOWN BOARD,HEALTH INSURANCE,0.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0840.0001,TOWN BOARD,RETIREE HEALTH INSURANCE,0.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0850,TOWN BOARD,DENTAL VISION & LIFE INS,0.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1010,0870,TOWN BOARD,DISABILITY INSURANCE,0.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0110,JUSTICES,SALARIES,190945.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0118,JUSTICES,LONGEVITY,1900.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0120,JUSTICES,SAL. PART TIME,23142.0,18,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0130,JUSTICES,SAL. OVERTIME,12000.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0211,JUSTICES,EQUIPT.OFFICE & FURN,0.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0211.0001,JUSTICES,NYS JUSTICE COURT SYSTEM AWA,0.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0411,JUSTICES,SUPPLIES & EXPENSES,2000.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0420,JUSTICES,INSURANCE,0.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0431,JUSTICES,CONT.EQUIP REPAIR & RENT,0.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0432,JUSTICES,CONTRACTUAL PROFESS.SERV,25000.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0434,JUSTICES,CONT. OTHER - BANK FEES,0.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0441,JUSTICES,PROF. EXP. ED. & SEMINARS,2500.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0451,JUSTICES,UTILITY TELEPHONE,1000.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0810,JUSTICES,NYS RETIREMENT SYSTEM,45955.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0820,JUSTICES,SOCIAL SECURITY,18217.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0825,JUSTICES,MTA TAX,810.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0830,JUSTICES,WORKERS COMPENSATION,317.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0840,JUSTICES,HEALTH INSURANCE,75641.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0840.0001,JUSTICES,RETIREE HEALTH INSURANCE,73748.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0850,JUSTICES,DENTAL VISION & LIFE INS,8309.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0850.0001,JUSTICES,RETIREE DENTAL & VISION INSUR,0.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1110,0870,JUSTICES,DISABILITY INSURANCE,0.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0110,SUPERVISOR,SALARIES,150053.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0120,SUPERVISOR,SAL. PART TIME,0.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0130,SUPERVISOR,SAL. OVERTIME,0.0,19,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0211,SUPERVISOR,EQUIPT.OFFICE & FURN,0.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0212,SUPERVISOR,EQUIPT. NEW VEHICLES,0.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0411,SUPERVISOR,SUPPLIES & EXPENSES,2500.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0420,SUPERVISOR,INSURANCE,0.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0431,SUPERVISOR,CONT.EQUIP REPAIR & RENT,0.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0432,SUPERVISOR,CONTRACTUAL PROFESS.SERV,250.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0441,SUPERVISOR,PROF. EXP. ED. & SEMINARS,1000.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0442,SUPERVISOR,"PROF,EXP. MILEAGE",250.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0443,SUPERVISOR,PROF.EXP. DUES,500.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0444,SUPERVISOR,PROF. EXP. OTHER,0.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0491,SUPERVISOR,VEHICLE FUEL & OIL,0.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0492,SUPERVISOR,VEHICLE REPAIRS,0.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0800,SUPERVISOR,UNEMPLOYMENT,0.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0810,SUPERVISOR,NYS RETIREMENT SYSTEM,27092.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0820,SUPERVISOR,SOCIAL SECURITY,11670.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0825,SUPERVISOR,MTA TAX,519.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0830,SUPERVISOR,WORKERS COMPENSATION,203.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0840,SUPERVISOR,HEALTH INSURANCE,0.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0840.0001,SUPERVISOR,RETIREE HEALTH INSURANCE,19481.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0850,SUPERVISOR,DENTAL VISION & LIFE INS,1572.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0850.0001,SUPERVISOR,RETIREE DENTAL & VISION INSUR,0.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1220,0870,SUPERVISOR,DISABILITY INSURANCE,0.0,20,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0110,TOWN ADMINISTRATOR,SALARIES,270018.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0120,TOWN ADMINISTRATOR,SAL. PART TIME,0.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0211,TOWN ADMINISTRATOR,EQUIPT.OFFICE & FURN,0.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0411,TOWN ADMINISTRATOR,SUPPLIES & EXPENSES,2000.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0420,TOWN ADMINISTRATOR,INSURANCE,0.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0432,TOWN ADMINISTRATOR,CONTRACTUAL PROFESS.SERV,5250.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0441,TOWN ADMINISTRATOR,PROF. EXP. ED. & SEMINARS,2500.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0442,TOWN ADMINISTRATOR,PROF.EXP.MILEAGE,0.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0443,TOWN ADMINISTRATOR,PROF.EXP. DUES,2750.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0451,TOWN ADMINISTRATOR,CELLULAR TELEPHONE,1000.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0491,TOWN ADMINISTRATOR,VEHICLE FUEL & OIL,0.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0492,TOWN ADMINISTRATOR,VEHICLE REPAIRS,0.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0800,TOWN ADMINISTRATOR,UNEMPLOYMENT,0.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0810,TOWN ADMINISTRATOR,NYS RETIREMENT SYSTEM,50485.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0820,TOWN ADMINISTRATOR,SOCIAL SECURITY,21173.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0825,TOWN ADMINISTRATOR,MTA TAX,941.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0830,TOWN ADMINISTRATOR,WORKERS COMPENSATION,369.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0840,TOWN ADMINISTRATOR,HEALTH INSURANCE,43316.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0850,TOWN ADMINISTRATOR,DENTAL VISION & LIFE INS,4491.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1230,0870,TOWN ADMINISTRATOR,DISABILITY INSURANCE,0.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0110,FINANCE,SALARIES,358578.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0116,FINANCE,STIPEND,0.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0118,FINANCE,LONGEVITY,1900.0,21,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0120,FINANCE,SAL. PART TIME,0.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0130,FINANCE,SAL. OVERTIME,1500.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0211,FINANCE,EQUIPT.OFFICE & FURN,1000.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0411,FINANCE,SUPPLIES & EXPENSES,4000.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0420,FINANCE,INSURANCE,0.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0431,FINANCE,CONT.EQUIP REPAIR & RENT,0.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0432,FINANCE,CONTRACTUAL PROFESS.SERV,15000.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0434,FINANCE,CONT. OTHER,0.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0441,FINANCE,PROF. EXP. ED. & SEMINARS,1800.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0442,FINANCE,PROF.EXP.MILEAGE,400.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0443,FINANCE,PROF.EXP. DUES,650.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0451,FINANCE,UTILITY TELEPHONE,0.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0800,FINANCE,UNEMPLOYMENT,0.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0810,FINANCE,NYS RETIREMENT SYSTEM,65644.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0820,FINANCE,SOCIAL SECURITY,29008.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0825,FINANCE,MTA TAX,1289.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0830,FINANCE,WORKERS COMPENSATION,505.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0840,FINANCE,HEALTH INSURANCE,84898.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0840.0001,FINANCE,RETIREE HEALTH INSURANCE,17502.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0850,FINANCE,DENTAL VISION & LIFE INS,10555.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0850.0001,FINANCE,RETIREE DENTAL & VISION INSUR,0.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1310,0870,FINANCE,DISABILITY INSURANCE,0.0,22,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1320,0432,TOWN AUDIT,CONTRACTUAL PROFESS.SERV,50000.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1320,0432.0023,TOWN AUDIT,CONTRACTUAL-SINGLE AUDIT,0.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1320,0432.0434,TOWN AUDIT,AUDITORS-GASB 34.GASB,7000.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0110,RECEIVER OF TAXES,SALARIES,70000.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0116,RECEIVER OF TAXES,STIPEND,10000.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0116,RECEIVER OF TAXES,STIPEND,0.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0120,RECEIVER OF TAXES,SAL. PART TIME,0.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0211,RECEIVER OF TAXES,EQUIPT.OFFICE & FURN,0.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0411,RECEIVER OF TAXES,SUPPLIES & EXPENSES,3500.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0420,RECEIVER OF TAXES,INSURANCE,0.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0431,RECEIVER OF TAXES,CONT.EQUIP REPAIR & RENT,0.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0432,RECEIVER OF TAXES,CONTRACTUAL PROFESS.SERV,16000.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0434,RECEIVER OF TAXES,CONT. OTHER,0.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0441,RECEIVER OF TAXES,PROF. EXP. ED. & SEMINARS,0.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0442,RECEIVER OF TAXES,PROF.EXP. MILEAGE,0.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0443,RECEIVER OF TAXES,PROF.EXP. DUES,150.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0460,RECEIVER OF TAXES,LEGAL NOTICES,500.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0800,RECEIVER OF TAXES,UNEMPLOYMENT,0.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0810,RECEIVER OF TAXES,NYS RETIREMENT SYSTEM,1130.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0820,RECEIVER OF TAXES,SOCIAL SECURITY,6120.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0825,RECEIVER OF TAXES,MTA TAX,272.0,23,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0830,RECEIVER OF TAXES,WORKERS COMPENSATION,107.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0840,RECEIVER OF TAXES,HEALTH INSURANCE,13011.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0840.0001,RECEIVER OF TAXES,RETIREE HEALTH INSURANCE,16513.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0850,RECEIVER OF TAXES,DENTAL VISION & LIFE INS,3818.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0850.0001,RECEIVER OF TAXES,RETIREE DENTAL & VISION INSUR,0.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1330,0870,RECEIVER OF TAXES,DISABILITY INSURANCE,0.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0110,TOWN ASSESSOR,SALARIES,240422.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0116,TOWN ASSESSOR,STIPEND,0.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0118,TOWN ASSESSOR,LONGEVITY,1600.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0120,TOWN ASSESSOR,SAL. PART TIME,0.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0130,TOWN ASSESSOR,SAL. OVERTIME,1000.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0211,TOWN ASSESSOR,EQUIPT.OFFICE & FURN,1000.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0411,TOWN ASSESSOR,SUPPLIES & EXPENSES,1000.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0420,TOWN ASSESSOR,INSURANCE,0.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0431,TOWN ASSESSOR,CONT.EQUIP REPAIR & RENT,0.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0432,TOWN ASSESSOR,CONTRACTUAL PROFESS.SERV,88975.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0434.0001,TOWN ASSESSOR,APPRAISALS / SCAR & CERTS,25000.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0441,TOWN ASSESSOR,PROF. EXP. ED. & SEMINARS,4000.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0443,TOWN ASSESSOR,PROF.EXP. DUES,700.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0451,TOWN ASSESSOR,UTILITY TELEPHONE,1000.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0460,TOWN ASSESSOR,LEGAL NOTICES,800.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0491,TOWN ASSESSOR,VEHICLE FUEL & OIL,0.0,24,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0491.0101,TOWN ASSESSOR,VEHICLE EXPENSE,0.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0492,TOWN ASSESSOR,VEHICLE REPAIRS,0.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0810,TOWN ASSESSOR,NYS RETIREMENT SYSTEM,46593.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0820,TOWN ASSESSOR,SOCIAL SECURITY,19294.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0825,TOWN ASSESSOR,MTA TAX,858.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0830,TOWN ASSESSOR,WORKERS COMPENSATION,20709.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0840,TOWN ASSESSOR,HEALTH INSURANCE,30305.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0840.0001,TOWN ASSESSOR,RETIREE HEALTH INSURANCE,25535.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0850,TOWN ASSESSOR,DENTAL VISION & LIFE INS,4491.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1355,0870,TOWN ASSESSOR,DISABILITY INSURANCE,0.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1380,0434,FISCAL AGENT,CONT. OTHER - BANK FEES,22000.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1380,0435,FISCAL AGENT,FRAUD LOSS,0.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0110,TOWN CLERK,SALARIES,305520.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0116,TOWN CLERK,STIPEND,10000.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0118,TOWN CLERK,LONGEVITY,0.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0120,TOWN CLERK,SAL. PART TIME,0.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0130,TOWN CLERK,SAL. OVERTIME,0.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0140,TOWN CLERK,MEDICAL BUY OUT,0.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0211,TOWN CLERK,EQUIPT.OFFICE & FURN,0.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0411,TOWN CLERK,SUPPLIES & EXPENSES,4500.0,25,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0420,TOWN CLERK,INSURANCE,0.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0431,TOWN CLERK,CONT.EQUIP REPAIR & RENT,0.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0432,TOWN CLERK,CONTRACTUAL PROFESS.SERV,2750.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0434,TOWN CLERK,CONT. OTHER - BANK FEES,0.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0441,TOWN CLERK,PROF. EXP. ED. & SEMINARS,3350.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0443,TOWN CLERK,PROF.EXP. DUES,525.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0810,TOWN CLERK,NYS RETIREMENT SYSTEM,46261.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0820,TOWN CLERK,SOCIAL SECURITY,25209.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0825,TOWN CLERK,MTA TAX,1120.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0830,TOWN CLERK,WORKERS COMPENSATION,445.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0840,TOWN CLERK,HEALTH INSURANCE,73621.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0840.0001,TOWN CLERK,RETIREE HEALTH INSURANCE,53495.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0850,TOWN CLERK,DENTAL VISION & LIFE INS,8309.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0850.0001,TOWN CLERK,RETIREE DENTAL & VISION INSUR,0.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1410,0870,TOWN CLERK,DISABILITY INSURANCE,0.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1420,0432,TOWN ATTORNEY,TOWN ATTORNEY RETAINER,90000.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1420,0432.0003,TOWN ATTORNEY,TOWN ATTORNEY DISBURSEMENTS,1000.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1420,0432.0014,TOWN ATTORNEY,BOND COUNSEL,0.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1420,0470,TOWN ATTORNEY,LITIGATION/IN REM/TAX CERTIORA,175000.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1420,0470.0003,TOWN ATTORNEY,PROSECUTOR:ZONING&CODE ENFO,20000.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1420,0470.0004,TOWN ATTORNEY,PROSECUTOR:VEHICLE & TRAFFIC,20000.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1420,0470.0005,TOWN ATTORNEY,ETHICS BOARD LEGAL EXPENSES,10000.0,26,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1420,0470.0014,TOWN ATTORNEY,LABOR COUNSEL,100000.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1420,0470.0015,TOWN ATTORNEY,CONT. LEGAL EXP. - LONG POND,0.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1420,0480,TOWN ATTORNEY,FILING FEES & PRINTING,0.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1440,0420,TOWN ENGINEER,INSURANCE,0.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1440,0431,TOWN ENGINEER,CONT.EQUIP REPAIR & RENT,0.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1440,0432,TOWN ENGINEER,CONTRACTUAL PROFESS.SERV,84000.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1440,0434,TOWN ENGINEER,CONT. OTHER,0.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1440,0434.0009,TOWN ENGINEER,CONT.-INSPECTION FEES C&R,50000.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1440,0434.0020,TOWN ENGINEER,CONT. OTHER,0.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1440,0434.0025,TOWN ENGINEER,CONT. OTHER - STREET SCAPE DES,0.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1440,0434.0039,TOWN ENGINEER,CONTRACT-WETLANDS CONSULT,20000.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1450,0116,ELECTIONS,STIPEND,5530.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1450,0120,ELECTIONS,SAL. PART TIME,0.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1450,0120.0001,ELECTIONS,SAL. PART TIME.SPECIAL ELECTIO,0.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1450,0411,ELECTIONS,SUPPLIES & EXPENSES,0.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1450,0432,ELECTIONS,SPECIAL ELECTIONS EXPENSE,0.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1450,0433.0005,ELECTIONS,CONT. ELECTION INSPECTORS,23900.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1450,0810,ELECTIONS,NYS RETIREMENT SYSTEM,625.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1450,0820,ELECTIONS,SOCIAL SECURITY,423.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1450,0825,ELECTIONS,MTA TAX,19.0,27,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1450,0830,ELECTIONS,WORKERS COMPENSATION,7.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1460,0120,RECORDS MANAGEMENT,SAL. PART TIME,0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1460,0411,RECORDS MANAGEMENT,SUPPLIES & EXPENSES,1000.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1460,0432,RECORDS MANAGEMENT,CONTRACTUAL PROFESS.SERV,12000.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1460,0434.0013,RECORDS MANAGEMENT,CONT. MAINT & REP,0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1460,0810,RECORDS MANAGEMENT,NYS RETIREMENT SYSTEM,0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1460,0820,RECORDS MANAGEMENT,SOCIAL SECURITY,0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1480,0120,PUBLIC INFORMATION,SAL. PART TIME,0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1480,0411,PUBLIC INFORMATION,SUPPLIES & EXPENSES,1000.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1480,0432,PUBLIC INFORMATION,CONTRACTUAL PROFESS.SERV,56550.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1480,0434,PUBLIC INFORMATION,CONT. OTHER,0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1480,0441,PUBLIC INFORMATION,PROF. EXP. ED. & SEMINARS,0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1480,0810,PUBLIC INFORMATION,NYS RETIREMENT SYSTEM,0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1480,0820,PUBLIC INFORMATION,SOCIAL SECURITY,0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1480,0825,PUBLIC INFORMATION,MTA TAX,0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1490,0410,PUBLIC WORKS,SALARIES,0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1490,0120,PUBLIC WORKS,"SAL, PART TIME",0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1490,0420,PUBLIC WORKS,INSURANCE,0.0,28,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1490,0810,PUBLIC WORKS,NYS RETIREMENT SYSTEM,0.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1490,0820,PUBLIC WORKS,SOCIAL SECURITY,0.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1490,0840,PUBLIC WORKS,HEALTH INSURANCE,0.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1490,0850,PUBLIC WORKS,DENTAL VISION & LIFE INS,0.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0110,BUILDINGS-SHARED,SALARIES,66777.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0118,BUILDINGS-SHARED,LONGEVITY,0.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0130,BUILDINGS-SHARED,SAL. OVERTIME,5000.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0130.0001,BUILDINGS-SHARED,SAL. OVERTIME. DISASTER EXPENSE,0.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0214,BUILDINGS-SHARED,EQUIPT OTHER,10000.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0411,BUILDINGS-SHARED,SUPPLIES & EXPENSES,20000.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0413,BUILDINGS-SHARED,UNIFORMS,0.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0420,BUILDINGS-SHARED,INSURANCE,0.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0431,BUILDINGS-SHARED,CONT.EQUIP REPAIR & RENT,15000.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0432,BUILDINGS-SHARED,CONTRACTUAL PROFESS.SERV,100000.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0434.0013,BUILDINGS-SHARED,CONT. MAINT & REP,10000.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0451.0101,BUILDINGS-SHARED,UTILITY WATER,2000.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0452,BUILDINGS-SHARED,UTILITY ELECTRIC & GAS,90000.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0491,BUILDINGS-SHARED,VEHICLE FUEL & OIL,2000.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0492,BUILDINGS-SHARED,VEHICLE REPAIRS .,2000.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0810,BUILDINGS-SHARED,NYS RETIREMENT SYSTEM,18001.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0820,BUILDINGS-SHARED,SOCIAL SECURITY,5830.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0825,BUILDINGS-SHARED,MTA TAX,259.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0830,BUILDINGS-SHARED,WORKERS COMPENSATION,3549.0,29,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0840,BUILDINGS-SHARED,HEALTH INSURANCE,30305.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0840.0001,BUILDINGS-SHARED,RETIREE HEALTH INSURANCE,18989.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0850,BUILDINGS-SHARED,DENTAL VISION & LIFE INS,3818.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0850.0001,BUILDINGS-SHARED,RETIREE DENTAL & VISION INSUR,0.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1620,0870,BUILDINGS-SHARED,DISABILITY INSURANCE,0.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1650,0211,CENTRAL COMMUNICATIONS,EQUIPT.OFFICE & FURN,0.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1650,0411,CENTRAL COMMUNICATIONS,SUPPLIES & EXPENSES,3000.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1650,0431,CENTRAL COMMUNICATIONS,CONT.EQUIP REPAIR & RENT,0.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1650,0434.0003,CENTRAL COMMUNICATIONS,CONT. CODIFICATION,8000.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1650,0451,CENTRAL COMMUNICATIONS,UTILITY TELEPHONE,16000.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1670,0411,CENTRAL PRINTING,SUPPLIES & EXPENSES,1500.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1670,0411.0016,CENTRAL PRINTING,POSTAGE,22000.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1670,0431,CENTRAL PRINTING,CONT.EQUIP REPAIR & RENT,7000.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1680,0120,DATA PROCESISNG,SAL. PART TIME,0.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1680,0211,DATA PROCESISNG,COMPUTER HARDWARE & SOFTWA,100000.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1680,0411,DATA PROCESISNG,SUPPLIES & EXPENSES,2000.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1680,0420,DATA PROCESISNG,INSURANCE,0.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1680,0431,DATA PROCESISNG,CONT.EQUIP REPAIR & RENT,0.0,30,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1680,0432,DATA PROCESISNG,CONTRACTUAL PROFESS.SERV,150000.0,31,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1680,0434,DATA PROCESISNG,CONT. OTHER,0.0,31,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1910,0420,UNALLOCATED INSURANCE,INSURANCE,120000.0,31,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1910,0421,UNALLOCATED INSURANCE,INSURANCE DEDUCTIBLE,0.0,31,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1920,0443,ASSOCIATION DUES,PROF.EXP. DUES,3600.0,31,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1930,0400,JUDGEMENTS & CLAIMS,TAX REFUNDS,50000.0,31,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,100000.0,31,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1940,0214.0012,PURCHASE OF PROPERTY,PURCHASE OF PROPERTY,0.0,31,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1940,0214.0012,PURCHASE OF PROPERTY,FIXED ASSTS PURC.PROPERTV,0.0,31,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1950,0434.0031,TAXES AND ASSESSMENTS,TAXES,57500.0,31,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1980,0432,PAYMENT OF MTA PAYROLLTAX,MTA TAX,0.0,31,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1989,0211,UNCLASSIFIED - MISC. EXP.,EQUIPT.OFFICE & FURN,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1989,0411,UNCLASSIFIED - MISC. EXP.,SUPPLIES & EXPENSES,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1989,0432,UNCLASSIFIED - MISC. EXP.,CONTRACTUAL PROFESS.SERV,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1989,0432.7001,UNCLASSIFIED - MISC. EXP.,CONT. PROF. SERV - GLOBAL WARM,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1989,0432.7005,UNCLASSIFIED - MISC. EXP.,CONTRACTUAL PROFESS.SERV NO,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1989,0434,UNCLASSIFIED - MISC. EXP.,CONT. OTHER,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1989,0444,UNCLASSIFIED - MISC. EXP.,PROF. EXP. OTHER,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1989,0444.0434,UNCLASSIFIED - MISC. EXP.,PROF.SERVICES - GASB.GASB,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,1990,0400,CONTINGENCY,CONTINGENCY,120000.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,2989,0411,OTHER EDUC. D.A.R.E.,SUPPLIES & EXPENSES,2000.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3020,0120,PUBLIC SAFETY -911,SAL. PART TIME,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3020,0411,PUBLIC SAFETY -911,SUPPLIES & EXPENSES,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3020,0810,PUBLIC SAFETY -911,NYS RETIREMENT SYSTEM,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3020,0820,PUBLIC SAFETY -911,SOCIAL SECURITY,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3020,0840,PUBLIC SAFETY -911,HEALTH INSURANCE,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3020,0850,PUBLIC SAFETY -911,DENTAL VISION & LIFE INS,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3020,0870,PUBLIC SAFETY -911,DISABILITY INSURANCE,0.0,32,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0110,POLICE,SALARIES,4312186.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0110,POLICE,SALARIES.RETRO,0.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0110.0001,POLICE,CIVILIAN SALARIES,206229.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0111,POLICE,SAL.-HOLIDAY ETC,0.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0111,POLICE,SAL.EMT.HOLIDAY ETC RETRO,0.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0111.3121,POLICE,EMT STIPEND,40000.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0111.3122,POLICE,HOLIDAY PAY,226429.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0111.3123,POLICE,CLEANING ALLOWANCE,13300.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0111.3124,POLICE,PERSONAL LEAVE INCENTIVE,8000.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0111.3125,POLICE,SICK INCENTIVE,5000.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0111.3126,POLICE,UNIFORM ALLOWANCE,31000.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0116,POLICE,STIPEND,8727.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0116,POLICE,STIPEND.RETRO,0.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0118,POLICE,LONGEVITY,76238.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0118,POLICE,LONGEVITY.RETRO,0.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0120,POLICE,SAL. PART TIME,0.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0130,POLICE,SAL. OVERTIME,500000.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0130,POLICE,SAL. OVERTIME.RETRO,0.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0130.0001,POLICE,SAL. CIVILIAN OVERTIME EXPENSE,2000.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0135,POLICE,SAL OVERTIME SPECIAL,35000.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0136,POLICE,SAL COURT SECURITY OVERTIME,30000.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0141,POLICE,SAL-TERMINAL LEAVE,0.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0141,POLICE,SAL-TERMINAL LEAVE.RETRO,0.0,33,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0211,POLICE,EQUIPT.OFFICE & FURN,25875.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0212,POLICE,EQUIPT. NEW VEHICLES,192612.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0212,POLICE,FIXED ASSETS EQUIPT,0.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0214.0020,POLICE,FIREARMS,30751.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0411,POLICE,SUPPLIES & EXPENSES,32288.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0411.0020,POLICE,SUPPLIES-TRAFFIC/SAFE CONTROL,7756.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0411.0030,POLICE,SUPPLIES - SEIZED FUNDS.SEIZED,0.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0413,POLICE,UNIFORMS,19307.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0420,POLICE,INSURANCE,110000.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0431,POLICE,CONT.EQUIP REPAIR & RENT,34221.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0432,POLICE,CONTRACTUAL PROFESS.SERV,14640.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0432.0005,POLICE,PROF.SER.EMER.MED.TRAIN,12781.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0441,POLICE,PROF. EXP. ED. & SEMINARS,17780.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0443,POLICE,DUES/PUBLICATIONS,2037.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0451,POLICE,UTILITY TELEPHONE,16840.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0460,POLICE,LEGAL NOTICES,0.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0491,POLICE,VEHICLE FUEL & OIL,56700.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0492,POLICE,VEHICLE REPAIRS,46050.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0810,POLICE,NYS RETIREMENT SYSTEM,1827132.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0820,POLICE,SOCIAL SECURITY,430022.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0825,POLICE,MTA TAX,19112.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0830,POLICE,WORKERS COMPENSATION,148965.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0840,POLICE,HEALTH INSURANCE,1058067.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0840.0001,POLICE,RETIREE HEALTH INSURANCE,1218253.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0850,POLICE,DENTAL INSURANCE,47156.0,34,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0850.0001,POLICE,RETIREE DENTAL & VISION INSUR,43870.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0850.0002,POLICE,PD CSEA VISION INSURANCE,0.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0850.0101,POLICE,PBA LIFE INSURANCE,4200.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3120,0870,POLICE,DISABILITY INSURANCE,0.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3150,0411,JAIL EXPENSE,SUPPLIES & EXPENSES,0.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3310,0201,TRAFFIC CONTROL,EQUIPMENT & CAPITAL OUTLAY,0.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3310,0411,TRAFFIC CONTROL,SUPPLIES & EXPENSES,12000.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3310,0432.6000,TRAFFIC CONTROL,CONTRACTUAL PROFESS.SERV,15000.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3310,0452,TRAFFIC CONTROL,UTILITY ELECTRIC & GAS,10000.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3510,0120,CONTROL OF ANIMALS,SAL. PART TIME,0.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3510,0411,CONTROL OF ANIMALS,SUPPLIES & EXPENSES,1105.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3510,0413,CONTROL OF ANIMALS,UNIFORMS,0.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3510,0420,CONTROL OF ANIMALS,INSURANCE,0.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3510,0432.0001,CONTROL OF ANIMALS,CONTRACTUAL - ASPCA,5000.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3510,0491,CONTROL OF ANIMALS,VEHICLE FUEL & OIL,2600.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3510,0492,CONTROL OF ANIMALS,VEHICLE REPAIRS,2500.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3510,0810,CONTROL OF ANIMALS,NYS RETIREMENT SYSTEM,0.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3510,0820,CONTROL OF ANIMALS,SOCIAL SECURITY,0.0,35,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3510,0830,CONTROL OF ANIMALS,WORKERS COMPENSATION,0.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0110,BUILDING DEPARTMENT,SALARIES,623265.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0116,BUILDING DEPARTMENT,STIPEND,0.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0118,BUILDING DEPARTMENT,LONGEVITY,1900.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0120,BUILDING DEPARTMENT,SAL. PART TIME,202500.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0130,BUILDING DEPARTMENT,SAL. OVERTIME,10000.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0130.0001,BUILDING DEPARTMENT,SAL. OVERTIME.DISASTER EXPENSE,0.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0201,BUILDING DEPARTMENT,EQUIPMENT & CAPITAL OUTLAY,6250.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0212,BUILDING DEPARTMENT,EQUIPT. NEW VEHICLES,0.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0411,BUILDING DEPARTMENT,SUPPLIES & EXPENSES,4000.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0413,BUILDING DEPARTMENT,UNIFORMS,3400.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0420,BUILDING DEPARTMENT,INSURANCE,0.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0431,BUILDING DEPARTMENT,CONT.EQUIP REPAIR & RENT,0.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0432,BUILDING DEPARTMENT,CONTRACTUAL PROFESS.SERV,33000.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0441,BUILDING DEPARTMENT,PROF. EXP. ED. & SEMINARS,3500.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0443,BUILDING DEPARTMENT,PROF.EXP. DUES,4500.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0451,BUILDING DEPARTMENT,UTILITY TELEPHONE,7000.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0492,BUILDING DEPARTMENT,VEHICLE REPAIRS,0.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0800,BUILDING DEPARTMENT,UNEMPLOYMENT,0.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0810,BUILDING DEPARTMENT,NYS RETIREMENT SYSTEM,153738.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0820,BUILDING DEPARTMENT,SOCIAL SECURITY,66448.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0825,BUILDING DEPARTMENT,MTA TAX,2953.0,36,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0830,BUILDING DEPARTMENT,WORKERS COMPENSATION,67613.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0840,BUILDING DEPARTMENT,HEALTH INSURANCE,162274.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0840.0001,BUILDING DEPARTMENT,RETIREE HEALTH INSURANCE,29281.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0850,BUILDING DEPARTMENT,DENTAL & VISION,18864.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0850.0001,BUILDING DEPARTMENT,RETIREE DENTAL & VISION INSUR,0.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3620,0870,BUILDING DEPARTMENT,DISABILITY INSURANCE,0.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3640,0214,CIVIL DEFENSE,EQUIPT OTHER,0.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3640,0420,CIVIL DEFENSE,INSURANCE,0.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3989,0120,EMERGENCY OPERATIONS,"SAL, PART TIME",0.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3989,0211,EMERGENCY OPERATIONS,EQUIPT.OFFICE & FURN,3500.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3989,0411,EMERGENCY OPERATIONS,SUPPLIES & EXPENSES,18400.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3989,0425,EMERGENCY OPERATIONS,DISASTER EXPENSE,0.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3989,0451,EMERGENCY OPERATIONS,UTILITY TELEPHONE,4410.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3989,0810,EMERGENCY OPERATIONS,NYS RETIREMENT SYSTEM,0.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,3989,0820,EMERGENCY OPERATIONS,SOCIAL SECURITY,0.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,4010,0432,NURSING SERVICES,CONTRACTUAL PROFESS.SERV,0.0,37,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,4019,0432,MENTAL HEALTH SERVICES,CONTRACTUAL PROFESS.SERV,0.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,4020,0116,REGISTRAR OF VITAL STATISTICS,STIPEND,4671.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,4020,0120,REGISTRAR OF VITAL STATISTICS,SAL. PART TIME,0.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,4020,0810,REGISTRAR OF VITAL STATISTICS,NYS RETIKEMENT SYSTEM,528.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,4020,0820,REGISTRAR OF VITAL STATISTICS,SOCIAL SECURITY,357.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,4020,0825,REGISTRAR OF VITAL STATISTICS,MTA TAX,16.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5010,0110,"",SALARIES,245605.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5010,0116,"",STIPEND,8000.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5010,0118,"",LONGEVITY,1900.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5010,0140,"",MEDICAL BUY OUT,0.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5010,0420,"",INSURANCE,0.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5010,0810,"",NYS RETIREMENT SYSTEM,57085.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5010,0820,"",SOCIAL SECURITY,20300.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5010,0825,"",MTA TAX,902.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5010,0830,"",WORKERS COMPENSATION,10462.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5010,0840,"",HEALTH INSURANCE,44184.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5010,0850,"",DENTAL VISION & LIFE INS,4491.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5010,0870,"",DISABILITY INSURANCE,0.0,38,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5410,0130,SIDEWALKS,SAL. OVERTIME,15000.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5410,0201,SIDEWALKS,EQUIPMENT & CAPITAL OUTLAY,0.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5410,0411,SIDEWALKS,SUPPLIES & EXPENSES,0.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5410,0411.0101,SIDEWALKS,SUPPLIES - SAND & SALT,6000.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5410,0810,SIDEWALKS,NYS RETIREMENT SYSTEM,2670.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5410,0820,SIDEWALKS,SOCIAL SECURITY,1148.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5410,0825,SIDEWALKS,MTA TAX,51.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5650,0130,"",SAL. OVERTIME,3000.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5650,0201,"",EQUIPMENT & CAPITAL OUTLAY,0.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5650,0201.0001,"",EQUIPMENT & CAPITAL OUTLAY.CAP,0.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5650,0411,"",SUPPLIES & EXPENSES,1500.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5650,0420,"",INSURANCE,0.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5650,0434,"",CONT. OTHER,36050.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5650,0452,"",UTILITY ELECTRIC & GAS,2000.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5650,0810,"",NYS RETIREMENT SYSTEM,534.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5650,0820,"",SOCIAL SECURITY,230.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5650,0825,"",MTA TAX,10.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,5680,0432.0032,"",UNDERGROUND FACILITY,0.0,39,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6140,0434,SOC.SERVICES-HOME MEALS,CONT. OTHER,0.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6140,0434.0017,SOC.SERVICES-HOME MEALS,HOMEMEALS-PLEASANTVILLE,17000.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0110,PROGRAMS FOR THE AGING,SALARIES,89622.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0118,PROGRAMS FOR THE AGING,LONGEVITY,2550.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0120,PROGRAMS FOR THE AGING,SAL. PART TIME,61825.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0130,PROGRAMS FOR THE AGING,Overtime,0.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0211,PROGRAMS FOR THE AGING,EQUIPT.OFFICE & FURN,0.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0411,PROGRAMS FOR THE AGING,SUPPLIES & EXPENSES,750.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0420,PROGRAMS FOR THE AGING,INSURANCE,0.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0432,PROGRAMS FOR THE AGING,CONTRACTUAL PROFESS SERV,0.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0433,PROGRAMS FOR THE AGING,CONT. REC. PROGRAMS,30000.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0434.0001,PROGRAMS FOR THE AGING,CONT. OTHER - BUS TRANSPORT,8500.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0491,PROGRAMS FOR THE AGING,VEHICLE FUEL & OIL,3500.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0492,PROGRAMS FOR THE AGING,VEHICLE REPAIRS,1500.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0810,PROGRAMS FOR THE AGING,NYS RETIREMENT SYSTEM,31398.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0820,PROGRAMS FOR THE AGING,SOCIAL SECURITY,12394.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0825,PROGRAMS FOR THE AGING,MTA TAX,551.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0830,PROGRAMS FOR THE AGING,WORKERS COMPENSATION,3295.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0840,PROGRAMS FOR THE AGING,HEALTH INSURANCE,13879.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0850,PROGRAMS FOR THE AGING,DENTAL VISION & LIFE INS,4491.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,6772,0870,PROGRAMS FOR THE AGING,DISABILITY INSURANCE,0.0,40,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0110,RECREATION ADMINISTRATION,SALARIES,441646.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0116,RECREATION ADMINISTRATION,STIPEND,0.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0118,RECREATION ADMINISTRATION,LONGEVITY,2600.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0120,RECREATION ADMINISTRATION,SAL. PART TIME,35391.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0121.0102,RECREATION ADMINISTRATION,SAL. REC. PROGRAMS,0.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0130,RECREATION ADMINISTRATION,SAL. OVERTIME,4000.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0211,RECREATION ADMINISTRATION,EQUIPT.OFFICE & FURN,0.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0214,RECREATION ADMINISTRATION,EQUIPT OTHER,0.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0411,RECREATION ADMINISTRATION,SUPPLIES & EXPENSES,4600.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0420,RECREATION ADMINISTRATION,INSURANCE,0.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0431,RECREATION ADMINISTRATION,CONT.EQUIP REPAIR & RENT,6700.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0432,RECREATION ADMINISTRATION,CONTRACTUAL PROFESS.SERV,30800.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0434,RECREATION ADMINISTRATION,CONT. OTHER - BANK FEES,0.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0441,RECREATION ADMINISTRATION,PROF. EXP. ED. & SEMINARS,1500.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0451,RECREATION ADMINISTRATION,UTILITY TELEPHONE,8000.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0452,RECREATION ADMINISTRATION,UTILITY ELECTRIC & GAS,30000.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0453,RECREATION ADMINISTRATION,UTILITY - HEAT & FUEL,0.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0460,RECREATION ADMINISTRATION,LEGAL NOTICES,0.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0491,RECREATION ADMINISTRATION,VEHICLE FUEL & OIL,1000.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0492,RECREATION ADMINISTRATION,VEHICLE REPAIRS,500.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0810,RECREATION ADMINISTRATION,NYS RETIREMENT SYSTEM,102928.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0820,RECREATION ADMINISTRATION,SOCIAL SECURITY,38984.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0825,RECREATION ADMINISTRATION,MTA TAX,1733.0,41,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0830,RECREATION ADMINISTRATION,WORKERS COMPENSATION,10750.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0840,RECREATION ADMINISTRATION,HEALTH INSURANCE,82805.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0840.0001,RECREATION ADMINISTRATION,RETIREE HEALTH INSURANCE,109360.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0850,RECREATION ADMINISTRATION,DENTAL VISION & LIFE INS,18190.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0850.0001,RECREATION ADMINISTRATION,RETIREE DENTAL & VISION INSUR,0.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7020,0870,RECREATION ADMINISTRATION,DISABILITY INSURANCE,0.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0110,PARKS,SALARIES,609538.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0118,PARKS,LONGEVITY,5200.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0120,PARKS,SAL. PART TIME,23000.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0130,PARKS,SAL. OVERTIME,50000.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0130.0001,PARKS,SAL. OVERTIME.DISASTER EXPENSE,0.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0212,PARKS,EQUIPT. NEW VEHICLES,0.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0214,PARKS,EQUIPT OTHER,50000.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0411,PARKS,SUPPLIES & EXPENSES,66000.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0413,PARKS,UNIFORMS,6750.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0416,PARKS,BUILDING MAINTENANCE,3000.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0420,PARKS,INSURANCE,0.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0425,PARKS,DISASTER EXPENSE,0.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0431,PARKS,CONT.EQUIP REPAIR & RENT,8000.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0432,PARKS,CONTRACTUAL PROFESS.SERV,52000.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0433,PARKS,CONT REC PROGRAMS,3000.0,42,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0434.0013,PARKS,CONT. MAINT. AND REPAIR,2500.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0441,PARKS,PROF. EXP. ED. & SEMINARS,200.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0451,PARKS,UTILITY TELEPHONE,1420.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0451.0101,PARKS,UTILITY WATER,10200.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0452,PARKS,UTILITY ELECTRIC AND GAS,35000.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0453,PARKS,UTILITY - HEAT & FUEL,15000.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0454,PARKS,UTILITY ATHLETIC LIGHTS,57000.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0491,PARKS,VEHICLE FUEL & OIL,15000.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0492,PARKS,VEHICLE REPAIRS,8000.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0800,PARKS,UNEMPLOYMENT,0.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0810,PARKS,NYS RETIREMENT SYSTEM,135101.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0820,PARKS,SOCIAL SECURITY,55709.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0825,PARKS,MTA TAX,2476.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0830,PARKS,WORKERS COMPENSATION,29702.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0840,PARKS,HEALTH INSURANCE,190317.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0840.0001,PARKS,RETIREE HEALTH INSURANCE,82446.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0850,PARKS,DENTAL & VISION,24927.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0850.0001,PARKS,RETIREE DENTAL & VISION INSUR,0.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7110,0870,PARKS,DISABILITY INSURANCE,0.0,43,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7111,0120,NC COMMUNITY PARK,SAL. PART TIME,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7111,0214,NC COMMUNITY PARK,EQUIPT OTHER,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7111,0416,NC COMMUNITY PARK,BUILDING MAINTENANCE,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7111,0431,NC COMMUNITY PARK,CONT.EQUIP REPAIR & RENT,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7111,0432,NC COMMUNITY PARK,CONTRACTUAL PROFESS.SERV,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7111,0451,NC COMMUNITY PARK,UTILITY TELEPHONE,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7111,0451.0101,NC COMMUNITY PARK,UTILITY WATER,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7111,0452,NC COMMUNITY PARK,UTILITY ELECTRIC & GAS,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7111,0453,NC COMMUNITY PARK,UTILITY - HEAT & FUEL,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7111,0810,NC COMMUNITY PARK,NYS RETIREMENT SYSTEM,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0121.0102,COMMUNITY CENTER,SAL. REC. PROGRAMS,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0201,COMMUNITY CENTER,EQUIPMENT & CAPITAL OUTLAY,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0201.0001,COMMUNITY CENTER,EQUIPMENT & CAPITAL OUTLAY.CAP,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0411,COMMUNITY CENTER,SUPPLIES & EXPENSES,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0432,COMMUNITY CENTER,CONTRACTUAL PROFESS.SERV,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0433,COMMUNITY CENTER,CONT. REC. PROGRAMS,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0434.0013,COMMUNITY CENTER,CONT. MAINT & REP,0.0,44,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0451,COMMUNITY CENTER,UTILITY TELEPHONE,0.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0451.0101,COMMUNITY CENTER,UTILITY WATER,0.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0452,COMMUNITY CENTER,UTILITY ELECTRIC & GAS,0.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0453,COMMUNITY CENTER,UTILITY - HEAT & FUEL,0.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0810,COMMUNITY CENTER,NYS RETIREMENT SYSTEM,0.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0820,COMMUNITY CENTER,SOCIAL SECURITY,0.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0825,COMMUNITY CENTER,MTA TAX,0.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7140,0830,COMMUNITY CENTER,WORKERS COMPENSATION,0.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7141,0121.0102,RECREATION PROGRAMS,SAL. REC. PROGRAMS,100000.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7141,0130,RECREATION PROGRAMS,SAL. OVERTIME,2000.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7141,0420,RECREATION PROGRAMS,INSURANCE,0.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7141,0433,RECREATION PROGRAMS,CONT. REC. PROGRAMS,208000.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7141,0434,RECREATION PROGRAMS,CONT. OTHER,8000.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7141,0800,RECREATION PROGRAMS,UNEMPLOYMENT,0.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7141,0810,RECREATION PROGRAMS,NYS RETIREMENT SYSTEM,11656.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7141,0820,RECREATION PROGRAMS,SOCIAL SECURITY,7803.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7141,0825,RECREATION PROGRAMS,MTA TAX,347.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7142,0120.0010,KICKAPOO CAMP,SAL. PART TIME,0.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7142,0120.0020,KICKAPOO CAMP,SAL. PART TIME,85000.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7142,0130.0010,KICKAPOO CAMP,SAL. OVERTIME,0.0,45,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7142,0420,KICKAPOO CAMP,INSURANCE,0.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7142,0433,KICKAPOO CAMP,CAMPS,15000.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7142,0433.0001,KICKAPOO CAMP,TEEN CAMP,0.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7142,0434,KICKAPOO CAMP,CAMPS,8500.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7142,0434.0001,KICKAPOO CAMP,TEEN CAMP,0.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7142,0800,KICKAPOO CAMP,UNEMPLOYMENT,0.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7142,0810,KICKAPOO CAMP,NYS RETIREMENT SYSTEM,0.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7142,0820,KICKAPOO CAMP,SOCIAL SECURITY,6503.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7142,0825,KICKAPOO CAMP,MTA TAX,289.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7143,0120,CHIPPEWA CAMP,SAL. PART TIME,200000.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7143,0130,CHIPPEWA CAMP,SAL. OVERTIME,0.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7143,0420,CHIPPEWA CAMP,INSURANCE,0.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7143,0433,CHIPPEWA CAMP,CONTRACTUAL,75000.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7143,0434,CHIPPEWA CAMP,CONT. OTHER,25000.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7143,0800,CHIPPEWA CAMP,UNEMPLOYMENT,0.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7143,0810,CHIPPEWA CAMP,NYS RETIREMENT SYSTEM,0.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7143,0820,CHIPPEWA CAMP,SOCIAL SECURITY,15300.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7143,0825,CHIPPEWA CAMP,MTA TAX,680.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7144,0120,TEEN CAMP,SAL. PART TIME,0.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7144,0433,TEEN CAMP,CONTRACTUAL,0.0,46,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7144,0434,TEEN CAMP,CONT. OTHER,0.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7144,0810,TEEN CAMP,NYS RETIREMENT SYSTEM,0.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7144,0820,TEEN CAMP,SOCIAL SECURITY,0.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7144,0825,TEEN CAMP,MTA TAX,0.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7145,0434.0002,JT.REC.BANKSVLE COMM. CENT,CONT.-BANKSVILLE COMM CTR,0.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0120,ALE RECREATION CENTER,SAL. PART TIME,95000.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0130,ALE RECREATION CENTER,SAL. OVERTIME,0.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0211,ALE RECREATION CENTER,EQUIPT.OFFICE & FURN,0.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0411,ALE RECREATION CENTER,SUPPLIES & EXPENSES,30000.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0432,ALE RECREATION CENTER,CONTRACTUAL PROFESS.SERV,55250.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0434,ALE RECREATION CENTER,CONT. OTHER,0.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0451,ALE RECREATION CENTER,UTILITY TELEPHONE,2500.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0451.0101,ALE RECREATION CENTER,UTILITY WATER.UTILITY WATER,0.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0452,ALE RECREATION CENTER,UTILITY ELECTRIC & GAS,6000.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0453,ALE RECREATION CENTER,UTILITY - HEAT & FUEL,15000.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0454,ALE RECREATION CENTER,UTILITY - ATHLETIC LIGHTS,0.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0800,ALE RECREATION CENTER,UNEMPLOYMENT,0.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0810,ALE RECREATION CENTER,NYS RETIREMENT SYSTEM,0.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0820,ALE RECREATION CENTER,SOCIAL SECURITY,7268.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7180,0825,ALE RECREATION CENTER,MTA TAX,323.0,47,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7510,0434,TOWN HISTORIAN,CONT. OTHER,0.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7520,0434,HISTORICAL PROPERTIES,CONT. OTHER,0.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,7550,0434,CELEBRATIONS,CONT. OTHER,1500.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8010,0120,"",SAL. PART TIME,3000.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8010,0432,"",CONTRACTUAL PROFESS.SERV,2000.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8010,0470,"",CONT. LEGAL EXP,0.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8010,0820,"",SOCIAL SECURITY,230.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8010,0825,"",MTA TAX,11.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0110,"",SALARIES,207352.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0118,"",LONGEVITY,0.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0130,"",SAL. OVERTIME,4000.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0140,"",MEDICAL BUY OUT,0.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0211,"",EQUIPT.OFFICE & FURN,0.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0212,"",EQUIPT. NEW VEHICLES,0.0,48,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0411,"",SUPPLIES & EXPENSES,600.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0411.0400,"",SUPPLIES & EXPENSES.PLANNING D,100.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0420,"",INSURANCE,0.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0431,"",CONT.EQUIP REPAIR & RENT,400.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0432,"",CONTRACTUAL PROFESS.SERV,85000.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0432.0001,"",COMPREHENSIVE PLAN,0.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0434,"",CONT. OTHER,1240.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0441,"",PROF. EXP. ED. & SEMINARS,2000.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0442,"",PROF.EXP.MILEAGE,100.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0443,"",PROF.EXP. DUES,1500.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0451,"",UTILITY TELEPHONE,0.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0460,"",LEGAL NOTICES,100.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0470,"",CONT. LEGAL EXP,0.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0491,"",VEHICLE FUEL & OIL,0.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0492,"",VEHICLE REPAIRS,0.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0800,"",UNEMPLOYMENT,0.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0810,"",NYS RETIREMENT SYSTEM,42628.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0820,"",SOCIAL SECURITY,16735.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0825,"",MTA TAX,744.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0830,"",WORKERS COMPENSATION,292.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0840,"",HEALTH INSURANCE,43316.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0840.0001,"",RETIREE HEALTH INSURANCE,41718.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0850,"",DENTAL VISION & LIFE INS,6063.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0850.0001,"",RETIREE DENTAL & VISION INSUR,0.0,49,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8020,0870,"",DISABILITY INSURANCE,0.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8090,0434,"",CONT. OTHER,0.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8140,0432,"",CONTRACTUAL PROFESS.SERV,5500.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8140,0432.0029,"",STORMWATER MANAGEMENT.STOR,10000.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8160,0130,"",SAL. OVERTIME,0.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8160,0411,"",SUPPLIES & EXPENSES,0.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8160,0432,"",CONTRACTUAL PROFESS.SERV,5000.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8160,0432.0019,"",CONTRACT. REFUSE COLLECT,1500000.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8160,0432.0020,"",COMPOSTING,5000.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8160,0434,"",CONT. OTHER,0.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8160,0434.0019,"",CONT. REFUSE DISPOSAL,0.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8160,0435.0019,"",CONT. NEW HOMES,0.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8160,0810,"",NYS RETIREMENT SYSTEM,0.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8160,0820,"",SOCIAL SECURITY,0.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8510,0432,BEAUTIFICATION,CONTRACTUAL PROFESS.SERV,6000.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8510,0435.0003,BEAUTIFICATION,COMMUNITY BEAUTIFICATION,20000.0,50,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8540,0411,DRAINAGE,SUPPLIES & EXPENSES,0.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8560,0432.0101,"",CONT.PROF.SER.- RECREATN,20000.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8560,0432.0102,"",CONT.PROF.SER. HIGHWAY,75000.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8612,0120,"",SAL. PART TIME,1000.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8612,0411,"",SUPPLIES & EXPENSES,300.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8612,0434,"",CONT. OTHER,400.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8612,0451,"",UTILITY TELEPHONE,100.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8612,0460,"",LEGAL NOTICES,0.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8612,0820,"",SOCIAL SECURITY,0.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8612,0825,"",MTA TAX,0.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0118,CONSERVATION,LONGEVITY,950.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0120,CONSERVATION,SAL. PART TIME,35391.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0120.0015,CONSERVATION,SAL.PT-OPEN SPACE,0.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0411,CONSERVATION,SUPPLIES & EXPENSES,500.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0420,CONSERVATION,INSURANCE,0.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0432,CONSERVATION,CONTRACTUAL PROFESS.SERV,4000.0,51,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0441,CONSERVATION,PROF. EXP. ED. & SEMINARS,1000.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0443,CONSERVATION,PROF.EXP. DUES,200.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0444,CONSERVATION,LONG POND DAM MAINTENANCE,0.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0810,CONSERVATION,NYS RETIREMENT SYSTEM,9238.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0820,CONSERVATION,SOCIAL SECURITY,2960.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0825,CONSERVATION,MTA TAX,132.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0830,CONSERVATION,WORKERS COMPENSATION,52.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0840,CONSERVATION,HEALTH INSURANCE,0.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0850,CONSERVATION,DENTAL VISION & LIFE INS,2246.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8710,0870,CONSERVATION,DISABILITY INSURANCE,0.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8711,0411.0015,"",SUPPLIES & EXPENSES,0.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8711,0432.0015,"",CONTRACTUAL PROFESS.SERV,0.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8745,0004,"",GENERAL FUND.FLOOD AND ERUSI,0.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8810,0432,CEMETERIES,CONTRACTUAL PROFESS.SERV,0.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,8989,0434.0010,"",CONT. JUNKED CARS,0.0,52,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9000,0810,EMPLOYEE BENEFITS,NYS RETIREMENT SYSTEM PREPAID,0.0,53,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9000,0812,EMPLOYEE BENEFITS,MISCELLANEOUS PERSONNEL FEES,0.0,53,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9000,0821,EMPLOYEE BENEFITS,TRAINING,0.0,53,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,0.0,53,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,8000.0,53,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9710,0007,SERIAL BONDS,GENERAL FUND.SERIAL BONDS.|NT,0.0,53,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9710,0060,SERIAL BONDS,PRINCIPAL,163312.0,53,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9710,0070,SERIAL BONDS,INTEREST,13160.0,53,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9730,0008,BOND ANTICIPATION NOTES,GENERAL FUND.BOND ANTICIPATIO,0.0,53,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9730,0007,BOND ANTICIPATION NOTES,GENERAL FUND.BOND ANTICIPATIO,0.0,53,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9730,0060,BOND ANTICIPATION NOTES,PRINCIPAL,0.0,53,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9801,0009,"",GENERAL FUND.INTERFUND,0.0,54,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9801,0090.0003,"",9 TRANSFERS TO FUNDS,0.0,54,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9950,0009,TRANSFER OUT,GENERAL FUND.TRANSFERS OUT,0.0,54,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,A,9950,0991,TRANSFER OUT,TRANSFER TO CAPITAL PROJ. FUND,0.0,54,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,1380,0434,FISCAL AGENT,FISCAL FEES,0.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,1440,0434.0010,TOWN ENGINEER,CONT. OTHER. - TOWN WIDE ROAD,0.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,1440,0434.0020,TOWN ENGINEER,CONT. OTHER - PAVEMENT MANAGE,0.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,1440,0434.0070,TOWN ENGINEER,CONT. OTHER. WESTWOOD ORGANI,0.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,1930,0004,JUDGEMENTS & CLAIMS,CONTRACTUAL EXPENDITURE,0.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,1980,0432,PAYMENT OF MTA PAYROLLTAX,CONTRACTUAL PROFESS.SERV,0.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,1989,0432,UNCLASSIFIED - MISC. EXP.,CONTRACTUAL PROF - FINANCING,0.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,1989,0434,UNCLASSIFIED - MISC. EXP.,DATA PROCESSING,0.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5110,0110,"",SALARIES,885455.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5110,0118,"",LONGEVITY,4509.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5110,0130,"",SAL. OVERTIME,25000.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5110,0130.0001,"",SAL. OVERTIME.DISASTER EXPENSE,0.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5110,0211,"",ROAD EQUIPMENT,0.0,57,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5110,0411,"",SUPPLIES & EXPENSES,240000.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5110,0420,"",INSURANCE,105000.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5110,0479,"",DRAINAGE,60000.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5110,0491,"",VEHICLE FUEL & OIL,155000.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5110,0820,"",SOCIAL SECURITY,69995.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5110,0825,"",MTA TAX,3111.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5112,0205,"",CHIPS,200000.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5112,0206,"",PAVING,0.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5130,0110,"",SALARIES,403570.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5130,0116,"",STIPEND,0.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5130,0118,"",LONGEVITY,2425.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5130,0130,"",SAL. OVERTIME,20000.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5130,0213,"",EQUIPT - HIGHWAY,879039.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5130,0411,"",SUPPLIES & EXPENSES,8000.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5130,0416,"",BUILDING MAINTENANCE,15000.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5130,0451.0101,"",UTILITY WATER,500.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5130,0460,"",LEGAL NOTICES,600.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5130,0492,"",VEHICLE REPAIRS,281000.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5130,0820,"",SOCIAL SECURITY,32589.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5130,0825,"",MTA TAX,1446.0,58,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5132,0411,"",SUPPLIES & EXPENSES,10000.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5132,0431,"",CONT.EQUIP REPAIR & RENT,0.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5132,0432,"",CONTRACTUAL PROFESS.SERV,50150.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5132,0433,"",CONTRACTUAL - YARD WASTE,0.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5132,0434,"",CONT. OTHER,0.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5132,0441,"",PROF. EXP. ED. & SEMINARS,750.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5132,0451,"",UTILITY TELEPHONE,6000.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5132,0452,"",UTILITY ELECTRIC & GAS,3000.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5132,0453,"",UTILITY - HEAT & FUEL,10000.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5140,0110,"",SALARIES,978674.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5140,0116,"",STIPEND,10000.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5140,0118,"",LONGEVITY,5391.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5140,0120,"",SAL. PART TIME,40000.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5140,0130,"",SAL. OVERTIME,0.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5140,0413,"",UNIFORMS,26000.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5140,0820,"",SOCIAL SECURITY,79106.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5140,0825,"",MTA TAX,3516.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5142,0120,"",SAL. PART TIME,0.0,59,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5142,0130,"",SAL. OVERTIME,175000.0,60,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5142,0411.0101,"",SUPPLIES - SAND & SALT,400000.0,60,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5142,0491,"",VEHICLE FUEL & OIL,0.0,60,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5142,0820,"",SOCIAL SECURITY,13388.0,60,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,5142,0825,"",MTA TAX,595.0,60,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,8989,0432,"",CONTRACT COMPOSTING,120000.0,60,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9000,0800,EMPLOYEE BENEFITS,UNEMPLOYMENT,0.0,60,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,343001.0,60,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,228470.0,60,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9055,0870,DISABILITY INSURANCE,DISABILITY INSURANCE,0.0,60,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,482420.0,60,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,437829.0,60,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9060,0850,HOSPITAL & MEDICAL,DENTAL & VISION,85785.0,61,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9060,0850.0001,HOSPITAL & MEDICAL,RETIREE DENTAL & VISION INSUR,0.0,61,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9710,0006,SERIAL BONDS,HIGHWAY FUND.PRINCIPAL ON INDE,0.0,61,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9710,0007,SERIAL BONDS,INTEREST ON INDEBTEDNESS,0.0,61,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9710,0060,SERIAL BONDS,HIGHWAY FUND.PRINCIPAL,1015000.0,61,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9710,0070,SERIAL BONDS,HIGHWAY FUND.INTEREST,311838.0,61,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9730,0006,BOND ANTICIPATION NOTES,HIGHWAY FUND.BOND ANTICIPATIO,0.0,61,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9730,0007,BOND ANTICIPATION NOTES,HIGHWAY FUND.BOND ANTICIPATIO,0.0,61,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9730,0060,BOND ANTICIPATION NOTES,PRINCIPAL,0.0,61,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9730,0070,BOND ANTICIPATION NOTES,INTEREST,0.0,61,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9950,0009,TRANSFER OUT,HIGHWAY FUND.TRANSFER TO CAP,0.0,61,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,DA,9950,0991,TRANSFER OUT,TRANSFER TO CAPITAL PROJ. FUND,0.0,61,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,1930,0004,JUDGEMENTS & CLAIMS,CONTRACTUAL EXPENDITURE,0.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,1980,0432,PAYMENT OF MTA PAYROLLTAX,CONTRACTUAL PROFESS.SERV,0.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,1989,0434,UNCLASSIFIED - MISC. EXP.,CONT. OTHER,0.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0008,LIBRARY,LIBRARY.LIBRARY. TRANSFERS,0.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0110,LIBRARY,SALARIES-FULL TIME,614246.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0110,LIBRARY,SALARIES.RETRO,0.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0116,LIBRARY,STIPEND,0.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0118,LIBRARY,LONGEVITY,8000.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0118,LIBRARY,LONGEVITY.RETRO,0.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0120,LIBRARY,SAL. PART TIME,140000.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0130,LIBRARY,SAL. OVERTIME,5000.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0130.0001,LIBRARY,SAL. OVERTIME.FOTL.REIMBURSABL,0.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0203.0012,LIBRARY,LIB.EQUIP,0.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0203.0012,LIBRARY,LIB.EQUIP.AV,0.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0203.0012,LIBRARY,LIB.EQUIP.TECH,5250.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0203.0012,LIBRARY,LIB.EQUIP.EQUIP REPAIR,0.0,64,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0410.0012,LIBRARY,LIBRARY-BOOKS,0.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0410.0012,LIBRARY,LIBRARY-BOOKS-ADULT,30000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0410.0012,LIBRARY,LIBRARY-BOOKS-TEEN,3500.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0410.0012,LIBRARY,LIBRARY-BOOKS-CHILDRENS,18500.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0410.0012,LIBRARY,LIBRARY-BOOKS-DIGITAL,34000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0410.0012,LIBRARY,LIBRARY-BOOKS-NWP,18000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0411,LIBRARY,SUPPLIES & EXPENSES,0.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0412.0012,LIBRARY,LIBRARY-A.V.MATERIALS,0.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0412.0012,LIBRARY,LIBRARY-A.V.MATERIALS-ADULT,10000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0412.0012,LIBRARY,LIBRARY-A.V.MATERIALS-TEEN,1000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0412.0012,LIBRARY,LIBRARY-A.V.MATERIALS-CHILDREN,1500.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0412.0012,LIBRARY,LIBRARY-A.V.MATERIALS-NWP,8000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0413.0012,LIBRARY,"LIBRARY-PERIODICALS,MICRO",0.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0413.0012,LIBRARY,LIBRARY-PERIODICALS,9000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0413.0012,LIBRARY,LIBRARY-OTHER SERIALS,1000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0415.0012,LIBRARY,LIBRARY-OTH.NON-BOOK MAT,39000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0415.0012,LIBRARY,LIBRARY-KITS,9000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0420,LIBRARY,INSURANCE,24000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0430.0012,LIBRARY,LIBRARY-OFFICE SUPPLY,12250.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0431,LIBRARY,CONT.EQUIP REPAIR & RENT,500.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0431.0012,LIBRARY,LIBRARY-TELEPHONE,5000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0432,LIBRARY,CONTRACTUAL PROFESS.SERV,0.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0432.0012,LIBRARY,LIBRARY-PROCESSG CHARGES,1000.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0433.0012,LIBRARY,LIBRARY-POSTAGE,350.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0434.0012,LIBRARY,LIBRARY-PUBLICITY/PRINTG,3050.0,65,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0435.0012,LIBRARY,LIBRARY-TRAVEL,1500.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0436.0012,LIBRARY,LIBRARY WLS:EQUIPMENT,5000.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0436.0012,LIBRARY,LIBRARY-WLS:VIDEO COOP,0.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0436.0012,LIBRARY,LIBRARY-WLS:MAINTENANCE,85000.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0436.0012,LIBRARY,LIBRARY-WLS:TELECOMNM,0.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0437.0012,LIBRARY,LIBRARY-PROFESSIONAL FEES,0.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0438.0012,LIBRARY,LIBRARY-DUES/CONFERENCES,2000.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0439.0012,LIBRARY,LIBRARY-EQUIPT.REPAIR,0.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0441,LIBRARY,"PROF, EXP. ED. & SEMINARS",1000.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0450.0012,LIBRARY,LIBRARY-FUEL & UTILITIES,45000.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0451,LIBRARY,UTILITY TELEPHONE,0.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0451.0012,LIBRARY,LIBRARY-CUSTODIAL SUPPLY,9000.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0451.0101,LIBRARY,UTILITY WATER,600.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0452.0012,LIBRARY,LIBRARY-BLDG/EQUIP REPAIR,60000.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0469.0012,LIBRARY,LIBRARY-BLDG.SERVICE CONT,35310.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0470.0012,LIBRARY,WHIPPOORWILL HALL,300.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0491,LIBRARY,VEHICLE FUEL & OIL,0.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0492,LIBRARY,VEHICLE REPAIRS,0.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0820,LIBRARY,SOCIAL SECURITY,61236.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0825,LIBRARY,MTA TAX,2722.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,7410,0900.0012,LIBRARY,LIBRARY-PROGRAMMIING,0.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,135485.0,66,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,4268.0,67,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,9050,0800,NYS UNEMPLOYMENT,UNEMPLOYMENT,0.0,67,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,159727.0,67,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,121584.0,67,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,9060,0850,HOSPITAL & MEDICAL,DENTAL VISION & LIFE INS,25169.0,67,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,9060,0850.0001,HOSPITAL & MEDICAL,RETIREE DENTAL & VISION INSUR,0.0,67,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,9060,0870,HOSPITAL & MEDICAL,DISABILITY INSURANCE,0.0,67,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,9950,0009,TRANSFER OUT,TRANSFERS,0.0,67,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,L,9950,0991,TRANSFER OUT,TRANSFER TO CAPITAL PROJ. FUND,0.0,67,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,1930,0004,JUDGEMENTS & CLAIMS,CONTRACTUAL EXPENDITURE,0.0,87,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,1980,0432,PAYMENT OF MTA PAYROLLTAX,CONTRACTUAL PROFESS.SERV,0.0,87,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,1989,0434,UNCLASSIFIED - MISC. EXP.,CONT. OTHER,0.0,87,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0009,LIBRARY,LIBRARY.LIBRARY. TRANSFERS,0.0,87,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0110,LIBRARY,SALARIES.RETRO,0.0,87,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0118,LIBRARY,LONGEVITY,0.0,87,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0118,LIBRARY,LONGEVITY.RETRO,0.0,87,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0420,LIBRARY,SAL. PART TIME,0.0,87,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0130,LIBRARY,SAL. OVERTIME,0.0,87,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0130.0001,LIBRARY,SAL. OVERTIME.FOTL.REIMBURSABL,0.0,87,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0203.0012,LIBRARY,LIB.EQUIP,0.0,87,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0410.0012,LIBRARY,LIBRARY-BOOKS,0.0,87,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0410.0012,LIBRARY,LIBRARY-BOOKS-ADULT,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0410.0012,LIBRARY,LIBRARY-BOOKS-TEEN,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0410.0012,LIBRARY,LIBRARY-BOOKS-CHILDRENS,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0410.0012,LIBRARY,LIBRARY-BOOKS-DIGITAL,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0410.0012,LIBRARY,LIBRARY-BOOKS-NWP,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0411,LIBRARY,SUPPLIES & EXPENSES,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0412.0012,LIBRARY,LIBRARY-A.V.MATERIALS,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0412.0012,LIBRARY,LIBRARY-A.V.MATERIALS-ADULT,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0412.0012,LIBRARY,LIBRARY-A.V.MATERIALS-TEEN,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0412.0012,LIBRARY,LIBRARY-A.V.MATERIALS-NWP,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0413.0012,LIBRARY,LIBRARY-OTHER SERIALS,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0415.0012,LIBRARY,LIBRARY-OTH.NON-BOOK MAT,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0415.0012,LIBRARY,LIBRARY-KITS,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0420,LIBRARY,INSURANCE,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0430.0012,LIBRARY,LIBRARY-OFFICE SUPPLY,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0431,LIBRARY,CONT.EQUIP REPAIR & RENT,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0431.0012,LIBRARY,LIBRARY-TELEPHONE,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0432,LIBRARY,CONTRACTUAL PROFESS.SERV,16000.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0434.0012,LIBRARY,LIBRARY-PUBLICITY/PRINTG,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0435.0012,LIBRARY,LIBRARY-TRAVEL,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0436.0012,LIBRARY,LIBRARY WLS:EQUIPMENT,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0436.0012,LIBRARY,LIBRARY-WLS:VIDEO COOP,0.0,88,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0436.0012,LIBRARY,LIBRARY-WLS:MAINTENANCE,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0436.0012,LIBRARY,LIBRARY-WLS:TELECOMM,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0437.0012,LIBRARY,LIBRARY-PROFESSIONAL FEES,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0438.0012,LIBRARY,LIBRARY-DUES/CONFERENCES,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0439.0012,LIBRARY,LIBRARY-EQUIPT.REPAIR,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0441,LIBRARY,"PROF. EXP. ED, & SEMINARS",0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0450.0012,LIBRARY,LIBRARY-FUEL & UTILITIES,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0451,LIBRARY,UTILITY TELEPHONE,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0451.0012,LIBRARY,LIBRARY-CUSTODIAL SUPPLY,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0451.0101,LIBRARY,UTILITY WATER,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0825,LIBRARY,MTA TAX,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,7410,0800.0012,LIBRARY,LIBRARY-PROGRAMMING,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,9050,0800,NYS UNEMPLOYMENT,UNEMPLOYMENT,0.0,89,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,0.0,90,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,0.0,90,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,9060,0850,HOSPITAL & MEDICAL,DENTAL VISION & LIFE INS,0.0,90,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,9060,0870,HOSPITAL & MEDICAL,DISABILITY INSURANCE,0.0,90,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,LP,9950,0009,TRANSFER OUT,TRANSFERS,0.0,90,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,1930,0400,JUDGEMENTS & CLAIMS,TAX REFUNDS,0.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,1980,0432,PAYMENT OF MTA PAYROLLTAX,CONTRACTUAL PROFESS.SERV,0.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0110,"",SALARIES-FULL TIME,5276.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0116,"",STIPEND,2.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0118,"",LONGEVITY,45.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0130,"",SAL. OVERTIME,3385.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0140,"",MEDICAL BUY OUT,80.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0211,"",EQUIPT.OFFICE & FURN,0.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0212,"",EQUIPT. NEW VEHICLES,240.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0214,"",EQUIPT OTHER,4000.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0401,"",JUDGEMENTS & CLAIMS,18.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0411,"",SUPPLIES & EXPENSES,950.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0413,"",UNIFORMS,51.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0420,"",INSURANCE,347.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0431,"",CONT.EQUIP REPAIR & RENT,10614.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0432,"",CONTRACTUAL PROFESS.SERV,3022.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0441,"",PROF. EXP. ED. & SEMINARS,100.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0443,"",PROF.EXP. DUES,50.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0451,"",UTILITY TELEPHONE,31.0,92,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0491,"",VEHICLE FUEL & OIL,72.0,93,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0492,"",VEHICLE REPAIRS,33.0,93,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0820,"",SOCIAL SECURITY,667.0,93,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,8120,0825,"",MTA TAX,20.0,93,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,884.0,93,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,336.0,93,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,9055,0870,DISABILITY INSURANCE,DISABILITY INSURANCE,0.0,93,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,1345.0,93,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,342.0,93,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,9060,0850,HOSPITAL & MEDICAL,DENTAL VISION & LIFE INS,162.0,93,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,S1B,9060,0850.0001,HOSPITAL & MEDICAL,RETIREE DENTAL & VISION INSUR,0.0,93,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SF1,1930,0400,JUDGEMENTS & CLAIMS,TAX REFUNDS,0.0,69,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SF1,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,500.0,69,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SF1,3410,0110,FIRE EXPENSE,SALARIES,0.0,69,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SF1,3410,0211,FIRE EXPENSE,EQUIPMENT,0.0,69,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SF1,3410,0432,FIRE EXPENSE,CONTRACTUAL PROFESS.SERV,460195.0,69,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SF1,3410,0432.0006,FIRE EXPENSE,CONT.ARMONK FIRE-AMB SER,19000.0,69,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SF1,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,0.0,69,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SF1,9040,0840,WORKERS COMPENSATION,HEALTH INSURANCE,0.0,69,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SF1,9710,0006,SERIAL BONDS,PRINCIPAL ON INDEBTEDNESS,0.0,69,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SF1,9710,0007,SERIAL BONDS,INTEREST ON INDEBTEDNESS,0.0,69,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL1,1930,0400,JUDGEMENTS & CLAIMS,TAX REFUNDS,0.0,76,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL1,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,0.0,76,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL1,5181,0411,STREETLIGHTS,SUPPLIES & EXPENSES,4000.0,76,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL1,5181,0432,STREETLIGHTS,CONTRACTUAL PROFESS.SERV,12000.0,76,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL1,5181,0452,STREETLIGHTS,UTILITY ELECTRIC & GAS,50000.0,76,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL1,5181,0820,STREETLIGHTS,SOCIAL SECURITY,0.0,76,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL2,1930,0400,JUDGEMENTS & CLAIMS,TAX REFUNDS,0.0,78,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL2,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,0.0,78,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL2,5181,0120,STREETLIGHTS,SAL. PART TIME,0.0,78,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL2,5181,0411,STREETLIGHTS,SUPPLIES & EXPENSES,4000.0,78,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL2,5181,0432,STREETLIGHTS,"CONTRACTUAL PROFESS,SERV",15000.0,78,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL2,5181,0452,STREETLIGHTS,UTILITY ELECTRIC & GAS,76000.0,78,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL2,5181,0820,STREETLIGHTS,SOCIAL SECURITY,0.0,78,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL3,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,0.0,80,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL3,5181,0120,STREETLIGHTS,SAL. PART TIME,0.0,80,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL3,5181,0411,STREETLIGHTS,SUPPLIES & EXPENSES,600.0,80,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL3,5181,0432,STREETLIGHTS,CONTRACTUAL PROFESS.SERV,1500.0,80,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL3,5181,0452,STREETLIGHTS,UTILITY ELECTRIC & GAS,2900.0,80,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SL3,5181,0820,STREETLIGHTS,SOCIAL SECURITY,0.0,80,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SM1,1930,0400,JUDGEMENTS & CLAIMS,TAX REFUNDS,0.0,82,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SM1,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,250.0,82,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SM1,4540,0432,AMBULANCE DIST #1,CONTRACTUAL PROFESS.SERV,35000.0,82,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SM1,4549,0432,ADVANCED LIFE SUPPORT,CONTRACTUAL PROFESS.SERV,90000.0,82,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SM2,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,1000.0,84,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SM2,4549,0432,ADVANCED LIFE SUPPORT,CONTRACTUAL PROFESS.SERV,371000.0,84,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,1930,0400,JUDGEMENTS & CLAIMS,TAX REFUNDS,0.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,102.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,1980,0432,PAYMENT OF MTA PAYROLLTAX,CONTRACTUAL PROFESS.SERV,0.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0110,"",SALARIES-FULL TIME,29897.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0116,"",STIPEND,10.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0118,"",LONGEVITY,255.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0130,"",SAL. OVERTIME,3294.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0140,"",MEDICAL BUY OUT,454.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0211,"",EQUIPT.OFFICE & FURN,0.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0212,"",EQUIPT. NEW VEHICLES,1360.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0214,"",EQUIPT OTHER,762.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0411,"",SUPPLIES & EXPENSES,3500.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0413,"",UNIFORMS,291.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0420,"",INSURANCE,2278.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0431,"",CONT.EQUIP REPAIR & RENT,8579.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0432,"",CONTRACTUAL PROFESS.SERV,42270.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0441,"",PROF. EXP. ED. & SEMINARS,300.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0443,"",PROF.EXP. DUES,100.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0450,"",UTILITIES - WATER,600.0,95,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0451,"",UTILITY TELEPHONE,184.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0452,"",UTILITY ELECTRIC & GAS,750.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0453,"",UTILITY - HEAT & FUEL,1500.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0460,"",LEGAL NOTICES,175.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0491,"",VEHICLE FUEL & OIL,408.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0492,"",VEHICLE REPAIRS,187.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0820,"",SOCIAL SECURITY,2559.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,8120,0825,"",MTA TAX,113.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,5010.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,1904.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,9055,0870,DISABILITY INSURANCE,DISABILITY INSURANCE,0.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,7619.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,1939.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,9060,0840.1000,HOSPITAL & MEDICAL,HEALTH INSURANCE.QUARRY HEIG,0.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,9060,0850,HOSPITAL & MEDICAL,DENTAL & VISION,919.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS1,9060,0850.0001,HOSPITAL & MEDICAL,RETIREE DENTAL & VISION INSUR,0.0,96,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,1930,0400,JUDGEMENTS & CLAIMS,TAX REFUNDS,0.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,1337.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,1980,0432,PAYMENT OF MTA PAYROLLTAX,CONTRACTUAL PROFESS.SERV,0.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0110,"",SALARIES-FULL TIME,392615.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0116,"",STIPEND,134.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0118,"",LONGEVITY,3349.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0130,"",SAL. OVERTIME,17369.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0140,"",MEDICAL BUY OUT,5965.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0211,"",EQUIPT.OFFICE & FURN,0.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0212,"",EQUIPT. NEW VEHICLES,17860.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0214,"",EQUIPT OTHER,10000.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0411,"",SUPPLIES & EXPENSES,22000.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0411.0002,"",BLDG.SUPP.-OFFICE/GARAGE,0.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0411.0003,"",SUPPLIES-CHEMICALS,70000.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0413,"",UNIFORMS,3818.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0420,"",INSURANCE,21990.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0431,"",CONT.EQUIP REPAIR & RENT,85355.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0432,"",CONTRACTUAL PROFESS.SERV,44679.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0432.0018,"",CONT. PLANT UPGRADE,146000.0,100,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0432.0026,"",CONT.SLUDGE REMOVAL.SLUDGE R,120000.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0434,"",CONT. OTHER,0.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0437,"",ATTORNEYS & ENGINEERING,5000.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0441,"",PROF. EXP. ED. & SEMINARS,1250.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0443,"",PROF.EXP. DUES,225.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0444,"",PROF. EXP. OTHER,0.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0444.0012,"",PROF. EXP. COUNTY LABS.WATER 5,32000.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0451,"",UTILITY TELEPHONE,2634.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0451.0101,"",UTILITY WATER,4300.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0452,"",UTILITY ELECTRIC & GAS,117300.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0453,"",UTILITY - HEAT & FUEL,23000.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0453.0001,"",GENERATOR FUEL.DISASTER EXPE,0.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0460,"",LEGAL NOTICES,150.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0491,"",VEHICLE FUEL & OIL,5357.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0492,"",VEHICLE REPAIRS,2456.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0820,"",SOCIAL SECURITY,31627.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,8130,0825,"",MTA TAX,1487.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,65793.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,25004.0,101,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9055,0870,DISABILITY INSURANCE,DISABILITY INSURANCE,0.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,100057.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,25459.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9060,0850,HOSPITAL & MEDICAL,DENTAL & VISION,12072.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9060,0850.0001,HOSPITAL & MEDICAL,RETIREE DENTAL & VISION INSUR,0.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9710,0006,SERIAL BONDS,SEWER 2 - ARMONK.SERIAL BONDS,0.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9710,0007,SERIAL BONDS,SEWER 2 - ARMONK.SERIAL BONDS,0.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9710,0060,SERIAL BONDS,PRINCIPAL,360689.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9710,0060.0005,SERIAL BONDS,PRINCIPAL-SEW.EXP.DIST.FLEXIBL,0.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9710,0070,SERIAL BONDS,INTEREST,62261.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9710,0070.0005,SERIAL BONDS,INTEREST - SEWER EXP DIST.FLEX,0.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9710,0434,SERIAL BONDS,CONT. OTHER - EFC ADMIN FEE,11422.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9730,0006,BOND ANTICIPATION NOTES,SEWER 2 - ARMONK.BOND ANTICIPA,0.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9730,0007,BOND ANTICIPATION NOTES,SEWER 2 - ARMONK.BOND ANTICIPA,0.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9730,0060,BOND ANTICIPATION NOTES,PRINCIPAL,0.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9730,0070,BOND ANTICIPATION NOTES,INTEREST,0.0,102,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9950,0009,TRANSFER OUT,SEWER 2 - ARMONK.TRANSFER TO,0.0,103,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS2,9950,0991,TRANSFER OUT,TRANSFER TO CAPITAL PROJ FUND,0.0,103,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,1380,0434,FISCAL AGENT,CONT. OTHER - BANK FEES,0.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,48.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,1980,0432,PAYMENT OF MTA PAYROLLTAX,CONTRACTUAL PROFESS.SERV,0.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0110,"",SALARIES-FULL TIME,14069.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0116,"",STIPEND,5.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0118,"",LONGEVITY,120.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0130,"",SAL. OVERTIME,3015.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0140,"",MEDICAL BUY OUT,214.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0211,"",EQUIPT.OFFICE & FURN,0.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0212,"",EQUIPT. NEW VEHICLES,640.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0214,"",EQUIPT OTHER,8000.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0411,"",SUPPLIES & EXPENSES,3200.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0413,"",UNIFORMS,137.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0420,"",INSURANCE,991.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0431,"",CONT.EQUIP REPAIR & RENT,12323.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0432,"",CONTRACTUAL PROFESS.SERV,12413.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0441,"",PROF. EXP. ED. & SEMINARS,200.0,105,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0443,"",PROF.EXP. DUES,75.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0451,"",UTILITY TELEPHONE,499.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0452,"",UTILITY ELECTRIC & GAS,9200.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0453,"",UTILITY - HEAT & FUEL,3000.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0453.0001,"",GENERATOR FUEL.DISASTER EXPE,0.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0460,"",LEGAL NOTICES,100.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0491,"",VEHICLE FUEL & OIL,192.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0492,"",VEHICLE REPAIRS,88.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0820,"",SOCIAL SECURITY,1316.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,8120,0825,"",MTA TAX,53.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,2358.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,896.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,9055,0870,DISABILITY INSURANCE,DISABILITY INSURANCE,0.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,3585.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,912.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,9060,0850,HOSPITAL & MEDICAL,DENTAL & VISION,433.0,106,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,9060,0850.0001,HOSPITAL & MEDICAL,RETIREE DENTAL & VISION INSUR,0.0,107,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,9950,0009,TRANSFER OUT,TRANSFERS,0.0,107,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS3,9950,0991,TRANSFER OUT,TRANSFER TO CAPITAL PROJ FUND,0.0,107,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,1380,0434,FISCAL AGENT,CONT. OTHER - BANK FEES,0.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,15.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,1980,0432,PAYMENT OF MTA PAYROLLTAX,CONTRACTUAL PROFESS.SERV,0.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0110,"",SALARIES-FULL TIME,4397.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0116,"",STIPEND,2.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0118,"",LONGEVITY,38.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0130,"",SAL. OVERTIME,2111.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0140,"",MEDICAL BUY OUT,67.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0211,"",EQUIPT.OFFICE & FURN,0.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0212,"",EQUIPT. NEW VEHICLES,200.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0214,"",EQUIPT OTHER,20000.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0411,"",SUPPLIES & EXPENSES,1800.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0413,"",UNIFORMS,43.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0420,"",INSURANCE,198.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0431,"",CONT.EQUIP REPAIR & RENT,3950.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0432,"",CONTRACTUAL PROFESS.SERV,4569.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0441,"",PROF. EXP. ED. & SEMINARS,85.0,109,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0443,"",PROF.EXP. DUES,60.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0451,"",UTILITY TELEPHONE,165.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0452,"",UTILITY ELECTRIC & GAS,2500.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0453,"",UTILITY - HEAT & FUEL,2200.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0453.0001,"",GENERATOR FUEL.DISASTER EXPE,0.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0460,"",LEGAL NOTICES,25.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0491,"",VEHICLE FUEL & OIL,60.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0492,"",VEHICLE REPAIRS,28.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0820,"",SOCIAL SECURITY,501.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,8120,0825,"",MTA TAX,17.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,737.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,280.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,9055,0870,DISABILITY INSURANCE,DISABILITY INSURANCE,0.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,1120.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,285.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,9060,0850,HOSPITAL & MEDICAL,DENTAL & VISION,135.0,110,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,9060,0850.0001,HOSPITAL & MEDICAL,RETIREE DENTAL & VISION INSUR,0.0,111,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,9950,0008,TRANSFER OUT,TRANSFERS,0.0,111,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SS4,9950,0991,TRANSFER OUT,TRANSFER TO CAPITAL PROJ FUND,0.0,111,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,1930,0400,JUDGEMENTS & CLAIMS,TAX REFUNDS,0.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,410.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,1980,0432,PAYMENT OF MTA PAYROLLTAX,CONTRACTUAL PROFESS.SERV,0.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0110,"",SALARIES-FULL TIME,120467.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0116,"",STIPEND,41.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0118,"",LONGEVITY,1028.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0130,"",SAL. OVERTIME,7659.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0140,"",MEDICAL BUY OUT,1830.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0211,"",EQUIPT.OFFICE & FURN,0.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0212,"",EQUIPT. NEW VEHICLES,5480.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0214,"",EQUIPT OTHER,12025.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0411,"",SUPPLIES & EXPENSES,18000.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0413,"",UNIFORMS,1171.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0420,"",INSURANCE,8469.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0431,"",CONT.EQUIP REPAIR & RENT,60909.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0432,"",CONTRACTUAL PROFESS.SERV,18890.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0441,"",PROF. EXP. ED. & SEMINARS,700.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0443,"",PROF.EXP. DUES,400.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0444.0012,"",PROF. EXP. COUNTY LABS,0.0,114,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0451,"",UTILITY TELEPHONE,2812.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0452,"",UTILITY ELECTRIC & GAS,27300.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0453,"",UTILITY - HEAT & FUEL,3000.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0460,"",LEGAL NOTICES,600.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0491,"",VEHICLE FUEL & OIL,1644.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0482,"",VEHICLE REPAIRS,754.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0820,"",SOCIAL SECURITY,9883.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8310,0825,"",MTA TAX,456.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8320,0411.0003,"",SUPPLIES-CHEMICALS,4500.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8320,0444.0012,"",PROF. EXP. COUNTY LABS,8500.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8320,0451.0101,"",UTILITY WATER,200000.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8320,0451.0102,"",EXCESS PER CAPITA CHARGE,90000.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8320,0453,"",UTILITY - HEAT & FUEL,3000.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,8330,0411.0024,"",SUPPLIES-SALT.SALT,0.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,20187.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,7672.0,115,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9055,0870,DISABILITY INSURANCE,DISABILITY INSURANCE,0.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,30700.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,7812.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9060,0850,HOSPITAL & MEDICAL,DENTAL & VISION,3704.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9710,0006,SERIAL BONDS,WATER #1 - NWP.SERIAL BONDS.PR,0.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9710,0007,SERIAL BONDS,WATER #1 - NWP.SERIAL BONDS.IN,0.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9710,0060,SERIAL BONDS,PRINCIPAL,25000.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9710,0070,SERIAL BONDS,INTEREST,7124.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9710,0434,SERIAL BONDS,CONT. OTHER- BANK FEES,395.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9730,0006,BOND ANTICIPATION NOTES,WATER #1 - NWP.BOND ANTICIPATI,0.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9730,0007,BOND ANTICIPATION NOTES,WATER #1 - NWP.BOND ANTICIPATI,0.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9730,0060,BOND ANTICIPATION NOTES,PRINCIPAL,0.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9730,0070,BOND ANTICIPATION NOTES,INTEREST,0.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9950,0009,TRANSFER OUT,TRANSFERS,0.0,116,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW1,9950,0991,TRANSFER OUT,TRANSFER TO CAPITAL PROJ FUND,0.0,117,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,1380,0434,FISCAL AGENT,CONT. OTHER - BANK FEES,0.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,422.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,1980,0432,PAYMENT OF MTA PAYROLLTAX,CONTRACTUAL PROFESS.SERV,0.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0110,"",SALARIES-FULL TIME,123984.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0116,"",STIPEND,42.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0118,"",LONGEVITY,1058.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0130,"",SAL. OVERTIME,8037.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0140,"",MEDICAL BUY OUT,1884.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0211,"",EQUIPT.OFFICE & FURN,0.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0212,"",EQUIPT. NEW VEHICLES,5640.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0214,"",EQUIPT OTHER,29160.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0411,"",SUPPLIES & EXPENSES,17500.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0413,"",UNIFORMS,1206.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0420,"",INSURANCE,6340.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0431,"",CONT. EQUIP REPAIR & RENT,40242.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0432,"",CONTRACTUAL PROFESS.SERV,20485.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0434.0034,"",CONT. WINDMILL MAINT,0.0,120,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0441,"",PROF. EXP. ED & SEMINARS,500.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0443,"",PROF.EXP. DUES,250.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0444.0012,"",PROF. EXP. COUNTY LABS,22000.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0451,"",UTILITY TELEPHONE,1235.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0452,"",UTILITY ELECTRIC & GAS,27000.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0453,"",UTILITY - HEAT & FUEL,4000.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0453.0001,"",GENERATOR FUEL.DISASTER EXPE,0.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0460,"",LEGAL NOTICES,400.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0491,"",VEHICLE FUEL & OIL,1692.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0492,"",VEHICLE REPAIRS,776.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0820,"",SOCIAL SECURITY,10184.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8310,0825,"",MTA TAX,470.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8320,0411.0003,"",SUPPLIES-CHEMICALS,2600.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,8320,0444.0012,"",PROF. EXP. COUNTY LABS,0.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,20777.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,7896.0,121,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9055,0870,DISABILITY INSURANCE,DISABILITY INSURANCE,0.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,31597.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,8040.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9060,0850,HOSPITAL & MEDICAL,DENTAL & VISION,3812.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9060,0850.0001,HOSPITAL & MEDICAL,RETIREE DENTAL & VISION INSUR,0.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9710,0006,SERIAL BONDS,WATER #2 - WINDMILL.SERIAL BON,0.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9710,0007,SERIAL BONDS,WATER #2 - WINDMILL.SERIAL BON,0.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9710,0060,SERIAL BONDS,PRINCIPAL,260000.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9710,0070,SERIAL BONDS,INTEREST,258950.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9730,0006,BOND ANTICIPATION NOTES,WATER #2 - WINDMILL.BOND ANTIC,0.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9730,0007,BOND ANTICIPATION NOTES,WATER #2 - WINDMILL.BOND ANTIC,0.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9730,0060,BOND ANTICIPATION NOTES,PRINCIPAL,0.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9730,0070,BOND ANTICIPATION NOTES,INTEREST,0.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9950,0009,TRANSFER OUT,TRANSFERS,0.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW2,9950,0991,TRANSFER OUT,TRANSFER TO CAPITAL PROJ FUND,0.0,122,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,1930,0400,JUDGEMENTS & CLAIMS,TAX REFUNDS,0.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,515.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,1980,0432,PAYMENT OF MTA PAYROLLTAX,CONTRACTUAL PROFESS.SERV,0.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0110,"",SALARIES-FULL TIME,151243.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0116,"",STIPEND,52.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0118,"",LONGEVITY,1290.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0130,"",SAL. OVERTIME,9035.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0140,"",MEDICAL BUY OUT,2298.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0211,"",EQUIPT.OFFICE & FURN,0.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0212,"",EQUIPT. NEW VEHICLES,6880.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0214,"",EQUIPT OTHER,41928.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0215,"",CAPITAL IMPROVEMENT,0.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0411,"",SUPPLIES & EXPENSES,24000.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0413,"",UNIFORMS,1471.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0420,"",INSURANCE,7479.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0431,"",CONT.EQUIP REPAIR & RENT,89114.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0432,"",CONTRACTUAL PROFESS.SERV,38290.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0441,"",PROF. EXP. ED. & SEMINARS,500.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0443,"",PROF.EXP. DUES,300.0,126,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0444.0012,"",PROF. EXP. COUNTY LABS,26500.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0451,"",UTILITY TELEPHONE,2706.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0452,"",UTILITY ELECTRIC & GAS,70500.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0453,"",UTILITY - HEAT & FUEL,9500.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0453.0001,"",GENERATOR FUEL.DISASTER EXPE,0.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0454,"",UTILITY - WATER,0.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0460,"",LEGAL NOTICES,300.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0491,"",VEHICLE FUEL & OIL,2064.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0492,"",VEHICLE REPAIRS,946.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0820,"",SOCIAL SECURITY,12363.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8310,0825,"",MTA TAX,573.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8320,0411.0003,"",SUPPLIES-CHEMICALS,7800.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,8320,0444.0012,"",PROF. EXP. COUNTY LABS,0.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,25345.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,9632.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9055,0870,DISABILITY INSURANCE,DISABILITY INSURANCE,0.0,127,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,38544.0,128,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,9807.0,128,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9060,0850,HOSPITAL & MEDICAL,DENTAL & VISION,4650.0,128,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9060,0850.0001,HOSPITAL & MEDICAL,RETIREE DENTAL & VISION INSUR,0.0,128,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9710,0006,SERIAL BONDS,WATER #4 - ARMONK.SERIAL BONDS,0.0,128,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9710,0007,SERIAL BONDS,WATER #4 - ARMONK.SERIAL BONDS,0.0,128,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9710,0060,SERIAL BONDS,PRINCIPAL,0.0,128,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9710,0070,SERIAL BONDS,INTEREST,0.0,128,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9950,0009,TRANSFER OUT,WATER #4 - ARMONK. TRANSFER TO,0.0,128,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW4,9950,0991,TRANSFER OUT,TRANSFER TO CAPITAL PROJ FUND,0.0,128,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,1930,0401,JUDGEMENTS & CLAIMS,JUDGEMENTS & CLAIMS,120.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,1980,0432,PAYMENT OF MTA PAYROLLTAX,CONTRACTUAL PROFESS.SERV,0.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0110,"",SALARIES-FULL TIME,35173.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0116,"",STIPEND,12.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0118,"",LONGEVITY,300.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0130,"",SAL. OVERTIME,3687.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0140,"",MEDICAL BUY OUT,534.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0211,"",EQUIPT.OFFICE & FURN,0.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0212,"",EQUIPT. NEW VEHICLES,1700.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0214,"",EQUIPT OTHER,2155.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0411,"",SUPPLIES & EXPENSES,8000.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0413,"",UNIFORMS,342.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0420,"",INSURANCE,1436.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0431,"",CONT.EQUIP REPAIR & RENT,18242.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0432,"",CONTRACTUAL PROFESS.SERV,4012.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0441,"",PROF. EXP. ED. & SEMINARS,225.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0443,"",PROF.EXP. DUES,150.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0451,"",UTILITY TELEPHONE,304.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0452,"",UTILITY ELECTRIC & GAS,50.0,130,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0460,"",LEGAL NOTICES,100.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0491,"",VEHICLE FUEL & OIL,480.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0492,"",VEHICLE REPAIRS,220.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0820,"",SOCIAL SECURITY,2997.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8310,0825,"",MTA TAX,133.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8320,0444.0012,"",PROF. EXP. COUNTY LABS,4500.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,8320,0451.0101,"",UTILITY WATER,35000.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,5894.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,2240.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,9055,0870,DISABILITY INSURANCE,DISABILITY INSURANCE,0.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,8964.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,2281.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,9060,0850,HOSPITAL & MEDICAL,DENTAL & VISION,1081.0,131,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,9060,0850.0001,HOSPITAL & MEDICAL,RETIREE DENTAL & VISION INSUR,0.0,132,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,9710,0006,SERIAL BONDS,WATER #5 - WHIPPORWILL.SERIAL,0.0,132,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,9710,0007,SERIAL BONDS,WATER #5 - WHIPPORWILL.SERIAL,0.0,132,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,9710,0060,SERIAL BONDS,PRINCIPAL,0.0,132,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW5,9710,0070,SERIAL BONDS,INTEREST,0.0,132,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,1930,0401,JUDGEMENTS & CLAIMS,JUDEGEMENTS & CLAIMS,7.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0110,"",SALARIES - FULL TIME,2198.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0116,"",STIPEND,1.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0118,"",LONGEVITY,19.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0130,"",SAL. OVERTIME,80.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0140,"",MEDICAL BUY OUT,33.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0211,"",EQUIP.OFFICE & FURN,36.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0212,"",EQUIP. NEW VEHICLES,0.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0214,"",EQUIPT OTHER,0.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0215,"",CAPITAL IMPROVEMENT,0.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0411,"",SUPPLIES & EXPENSES,200.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0413,"",UNIFORMS,21.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0420,"",INSURANCE,0.0,134,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0431,"",CONT.EQUIP REPAIR & RENT,0.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0432,"",CONTRACTUAL PROFESSIONAL SVC,8.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0441,"",PROF. EXP. ED & SEMINARS,0.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0443,"",PROF. EXP. DUES,0.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0451,"",UTILITY TELEPHONE,10.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0452,"",UTILITY ELECTRIC & GAS,0.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0453,"",UTILITY - HEAT & FUEL,0.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0454,"",UTILITY - WATER,57600.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0460,"",LEGAL NOTICES,0.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0491,"",VEHICLE FUEL & OIL,30.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0492,"",VEHICLE REPAIRS,14.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0820,"",SOCIAL SECURITY,176.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8310,0825,"",MTA TAX,8.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8320,0411.0003,"",SUPPLIES - CHEMICALS,0.0,135,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8320,0444.0012,"",PROF. EXP. COUNTY LABS,2000.0,136,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,8320,0451.0102,"",EXCESS PER CAPITA CHARGE,2000.0,136,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,9010,0810,NYS RETIREMENT,NYS RETIREMENT SYSTEM,368.0,136,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,9040,0830,WORKERS COMPENSATION,WORKERS COMPENSATION,140.0,136,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,9055,0870,DISABILITY INSURANCE,DISABILITY INSURANCE,0.0,136,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,9060,0840,HOSPITAL & MEDICAL,HEALTH INSURANCE,560.0,136,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,9060,0840.0001,HOSPITAL & MEDICAL,RETIREE HEALTH INSURANCE,143.0,136,town-of-north-castle_2024_adopted_d5106cc9.pdf
+expense,SW8,9060,0850,HOSPITAL & MEDICAL,DENTAL & VISION,68.0,136,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2701,"","",REFUND PRIOR YEARS EXP,0.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1001,"","",PROPERTY TAXES,11952162.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1002,"","",APPROPRIATED FUND BALANCE,1981000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1081,"","",PAYMENTS IN LIEU OF TAXES,571000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1090,"","",TAX PENALTIES,400000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1113,"","",TAX ON HOTEL ROOM OCCUPANCY,5000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1120,"","",SALES TAX,3000000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1130,"","",UTILITIESGROSS RECEIPTTAX,0.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1170,"","",CABLE FRANCHISE FEES,300000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1230,"",TOWN ADMINISTRATOR,RETURNED CHECK FEES,1000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1233,"","",TAX ADJUSTMENTS,20000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1234,"","",TAX OFFICE CHARGES,2000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1235,"","",CHARGES FOR TAX REDEMPT,0.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1236,"","",CREDIT CARD CONVENIENCE FEE,0.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1250,"","",ASSESSOR FEES,2000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1255,"","",TOWN CLERK FEES,7000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1289,0008,"",HOUSING BOARD APP.FEE,0.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1520,"","",POLICE FEES,1000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1520,0101,"",POLICE FEES - SIDE JOBS,110000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1550,"","",DOG CONTROL FINES,0.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1560,"","",CO/CC FEES,100000.0,13,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1720,"","",COMMUTER PARKING FEES,69960.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,1840,"","",REPAYMENT OF HOME MEALSPL,17000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2001,"","",PARKS & RECREATION FEES,400000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2001,0003,"",REC FEES - SENIOR CITIZEN,15000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2001,0010,"",REC FEES TEEN CAMP,0.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2001,0020,"",REC FEES CAMP.KICKAPOO,75000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2001,0027,"",RENTALS,0.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2001,0030,"",REC FEES CAMP CHIPPEWA,225000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2001,0102,"",REC FEES- COMM CENTER,2500.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2012,"","",REC CONCESSIONS,200000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2025,"","",RECREATION FEES-POOL,200000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2085,"","",HISTORIAN MINUTES,0.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2110,"","",ZONING PROF FEES,5000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2115,"","",PLANNING BOARD FEES,15000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2115,0034,"",WETLANDS REVIEW,0.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2115,0047,"",RESIDENTIAL REVIEW FEE,25000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2115,0101,"",PLANNING DIRECTOR FEES,25000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2130,"","",REFUSE & GARBAGE - RECYLING,0.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2210,"","",GEN.SERVICES-OTHER GOVTS,0.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2260,"","",9 SRO REIMBURSEMENT:BYRAM HILL,220000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2315,"","","ELECTION SERVICES, OTHER GOVT",0.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2397,"","",CAPT.PROJECTSOTHER GOVTS,0.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2401,"","",INTEREST EARNINGS,1200000.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2401,0101,"",INTEREST EARNINGS CAPT,0.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2401,1003,"",INTEREST-RISK RETENTION,0.0,14,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2440,"","",RENTALS,4800.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2440,0101,"",RENTAL RECREATION,20000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2501,"","",BUSINESS AND OCCUP.LICENS,2000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2530,"","",GAMES OF CHANCE,0.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2544,"","",DOG LICENSES,3500.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2550,"","",ARB FEES,3000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2590,"","",PERMITS,0.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2590,0001,"",PERMITS.AFFADAVITS,200000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2590,0002,"",PERMITS.BUILDING FEES - OTHER,1300000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2590,0003,"",PERMITS.ELECTRICAL FEES,50000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2590,0004,"",PERMITS.PLUMBING FEES,50000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2590,0005,"",PERMITS. TRACKING FEES,75000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2590,0006,"",PERMITS. WETLANDS,0.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2590,0007,"",PERMITS FIRE PREVENTION FEES,15000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2590,0008,"",PERMITS LEGALIZATION FEE,15000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2590,0034,"",PERMITS - WETLANDS,2000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2590,0101,"",PERMITS-OTHER,93000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2606,"","",REVENUES OTHER SOURCES,0.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2610,"","",FINES & FORFIETED BAIL,125000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2610,0102,"",FALSE ALARM FINES,22000.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2611,"","",FINES - DOG CASES,0.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2620,"","",FORFEITURE OF DEPOSITS,0.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2626,"","",FORFIET.OF CRIME PROCEEDS,0.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2650,"","",SALE OF SCRAP,0.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2655,"","",MINOR SALES,0.0,15,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2660,"","",SALE OF REAL PROPERTY,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2665,"","",SALE OF EQUIPMENT,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2680,"","",INSURANCE RECOVERIES,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2690,"","",OTHER COMP FOR LOSSES,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2700,"","",REIMB OF MED PART D,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2701,"","",REFUND PRIOR YEARS EXP,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2705,"","",DONATIONS,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2705,0004,"",DARE-GIFTS & DONATIONS,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2750,"","",AIM RELATED PAYMENTS,52000.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2770,"","",UNCLASSIFIED-OTHER,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,2801,"","",INTERFUND REVENUE,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3001,"","",STATE AID PER CAPITA,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3005,"","",MORTGAGE TAX,600000.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3040,"","",STATEAID-REALPROPTAXADM,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3060,"","",ST.AID RECORDS MANAGEMENT,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3089,0003,"",STATE AID POLICE,50000.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3089,0004,"",STATE AID EQUAL & ASSESSM,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3089,0005,"",STATE AID - OTHER,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3089,0006,"",STATE AID COURT,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3089,0101,"",STATE AID FIRE,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3089,0102,"",STATE AID CONSERVATION,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3388,"","",STATE AID POLICE ARMOR,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3389,0102,"",ST.AID-LOCLLAWENFRCBLKGRT,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3772,"","",STATE AID ELDERLY,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3820,0101,"",STATE AID YOUTH,0.0,16,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3820,0102,"",STATE AID YOUTH COUNCIL,0.0,17,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3910,"","",STATE AID - CONSERVATION,0.0,17,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,3960,"","",STATE AID - EMERG. DISAST,0.0,17,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,4000,"","",FEDERAL AID,0.0,17,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,4960,"","",EMERGENCY DISASTER ASSIST,0.0,17,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,5031,"","",INTERFUND TRANSFERS,0.0,17,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,A,8021,"","",APPROPRIATED FUND BALANCE,0.0,17,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2701,"","",REFUND PRIOR YEARS EXP,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,1001,"","",PROPERTY TAXES,7313152.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,1002,"","",APPROPRIATED FUND BALANCE,600000.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,1710,"","",PUBLIC WORKS CHARGES,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2302,"","",SNOW REMOVAL OTHER GOVT,115000.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2401,"","",INTEREST EARNINGS,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2401,0101,"",INTEREST EARNINGS CAPT,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2620,"","",FORFEITURE OF DEPOSITS,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2650,"","",SALE OF SCRAP,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2665,"","",SALE OF EQUIPMENT,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2680,"","",INSURANCE RECOVERIES,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2700,"","",REIMB OF MED PART D,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2701,"","",REFUND PRIOR YEARS EXP,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2705,"","",DONATIONS,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2710,"","",PREMIUM ON OBLIGATIONS,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2770,"","",UNCLASSIFIED-OTHER,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,2801,"","",INTERFUND REVENUE,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,3089,0005,"",ST.AID-ENVIR-CLEAN AIR ACT,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,3501,"","",STATE AID CHIPS,200000.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,3960,"","",STATE AID - EMERG. DISAST,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,3965,"","",STATE AID,0.0,55,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,4000,"","",FEDERAL AID,0.0,56,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,4960,"","",FEDERAL EMERGENCY DISASTERA,0.0,56,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,5031,"","",iNTERFUND TRANSFERS,0.0,56,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,5060,"","",NYS RETIRE CREDITS,0.0,56,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,5710,"","",SERIAL BONDS,0.0,56,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,8021,"","",APPROPRIATED FUND BALANCE,0.0,56,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,DA,8021,0002,"",APP.FUND BAL RECLASS-599,0.0,56,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2701,"","",REFUND PRIOR YEARS EXP,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,1001,"","",PROPERTY TAXES,1740047.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,1002,"","",APPROPRIATED FUND BALANCE,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2082,"","",FINES & CHARGES,1000.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2401,"","",INTEREST EARNINGS,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2401,0101,"",INTEREST EARNINGS CAPT,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2410,"","",RENTALS,13000.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2450,"","",COMMISSIONS,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2665,"","",SALE OF EQUIPMENT,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2670,"","",SALES,500.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2680,"","",INSURANCE RECOVERIES,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2690,"","",PLDA - PILOT PROGRAM,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2700,"","",REIMB OF MED PART D,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2701,"","",REFUND PRIOR YEARS EXP,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2705,"","",DONATIONS,1500.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,2770,"","",UNCLASSIFIED-OTHER,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,3840,"","",STATE AID - LIBRARY,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,5031,"","",INTERFUND TRANSFERS,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,5060,"","",NYS RETIRE CREDITS,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,8021,"","",APPROPRIATED FUND BALANCE,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,L,8021,0002,"",APP.FUND BAL RECLASS-599,0.0,62,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2701,"","",REFUND PRIOR YEARS EXP,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,1001,"","",PROPERTY TAXES,16000.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,1002,"","",APPROPRIATED FUND BALANCE,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2082,"","",FINES & CHARGES,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2401,"","",INTEREST EARNINGS,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2401,0101,"",INTEREST EARNINGS CAPT,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2410,"","",RENTALS,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2450,"","",COMMISSIONS,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2665,"","",SALE OF EQUIPMENT _ a s0,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2680,"","",INSURANCE RECOVERIES a,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2690,"","",PLDA - PILOT PROGRAM,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2700,"","",REIMB OF MED PART D,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2701,"","",REFUND PRIOR YEARS EXP,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2705,"","",DONATIONS,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,2770,"","",UNCLASSIFIED-OTHER,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,3840,"","",STATE AID - LIBRARY,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,5031,"","",INTERFUND TRANSFERS,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,LP,8021,0002,"",APP.FUND BAL RECLASS-599,0.0,85,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,S1B,4001,"","",PROPERTY TAXES,30000.0,91,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,S1B,1002,"","",APPROPRIATED FUND BALANCE,2022.0,91,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,S1B,2144,"","",SERVICE CHARGES,50.0,91,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,S1B,2650,"","",SALE OF SCRAP,0.0,91,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,S1B,2665,"","",SALE OF EQUIPMENT,0.0,91,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,S1B,2680,"","",INSURANCE RECOVERIES,0.0,91,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,S1B,2770,"","",UNCLASSIFIED-OTHER,0.0,91,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,S1B,5031,"","",INTERFUND TRANSFERS,0.0,91,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,S1B,8021,"","",APP.FUND BAL RECLASS-599,0.0,91,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SF1,1001,"","",PROPERTY TAXES,479695.0,68,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SF1,1002,"","",APPROPRIATED FUND BALANCE,0.0,68,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SF1,1030,"","",SPEC.ASSESS.USER FEES,0.0,68,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SF1,2262,"","",SERVICES TO OTHER GOVERNMENT,0.0,68,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SF1,2401,"","",INTEREST,0.0,68,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SF1,2701,"","",REFUND PRIOR YEARS EXP,0.0,68,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SF1,2705,"","",GIFTS & DONATIONS,0.0,68,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SF1,2770,"","",FOREIGN FIRE INS,0.0,68,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL1,1001,"","",PROPERTY TAXES,66000.0,75,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL1,2701,"","",REFUND PRIOR YEARS EXP,0.0,75,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL1,8021,"","",APPROPRIATED FUND BALANCE,0.0,75,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL1,8021,0002,"",APP.FUND BAL RECLASS-599,0.0,75,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL2,1001,"","",PROPERTY TAXES,95000.0,77,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL2,1002,"","",APPROPRIATED FUND BALANCE — go =©=——< <i~:*é«SS,0.0,77,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL2,2680,"","",INSURANCE RECOVERIES,0.0,77,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL2,2680,"","",OTHER COMP FOR LOSSES,0.0,77,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL2,2701,"","",REFUND PRIOR YEARS EXP,0.0,77,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL2,8021,"","",APPROPRIATED FUND BALANCE,0.0,77,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL2,8021,0002,"",APP.FUND BAL RECLASS-599,0.0,77,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL3,1001,"","",PROPERTY TAXES,5000.0,79,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL3,1002,"","",APPROPRIATED FUND BALANCE,0.0,79,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL3,2701,"","",REFUND PRIOR YEARS EXP,0.0,79,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL3,8021,"","",APPROPRIATED FUND BALANCE,0.0,79,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SL3,8621,0002,"",APP.FUND BAL RECLASS-599,0.0,79,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SM1,1001,"","",PROPERTY TAXES,125250.0,81,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SM1,1002,"","",APPROPRIATED FUND BALANCE,0.0,81,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SM1,8021,"","",APPROPRIATED FUND BALANCE,0.0,81,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SM2,1001,"","",PROPERTY TAXES,372000.0,83,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SM2,1002,"","",APPROPRIATED FUND BALANCE,0.0,83,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SM2,8021,"","",APPROPRIATED FUND BALANCE,0.0,83,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,1001,"","",PROPERTY TAXES,94708.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,1001,0010,"",PROPERTY TAXES,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,1001,1000,"",PROPERTY TAXES.QUARRY HEIGHT,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,1002,"","",APPROPRIATED FUND BALANCE,22511.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,2122,"","",9 SEWER CHARGES,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,2144,"","",SERVICE CHARGES,100.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,2144,0101,"",METER CHARGES,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,2401,"","",INTEREST EARNINGS,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,2401,0101,"",INTEREST EARNINGS CAPT,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,2650,"","",SALE OF SCRAP,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,2665,"","",SALE OF EQUIPMENT,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,2680,"","",INSURANCE RECOVERIES,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,2690,"","",OTHER COMP FOR LOSSES,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,2701,"","",REFUND PRIOR YEARS EXP,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,2770,"","",UNCLASSIFIED-OTHER,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,5031,"","",INTERFUND TRANSFERS,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,5060,"","",NYS RETIRE CREDITS,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,8021,"","",APPROPRIATED FUND BALANCE,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS1,8021,0002,"",APP.FUND BAL RECLASS-599,0.0,94,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,1001,"","",PROPERTY TAXES,434372.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,1001,0005,"",SEWER 2 EXP.PROPERTY TAX,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,1002,"","",APPROPRIATED FUND BALANCE,411337.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,1030,"","",SPEC.ASSESS.USER FEES,775000.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,2120,"","",SEWER RENTS,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,2122,"","",SEWER CHARGES,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,2144,"","",SERVICE CHARGES,500.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,2401,"","",INTEREST EARNINGS,2750.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,2401,0101,"",INTEREST EARNINGS CAPT,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,2440,"","",RENTALS,228055.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,2650,"","",SALE OF SCRAP,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,2665,"","",SALE OF EQUIPMENT,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,2680,"","",INSURANCE RECOVERIES,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,2690,"","",OTHER COMP FOR LOSSES,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,2701,"","",REFUND PRIOR YEARS EXP,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,2770,"","",UNCLASSIFIED-OTHER,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,3960,"","",STATE AID - EMERG. DISAST,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,4960,"","",EMERGENCY DISASTER ASSIST,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,5031,"","",INTERFUND TRANSFERS,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,5060,"","",NYS RETIRE CREDITS,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,8021,"","",APPROPRIATED FUND BALANCE,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS2,8021,0002,"",APP.FUND BAL RECLASS-599,0.0,98,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,1001,"","",PROPERTY TAXES,74850.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,2120,"","",SEWER RENTS,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,2122,"","",SEWER CHARGES,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,2144,"","",SERVICE CHARGES,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,2401,"","",INTEREST EARNINGS,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,2650,"","",SALE OF SCRAP,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,2665,"","",SALE OF EQUIPMENT,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,2680,"","",INSURANCE RECOVERIES,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,2690,"","",OTHER COMP FOR LOSSES,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,2701,"","",REFUND PRIOR YEARS EXP,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,2770,"","",UNCLASSIFIED-OTHER,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,4960,"","",EMERGENCY DISASTER ASSIST,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,5031,"","",INTERFUND TRANSFERS,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,8021,"","",APPROPRIATED FUND BALANCE,3232.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS3,8021,0002,"",APP.FUND BAL RECLASS-599,0.0,104,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,1001,"","",PROPERTY TAXES,25000.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,1030,"","",SPEC.ASSESS.USER FEES,0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,1030,0032,"","SPEC.ASSESS.SEWER USEAGE,.UNR",0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,2122,"","",SEWER CHARGES,0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,2144,"","",SERVICE CHARGES,0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,2401,"","",INTEREST EARNINGS,0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,2650,"","",SALE OF SCRAP,0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,2665,"","",SALE OF EQUIPMENT,0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,2680,"","",INSURANCE RECOVERIES,0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,2690,"","",OTHER COMP FOR LOSSES,0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,2701,"","",REFUND PRIOR YEARS EXP 0,0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,2770,"","",UNCLASSIFIED-OTHER,0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,4960,"","",EMERGENCY DISASTER ASSIST,0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,5031,"","",INTERFUND TRANSFERS,0.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SS4,8021,"","",APPROPRIATED FUND BALANCE,20588.0,108,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,1001,"","",PROPERTY TAXES,32519.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,1002,"","",APPROPRIATED FUND BALANCE,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2140,"","",METERED WATER SALES,560000.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2142,"","",UNMETERED WATER SALES,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2144,"","",SERVICE CHARGES,1850.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2144,0101,"",METER CHARGES,11072.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2148,"","",INTEREST AND PENALTIES,5000.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2401,"","",INTEREST EARNINGS,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2401,0101,"",INTEREST EARNINGS CAPT,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2414,"","",HYDRANT RENTAL,13539.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2440,"","",RENTALS,51046.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2650,"","",SALE OF SCRAP,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2655,0101,"",SALE OF WATER TO SS1,600.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2665,"","",SALE OF EQUIPMENT,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2680,"","",INSURANCE RECOVERIES,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2690,"","",OTHER COMP FOR LOSSES,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2701,"","",REFUND PRIOR YEARS EXP,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,2770,"","",UNCLASSIFIED-OTHER,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,4960,"","",EMERGENCY DISASTER ASSIST,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,5031,"","",INTERFUND TRANSFERS,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,5060,"","",NYS RETIRE CREDITS,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,8021,"","",APPROPRIATED FUND BALANCE,36896.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW1,8021,0002,"",APP.FUND BAL RECLASS-599,0.0,112,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,1001,"","",PROPERTY TAXES,518950.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2140,"","",METERED WATER SALES,330000.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2142,"","",UNMETERED WATER SALES,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2144,"","",SERVICE CHARGES,2338.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2144,0101,"",METER CHARGES,5789.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2148,"","",INTEREST AND PENALTIES,1500.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2401,"","",INTEREST EARNINGS,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2401,0101,"",INTEREST EARNINGS CAPT,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2414,"","",HYDRANT RENTAL,15367.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2650,"","",SALE OF SCRAP,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2665,"","",SALE OF EQUIPMENT,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2680,"","",INSURANCE RECOVERIES,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2690,"","",OTHER COMP FOR LOSSES,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2701,"","",REFUND PRIOR YEARS EXP,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2705,"","",DONATIONS,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2770,"","",UNCLASSIFIED-OTHER,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,2801,"","",INTERFUND REVENUE,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,4860,"","",EMERGENCY DISASTER ASSIST,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,5031,"","",INTERFUND TRANSFERS,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,5060,"","",NYS RETIRE CREDITS,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,8021,"","",APPROPRIATED FUND BALANCE,44235.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW2,8021,0002,"",APP.FUND BAL RECLASS-599,0.0,118,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,1001,"","",PROPERTY TAXES,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,1001,0005,"",EXPAND.DIST.PROPERTYTAX,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2140,"","",METERED WATER SALES,410000.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2140,0001,"",METERED WATER SALES.DISASTER,32000.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2140,0036,"",METERED WATER - WD#5.WD#5,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2142,"","",UNMETERED WATER SALES,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2144,"","",SERVICE CHARGES,8069.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2144,0101,"",METER CHARGES,9364.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2148,"","",INTEREST AND PENALTIES,1200.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2401,"","",INTEREST EARNINGS,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2414,"","",HYDRANT RENTAL,14557.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2650,"","",SALE OF SCRAP,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2665,"","",SALE OF EQUIPMENT,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2680,"","",INSURANCE RECOVERIES,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2690,"","",OTHER COMP FOR LOSSES,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2701,"","",REFUND PRIOR YEARS EXP,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2705,"","",DONATIONS,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,2770,"","",UNCLASSIFIED-OTHER,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,4960,"","",EMERGENCY DISASTER ASSIST,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,5031,"","",INTERFUND TRANSFERS,0.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW4,8021,"","",APPROPRIATED FUND BALANCE,120435.0,124,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,1001,"","",PROPERTY TAXES,0.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2140,"","",METERED WATER SALES,85000.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2140,0014,"",METERED WATER-NEW CASTLE.WA,12500.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2142,"","",UNMETERED WATER SALES,0.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2144,"","",SERVICE CHARGES,0.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2144,0101,"",METER CHARGES,2654.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2148,"","",INTEREST AND PENALTIES,400.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2401,"","",INTEREST EARNINGS,0.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2401,0101,"",INTEREST EARNINGS CAPT,0.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2414,"","",HYDRANT RENTAL,3882.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2650,"","",SALE OF SCRAP,0.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2665,"","",SALE OF EQUIPMENT,0.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2680,"","",INSURANCE RECOVERIES,0.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2690,"","",OTHER COMP FOR LOSSES,0.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2701,"","",REFUND PRIOR YEARS EXP,0.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,2770,"","",UNCLASSIFIED-OTHER,0.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,5031,"","",INTERFUND TRANSFERS,0.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW5,8021,"","",APPROPRIATED FUND BALANCE,35896.0,129,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW8,2142,"","",UNMETERED WATER SALES,63735.0,133,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW8,2144,"","",SERVICE CHARGES,1250.0,133,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW8,2144,1000,"",METER CHARGES,250.0,133,town-of-north-castle_2024_adopted_d5106cc9.pdf
+revenue,SW8,2414,"","",HYDRANT RENTALS,485.0,133,town-of-north-castle_2024_adopted_d5106cc9.pdf

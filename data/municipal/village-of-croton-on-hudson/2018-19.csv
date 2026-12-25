@@ -1,0 +1,505 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,1000,BOARD OF TRUSTEES,BOT-PERSONNEL SRVCS,12000.0,1,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1010,1100,BOARD OF TRUSTEES,BOT-PERSONNEL SRVCS PT,5400.0,1,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1010,1200,BOARD OF TRUSTEES,BOT-PERSONNEL SRVCS TAPE MEETI,3600.0,1,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1010,2020,BOARD OF TRUSTEES,BOARD OF TRUSTEEES-COMPUTERS,600.0,1,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1010,4000,BOARD OF TRUSTEES,BOT-CONTRACTUAL,4500.0,1,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1010,4200,BOARD OF TRUSTEES,BOT-SUPPLIES,1000.0,1,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1110,1000,JUSTICE COURT,JUSTICE COURT-PERSONNEL SRVCS,168519.0,2,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1110,1100,JUSTICE COURT,JUSTICE COURT-PERS SRVCS PT,50425.0,2,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1110,1200,JUSTICE COURT,JUSTICE COURT-PERS SRVCS OT,1446.0,2,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1110,2000,JUSTICE COURT,JUSTICE COURT-EQUIPMENT,0.0,2,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1110,4000,JUSTICE COURT,JUSTICE COURT-CONTRACTUAL,52279.0,2,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1110,4200,JUSTICE COURT,JUSTICE COURT-SUPPLIES,2215.0,2,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1210,1000,MAYOR,MAYOR-PERSONNEL SRVCS,5000.0,3,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1210,2000,MAYOR,MAYOR-EQUIPMENT,0.0,3,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1210,4000,MAYOR,MAYOR-CONTRACTUAL,2500.0,3,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1210,4200,MAYOR,MAYOR-SUPPLIES,400.0,3,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1230,1000,MANAGER,MANAGER-PERSONNEL SRVCS,237847.0,4,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1230,1100,MANAGER,MANAGER-PERSONNEL SRVCS PT,0.0,4,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1230,1200,MANAGER,MANAGER-PERSONNEL SRVCS OT,1000.0,4,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1230,2000,MANAGER,MANAGER-EQUIPMENT,0.0,4,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1230,4000,MANAGER,MANAGER-CONTRACTUAL,8810.0,4,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1230,4200,MANAGER,MANAGER-SUPPLIES,1000.0,4,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1230,4210,MANAGER,MANAGER-VEHICLE MAINT SUPPLIES,500.0,4,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1230,4500,MANAGER,MANAGER-TELEPHONE,756.0,4,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1230,4700,MANAGER,MUNI EXEC-AUTO ALLOWANCE,0.0,4,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1320,4000,AUDITOR,AUDITOR-CONTRACTUAL,34992.0,5,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1325,1000,TREASURER,TREASURER-PERSONNEL SRVCS,233443.0,6,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1325,1100,TREASURER,TREASURER-PERSONNEL SRVCS PT,0.0,6,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1325,1200,TREASURER,TREASURER-PERSONNEL SRVCS OT,2750.0,6,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1325,2000,TREASURER,TREASURER-EQUIPMENT,0.0,6,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1325,2020,TREASURER,TREASURER-COMPUTERS,1082.0,6,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1325,4000,TREASURER,TREASURER-CONTRACTUAL,6850.0,6,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1325,4200,TREASURER,TREASURER-SUPPLIES,3250.0,6,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1325,4500,TREASURER,TREASURER-TELEPHONE,0.0,6,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1355,1000,ASSESSOR,ASSESSOR-PERSONNEL SRVCS,9516.0,7,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1355,2000,ASSESSOR,ASSESSOR-EQUIPMENT,0.0,7,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1355,4000,ASSESSOR,ASSESSOR-CONTRACTUAL,1500.0,7,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1355,4200,ASSESSOR,ASSESSOR-SUPPLIES,100.0,7,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1362,4000,TAX ADVERTISING/EXPENSE,TAX ADVERTISING-CONTRACTUAL,350.0,8,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1410,1000,CLERK,CLERK-PERSONNEL SRVCS,106999.0,9,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1410,1100,CLERK,CLERK-PERSONNEL SRVCS PT,0.0,9,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1410,1200,CLERK,CLERK-PERSONNEL SRVCS OT,300.0,9,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1410,2000,CLERK,CLERK-EQUIPMENT,0.0,9,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1410,4000,CLERK,CLERK-CONTRACTUAL,10600.0,9,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1410,4200,CLERK,CLERK- SUPPLIES,2050.0,9,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1410,4500,CLERK,VILLAGE CLERK-TELEPHONE,650.0,9,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1420,1100,LAW,LAW-PERSONNEL SRVCS PT,27058.0,10,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1420,4000,LAW,LAW-CONTRACTUAL,114000.0,10,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1420,4010,LAW,LAW-CONTRACTUAL LEGAL,45000.0,10,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1420,4200,LAW,LAW-SUPPLIES,6000.0,10,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1440,1000,ENGINEER,ENGINEER-PERSONNEL SRVCS,413169.0,11,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1440,1100,ENGINEER,ENGINEER-PERSONNEL SRVCS PT,50444.0,11,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1440,1200,ENGINEER,ENGINEER-PERSONNEL SRVCS OT,1000.0,11,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1440,2020,ENGINEER,ENGINEER- COMPUTERS,2500.0,11,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1440,4000,ENGINEER,ENGINEER-CONTRACTUAL,13602.0,11,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1440,4200,ENGINEER,ENGINEER-SUPPLIES,5750.0,11,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1440,4210,ENGINEER,ENGINEER-VEHICLE MAINT SUPPLIE,1500.0,11,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1440,4420,ENGINEER,ENGINEER-COPIER MAINT/LEASING,4600.0,11,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1440,4500,ENGINEER,ENGINEER-TELEPHONE,2147.0,11,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1440,4710,ENGINEER,ENGINEER-VEHICLE REPAIRS,2550.0,11,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1620,1200,BUILDINGS,BUILDINGS-PERSONNEL SRVCS OT,3000.0,13,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1620,2000,BUILDINGS,BUILDINGS-EQUIPMENT,0.0,13,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1620,4000,BUILDINGS,BUILDINGS-CONTRACTUAL,65065.0,13,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1620,4200,BUILDINGS,BUILDINGS-SUPPLIES,5550.0,13,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1620,4210,BUILDINGS,BUILDINGS-VEHICLE MAINT SUPPLI,1000.0,13,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1620,4300,BUILDINGS,BUILDINGS-PROPANE,4000.0,13,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1620,4310,BUILDINGS,BUILDINGS-HEATING OIL,15000.0,13,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1620,4500,BUILDINGS,BUILDINGS-TELEPHONE,0.0,13,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1620,4600,BUILDINGS,BUILDINGS-BLDGS & GROUNDS MAIN,20000.0,13,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1620,4700,BUILDINGS,BUILDINGS-EQUIPMENT REPAIRS,2000.0,13,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1620,4710,BUILDINGS,BUILDINGS-VEHICLE REPAIRS,1000.0,13,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,1000,CENTRAL GARAGE,GARAGE-PERSONNEL SRVCS,263452.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,1200,CENTRAL GARAGE,GARAGE-PERSONNEL SRVCS OT,30000.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,2000,CENTRAL GARAGE,GARAGE-EQUIPMENT,0.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,2020,CENTRAL GARAGE,GARAGE-COMPUTERS,1300.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,4000,CENTRAL GARAGE,GARAGE-CONTRACTUAL,44210.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,4200,CENTRAL GARAGE,GARAGE-SUPPLIES,4270.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,4210,CENTRAL GARAGE,GARAGE-VEHICLE MAINT SUPPLIES,20950.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,4260,CENTRAL GARAGE,CENTRAL GARAGE-UNIFORMS,850.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,4300,CENTRAL GARAGE,GARAGE-NATURAL GAS,45000.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,4500,CENTRAL GARAGE,CENTRAL GARAGE-TELEPHONE,700.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,4600,CENTRAL GARAGE,GARAGE-BLDGS & GROUNDS MAINT,10000.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,4700,CENTRAL GARAGE,GARAGE-EQUIPMENT REPAIRS,1000.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,4710,CENTRAL GARAGE,GARAGE-VEHICLE REPAIRS,1000.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1640,4800,CENTRAL GARAGE,GARAGE-FUEL GAS & DIESEL,150000.0,14,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1650,4000,CENTRAL COMMUNICATIONS,COMM-CONTRACTUAL,57687.0,15,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1650,4400,CENTRAL COMMUNICATIONS,COMM-ENERGY ELECTRICITY,185000.0,15,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1650,4410,CENTRAL COMMUNICATIONS,COMM-POSTAGE,12031.0,15,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1650,4420,CENTRAL COMMUNICATIONS,COMM-COPIER MAINT/LEASING,9155.0,15,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1650,4500,CENTRAL COMMUNICATIONS,COMM-TELEPHONE,34786.0,15,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1680,1000,DATA PROCESSING,DATA PROCESSING-PERSONNEL SRVC,204338.0,16,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1680,1100,DATA PROCESSING,DATA PROCESSING-PERS SRVC PT,0.0,16,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1680,1200,DATA PROCESSING,DATA PROCESSING-PERS SRVC OT,800.0,16,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1680,2020,DATA PROCESSING,DATA PROCESSING-COMPUTERS,0.0,16,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1680,4000,DATA PROCESSING,DATA PROCESSING-CONTRACTUAL,43514.0,16,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1680,4200,DATA PROCESSING,DATA PROCESSING-SUPPLIES,3000.0,16,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1910,4000,INSURANCE,INSURANCE-CONTRACTUAL,307368.0,17,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1920,4000,"",MUNICIPAL DUES-CONTRACTUAL,9307.0,17,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1930,4000,"",JUDGEMENT & CLAIMS-CONTRACTUAL,2000.0,17,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1940,4000,"",PURCHASE OF LAND-CONTRACTUAL,5000.0,17,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1950,4000,TAXES & ASSESSMENTS,TAXES & ASSESSMENTS-CONTRACTUA,28990.0,17,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1960,4000,"",REFUNDS ON REAL PROP-CONTRACTU,50000.0,17,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1980,4000,MCTM TAX PAYROLL,MCTM TAX PAYROLL-CONTRACTUAL,27435.0,17,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,1990,4000,CONTINGENCY ACCOUNT,CONTINGENCY- CONTRACTUAL,288300.0,18,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,1000,POLICE DEPARTMENT,POLICE-PERSONNEL SRVCS,2637338.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,1200,POLICE DEPARTMENT,POLICE-PERSONNEL SRVCS OT,220000.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,1210,POLICE DEPARTMENT,POLICE-PERS SRVCS OT INVESTIG,35000.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,1230,POLICE DEPARTMENT,POLICE-PERS SRVCS OT OPS,45000.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,1240,POLICE DEPARTMENT,POLICE-PERS SRVCS OT DARE,15000.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,1250,POLICE DEPARTMENT,POLICE-PERS SRV OT PATROL BOAT,25000.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,1260,POLICE DEPARTMENT,POLICE-PERS SRV OT BICYCLE PAT,5000.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,2000,POLICE DEPARTMENT,POLICE-EQUIPMENT,1700.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,2020,POLICE DEPARTMENT,POLICE-COMPUTERS,2742.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,4000,POLICE DEPARTMENT,POLICE-CONTRACTUAL,49823.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,4070,POLICE DEPARTMENT,POLICE-TRAINING,7500.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,4200,POLICE DEPARTMENT,POLICE-SUPPLIES,32194.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,4210,POLICE DEPARTMENT,POLICE-VEHICLE MAINT SUPPLIES,8000.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,4260,POLICE DEPARTMENT,POLICE-UNIFORMS,40700.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,4420,POLICE DEPARTMENT,POLICE-COPIER MAINT/LEASING,2200.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,4500,POLICE DEPARTMENT,POLICE-TELEPHONE,9000.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,4710,POLICE DEPARTMENT,POLICE-VEHICLE REPAIRS,20000.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,4720,POLICE DEPARTMENT,POLICE-D.A.R.E. SUPPLIES,4253.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3120,4730,POLICE DEPARTMENT,POLICE-RADIO REPAIRS,500.0,19,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3150,4000,JAIL,JAIL-CONTRACTUAL,1000.0,20,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3189,1000,AUXILIARY POLICE & SCHOOL GUAR,AUXILIARY POLICE-PERSONNEL SRV,65484.0,20,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3189,1100,AUXILIARY POLICE & SCHOOL GUAR,AUXILIARY-PERSONNEL SRVCS PT,65600.0,20,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3189,1200,AUXILIARY POLICE & SCHOOL GUAR,AUXILIARY-PERSONNEL SRVCS OT,3000.0,20,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3189,2000,AUXILIARY POLICE & SCHOOL GUAR,AUXILIARY-EQUIPMENT,0.0,20,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3189,4200,AUXILIARY POLICE & SCHOOL GUAR,AUXILIARY-SUPPLIES,1000.0,20,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3189,4260,AUXILIARY POLICE & SCHOOL GUAR,AUXILIARY-UNIFORMS,2500.0,20,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3310,4000,TRAFFIC CONTROL,TRAFFIC-CONTRACTUAL,14000.0,21,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3310,4200,TRAFFIC CONTROL,TRAFFIC-SUPPLIES,6500.0,21,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,1100,FIRE PROTECTION,FIRE-PERSONNEL SRVCS PT,14560.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,2000,FIRE PROTECTION,FIRE-EQUIPMENT,0.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,2020,FIRE PROTECTION,FIRE-COMPUTERS,0.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4000,FIRE PROTECTION,FIRE-CONTRACTUAL,47115.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4030,FIRE PROTECTION,ADMIN AND OUTREACH,0.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4070,FIRE PROTECTION,FIRE-TRAINING,3000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4100,FIRE PROTECTION,FIRE-INSPECTION,0.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4110,FIRE PROTECTION,FIRE-PUBLIC EDUC & FIRE PREVE,0.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4200,FIRE PROTECTION,FIRE-SUPPLIES ADMINISTRATION,3400.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4201,FIRE PROTECTION,FIRE-FIRE HOSE,10000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4202,FIRE PROTECTION,FIRE-RETENTION,3000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4210,FIRE PROTECTION,FIRE-VEHICLE MAINT SUPPLIES,3000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4220,FIRE PROTECTION,FIRE-EQUIPMENT SUPPLIES,25235.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4230,FIRE PROTECTION,FIRE-FIRST AID SUPPLIES,1000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4240,FIRE PROTECTION,FIRE-VEH CLEAN SUPPL,3500.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4250,FIRE PROTECTION,FIRE-BOAT SUPPL/MAINT,5000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4260,FIRE PROTECTION,FIRE-UNIFORMS,12700.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4270,FIRE PROTECTION,FIRE-FIRE SUPPR SUPPLIES,7500.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4280,FIRE PROTECTION,FIRE-HOUSE SUPPLIES,11500.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4300,FIRE PROTECTION,FIRE-FUEL NATURAL GAS,13000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4310,FIRE PROTECTION,FIRE-HEATING OIL,5000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4500,FIRE PROTECTION,FIRE-TELEPHONE,7000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4600,FIRE PROTECTION,FIRE-BLDGS & GROUNDS MAINT,20000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4700,FIRE PROTECTION,FIRE-EQUIPMENT REPAIRS,20000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4710,FIRE PROTECTION,FIRE-VEHICLE REPAIRS,45000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,4730,FIRE PROTECTION,FIRE-RADIO REPAIRS,10000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,8000,FIRE PROTECTION,FIRE-SERVICE AWARD PROGRAM,103350.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,8030,FIRE PROTECTION,FIRE-WORKERS COMPENSATION,87200.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3410,8040,FIRE PROTECTION,FIRE-PHYSICALS/INNOCULATIONS,22000.0,22,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3510,4000,ANIMAL CONTROL,CONTROL-CONTRACTUAL,10425.0,24,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3510,4200,ANIMAL CONTROL,CONTROL-SUPPLIES,300.0,24,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3510,4210,ANIMAL CONTROL,CONTROL-VEHICLE MAINT SUPPLIES,200.0,24,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,3510,4700,ANIMAL CONTROL,CONTROL-EQUIPMENT REPAIRS,600.0,24,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4020,1000,REGISTRAR OF VITAL STATISTICS,REGISTRAR-PERSONNEL SRVCS,5100.0,25,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4020,4200,REGISTRAR OF VITAL STATISTICS,REGISTRAR-SUPPLIES,0.0,25,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4000,AMBULANCE,AMBULANCE-CONTRACTUAL,11000.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4020,AMBULANCE,AMBULANCE-FLY CAR/PAID EMT,320220.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4030,AMBULANCE,ADMIN AND OUTREACH,500.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4070,AMBULANCE,AMBULANCE-TRAINING,1250.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4100,AMBULANCE,AMBULANCE-INSPECTION,6000.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4110,AMBULANCE,AMBULANCE-PUBLIC EDUCATN/PREV,500.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4200,AMBULANCE,AMBULANCE-SUPPLIES,500.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4210,AMBULANCE,AMBULANCE-VEHICLE MAINTSUPPLIE,2000.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4220,AMBULANCE,AMBULANCE-EQUIPMENT SUPPLIES,5000.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4230,AMBULANCE,AMBULANCE-FIRST AID SUPPLIES,8000.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4260,AMBULANCE,AMBULANCE-UNIFORMS,5000.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4300,AMBULANCE,EMS-PROPANE,350.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4310,AMBULANCE,AMBULANCE-HEATING OIL,1500.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4500,AMBULANCE,AMBULANCE-TELEPHONE,3290.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4600,AMBULANCE,AMBULANCE-BLDGS & GRNDS MAINT,2500.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4700,AMBULANCE,AMBULANCE-EQUIPMENT REPAIRS,1000.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4710,AMBULANCE,AMBULANCE-VEHICLE REPAIRS,3000.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,4730,AMBULANCE,EMS-RADIO REPAIRS,1250.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,8030,AMBULANCE,AMBULANCE-WORKERS COMPENSATN,12400.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,4540,8040,AMBULANCE,AMBULANCE-PHYSICALS/INNOCTNS,1500.0,27,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5010,1000,ADMINISTRATION,DPW ADM-PERSONNEL SRVCS,542562.0,28,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5010,1100,ADMINISTRATION,DPW ADM-PERSONNEL SRVCS PT,3000.0,28,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5010,1200,ADMINISTRATION,DPW ADM-PERSONNEL SRVCS OT,10000.0,28,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5010,2020,ADMINISTRATION,DPW ADM-COMPUTERS,1000.0,28,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5010,4000,ADMINISTRATION,DPW ADM-CONTRACTUAL,14475.0,28,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5010,4200,ADMINISTRATION,DPW ADM-SUPPLIES,4000.0,28,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5010,4210,ADMINISTRATION,DPW ADM-VEHICLE MAINT SUPPLIES,1000.0,28,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5010,4420,ADMINISTRATION,DPW ADM-COPIER MAINT/LEASING,3000.0,28,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5010,4500,ADMINISTRATION,DPW ADM-TELEPHONE,6203.0,28,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5010,4710,ADMINISTRATION,DPW ADM-VEHICLE REPAIRS,500.0,28,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5010,4730,ADMINISTRATION,DPW ADM-RADIO REPAIRS,750.0,28,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5110,1000,STREET MAINT.,ST MAINT-PERSONNEL SRVCS,1454896.0,29,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5110,1100,STREET MAINT.,ST MAINT-PERSONNEL SRVCS PT,14000.0,29,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5110,1200,STREET MAINT.,ST MAINT-PERSONNEL SRVCS OT,10000.0,29,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5110,4000,STREET MAINT.,ST MAINT-CONTRACTUAL,24350.0,29,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5110,4200,STREET MAINT.,ST MAINT-SUPPLIES,26300.0,29,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5110,4210,STREET MAINT.,ST MAINT-VEHICLE MAINT SUPPLIE,17000.0,29,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5110,4500,STREET MAINT.,ST MAINT - TELEPHONES,651.0,29,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5110,4700,STREET MAINT.,ST MAINT-EQUIPMENT REPAIRS,30000.0,29,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5110,4710,STREET MAINT.,ST MAINT-VEHICLE REPAIRS,4700.0,29,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5140,1100,BRUSH & WEEDS,BRUSH-PERSONNEL SRVCS PT,30000.0,30,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5140,4200,BRUSH & WEEDS,BRUSH-SUPPLIES,700.0,30,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5140,4210,BRUSH & WEEDS,BRUSH-VEHICLE MAINT SUPPLIES,1300.0,30,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5140,4700,BRUSH & WEEDS,BRUSH-EQUIPMENT REPAIRS,2700.0,30,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5142,1200,SNOW REMOVAL,SNOW- PERSONNEL SRVCS OT,60000.0,31,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5142,2000,SNOW REMOVAL,SNOW-EQUIPMENT,2000.0,31,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5142,4000,SNOW REMOVAL,SNOW-CONTRACTUAL,6900.0,31,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5142,4200,SNOW REMOVAL,SNOW-SUPPLIES,130000.0,31,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5142,4210,SNOW REMOVAL,SNOW-VEHICLE MAINT SUPPLIES,6000.0,31,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5142,4710,SNOW REMOVAL,SNOW-VEHICLE REPAIRS,15000.0,31,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5182,2000,STREET LIGHTING,LIGHT-EQUIPMENT,5000.0,32,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5182,4000,STREET LIGHTING,LIGHT-CONTRACTUAL,2500.0,32,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5182,4200,STREET LIGHTING,LIGHT-SUPPLIES,3000.0,32,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5650,1000,OFF STREET PARKING,PARKING-PERSONNEL SRVCS,134323.0,34,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5650,1100,OFF STREET PARKING,PARKING-PERSONNEL SRVCS PT,113000.0,34,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5650,1200,OFF STREET PARKING,PARKING-PERSONNEL SRVCS OT,20000.0,34,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5650,2020,OFF STREET PARKING,PARKING-COMPUTERS,6000.0,34,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5650,4000,OFF STREET PARKING,PARKING-CONTRACTUAL,64623.0,34,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5650,4200,OFF STREET PARKING,PARKING-SUPPLIES,9500.0,34,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5650,4210,OFF STREET PARKING,PARKING-VEHICLE MAINT SUPPLIES,1500.0,34,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5650,4260,OFF STREET PARKING,PARKING-UNIFORMS,1500.0,34,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5650,4500,OFF STREET PARKING,PARKING-TELEPHONE,4350.0,34,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5650,4600,OFF STREET PARKING,PARKING-BLDGS&GROUNDS MAINT,1000.0,34,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5650,4700,OFF STREET PARKING,PARKING-EQUIPMENT REPAIRS,1000.0,34,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,5650,4710,OFF STREET PARKING,PARKING-VEHICLE REPAIRS,1500.0,34,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,6410,1100,PUBLICITY & ECONOMIC DEVELOPME,PUBLICITY-PERSONNEL SRVCS PT,33385.0,35,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,6410,2020,PUBLICITY & ECONOMIC DEVELOPME,PUBLICITY-COMPUTERS,2000.0,35,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,6410,4000,PUBLICITY & ECONOMIC DEVELOPME,PUBLICITY-CONTRACTUAL,33828.0,35,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,6410,4200,PUBLICITY & ECONOMIC DEVELOPME,PUBLICITY-SUPPLIES,500.0,35,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7020,1000,RECREATION,REC-PERSONNEL SRVCS,157376.0,36,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7020,1100,RECREATION,REC-PERSONNEL SRVCS PT,15000.0,36,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7020,1200,RECREATION,REC-PERSONNEL SRVCS OT,7000.0,36,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7020,4000,RECREATION,REC-CONTRACTUAL,8965.0,36,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7020,4200,RECREATION,REC-SUPPLIES,3000.0,36,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7020,4420,RECREATION,REC-COPIER MAINT/LEASING,4200.0,36,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7020,4500,RECREATION,REC-TELEPHONE,936.0,36,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7140,1100,PLAYGROUNDS & RECREATION CENTE,COM REC-PERSONNEL SRVCS PT,98600.0,37,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7140,1200,PLAYGROUNDS & RECREATION CENTE,COM REC-PERSONNEL SRVCS OT,41300.0,37,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7140,4000,PLAYGROUNDS & RECREATION CENTE,COM REC-CONTRACTUAL,128070.0,37,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7140,4140,PLAYGROUNDS & RECREATION CENTE,COM REC-PLAYGROUND EQUIP & GRN,40775.0,37,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7140,4200,PLAYGROUNDS & RECREATION CENTE,COM REC-SUPPLIES,23550.0,37,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7140,4210,PLAYGROUNDS & RECREATION CENTE,COM REC-VEHICLE MAINT SUPPLIES,2000.0,37,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7140,4300,PLAYGROUNDS & RECREATION CENTE,COM REC-FUEL,2000.0,37,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7140,4700,PLAYGROUNDS & RECREATION CENTE,COM REC-EQUIPMENT REPAIRS,6500.0,37,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7140,4710,PLAYGROUNDS & RECREATION CENTE,COM REC-VEHICLE REPAIRS,5500.0,37,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7180,1100,SPECIAL REC FACILITIES,SPEC REC-PERSONNEL SRVCS PT,83400.0,38,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7180,4000,SPECIAL REC FACILITIES,SPEC REC-CONTRACTUAL,2050.0,38,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7180,4200,SPECIAL REC FACILITIES,SPEC REC-SUPPLIES,6500.0,38,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7180,4700,SPECIAL REC FACILITIES,SPEC REC-EQUIPMENT REPAIRS,4350.0,38,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7310,1100,YOUTH PROGRAMS,YOUTH-PERSONNEL SRVCS PT,101000.0,39,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7310,4000,YOUTH PROGRAMS,YOUTH-CONTRACTUAL,19000.0,39,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7310,4200,YOUTH PROGRAMS,YOUTH-SUPPLIES,6975.0,39,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7510,4000,HISTORIAN,HISTORIAN-CONTRACTUAL,3000.0,40,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7510,4200,HISTORIAN,HISTORIAN-SUPPLIES,4000.0,40,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7550,1200,CELEBRATIONS,CELEBRATIONS-PERS SRVCS OT,21500.0,41,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7550,4000,CELEBRATIONS,CELEBRATIONS-CONTRACTUAL,7500.0,41,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7550,4200,CELEBRATIONS,CELEBRATIONS-SUPPLIES,1000.0,41,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7610,1100,PROGRAMS FOR THE AGING,SENIORS-PERSONNEL SRVCS PT,49065.0,42,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7610,4000,PROGRAMS FOR THE AGING,SENIORS-CONTRACTUAL,18305.0,42,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,7610,4200,PROGRAMS FOR THE AGING,SENIORS-SUPPLIES,4100.0,42,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8010,1100,ZONING BOARD,ZONING-PERSONNEL SRVCS PT,2475.0,43,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8010,4000,ZONING BOARD,ZONING-CONTRACTUAL,975.0,43,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8010,4200,ZONING BOARD,ZONING-SUPPLIES,200.0,43,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8020,1100,PLANNING BOARD,PLANNING-PERSONNEL SRVCS PT,7700.0,43,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8020,4000,PLANNING BOARD,PLANNING-CONTRACTUAL,10875.0,43,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8020,4200,PLANNING BOARD,PLANNING-SUPPLIES,200.0,43,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8090,1200,RECYCLING,RECYCLING-PERSONNEL SRVCS OT,95000.0,44,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8090,4000,RECYCLING,RECYCLING-CONTRACTUAL,10000.0,44,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8090,4150,RECYCLING,RECYCLING-DISPOSAL FEES,35000.0,44,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8090,4200,RECYCLING,RECYCLING-SUPPLIES,7000.0,44,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8090,4210,RECYCLING,RECYCLING-VEHICLE MAINT SUPPLI,3950.0,44,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8090,4710,RECYCLING,RECYCLING-VEHICLE REPAIRS,6000.0,44,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8140,1200,STORM SEWERS,STORM SEWR-PERS SRVCS OT,500.0,45,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8140,4000,STORM SEWERS,STORM SEWR-CONTRACTUAL,8000.0,45,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8140,4200,STORM SEWERS,STORM SEWR-SUPPLIES,8000.0,45,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8140,4210,STORM SEWERS,STORM SEWR-VEH MAINT SUPPLIES,2000.0,45,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8140,4710,STORM SEWERS,STORM SEWR-VEHICLE REPAIRS,3500.0,45,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8160,1200,REFUSE COLLECTION & DISPOSAL,REFUSE-PERSONNEL SRVCS OT,1000.0,46,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8160,4000,REFUSE COLLECTION & DISPOSAL,REFUSE-CONTRACTUAL,1000.0,46,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8160,4150,REFUSE COLLECTION & DISPOSAL,REFUSE-DISPOSAL FEES,100000.0,46,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8160,4200,REFUSE COLLECTION & DISPOSAL,REFUSE-SUPPLIES,5000.0,46,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8160,4210,REFUSE COLLECTION & DISPOSAL,REFUSE-VEHICLE MAINT SUPPLIES,14000.0,46,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8160,4700,REFUSE COLLECTION & DISPOSAL,REFUSE-EQUIPMENT REPAIRS,5000.0,46,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8160,4710,REFUSE COLLECTION & DISPOSAL,REFUSE-VEHICLE REPAIRS,15000.0,46,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8170,4210,STREET CLEANING,ST CLEAN-VEHICLE MAINT SUPPLIE,3500.0,47,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8170,4700,STREET CLEANING,ST CLEANING-EQUIPMENT REPAIRS,3500.0,47,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8510,1100,COMMUNITY BEAUTIFICATION,BEAUTIFICATION-PERS SRVCS PT,16000.0,48,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8510,1200,COMMUNITY BEAUTIFICATION,BEAUTIFICATION-PERS SRVCS OT,6000.0,48,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8510,4200,COMMUNITY BEAUTIFICATION,BEAUTIFICATION-SUPPLIES,15000.0,48,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8560,1200,SHADE TREE,SHADE TREES-PERS SRVCS OT,2500.0,49,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8560,4000,SHADE TREE,SHADE TREES-CONTRACTUAL,45000.0,49,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8560,4200,SHADE TREE,SHADE TREES-SUPPLIES,1000.0,49,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8560,4210,SHADE TREE,SHADE TREES-VEHICLE MAINT SUPP,1000.0,49,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8560,4700,SHADE TREE,SHADE TREES-EQUIPMENT REPAIRS,1000.0,49,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8710,4200,CONSERVATION,CONSERVATION-SUPPLIES,6000.0,50,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8760,4200,EMERGENCY DISASTER WORK,EMERGENCY DISASTER-SUPPLIES,100.0,51,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8760,4500,EMERGENCY DISASTER WORK,EMERGENCY DISASTER-TELEPHONE,500.0,51,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8790,1100,NATURAL RESOURCES/WATER,NAT RESOURCES-PERS SRVCS PT,3500.0,52,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8790,4000,NATURAL RESOURCES/WATER,NAT RESOURCES-CONTRACTUAL,225.0,52,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,8790,4200,NATURAL RESOURCES/WATER,NAT RESOURCES-SUPPLIES,100.0,52,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9010,8000,NYS EMPLOYEE RETIREMENT SYSTEM,NYS ERS-UNDISTRIBUTED,675016.0,53,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9015,8000,"",NYS PRS-UNDISTRIBUTED,694074.0,53,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9030,8000,SOCIAL SECURITY,SOCIAL SECURITY-UNDISTRIBUTED,476305.0,53,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9031,8000,MEDICARE,MEDICARE-UNDISTRIBUTED,115822.0,53,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9040,8000,WORKER'S COMPENSATION,WORKERS COMP-UNDISTRIBUTED,383250.0,53,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9045,8000,"",LIFE INSURANCE-UNDISTRIBUTED,8692.0,53,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9050,8000,"",UNEMPLOYMENT-UNDISTRIBUTED,9500.0,53,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9060,8010,"",INSURANCE-HOSPITAL/MEDICAL INS,2166747.0,53,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9060,8020,"",INSURANCE-DENTAL INSURANCE,105241.0,53,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9060,8030,"",INSURANCE-MEDICARE REIMBURSE,79564.0,53,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9060,8040,"",PHYSICALS/INNOCULATIONS,2000.0,53,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9730,6000,BOND ANTICIPATION NOTES,BAN-PRINCIPAL,244273.0,54,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9730,7000,BOND ANTICIPATION NOTES,BAN-INTERST,7693.0,54,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,A,9901,9050,TRANSFER TO OTHER FUNDS,TRANSFER TO DEBT SERVICE FUND,2417532.0,55,village-of-croton-on-hudson_2018-19_adopted_ea7166ad.pdf
+expense,F,1320,4000,AUDITOR,AUDITOR-CONTRACTUAL,7873.0,1,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,1650,4000,CENTRAL COMMUNICATIONS,COMM -CONTRACTUAL,19091.0,1,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,1650,4400,CENTRAL COMMUNICATIONS,COMM-ENERGY ELECTRICITY,145000.0,1,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,1650,4410,CENTRAL COMMUNICATIONS,COMM-POSTAGE,5894.0,1,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,1650,4420,CENTRAL COMMUNICATIONS,COMM-COPIER MAINT/LEASING,2060.0,1,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,1650,4500,CENTRAL COMMUNICATIONS,COMM-TELEPHONE,7827.0,1,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,1910,4000,INSURANCE,INSURANCE-CONTRACTUAL,99909.0,2,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,1950,4000,TAXES & ASSESSMENTS,TAXES & ASSESSMENTS-CONTRACTUA,9444.0,2,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,1980,4000,MCTM TAX PAYROLL,MCTM TAX PAYROLL-CONTRACTUAL,1921.0,2,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,1990,4000,CONTINGENCY ACCOUNT,CONTINGENCY-CONTRACTUAL,90000.0,3,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8310,1000,WATER ADMINISTRATION,WTR ADM-PERSONNEL SRVCS,74171.0,4,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8310,1200,WATER ADMINISTRATION,WTR ADM-PERSONNEL SRVCS OT,500.0,4,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8310,4000,WATER ADMINISTRATION,WTR ADM-CONTRACTUAL,9400.0,4,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8310,4200,WATER ADMINISTRATION,WTR ADM-SUPPLIES,3000.0,4,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8310,4300,WATER ADMINISTRATION,WTR ADM-NATURAL GAS,0.0,4,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8310,9010,WATER ADMINISTRATION,TRANSFER TO GENERAL FUND,490000.0,4,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8320,1000,SOURCE OF SUPPLY,SUPPLY-PERSONNEL SRVCS,40000.0,5,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8320,1200,SOURCE OF SUPPLY,SUPPLY-PERSONNEL SRVCS OT,40000.0,5,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8320,4000,SOURCE OF SUPPLY,SUPPLY-CONTRACTUAL,66310.0,5,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8320,4200,SOURCE OF SUPPLY,SUPPLY-SUPPLIES,520.0,5,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8320,4300,SOURCE OF SUPPLY,SUPPLY-NATURAL GAS,13500.0,5,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8320,4500,SOURCE OF SUPPLY,SUPPLY-TELEPHONE,1200.0,5,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8320,4600,SOURCE OF SUPPLY,SUPPLY-BUILDINGS & GROUNDS MAI,2800.0,5,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8320,4700,SOURCE OF SUPPLY,SUPPLY-EQUIPMENT REPAIRS,10000.0,5,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8340,1000,TRANSMISSION & DISTRIBUTION,DISTRIB-PERSONNEL SRVCS,342467.0,6,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8340,1100,TRANSMISSION & DISTRIBUTION,DISTRIB-PERSONNEL SRVCS PT,6000.0,6,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8340,1200,TRANSMISSION & DISTRIBUTION,DISTRIB-PERSONNEL SRVCS OT,65000.0,6,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8340,4000,TRANSMISSION & DISTRIBUTION,DISTRIB-CONTRACTUAL,66500.0,6,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8340,4120,TRANSMISSION & DISTRIBUTION,DISTRIB-RENTAL OF EQUIPMENT,1000.0,6,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8340,4170,TRANSMISSION & DISTRIBUTION,DISTRIB-PAVEMENT REPLACEMENT,10000.0,6,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8340,4200,TRANSMISSION & DISTRIBUTION,DISTRIB- SUPPLIES,30700.0,6,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8340,4210,TRANSMISSION & DISTRIBUTION,DISTRIB-VEHICLE MAINT SUPPLIES,1000.0,6,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8340,4700,TRANSMISSION & DISTRIBUTION,DISTRIB-EQUIPMENT REPAIRS,10000.0,6,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,8340,4710,TRANSMISSION & DISTRIBUTION,DISTRIB-VEHICLE REPAIRS,3800.0,6,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,9010,8000,NYS EMPLOYEE RETIREMENT SYSTEM,NYS ERS-UNDISTRIBUTED,106716.0,7,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,9030,8000,SOCIAL SECURITY,SOCIAL SECURITY-UNDISTRIBUTED,35194.0,7,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,9031,8000,MEDICARE,MEDICARE-UNDISTRIBUTED,8231.0,7,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,9040,8000,WORKER'S COMPENSATION,WORKERS COMP-UNDISTRIBUTED,63520.0,7,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,9045,8000,"",LIFE INSURANCE-UNDISTRIBUTED,624.0,7,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,9060,8010,"",INSURANCE-HOSPITAL/MEDICAL INS,107537.0,7,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,9060,8020,"",INSURANCE-DENTAL INSURANCE,5373.0,7,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,9060,8030,"",INSURANCE-MEDICARE REIMBURSEME,4812.0,7,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,F,9901,9050,TRANSFER TO OTHER FUNDS,TRANSFER TO DEBT SERVICE FUND,1033865.0,9,village-of-croton-on-hudson_2018-19_adopted_35a4821c.pdf
+expense,G,1320,4000,AUDITOR,AUDITOR-CONTRACTUAL,875.0,1,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,1650,4000,CENTRAL COMMUNICATIONS,CENTRAL COMM-CONTRACTUAL,2121.0,1,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,1650,4400,CENTRAL COMMUNICATIONS,ENERGY-ELECTRICITY,12000.0,1,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,1650,4420,CENTRAL COMMUNICATIONS,COPIER MAINTENANCE & LEASING,229.0,1,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,1650,4500,CENTRAL COMMUNICATIONS,CENTRAL COMM-TELEPHONE,870.0,1,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,1910,4000,INSURANCE,INSURANCE-CONTRACTUAL,6900.0,2,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,1950,4000,TAXES & ASSESSMENTS,TAXES & ASSESSMENT-CONTRACTUAL,5014.0,2,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,1980,4000,MCTM TAX PAYROLL,MCTM TAX PAYROLL-CONTRACTUAL,34.0,2,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,1990,4000,CONTINGENCY ACCOUNT,CONTINGENCY-CONTRACTUAL,100000.0,3,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,8120,1200,SANITARY SEWERS,SEWER-PERSONAL SERVICES OT,10000.0,4,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,8120,2000,SANITARY SEWERS,SEWER-EQUIPMENT,10000.0,4,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,8120,4000,SANITARY SEWERS,SEWER-CONTRACTUAL,72000.0,4,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,8120,4200,SANITARY SEWERS,SEWER-SUPPLIES,10500.0,4,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,8120,4210,SANITARY SEWERS,SEWER-VEHICLE MAINT SUPPLIES,1000.0,4,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,8120,4300,SANITARY SEWERS,SEWER-NATURAL GAS,1500.0,4,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,8120,4500,SANITARY SEWERS,SEWER-TELEPHONE,0.0,4,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,8120,4700,SANITARY SEWERS,SEWER-EQUIPMENT REPAIRS,10000.0,4,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,8120,4710,SANITARY SEWERS,SEWER-VEHICLE REPAIRS,1000.0,4,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,9010,8000,NYS EMPLOYEE RETIREMENT SYSTEM,NYS ERS-UNDISTRIBUTED,1880.0,5,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,9030,8000,SOCIAL SECURITY,SOCIAL SECURITY-UNDISTRIBUTED,620.0,5,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,9031,8000,MEDICARE,MEDICARE-UNDISTRIBUTED,145.0,5,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,9040,8000,WORKER'S COMPENSATION,WORKERS COMP-UNDISTRIBUTED,795.0,5,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+expense,G,9901,9050,TRANSFER TO OTHER FUNDS,TRANSFER TO DEBT SERVICE FUND,111532.0,6,village-of-croton-on-hudson_2018-19_adopted_a2bf11d7.pdf
+revenue,A,1000,1081,"",OTHER PYMTS IN LIEU OF TAXES,1.0,1,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,1090,"",INTEREST & PENALTY,40000.0,2,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,1120,"",WESTCHESTER COUNTY SALES TAX,1155000.0,2,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,1130,"",UTILITIES GROSS RECEIPTS TAX,110000.0,2,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,1170,"",FRANCHISE CABLE TV,150000.0,2,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,1171,"",PEG PAYMENT PUBLIC ACCESS,0.0,2,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1362,1235,TAX ADVERTISING/EXPENSE,CHARGES FOR TAX ADVERTISING &,800.0,3,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1410,1255,CLERK,CLERK FEES,1000.0,3,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1440,1255,ENGINEER,CLERK FEES,0.0,3,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,5650,1255,OFF STREET PARKING,CLERK FEES,0.0,3,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,7020,1255,RECREATION,CLERK FEES,0.0,3,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,1520,POLICE DEPARTMENT,POLICE FEES,5000.0,3,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1110,1550,JUSTICE COURT,DOG CONTROL FEES- IMPOUNDS,0.0,3,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,4020,1603,REGISTRAR OF VITAL STATISTICS,REGISTRAR FEES,5100.0,3,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,4540,1640,AMBULANCE,AMBULANCE CHARGES,220000.0,3,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,5110,1710,STREET MAINT.,PUBLIC WORKS CHARGES,0.0,3,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,5650,1720,OFF STREET PARKING,PARKING LOT PERMITS,1935000.0,4,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1410,1730,CLERK,PARKING LOT DAILY,0.0,4,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,5650,1730,OFF STREET PARKING,PARKING LOT DAILY,1750000.0,4,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,5650,1740,OFF STREET PARKING,PARKING METERS,500.0,4,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,7020,2001,RECREATION,PARK & RECREATION FEES,205000.0,5,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,7310,2001,YOUTH PROGRAMS,PARK & RECREATION FEES,0.0,5,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,7180,2025,SPECIAL REC FACILITIES,BEACH & POOL CHARGES,37000.0,5,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,7180,2040,SPECIAL REC FACILITIES,MARINA & DOCKS,16000.0,5,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,8010,2110,ZONING BOARD,ZONING FEES,4000.0,6,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,8020,2115,PLANNING BOARD,PLANNING BOARD FEES,4000.0,6,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,8160,2130,REFUSE COLLECTION & DISPOSAL,COMMERCIAL REFUSE,50000.0,6,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,2260,POLICE DEPARTMENT,PRISONER TRANSPORT,0.0,7,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,2261,POLICE DEPARTMENT,SPEED/SEATBELT/SCHOOLBUS,0.0,7,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3410,2262,FIRE PROTECTION,FIRE PROTECTION SERVICES,283251.0,7,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,5110,2263,STREET MAINT.,TOWN OF OSSINING WALKWAY,2829.0,7,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3410,2286,FIRE PROTECTION,AMBULANCE SERVICES,0.0,7,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,4540,2286,AMBULANCE,AMBULANCE SERVICES,66043.0,7,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,5142,2302,SNOW REMOVAL,INTERGOVERNMENT - SNOW REMOVA,913.0,8,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2388,"",ETPA,0.0,8,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,2389,POLICE DEPARTMENT,WESTCHESTER COUNTY,0.0,8,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2401,"",INTEREST & EARNINGS,20000.0,9,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2410,"",RENTAL OF REAL PROPERTY,85000.0,9,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,7180,2411,SPECIAL REC FACILITIES,RENTAL- CROTON SAILING SCHOOL,17500.0,9,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2412,"",RENTAL- YACHT CLUB,20000.0,9,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2450,"",COMMISSIONS,0.0,9,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1410,2530,CLERK,GAMES OF CHANCE LICENSES,0.0,10,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3510,2544,ANIMAL CONTROL,DOG LICENSES,3500.0,10,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1440,2550,ENGINEER,PUBLIC SAFETY PERMITS,16500.0,10,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1440,2555,ENGINEER,BUILDING PERMITS,85000.0,10,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1440,2565,ENGINEER,PLUMBING PERMITS,7000.0,10,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1410,2590,CLERK,PERMITS,1000.0,10,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1440,2590,ENGINEER,PERMITS,45000.0,10,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3510,2590,ANIMAL CONTROL,PERMITS,0.0,10,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,5650,2590,OFF STREET PARKING,PERMITS,4000.0,10,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2610,"",FINES & FORFEITED BAIL,0.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1110,2610,JUSTICE COURT,FINES & FORFEITED BAIL,300000.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,2611,POLICE DEPARTMENT,FINES & PENALTIES - DOG,0.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3510,2611,ANIMAL CONTROL,FINES & PENALTIES - DOG,0.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1410,2612,CLERK,ALARM SYSTEM FINES,1500.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2620,"",FORFEITURE OF DEPOSITS,0.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,2620,POLICE DEPARTMENT,FORFEITURE OF DEPOSITS,0.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,8090,2650,RECYCLING,SALES OF SCRAP & EXCESS MATERIAL,0.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,8090,2651,RECYCLING,RECYCLING REIMBURSEMENT,0.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1410,2655,CLERK,MINOR SALES,0.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1440,2655,ENGINEER,MINOR SALES,16000.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3410,2655,FIRE PROTECTION,MINOR SALES,0.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,6410,2655,PUBLICITY & ECONOMIC DEVELOPME,MINOR SALES,0.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2665,"",SALES OF EQUIPMENT,0.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2680,"",INSURANCE RECOVERIES,0.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2690,"",OTHER COMPENSATION FOR LOSS,6500.0,11,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2701,"",REFUNDS OF PRIOR YEAR EXPENSES,0.0,12,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2705,"",GIFTS & DONATIONS,0.0,12,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,2705,POLICE DEPARTMENT,GIFTS & DONATIONS,0.0,12,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,8510,2705,COMMUNITY BEAUTIFICATION,GIFTS & DONATIONS,0.0,12,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2710,"",PREMIUM ON OBLIGATIONS,0.0,12,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2770,"",OTHER UNCLASSIFIED,0.0,12,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2802,"",TRANSFER FROM WATER FUND,490000.0,13,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,2806,"",TRANSFER FROM SEWER FUND,0.0,13,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,3001,"",PER CAPITA REVENUE SHARING,45347.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,3005,"",MORTGAGE TAX,110000.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,3040,"",REAL PROPERTY TAX ADMINISTRATION,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1460,3060,RECORDS MANAGEMENT,RECORDS MANAGEMENT,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,3089,"",STATE AID,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1110,3089,JUSTICE COURT,STATE AID,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,5142,3089,SNOW REMOVAL,STATE AID,37000.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3645,3306,"",STATE AID- HOMELAND SECURITY,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,3315,POLICE DEPARTMENT,NAVIGATION LAW ENFORCEMENT,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3410,3387,FIRE PROTECTION,FIRE GRANT,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1110,3389,JUSTICE COURT,CRIMINAL JUSTICE,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,3389,POLICE DEPARTMENT,CRIMINAL JUSTICE,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,3489,"",CLEAN WATER/AIR BOND ACT,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,3597,"",STATE AID- CHIPS,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,7020,3820,RECREATION,DIVISION OF YOUTH- RECREATION,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,3821,POLICE DEPARTMENT,DIVISION OF YOUTH - POLICE,0.0,14,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1650,3910,CENTRAL COMMUNICATIONS,STATE AID CONSERVATION PROGRAM,0.0,15,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,3960,"",STATE EMERGENCY DISASTER- SEMA,0.0,15,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,8090,3960,RECYCLING,STATE EMERGENCY DISASTER- SEMA,0.0,15,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1440,3995,ENGINEER,CODE ENFORCEMENT,0.0,15,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,4320,POLICE DEPARTMENT,CRIME CONTROL,0.0,15,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,4321,POLICE DEPARTMENT,VEST PARTNERSHIP,0.0,15,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3120,4322,POLICE DEPARTMENT,SELECTIVE ENFORCEMENT,0.0,15,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,3410,4389,FIRE PROTECTION,HOMELAND GRANT- FIRE EQUIP,0.0,15,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1650,4641,CENTRAL COMMUNICATIONS,FEDERAL AID HOME ENERGY ASSIST,0.0,15,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,4960,"",FEDERAL EMERGENCY DISASTER FEMA,0.0,15,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,4050,4997,PUBLIC HEALTH,FEDERAL AID,0.0,15,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,5032,"",TRANSFER FROM WATER FUND,0.0,16,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,5033,"",TRANSFER FROM CAPITAL FUND,0.0,16,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,5035,"",TRANSFER FROM DEBT SERVICE,372386.0,16,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,5036,"",TRANSFER FROM SEWER FUND,0.0,16,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,1000,5037,"",TRANSFER FROM TRUST FUND,0.0,16,village-of-croton-on-hudson_2018-19_adopted_96799f1f.pdf
+revenue,A,0599,"","",Appropriated fund balance,102000.0,1,village-of-croton-on-hudson_2018-19_adopted_818178ad.pdf
+revenue,A,1000,1001,"",Supplemental tax bills,11161.0,1,village-of-croton-on-hudson_2018-19_adopted_818178ad.pdf
+revenue,A,1000,1001,"",Total tax levy,11561276.0,1,village-of-croton-on-hudson_2018-19_adopted_818178ad.pdf
+revenue,F,1000,1255,"",CLERK FEES,25000.0,1,village-of-croton-on-hudson_2018-19_adopted_9e66272b.pdf
+revenue,F,1000,2140,"",METERED WATER SALES,2987759.0,1,village-of-croton-on-hudson_2018-19_adopted_9e66272b.pdf
+revenue,F,1000,2144,"",WATER SERVICE CHARGES,10000.0,1,village-of-croton-on-hudson_2018-19_adopted_9e66272b.pdf
+revenue,F,1000,2148,"",INTEREST & PENALTIES,20000.0,1,village-of-croton-on-hudson_2018-19_adopted_9e66272b.pdf
+revenue,G,1000,2120,"",SEWER RENTS,356015.0,1,village-of-croton-on-hudson_2018-19_adopted_cb93e22e.pdf
+revenue,G,1000,2122,"",SEWER CONNECTION CHARGES,2000.0,1,village-of-croton-on-hudson_2018-19_adopted_cb93e22e.pdf
+revenue,G,1000,2128,"",INTEREST & PENALTIES SEWER,1000.0,1,village-of-croton-on-hudson_2018-19_adopted_cb93e22e.pdf
+revenue,G,1000,5031,"",TRANSFER FROM GENERAL FUND,0.0,1,village-of-croton-on-hudson_2018-19_adopted_cb93e22e.pdf

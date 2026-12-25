@@ -1,0 +1,638 @@
+side,fund,function,object,department,description,amount,page,file
+expense,010,1010,0101,TOWN BOARD,PERS SVCE-REGULAR..,45342.0,5,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1010,0405,TOWN BOARD,CONFERENCE..,500.0,5,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0101,TOWN JUSTICE,PERS SVCE-REGULAR..,381596.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0104,TOWN JUSTICE,HEALTH INS. STIPEND..,1500.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0105,TOWN JUSTICE,PERS SVCE-OVERTIME..,8500.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0106,TOWN JUSTICE,LONGEVITY..,2125.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0109,TOWN JUSTICE,SICK INCENTIVE-P/R,3000.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0110,TOWN JUSTICE,PART TIME..,14858.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0201,TOWN JUSTICE,EQUIPMENT..,300.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0401,TOWN JUSTICE,SUPPLIES..,5000.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0405,TOWN JUSTICE,CONFERENCE..,300.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0408,TOWN JUSTICE,BOOKS..,300.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0414,TOWN JUSTICE,CONTRACTUAL STENO..,6000.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0416,TOWN JUSTICE,UNIFORMS..,500.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0419,TOWN JUSTICE,MAINT./REPAIR,6200.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0424,TOWN JUSTICE,CONSULTANT/COMPUTER..,2180.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0428,TOWN JUSTICE,DUES..,800.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0436,TOWN JUSTICE,POSTAGE..,5000.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0454,TOWN JUSTICE,COURT SECURITY,20000.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1110,0455,TOWN JUSTICE,TRANSLATOR,5000.0,6,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1130,0101,TRAFFIC VIOLATIONS BUREAU,PERS SVCE-REGULAR,38844.0,8,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1130,0105,TRAFFIC VIOLATIONS BUREAU,PERS SVCE-OVERTIME,6500.0,8,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1130,0106,TRAFFIC VIOLATIONS BUREAU,LONGEVITY,0.0,8,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1130,0109,TRAFFIC VIOLATIONS BUREAU,SICK INCENTIVE-P/R,1000.0,8,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1130,0110,TRAFFIC VIOLATIONS BUREAU,PART TIME,10609.0,8,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1130,0400,TRAFFIC VIOLATIONS BUREAU,CONTRACTUAL,60000.0,8,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1130,0401,TRAFFIC VIOLATIONS BUREAU,SUPPLIES,650.0,8,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1130,0402,TRAFFIC VIOLATIONS BUREAU,PRINTING AND POSTAGE,2000.0,8,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1130,0406,TRAFFIC VIOLATIONS BUREAU,TELEPHONE,0.0,8,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1130,0419,TRAFFIC VIOLATIONS BUREAU,MAINT./REPAIR,250.0,8,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1130,0454,TRAFFIC VIOLATIONS BUREAU,COURT SECURITY,5000.0,8,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1130,0455,TRAFFIC VIOLATIONS BUREAU,TRANSLATOR,1000.0,8,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1220,0101,SUPERVISOR,PERS SVCE-REGULAR..,117995.0,9,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1220,0106,SUPERVISOR,LONGEVITY..,575.0,9,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1220,0110,SUPERVISOR,PART TIME..,13338.0,9,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1220,0201,SUPERVISOR,EQUIPMENT..,1000.0,9,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1220,0401,SUPERVISOR,SUPPLIES..,2500.0,9,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1220,0405,SUPERVISOR,CONFERENCE..,1500.0,9,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1220,0417,SUPERVISOR,EDUCATION..,780.0,9,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1320,0438,INDEPENDENT AUDIT,INDEPENDENT AUDIT SERVICES,25014.0,10,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0101,TAX COLLECTION,PERS SVCE-REGULAR..,193948.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0104,TAX COLLECTION,HEALTH INS. STIPEND..,1500.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0105,TAX COLLECTION,PERS SVCE-OVERTIME..,3000.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0106,TAX COLLECTION,LONGEVITY..,0.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0109,TAX COLLECTION,SICK INCENTIVE-P/R,0.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0110,TAX COLLECTION,PART TIME..,2000.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0201,TAX COLLECTION,EQUIPMENT..,3600.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0401,TAX COLLECTION,SUPPLIES..,1150.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0402,TAX COLLECTION,PRINTING..,13200.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0404,TAX COLLECTION,MILEAGE..,350.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0405,TAX COLLECTION,CONFERENCE..,2000.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0408,TAX COLLECTION,BOOKS,400.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0417,TAX COLLECTION,EDUCATION..,0.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0419,TAX COLLECTION,MAINT./REPAIR..,2335.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0428,TAX COLLECTION,DUES..,500.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0436,TAX COLLECTION,POSTAGE..,10500.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1330,0497,TAX COLLECTION,INTERNET CONTRACT FEES,2200.0,11,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0101,ASSESSMENT,PERS SVCE-REGULAR..,378709.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0104,ASSESSMENT,HEALTH INS. STIPEND..,0.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0105,ASSESSMENT,PERS SVCE-OVERTIME..,1000.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0106,ASSESSMENT,LONGEVITY..,3700.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0109,ASSESSMENT,SICK INCENTIVE-P/R,2500.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0110,ASSESSMENT,PART TIME..,0.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0201,ASSESSMENT,EQUIPMENT..,4750.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0204,ASSESSMENT,AUTOMOBILE..,0.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0401,ASSESSMENT,SUPPLIES..,1500.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0402,ASSESSMENT,PRINTING..,1500.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0404,ASSESSMENT,MILEAGE..,600.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0406,ASSESSMENT,TELEPHONE..,0.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0411,ASSESSMENT,GASOLINE..,0.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0417,ASSESSMENT,EDUCATION..,1000.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0419,ASSESSMENT,MAINT./REPAIR,1500.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0424,ASSESSMENT,CONSULTANT/COMPUTER..,47800.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0428,ASSESSMENT,DUES..,800.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0449,ASSESSMENT,PARTS/LABOR..,0.0,13,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1355,0458,ASSESSMENT,TAX MAPS..,10425.0,14,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1356,0101,BD OF ASSESSMENT REVIEW/TAX CERTS/SML CL,PERS SVCE-REGULAR..,0.0,15,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1356,0110,BD OF ASSESSMENT REVIEW/TAX CERTS/SML CL,PART TIME,0.0,15,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1356,0403,BD OF ASSESSMENT REVIEW/TAX CERTS/SML CL,FILING FEES,0.0,15,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1356,0421,BD OF ASSESSMENT REVIEW/TAX CERTS/SML CL,APPRAISALS,10000.0,15,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1356,0422,BD OF ASSESSMENT REVIEW/TAX CERTS/SML CL,CERTIORARI,0.0,15,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1356,0438,BD OF ASSESSMENT REVIEW/TAX CERTS/SML CL,SUPPLIES..,500.0,15,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0101,TOWN CLERK,PERS SVCE-REGULAR..,163600.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0105,TOWN CLERK,PERS SVCE-OVERTIME..,0.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0106,TOWN CLERK,LONGEVITY..,575.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0109,TOWN CLERK,SICK INCENTIVE-P/R,1000.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0110,TOWN CLERK,PART TIME..,40403.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0201,TOWN CLERK,EQUIPMENT..,5400.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0401,TOWN CLERK,SUPPLIES..,3000.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0402,TOWN CLERK,PRINTING..,2000.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0404,TOWN CLERK,MILEAGE..,0.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0405,TOWN CLERK,CONFRENCE..,0.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0417,TOWN CLERK,EDUCATION..,150.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0419,TOWN CLERK,MAINT./REPAIR..,5000.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0428,TOWN CLERK,DUES..,200.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0466,TOWN CLERK,LEGAL NOTICES..,3500.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1410,0477,TOWN CLERK,RECORDS MANAGEMENT..,0.0,16,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1420,0101,TOWN ATTORNEY,PERS SVCE-REGULAR..,0.0,17,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1420,0110,TOWN ATTORNEY,PART TIME,0.0,17,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1420,0403,TOWN ATTORNEY,FILING FEES/FORECLOSURE FEES..,0.0,17,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1420,0405,TOWN ATTORNEY,CONFERENCE..,0.0,17,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1420,0408,TOWN ATTORNEY,BOOKS,0.0,17,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1420,0420,TOWN ATTORNEY,LITIGATION..,7500.0,17,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1420,0421,TOWN ATTORNEY,APPRAISALS..,0.0,17,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1420,0422,TOWN ATTORNEY,CERTIORARI..,0.0,17,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1420,0425,TOWN ATTORNEY,LABOR COUNSEL..,30000.0,17,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1420,0426,TOWN ATTORNEY,SPECIAL COUNSEL,44502.0,17,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1420,0475,TOWN ATTORNEY,VILLAGE OSS.CONTRACTUAL,11562.0,17,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1440,0413,ENGINEER,CONSULTANT,4356.0,18,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1450,0404,ELECTIONS,MILEAGE..,0.0,19,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1450,0417,ELECTIONS,EDUCATION/ELECTION ASSISTANCE,750.0,19,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1450,0419,ELECTIONS,MAINT./REPAIR..,0.0,19,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1450,0431,ELECTIONS,STORAGE/MISC...,10000.0,19,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1450,0432,ELECTIONS,CARTING/LIGHT..,1000.0,19,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1450,0437,ELECTIONS,WESTCHESTER COUNTY ELECTION,69303.0,19,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1450,0466,ELECTIONS,LEGAL NOTICES..,0.0,19,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1620,0201,BUILDINGS,EQUIPMENT..,600.0,20,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1620,0401,BUILDINGS,SUPPLIES..,4500.0,20,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1620,0402,BUILDINGS,PRINTING..,1500.0,20,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1620,0419,BUILDINGS,MAINT./REPAIR..,13748.0,20,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1620,0428,BUILDINGS,DUES..,11500.0,20,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1620,0430,BUILDINGS,VILLAGE IMA-BUILDING RENTAL,164274.0,20,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1620,0436,BUILDINGS,POSTAGE..,8000.0,20,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1620,0438,BUILDINGS,SUPPLIES,0.0,20,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1620,0442,BUILDINGS,SUSTAINABILITY INITIATIVES,1000.0,20,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1650,0438,CENTRAL COMMUNICATIONS SYSTEM,"PHONE,WEB SERVICES..",30672.0,21,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1650,0460,CENTRAL COMMUNICATIONS SYSTEM,CABLE TV..,13800.0,21,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1680,0475,CENTRAL DATA PROCESSING-FINANCE/IT IMA,VILLAGE OSS.CONTRACTUAL,145606.0,22,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1910,0465,UNALLOCATED INSURANCE,GASB 45 SERVICES,0.0,23,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1910,0467,UNALLOCATED INSURANCE,LIABILITY..,47372.0,23,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1910,0468,UNALLOCATED INSURANCE,AUTO..,8064.0,23,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1910,0469,UNALLOCATED INSURANCE,BONDS..,500.0,23,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1930,0438,JUDGEMENTS & CLAIMS,JUDGEMENTS AND CLAIMS,5000.0,24,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1950,0438,TAXES & ASSESS. ON PROPERTY,TAXES ON ASSESSED PROPERTY,3000.0,25,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1980,0438,MCTMT PAYROLL TAX,MCTMT PAYROLL TAX,7321.0,26,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1989,0487,OTHER GEN. GOVERNMENT,IMA STUDY,0.0,27,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,1990,0400,CONTINGENCY ACCOUNT,CONTINGENCY,50000.0,28,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6410,0419,PUBLICITY,MATERIALS AND SUPPLIES-SIGNS,0.0,29,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6510,0438,VETERANS SERVICES,SUPPLIES AND SERVICES,4000.0,30,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6770,0201,NUTRITION C-1,EQUIPMENT..,1500.0,31,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6770,0401,NUTRITION C-1,SUPPLIES..,500.0,31,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6770,0418,NUTRITION C-1,CONTRACTUAL/FOOD..,45000.0,31,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6770,0423,NUTRITION C-1,FOOD SUPPLIES..,0.0,31,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6770,0438,NUTRITION C-1,MISCELLANEOUS,35296.0,31,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6771,0201,NUTRITION C-2,EQUIPMENT..,1500.0,32,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6771,0418,NUTRITION C-2,CONTRACTUAL/FOOD..,40000.0,32,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0101,TRANSPORTATION SUPPORT SERVICE,PERS SVCE-REGULAR..,337945.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0105,TRANSPORTATION SUPPORT SERVICE,PERS SVCE-OVERTIME..,0.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0106,TRANSPORTATION SUPPORT SERVICE,LONGEVITY..,6025.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0109,TRANSPORTATION SUPPORT SERVICE,SICK INCENTIVE-P/R,4000.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0110,TRANSPORTATION SUPPORT SERVICE,PART TIME..,22503.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0201,TRANSPORTATION SUPPORT SERVICE,EQUIPMENT..,1440.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0402,TRANSPORTATION SUPPORT SERVICE,PRINTING..,0.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0406,TRANSPORTATION SUPPORT SERVICE,TELEPHONE..,1200.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0411,TRANSPORTATION SUPPORT SERVICE,GASOLINE..,7500.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0416,TRANSPORTATION SUPPORT SERVICE,UNIFORMS..,1200.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0417,TRANSPORTATION SUPPORT SERVICE,EDUCATION..,0.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0429,TRANSPORTATION SUPPORT SERVICE,CALL A CAB..,40000.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0437,TRANSPORTATION SUPPORT SERVICE,PROFESSIONAL FEES..,25959.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6772,0449,TRANSPORTATION SUPPORT SERVICE,PARTS/LABOR..,4500.0,33,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6773,0401,S.N.A.P.,SUPPLIES..,5500.0,34,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6773,0423,S.N.A.P.,FOOD SUPPLIES..,22500.0,34,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6774,0105,R.U.O.K. ?,PERS SVCE-OVERTIME..,0.0,35,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,6774,0110,R.U.O.K. ?,PART TIME..,3000.0,35,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0101,PARKS,PERS SVCE-REGULAR..,295852.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0103,PARKS,OUT OF TITLE PAY..,4000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0105,PARKS,PERS SVCE-OVERTIME..,20000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0106,PARKS,LONGEVITY..,1900.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0109,PARKS,SICK INCENTIVE-P/R..,2000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0110,PARKS,PART TIME..,5000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0111,PARKS,CUSTODIAL..,9500.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0201,PARKS,EQUIPMENT..,3000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0406,PARKS,TELEPHONE..,1200.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0409,PARKS,ELECTRICITY..,22000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0410,PARKS,WATER..,30000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0411,PARKS,GASOLINE..,10000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0413,PARKS,CONSULTANT..,1000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0416,PARKS,UNIFORMS..,2000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0419,PARKS,MAINT./REPAIR..,50000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0420,PARKS,MAINT.& REPAIR FIELDS AND SURFACES,15000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0438,PARKS,TREE CARE SERVICES,8000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0441,PARKS,PAPER CLEANING SUPPL...,3000.0,36,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0449,PARKS,PARTS/LABOR..,20000.0,37,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7110,0474,PARKS,FUEL OIL..,10000.0,37,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7112,0105,PARKS SEWER LIFT STATIONS-OBCC&CEDAR PKS,PERS SVCE-OVERTIME,2000.0,38,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7112,0406,PARKS SEWER LIFT STATIONS-OBCC&CEDAR PKS,TELEPHONE,800.0,38,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7112,0409,PARKS SEWER LIFT STATIONS-OBCC&CEDAR PKS,ELECTRICITY,4000.0,38,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7112,0419,PARKS SEWER LIFT STATIONS-OBCC&CEDAR PKS,MAINT./REPAIR,12000.0,38,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7310,0475,YOUTH PROGRAMS-RECREATION IMA,TOWN GENERAL-RECREATION,51748.0,39,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,7550,0438,CELEBRATIONS,SUPPLIES AND SERVICES,33787.0,40,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,8821,0427,COMMUNITY CONTRIBUTION,HISTORICAL SOCIETY..,0.0,41,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9010,0810,EMPLOYEE BENEFITS,STATE EMPLOYEES RETIRE..,297062.0,42,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9010,0812,EMPLOYEE BENEFITS,SOCIAL SECURITY..,164733.0,42,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9010,0813,EMPLOYEE BENEFITS,WORKER'S COMP...,23190.0,42,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9010,0814,EMPLOYEE BENEFITS,LIFE/DENTAL/VISION..,49000.0,42,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9010,0815,EMPLOYEE BENEFITS,UNEMPLOYMENT INS...,5000.0,42,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9010,0816,EMPLOYEE BENEFITS,DISABILITY INS...,3000.0,42,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9010,0817,EMPLOYEE BENEFITS,HOSPITAL/MED INS...,731676.0,42,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9730,0403,BOND ANTICIPATION NOTES,FILING FEES..,3000.0,43,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL..,173333.0,43,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9730,0710,BOND ANTICIPATION NOTES,INTEREST..,7616.0,43,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9901,0900,TRANSFERS TO OTHER FUNDS,TRANSFERS..,0.0,44,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9901,0901,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - PRIN...,192031.0,44,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9901,0902,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - INT...,48433.0,44,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,010,9901,0907,TRANSFERS TO OTHER FUNDS,TRANSFER TO DALE CEMETERY FUND..,100000.0,44,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1220,0101,SUPERVISOR,PERS SVCE-REGULAR,29418.0,48,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1320,0438,INDEPENDENT AUDIT,INDEPENDENT AUDIT SERVICES,14271.0,49,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1420,0101,TOWN ATTORNEY,PERS SVCE-REGULAR,0.0,50,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1420,0426,TOWN ATTORNEY,SPECIAL COUNSEL,44502.0,50,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1440,0413,ENGINEER,CONSULTANT..,74034.0,51,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1680,0475,CENTRAL DATA PROCESSING-FINANCE/IT IMA,VILLAGE OSS.CONTRACTUAL,88371.0,52,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1910,0465,UNALLOCATED INSURANCE,GASB 45 SERVICES,0.0,53,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1910,0467,UNALLOCATED INSURANCE,LIABILITY..,22295.0,53,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1910,0468,UNALLOCATED INSURANCE,AUTO INSURANCE..,678.0,53,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1930,0425,JUDGEMENTS & CLAIMS,LABOR COUNSEL..,3000.0,54,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1930,0438,JUDGEMENTS & CLAIMS,JUDGEMENTS AND CLAIMS,0.0,54,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1950,0438,TAXES & ASSESS. ON PROPERTY,TAXES ON ASSESSED PROPERTY,5000.0,55,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1980,0438,MCTMT PAYROLL TAX,MCTMT PAYROLL TAX,545.0,56,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1989,0487,OTHER GEN. GOVERNMENT,IMA STUDY,0.0,57,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,1990,0400,CONTINGENCY ACCOUNT,CONTINGENCY - TOV..,74019.0,58,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0101,POLICE,PERS SVCE-REGULAR..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0105,POLICE,PERS SVCE-OVERTIME..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0106,POLICE,LONGEVITY..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0107,POLICE,HOLIDAY PAY..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0108,POLICE,SHIFT DIFFERENTIAL..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0110,POLICE,PART TIME..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0201,POLICE,EQUIPMENT..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0203,POLICE,CAR..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0401,POLICE,SUPPLIES..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0402,POLICE,PRINTING..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0406,POLICE,TELEPHONE..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0408,POLICE,BOOKS..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0409,POLICE,ELECTRICITY..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0410,POLICE,WATER..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0411,POLICE,GASOLINE..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0416,POLICE,UNIFORMS..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0417,POLICE,EDUCATION..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0419,POLICE,MAINT./REPAIR..,0.0,59,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0424,POLICE,CONSULTANT/COMPUTER..,0.0,60,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0428,POLICE,DUES..,0.0,60,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0436,POLICE,POSTAGE..,0.0,60,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0438,POLICE,SUPPLIES REIMBURSEMENT,0.0,60,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0439,POLICE,INVESTIGATIVE FUNDS..,0.0,60,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0471,POLICE,CONTRACTUAL-POLICE IMA,1824400.0,60,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0472,POLICE,CONTRACTUAL,0.0,60,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3120,0474,POLICE,FUEL OIL..,0.0,60,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3510,0445,ANIMAL CONTROL,SPCA CONTRACT..,12818.0,61,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3510,0475,ANIMAL CONTROL,CONTRACTUAL AGRMT-ANIMAL WARDN..,0.0,61,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0101,BUILDING INSPECTION,PERS SVCE-REGULAR..,102719.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0104,BUILDING INSPECTION,HEALTH INS. STIPEND,1500.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0105,BUILDING INSPECTION,PERS SVCE-OVERTIME..,2000.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0106,BUILDING INSPECTION,LONGEVITY..,975.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0109,BUILDING INSPECTION,SICK INCENTIVE-P/R,1250.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0110,BUILDING INSPECTION,PART TIME..,55000.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0201,BUILDING INSPECTION,EQUIPMENT..,2000.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0203,BUILDING INSPECTION,CAR,2000.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0401,BUILDING INSPECTION,SUPPLIES..,700.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0402,BUILDING INSPECTION,PRINTING..,225.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0406,BUILDING INSPECTION,TELEPHONE..,2000.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0408,BUILDING INSPECTION,BOOKS..,0.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0411,BUILDING INSPECTION,GASOLINE..,1000.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0417,BUILDING INSPECTION,EDUCATION / CONFERENCE..,600.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0419,BUILDING INSPECTION,MAINT./REPAIR-COPIER/FAX MACHN..,4000.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0428,BUILDING INSPECTION,DUES..,150.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0436,BUILDING INSPECTION,POSTAGE..,550.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0438,BUILDING INSPECTION,RENT..,16371.0,62,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0449,BUILDING INSPECTION,PARTS/LABOR..,2000.0,63,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,3620,0455,BUILDING INSPECTION,CONSTABLES..,100.0,63,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,7310,0475,YOUTH PROGRAMS-RECREATION IMA,VILLAGE OSS.CONTRACTUAL,345518.0,64,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8010,0414,ZONING,CONTRACTUAL STENO..,500.0,65,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8010,0436,ZONING,POSTAGE..,800.0,65,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8010,0466,ZONING,LEGAL NOTICES..,500.0,65,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8020,0110,PLANNING,PART TIME..,0.0,66,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8020,0201,PLANNING,EQUIPMENT..,150.0,66,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8020,0401,PLANNING,SUPPLIES..,150.0,66,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8020,0402,PLANNING,PRINTING..,100.0,66,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8020,0405,PLANNING,CONFERENCE..,2500.0,66,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8020,0413,PLANNING,CONSULTANT..,23000.0,66,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8020,0414,PLANNING,CONTRACTUAL STENO..,1000.0,66,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8020,0423,PLANNING,AFFORDABLE HOUSING MANAGEMENT,5000.0,66,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8020,0428,PLANNING,DUES..,250.0,66,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8020,0436,PLANNING,POSTAGE..,1200.0,66,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8020,0466,PLANNING,LEGAL NOTICES..,600.0,66,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8730,0438,ENVIRONMENTAL ADVISORY COUNCIL,SUPPLIES AND SERVICES,500.0,67,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8740,0401,STORM WATER MANAGEMENT,SUPPLIES,500.0,68,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8740,0402,STORM WATER MANAGEMENT,PRINTING,500.0,68,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,8740,0413,STORM WATER MANAGEMENT,CONSULTANT,11000.0,68,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,9010,0810,EMPLOYEE BENEFITS,STATE EMPLOYEES RETIRE..,22179.0,69,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,9010,0812,EMPLOYEE BENEFITS,SOCIAL SECURITY..,16546.0,69,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,9010,0813,EMPLOYEE BENEFITS,WORKER'S COMP...,47470.0,69,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,9010,0814,EMPLOYEE BENEFITS,LIFE/DENTAL/VISION..,6037.0,69,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,9010,0816,EMPLOYEE BENEFITS,DISABILITY INS...,500.0,69,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,9010,0817,EMPLOYEE BENEFITS,HOSPITAL/MED INS...,333072.0,69,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,9730,0403,BOND ANTICIPATION NOTES,FILING FEES..,2500.0,70,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,9901,0900,TRANSFERS TO OTHER FUNDS,TRANSFERS..,0.0,71,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,9901,0901,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - PRIN...,541544.0,71,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,9901,0902,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - INT...,28725.0,71,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO WORKERS,70691.0,71,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,020,9901,0914,TRANSFERS TO OTHER FUNDS,TRANSFER TO HIGHWAY FUND,275000.0,71,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,1320,0438,INDEPENDENT AUDIT,INDEPENDENT AUDIT SERVICES,14440.0,74,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,1680,0475,CENTRAL DATA PROCESSING-FINANCE/IT IMA,VILLAGE OSS.CONTRACTUAL,89415.0,75,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,1910,0465,UNALLOCATED INSURANCE,GASB 45 SERVICES,866.0,76,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,1910,0467,UNALLOCATED INSURANCE,LIABILITY..,39341.0,76,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,1910,0468,UNALLOCATED INSURANCE,AUTO INSURANCE..,11836.0,76,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,1930,0438,JUDGEMENTS & CLAIMS,JUDGEMENTS AND CLAIMS,0.0,77,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,1980,0438,MCTMT PAYROLL TAX,MCTMT PAYROLL TAX,3204.0,78,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,1989,0487,OTHER GEN. GOVERNMENT,IMA STUDY,0.0,79,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,1990,0400,CONTINGENCY ACCOUNT,CONTINGENCY,0.0,80,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0101,STREET ADMINISTRATION,PERS SVCE-REGULAR..,90505.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0106,STREET ADMINISTRATION,LONGEVITY..,0.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0110,STREET ADMINISTRATION,PART TIME,38070.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0201,STREET ADMINISTRATION,EQUIPMENT..,225000.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0203,STREET ADMINISTRATION,CAR..,0.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0401,STREET ADMINISTRATION,SUPPLIES..,1500.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0405,STREET ADMINISTRATION,CONFERENCE..,700.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0406,STREET ADMINISTRATION,TELEPHONE..,2100.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0409,STREET ADMINISTRATION,ELECTRICITY..,7000.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0410,STREET ADMINISTRATION,WATER..,1000.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0413,STREET ADMINISTRATION,CONSULTANT..,0.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0417,STREET ADMINISTRATION,EDUCATION..,0.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0419,STREET ADMINISTRATION,MAINT./REPAIR..,7500.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0425,STREET ADMINISTRATION,LABOR COUNSEL..,10000.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0428,STREET ADMINISTRATION,DUES..,700.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0436,STREET ADMINISTRATION,POSTAGE..,200.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5010,0442,STREET ADMINISTRATION,ENVIRONMENTAL-,0.0,81,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0101,STREET MAINTENANCE,PERS SVCE-REGULAR..,585290.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0103,STREET MAINTENANCE,OUT OF TITLE PAY..,6000.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0105,STREET MAINTENANCE,PERS SVCE-OVERTIME..,15000.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0106,STREET MAINTENANCE,LONGEVITY..,6275.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0109,STREET MAINTENANCE,SICK INCENTIVE-P/R..,4000.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0110,STREET MAINTENANCE,PART TIME..,10000.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0406,STREET MAINTENANCE,TELEPHONE,2000.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0410,STREET MAINTENANCE,WATER,400.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0411,STREET MAINTENANCE,GASOLINE..,10000.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0412,STREET MAINTENANCE,DIESEL FUEL..,20000.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0417,STREET MAINTENANCE,EDUCATION/SAFETY TRAINING,2500.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0419,STREET MAINTENANCE,MAINT./REPAIR..,11000.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0447,STREET MAINTENANCE,ROAD DRAINAGE..,20000.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5110,0448,STREET MAINTENANCE,ROAD PAVING..,20000.0,83,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5130,0101,HIGHWAY-MACHINERY - ITEM #3,PERS SVCE-REGULAR..,122350.0,84,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5130,0105,HIGHWAY-MACHINERY - ITEM #3,PERS SVCE-OVERTIME..,2000.0,84,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5130,0106,HIGHWAY-MACHINERY - ITEM #3,LONGEVITY..,975.0,84,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5130,0201,HIGHWAY-MACHINERY - ITEM #3,EQUIPMENT..,3000.0,84,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5130,0449,HIGHWAY-MACHINERY - ITEM #3,PARTS/LABOR..,112000.0,84,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5132,0409,GARAGE,ELECTRICITY..,4000.0,85,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5132,0410,GARAGE,WATER..,1500.0,85,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5132,0419,GARAGE,MAINT./REPAIR..,10000.0,85,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5132,0428,GARAGE,REGISTRATION/PERMIT FEES,0.0,85,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5132,0474,GARAGE,FUEL OIL..,12000.0,85,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5140,0201,WEEDS & BRUSH,EQUIPMENT..,2000.0,86,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5140,0416,WEEDS & BRUSH,UNIFORMS..,5000.0,86,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5140,0419,WEEDS & BRUSH,MAINT./REPAIR..,2000.0,86,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5140,0438,WEEDS & BRUSH,MAINTENANCE OF TREES..,15000.0,86,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5142,0103,SNOW REMOVAL,OUT OF TITLE PAY..,6000.0,87,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5142,0105,SNOW REMOVAL,PERS SVCE-OVERTIME..,70000.0,87,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5142,0401,SNOW REMOVAL,SUPPLIES,400.0,87,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5142,0414,SNOW REMOVAL,CONTRACTUAL-SNOW PLOWING,1000.0,87,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5142,0450,SNOW REMOVAL,SALT..,60000.0,87,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5142,0451,SNOW REMOVAL,SAND..,1500.0,87,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,5142,0452,SNOW REMOVAL,LIQUID CALCIUM..,6000.0,87,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9010,0810,EMPLOYEE BENEFITS,STATE EMPLOYEES RETIRE..,147489.0,88,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9010,0812,EMPLOYEE BENEFITS,SOCIAL SECURITY..,75089.0,88,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9010,0813,EMPLOYEE BENEFITS,WORKER'S COMP...,148025.0,88,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9010,0814,EMPLOYEE BENEFITS,LIFE/DENTAL/VISION..,23000.0,88,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9010,0815,EMPLOYEE BENEFITS,UNEMPLOYMENT INS...,6000.0,88,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9010,0816,EMPLOYEE BENEFITS,DISABILITY INS...,1000.0,88,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9010,0817,EMPLOYEE BENEFITS,HOSPITAL/MED INS...,292257.0,88,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9730,0403,BOND ANTICIPATION NOTES,FILING FEES..,20000.0,89,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL..,118333.0,89,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9730,0710,BOND ANTICIPATION NOTES,INTEREST..,11615.0,89,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9901,0900,TRANSFERS TO OTHER FUNDS,TRANSFERS..,0.0,90,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9901,0901,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - PRIN...,61157.0,90,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9901,0902,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - INT...,10909.0,90,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,031,9901,0906,TRANSFERS TO OTHER FUNDS,TRANSFER TO CAPITAL FUND..,0.0,90,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,1320,0438,INDEPENDENT AUDIT,INDEPENDENT AUDIT SERVICES,1207.0,92,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,1680,0475,CENTRAL DATA PROCESSING-FINANCE/IT IMA,VILLAGE OSS.CONTRACTUAL,7472.0,93,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,1910,0467,UNALLOCATED INSURANCE,LIABILITY,6023.0,94,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,1980,0438,MCTMT PAYROLL TAX,MISCELLANEOUS,480.0,95,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,1990,0400,CONTINGENCY ACCOUNT,CONTINGENCY,0.0,96,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0101,CEMETERIES,PERS SVCE-REGULAR,102496.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0105,CEMETERIES,PERS SVCE-OVERTIME,6000.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0110,CEMETERIES,PART TIME,24533.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0201,CEMETERIES,EQUIPMENT..,21650.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0203,CEMETERIES,CAR,100.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0401,CEMETERIES,SUPPLIES..,2500.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0405,CEMETERIES,CONFERENCE..,1000.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0406,CEMETERIES,TELEPHONE..,1500.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0409,CEMETERIES,ELECTRICITY..,1600.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0410,CEMETERIES,WATER..,2000.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0411,CEMETERIES,GASOLINE..,3000.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0413,CEMETERIES,CONSULTANT..,0.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0416,CEMETERIES,UNIFORMS..,1250.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0417,CEMETERIES,EDUCATION,0.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0419,CEMETERIES,MAINT./REPAIR..,28000.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0436,CEMETERIES,POSTAGE..,150.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0438,CEMETERIES,SUPPLIES AND SERVICES,1380.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0442,CEMETERIES,IMPROVMENTS/CAPITAL..,750.0,97,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0466,CEMETERIES,COLUMBARIUM PLAQUES,700.0,98,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0467,CEMETERIES,LIABILITY INSURANCE..,1000.0,98,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0472,CEMETERIES,DALE MANAGEMENT-CONTRCTL PYMNT..,0.0,98,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0474,CEMETERIES,HEATING-NATURAL GAS..,3500.0,98,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,8810,0492,CEMETERIES,CONTRACTUAL/MISC...,5200.0,98,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,9010,0810,EMPLOYEE BENEFITS,STATE EMPLOYEES RETIRE,13519.0,99,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,9010,0812,EMPLOYEE BENEFITS,SOCIAL SECURITY,9627.0,99,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,9010,0813,EMPLOYEE BENEFITS,WORKER'S COMP.,7820.0,99,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,9010,0814,EMPLOYEE BENEFITS,LIFE/DENTAL/VISION,4000.0,99,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,9010,0816,EMPLOYEE BENEFITS,DISABILITY INS.,500.0,99,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,9010,0817,EMPLOYEE BENEFITS,HOSPITAL/MED INS.,20700.0,99,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,9730,0403,BOND ANTICIPATION NOTES,FILING FEES,0.0,100,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,032,9901,0905,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL FUND,0.0,101,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,1320,0438,INDEPENDENT AUDIT,INDEPENDENT AUDIT SERVICES,1843.0,103,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,1440,0413,ENGINEER,CONSULTANT,8712.0,104,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,1680,0475,CENTRAL DATA PROCESSING-FINANCE/IT IMA,VILLAGE OSS.CONTRACTUAL,11413.0,105,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,1930,0438,JUDGEMENTS & CLAIMS,JUDGEMENTS AND CLAIMS,0.0,106,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,1980,0438,MCTMT PAYROLL TAX,MCTMT PAYROLL TAX,85.0,107,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,8120,0101,SANITARY SEWERS,PERS SVCE-REGULAR,23088.0,108,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,8120,0105,SANITARY SEWERS,PERS SVCE-OVERTIME,3500.0,108,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,8120,0201,SANITARY SEWERS,EQUIPMENT,7000.0,108,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,8120,0406,SANITARY SEWERS,TELEPHONE,2700.0,108,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,8120,0409,SANITARY SEWERS,ELECTRICITY,25000.0,108,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,8120,0419,SANITARY SEWERS,MAINT./REPAIR,67000.0,108,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,8120,0475,SANITARY SEWERS,VILLAGE OSS.CONTRACTUAL,150000.0,108,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,9010,0810,EMPLOYEE BENEFITS,STATE EMPLOYEES RETIRE,3577.0,109,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,9010,0812,EMPLOYEE BENEFITS,SOCIAL SECURITY,1914.0,109,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,9010,0813,EMPLOYEE BENEFITS,WORKER'S COMP.,9462.0,109,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,9730,0403,BOND ANTICIPATION NOTES,FILING FEES,0.0,110,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,0.0,110,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,9730,0710,BOND ANTICIPATION NOTES,INTEREST,0.0,110,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,9901,0901,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - PRIN.,84350.0,111,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,045,9901,0902,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - INT.,32325.0,111,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,050,1320,0438,INDEPENDENT AUDIT,INDEPENDENT AUDIT SERVICES,232.0,113,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,050,1680,0475,CENTRAL DATA PROCESSING-FINANCE/IT IMA,VILLAGE OSS.CONTRACTUAL,1431.0,114,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,050,1930,0438,JUDGEMENTS & CLAIMS,JUDGEMENTS AND CLAIMS,100.0,115,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,050,9730,0403,BOND ANTICIPATION NOTES,FILING FEES..,5911.0,116,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,050,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL..,0.0,116,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,050,9730,0710,BOND ANTICIPATION NOTES,INTEREST..,0.0,116,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,050,9901,0900,TRANSFERS TO OTHER FUNDS,TRANSFERS..,0.0,117,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,050,9901,0901,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - PRIN...,39578.0,117,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,050,9901,0902,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - INT...,8330.0,117,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,051,1320,0438,INDEPENDENT AUDIT,INDEPENDENT AUDIT SERVICES,238.0,119,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,051,1680,0475,CENTRAL DATA PROCESSING-FINANCE/IT IMA,VILLAGE OSS.CONTRACTUAL,1472.0,120,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,051,1930,0438,JUDGEMENTS & CLAIMS,JUDGEMENTS AND CLAIMS,0.0,121,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,051,9901,0901,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - PRIN...,45000.0,122,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,051,9901,0902,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - INT...,9050.0,122,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,063,1320,0438,INDEPENDENT AUDIT,INDEPENDENT AUDIT SERVICES,367.0,124,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,063,1680,0475,CENTRAL DATA PROCESSING-FINANCE/IT IMA,VILLAGE OSS.CONTRACTUAL,2269.0,125,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,063,1930,0438,JUDGEMENTS & CLAIMS,JUDGEMENTS AND CLAIMS,0.0,126,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,063,5182,0409,STREET LIGHTING,ELECTRICITY..,49592.0,127,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,063,5182,0419,STREET LIGHTING,MAINT./REPAIR..,8000.0,127,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,063,9730,0403,BOND ANTICIPATION NOTES,FILING FEES,2500.0,128,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,063,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,20000.0,128,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,063,9730,0710,BOND ANTICIPATION NOTES,INTEREST,1512.0,128,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,063,9901,0901,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - PRIN.,618.0,129,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,063,9901,0902,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - INT.,153.0,129,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,064,1320,0438,INDEPENDENT AUDIT,INDEPENDENT AUDIT SERVICES,2900.0,131,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,064,1680,0475,CENTRAL DATA PROCESSING-FINANCE/IT IMA,VILLAGE OSS.CONTRACTUAL,17955.0,132,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,064,1930,0438,JUDGEMENTS & CLAIMS,JUDGEMENTS AND CLAIMS,10000.0,133,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,064,3410,0461,FIRE INSPECTOR,VILLAGE OF BRIAR/CONTR...,152622.0,134,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,064,3410,0475,FIRE INSPECTOR,VILLAGE OSS.CONTRACTUAL..,493329.0,134,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,064,9730,0403,BOND ANTICIPATION NOTES,FILING FEES,0.0,135,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,064,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,0.0,135,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,064,9730,0710,BOND ANTICIPATION NOTES,INTEREST,0.0,135,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,064,9901,0901,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - PRIN.,5550.0,136,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,064,9901,0902,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - INT.,1377.0,136,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,065,1320,0438,INDEPENDENT AUDIT,INDEPENDENT AUDIT SERVICES,2391.0,138,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,065,1680,0475,CENTRAL DATA PROCESSING-FINANCE/IT IMA,VILLAGE OSS.CONTRACTUAL,14804.0,139,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,065,1930,0438,JUDGEMENTS & CLAIMS,JUDGEMENTS AND CLAIMS,6000.0,140,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,065,8160,0402,REFUSE COLLECTION & DISPOSAL,PRINTING..,4000.0,141,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,065,8160,0436,REFUSE COLLECTION & DISPOSAL,POSTAGE..,1000.0,141,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,065,8160,0456,REFUSE COLLECTION & DISPOSAL,RECYCLING &ENVIRONMENTAL WASTE,21000.0,141,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,065,8160,0470,REFUSE COLLECTION & DISPOSAL,REFUSE & RECYCLING CONTRACTUAL..,431127.0,141,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,065,8160,0471,REFUSE COLLECTION & DISPOSAL,REFUSE CTY OF WEST...,55000.0,141,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,065,8160,0475,REFUSE COLLECTION & DISPOSAL,VILLAGE OSS.CONTRACTUAL..,25400.0,141,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,065,9730,0710,BOND ANTICIPATION NOTES,INTEREST..,0.0,142,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,065,9901,0901,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - PRIN.,5486.0,143,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,065,9901,0902,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - INT.,1362.0,143,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,066,1320,0438,INDEPENDENT AUDIT,INDEPENDENT AUDIT SERVICES,10213.0,145,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,066,1680,0475,CENTRAL DATA PROCESSING-FINANCE/IT IMA,VILLAGE OSS.CONTRACTUAL,16728.0,146,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,066,1930,0438,JUDGEMENTS & CLAIMS,JUDGEMENTS AND CLAIMS,5000.0,147,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,066,4540,0419,AMBULANCE,MAINT./REPAIR,0.0,148,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,066,4540,0424,AMBULANCE,CONSULTANT,0.0,148,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,066,4540,0475,AMBULANCE,AMBULANCE DISTRICT - CONTRACTUAL,599186.0,148,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,066,9901,0901,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - PRIN.,1951.0,149,town-of-ossining_2017_adopted_0fa6834f.pdf
+expense,066,9901,0902,TRANSFERS TO OTHER FUNDS,TSF TO DEBT SERVICE - INT.,410.0,149,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,1001,"",REAL PROPERTY TAXES..,3499887.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,1081,"",OTH PAYMENTS IN LIEU OF TAXES..,12156.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,1090,"",INTEREST & PENALTIES ON TAXES..,485000.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,1170,"",FRANCHISES..,0.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,1235,"",REIMB. FOR TAX ADVERTISING..,8000.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,1255,"",CLERK FEES..,8000.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,1601,"",PUBLIC HEALTH FEES,10000.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2001,"",PARK FEES..,10000.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2040,"",MARINA FEES..,2000.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2351,"",REIMB FROM VILL-CLERK..,205084.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2352,"",REIMBURSE-TOWN COURT PARKING,124995.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2355,"",REIMB FROM COUNTY-ELECTION EXP..,15500.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2401,"",INTEREST AND EARNINGS..,23000.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2410,"","RENTAL OF PROPERTY, INDIVIDUAL..",17600.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2544,"",DOG LICENSE FEES,3000.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2610,"",FINES AND FORFEITURES..,200000.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2620,"",FORFEITURE OF DEPOSITS..,0.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2665,"",SALE OF SURPLUS EQUIPMENT..,0.0,2,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2680,"",INSURANCE RECOVERIES..,0.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2682,"",NYMIR-INSURANCE REIMBURSEMENT,0.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2701,"",REFUNDS OF PRIOR YEARS EXP...,0.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2702,"",REIMBURSEMENT MEDICARE PART D,0.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2770,"",UNCLASSIFIED REVENUES..,2000.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2775,"",MEMO BILL/INTERNET FEES/ADMIN,9000.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2780,"",MEALS - S.N.A.P. - FEES..,4000.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2781,"",CALL A CAB - FEES..,25000.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2782,"",CONG MEALS C-1 - FEES..,14000.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2783,"",HOME DEL MEALS C-2 - FEES..,8000.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,2784,"",TRANSPORTATION - FEES..,1000.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,3001,"",PER CAPITA/STATE AID..,151000.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,3005,"",MORTGAGE TAX..,421488.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,3089,"",STATE AID-OTHER..,5000.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,3382,"",STATE-IMA GRANT REIMBURSEMENT,0.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,3788,"",STATE REIMBURSEMENT -,0.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,3789,"",STATE AID - SNAP..,28000.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,4772,"",FED - PROG. FOR THE AGING 3B..,10000.0,3,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,4773,"",FED - CONG. MEALS/C-1..,27000.0,4,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,4774,"",FED - HOME DEL. MEALS/C-2..,23000.0,4,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,4776,"",FED - COMMODITY FUNDING (C/F)..,20000.0,4,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,4777,"",FEDERAL-CSE TRANSPORTATION (IIIB),0.0,4,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,4778,"",FEDERAL-ARRA/NSIP FUNDING FOR C2,0.0,4,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,4795,"",APPROPRIATED FUND BALANCE..,75000.0,4,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,5038,"",TRANSFER FROM DEBT SERVICE,0.0,4,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,5039,"",TRANSFER FROM DALE CEMETERY..,0.0,4,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,5041,"",TRANSFER IN FROM WORKERS COMP,0.0,4,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,010,0010,5732,"",BAN PROCEEDS FOR TAX CERTIORARIS,0.0,4,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,1001,"",REAL PROPERTY TAXES..,2627056.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,1081,"",OTH PAYMENTS IN LIEU OF TAXES,3705.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,1170,"",FRANCHISES..,120000.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,1521,"",ALARM REGISTRATION..,9000.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,1522,"",ALARM FINES..,500.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,1523,"",INSURANCE/INCIDENT REPORTS..,0.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,1524,"",FINGERPRINTING SERVICES..,0.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,1526,"",IMPOUND RELEASE FEES - POLICE,0.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,1560,"",BUILDING INSPECT.FEES..,75000.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,1601,"",PUBLIC HEALTH FEES..,0.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2110,"",ZONING FEES..,750.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2115,"",PLANNING BOARD FEES..,2000.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2116,"",PLANNING CONSULTANT FEES REIM...,0.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2389,"",WST CTY BUS SHELTER IMA AGRMNT..,1000.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2401,"",INTEREST AND EARNINGS..,5000.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2543,"",DOG REDEMPTION FEES..,0.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2544,"",DOG LICENSE FEES..,0.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2665,"",SALE OF SURPLUS EQUIPMENT..,0.0,45,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2680,"",INSURANCE RECOVERIES..,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2682,"",NYMIR-INSURANCE REIMBURSEMENT,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2701,"",REFUNDS OF PRIOR YEARS EXPEND...,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2702,"",REIMBURSEMENT MEDICARE PART D,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2770,"",UNCLASSIFIED REVENUES..,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2772,"",LAW ENFORCEMENT DONATIONS..,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,2774,"",COUNTY - STEP PROGRAM-WEST.CNTY..,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,3004,"",SALES TAX REVENUE..,700000.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,3005,"",MORTGAGE TAX,78512.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,3089,"",STATE AID-OTHER,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,3388,"",BUCKLE UP NEW YORK..,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,3389,"",DWI PROGRAM..,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,4795,"",APPROPRIATED FUND BALANCE..,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,5038,"",TRANSFER FROM DEBT SERVICE,504000.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,5041,"",TRANSFER IN FROM WORKERS COMP,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,020,0020,5732,"",BAN PROCEEDS FOR TAX CERTIORARIS,0.0,46,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,1001,"",REAL PROPERTY TAXES..,2321418.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,1081,"",OTH PAYMENTS IN LIEU OF TAXES,3023.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,2300,"",SNOW SERVICES..,1000.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,2401,"",INTEREST AND EARNINGS..,1000.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,2590,"",PERMITS/CON ED...,5000.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,2655,"",RECYCLABLES/MINOR SALES,1000.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,2680,"",INSURANCE RECOVERIES..,0.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,2682,"",NYMIR-INSURANCE REIMBURSEMENT,0.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,2701,"",REFUNDS OF PRIOR YEARS EXPEND...,0.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,2702,"",REIMBURSEMENT MEDICARE PART D,0.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,2770,"",UNCLASSIFIED REVENUES,0.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,2786,"",WORKMANS COMPENSATION,0.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,3005,"",MORTGAGE TAX,0.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,3089,"",STATE AID-OTHER..,0.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,3960,"",STATE AID-EMERG DISASTER ASST..,0.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,4960,"",FED AID-EMERG DISASTER ASSIST..,0.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,5034,"",TRANSFER FROM TOWN UNINCORP FD,275000.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,5038,"",TRANSFER FROM DEBT SERVICE..,0.0,72,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,5041,"",TRANSFER IN FROM WORKERS COMP,0.0,73,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,031,0031,5732,"",BAN PROCEEDS FOR TAX CERTIORARIS,0.0,73,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,032,0032,2190,"",SALE OF CEMETERY LOTS..,55000.0,91,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,032,0032,2191,"",INTERMENTS - OPENING CHARGES..,75000.0,91,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,032,0032,2192,"",INSCRIPTION FEES..,500.0,91,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,032,0032,2193,"",FOUNDATION FOR PLOT FEES..,15000.0,91,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,032,0032,2194,"",DONATIONS FOR DALE CEMETERY..,0.0,91,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,032,0032,2195,"",SALE OF COLUMBARIUM PLAQUES,800.0,91,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,032,0032,2401,"",INTEREST AND EARNINGS..,200.0,91,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,032,0032,2410,"","RENTAL OF PROPERTY, INDIVIDUAL..",0.0,91,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,032,0032,2701,"",REFUNDS OF PRIOR YEARS EXPEND.,0.0,91,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,032,0032,2770,"",UNCLASSIFIED REVENUES..,0.0,91,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,032,0032,4795,"",APPROPRIATED FUND BALANCE,33157.0,91,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,032,0032,5032,"",TRANSFER FROM GENERAL FUND..,100000.0,91,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,045,0045,1001,"",REAL PROPERTY TAXES,271737.0,102,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,045,0045,2122,"",SEWER SERVICE CHARGES,102232.0,102,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,045,0045,2211,"",IMA - PARKER BALE SERVICE CHGS,21000.0,102,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,045,0045,2379,"",SEWER SERV IBM,36000.0,102,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,045,0045,2401,"",INTEREST AND EARNINGS,1000.0,102,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,045,0045,2701,"",REFUNDS OF PRIOR YEARS EXPEND.,0.0,102,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,045,0045,2770,"",UNCLASSIFIED REVENUES,0.0,102,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,045,0045,4795,"",APPROPRIATED FUND BALANCE,0.0,102,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,045,0045,5038,"",TRANSFER FROM DEBT SERVICE,0.0,102,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,045,0045,5732,"",BAN PROCEEDS FOR TAX CERTIORARIS,0.0,102,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,050,0050,1001,"",REAL PROPERTY TAXES..,55562.0,112,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,050,0050,2401,"",INTEREST AND EARNINGS..,20.0,112,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,050,0050,5038,"",TRANSFER FROM DEBT SERVICE..,0.0,112,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,050,0050,5732,"",BAN PROCEEDS FOR TAX CERTIORARIS,0.0,112,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,051,0051,1001,"",REAL PROPERTY TAXES..,47760.0,118,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,051,0051,2379,"",SEWER SERV IBM..,4000.0,118,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,051,0051,2380,"",STONE CREEK SERVICE..,4000.0,118,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,051,0051,2401,"",INTEREST AND EARNINGS..,0.0,118,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,051,0051,4795,"",APPROPRIATED FUND BALANCE..,0.0,118,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,051,0051,5038,"",TRANSFER FROM DEBT SERVICE..,0.0,118,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,051,0051,5732,"",BAN PROCEEDS FOR TAX CERTIORARIS,0.0,118,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,063,0063,1001,"",REAL PROPERTY TAXES..,84986.0,123,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,063,0063,2401,"",INTEREST AND EARNINGS..,25.0,123,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,063,0063,5038,"",TRANSFER FROM DEBT SERVICE,0.0,123,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,063,0063,5732,"",BAN PROCEEDS FOR TAX CERTIORARIS,0.0,123,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,064,0064,1001,"",REAL PROPERTY TAXES..,683708.0,130,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,064,0064,2401,"",INTEREST AND EARNINGS..,25.0,130,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,064,0064,4795,"",APPROPRIATED FUND BALANCE..,0.0,130,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,064,0064,5038,"",TRANSFER FROM DEBT SERVICE,0.0,130,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,064,0064,5732,"",BAN PROCEEDS FOR TAX CERTIORARIS,0.0,130,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,065,0065,1001,"",REAL PROPERTY TAXES..,567220.0,137,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,065,0065,2401,"",INTEREST AND EARNINGS..,350.0,137,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,065,0065,5038,"",TRANSFER FROM DEBT SERVICE,0.0,137,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,065,0065,5732,"",BAN PROCEEDS FOR TAX CERTIORARIS,0.0,137,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,066,0066,1001,"",REAL PROPERTY TAXES,633338.0,144,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,066,0066,1081,"",OTH PAYMENTS IN LIEU OF TAXES,0.0,144,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,066,0066,2351,"",REIMB FOR AMBULANCE DISTRICT,0.0,144,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,066,0066,2401,"",INTEREST AND EARNINGS,150.0,144,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,066,0066,2680,"",INSURANCE RECOVERIES,0.0,144,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,066,0066,5038,"",TRANSFER FROM DEBT SERVICE,0.0,144,town-of-ossining_2017_adopted_0fa6834f.pdf
+revenue,066,0066,5732,"",BAN PROCEEDS FOR TAX CERTIORARIS,0.0,144,town-of-ossining_2017_adopted_0fa6834f.pdf

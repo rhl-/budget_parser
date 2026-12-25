@@ -1,0 +1,800 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,A,1010,0101,TOWN BOARD,SALARIES,41000.0,49,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1010,0410,TOWN BOARD,OFFICE SUPPLIES,500.0,49,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1010,0440,TOWN BOARD,CONFERENCES & TRAVEL,750.0,49,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1010,0440.0001,TOWN BOARD,BOARDS & COMMISSIONS,10000.0,49,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1010,0440.0002,TOWN BOARD,ARTS & CULTURE COMMITTEE,0.0,49,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1010,0440.0003,TOWN BOARD,COUNCIL ON RACE & EQUITY,5000.0,49,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1010,0530,TOWN BOARD,SPECIAL PROJECTS,25000.0,49,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1010,0530.0001,TOWN BOARD,SPECIAL EVENTS,20000.0,49,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1010,0530.0004,TOWN BOARD,NEW CASTLE COMMUNITY MEDIA CENTER,129000.0,49,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1010,0530.0005,TOWN BOARD,CHAPPAQUA CHAMBER ORCH.,0.0,49,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1622,0500,COMMUNITY BEAUTIFICATION,COMMUNITY BEAU. SUPPLIES,25000.0,50,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1622,0500.0001,COMMUNITY BEAUTIFICATION,LANDSCAPE AREA MAINTENANCE,7500.0,50,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1990,0800,SPECIAL ITEMS,CONTINGENT ACCOUNT,272358.0,51,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1110,0101,TOWN JUSTICES,SALARIES,202230.0,54,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1110,0101.0001,TOWN JUSTICES,STIPEND,3000.0,54,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1110,0102,TOWN JUSTICES,OVERTIME,40000.0,54,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1110,0107,TOWN JUSTICES,LONGEVITY PAY,4050.0,54,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1110,0110,TOWN JUSTICES,PART TIME HELP,6000.0,54,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1110,0410,TOWN JUSTICES,OFFICE SUPPLIES,2500.0,54,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1110,0430,TOWN JUSTICES,BOOKS & SUBSCRIPTIONS,13500.0,54,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1110,0440,TOWN JUSTICES,CONFERENCES & TRAVEL,1000.0,54,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1110,0480,TOWN JUSTICES,MAINTENANCE & REPAIR,3000.0,54,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1110,0490,TOWN JUSTICES,CONTRACTUAL SERVICES,28000.0,54,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1220,0101,SUPERVISOR'S OFFICE,SALARIES,42865.0,58,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1220,0400,SUPERVISOR'S OFFICE,TOWN HISTORIAL EXPENSES,1750.0,58,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1220,0401,SUPERVISOR'S OFFICE,MEMORIAL DAY PARADE,5300.0,58,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1220,0410,SUPERVISOR'S OFFICE,OFFICE SUPPLIES,250.0,58,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1220,0440,SUPERVISOR'S OFFICE,CONFERENCES & TRAVEL,250.0,58,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1220,0450,SUPERVISOR'S OFFICE,DUES,2925.0,58,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1225,0101,ADMINISTRATOR,SALARIES,256200.0,60,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1225,0102,ADMINISTRATOR,OVERTIME,8625.0,60,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1225,0105,ADMINISTRATOR,INTERNSHIPS,0.0,60,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1225,0107,ADMINISTRATOR,LONGEVITY PAY,2250.0,60,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1225,0110,ADMINISTRATOR,PART TIME HELP,0.0,60,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1225,0410,ADMINISTRATOR,OFFICE SUPPLIES,1750.0,60,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1225,0440,ADMINISTRATOR,CONFERENCES & TRAVEL,2000.0,60,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1225,0450,ADMINISTRATOR,DUES,3500.0,60,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1225,0460,ADMINISTRATOR,TRAINING & INSTRUCTION,1000.0,60,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1225,0480,ADMINISTRATOR,MAINTENANCE & REPAIR,2000.0,60,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1225,0500,ADMINISTRATOR,MEAL ALLOWANCE,2000.0,60,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1910,0580.0001,INSURANCE,LIABILITY INSURANCE,194000.0,61,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1315,0101,COMPTROLLER'S OFFICE,SALARIES,421186.0,65,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1315,0101.0001,COMPTROLLER'S OFFICE,STIPEND,15000.0,65,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1315,0102,COMPTROLLER'S OFFICE,OVERTIME,10000.0,65,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1315,0107,COMPTROLLER'S OFFICE,LONGEVITY PAY,9250.0,65,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1315,0410,COMPTROLLER'S OFFICE,OFFICE SUPPLIES,4000.0,65,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1315,0420,COMPTROLLER'S OFFICE,PRINTING & PUBLISHING,1000.0,65,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1315,0440,COMPTROLLER'S OFFICE,CONFERENCES & TRAVEL,1200.0,65,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1315,0450,COMPTROLLER'S OFFICE,DUES,370.0,65,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1315,0480,COMPTROLLER'S OFFICE,MAINTENANCE & REPAIR,36400.0,65,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1315,0490,COMPTROLLER'S OFFICE,CONTRACTUAL SERVICES,1460.0,65,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1320,0490.0065,AUDIT,AUDIT,51812.0,66,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1650,0410,CENTRAL SERVICES,OFFICE SUPPLIES,7000.0,67,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1650,0470,CENTRAL SERVICES,POSTAGE,24000.0,67,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1650,0480,CENTRAL SERVICES,MAINTENANCE & REPAIR,4500.0,67,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1650,0570,CENTRAL SERVICES,TELEPHONE,104100.0,67,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1650,0571,CENTRAL SERVICES,CELLULAR PHONE CHARGES,21000.0,67,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,4050,0410,"PUBLIC HEALTH, OTHER",OFFICE SUPPLIES,10000.0,68,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,4050,0440,"PUBLIC HEALTH, OTHER",CONFERENCES & TRAVEL,10000.0,68,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,4050,0460,"PUBLIC HEALTH, OTHER",TRAINING & INSTRUCTION,10000.0,68,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,4050,0490,"PUBLIC HEALTH, OTHER",CONTRACTUAL SERVICES,95000.0,68,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1330,0101,RECEIVER OF TAXES,SALARIES,147468.0,72,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1330,0101.0001,RECEIVER OF TAXES,STIPEND,5000.0,72,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1330,0107,RECEIVER OF TAXES,LONGEVITY PAY,3500.0,72,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1330,0110,RECEIVER OF TAXES,PART TIME HELP,0.0,72,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1330,0410,RECEIVER OF TAXES,OFFICE SUPPLIES,900.0,72,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1330,0420,RECEIVER OF TAXES,PRINTING & PUBLISHING,3000.0,72,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1330,0450,RECEIVER OF TAXES,DUES,250.0,72,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1330,0460,RECEIVER OF TAXES,TRAINING & INSTRUCTION,200.0,72,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1330,0480,RECEIVER OF TAXES,MAINTENANCE & REPAIR,1900.0,72,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1330,0490,RECEIVER OF TAXES,CONTRACTUAL SERVICES,16650.0,72,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0101,ASSESSOR'S OFFICE,SALARIES,307557.0,77,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0102,ASSESSOR'S OFFICE,OVERTIME,1800.0,77,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0107,ASSESSOR'S OFFICE,LONGEVITY PAY,3600.0,77,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0110,ASSESSOR'S OFFICE,PART TIME HELP,0.0,77,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0210,ASSESSOR'S OFFICE,OFFICE EQUIPMENT,250.0,77,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0410,ASSESSOR'S OFFICE,OFFICE SUPPLIES,1000.0,77,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0420.0001,ASSESSOR'S OFFICE,DATA PROCESSING,11550.0,77,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0420.0002,ASSESSOR'S OFFICE,TAX MAP UPDATING,4100.0,77,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0430,ASSESSOR'S OFFICE,BOOKS & SUBSCRIPTIONS,3000.0,77,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0440,ASSESSOR'S OFFICE,CONFERENCES & TRAVEL,4000.0,77,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0450,ASSESSOR'S OFFICE,DUES,1450.0,77,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0460,ASSESSOR'S OFFICE,TRAINING & INSTRUCTION,850.0,77,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0480,ASSESSOR'S OFFICE,MAINTENANCE & REPAIR,1000.0,78,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0490,ASSESSOR'S OFFICE,CONTRACTUAL SERVICES,25000.0,78,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0510,ASSESSOR'S OFFICE,VEHICLE MAINT & REPAIR,150.0,78,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1355,0520,ASSESSOR'S OFFICE,GASOLINE,200.0,78,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1360,0490,ASSESSMENT BD OF REVIEW,CONTRACTUAL SERVICES,2000.0,79,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1360,0500,ASSESSMENT BD OF REVIEW,MEAL ALLOWANCE,200.0,79,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1950,0700,TAX & ASSESSMENT ON PROPERTY,TAXES ON TOWN OWNED PROP,16000.0,80,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1964,0700.0001,PROPERTY TAX REFUNDS,PROPERTY TAX REFUNDS,100000.0,81,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0101,TOWN CLERK'S OFFICE,SALARIES,194915.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0101.0001,TOWN CLERK'S OFFICE,STIPEND,5500.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0102,TOWN CLERK'S OFFICE,OVERTIME,10000.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0107,TOWN CLERK'S OFFICE,LONGEVITY PAY,900.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0110,TOWN CLERK'S OFFICE,PART TIME HELP,16560.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0410,TOWN CLERK'S OFFICE,OFFICE SUPPLIES,2000.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0420,TOWN CLERK'S OFFICE,PRINTING & PUBLISHING,10000.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0430,TOWN CLERK'S OFFICE,BOOKS & SUBSCRIPTIONS,1100.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0450,TOWN CLERK'S OFFICE,DUES,125.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0460,TOWN CLERK'S OFFICE,TRAINING & INSTRUCTION,500.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0480,TOWN CLERK'S OFFICE,MAINTENANCE & REPAIR,2400.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0490,TOWN CLERK'S OFFICE,CONTRACTUAL SERVICES,9000.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1410,0530.0001,TOWN CLERK'S OFFICE,RECORDS MANAGEMENT,4400.0,86,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1421,0420,TOWN CODE,PRINTING & PUBLISHING,6000.0,88,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1450,0490,ELECTIONS,CONTRACTUAL SERVICES,22000.0,89,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,5650,0420,PARKING,PRINTING & PUBLISHING,1710.0,90,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,5650,0480.0001,PARKING,MAINTENANCE OF LAND/BLDG,2500.0,90,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,5650,0490,PARKING,CONTRACTUAL SERVICES,36000.0,90,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,5650,0560,PARKING,UTILITIES,13000.0,90,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,5650,0580.0001,PARKING,LIABILITY INSURANCE,15000.0,90,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1420,0490,TOWN COUNSEL,CONTRACTUAL SVCS LEGAL RETAINER,191400.0,92,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1420,0490.0003,TOWN COUNSEL,LEGAL DISBURSEMENTS,1000.0,92,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1420,0490.0004,TOWN COUNSEL,LITIGATION,175000.0,92,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8030,0420,LEGAL FEES,NON RETAINER/SPECIAL PROJECTS,180000.0,93,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0101,DEVELOPMENT DEPARTMENT,SALARIES,712759.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0102,DEVELOPMENT DEPARTMENT,OVERTIME,36283.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0102.0001,DEVELOPMENT DEPARTMENT,ARCHITECTURAL BD OVERTIME,6000.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0105,DEVELOPMENT DEPARTMENT,INTERNSHIPS,3000.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0107,DEVELOPMENT DEPARTMENT,LONGEVITY PAY,9800.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0110,DEVELOPMENT DEPARTMENT,PART TIME HELP,119020.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0410,DEVELOPMENT DEPARTMENT,OFFICE SUPPLIES,2410.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0420,DEVELOPMENT DEPARTMENT,PRINTING & PUBLISHING,2180.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0430,DEVELOPMENT DEPARTMENT,BOOKS & SUBSCRIPTIONS,1938.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0440,DEVELOPMENT DEPARTMENT,CONFERENCES & TRAVEL,750.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0450,DEVELOPMENT DEPARTMENT,DUES,856.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0460,DEVELOPMENT DEPARTMENT,TRAINING & INSTRUCTION,995.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0480,DEVELOPMENT DEPARTMENT,MAINTENANCE & REPAIR,18030.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0490,DEVELOPMENT DEPARTMENT,CONTRACTUAL SERVICES,1150.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0510,DEVELOPMENT DEPARTMENT,VEHICLE MAINT & REPAIR,5000.0,100,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0520,DEVELOPMENT DEPARTMENT,GASOLINE,1400.0,101,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1440,0550,DEVELOPMENT DEPARTMENT,UNIFORMS/BOOTS,750.0,101,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8090,0620,STORMWATER,ADMIN/ENG - STORMWATER,5000.0,102,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8090,0620.0001,STORMWATER,EDUCATION-STORMWATER,50.0,102,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8010,0101,ZONING BOARD,SALARIES,74727.0,103,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8010,0102,ZONING BOARD,OVERTIME,3177.0,103,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8010,0420,ZONING BOARD,PRINTING & PUBLISHING,6000.0,103,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8020,0101,PLANNING BOARD,SALARIES,279783.0,104,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8020,0102,PLANNING BOARD,OVERTIME,10000.0,104,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8020,0107,PLANNING BOARD,LONGEVITY PAY,2600.0,104,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8020,0410,PLANNING BOARD,OFFICE SUPPLIES,0.0,104,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8020,0420,PLANNING BOARD,PRINTING & PUBLISHING,5000.0,104,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8020,0430,PLANNING BOARD,BOOKS & SUBSCRIPTIONS,700.0,104,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8020,0440,PLANNING BOARD,CONFERENCES & TRAVEL,2000.0,104,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8020,0450,PLANNING BOARD,DUES,1502.0,104,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8020,0460,PLANNING BOARD,TRAINING & INSTRUCTION,1300.0,104,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8020,0490.0040,PLANNING BOARD,TOWN BOARD CONSULTING,50000.0,104,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8020,0490.0042,PLANNING BOARD,MASTER PLAN CONSULTING,50000.0,104,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,8020,0494,PLANNING BOARD,CHAP CROSSING-LEGAL,25000.0,104,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1490,0101,PUBLIC WORKS ADMINISTRATION,SALARIES,155540.0,109,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1490,0102,PUBLIC WORKS ADMINISTRATION,OVERTIME,2000.0,109,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1490,0107,PUBLIC WORKS ADMINISTRATION,LONGEVITY PAY,2217.0,109,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1490,0110,PUBLIC WORKS ADMINISTRATION,PART TIME HELP,14000.0,109,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1490,0410,PUBLIC WORKS ADMINISTRATION,OFFICE SUPPLIES,2500.0,109,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1490,0420,PUBLIC WORKS ADMINISTRATION,PRINTING & PUBLISHING,250.0,109,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1490,0430,PUBLIC WORKS ADMINISTRATION,BOOKS & SUBSCRIPTIONS,250.0,109,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1490,0440,PUBLIC WORKS ADMINISTRATION,CONFERENCES & TRAVEL,500.0,109,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1490,0450,PUBLIC WORKS ADMINISTRATION,DUES,1000.0,109,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1490,0460,PUBLIC WORKS ADMINISTRATION,TRAINING & INSTRUCTION,1500.0,109,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1490,0480,PUBLIC WORKS ADMINISTRATION,MAINTENANCE & REPAIR,2000.0,109,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1490,0493,PUBLIC WORKS ADMINISTRATION,GIS MAINTENANCE,5000.0,109,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1620,0410,TOWN HALL,OFFICE SUPPLIES,500.0,111,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1620,0420.0003,TOWN HALL,DEPARTMENTAL SUPPLIES,500.0,111,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1620,0480,TOWN HALL,MAINTENANCE & REPAIR,500.0,111,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1620,0480.0001,TOWN HALL,MAINTENANCE OF GROUNDS,5000.0,111,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1620,0480.0002,TOWN HALL,BUILDING MAINTENANCE,30000.0,111,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1620,0490.0007,TOWN HALL,ELEVATOR MAINTENANCE,5700.0,111,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1620,0490.0008,TOWN HALL,HVAC,25000.0,111,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1620,0490.0009,TOWN HALL,OFFICE CLEANING,35000.0,111,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1620,0530,TOWN HALL,SPECIAL PROJECTS,30000.0,111,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1620,0560,TOWN HALL,UTILITIES,70000.0,111,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1621,0101,OTHER TOWN BUILDINGS,SALARIES,378045.0,112,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1621,0102,OTHER TOWN BUILDINGS,OVERTIME,19000.0,112,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1621,0107,OTHER TOWN BUILDINGS,LONGEVITY PAY,9600.0,112,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1621,0420.0003,OTHER TOWN BUILDINGS,DEPARTMENTAL SUPPLIES,500.0,112,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1621,0480.0001,OTHER TOWN BUILDINGS,MAINTENANCE OF LAND/BLDG,0.0,112,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1621,0490.0009,OTHER TOWN BUILDINGS,OFFICE CLEANING,29000.0,112,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1621,0490.0013,OTHER TOWN BUILDINGS,TRAIN STATION MAINTENANCE,7500.0,112,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1621,0490.0037,OTHER TOWN BUILDINGS,CONTRACTUAL SERVICES,51850.0,112,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1621,0510,OTHER TOWN BUILDINGS,VEHICLE MAINT & REPAIR,8000.0,112,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1621,0550,OTHER TOWN BUILDINGS,UNIFORMS/BOOTS,800.0,112,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1621,0560.0004,OTHER TOWN BUILDINGS,UTILITIES: 210 HUNTS LANE,300.0,112,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1621,0560.0005,OTHER TOWN BUILDINGS,UTILITIES: TRAIN STATION,3000.0,112,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,5132,0480.0002,PUBLIC WORKS GARAGE,BUILDING MAINTENANCE,20000.0,114,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,5132,0490.0020,PUBLIC WORKS GARAGE,EXTERMINATION SERVICES,600.0,114,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,5132,0560,PUBLIC WORKS GARAGE,UTILITIES,50000.0,114,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1680,0420,MANAGEMENT INFO SYSTEMS,PRINTING & PUBLISHING,2000.0,116,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1680,0420.0003,MANAGEMENT INFO SYSTEMS,DEPARTMENTAL SUPPLIES,7000.0,116,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1680,0480,MANAGEMENT INFO SYSTEMS,MAINTENANCE & REPAIR,30000.0,116,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,1680,0490,MANAGEMENT INFO SYSTEMS,CONTRACTUAL SERVICES,125000.0,116,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3010,0420,PUBLIC SAFETY ADMINISTRATION,PRINTING & PUBLISHING,4600.0,121,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3010,0420.0003,PUBLIC SAFETY ADMINISTRATION,DEPARTMENTAL SUPPLIES,5400.0,121,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0101,POLICE,SALARIES,4600686.0,122,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0101.0011,POLICE,EDUCATIONAL CREDITS,690.0,122,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0102,POLICE,OVERTIME,322187.0,122,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0103,POLICE,HOLIDAY PAY,300000.0,122,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0107,POLICE,LONGEVITY PAY,99050.0,122,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0210,POLICE,OFFICE EQUIPMENT,1000.0,122,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0220,POLICE,DEPARTMENTAL EQUIPMENT,3000.0,122,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0230,POLICE,OFFICE FURNITURE,2000.0,122,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0250,POLICE,COMMUNICATIONS,8068.0,122,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0260,POLICE,VEHICLES,126638.0,122,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0410,POLICE,OFFICE SUPPLIES,4700.0,122,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0410.0002,POLICE,FIRST AID EQUIP&SUPPLIES,5150.0,122,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0420,POLICE,PRINTING & PUBLISHING,2850.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0420.0003,POLICE,DEPARTMENTAL SUPPLIES,16304.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0430,POLICE,BOOKS & SUBSCRIPTIONS,2601.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0440,POLICE,CONFERENCES & TRAVEL,12100.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0450,POLICE,DUES,1325.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0460,POLICE,TRAINING & INSTRUCTION,11615.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0480,POLICE,MAINTENANCE & REPAIR,6890.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0490,POLICE,CONTRACTUAL SERVICES,3200.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0490.0001,POLICE,LEASE/MAINT CONTRACTS,62791.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0510,POLICE,VEHICLE MAINT & REPAIR,50000.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0520,POLICE,GASOLINE,40000.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0530,POLICE,SPECIAL PROJECTS,4000.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0550,POLICE,UNIFORMS/BOOTS,12550.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0551,POLICE,OFFICER UNIFORM ALLOWANCE,12650.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0570,POLICE,TELEPHONE,720.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3120,0590,POLICE,EDUCATIONAL REIMBURSEMENT,6000.0,123,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3121,0101,NON-POLICE PERSONNEL,SALARIES,128614.0,125,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3121,0102,NON-POLICE PERSONNEL,OVERTIME,2500.0,125,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3121,0107,NON-POLICE PERSONNEL,LONGEVITY PAY,2000.0,125,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3121,0110,NON-POLICE PERSONNEL,PART TIME HELP,126488.0,125,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3121,0550,NON-POLICE PERSONNEL,UNIFORMS/BOOTS,2000.0,125,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3510,0101,ANIMAL CONTROL,SALARIES,53702.0,126,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3510,0102,ANIMAL CONTROL,OVERTIME,2500.0,126,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3510,0110,ANIMAL CONTROL,PART TIME HELP,0.0,126,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3510,0420.0003,ANIMAL CONTROL,DEPARTMENTAL SUPPLIES,500.0,126,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,3510,0490,ANIMAL CONTROL,CONTRACTUAL SERVICES,14300.0,126,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7020,0101,RECREATION ADMINISTRATION,SALARIES,462581.0,133,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7020,0102,RECREATION ADMINISTRATION,OVERTIME,0.0,133,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7020,0107,RECREATION ADMINISTRATION,LONGEVITY PAY,3600.0,133,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7020,0110,RECREATION ADMINISTRATION,PART TIME HELP,30000.0,133,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7020,0410,RECREATION ADMINISTRATION,OFFICE SUPPLIES,3650.0,133,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7020,0420,RECREATION ADMINISTRATION,PRINTING & PUBLISHING,2500.0,133,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7020,0440,RECREATION ADMINISTRATION,CONFERENCES & TRAVEL,2255.0,133,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7020,0450,RECREATION ADMINISTRATION,DUES,1435.0,133,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7020,0460,RECREATION ADMINISTRATION,TRAINING & INSTRUCTION,850.0,133,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7020,0480,RECREATION ADMINISTRATION,MAINTENANCE & REPAIR,3000.0,133,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7020,0490,RECREATION ADMINISTRATION,CONTRACTUAL SERVICES,23000.0,133,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7020,0570,RECREATION ADMINISTRATION,TELEPHONE,1500.0,133,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0101,PARKS,SALARIES,462030.0,135,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0102,PARKS,OVERTIME,19500.0,135,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0106,PARKS,SEASONAL HELP,40000.0,135,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0107,PARKS,LONGEVITY PAY,5850.0,135,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0220,PARKS,DEPARTMENTAL EQUIPMENT,35639.0,135,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0260,PARKS,VEHICLES,0.0,135,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0420.0003,PARKS,DEPARTMENTAL SUPPLIES,7000.0,135,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0460,PARKS,TRAINING & INSTRUCTION,1000.0,135,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0480,PARKS,MAINTENANCE & REPAIR,6000.0,135,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0480.0001,PARKS,MAINTENANCE OF LAND/BLDG,55000.0,135,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0480.0002,PARKS,TRAIL MAINTENANCE,1250.0,135,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0490.0060,PARKS,BUSH & TREE WORK,16000.0,135,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0510,PARKS,VEHICLE MAINT & REPAIR,7400.0,136,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0520,PARKS,GASOLINE,13500.0,136,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0550,PARKS,UNIFORMS/BOOTS,10485.0,136,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0560,PARKS,UTILITIES,13500.0,136,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0560.0010,PARKS,UTILITIES: MAINT BUILDING,6500.0,136,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0560.0011,PARKS,UTILITIES: REC FIELD LGTS,20000.0,136,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7110,0570,PARKS,TELEPHONE,3100.0,136,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7140,0101,COMMUNITY CENTER,SALARIES,0.0,137,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7140,0102,COMMUNITY CENTER,OVERTIME,0.0,137,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7140,0106.0018,COMMUNITY CENTER,COMM CENTER RECEPTIONIST,45000.0,137,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7140,0107,COMMUNITY CENTER,LONGEVITY PAY,0.0,137,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7140,0420.0003,COMMUNITY CENTER,DEPARTMENTAL SUPPLIES,0.0,137,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7140,0480,COMMUNITY CENTER,MAINTENANCE & REPAIR,200.0,137,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7140,0480.0002,COMMUNITY CENTER,BUILDING MAINTENANCE,6000.0,137,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7140,0550,COMMUNITY CENTER,UNIFORMS/BOOTS,1000.0,137,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7140,0560.0002,COMMUNITY CENTER,UTILITIES: COMMUNITY CTR,13500.0,137,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7150,0110,ART CENTER,PART TIME HELP,17500.0,138,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7150,0220,ART CENTER,DEPARTMENTAL EQUIPMENT,0.0,138,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7150,0420.0003,ART CENTER,DEPARTMENTAL SUPPLIES,7500.0,138,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7150,0480.0001,ART CENTER,KILN MAINT & REPAIR,300.0,138,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7150,0480.0002,ART CENTER,BUILDING MAINTENANCE,10000.0,138,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7150,0490,ART CENTER,CONTRACTUAL SERVICES,78000.0,138,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7150,0560,ART CENTER,UTILITIES,6500.0,138,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7155,0110,CHAPPAQUA PERFORMING ARTS CENTER,PART TIME HELP,10000.0,139,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7155,0480.0001,CHAPPAQUA PERFORMING ARTS CENTER,CPAC.LAND / PROPERTY MAINT,5000.0,139,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7155,0480.0002,CHAPPAQUA PERFORMING ARTS CENTER,CPAC.BUILDING MAINTENANCE,25000.0,139,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7155,0490,CHAPPAQUA PERFORMING ARTS CENTER,CPAC.CONTRACTUAL SERVICES,6000.0,139,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7155,0490.0008,CHAPPAQUA PERFORMING ARTS CENTER,CPAC.HVAC MAINTENANCE/REPA,10000.0,139,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7155,0560,CHAPPAQUA PERFORMING ARTS CENTER,CPAC.UTILITIES,20000.0,139,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7160,0106.0015,SPECIAL PROGRAMS,SPECIAL EVENTS STAFF,8000.0,140,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7160,0420.0015,SPECIAL PROGRAMS,SPECIAL EVENTS SUPPLY,57750.0,140,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7160,0420.0035,SPECIAL PROGRAMS,DEVELOPMENTALLY DISABLED,14488.0,140,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7160,0490.0053,SPECIAL PROGRAMS,CO-SPONSORED RECREATION PROGRAMS,80000.0,140,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7310,0101,YOUTH ATHLETICS,SALARIES,0.0,141,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7310,0102,YOUTH ATHLETICS,OVERTIME,0.0,141,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7310,0105,YOUTH ATHLETICS,INTERNSHIPS,1500.0,141,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7310,0106.0009,YOUTH ATHLETICS,FLAG FOOTBALL STAFF,6000.0,141,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7310,0106.0011,YOUTH ATHLETICS,BASKETBALL STAFF,10500.0,141,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7310,0106.0022,YOUTH ATHLETICS,ATTENENDANT - LIGHTS,0.0,141,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7310,0106.0033,YOUTH ATHLETICS,VAN DRIVER,0.0,141,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7310,0107,YOUTH ATHLETICS,LONGEVITY PAY,0.0,141,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7310,0420.0009,YOUTH ATHLETICS,FLAG FOOTBALL SUPPLY,14000.0,141,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7310,0420.0011,YOUTH ATHLETICS,BASKETBALL SUPPLY,10735.0,141,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7310,0490.0005,YOUTH ATHLETICS,RENTAL EXPENSE,3700.0,141,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7310,0530.0020,YOUTH ATHLETICS,YOUTH ATHLETICS.SPECIAL PROJECTS,20000.0,141,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7311,0106.0001,YOUTH FITNESS,INSTRUCTORS,7000.0,143,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7311,0650,YOUTH FITNESS,PROGRAM SUPPORT,14500.0,143,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7312,0106.0003,CAMPS,DAY CAMP STAFF,108000.0,144,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7312,0106.0005,CAMPS,TOTS CAMP STAFF,57500.0,144,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7312,0106.0031,CAMPS,TRAVEL CAMP STAFF,42000.0,144,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7312,0420.0005,CAMPS,TOTS CAMP SUPPLY,19000.0,144,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7312,0420.0030,CAMPS,CIT TRIP SUPPLIES & BUSES,500.0,144,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7312,0420.0300,CAMPS,DAY CAMP SUPPLIES,99241.0,144,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7312,0420.0302,CAMPS,TRAVEL CAMP SUPPLIES,58110.0,144,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7313,0106.0033,TEENS,TEEN LEADERS,0.0,145,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7313,0420.0033,TEENS,TEEN SUPPLIES,17000.0,145,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7620,0101,ADULT RECREATION,SALARIES,0.0,146,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7620,0102,ADULT RECREATION,OVERTIME,2500.0,146,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7620,0106.0001,ADULT RECREATION,INSTRUCTORS,1500.0,146,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7620,0107,ADULT RECREATION,LONGEVITY PAY,0.0,146,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7620,0420.0010,ADULT RECREATION,TENNIS SUPPLY,350.0,146,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7620,0420.0021,ADULT RECREATION,SOFTBALL,32660.0,146,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7620,0420.0022,ADULT RECREATION,BASKETBALL,8700.0,146,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7620,0490,ADULT RECREATION,CONTRACTUAL SERVICES,14000.0,146,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7620,0650.0010,ADULT RECREATION,FITNESS SUPPLIES,150.0,146,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7989,0101,SENIOR RECREATION,SALARIES,0.0,147,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7989,0102,SENIOR RECREATION,OVERTIME,1000.0,147,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7989,0107,SENIOR RECREATION,LONGEVITY PAY,0.0,147,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7989,0107.0020,SENIOR RECREATION,SENIOR CITIZEN STAFF,24818.0,147,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7989,0470,SENIOR RECREATION,POSTAGE,1100.0,147,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7989,0650,SENIOR RECREATION,PROGRAM SUPPORT,23000.0,147,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7989,0650.0001,SENIOR RECREATION,SENIOR CITIZEN TRIPS,10000.0,147,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7989,0650.0002,SENIOR RECREATION,SENIOR CITIZEN SUPPLIES,6500.0,147,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7990,0110,SENIOR SOCIAL SERVICES,PART TIME HELP,27500.0,148,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7990,0570,SENIOR SOCIAL SERVICES,TELEPHONE,100.0,148,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7990,0650,SENIOR SOCIAL SERVICES,PROGRAM SUPPORT,48230.0,148,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,7990,0650.0003,SENIOR SOCIAL SERVICES,SNAP,26100.0,148,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9000,0810.0001,EMPLOYEE BENEFITS,EMPLOYEE'S STATE RETIREMENT,605638.0,149,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9000,0810.0001.0001,EMPLOYEE BENEFITS,POLICE & FIRE STATE RETIREMENT,1284820.0,149,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9000,0810.0002,EMPLOYEE BENEFITS,SOCIAL SECURITY - FICA,665921.0,149,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9000,0810.0003,EMPLOYEE BENEFITS,MEDICARE,155740.0,149,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9000,0810.0004,EMPLOYEE BENEFITS,WORKERS COMPENSATION,178642.0,149,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9000,0810.0005,EMPLOYEE BENEFITS,MTA P/R TAX,36558.0,149,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9000,0810.0006,EMPLOYEE BENEFITS,HEALTH INSURANCE,3829878.0,149,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9000,0810.0007,EMPLOYEE BENEFITS,DENTAL INSURANCE,144026.0,149,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9000,0810.0008,EMPLOYEE BENEFITS,VISION CARE INSURANCE,12292.0,149,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9000,0810.0012,EMPLOYEE BENEFITS,UNEMPLOYMENT,20000.0,149,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9000,0810.0055,EMPLOYEE BENEFITS,DISABILITY INSURANCE,3179.0,149,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9700,0610.0001,DEBT SERVICES,BOND PRINCIPAL,1346299.0,150,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9700,0710.0001,DEBT SERVICES,BOND INTEREST,281952.0,150,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,A,9900,0091.0005,INTERFUND TRANSFERS,TRANSFER TO CAPITAL FUND,125000.0,151,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,C4,9700,0610.0001,DEBT SERVICES,BOND PRINCIPAL,6588.0,244,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,C4,9700,0710.0001,DEBT SERVICES,BOND INTEREST,2468.0,244,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,CR1,8160,0480.0001,REFUSE & GARBAGE COLLECT,MAINTENANCE OF LAND/BLDG,4128.0,202,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,CR1,8160,0490,REFUSE & GARBAGE COLLECT,CONTRACTUAL SERVICES,27000.0,202,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,CR1,8160,0490.0037,REFUSE & GARBAGE COLLECT,CONTRACTUAL SERVICES,6000.0,202,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,CR2,8160,0480.0001,REFUSE & GARBAGE COLLECT,MAINTENANCE OF LAND/BLDG,21000.0,204,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,CR2,8160,0490,REFUSE & GARBAGE COLLECT,CONTRACTUAL SERVICES,24000.0,204,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,CR2,8160,0490.0037,REFUSE & GARBAGE COLLECT,CONTRACTUAL SERVICES,10200.0,204,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0101,GENERAL HIGHWAY REPAIR,SALARIES,1013337.0,158,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0102,GENERAL HIGHWAY REPAIR,OVERTIME,90000.0,158,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0107,GENERAL HIGHWAY REPAIR,LONGEVITY PAY,22850.0,158,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0110,GENERAL HIGHWAY REPAIR,PART TIME HELP,15000.0,158,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0220,GENERAL HIGHWAY REPAIR,DEPARTMENTAL EQUIPMENT,15000.0,158,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0260,GENERAL HIGHWAY REPAIR,VEHICLES,30000.0,158,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0420.0003,GENERAL HIGHWAY REPAIR,DEPARTMENTAL SUPPLIES,10000.0,158,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0430.0010,GENERAL HIGHWAY REPAIR,ROAD PAVING,900000.0,158,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0430.0011,GENERAL HIGHWAY REPAIR,ROAD MAINTENANCE MATERIAL,180000.0,158,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0430.0012,GENERAL HIGHWAY REPAIR,PAVEMENT MARKINGS,2000.0,158,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0430.0013,GENERAL HIGHWAY REPAIR,DRAINAGE,20000.0,158,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0460,GENERAL HIGHWAY REPAIR,TRAINING & INSTRUCTION,7500.0,158,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0490.0005,GENERAL HIGHWAY REPAIR,RENTAL EXPENSE,1000.0,159,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0490.0037,GENERAL HIGHWAY REPAIR,CONTRACTUAL SERVICES,17000.0,159,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0493,GENERAL HIGHWAY REPAIR,GIS MAINTENANCE,5000.0,159,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0500,GENERAL HIGHWAY REPAIR,MEAL ALLOWANCE,200.0,159,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0520,GENERAL HIGHWAY REPAIR,GASOLINE,13000.0,159,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0520.0001,GENERAL HIGHWAY REPAIR,DIESEL,50000.0,159,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5110,0800,GENERAL HIGHWAY REPAIR,CONTINGENT ACCOUNT,44604.0,159,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5112,0480.0020,PERMANENT IMPROVEMENTS,PERMANENT IMPROVEMENTS,345000.0,160,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0101,HIGHWAY EQUIPMENT MAINTENANCE,SALARIES,280325.0,161,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0102,HIGHWAY EQUIPMENT MAINTENANCE,OVERTIME,15000.0,161,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0107,HIGHWAY EQUIPMENT MAINTENANCE,LONGEVITY PAY,4500.0,161,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0220,HIGHWAY EQUIPMENT MAINTENANCE,DEPARTMENTAL EQUIPMENT,16000.0,161,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0250,HIGHWAY EQUIPMENT MAINTENANCE,COMMUNICATIONS,5000.0,161,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0420.0003,HIGHWAY EQUIPMENT MAINTENANCE,DEPARTMENTAL SUPPLIES,10000.0,161,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0460,HIGHWAY EQUIPMENT MAINTENANCE,TRAINING & INSTRUCTION,6000.0,161,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0480,HIGHWAY EQUIPMENT MAINTENANCE,MAINTENANCE & REPAIR,48000.0,161,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0490.0005,HIGHWAY EQUIPMENT MAINTENANCE,RENTAL EXPENSE,3000.0,161,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0490.0200,HIGHWAY EQUIPMENT MAINTENANCE,SAFETY/TESTING,2000.0,161,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0510,HIGHWAY EQUIPMENT MAINTENANCE,VEHICLE MAINT & REPAIR,100000.0,161,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0510.0003,HIGHWAY EQUIPMENT MAINTENANCE,TIRES,10000.0,161,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0510.0004,HIGHWAY EQUIPMENT MAINTENANCE,PAINTS,500.0,162,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0510.0005,HIGHWAY EQUIPMENT MAINTENANCE,"OIL, GREASE & LUBRICANTS",10000.0,162,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0510.0006,HIGHWAY EQUIPMENT MAINTENANCE,SOLVENTS & CHEMICALS,7500.0,162,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0510.0007,HIGHWAY EQUIPMENT MAINTENANCE,RADIO REPAIRS,1000.0,162,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0510.0008,HIGHWAY EQUIPMENT MAINTENANCE,SWEEPER REPAIRS,6000.0,162,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0510.0009,HIGHWAY EQUIPMENT MAINTENANCE,HAZARDOUS WASTE DISPOSAL,3500.0,162,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5130,0580.0001,HIGHWAY EQUIPMENT MAINTENANCE,LIABILITY INSURANCE,49000.0,162,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5140,0220.0010,HIGHWAY MISCELLANEOUS,SAFETY EQUIPMENT,1000.0,163,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5140,0420.0003,HIGHWAY MISCELLANEOUS,DEPARTMENTAL SUPPLIES,1500.0,163,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5140,0490.0060,HIGHWAY MISCELLANEOUS,BRUSH & TREE WORK,175000.0,163,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5140,0490.0061,HIGHWAY MISCELLANEOUS,UPPER MINKEL DAM - INSPECTIONS/MAINTENAN,55000.0,163,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5140,0490.0062,HIGHWAY MISCELLANEOUS,DUCK POND DAM - INSPECTION/MAINTENANCE,3240.0,163,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5140,0490.0200,HIGHWAY MISCELLANEOUS,SAFETY/TESTING,8000.0,163,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5140,0500.0001,HIGHWAY MISCELLANEOUS,ROAD TESTS/LICENSE FEES,1200.0,163,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5140,0530,HIGHWAY MISCELLANEOUS,SPECIAL PROJECTS,3000.0,163,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5140,0550,HIGHWAY MISCELLANEOUS,UNIFORMS/BOOTS,15000.0,163,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5142,0102,SNOW REMOVAL,OVERTIME,195000.0,164,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5142,0220,SNOW REMOVAL,DEPARTMENTAL EQUIPMENT,0.0,164,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5142,0420.0003,SNOW REMOVAL,DEPARTMENTAL SUPPLIES,500.0,164,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5142,0420.0060,SNOW REMOVAL,SALT,295000.0,164,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5142,0420.0061,SNOW REMOVAL,SAND,10000.0,164,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5142,0420.0062,SNOW REMOVAL,LIQUID DE-ICING,25000.0,164,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5142,0480,SNOW REMOVAL,MAINTENANCE & REPAIR,20000.0,164,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5142,0490,SNOW REMOVAL,CONTRACTUAL SERVICES,10000.0,164,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5142,0500,SNOW REMOVAL,MEAL ALLOWANCE,8000.0,164,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5150,0430.0012,TRAFFIC SAFETY & MAINTENANCE,PAVEMENT MARKINGS,15000.0,166,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,5150,0430.0015,TRAFFIC SAFETY & MAINTENANCE,TRAFFIC SAFETY MATERIALS,10000.0,166,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,8090,0620.0006,STORMWATER,PREVENTION-STORMWATER,8301.0,167,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,9000,0810.0001,EMPLOYEE BENEFITS,STATE RETIREMENT,182399.0,168,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,9000,0810.0002,EMPLOYEE BENEFITS,SOCIAL SECURITY - FICA,104198.0,168,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,9000,0810.0003,EMPLOYEE BENEFITS,MEDICARE,24369.0,168,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,9000,0810.0004,EMPLOYEE BENEFITS,WORKERS COMPENSATION,178546.0,168,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,9000,0810.0005,EMPLOYEE BENEFITS,MTA P/R TAX,5714.0,168,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,9000,0810.0006,EMPLOYEE BENEFITS,HEALTH INSURANCE,566702.0,168,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,9000,0810.0007,EMPLOYEE BENEFITS,DENTAL INSURANCE,22210.0,168,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,9000,0810.0008,EMPLOYEE BENEFITS,VISION CARE INSURANCE,3702.0,168,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,9000,0810.0055,EMPLOYEE BENEFITS,DISABILITY INSURANCE,957.0,168,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,9700,0610.0001,DEBT SERVICES,BOND PRINCIPAL,348816.0,169,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,9700,0710.0001,DEBT SERVICES,BOND INTEREST,70888.0,169,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,D,9900,0091.0005,INTERFUND TRANSFERS,TRANSFER TO CAPITAL FUND,0.0,170,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,F,3410,0490,NO FIRE PROTECTION DIST,CONTRACTUAL SERVICES,814776.0,218,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,F,3410,0490.0005,NO FIRE PROTECTION DIST,RENTAL EXPENSE,40641.0,218,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,F,3410,0490.0037,NO FIRE PROTECTION DIST,CONTRACTUAL SERVICES,44309.0,218,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,F,3410,0580.0001,NO FIRE PROTECTION DIST,LIABILITY INSURANCE,2000.0,218,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,L,5182,0480,STREET LIGHTING,MAINTENANCE & REPAIR,10000.0,215,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,L,5182,0490,STREET LIGHTING,CONTRACTUAL SERVICES,20000.0,215,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,L,5182,0560,STREET LIGHTING,UTILITIES,90000.0,215,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,M,8130,0480.0001,SEWAGE TREATMENT,MAINTENANCE OF LAND/BLDG,10000.0,254,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,M,8130,0490.0037,SEWAGE TREATMENT,CONTRACTUAL SERVICES,20000.0,254,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0101,REFUSE & GARBAGE COLLECT,SALARIES,427765.0,195,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0102,REFUSE & GARBAGE COLLECT,OVERTIME,9000.0,195,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0107,REFUSE & GARBAGE COLLECT,LONGEVITY PAY,8867.0,195,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0110,REFUSE & GARBAGE COLLECT,PART TIME HELP,20000.0,195,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0220,REFUSE & GARBAGE COLLECT,DEPARTMENTAL EQUIPMENT,7500.0,195,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0410,REFUSE & GARBAGE COLLECT,OFFICE SUPPLIES,500.0,195,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0420,REFUSE & GARBAGE COLLECT,PRINTING & PUBLISHING,2000.0,195,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0420.0003,REFUSE & GARBAGE COLLECT,DEPARTMENTAL SUPPLIES,3000.0,195,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0430,REFUSE & GARBAGE COLLECT,BOOKS & SUBSCRIPTIONS,300.0,195,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0430.0015,REFUSE & GARBAGE COLLECT,SIGNS,800.0,195,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0440,REFUSE & GARBAGE COLLECT,CONFERENCES & TRAVEL,1000.0,195,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0440.0040,REFUSE & GARBAGE COLLECT,LEAF BAGS,14000.0,195,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0440.0041,REFUSE & GARBAGE COLLECT,RECYCLING CONTAINERS/BAGS,8000.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0440.0042,REFUSE & GARBAGE COLLECT,BATTERY/TIRE DISPOSAL,6500.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0440.0043,REFUSE & GARBAGE COLLECT,REFRIGERATOR DISPOSAL,500.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0450,REFUSE & GARBAGE COLLECT,DUES,300.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0460,REFUSE & GARBAGE COLLECT,TRAINING & INSTRUCTION,1000.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0480,REFUSE & GARBAGE COLLECT,MAINTENANCE & REPAIR,60000.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0480.0002,REFUSE & GARBAGE COLLECT,BUILDING MAINTENANCE,5000.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0490,REFUSE & GARBAGE COLLECT,CONTRACTUAL SERVICES,1913360.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0490.0037,REFUSE & GARBAGE COLLECT,CONTRACTUAL SERVICES,313077.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0490.0065,REFUSE & GARBAGE COLLECT,AUDIT,650.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0490.0070,REFUSE & GARBAGE COLLECT,TRANSFER SITE CHARGES,707500.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0490.0071,REFUSE & GARBAGE COLLECT,SENIOR CIT ADD SERV CHRG,40000.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0490.0200,REFUSE & GARBAGE COLLECT,SAFETY/TESTING,2100.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0510,REFUSE & GARBAGE COLLECT,VEHICLE MAINT & REPAIR,22000.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0520,REFUSE & GARBAGE COLLECT,GASOLINE,4500.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0520.0001,REFUSE & GARBAGE COLLECT,DIESEL,22000.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0550,REFUSE & GARBAGE COLLECT,UNIFORMS/BOOTS,1000.0,196,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0560,REFUSE & GARBAGE COLLECT,UTILITIES,6000.0,197,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0560.0050,REFUSE & GARBAGE COLLECT,HEATING OIL,5000.0,197,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0570,REFUSE & GARBAGE COLLECT,TELEPHONE,1400.0,197,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0580.0001,REFUSE & GARBAGE COLLECT,LIABILITY INSURANCE,13670.0,197,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,8160,0800,REFUSE & GARBAGE COLLECT,CONTINGENT ACCOUNT,9449.0,197,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,9000,0810.0001,EMPLOYEE BENEFITS,STATE RETIREMENT,59591.0,198,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,9000,0810.0002,EMPLOYEE BENEFITS,SOCIAL SECURITY - FICA,29455.0,198,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,9000,0810.0003,EMPLOYEE BENEFITS,MEDICARE,6889.0,198,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,9000,0810.0004,EMPLOYEE BENEFITS,WORKERS COMPENSATION,23445.0,198,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,9000,0810.0005,EMPLOYEE BENEFITS,MTA P/R TAX,1615.0,198,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,9000,0810.0006,EMPLOYEE BENEFITS,HEALTH INSURANCE,185143.0,198,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,9000,0810.0007,EMPLOYEE BENEFITS,DENTAL INSURANCE,7256.0,198,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,9000,0810.0008,EMPLOYEE BENEFITS,VISION CARE INSURANCE,1209.0,198,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,9000,0810.0055,EMPLOYEE BENEFITS,DISABILITY INSURANCE,313.0,198,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,9700,0610.0001,DEBT SERVICES,BOND PRINCIPAL,33222.0,199,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,R,9700,0710.0001,DEBT SERVICES,BOND INTEREST,7472.0,199,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S1,8130,0490.0037,SEWAGE TREATMENT,CONTRACTUAL SERVICES,18800.0,222,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S1,9700,0610.0001,DEBT SERVICES,BOND PRINCIPAL,58000.0,223,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S1,9700,0710.0001,DEBT SERVICES,BOND INTEREST,49830.0,223,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S2,8130,0490.0037,SEWAGE TREATMENT,CONTRACTUAL SERVICES,15177.0,225,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S3,8130,0490.0037,SEWAGE TREATMENT,CONTRACTUAL SERVICES,20725.0,227,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S4,8130,0490.0037,SEWAGE TREATMENT,CONTRACTUAL SERVICES,20790.0,229,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S5,8130,0490.0037,SEWAGE TREATMENT,CONTRACTUAL SERVICES,32700.0,231,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S5,8130,0490.0083,SEWAGE TREATMENT,CONTRACTUAL SERVICES,25819.0,231,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S6,8130,0220,SEWAGE TREATMENT,DEPARTMENTAL EQUIPMENT,0.0,233,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S6,8130,0440.0014,SEWAGE TREATMENT,POWER FOR PS & WTP,12000.0,233,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S6,8130,0440.0101,SEWAGE TREATMENT,WATER,200.0,233,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S6,8130,0480,SEWAGE TREATMENT,MAINTENANCE & REPAIR,18940.0,233,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S6,8130,0490,SEWAGE TREATMENT,CONTRACTUAL SERVICES,28560.0,233,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S6,8130,0490.0037,SEWAGE TREATMENT,CONTRACTUAL SERVICES,118.0,233,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S6,8130,0560,SEWAGE TREATMENT,UTILITIES,0.0,233,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S7,8120,0490,SANITARY SEWERS,CONTRACTUAL SERVICES,6000.0,236,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S7,9700,0610.0001,DEBT SERVICES,BOND PRINCIPAL,14118.0,237,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,S7,9700,0710.0001,DEBT SERVICES,BOND INTEREST,5579.0,237,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SD,9700,0610.0001,DEBT SERVICES,BOND PRINCIPAL,42353.0,246,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SD,9700,0710.0001,DEBT SERVICES,BOND INTEREST,13831.0,246,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SM,4070,0490,HEALTH & COMMUNITY SERVICES,CONTRACTUAL SERVICES,345728.0,208,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SM,4070,0490.0037,HEALTH & COMMUNITY SERVICES,CONTRACTUAL SERVICES,23000.0,208,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SM,4071,0490.0037,OSSINING VOL. AMBULANCE CORP.,CONTRACTUAL SERVICES,5500.0,209,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SM,4071,0490,OSSINING VOL. AMBULANCE CORP.,CONTRACTUAL SERVICES,49600.0,209,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0101,WATER ADMINISTRATION,SALARIES,686183.0,179,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0101.0001,WATER ADMINISTRATION,STIPEND,3000.0,179,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0102,WATER ADMINISTRATION,OVERTIME,70000.0,179,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0107,WATER ADMINISTRATION,LONGEVITY PAY,8100.0,179,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0110,WATER ADMINISTRATION,PART TIME HELP,15000.0,179,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0210,WATER ADMINISTRATION,OFFICE EQUIPMENT,2000.0,179,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0220,WATER ADMINISTRATION,DEPARTMENTAL EQUIPMENT,25000.0,179,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0220.0010,WATER ADMINISTRATION,SAFETY EQUIPMENT,3000.0,179,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0260,WATER ADMINISTRATION,VEHICLES,225000.0,179,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0410,WATER ADMINISTRATION,OFFICE SUPPLIES,2000.0,179,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0420,WATER ADMINISTRATION,PRINTING & PUBLISHING,15000.0,179,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0420.0003,WATER ADMINISTRATION,DEPARTMENTAL SUPPLIES,5000.0,179,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0430,WATER ADMINISTRATION,BOOKS & SUBSCRIPTIONS,4000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0440,WATER ADMINISTRATION,CONFERENCES & TRAVEL,2000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0440.0010,WATER ADMINISTRATION,COST OF WATER - EXCESS PER CAPITA,475000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0440.0011,WATER ADMINISTRATION,PROPERTY & SEWER TAX,100.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0440.0021,WATER ADMINISTRATION,TAP MATERIALS,30000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0440.0022,WATER ADMINISTRATION,PUMP STATION MATERIALS,12000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0440.0023,WATER ADMINISTRATION,MAINS & SER LINES MATS,40000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0440.0024,WATER ADMINISTRATION,HYDRANT MATERIALS,50000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0440.0025,WATER ADMINISTRATION,METER MATERIALS,75000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0440.0026,WATER ADMINISTRATION,SEWER MATERIALS,20000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0440.0027,WATER ADMINISTRATION,LEAK SITE MATERIALS,40000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0440.0029,WATER ADMINISTRATION,INSTRUMENT MAINT & MATS,500.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0444,WATER ADMINISTRATION,BANK FEES,15000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0450,WATER ADMINISTRATION,DUES,2500.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0460,WATER ADMINISTRATION,TRAINING & INSTRUCTION,5000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0470,WATER ADMINISTRATION,POSTAGE,12000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0480,WATER ADMINISTRATION,MAINTENANCE & REPAIR,35000.0,180,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0480.0002,WATER ADMINISTRATION,BUILDING MAINTENANCE,12000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0490,WATER ADMINISTRATION,CONTRACTUAL SERVICES,100000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0490.0037,WATER ADMINISTRATION,CONTRACTUAL SERVICES,581976.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0490.0050,WATER ADMINISTRATION,WATER TESTING,30000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0490.0065,WATER ADMINISTRATION,AUDIT,7500.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0490.0200,WATER ADMINISTRATION,SAFETY/TESTING,5000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0493,WATER ADMINISTRATION,GIS MAINTENANCE,15000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0500,WATER ADMINISTRATION,MEAL ALLOWANCE,1500.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0510,WATER ADMINISTRATION,VEHICLE MAINT & REPAIR,18000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0520,WATER ADMINISTRATION,GASOLINE,10000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0520.0001,WATER ADMINISTRATION,DIESEL,5000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0530,WATER ADMINISTRATION,SPECIAL PROJECTS,20000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0530.0050,WATER ADMINISTRATION,CONTINGENCY ACCOUNT,10000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0550,WATER ADMINISTRATION,UNIFORMS/BOOTS,3000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0560,WATER ADMINISTRATION,UTILITIES,26000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0560.0020,WATER ADMINISTRATION,UTILITIES: PUMP STATIONS,10000.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0560.0021,WATER ADMINISTRATION,UTILITIES: GARAGE,500.0,181,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0560.0022,WATER ADMINISTRATION,HEATING OIL: GARAGE,13000.0,182,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0560.0023,WATER ADMINISTRATION,HEATING OIL:PUMP STATIONS,1500.0,182,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0570,WATER ADMINISTRATION,TELEPHONE,1500.0,182,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0580.0001,WATER ADMINISTRATION,LIABILITY INSURANCE,180000.0,182,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0700.0001,WATER ADMINISTRATION,PROPERTY TAX REFUNDS,1000.0,182,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8310,0800,WATER ADMINISTRATION,CONTINGENT ACCOUNT,24418.0,182,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0101,WATER PURIFICATION,SALARIES,59846.0,183,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0105,WATER PURIFICATION,INTERNSHIPS,7000.0,183,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0107,WATER PURIFICATION,LONGEVITY PAY,867.0,183,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0210,WATER PURIFICATION,OFFICE EQUIPMENT,3000.0,183,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0220,WATER PURIFICATION,DEPARTMENTAL EQUIPMENT,20000.0,183,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0220.0010,WATER PURIFICATION,SAFETY EQUIPMENT,8000.0,183,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0220.0020,WATER PURIFICATION,WATER TREATMENT EQUIPMENT,28000.0,183,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0220.0021,WATER PURIFICATION,LABORATORY EQUIPMENT,15000.0,183,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0450.0013,WATER PURIFICATION,TREATMENT CHEMICALS P'V,32416.0,183,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0450.0014,WATER PURIFICATION,WTP & PS PWR P'VILLE,121248.0,183,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0450.0015,WATER PURIFICATION,CROTON BACKUP - P'VILLE,24003.0,183,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0450.0016,WATER PURIFICATION,SLUDGE - P'VILLE,6000.0,183,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0450.0100,WATER PURIFICATION,VARIABLE COST - P'VILLE,737140.0,184,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0440.0013,WATER PURIFICATION,TREATMENT CHEMICALS,80574.0,184,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0440.0014,WATER PURIFICATION,POWER FOR PS & WTP,301417.0,184,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0440.0015,WATER PURIFICATION,POWER FOR CROTON BACKUP,59670.0,184,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0440.0016,WATER PURIFICATION,SLUDGE REMOVAL & DISPOSAL,18000.0,184,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0440.0100,WATER PURIFICATION,VARIABLE COST OF WATER,1832495.0,184,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0410,WATER PURIFICATION,OFFICE SUPPLIES,7500.0,184,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0420,WATER PURIFICATION,PRINTING & PUBLISHING,1000.0,184,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0420.0003,WATER PURIFICATION,DEPARTMENTAL SUPPLIES,5000.0,184,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0430,WATER PURIFICATION,BOOKS & SUBSCRIPTIONS,1500.0,184,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0440.0028,WATER PURIFICATION,LUBRICANT MATERIALS,3000.0,184,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0440.0029,WATER PURIFICATION,INSTRUMENT MAINT & MATS,88300.0,184,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0440.0030,WATER PURIFICATION,FILTER PLANT MATERIALS,114000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0440.0031,WATER PURIFICATION,HVAC BOILER SERVICE,10000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0440.0032,WATER PURIFICATION,OZONE SYSTEM MAINTENANCE,95000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0440.0033,WATER PURIFICATION,STANDBY GENERATOR SERVICE,18000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0450,WATER PURIFICATION,DUES,2000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0460,WATER PURIFICATION,TRAINING & INSTRUCTION,1000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0470,WATER PURIFICATION,POSTAGE,5000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0480,WATER PURIFICATION,MAINTENANCE & REPAIR,75000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0480.0002,WATER PURIFICATION,BUILDING MAINTENANCE,100000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0490,WATER PURIFICATION,CONTRACTUAL SERVICES,1129956.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0490.0019,WATER PURIFICATION,ENGINEERING SERVICES,5000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0490.0037,WATER PURIFICATION,CONTRACTUAL SERVICES,238479.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0490.0050,WATER PURIFICATION,WATER TESTING,8000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0490.0065,WATER PURIFICATION,AUDIT,2600.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0490.0200,WATER PURIFICATION,SAFETY/TESTING,12000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0510,WATER PURIFICATION,VEHICLE MAINT & REPAIR,1000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0520,WATER PURIFICATION,GASOLINE,1000.0,185,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0520.0001,WATER PURIFICATION,DIESEL,20000.0,186,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0530,WATER PURIFICATION,SPECIAL PROJECTS,90000.0,186,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0530.0050,WATER PURIFICATION,CONTINGENCY ACCOUNT,50000.0,186,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0550,WATER PURIFICATION,UNIFORMS/BOOTS,300.0,186,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0560,WATER PURIFICATION,UTILITIES,0.0,186,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0560.0024,WATER PURIFICATION,HEATING OIL: FILTER PLANT,75000.0,186,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0570,WATER PURIFICATION,TELEPHONE,4000.0,186,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0570.0008,WATER PURIFICATION,TELEMETER LINES,4500.0,186,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0580,WATER PURIFICATION,AUTO INSURANCE,1200.0,186,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,8330,0580.0001,WATER PURIFICATION,LIABILITY INSURANCE,75000.0,186,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,9000,0810.0001,EMPLOYEE BENEFITS,STATE RETIREMENT,105009.0,187,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,9000,0810.0002,EMPLOYEE BENEFITS,SOCIAL SECURITY - FICA,54214.0,187,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,9000,0810.0003,EMPLOYEE BENEFITS,MEDICARE,12679.0,187,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,9000,0810.0004,EMPLOYEE BENEFITS,WORKERS COMPENSATION,38565.0,187,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,9000,0810.0005,EMPLOYEE BENEFITS,MTA P/R TAX,2973.0,187,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,9000,0810.0006,EMPLOYEE BENEFITS,HEALTH INSURANCE,326254.0,187,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,9000,0810.0007,EMPLOYEE BENEFITS,DENTAL INSURANCE,12786.0,187,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,9000,0810.0008,EMPLOYEE BENEFITS,VISION CARE INSURANCE,2131.0,187,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,9000,0810.0055,EMPLOYEE BENEFITS,DISABILITY INSURANCE,551.0,187,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,9700,0610.0001,DEBT SERVICES,BOND PRINCIPAL,499739.0,188,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW,9700,0710.0001,DEBT SERVICES,BOND INTEREST,147730.0,188,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW2,8310,0490,WATER ADMINISTRATION,CONTRACTUAL SERVICES,13231.0,241,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW2,8310,0490.0037,WATER ADMINISTRATION,CONTRACTUAL SERVICES,6000.0,241,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW2,8310,0580.0001,WATER ADMINISTRATION,LIABILITY INSURANCE,4700.0,241,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW4,8310,0440.0023,WATER ADMINISTRATION,MAINS & SER LINES MATS,3000.0,250,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW4,8310,0440.0024,WATER ADMINISTRATION,HYDRANT MATERIALS,2800.0,250,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW4,8310,0490.0037,WATER ADMINISTRATION,CONTRACTUAL SERVICES,9500.0,250,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW4,9700,0610.0001,DEBT SERVICES,BOND PRINCIPAL,10865.0,251,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,SW4,9700,0710.0001,DEBT SERVICES,BOND INTEREST,5265.0,251,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,T,5650,0480.0001,PARKING,MAINTENANCE OF LAND/BLDG,75000.0,212,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,T,5650,0490.0037,PARKING,CONTRACTUAL SERVICES,50000.0,212,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+expense,T,5650,0580.0001,PARKING,LIABILITY INSURANCE,10000.0,212,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,1001,"",REAL PROPERTY TAXES,12431559.0,41,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,1090,"",PROP TAX INT & PENALTIES,450000.0,41,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,1235,"",TAX NOTICE FEES,2000.0,41,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,1120,"",COUNTY SALES TAX,4000000.0,41,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,1170,"",CONCESSION INCOME,450000.0,41,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,1170.0001,"",CONCESSION INCOME MILLWOOD CELL TOWER,24000.0,41,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,1255,"",TOWN CLERK FEES,5000.0,41,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,1520,"",POLICE FEES,145000.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,1550,"",DOG CONTROL FEES,500.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,1720,"",COMMUTER PARKING FEES,600000.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,1740,"",PARKING METER INCOME,100000.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0001,"",ADULT RECREATION,62500.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0003,"",MISCELLANEOUS,0.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0004,"",YOUTH RECREATION,48000.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0005,"",YOUTH ATHLETICS,93460.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0006,"",CAMPS,465000.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0007,"",ART CENTER,130000.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0008,"",TEENS,2000.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0009,"",SENIORS,13500.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0010,"",COMMUNITY CENTER,7000.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0011,"",SPECIAL PROGRAMS,2500.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0012,"",PARK RENTALS & FEES,5500.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0013,"",WALLACE AUDITORIUM,30000.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2001.0053,"",CO-SPONSORED RECREATION PROGRAMS,100000.0,42,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2110,"",ZONING FEES,15000.0,43,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2111,"",ZBA NOTIFICATION FEES,5000.0,43,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2116,"",PLANNING BD INSPECTIONS,10000.0,43,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2117,"",PLANNING BD APPLICATIONS,15000.0,43,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2118,"",PLANNING BD COST ESTIMATE,0.0,43,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2119,"",PB - NOTIFICATION FEES,2000.0,43,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2556,"",ENGINEERING MAP SALES,6000.0,43,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2771,"",POLICE PROTECTION,250000.0,43,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2401,"",INTEREST EARNINGS,25000.0,43,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2401.0001,"",INT EARNINGS DEBT SERVICE,2500.0,43,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2404,"",DIVIDEND EARNINGS - WORKERS COMPENSATION,30000.0,43,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2544,"",DOG LICENSES,10000.0,43,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2545,"",PLUMBING PERMITS,40000.0,44,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2555,"",BUILDING PERMITS,950000.0,44,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2610,"",FINES & FORFEITED BAIL,200000.0,44,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2615,"",SALE OF EQUIPMENT,5000.0,44,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2680,"",INSURANCE RECOVERIES,0.0,44,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,1257,"",REIMBURSEMENT: PB & ZBA CONSULTANT FEES,0.0,44,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2700,"",MEDICARE PART D EXP RMBRSMT,50000.0,44,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2701,"",REFUND PY APPROPRIATIONS,0.0,44,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2702,"",WORKERS COMP REIMBURSEMENTS,20000.0,44,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2770,"",UNANTICIPATED REVENUE,0.0,44,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2775,"",BOUNCED CHECK FEE,500.0,45,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2800.0001,"",INTERFUND REVENUE SPECIAL DISTRICTS,13000.0,45,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2800.0002,"",INTERFUND REVENUE AMBULANCE DISTRICT,28500.0,45,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2800.0003,"",INTERFUND REVENUE WATER DISTRICT,501684.0,45,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2800.0004,"",INTERFUND REVENUE REFUSE,185057.0,45,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2801,"",FROM SPECIAL DISTRICTS,0.0,45,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2810,"",FROM ENHANCED AMBULANCE,0.0,45,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,2816,"",FROM WATER DISTRICT,0.0,45,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,5032,"",FROM REFUSE DISTRICT,0.0,45,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,3001,"",STATE AID PER CAPITA,86471.0,45,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,3005,"",STATE AID MORTGAGE TAX,950000.0,45,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,3090,"",STATE AID - OTHER,0.0,46,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,3389,"",STATE AID - PUBLIC SAFETY,10000.0,46,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,4089,"","FEDERAL AID, OTHER",0.0,46,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,4401,"","FEDERAL AID, PUBLIC HEALTH",125000.0,46,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,3822,"",COUNTY AID SNAP,26668.0,46,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,3827,"",COUNTY AID - INTERPTR SVC,1000.0,46,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,3823,"",SNAP PROGRAM CONTRIBUTION,5000.0,46,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,6000,"",APPROPRIATED FUND BALANCE - DEBT SERVICE,150000.0,46,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,A,0000,6000.0001,"",APPROPRIATED FUND BALANCE,600000.0,46,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,C4,0000,1001,"",REAL PROPERTY TAXES,9056.0,243,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,CR1,8160,2130,REFUSE & GARBAGE COLLECT,DIRECT CHARGES,37128.0,201,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,CR1,8160,6000,REFUSE & GARBAGE COLLECT,APPROPRIATED FUND BALANCE,0.0,201,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,CR2,8160,1001,REFUSE & GARBAGE COLLECT,REAL PROPERTY TAXES,4200.0,203,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,CR2,8160,2130,REFUSE & GARBAGE COLLECT,DIRECT CHARGES,32886.0,203,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,CR2,8160,6000,REFUSE & GARBAGE COLLECT,APPROPRIATED FUND BALANCE,18114.0,203,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,1001,"",REAL PROPERTY TAXES,4572932.0,155,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2401,"",INTEREST EARNINGS,1000.0,155,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2404,"",DIVIDEND EARNINGS - WORKERS COMPENSATION,27601.0,155,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2615,"",SALE OF EQUIPMENT,5000.0,155,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2680,"",INSURANCE RECOVERIES,0.0,155,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,1256.0002,"",REIMB: GAS/DIESEL,4000.0,155,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2625,"",ADMIN FEE-RD OPEN PERMIT,6000.0,155,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2701,"",REFUND PY APPROPRIATIONS,0.0,155,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2800.0001,"",INTERFUND REVENUE SPECIAL DISTRICTS,43500.0,156,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2800.0002,"",INTERFUND REVENUE WATER,70000.0,156,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2800.0003,"",INTERFUND REVENUE GENERAL,291129.0,156,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2800.0004,"",INTERFUND REVENUE REFUSE,78020.0,156,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2800.0005,"",INTERFUND REVENUE REFUSE,50000.0,156,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2801,"",FROM SPECIAL DISTRICTS,0.0,156,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2816,"",FROM WATER DISTRICT,0.0,156,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2820,"",FROM GENERAL FUND,0.0,156,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,5032,"",FROM REFUSE DISTRICT,0.0,156,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,5032.0021,"",FROM REF. DIST.-RENTAL,0.0,156,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,3501,"",STATE AID CHIPS,345000.0,156,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,2300,"",ST & CO ROADS SNOW REMOVE,92876.0,156,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,6000,"",APPROPRIATED FUND BALANCE,0.0,157,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,D,0000,6000.0001,"",APPROPRIATED FUND BALANCE,140000.0,157,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,F,3410,1001,NO FIRE PROTECTION DIST,REAL PROPERTY TAXES,901726.0,217,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,F,3410,6000,NO FIRE PROTECTION DIST,APPROPRIATED FUND BALANCE,0.0,217,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,L,5182,1001,STREET LIGHTING,REAL PROPERTY TAXES,90000.0,214,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,L,5182,6000,STREET LIGHTING,APPROPRIATED FUND BALANCE,30000.0,214,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,M,5400,1001,PEDESTRIAN,REAL PROPERTY TAXES,30000.0,253,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,0000,2404,"",DIVIDEND EARNINGS - WORKERS COMPENSATION,6738.0,191,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,0000,2800.0001,"",INTERFUND REVENUE SPECIAL DISTRICTS,8500.0,191,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,0000,2800.0002,"",INTERFUND REVENUE CR,10200.0,191,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,0000,2800.0003,"",INTERFUND REVENUE WATER,27642.0,191,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,0000,2800.0004,"",INTERFUND REVENUE GENERAL,2693.0,191,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,0000,2800.0005,"",INTERFUND REVENUE HIGHWAY,17000.0,191,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,1001,REFUSE & GARBAGE COLLECT,REAL PROPERTY TAXES,2955500.0,192,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2130,REFUSE & GARBAGE COLLECT,DIRECT CHARGES,500.0,192,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2131,REFUSE & GARBAGE COLLECT,YARD WASTE,30000.0,192,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2132,REFUSE & GARBAGE COLLECT,"COMPOST BAGS, BINS, TIRES",7500.0,192,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2133,REFUSE & GARBAGE COLLECT,REFRIGERATORS,1000.0,192,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2134,REFUSE & GARBAGE COLLECT,NEWSPAPER/CARDBOARD,2000.0,192,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2650,REFUSE & GARBAGE COLLECT,SALE OF SCRAP MATERIALS,8000.0,192,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2660,REFUSE & GARBAGE COLLECT,COMPOST & MULCH SALES,35000.0,192,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2401,REFUSE & GARBAGE COLLECT,INTEREST EARNINGS,5000.0,192,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2615,REFUSE & GARBAGE COLLECT,SALE OF EQUIPMENT,0.0,193,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2701,REFUSE & GARBAGE COLLECT,REFUND PY APPROPRIATIONS,0.0,193,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2801,REFUSE & GARBAGE COLLECT,FROM SPECIAL DISTRICTS,0.0,193,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2801.0001,REFUSE & GARBAGE COLLECT,FROM COMMERCIAL REFUSE DISTRICTS,0.0,193,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2816,REFUSE & GARBAGE COLLECT,FROM WATER DISTRICT,0.0,193,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,2820,REFUSE & GARBAGE COLLECT,FROM GENERAL FUND,0.0,193,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,5110,REFUSE & GARBAGE COLLECT,FROM HIGHWAY FUND,0.0,193,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,R,8160,6000,REFUSE & GARBAGE COLLECT,APPROPRIATED FUND BALANCE,876075.0,193,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,S1,8130,1001,SEWAGE TREATMENT,REAL PROPERTY TAXES,25811.0,221,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,S1,8130,2130.0007,SEWAGE TREATMENT,DIRECT CHARGES IMA,25819.0,221,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,S1,8130,6000,SEWAGE TREATMENT,APPROPRIATED FUND BALANCE,75000.0,221,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,S2,8130,1001,SEWAGE TREATMENT,REAL PROPERTY TAXES,15177.0,224,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,S3,8130,1001,SEWAGE TREATMENT,REAL PROPERTY TAXES,20725.0,226,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,S4,8130,1001,SEWAGE TREATMENT,REAL PROPERTY TAXES,20790.0,228,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,S5,8130,1001,SEWAGE TREATMENT,REAL PROPERTY TAXES,58519.0,230,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,S6,8130,2130.0002,SEWAGE TREATMENT,DIRECT CHARGES - IN DIST,15650.0,232,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,S6,8130,2130.0003,SEWAGE TREATMENT,DIRECT CHARGES - OUT,44168.0,232,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,S6,8130,6000,SEWAGE TREATMENT,APPROPRIATED FUND BALANCE,0.0,232,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,S7,0000,1001,"",REAL PROPERTY TAXES,25697.0,235,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SD,0000,1001,"",REAL PROPERTY TAXES,56184.0,245,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SM,4070,1001,HEALTH & COMMUNITY SERVICES,REAL PROPERTY TAXES,368728.0,206,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SM,4071,1001,OSSINING VOL. AMBULANCE CORP.,REAL PROPERTY TAXES,55100.0,207,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,0000,2404,"",DIVIDEND EARNINGS - WORKERS COMPENSATION,2814.0,174,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,0000,2800.0001,"",INTERFUND REVENUE SPECIAL DISTRICTS,158426.0,174,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,1001,WATER ADMINISTRATION,REAL PROPERTY TAXES,991739.0,175,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2140,WATER ADMINISTRATION,GENERAL METERED SALES,4300000.0,175,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2140.0002,WATER ADMINISTRATION,NORTH CASTLE,6000.0,175,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2140.0003,WATER ADMINISTRATION,IBM YORKTOWN,425000.0,175,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2140.0005,WATER ADMINISTRATION,MOUNT PLEASANT:APPLE HILL,30000.0,175,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2140.0006,WATER ADMINISTRATION,MOUNT PLEASANT:OLD FARM,250000.0,175,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2140.0007,WATER ADMINISTRATION,MOUNT PLEASANT:MILL RIVER,75000.0,175,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2140.0010,WATER ADMINISTRATION,OSSINING,696.0,175,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2140.0011,WATER ADMINISTRATION,TOWN OF BEDFORD,1300.0,175,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2140.0045,WATER ADMINISTRATION,GENERAL METERED SALES,28000.0,175,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2140.0091,WATER ADMINISTRATION,WATER SALES-OTHER,635000.0,175,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2144,WATER ADMINISTRATION,WATER SERVICE CHARGES,25000.0,175,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2148,WATER ADMINISTRATION,INTEREST & PENALTIES,65000.0,176,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2416,WATER ADMINISTRATION,HYDRANT RENTAL,210318.0,176,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2665,WATER ADMINISTRATION,SALE OF TAPS,78300.0,176,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2666,WATER ADMINISTRATION,CROSS CONNECTION,3000.0,176,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2401,WATER ADMINISTRATION,INTEREST EARNINGS,10000.0,176,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2615,WATER ADMINISTRATION,SALE OF EQUIPMENT,0.0,176,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2680,WATER ADMINISTRATION,INSURANCE RECOVERIES,0.0,176,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2770,WATER ADMINISTRATION,UNANTICIPATED REVENUE,0.0,176,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,2801,WATER ADMINISTRATION,FROM SPECIAL DISTRICTS,0.0,177,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8310,6000,WATER ADMINISTRATION,APPROPRIATED FUND BALANCE,344519.0,177,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8330,2613,WATER PURIFICATION,P'VILLE FIXED,620000.0,178,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8330,2614,WATER PURIFICATION,P'VILLE VARIABLE,920807.0,178,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW,8330,6000.0003,WATER PURIFICATION,APP FB - FILTER PLANT,575000.0,178,Savings from earlier years,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW2,8310,1001,WATER ADMINISTRATION,REAL PROPERTY TAXES,10731.0,239,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW2,8310,2140.0013,WATER ADMINISTRATION,TWO CASTLES,12700.0,239,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW2,8310,2148,WATER ADMINISTRATION,INTEREST & PENALTIES,500.0,239,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW2,8310,2130,WATER ADMINISTRATION,DIRECT CHARGES,0.0,239,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW4,8310,1001,WATER ADMINISTRATION,REAL PROPERTY TAXES,10130.0,249,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW4,8310,2140.0016,WATER ADMINISTRATION,HIGH RIDGE WATER,21000.0,249,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,SW4,8310,2148,WATER ADMINISTRATION,INTEREST & PENALTIES,300.0,249,,town-of-new-castle_2022_adopted_62f3ff21.pdf
+revenue,T,5650,1001,PARKING,REAL PROPERTY TAXES,135000.0,211,,town-of-new-castle_2022_adopted_62f3ff21.pdf

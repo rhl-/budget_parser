@@ -1,0 +1,555 @@
+side,fund,function,object,department,description,amount,page,file
+expense,100,1010,100,BOARD,REGULAR,46948.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1010,409,BOARD,PRFDUESMTG,1150.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,100,JUSTICE,REGULAR,405125.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,101,JUSTICE,OVERTIME,10000.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,102,JUSTICE,LONGEVITY,3388.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,104,JUSTICE,SICK PAY,4000.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,106,JUSTICE,HEALTH STP,5250.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,110,JUSTICE,PART TIME,24033.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,201,JUSTICE,EQUIPMENT,300.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,405,JUSTICE,PRINTPOSTG,7000.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,406,JUSTICE,OFFCSUPPLS,6000.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,407,JUSTICE,MNTRPOFCEQ,8900.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,408,JUSTICE,CONSTBSECT,12250.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,409,JUSTICE,PRFDUESMTG,800.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,40901,JUSTICE,CONFERENCE,500.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,435,JUSTICE,UNIFORMS,800.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,446,JUSTICE,CONSULTING,360.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,453,JUSTICE,STENOTRANS,12000.0,7,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1110,490,JUSTICE,BOOKS,900.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1130,100,TRAFFIC VIOLATIONS BUREAU,REGULAR,41643.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1130,101,TRAFFIC VIOLATIONS BUREAU,OVERTIME,4000.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1130,102,TRAFFIC VIOLATIONS BUREAU,LONGEVITY,288.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1130,104,TRAFFIC VIOLATIONS BUREAU,SICK PAY,500.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1130,110,TRAFFIC VIOLATIONS BUREAU,PART TIME,9034.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1130,400,TRAFFIC VIOLATIONS BUREAU,CONTRACT'L,60000.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1130,405,TRAFFIC VIOLATIONS BUREAU,PRINTPOSTG,2000.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1130,406,TRAFFIC VIOLATIONS BUREAU,OFFCSUPPLS,650.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1130,407,TRAFFIC VIOLATIONS BUREAU,MNTRPOFCEQ,250.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1130,408,TRAFFIC VIOLATIONS BUREAU,CONSTBSECT,5000.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1130,453,TRAFFIC VIOLATIONS BUREAU,STENOTRANS,1000.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1220,100,SUPERVISOR,REGULAR,178477.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1220,102,SUPERVISOR,LONGEVITY,575.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1220,110,SUPERVISOR,PART TIME,0.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1220,201,SUPERVISOR,EQUIPMENT,1000.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1220,406,SUPERVISOR,OFFCSUPPLS,3000.0,8,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1220,409,SUPERVISOR,PRFDUESMTG,905.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1220,40901,SUPERVISOR,CONFERENCE,875.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1220,452,SUPERVISOR,TRNG/EDCTN,500.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1320,450,AUDITOR,AUDITOR,22592.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,100,TAX RECEIVER,REGULAR,148705.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,101,TAX RECEIVER,OVERTIME,3000.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,102,TAX RECEIVER,LONGEVITY,575.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,106,TAX RECEIVER,HEALTH STP,5250.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,110,TAX RECEIVER,PART TIME,13651.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,201,TAX RECEIVER,EQUIPMENT,1200.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,400,TAX RECEIVER,CONTRACT'L,1500.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,405,TAX RECEIVER,PRINTPOSTG,16200.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,406,TAX RECEIVER,OFFCSUPPLS,900.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,407,TAX RECEIVER,MNTRPOFCEQ,3886.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,409,TAX RECEIVER,PRFDUESMTG,750.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,40901,TAX RECEIVER,CONFERENCE,1550.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,40902,TAX RECEIVER,MILEAGE,0.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,452,TAX RECEIVER,TRNG/EDCTN,125.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1330,490,TAX RECEIVER,BOOKS,50.0,9,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,100,ASSESSMENT,REGULAR,403070.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,101,ASSESSMENT,OVERTIME,1000.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,102,ASSESSMENT,LONGEVITY,3700.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,104,ASSESSMENT,SICK PAY,2500.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,106,ASSESSMENT,HEALTH STP,5250.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,201,ASSESSMENT,EQUIPMENT,4750.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,400,ASSESSMENT,CONTRACT'L,24400.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,405,ASSESSMENT,PRINTPOSTG,4000.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,406,ASSESSMENT,OFFCSUPPLS,1500.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,407,ASSESSMENT,MNTRPOFCEQ,1625.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,409,ASSESSMENT,PRFDUESMTG,800.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,40902,ASSESSMENT,MILEAGE,600.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,446,ASSESSMENT,CONSULTING,0.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1355,452,ASSESSMENT,TRNG/EDCTN,1000.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1356,400,BOARD OF ASSESSMENT REVIEW,CONTRACT'L,20000.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1356,406,BOARD OF ASSESSMENT REVIEW,OFFCSUPPLS,500.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,100,CLERK,REGULAR,152012.0,10,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,101,CLERK,OVERTIME,3000.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,102,CLERK,LONGEVITY,0.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,104,CLERK,SICK PAY,1000.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,110,CLERK,PART TIME,13923.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,201,CLERK,EQUIPMENT,1500.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,400,CLERK,CONTRACT'L,8915.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,401,CLERK,PUBLICAT'N,4000.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,405,CLERK,PRINTPOSTG,0.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,406,CLERK,OFFCSUPPLS,3000.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,407,CLERK,MNTRPOFCEQ,2640.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,409,CLERK,PRFDUESMTG,300.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,40901,CLERK,CONFERENCE,1850.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1410,452,CLERK,TRNG/EDCTN,600.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1420,400,LAW,CONTRACT'L,4000.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1420,425,LAW,LABORCNSL,30000.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1420,457,LAW,LEGAL SVCE,35058.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1420,458,LAW,SPEC LEGAL,15662.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1420,45801,LAW,APPRAISALS,0.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1420,468,LAW,AUCTION,0.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1420,520,LAW,INTERMUNI,12330.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1430,406,PERSONNEL,OFFCSUPPLS,2500.0,11,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1440,520,ENGINEER,INTERMUNI,5028.0,12,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1450,406,ELECTIONS,OFFCSUPPLS,0.0,12,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1450,43401,ELECTIONS,ELECWCRMB,74266.0,12,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1450,43402,ELECTIONS,ELECSTORG,0.0,12,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1620,201,MUNICIPAL BUILDING,EQUIPMENT,600.0,12,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1620,405,MUNICIPAL BUILDING,PRINTPOSTG,9500.0,12,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1620,406,MUNICIPAL BUILDING,OFFCSUPPLS,4500.0,12,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1620,407,MUNICIPAL BUILDING,MNTRPOFCEQ,11408.0,12,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1620,409,MUNICIPAL BUILDING,PRFDUESMTG,7500.0,12,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1620,44601,MUNICIPAL BUILDING,SUSTINITV,3000.0,12,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1620,521,MUNICIPAL BUILDING,INTERMUNIR,173817.0,12,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1650,400,CENTRAL COMMUNICATIONS SYSTEM,CONTRACT'L,12000.0,12,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1650,402,CENTRAL COMMUNICATIONS SYSTEM,TELEPHONE,33072.0,13,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1680,520,FINANCE DEPARTMENT,INTERMUNI,158124.0,13,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1910,427,UNALLOCATED INSURANCE,GENLIABINS,52268.0,13,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1910,42701,UNALLOCATED INSURANCE,AUTO INS,8899.0,13,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1910,42702,UNALLOCATED INSURANCE,SURETY BND,500.0,13,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1910,460,UNALLOCATED INSURANCE,OTHER,0.0,13,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1930,45802,JUDGEMENTS AND CLAIMS,CERTIORARI,10000.0,13,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1950,419,TAXES ON PROPERTIES,TAXESONPRP,5000.0,13,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1980,400,MTA EMPLOYER TAX,CONTRACT'L,7321.0,13,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1989,400,OTHER GENERAL GOVT SUPPORT,CONTRACT'L,2000.0,14,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,1990,400,CONTINGENCY ACCOUNT,CONTRACT'L,73580.0,14,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6410,413,PUBLICITY,MATRLSPPLS,1000.0,14,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6510,413,VETERANS SERVICES,MATRLSPPLS,5000.0,14,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6770,201,NUTRITION C-1,EQUIPMENT,750.0,14,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6770,406,NUTRITION C-1,OFFCSUPPLS,1500.0,15,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6770,441,NUTRITION C-1,CNTRCTFOOD,62000.0,15,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6770,460,NUTRITION C-1,OTHER,37346.0,15,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6771,201,NUTRITION C-2,EQUIPMENT,1500.0,15,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6771,441,NUTRITION C-2,CNTRCTFOOD,32000.0,15,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,100,TRANSPORTATION,REGULAR,354473.0,15,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,101,TRANSPORTATION,OVERTIME,0.0,15,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,102,TRANSPORTATION,LONGEVITY,5650.0,15,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,104,TRANSPORTATION,SICK PAY,4000.0,15,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,110,TRANSPORTATION,PART TIME,15909.0,15,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,201,TRANSPORTATION,EQUIPMENT,1000.0,15,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,400,TRANSPORTATION,CONTRACT'L,26843.0,15,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,402,TRANSPORTATION,TELEPHONE,450.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,405,TRANSPORTATION,PRINTPOSTG,500.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,407,TRANSPORTATION,MNTRPOFCEQ,1560.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,409,TRANSPORTATION,PRFDUESMTG,0.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,411,TRANSPORTATION,UNLEADED,5000.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,429,TRANSPORTATION,CALLACAB,30000.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,435,TRANSPORTATION,UNIFORMS,2000.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6772,455,TRANSPORTATION,REPAIRAUTO,4000.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6773,406,SNAP,OFFCSUPPLS,4500.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6773,423,SNAP,FOODSPPLS,12000.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6774,101,RUOK,OVERTIME,0.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,6774,110,RUOK,PART TIME,3480.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,100,PARKS,REGULAR,273165.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,101,PARKS,OVERTIME,30000.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,102,PARKS,LONGEVITY,1300.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,103,PARKS,OUTOFTITLE,7000.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,104,PARKS,SICK PAY,4000.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,110,PARKS,PART TIME,21270.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,111,PARKS,CUSTODIAL,5000.0,16,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,201,PARKS,EQUIPMENT,3000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,402,PARKS,TELEPHONE,4380.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,403,PARKS,ELECTRICIT,30000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,404,PARKS,HEAT,8500.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,411,PARKS,UNLEADED,10000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,413,PARKS,MATRLSPPLS,3000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,435,PARKS,UNIFORMS,2000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,446,PARKS,CONSULTING,5000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,451,PARKS,TRAINING,4000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,455,PARKS,REPAIRAUTO,17000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,483,PARKS,WATERCHRGS,31500.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,484,PARKS,MNTFLDSLGH,14000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,485,PARKS,RPRPARKFAC,50000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,498,PARKS,TREESRVC,10000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7110,515,PARKS,CAPIMPEXP,0.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7112,101,PARKS SEWER LIFT STN OBCC/CDR,OVERTIME,2000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7112,403,PARKS SEWER LIFT STN OBCC/CDR,ELECTRICIT,4000.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7112,456,PARKS SEWER LIFT STN OBCC/CDR,REPAIR EQ,15300.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7310,400,YOUTH PROGRAMS,CONTRACT'L,51748.0,17,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,7550,413,CELEBRATIONS,MATRLSPPLS,39418.0,18,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,8160,110,REFUSE COLLECTION & DISPOSAL,PART TIME,15600.0,18,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,8160,400,REFUSE COLLECTION & DISPOSAL,CONTRACT'L,9600.0,18,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,8160,413,REFUSE COLLECTION & DISPOSAL,MATRLSPPLS,12000.0,18,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,8160,523,REFUSE COLLECTION & DISPOSAL,CONT REFUS,5400.0,18,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9010,800,EMPLOYEES RETIREMENT,BEN-EMPLOY,353998.0,18,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9030,800,SOCIAL SECURITY,BEN-EMPLOY,170445.0,18,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9040,800,WORKERS COMP,BEN-EMPLOY,23304.0,19,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9050,800,UNEMPLOYMENT INSURANCE,BEN-EMPLOY,5000.0,19,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9060,800,HOSPITAL & MEDICAL INSURANCE,BEN-EMPLOY,744402.0,19,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9070,800,DENTAL INSURANCE,BEN-EMPLOY,49000.0,19,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9080,800,LIFE INSURANCE,BEN-EMPLOY,0.0,19,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9090,800,DISABILITY,BEN-EMPLOY,3000.0,20,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9550,905,TRANSFER TO CAPITAL FUND,I/F CAP,0.0,20,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9730,417,BOND ANTICIPATION NOTES,BOND EXP,6000.0,20,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9730,600,BOND ANTICIPATION NOTES,DEBTPRINC,191966.0,20,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9730,700,BOND ANTICIPATION NOTES,DEBTINTST,7950.0,20,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9901,600,INTERFUND TRANSFERS,DEBTPRINC,182364.0,20,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9901,700,INTERFUND TRANSFERS,DEBTINTST,31337.0,21,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,100,9902,932,INTERFUND TRANSFERS-WATER,I/F CMTRY,100000.0,21,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1220,100,SUPERVISOR,REGULAR,68000.0,25,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1220,110,SUPERVISOR,PART TIME,0.0,25,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1320,450,AUDITOR,AUDITOR,13645.0,25,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1420,425,LAW,LABORCNSL,3000.0,25,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1420,457,LAW,LEGAL SVCE,35058.0,25,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1420,458,LAW,SPEC LEGAL,15662.0,25,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1430,406,PERSONNEL,OFFCSUPPLS,1000.0,25,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1440,520,ENGINEER,INTERMUNI,85457.0,25,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1650,400,CENTRAL COMMUNICATIONS SYSTEM,CONTRACT'L,12000.0,26,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1680,520,FINANCE DEPARTMENT,INTERMUNI,110249.0,26,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1910,427,UNALLOCATED INSURANCE,GENLIABINS,24449.0,26,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1910,42701,UNALLOCATED INSURANCE,AUTO INS,749.0,26,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1910,460,UNALLOCATED INSURANCE,OTHER,0.0,26,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1930,45802,JUDGEMENTS AND CLAIMS,CERTIORARI,0.0,26,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1950,419,TAXES ON PROPERTIES,TAXESONPRP,5000.0,26,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1980,400,MTA EMPLOYER TAX,CONTRACT'L,866.0,27,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1989,446,OTHER GENERAL GOVT SUPPORT,CONSULTING,32500.0,27,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,1990,400,CONTINGENCY ACCOUNT,CONTRACT'L,50000.0,27,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3120,520,POLICE,INTERMUNI,2207605.0,27,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3510,430,CONTROL OF ANIMALS,SPCA FEES,11652.0,27,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,100,SAFETY INSPECTION,REGULAR,118385.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,101,SAFETY INSPECTION,OVERTIME,4000.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,102,SAFETY INSPECTION,LONGEVITY,1175.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,104,SAFETY INSPECTION,SICK PAY,1250.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,106,SAFETY INSPECTION,HEALTH STP,5250.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,110,SAFETY INSPECTION,PART TIME,56942.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,201,SAFETY INSPECTION,EQUIPMENT,2000.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,207,SAFETY INSPECTION,EQUIP VHCL,0.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,400,SAFETY INSPECTION,CONTRACT'L,1000.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,402,SAFETY INSPECTION,TELEPHONE,500.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,405,SAFETY INSPECTION,PRINTPOSTG,400.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,406,SAFETY INSPECTION,OFFCSUPPLS,500.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,407,SAFETY INSPECTION,MNTRPOFCEQ,5563.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,408,SAFETY INSPECTION,CONSTBSECT,200.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,409,SAFETY INSPECTION,PRFDUESMTG,335.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,40901,SAFETY INSPECTION,CONFERENCE,100.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,411,SAFETY INSPECTION,UNLEADED,600.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,451,SAFETY INSPECTION,TRAINING,450.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,46110,SAFETY INSPECTION,PARTS BLDG,500.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,490,SAFETY INSPECTION,BOOKS,100.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,3620,521,SAFETY INSPECTION,INTERMUNIR,17889.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,7310,520,YOUTH PROGRAMS,INTERMUNI,366659.0,28,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8015,100,ZONING,REGULAR,0.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8015,401,ZONING,PUBLICAT'N,500.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8015,405,ZONING,PRINTPOSTG,400.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8015,40901,ZONING,CONFERENCE,1000.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8015,453,ZONING,STENOTRANS,1000.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8020,100,PLANNING,REGULAR,0.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8020,201,PLANNING,EQUIPMENT,150.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8020,400,PLANNING,CONTRACT'L,5000.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8020,401,PLANNING,PUBLICAT'N,600.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8020,405,PLANNING,PRINTPOSTG,1500.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8020,406,PLANNING,OFFCSUPPLS,150.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8020,409,PLANNING,PRFDUESMTG,355.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8020,40901,PLANNING,CONFERENCE,1000.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8020,446,PLANNING,CONSULTING,13500.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8020,453,PLANNING,STENOTRANS,0.0,29,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8730,460,ENVIRONMENTAL ADVISORY CNCL,OTHER,500.0,30,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8740,401,STORM WATER MANAGEMENT,PUBLICAT'N,500.0,30,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8740,405,STORM WATER MANAGEMENT,PRINTPOSTG,500.0,30,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,8740,446,STORM WATER MANAGEMENT,CONSULTING,6456.0,30,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,9010,800,EMPLOYEES RETIREMENT,BEN-EMPLOY,31680.0,30,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,9030,800,SOCIAL SECURITY,BEN-EMPLOY,19480.0,30,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,9040,800,WORKERS COMP,BEN-EMPLOY,20000.0,30,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,9060,800,HOSPITAL & MEDICAL INSURANCE,BEN-EMPLOY,310254.0,31,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,9070,800,DENTAL INSURANCE,BEN-EMPLOY,4400.0,31,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,9080,800,LIFE INSURANCE,BEN-EMPLOY,3850.0,31,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,9080,80031,LIFE INSURANCE,BEN-PUB SA,1000.0,31,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,9090,800,DISABILITY,BEN-EMPLOY,500.0,31,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,9730,417,BOND ANTICIPATION NOTES,BOND EXP,0.0,31,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,9901,600,INTERFUND TRANSFERS,DEBTPRINC,31459.0,32,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,9901,700,INTERFUND TRANSFERS,DEBTINTST,6169.0,32,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,200,9901,931,INTERFUND TRANSFERS,I/F HGHWY,150000.0,32,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,1320,450,AUDITOR,AUDITOR,9458.0,35,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,1430,406,PERSONNEL,OFFCSUPPLS,1500.0,35,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,1680,520,FINANCE DEPARTMENT,INTERMUNI,76148.0,35,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,1910,427,UNALLOCATED INSURANCE,GENLIABINS,43408.0,35,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,1910,42701,UNALLOCATED INSURANCE,AUTO INS,13061.0,35,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,1910,460,UNALLOCATED INSURANCE,OTHER,866.0,35,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,1930,45802,JUDGEMENTS AND CLAIMS,CERTIORARI,0.0,35,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,1980,400,MTA EMPLOYER TAX,CONTRACT'L,3509.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,100,STREET ADMINISTRATION,REGULAR,124085.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,104,STREET ADMINISTRATION,SICK PAY,1000.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,106,STREET ADMINISTRATION,HEALTH STP,5250.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,110,STREET ADMINISTRATION,PART TIME,0.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,201,STREET ADMINISTRATION,EQUIPMENT,1000.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,400,STREET ADMINISTRATION,CONTRACT'L,7200.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,402,STREET ADMINISTRATION,TELEPHONE,3040.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,403,STREET ADMINISTRATION,ELECTRICIT,5500.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,405,STREET ADMINISTRATION,PRINTPOSTG,0.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,406,STREET ADMINISTRATION,OFFCSUPPLS,2200.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,407,STREET ADMINISTRATION,MNTRPOFCEQ,1140.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,409,STREET ADMINISTRATION,PRFDUESMTG,900.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,40901,STREET ADMINISTRATION,CONFERENCE,750.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,425,STREET ADMINISTRATION,LABORCNSL,11500.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,483,STREET ADMINISTRATION,WATERCHRGS,1200.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5010,515,STREET ADMINISTRATION,CAPIMPEXP,1000.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,100,STREET MAINTENANCE,REGULAR,596291.0,36,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,101,STREET MAINTENANCE,OVERTIME,20000.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,102,STREET MAINTENANCE,LONGEVITY,4225.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,103,STREET MAINTENANCE,OUTOFTITLE,10000.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,104,STREET MAINTENANCE,SICK PAY,4000.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,110,STREET MAINTENANCE,PART TIME,8000.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,402,STREET MAINTENANCE,TELEPHONE,480.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,411,STREET MAINTENANCE,UNLEADED,11000.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,412,STREET MAINTENANCE,DIESEL,15000.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,432,STREET MAINTENANCE,MAINT BLDG,11000.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,439,STREET MAINTENANCE,ROAD MAT'L,75000.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,43901,STREET MAINTENANCE,ROAD PVNG,15000.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,451,STREET MAINTENANCE,TRAINING,6500.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,483,STREET MAINTENANCE,WATERCHRGS,400.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5110,515,STREET MAINTENANCE,CAPIMPEXP,0.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5130,100,HIGHWAY-MACHINERY,REGULAR,128669.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5130,101,HIGHWAY-MACHINERY,OVERTIME,1000.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5130,102,HIGHWAY-MACHINERY,LONGEVITY,975.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5130,201,HIGHWAY-MACHINERY,EQUIPMENT,51700.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5130,461,HIGHWAY-MACHINERY,PARTS/LABR,113000.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5132,403,HIGHWAY-GARAGE,ELECTRICIT,4500.0,37,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5132,404,HIGHWAY-GARAGE,HEAT,12000.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5132,432,HIGHWAY-GARAGE,MAINT BLDG,14000.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5132,483,HIGHWAY-GARAGE,WATERCHRGS,1500.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5140,201,WEEDS AND BRUSH,EQUIPMENT,2000.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5140,435,WEEDS AND BRUSH,UNIFORMS,5000.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5140,456,WEEDS AND BRUSH,REPAIR EQ,2000.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5140,499,WEEDS AND BRUSH,TREEPLTMNT,20000.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5142,101,SNOW REMOVAL,OVERTIME,80000.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5142,103,SNOW REMOVAL,OUTOFTITLE,6000.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5142,400,SNOW REMOVAL,CONTRACT'L,1000.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5142,413,SNOW REMOVAL,MATRLSPPLS,400.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5142,415,SNOW REMOVAL,ABRSVCHEM,75000.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5142,41501,SNOW REMOVAL,SAND,1500.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,5142,41502,SNOW REMOVAL,LQDCALCM,6000.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9010,800,EMPLOYEES RETIREMENT,BEN-EMPLOY,157445.0,38,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9030,800,SOCIAL SECURITY,BEN-EMPLOY,75161.0,39,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9040,800,WORKERS COMP,BEN-EMPLOY,145500.0,39,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9050,8005,UNEMPLOYMENT INSURANCE,BEN-TRANSP,6000.0,39,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9060,800,HOSPITAL & MEDICAL INSURANCE,BEN-EMPLOY,462188.0,39,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9070,800,DENTAL INSURANCE,BEN-EMPLOY,23000.0,39,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9080,800,LIFE INSURANCE,BEN-EMPLOY,0.0,40,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9090,800,DISABILITY,BEN-EMPLOY,1000.0,40,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9730,417,BOND ANTICIPATION NOTES,BOND EXP,8000.0,40,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9730,600,BOND ANTICIPATION NOTES,DEBTPRINC,19304.0,40,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9730,700,BOND ANTICIPATION NOTES,DEBTINTST,4191.0,40,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9901,600,INTERFUND TRANSFERS,DEBTPRINC,110333.0,40,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9901,700,INTERFUND TRANSFERS,DEBTINTST,22858.0,41,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,310,9901,905,INTERFUND TRANSFERS,I/F CAP,0.0,41,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,1320,450,AUDITOR,AUDITOR,1061.0,44,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,1680,520,FINANCE DEPARTMENT,INTERMUNI,8574.0,44,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,1910,427,UNALLOCATED INSURANCE,GENLIABINS,6646.0,44,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,1910,42701,UNALLOCATED INSURANCE,AUTO INS,112.0,44,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,1980,400,MTA EMPLOYER TAX,CONTRACT'L,405.0,44,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,462,CEMETERIES,COLUMBARIU,375.0,44,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,100,CEMETERIES,REGULAR,87605.0,44,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,101,CEMETERIES,OVERTIME,12000.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,102,CEMETERIES,LONGEVITY,450.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,104,CEMETERIES,SICK PAY,1000.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,106,CEMETERIES,HEALTH STP,0.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,110,CEMETERIES,PART TIME,25587.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,201,CEMETERIES,EQUIPMENT,54700.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,400,CEMETERIES,CONTRACT'L,2380.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,402,CEMETERIES,TELEPHONE,1000.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,403,CEMETERIES,ELECTRICIT,1200.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,404,CEMETERIES,HEAT,2500.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,406,CEMETERIES,OFFCSUPPLS,1873.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,409,CEMETERIES,PRFDUESMTG,100.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,40901,CEMETERIES,CONFERENCE,900.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,411,CEMETERIES,UNLEADED,5000.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,413,CEMETERIES,MATRLSPPLS,3500.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,432,CEMETERIES,MAINT BLDG,25000.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,435,CEMETERIES,UNIFORMS,1250.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,451,CEMETERIES,TRAINING,1000.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,460,CEMETERIES,OTHER,8500.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,483,CEMETERIES,WATERCHRGS,1000.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,8810,515,CEMETERIES,CAPIMPEXP,750.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,9010,800,EMPLOYEES RETIREMENT,BEN-EMPLOY,7804.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,9030,800,SOCIAL SECURITY,BEN-EMPLOY,9089.0,45,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,9040,800,WORKERS COMP,BEN-EMPLOY,7820.0,46,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,9050,800,UNEMPLOYMENT INSURANCE,BEN-EMPLOY,0.0,46,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,9060,800,HOSPITAL & MEDICAL INSURANCE,BEN-EMPLOY,11804.0,46,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,9070,800,DENTAL INSURANCE,BEN-EMPLOY,4000.0,46,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,9080,800,LIFE INSURANCE,BEN-EMPLOY,1000.0,46,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,9090,800,DISABILITY,BEN-EMPLOY,500.0,47,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,9730,417,BOND ANTICIPATION NOTES,BOND EXP,4000.0,47,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,9730,600,BOND ANTICIPATION NOTES,DEBTPRINC,29892.0,47,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,320,9730,700,BOND ANTICIPATION NOTES,DEBTINTST,5737.0,47,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,1320,450,AUDITOR,AUDITOR,1552.0,49,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,1440,520,ENGINEER,INTERMUNI,10054.0,49,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,1680,520,FINANCE DEPARTMENT,INTERMUNI,12523.0,49,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,1930,45802,JUDGEMENTS AND CLAIMS,CERTIORARI,0.0,49,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,1980,400,MTA EMPLOYER TAX,CONTRACT'L,94.0,49,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,8120,100,SANITARY SEWER SYSTEM,REGULAR,22461.0,50,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,8120,101,SANITARY SEWER SYSTEM,OVERTIME,3500.0,50,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,8120,110,SANITARY SEWER SYSTEM,PART TIME,0.0,50,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,8120,201,SANITARY SEWER SYSTEM,EQUIPMENT,7000.0,50,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,8120,403,SANITARY SEWER SYSTEM,ELECTRICIT,25000.0,50,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,8120,456,SANITARY SEWER SYSTEM,REPAIR EQ,75000.0,50,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,8120,520,SANITARY SEWER SYSTEM,INTERMUNI,150000.0,50,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,9010,800,EMPLOYEES RETIREMENT,BEN-EMPLOY,4150.0,50,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,9030,800,SOCIAL SECURITY,BEN-EMPLOY,2250.0,50,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,9040,800,WORKERS COMP,BEN-EMPLOY,8022.0,50,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,9730,417,BOND ANTICIPATION NOTES,BOND EXP,2300.0,51,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,9730,600,BOND ANTICIPATION NOTES,DEBTPRINC,13334.0,51,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,9730,700,BOND ANTICIPATION NOTES,DEBTINTST,1448.0,51,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,9901,600,INTERFUND TRANSFERS,DEBTPRINC,76736.0,51,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,450,9901,700,INTERFUND TRANSFERS,DEBTINTST,26334.0,51,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,500,1320,450,AUDITOR,AUDITOR,118.0,53,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,500,1680,520,FINANCE DEPARTMENT,INTERMUNI,946.0,53,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,500,1930,45802,JUDGEMENTS AND CLAIMS,CERTIORARI,100.0,53,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,500,9901,600,INTERFUND TRANSFERS,DEBTPRINC,27803.0,53,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,500,9901,700,INTERFUND TRANSFERS,DEBTINTST,4539.0,53,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,510,1320,450,AUDITOR,AUDITOR,168.0,55,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,510,1680,520,FINANCE DEPARTMENT,INTERMUNI,1348.0,55,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,510,9901,600,INTERFUND TRANSFERS,DEBTPRINC,45000.0,55,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,510,9901,700,INTERFUND TRANSFERS,DEBTINTST,1238.0,55,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,630,1320,450,AUDITOR,AUDITOR,299.0,57,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,630,1680,520,FINANCE DEPARTMENT,INTERMUNI,2407.0,57,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,630,1930,45802,JUDGEMENTS AND CLAIMS,CERTIORARI,0.0,57,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,630,5182,403,STREET LIGHTING,ELECTRICIT,49592.0,57,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,630,5182,456,STREET LIGHTING,REPAIR EQ,8000.0,57,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,630,9730,417,BOND ANTICIPATION NOTES,BOND EXP,2500.0,57,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,630,9730,600,BOND ANTICIPATION NOTES,DEBTPRINC,20000.0,58,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,630,9730,700,BOND ANTICIPATION NOTES,DEBTINTST,1737.0,58,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,630,9901,600,INTERFUND TRANSFERS,DEBTPRINC,631.0,58,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,630,9901,700,INTERFUND TRANSFERS,DEBTINTST,116.0,58,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,640,1320,450,AUDITOR,AUDITOR,2484.0,60,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,640,1680,520,FINANCE DEPARTMENT,INTERMUNI,20030.0,60,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,640,1930,45802,JUDGEMENTS AND CLAIMS,CERTIORARI,3000.0,60,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,640,3410,400,FIRE,CONTRACT'L,161709.0,60,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,640,3410,520,FIRE,INTERMUNI,533369.0,60,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,640,9901,600,INTERFUND TRANSFERS,DEBTPRINC,5670.0,60,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,640,9901,700,INTERFUND TRANSFERS,DEBTINTST,1041.0,61,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,650,1320,450,AUDITOR,AUDITOR,2315.0,63,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,650,1680,520,FINANCE DEPARTMENT,INTERMUNI,18678.0,63,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,650,1930,45802,JUDGEMENTS AND CLAIMS,CERTIORARI,6000.0,63,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,650,8160,405,REFUSE COLLECTION & DISPOSAL,PRINTPOSTG,3000.0,63,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,650,8160,520,REFUSE COLLECTION & DISPOSAL,INTERMUNI,27400.0,63,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,650,8160,522,REFUSE COLLECTION & DISPOSAL,REFUSE CTY,60000.0,63,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,650,8160,523,REFUSE COLLECTION & DISPOSAL,CONT REFUS,526000.0,63,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,650,8160,524,REFUSE COLLECTION & DISPOSAL,RECYCLE,17000.0,63,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,650,9901,600,INTERFUND TRANSFERS,DEBTPRINC,5592.0,63,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,650,9901,700,INTERFUND TRANSFERS,DEBTINTST,1030.0,64,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,660,1320,450,AUDITOR,AUDITOR,9824.0,66,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,660,1680,520,FINANCE DEPARTMENT,INTERMUNI,18870.0,66,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,660,1930,45802,JUDGEMENTS AND CLAIMS,CERTIORARI,5000.0,66,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,660,4540,520,AMBULANCE,INTERMUNI,632745.0,66,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,660,9901,600,INTERFUND TRANSFERS,DEBTPRINC,2028.0,66,town-of-ossining_2020_adopted_4b6a763f.pdf
+expense,660,9901,700,INTERFUND TRANSFERS,DEBTINTST,290.0,66,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0100,1001,"",REALPROPTX,3800357.0,1,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0110,1088,"",P-PILOTS,15745.0,1,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0110,1090,"",TAXPENALTY,450000.0,1,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0201,1235,"",TAX ADVERT,8000.0,1,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0201,1255,"",CLERK FEES,8000.0,1,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0201,1601,"",PUB HEALTH,10000.0,1,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0201,1711,"",CHRGSTN,0.0,1,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0201,2001,"",PARK REC,15000.0,1,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0201,2040,"",MARINA,2000.0,1,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0208,2130,"",FOODSCRAPS,12000.0,2,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0220,2353,"",IMA CLERK,167884.0,2,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0220,2354,"",IMA PRKNG,131479.0,2,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0220,2355,"",IMA ELECT,6000.0,2,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0240,240100,"",INT EARN,55558.0,2,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0240,2410,"",RENT-IND,13400.0,2,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0250,2543,"",DOG REDEMP,0.0,2,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0250,2544,"",DOG LICNS,1000.0,2,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0250,2555,"",FILM PRMTS,0.0,2,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0260,2610,"",FINES FORF,160000.0,3,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0260,2620,"",FORF DEP,0.0,3,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0265,2655,"",RECYCLABLS,0.0,3,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0265,2665,"",SALE EQUIP,0.0,3,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0265,2680,"",INS RECOVE,0.0,3,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0270,2701,"",REFUND EXP,0.0,3,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0270,2705,"",GIFT DONAT,5000.0,3,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0270,2770,"",UNCLASSIFI,2000.0,3,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0270,2775,"",MEMO/ADMIN,9000.0,3,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0201,2780,"",MEALS SNAP,4000.0,4,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0201,2781,"",CALL A CAB,18000.0,4,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0201,2782,"",C-1 CONGML,14000.0,4,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0201,2783,"",C-2 HOMEML,8000.0,4,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0201,2784,"",TRANSPORT,1000.0,4,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0300,3001,"",PER CAPITA,151000.0,4,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0300,3005,"",MORTGAGETX,461488.0,4,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0300,3089,"",ST-OTHER,5000.0,4,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0300,3789,"",ST-SNAP,30000.0,4,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0300,3820,"",ST-YOUTH,0.0,5,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0300,3989,"",STAID-FOOD,25200.0,5,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0400,4772,"",FED-3BPRGM,10000.0,5,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0400,4773,"",FED-C1MEAL,32000.0,5,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0400,4774,"",FED-C2MEAL,15000.0,5,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0400,4776,"",FED-COMMFD,20000.0,5,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0400,4777,"",FED-3BTRNS,2000.0,5,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0600,4795,"",FUND BAL,0.0,5,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0500,503136,"",I/F-DEBT,0.0,5,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,100,0500,503137,"",I/F-CAPITL,0.0,6,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0100,1001,"",REALPROPTX,2766414.0,22,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0110,1088,"",P-PILOTS,4978.0,22,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0120,1110,"",SALES TAX,750000.0,22,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0120,1170,"",FRANCHISE,140000.0,22,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0201,1289,"",PEG ACCESS,0.0,22,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0203,1550,"",FALSEALARM,500.0,22,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0203,1551,"",ALARM REG,9000.0,22,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0203,1560,"",SAFETYINSP,90000.0,22,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0203,1589,"",PUB SFTYIN,0.0,22,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0208,2110,"",ZONING FEE,750.0,23,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0208,2115,"",PLANNING,2000.0,23,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0220,2389,"",BUS IMA,1000.0,23,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0240,240100,"",INT EARN,23158.0,23,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0240,240105,"",I-PEG CAP,0.0,23,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0250,2555,"",FILM PRMTS,0.0,23,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0265,2665,"",SALE EQUIP,0.0,23,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0270,2701,"",REFUND EXP,0.0,23,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0270,2770,"",UNCLASSIFI,0.0,23,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0300,3005,"",MORTGAGETX,84793.0,24,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0300,3089,"",ST-OTHER,0.0,24,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0600,4795,"",FUND BAL,0.0,24,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,200,0280,503136,"",I/F-DEBT,0.0,24,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0100,1001,"",REALPROPTX,2478400.0,33,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0110,1088,"",P-PILOTS,4435.0,33,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0220,2268,"",SNOW NYS,1000.0,33,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0240,240100,"",INT EARN,12000.0,33,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0250,2560,"",ROADOPPRMT,5000.0,33,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0265,2655,"",RECYCLABLS,1000.0,33,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0265,2665,"",SALE EQUIP,0.0,33,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0265,2682,"",NYMIR RMBR,0.0,33,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0265,2683,"",CMP RECOVE,0.0,33,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0270,2701,"",REFUND EXP,0.0,34,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0270,2770,"",UNCLASSIFI,0.0,34,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0500,503120,"",I/F-TOV,150000.0,34,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,310,0500,503136,"",I/F-DEBT,0.0,34,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,320,0208,2190,"",PLOTS,70000.0,42,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,320,0208,2191,"",INTERMENTS,85000.0,42,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,320,0208,2192,"",INSCRIPTN,350.0,42,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,320,0208,2193,"",FOUNDATION,20000.0,42,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,320,0208,2195,"",PLAQUES,375.0,42,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,320,0240,240100,"",INT EARN,200.0,42,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,320,0265,2665,"",SALE EQUIP,0.0,42,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,320,0270,2770,"",UNCLASSIFI,0.0,42,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,320,0600,4795,"",FUND BAL,60189.0,42,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,320,0280,503100,"",I/F-GENERL,100000.0,43,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,320,0500,503136,"",I/F-DEBT,0.0,43,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,450,0100,1001,"",REALPROPTX,280490.0,48,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,450,0208,2122,"",SEWER UNIT,102284.0,48,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,450,0208,2211,"",IMA PARKER,21000.0,48,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,450,0208,2379,"",SEWER IBM,36000.0,48,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,450,0240,240100,"",INT EARN,1984.0,48,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,450,0270,2701,"",REFUND EXP,0.0,48,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,450,0280,503136,"",I/F-DEBT,0.0,48,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,500,0100,1001,"",REALPROPTX,33486.0,52,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,500,0240,240100,"",INT EARN,20.0,52,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,500,0280,503136,"",I/F-DEBT,0.0,52,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,510,0100,1001,"",REALPROPTX,39754.0,54,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,510,0208,2379,"",SEWER IBM,4000.0,54,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,510,0208,2380,"",SEWERSTONE,4000.0,54,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,510,0240,240100,"",INT EARN,0.0,54,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,510,0270,2701,"",REFUND EXP,0.0,54,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,510,0280,503136,"",I/F-DEBT,0.0,54,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,630,0100,1001,"",REALPROPTX,85257.0,56,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,630,0240,240100,"",INT EARN,25.0,56,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,630,0280,503136,"",I/F-DEBT,0.0,56,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,640,0100,1001,"",REALPROPTX,727278.0,59,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,640,0240,240100,"",INT EARN,25.0,59,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,650,0100,1001,"",REALPROPTX,665015.0,62,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,650,0240,240100,"",INT EARN,2000.0,62,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,660,0100,1001,"",REALPROPTX,668363.0,65,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,660,0110,1088,"",P-PILOTS,244.0,65,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,660,0204,2351,"",AMB OTHGOV,0.0,65,town-of-ossining_2020_adopted_4b6a763f.pdf
+revenue,660,0240,240100,"",INT EARN,150.0,65,town-of-ossining_2020_adopted_4b6a763f.pdf

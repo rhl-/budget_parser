@@ -1,0 +1,301 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,101,LEGISLATIVE BOARD,PERSONNEL SERVICES - REGULAR,12000.0,25,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1010,107,LEGISLATIVE BOARD,VIDEOGRAPHER.P/T SALARY,1850.0,25,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1010,415,LEGISLATIVE BOARD,MATERIALS SUPPLIES,400.0,25,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1010,440,LEGISLATIVE BOARD,MISCELLANEOUS EXPENSES,0.0,25,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1010,499,LEGISLATIVE BOARD,CATV VIDEOGRAPHER.SUPPL SERVICES,700.0,25,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1210,101,MAYOR,PERSONNEL SERVICES - REGULAR,5000.0,25,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1210,440,MAYOR,MISCELLANEOUS EXPENSES,3000.0,25,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1230,101,ADMINISTRATOR,PERSONNEL SERVICES - REGULAR,190777.0,26,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1230,201,ADMINISTRATOR,EQUIPMENT,400.0,26,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1230,404,ADMINISTRATOR,PROFESSIONAL DUES,1500.0,26,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1230,440,ADMINISTRATOR,MISCELLANEOUS EXPENSES,0.0,26,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1230,470,ADMINISTRATOR,PROFESSIONAL EDUCATION TRAINING,2500.0,26,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1325,101,TREASURER,PERSONNEL SERVICES - REGULAR,168389.0,27,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1325,400,TREASURER,INDEPENDENT FINANCIAL AUDITORS,31300.0,27,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1325,415,TREASURER,MATERIALS SUPPLIES,400.0,27,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1325,440,TREASURER,MISCELLANEOUS EXPENSES,0.0,27,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1325,481,TREASURER,GASB COMPLIANCE OTHER CONTRACTS,9000.0,27,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1355,401,ASSESSMENT,COMPUTER SERVICES,1400.0,27,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1355,406,ASSESSMENT,MAILING/POSTAGE,1800.0,27,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1355,415,ASSESSMENT,SUPPLIES,700.0,27,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1410,101,VILLAGE OFFICE STAFF,PERSONNEL SERVICES - REGULAR,67070.0,28,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1410,107,VILLAGE OFFICE STAFF,RECORDS MANAGEMENT,0.0,28,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1410,201,VILLAGE OFFICE STAFF,EQUIPMENT,350.0,28,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1410,404,VILLAGE OFFICE STAFF,PROFESSIONAL DUES,150.0,28,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1410,407,VILLAGE OFFICE STAFF,NOTICES,2000.0,28,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1410,408,VILLAGE OFFICE STAFF,RECORDS MANAGEMENT,2500.0,28,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1410,470,VILLAGE OFFICE STAFF,PROFESSIONAL EDU/TRAINING,200.0,28,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1420,400,LAW,CONTRACTUAL SERVICES,40000.0,28,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1420,401,LAW,VILLAGE ATTORNEY,2000.0,28,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1420,405,LAW,PERIODICALS,3000.0,28,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1440,400,ENGINEERS,CONTRACTUAL SERVICES,10000.0,29,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1440,415,ENGINEERS,MATERIALS SUPPLIES,0.0,29,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1620,201,OPER PLANT/BUILD,EQUIPMENT,4000.0,29,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1620,207,OPER PLANT/BUILD,COPIER LEASE,0.0,29,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1620,401,OPER PLANT/BUILD,COMPUTER AND EQUIP SERVICES,9000.0,29,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1620,401.1,OPER PLANT/BUILD,PAYROLL PROCESSING SERVICES,11000.0,29,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1620,406,OPER PLANT/BUILD,POSTAGE,3500.0,29,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1620,415,OPER PLANT/BUILD,MATERIALS SUPPLIES,6000.0,29,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1620,421,OPER PLANT/BUILD,TELEPHONE,6000.0,29,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1620,422,OPER PLANT/BUILD,UTILITIES,6500.0,30,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1620,424,OPER PLANT/BUILD,DPW MAINTENANCE,13500.0,30,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1640,101,CENTRAL GARAGE,PERSONNEL SERVICES - REGULAR,77073.0,30,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1640,120,CENTRAL GARAGE,PERSONNEL SERVICES OVERTIME - REGULAR,0.0,30,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1640,201,CENTRAL GARAGE,EQUIPMENT,2500.0,30,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1640,411,CENTRAL GARAGE,"VEHICLE FUEL, OIL GREASE",60000.0,30,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1640,415,CENTRAL GARAGE,MATERIALS SUPPLIES,57500.0,30,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1640,421,CENTRAL GARAGE,TELEPHONE,2500.0,30,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1640,422,CENTRAL GARAGE,UTILITIES,15000.0,30,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1640,451,CENTRAL GARAGE,VEHICLE REPAIR,12500.0,30,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1640,453,CENTRAL GARAGE,EQUIPMENT MAINTENANCE,2500.0,31,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1900,920,SPECIAL ITEMS,MUNICIPAL ASSOCIATION DUES,5250.0,31,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1910,910,UNALLOCATED INSURANCE,P&L,200000.0,31,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1930,930,JUDGMENTS CLAIMS,JUDGMENTS CLAIMS,20000.0,31,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1950,950,MISCELLANEOUS,TAXES ON VILLAGE PROPERTY,5850.0,32,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1950,952,MISCELLANEOUS,WEB SITE EXPENSES,3850.0,32,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1980,400,MTA PAYROLL TAX,MTA PAYROLL TAX,18000.0,32,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1989,400,OTHER GENERAL GOVERNMENT SUPPORT,UTILITY AUDIT CONSULTANT,0.0,32,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1989,401,OTHER GENERAL GOVERNMENT SUPPORT,EMPLOYEE BENEFITS CONTRACTUAL (ACA REPORTING),2500.0,32,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,1990,990,CONTINGENT,CONTINGENCY,98000.0,32,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,101,POLICE DEPARTMENT,PERSONNEL SERVICES - REGULAR,2661901.0,33,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,103,POLICE DEPARTMENT,LONGEVITY,37385.0,33,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,103.1,POLICE DEPARTMENT,LONGEVITY (PEO SCG),5450.0,33,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,104,POLICE DEPARTMENT,PERSONNEL SERVICES.CLERICAL P/T,15671.0,33,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,105,POLICE DEPARTMENT,PERSONNEL SERVICES.SCHOOL CROSSING,121540.0,33,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,106,POLICE DEPARTMENT,PERSONNEL SERVICES - CODE ENFORCEMENT,113453.0,33,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,120,POLICE DEPARTMENT,PERSONNEL SERVICES OVERTIME - REGULAR,325000.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,121,POLICE DEPARTMENT,SPECIAL ASSIGNMENT,1000.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,122,POLICE DEPARTMENT,COMPENSATED ABSENCES,25000.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,130,POLICE DEPARTMENT,HOLIDAY PAY,124810.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,135,POLICE DEPARTMENT,SUPER HOLIDAY PAY,18100.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,136,POLICE DEPARTMENT,UNUSED SICK/VACATION PAY/CONTRACTUAL,1500.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,153,POLICE DEPARTMENT,RESPONSE TEAM TRAINING,5000.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,200,POLICE DEPARTMENT,VEHICLE,0.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,201,POLICE DEPARTMENT,EQUIPMENT,17000.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,202,POLICE DEPARTMENT,EQUIPMENT - FURNITURE,0.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,400,POLICE DEPARTMENT,CONTRACTUAL SERVICES,0.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,401,POLICE DEPARTMENT,COMPUTER SERVICES,1000.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,402,POLICE DEPARTMENT,RENT,33135.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,403,POLICE DEPARTMENT,POLICE DEPARTMEN- PISTOL RANGE TRAINING AND EXPENSES,1000.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,406,POLICE DEPARTMENT,MEDICAL AND TESTING,1500.0,34,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,415,POLICE DEPARTMENT,MATERIALS SUPPLIES,17500.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,416,POLICE DEPARTMENT,EDUCATION REIMBURSMENT,7500.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,416.1,POLICE DEPARTMENT,EDUCATION REIMBURSMENT (NON-UNION),1000.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,417,POLICE DEPARTMENT,COMM POL/YOUTH/DARE,1000.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,417.1,POLICE DEPARTMENT,TRAINING EXPENDITURE.,3500.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,421,POLICE DEPARTMENT,TELEPHONE,12500.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,421.1,POLICE DEPARTMENT,PEO CELL PHONE,1275.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,422,POLICE DEPARTMENT,UTILITIES,7000.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,424,POLICE DEPARTMENT,MAINTENANCE OF POLICE HQ,4500.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,440,POLICE DEPARTMENT,MISCELLANEOUS EXPENSES,6000.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,449,POLICE DEPARTMENT,CANINE SUPPLIES,2250.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,453,POLICE DEPARTMENT,MAINTENANCE OF EQUIPMENT,15000.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,461,POLICE DEPARTMENT,UNIFORM ALLOWANCE,36175.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3120,462,POLICE DEPARTMENT,UNIFORM EXPENSE CROSSING GUARDS,6175.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3320,201,ON STREET PARKING,EQUIPMENT,6000.0,35,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3320,401,ON STREET PARKING,COMPUTER SERVICES/FORMS,42000.0,36,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3320,403,ON STREET PARKING,MULTI-SPACE METER EXPENSES,6000.0,36,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3320,421,ON STREET PARKING,TELEPHONE,400.0,36,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,101,FIRE DEPARTMENT,PERSONNEL SERVICES - REGULAR,1631453.0,36,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,102,FIRE DEPARTMENT,PERSONNEL SERVICES - FIRE CHIEF,0.0,36,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,103,FIRE DEPARTMENT,LONGEVITY,5700.0,36,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,120,FIRE DEPARTMENT,PERSONNEL SERVICES OVERTIME - REGULAR,153000.0,36,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,120.1,FIRE DEPARTMENT,CALLBACK OVERTIME,47000.0,36,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,121,FIRE DEPARTMENT,PERSONNEL SERVICES TRAINING - OVERTIME,10000.0,36,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,130,FIRE DEPARTMENT,HOLIDAY PAY,102000.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,135,FIRE DEPARTMENT,ATTENDANCE BONUS,7500.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,140,FIRE DEPARTMENT,DENTAL BUY OUT,300.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,201,FIRE DEPARTMENT,EQUIPMENT,20000.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,401,FIRE DEPARTMENT,COMPUTER SERVICES,1000.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,404,FIRE DEPARTMENT,PROFESSIONAL DUES,250.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,405,FIRE DEPARTMENT,PERIODICALS,0.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,408,FIRE DEPARTMENT,MEDICAL EXAMS,3850.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,412,FIRE DEPARTMENT,TRUCK TIRES,2000.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,413,FIRE DEPARTMENT,TRUCK SUPPLIES,500.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,415,FIRE DEPARTMENT,MATERIALS SUPPLIES,5500.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,416,FIRE DEPARTMENT,EDUCATION REIMBURSEMENT,0.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,417,FIRE DEPARTMENT,TRAINING,5200.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,418,FIRE DEPARTMENT,PREVENTION,1000.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,421,FIRE DEPARTMENT,TELEPHONE,1300.0,37,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,422,FIRE DEPARTMENT,UTILITIES,9000.0,38,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,423,FIRE DEPARTMENT,HEATING OIL,9000.0,38,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,424,FIRE DEPARTMENT,BUILDING MAINTENANCE,9000.0,38,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,451,FIRE DEPARTMENT,TRUCK REPAIR,11000.0,38,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,452,FIRE DEPARTMENT,BUILDING REPAIRS,8000.0,38,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,453,FIRE DEPARTMENT,MAINTENANCE OF EQUIPMENT,10000.0,38,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,454,FIRE DEPARTMENT,RADIO REPAIR,2000.0,38,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,455,FIRE DEPARTMENT,HYDRANT RENTAL,0.0,38,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,461,FIRE DEPARTMENT,UNIFORM ALLOWANCE,14000.0,38,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3410,462,FIRE DEPARTMENT,UNIFORM EXPENSE - VOLUNTEERS,0.0,38,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3620,101,SAFETY INSPECTION,PERSONNEL SERVICES - REGULAR,100000.0,38,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3620,400,SAFETY INSPECTION,CODE ENFORCEMENT SOFTWARE,2000.0,38,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3620,404,SAFETY INSPECTION,PROFESSIONAL DUES,100.0,39,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3620,415,SAFETY INSPECTION,MATERIALS SUPPLIES,300.0,39,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3620,417,SAFETY INSPECTION,TRAINING,900.0,39,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,3620,481,SAFETY INSPECTION,SOFTWARE MAINTENANCE/SUPPORT,2480.0,39,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,101,STREET MAINTENANCE/CLEANING,PERSONNEL SERVICES - REGULAR,99537.0,39,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,103,STREET MAINTENANCE/CLEANING,LONGEVITY,2284.0,39,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,120,STREET MAINTENANCE/CLEANING,PERSONNEL SERVICES OVERTIME,6000.0,39,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,135,STREET MAINTENANCE/CLEANING,VACATION PAY/CONTRACTUAL,7500.0,39,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,136,STREET MAINTENANCE/CLEANING,UNUSED SICK PAY/CONTRACTUAL,3500.0,39,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,201,STREET MAINTENANCE/CLEANING,EQUIPMENT,6000.0,40,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,400,STREET MAINTENANCE/CLEANING,CONTRACTUAL,17000.0,40,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,402,STREET MAINTENANCE/CLEANING,RENTAL OF MACHINERY,0.0,40,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,415,STREET MAINTENANCE/CLEANING,MATERIALS SUPPLIES,35000.0,40,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,421,STREET MAINTENANCE/CLEANING,CELL PHONES/CDL LICENSES,4000.0,40,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,461,STREET MAINTENANCE/CLEANING,UNIFORM ALLOWANCE,11250.0,40,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,470,STREET MAINTENANCE/CLEANING,PROFESSIONAL EDU/TRAINING,500.0,40,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5110,489,STREET MAINTENANCE/CLEANING,MEDICAL EXPENSES,1000.0,40,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5112,400,PERMANENT IMPROVEMENTS,CONTRACTUAL SERVICES,10000.0,40,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5142,120,SNOW REMOVAL,PERSONNEL SERVICES OVERTIME - REGULAR,40000.0,41,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5142,201,SNOW REMOVAL,EQUIPMENT,0.0,41,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5142,415,SNOW REMOVAL,MATERIALS SUPPLIES,55000.0,41,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5182,400,STREET LIGHTING,CONTRACTUAL,3000.0,41,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5182,415,STREET LIGHTING,MATERIALS SUPPLIES,18000.0,41,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5182,422,STREET LIGHTING,UTILITIES,80000.0,41,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5989,201,TRAFFIC,EQUIPMENT,5000.0,41,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5989,400,TRAFFIC,CONTRACTUAL,4500.0,42,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5989,415,TRAFFIC,MATERIALS SUPPLIES,13500.0,42,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,5989,453,TRAFFIC,MAINTENANCE OF EQUIPMENT,10000.0,42,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,7110,101,PARKS,PERSONNEL SERVICES - REGULAR,331792.0,42,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,7110,103,PARKS,LONGEVITY,7613.0,42,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,7110,107,PARKS,PARKS-SEASONAL,22500.0,42,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,7110,120,PARKS,OVERTIME,0.0,42,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,7110,201,PARKS,EQUIPMENT,0.0,42,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,7110,415,PARKS,MATERIALS SUPPLIES,500.0,43,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,7110,422,PARKS,UTILITIES,1000.0,43,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8010,400,ZONING,CONTRACTUAL SERVICES,2000.0,43,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8020,404,PLANNING BOARD,PROF DUES TRAINING,200.0,43,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8020,415,PLANNING BOARD,MATERIALS SUPPLIES,100.0,43,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8140,101,STORMISANITARY SEWERS,PERSONNEL SERVICES - REGULAR,66358.0,44,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8140,103,STORMISANITARY SEWERS,LONGEVITY,1523.0,44,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8140,120,STORMISANITARY SEWERS,PERSONNEL SERVICES OVERTIME,2000.0,44,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8140,400,STORMISANITARY SEWERS,CONTRACTUAL SERVICES,40000.0,44,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8140,415,STORMISANITARY SEWERS,MATERIALS SUPPLIES,3500.0,44,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8160,409,REFUSE GARBAGE,CONTR SERVICES - COLLECTION,622500.0,44,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8160,410,REFUSE GARBAGE,CONTR SERV - DUMPING FEES,80000.0,44,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8160,491,REFUSE GARBAGE,RECYCLING EXPENSE,41500.0,44,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8170,101,STREET CLEANING,PERSONAL SERVICES - REG,165896.0,45,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8170,103,STREET CLEANING,LONGEVITY,3806.0,45,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8170,120,STREET CLEANING,OVERTIME,35000.0,45,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8310,101,WATER ADMINISTRATION,PERS SERV,0.0,45,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8310,103,WATER ADMINISTRATION,LONGEVITY,0.0,45,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8310,120,WATER ADMINISTRATION,OVERTIME,0.0,45,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8560,400,COMMUNITY ENVIRONMENT,CONTRACTUAL SERVICES,32500.0,46,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8560,415,COMMUNITY ENVIRONMENT,MATERIALS SUPPLIES,1000.0,46,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8560,479,COMMUNITY ENVIRONMENT,PLANTINGS BEAU,1000.0,46,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,8560,480,COMMUNITY ENVIRONMENT,TREE PLACEMENT,0.0,46,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9010,920,STATE RETIREMENT,EMPLOYEE STATE RETIREMENT,222421.0,46,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9015,915,FIRE/POLICE RETIREMENT,POLICE FIRE RETIREMENT,1325144.0,46,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9025,925,LOCAL PENSION FUND,POLICE PENSION FUND,0.0,46,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9030,935,SOCIAL SECURITY,SOCIAL SECURITY,495000.0,47,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9045,945,LIFE INSURANCE,LIFE INSURANCE,5600.0,47,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9049,949,WORKERS’ COMPENSATION,WORKERS’ COMPENSATION INSURANCE,460000.0,47,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9050,955,UNEMPLOYMENT INSURANCE,UNEMPLOYMENT INSURANCE,1000.0,48,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9060,960,HOSPITAL/MEDICAL INSURANCE,HOSPITAL MEDICAL INSURANCE,2130000.0,48,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9065,965,EMPLOYEES ASSISTANCE PROGRAM,EMPLOYEES ASSISTANCE PROGRAM,3285.0,48,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9085,800,SUPP BEN PMT FIREFTR,FIREMAN RETIREMENT SUPPLEMENT (207-A),133759.0,48,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9550,800,TRANSFER TO,TRANSFER TO CAPITAL FUND,0.0,49,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9710,600,SERIAL BONDS,PRINCIPAL,200000.0,49,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9710,700,SERIAL BONDS,INTEREST,65687.0,49,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9730,600,BOND ANTICIPATION NOTES,PRINCIPAL,164230.0,49,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,A,9730,700,BOND ANTICIPATION NOTES,INTEREST,3631.0,49,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,1620,200,OPER PLANT/BUILD,COMPUTER SYSTEM,0.0,78,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,3120,200,POLICE DEPARTMENT,POLICE CARS,126500.0,78,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,3120,201,POLICE DEPARTMENT,PD BULLET-PROOF VESTS,0.0,78,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,3120,203,POLICE DEPARTMENT,PD TRAFFIC COUNTER,4000.0,78,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,3120,204,POLICE DEPARTMENT,TACTICAL EQUIPMENT,0.0,78,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,3120,206,POLICE DEPARTMENT,CAMERAS,0.0,78,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,3410,201,FIRE DEPARTMENT,EQUIPMENT,136850.0,78,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,3410,202,FIRE DEPARTMENT,FIRE DEPARTMENT CHIEF VEHICLE,42000.0,78,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,3410,204,FIRE DEPARTMENT,REPLACE ENGINE 4,600000.0,78,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,3410,205,FIRE DEPARTMENT,REPLACE RESCUE VEHICLE,75000.0,78,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,3410,424,FIRE DEPARTMENT,MAINTENANCE - PARKING LOT REPAVING,0.0,79,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,5110,200,STREET MAINTENANCE/CLEANING,4 WHEEL DRIVE W/ PLOW,40000.0,79,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,5110,201,STREET MAINTENANCE/CLEANING,PAYLOADER,33000.0,79,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,5110,203,STREET MAINTENANCE/CLEANING,CHIPS ROAD RESURFACING,104000.0,79,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,5110,208,STREET MAINTENANCE/CLEANING,ACCESSORIES - TINK CLAW,0.0,79,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,5110,202,STREET MAINTENANCE/CLEANING,ROAD RESURFACING,500000.0,79,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,5110,203.1,STREET MAINTENANCE/CLEANING,CHIPS EXTREME WINTER RECOVERY,0.0,79,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,5110,203.2,STREET MAINTENANCE/CLEANING,HIGHWAY- CHIPS PAVE NY,0.0,79,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,5410,400,SIDEWALKS,NEIGHBORHOOD SIDEWALKS,50000.0,80,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,5650,102,OFF-STREET PARKING,FACILITY DPW GARAGE,0.0,80,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,5650,201,OFF-STREET PARKING,2 IMPTS,200000.0,80,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,5900,300,TRAFFIC SIGNAL/STREET LIGHT INSTALLATION,LED PROGRAM,30000.0,80,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,5989,415,TRAFFIC,EQUIPMENT,40000.0,80,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,8140,400,STORMISANITARY SEWERS,FLOOD REMEDIATION 3RD ST EPA,1000000.0,81,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,8140,403,STORMISANITARY SEWERS,RELINING,500000.0,81,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,8140,404,STORMISANITARY SEWERS,FEMA,187200.0,81,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,8140,405,STORMISANITARY SEWERS,FEMA,149700.0,81,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,8140,406,STORMISANITARY SEWERS,FEMA,585400.0,81,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,8510,401,COMMUNITY BEAUTIFICATION,WOLFS LANE PARK RETAINING WALL,0.0,81,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,8510,401.1,COMMUNITY BEAUTIFICATION,WOLFS LANE PARK UPGRADES (NYS DORMITORY),0.0,81,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,8510,400.1,COMMUNITY BEAUTIFICATION,WOLFS LANE PARK PLAYGROUND,0.0,81,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+expense,H,9901,"","",INTERFUND TRANSFER TO GENERAL FUND,0.0,82,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1001,"",REAL PROPERTY TAXES,REAL PROPERTY TAXES,10787458.0,12,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1050,"",PRIOR YEARS TAX,PRIOR YEARS TAX,15000.0,12,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1090,"",INTEREST PENALTIES,INTEREST PENALTIES,30000.0,12,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1120,"",NON-PROP TAX DISTRIBUTION BY COUNTY,NON-PROP TAX DISTRIBUTION BY COUNTY,1000000.0,12,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1130,"",UTILITIES GROSS RECEIPTS TAX,UTILITIES GROSS RECEIPTS TAX,125000.0,13,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1170,"",CATV GROSS RECEIPTS,CATV GROSS RECEIPTS,130000.0,13,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1170,4,CATV GROSS RECEIPTS,CATV VERIZON GROSS RECEIPTS,0.0,13,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1235,"",TAX ADVERTISEMENT,TAX ADVERTISEMENT,100.0,13,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1255,"",VILLAGE CLERK FEES,VILLAGE CLERK FEES,1500.0,13,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1520,"",PUBLIC SArtc1¥ FEES,PUBLIC SAFETY FEES,600.0,14,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1560,"",SAFETY INS FEES/ COS,SAFETY INSPECTION FEES COS,20000.0,14,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1560,1,SAFETY INS FEES/ COS,SAFETY INSPECTION FEES OTHER,0.0,14,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1720,"",PARKING LOT FEES,PARKING LOT FEES,395000.0,14,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1720,1,PARKING LOT FEES,PARKING LOT - TAXI,0.0,14,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1740,"",ON-STREET PARKING Me ic RS,ON-STREET PARKING METERS,300000.0,15,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1740,1,ON-STREET PARKING Me ic RS,PARKING METER KEYS,0.0,15,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,1740,2,ON-STREET PARKING Me ic RS,MULTI-SPACE METERS,85000.0,15,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2110,"",ZONING FEES,ZONING FEES,2500.0,15,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2115,"",SITE PLAN FEES,SITE PLAN FEES,3000.0,15,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2262,"",FIRE PREVENTION SERVICES OTHER GOVT,FIRE PREVENTION SERVICES OTHER GOVT,0.0,15,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2302,"",SNOW REMOVAL OTHER GOVERMENTS,SNOW REMOVAL OTHER GOVERMENTS,2066.0,16,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2302,1,SNOW REMOVAL OTHER GOVERMENTS,SNOW REMOVAL- IMA UFSD - SALT,0.0,16,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2401,"",INTEREST EARNINGS,INTEREST EARNINGS,15000.0,16,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2401,1,INTEREST EARNINGS,INTEREST EARNINGS.CAPITOL PROJECTS,200.0,16,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2410,"",RENTAL INCOME,RENTAL INCOME,120000.0,16,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2410,2,RENTAL INCOME,EXTENET,0.0,16,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2501,"",BUSINESS OCCUPATIONAL LIC,BUSINESS OCCUPATIONAL LIC,5000.0,17,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2560,"",STREET OPENING PERMITS,STREET OPENING PERMITS,50000.0,17,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2590,"",PERMITS (BLDG),BUILDING PERMITS,162500.0,17,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2590,1,PERMITS (BLDG),ELECTRICAL AND PLUMBING PERMITS,37500.0,17,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2590,2,PERMITS (BLDG),PERMITS (OTHER),0.0,17,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2590,3,PERMITS (BLDG),OPERATING PERMITS,20000.0,17,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2591,"",PERMITS (ALARMS),ALARM PERMITS,2500.0,18,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2610,"",FINES FOREFEITED BAIL,FINES FOREFEITED BAIL,390000.0,18,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2620,"",FORFEITURES OF DEPOSITS,FORFEITURES OF DEPOSITS,0.0,18,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2650,"","",SALE OF SCRAP - EXCESS OF MAT,0.0,18,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2655,"",MINOR SALES/EQUIPMENT,MINOR SALES/EQUIPMENT,1000.0,19,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2680,"",INSURANCE RECOVERIES,INSURANCE RECOVERIES,20000.0,19,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2690,"",COMP-DAMAGE TO VIL PROP,OTHER COMP-FOR LOSES,1000.0,19,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2701,"",REFUND-APPR EXP PRIOR YEAR,REFUND-APPR EXP PRIOR YEAR,1000.0,19,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2705,"",GIFTS AND DONATIONS,GIFTS AND DONATIONS,5000.0,20,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2770,"",UNCLASSIFIED REVENUE,UNCLASSIFIED REVENUE,500.0,20,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2772,"","",REFUND FOR PERSONNEL SERVICES,1000.0,20,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2801,"",INTER-FUND WATER FUND,INTER-FUND WATER FUND,0.0,21,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,2830,"",INTER FUND TRANSFER FROM CAPITAL FUND,INTER-FUND TRANSFER FROM CAPITAL FUND,0.0,21,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,3001,"",STATE REVENUE AIM,STATE REVENUE AIM,73154.0,21,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,3005,"",MORTGAGE TAX,MORTGAGE TAX,190000.0,21,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,3089,"",OTHER GEN GOVERNMENT AID,WEST CTY CIKR - HERCULES AID,3000.0,22,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,3089,1,OTHER GEN GOVERNMENT AID,ST.AID WEST CTY STEP GRANT,3000.0,22,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,3089,2,OTHER GEN GOVERNMENT AID,OTHER GEN GOVERNMENT AID.PER CAPITA STATE AID,0.0,22,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,3095,"",DWI WEST CTY ENF ASSISTANCE,DWI WEST CTY ENF ASSISTANCE,2500.0,22,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,3389,"",OTHER PUBLIC SAFETY,STATE AID FIRE TRAINING,0.0,22,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,3960,"",NY SEMO,NY SEMO,0.0,22,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,4000,"",7APPROPRIATED FUND BALANCE i,APPROPRIATED FUND BALANCE,165000.0,23,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,A,4785,"",FEMA DISASTER ASSISTANCE,FEMA DISASTER ASSISTANCE,0.0,23,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,H,2401,"",INTEREST EARNINGS,INTEREST EARNINGS,0.0,75,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,H,2655,"",MINOR SALES/EQUIPMENT,MINOR SALES/EQUIPMENT,0.0,75,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,H,2705,"",GIFTS AND DONATIONS,GIFTS AND DONATIONS,0.0,75,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,H,2831,1,POLICE ScizeD FUNDS,FROM GENERAL FUND,0.0,75,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,H,2850,"",TRANSFER FROM GENERAL FUND,TRANSFER FROM GENERAL FUND,0.0,76,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,H,3089,002,OTHER GEN GOVERNMENT AID,DEPT OF JUSTICE BULLETPROOF VESTS.EQUIPMENT,0.0,76,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,H,3501,"",ST AID CHIPS,ST AID CHIPS,104000.0,76,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,H,3502,"",STATE AID OTHER,STATE AID - DORMITORY AUTHORITY,0.0,76,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,H,3504,"",FED GRANTS-STORM SEWERS,FED GRANTS-STORM SEWERS,950400.0,77,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,H,5731,"",BOND ANTICIPATION NOTES,BOND ANTICIPATION NOTES,3349250.0,77,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
+revenue,H,5731,1,BOND ANTICIPATION NOTES,BOND ANTICIPATION NOTES.REDEEMED FR APPROPRIATIONS,0.0,77,village-of-pelham_2017-18_adopted_f25fd5d7.pdf
