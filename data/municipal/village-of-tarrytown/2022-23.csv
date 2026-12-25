@@ -1,0 +1,470 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,101,LEGISLATIVE BOARD,Personal services,14400.0,38,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1010,411,LEGISLATIVE BOARD,Advertising,16000.0,38,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1010,450,LEGISLATIVE BOARD,Misc Other,10000.0,38,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1010,451,LEGISLATIVE BOARD,Advisory Councils,10000.0,38,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1210,101,"",Personal services,4800.0,38,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1210,450,"",Misc Other,1500.0,38,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1110,101,"",Personal services,214557.0,40,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1110,103,"",Overtime,1000.0,40,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1110,150,"",Court Security/Prosecutor,55000.0,40,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1110,250,"",Equipment,0.0,40,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1110,409,"",Materials & Supplies,17000.0,40,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1110,420,"",Contractual Services.,12000.0,40,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1110,430,"",Data Processing,55000.0,40,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1110,450,"",Misc Other,0.0,40,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1230,101,"",Personal services,241602.0,42,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1230,150,"",Admin.Asst. p/t,36563.0,42,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1230,420,"",Contractual,7500.0,42,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1230,450,"",Misc Other,6000.0,42,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1325,101,TREASURER,Personal services,379186.0,45,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1325,103,TREASURER,Overtime,500.0,45,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1325,409,TREASURER,Materials and supplie,2000.0,45,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1325,415,TREASURER,Auditor,16000.0,45,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1325,430,TREASURER,Data Processing,5000.0,45,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1325,450,TREASURER,Misc. Other,750.0,45,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1410,101,VILLAGE CLERK,Personal Services,111900.0,47,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1410,404,VILLAGE CLERK,Telephone,500.0,47,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1410,409,VILLAGE CLERK,Materials & Supplies,9000.0,47,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1410,450,VILLAGE CLERK,Misc. Other,1500.0,47,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,4020,150,REGISTRAR OF VITAL STATISTICS,Personal Services,5000.0,47,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1420,150,VILLAGE ATTORNEY,Personal Services,200000.0,48,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1420,450,VILLAGE ATTORNEY,Misc. Other,2000.0,48,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1440,101,"",Engineer,181382.0,50,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1440,103,"",Overtime,6000.0,50,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1440,250,"",New Equipment,4000.0,50,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1440,404,"",Telephone,950.0,50,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1440,409,"",Materials & Supplies,2200.0,50,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1440,420,"",Contractual Services.,15000.0,50,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1440,450,"",Misc. other,0.0,50,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8020,420,PLANNING BOARD,Contractual,10000.0,50,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8020,450,PLANNING BOARD,Misc. Other,5000.0,50,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3620,101,SAFETY INSPECTION,Personal Services,351805.0,51,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3620,103,SAFETY INSPECTION,Overtime,4000.0,51,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3620,150,SAFETY INSPECTION,Part time,33000.0,51,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3620,250,SAFETY INSPECTION,New Equipment,1300.0,51,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3620,404,SAFETY INSPECTION,Telephone,700.0,51,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3620,409,SAFETY INSPECTION,Materials & Supplies,8000.0,51,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3620,420,SAFETY INSPECTION,Contractual,2500.0,51,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3620,450,SAFETY INSPECTION,Misc. Other,3800.0,51,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,101,"",Personal Services,4587756.0,56,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,111,"",Longevity,79508.0,56,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,102,"",Holiday Pay,306000.0,56,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,103,"",Overtime/Comp time,290000.0,56,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,150,"",Misc Personal Service,139030.0,56,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,250,"",New Equipment,127000.0,56,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,403,"",Utilities,12000.0,56,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,404,"",Telephone,48000.0,56,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,405,"",Water,500.0,56,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,406,"",Gas & Oil,42000.0,56,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,407,"",Auto Expense,28000.0,56,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,408,"",Radio Maintenance,6000.0,56,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,409,"",Materials & Supplies,18500.0,57,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,410,"",Building Maintenance,15000.0,57,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,416,"",Uniforms,65500.0,57,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,417,"",Training,36000.0,57,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,420,"",Contractual,148610.0,57,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3120,450,"",Misc. Other,1000.0,57,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3150,150,JAIL,Personal Services,500.0,57,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3150,409,JAIL,Materials and supplies,2500.0,57,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3150,450,JAIL,Contractual Services,250.0,57,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,101,PARKING,Personal Services,136882.0,58,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,103,PARKING,Overtime,9000.0,58,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,250,PARKING,New Equipment,9000.0,58,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,401,PARKING,Rental,0.0,58,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,404,PARKING,Telephone,400.0,58,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,406,PARKING,Gas and Oil,750.0,58,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,407,PARKING,Auto Expense,1500.0,58,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,407.1,PARKING,Tires,800.0,58,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,407.2,PARKING,Vehicle parts,0.0,58,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,409,PARKING,Materials & Supplies,12000.0,58,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,410,PARKING,Maintenance & Repair,12000.0,59,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,420,PARKING,Contractual,5000.0,59,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3310,450,PARKING,Misc. Other,1500.0,59,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,150,"",Personal Services,37000.0,62,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,202,"",Equipment - Personal saf,40000.0,62,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,203,"",New Hose,2500.0,62,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,250,"",New Equipment,90000.0,62,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,403,"",Utilities,83000.0,62,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,404,"",Telephone,10000.0,62,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,405,"",Water,3000.0,62,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,406,"","Gas, Diesel & Oil",19000.0,62,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,407,"",Apparatus/Equipment Ma,104500.0,62,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,408,"",Radio Maintenance,16000.0,63,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,409,"",Materials & Supplies,22000.0,63,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,410,"",Building Maintenance,54000.0,63,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,414,"",Fire Dept Fund,102750.0,63,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,416,"",Fire Safety Gear,13000.0,63,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,417,"",Training,25000.0,63,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,418,"",Fire Alarm System,1000.0,63,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,420,"",Contractual,17000.0,63,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,450,"",Misc. Other,7500.0,63,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,3410,450.1,"",Inspection dinner,16000.0,63,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,101,"",Personal services,252998.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,103,"",Overtime,6000.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,250,"",New Equipment,5000.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,402,"",Power,20000.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,403,"",Utilities,26000.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,404,"",Telephone,4500.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,405,"",Water,2000.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,407,"",Equipment Repair,6000.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,409,"",Materials & supplies,30000.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,409.1,"",Small Tools,4000.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,410,"",Building Maintenance,27000.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,420,"",Contractual,4000.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1640,450,"",Misc. Other,0.0,66,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5010,101,STREET ADMINISTRATION,Personal Services,144264.0,67,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8170,101,STREET CLEANING,Personal Services,84852.0,67,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8170,103,STREET CLEANING,Overtime,5000.0,67,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8170,250,STREET CLEANING,New Equipment,0.0,67,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8170,406.1,STREET CLEANING,Diesel,4000.0,67,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8170,407,STREET CLEANING,Equipment Maintenance,0.0,67,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8170,407.1,STREET CLEANING,Tires,2000.0,67,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8170,407.2,STREET CLEANING,Vehicle parts,6500.0,67,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8170,419,STREET CLEANING,Dump Fees,13000.0,67,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,101,STREET MAINTENANCE,Personal Services,963118.0,68,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,103,STREET MAINTENANCE,Overtime,23000.0,68,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,150,STREET MAINTENANCE,Part time,15000.0,68,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,250,STREET MAINTENANCE,New Equipment,4000.0,68,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,404,STREET MAINTENANCE,Telephone,1200.0,68,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,406.1,STREET MAINTENANCE,Gas & Oil,37000.0,68,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,406.2,STREET MAINTENANCE,Diesel,25000.0,68,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,407,STREET MAINTENANCE,Equipment Maintenance,8000.0,68,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,407.1,STREET MAINTENANCE,Tires,8000.0,68,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,407.2,STREET MAINTENANCE,Vehicle parts,20000.0,68,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,408,STREET MAINTENANCE,Radio Maintenance,3000.0,69,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,409,STREET MAINTENANCE,Materials & Supplies,26000.0,69,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,409.1,STREET MAINTENANCE,Small tools,4500.0,69,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,409.2,STREET MAINTENANCE,Street repair materials,33000.0,69,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,409.3,STREET MAINTENANCE,Sidewalk repaor materials,10000.0,69,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,409.4,STREET MAINTENANCE,Landscape Materials,5000.0,69,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,417,STREET MAINTENANCE,Training,3000.0,69,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,420,STREET MAINTENANCE,Contractual,4000.0,69,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5110,450,STREET MAINTENANCE,Misc. Other,2000.0,69,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5142,103,SNOW REMOVAL,Personal Services Overtime,53000.0,70,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5142,250,SNOW REMOVAL,New Equipment,10000.0,70,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5142,406,SNOW REMOVAL,Gas and Oil,5000.0,70,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5142,406.1,SNOW REMOVAL,Diesel,5000.0,70,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5142,407,SNOW REMOVAL,Equipment Repair,10000.0,70,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5142,407.1,SNOW REMOVAL,Tires,5000.0,70,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5142,407.2,SNOW REMOVAL,Vehicle parts,20000.0,70,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5142,409,SNOW REMOVAL,Materials & Supplies,115000.0,70,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5142,450,SNOW REMOVAL,Misc,1500.0,70,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5182,250,STREET LIGHT,New Equipment,2500.0,71,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5182,402,STREET LIGHT,Electricity,100000.0,71,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5182,409,STREET LIGHT,Materials & Supplies,15000.0,71,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5182,420,STREET LIGHT,Contractual,22000.0,71,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8650,406.1,SHADE TREES,Diesel,2000.0,71,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8650,407.1,SHADE TREES,Tires,1000.0,71,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8650,407.2,SHADE TREES,Vehicle parts,3000.0,71,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8650,409,SHADE TREES,Materials & Supplies,8000.0,71,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8650,409.1,SHADE TREES,Purchase of Trees,8500.0,71,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8650,409.2,SHADE TREES,Small tools,2000.0,71,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8650,420,SHADE TREES,Contractual,15000.0,71,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8160,101,REFUSE COLLECTION,Personal Services,526932.0,72,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8160,103,REFUSE COLLECTION,Overtime,8000.0,72,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8160,250,REFUSE COLLECTION,New Equipment,5000.0,72,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8160,404,REFUSE COLLECTION,Telephone,1500.0,72,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8160,406,REFUSE COLLECTION,Gas & Oil,11000.0,72,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8160,406.1,REFUSE COLLECTION,Diesel,31000.0,72,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8160,407,REFUSE COLLECTION,Equipment Maintenance,14000.0,72,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8160,407.1,REFUSE COLLECTION,Tires,18000.0,72,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8160,407.2,REFUSE COLLECTION,Vehicle Parts,25000.0,72,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8160,409,REFUSE COLLECTION,Materials & Supplies,11000.0,72,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8160,419,REFUSE COLLECTION,Dump Fees,182000.0,72,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8160,450,REFUSE COLLECTION,Misc Fees,0.0,72,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,101,"",Personal Services,147192.0,85,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,103,"",Overtime,14000.0,85,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,121,"",Season Personal Services,14000.0,85,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,123,"",Skating Personal Services,2000.0,85,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,124,"",Winter Personal Services,9350.0,85,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,125,"",Park Personal Services,17200.0,85,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,250,"",New Equipment,5000.0,85,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,403,"",Utilities,35000.0,85,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,404,"",Telephone,9500.0,85,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,405,"",Water,37500.0,85,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,406,"",Gas & Oil,1000.0,85,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,407,"",Auto Maintenance,1500.0,86,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,409,"",Materials & Supplies,21000.0,86,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,410,"",Building Maintenance,19000.0,86,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,420,"",Contractual,35000.0,86,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,422,"",Summer Other,28000.0,86,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,423,"",Ice Skating,500.0,86,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,424,"",Winter Other,15000.0,86,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7140,450,"",Misc. Other,1000.0,86,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7240,122DC,"",Summer Personal - Day Camp,70000.0,87,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7240,122TC,"",Summer Personal - Tot Camp,29000.0,87,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7240,422DC,"",Summer Other - Day Camp,25000.0,87,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7240,422TC,"",Summer Other - Tot Camp,2300.0,87,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7241,101,"",Personal Services,19954.0,87,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7241,103,"",Overtime,5000.0,87,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7241,150,"",Part time,105000.0,87,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7241,403,"",Utilities,0.0,87,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7241,409,"",Materials & Supplies,25000.0,88,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7241,410,"",Building Maintenance,4500.0,88,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7241,420,"",Contractual,15000.0,88,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7242,150,"",Part time,73320.0,88,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7242,250,"",New Equipment,7000.0,88,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7242,409,"",Materials & Supplies,0.0,88,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7242,420,"",Contractual,5500.0,88,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7310,450,YOUTH AGENCIES,Misc. Other,1500.0,88,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7550,450,CELEBRATIONS,Misc Other,20812.0,89,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,6772,101,PROGRAM FOR AGING,Personal Services,36608.0,89,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,6772,407,PROGRAM FOR AGING,Auto Expense,2500.0,89,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,6772,409,PROGRAM FOR AGING,Materials & supplies,1000.0,89,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,6772,451,PROGRAM FOR AGING,Tarrytown Seniors,29000.0,89,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7989,450,SOCIAL SERVICE PROGRAMS,Social Service Programs,28900.0,89,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,4010,450,PUBLIC HEALTH,Public Health,8000.0,90,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,8661,450,TENANT PROTECTION,Misc. Other,6500.0,90,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,101,"",Personal Services,359368.0,93,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,103,"",Overtime,60000.0,93,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,121,"",Season Personal Services,51000.0,93,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,123,"",Skating Personal Services,4000.0,93,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,250,"",New Equipment,5000.0,93,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,404,"",Telephone,500.0,93,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,405,"",Water,2000.0,93,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,406,"",Gas & Oil,4500.0,93,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,407,"",Equipment Repair,7500.0,93,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,409,"",Materials & Supplies,5000.0,93,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,420,"",Contractual,30000.0,93,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,421,"",Playgrounds,4000.0,94,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,423,"",Ice skating,1000.0,94,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,425,"",Parks,45000.0,94,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,431,"",Facility Improvement,2000.0,94,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,7141,450,"",Misc. Other,1200.0,94,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1620,250,"",Equipment,6000.0,102,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1620,403,"",Utilities,7000.0,102,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1620,404,"",Telephone,78000.0,102,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1620,405,"",Water,6000.0,102,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1620,409,"",Materials & Supplies,16000.0,102,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1620,410,"",Building Maintenance,10000.0,102,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1620,420,"",Contractual,120000.0,102,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1620,450,"",Misc. Other,1000.0,102,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1660,409,CENTRAL STOREROOM,Materials & Supplies,5000.0,103,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1670,401,CENTRAL PRINT & MAIL,Rental,28000.0,103,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1670,409,CENTRAL PRINT & MAIL,Materials & Supplies,17000.0,103,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1690,450,CENTRAL POWER,Central Power,116000.0,103,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5152,250,"",New Equipment,0.0,104,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5152,409,"",Materials & Supplies,0.0,104,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,5152,420,"",Contractual,0.0,104,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1910,450,INSURANCE,Insurance,600000.0,104,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1920,450,ASSOCIATION DUES,Municipal Dues,12500.0,104,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1930,450,JUDGEMENT & CLAIMS,Judgement & Claims,505000.0,105,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1950,450,TAXES & ASSESSMENT,Taxes & Assessments,50000.0,105,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1980,400,RESERVE FOR TAXES,MTA Tax,36000.0,105,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,1990,450,CONTINGENCY,Contingent Account,530000.0,106,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9912,900,"",Transfer to Library Fund,901979.0,106,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9916,900,"",Transfer to Water Fund,0.0,106,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9950,900,"",Transfer to Capital Fund,200000.0,106,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9710,600,"",Principal,2424293.0,106,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9710,700,"",Interest,1019152.0,106,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9730,600,"",Principal,0.0,107,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9730,700,"",Interest,0.0,107,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9760,600,"",Principal,0.0,107,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9760,700,"",Interest,0.0,107,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9010,451,"",State Retirement,493562.0,108,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9010,452,"",Police Retirement,1321743.0,108,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9030,800,"",Social Security,766580.0,108,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9040,800,"",Workers Compensation,575934.0,108,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9045,800,"",Life Insurance,53944.0,108,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9050,800,"",Unemployment Insurance,20000.0,108,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9060,800,"",Hospital/Medical Insurance,3425253.0,108,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9061,800,"",Dental Insurance,117598.0,108,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9062,800,"",CSEA Vision,15507.0,108,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9063,800,"",Police Welfare Fund,208341.0,108,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9064,800,"",Medicare Reimbursement,167160.0,109,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9065,800,"",In Lieu of Medical Benefits,64039.0,109,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9089,800,"",LOSAP - Fire Dept,195780.0,109,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9089,800.1,"",LOSAP - TVAC,7000.0,109,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9089,800.2,"",Employee Benefits - Tuition CSEA,10000.0,109,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,A,9189,450,"",Uniforms,21400.0,109,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,1910,450,INSURANCE,Insurance,37504.48,73,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,1950,450,TAXES & ASSESSMENT,Taxes & Assessment,11000.0,73,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,1980,450,RESERVE FOR TAXES,MTA Tax,3600.0,73,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,1990,450,CONTINGENCY,Contingency,20000.0,73,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8310,101,WATER ADMINISTRATION,Personal Services,350662.0,74,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8310,103,WATER ADMINISTRATION,Overtime,500.0,74,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8310,401,WATER ADMINISTRATION,Rent,35000.0,74,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8310,409,WATER ADMINISTRATION,Supplies,15000.0,74,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8310,415,WATER ADMINISTRATION,Audit,12500.0,74,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8310,420,WATER ADMINISTRATION,Engineering Fees,100000.0,74,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8310,450,WATER ADMINISTRATION,Misc. Other,0.0,74,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,101,WATER - SOURCE OF SUPPLY,Personal Services,60659.0,75,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,103,WATER - SOURCE OF SUPPLY,Overtime,8000.0,75,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,402,WATER - SOURCE OF SUPPLY,Power,115000.0,75,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,403,WATER - SOURCE OF SUPPLY,Utilities,8000.0,75,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,404,WATER - SOURCE OF SUPPLY,Telephone,1000.0,75,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,405,WATER - SOURCE OF SUPPLY,Water,70000.0,75,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,406,WATER - SOURCE OF SUPPLY,Gas and Oil,2000.0,75,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,407,WATER - SOURCE OF SUPPLY,Auto Expense,1500.0,75,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,409,WATER - SOURCE OF SUPPLY,Materials & Supplies,7500.0,75,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,410,WATER - SOURCE OF SUPPLY,Repairs To Plant,80000.0,75,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,420,WATER - SOURCE OF SUPPLY,Contractual,6000.0,75,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,450,WATER - SOURCE OF SUPPLY,Misc. Other,20000.0,76,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8320,460,WATER - SOURCE OF SUPPLY,Water Purchase,1900000.0,76,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8330,101,PURIFICATION & FILTRATION,Personal Services,108094.0,76,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8330,103,PURIFICATION & FILTRATION,Overtime,100000.0,76,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8330,404,PURIFICATION & FILTRATION,Telephone,1000.0,76,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8330,409,PURIFICATION & FILTRATION,Materials & Supplies,2000.0,76,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8330,412,PURIFICATION & FILTRATION,Chemicals,91000.0,76,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8330,450,PURIFICATION & FILTRATION,Misc. Other,2000.0,76,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,101,TRANSMISSION AND DISTRIBUTION,Personal Services,179758.0,77,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,103,TRANSMISSION AND DISTRIBUTION,Overtime,25000.0,77,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,250,TRANSMISSION AND DISTRIBUTION,New Equipment,5000.0,77,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,404,TRANSMISSION AND DISTRIBUTION,Telephone,1000.0,77,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,406,TRANSMISSION AND DISTRIBUTION,Gas and oil,2000.0,77,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,406.1,TRANSMISSION AND DISTRIBUTION,Diesel,0.0,77,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,407,TRANSMISSION AND DISTRIBUTION,Auto expense,0.0,77,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,407.2,TRANSMISSION AND DISTRIBUTION,Vehcile parts,3000.0,77,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,408,TRANSMISSION AND DISTRIBUTION,Radio Maintenance,500.0,77,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,409,TRANSMISSION AND DISTRIBUTION,Materials & Supplies,58000.0,77,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,410,TRANSMISSION AND DISTRIBUTION,Repairs To System,31000.0,77,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,411,TRANSMISSION AND DISTRIBUTION,Building Maintenance,3000.0,78,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,412,TRANSMISSION AND DISTRIBUTION,Chemicals,3000.0,78,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,417,TRANSMISSION AND DISTRIBUTION,Training,4000.0,78,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,8340,450,TRANSMISSION AND DISTRIBUTION,Misc. Others,2000.0,78,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,9010,800,"",State Retirement,85672.0,78,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,9030,800,"",Social Security,63700.0,78,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,9040,800,"",Workers Compensation,41514.0,78,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,9050,800,"",Unemployment Insurance,1000.0,78,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,9060,800,"",Health Insurance,225019.0,78,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,9189,450,"",Uniforms,2400.0,79,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,9950,0,"",Transfer to General Fund,200000.0,79,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,9950,1,"",Transfer to Capital Fund,400000.0,79,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,9710,600,"",Principal,826118.0,79,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,9710,700,"",Interest,382840.0,79,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,9730,600,"",Principal,0.0,80,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,F,9730,700,"",Interest,0.0,80,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,1980,400,RESERVE FOR TAXES,MTA Tax,0.0,80,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,8120,101,SANITARY SEWERS,Personnel Services,77174.0,81,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,8120,103,SANITARY SEWERS,Overtime,4000.0,81,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,8120,250,SANITARY SEWERS,New Equipment,2000.0,81,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,8120,407,SANITARY SEWERS,Vehicle Parts,2000.0,81,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,8120,409,SANITARY SEWERS,Materials & supplies,9500.0,81,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,8120,412,SANITARY SEWERS,Contractual,50000.0,81,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,8120,450,SANITARY SEWERS,Misc. Others,0.0,81,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,9010,800,"",State Retirement,13544.0,82,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,9030,800,"",Social Security,6210.0,82,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,9060,800,"",Health Insurance,16571.0,82,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,9189,"","",Uniforms,600.0,82,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,9710,600,"",Principal,25571.0,82,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,G,9710,700,"",Interest,13508.0,82,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,101,"",Personal Services- Profession,503112.0,96,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,103,"",Overtime,4000.0,96,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,150,"",Personal Services - Clerical,203376.0,96,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,151,"",Personal Services - Part time,165000.0,96,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,152,"",Custodial,55924.0,96,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,153,"",Overtime,2500.0,96,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,250,"",New Equipment,7200.0,96,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,402,"",Power,38200.0,96,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,403,"",Utilities,15000.0,96,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,404,"",Telephone,7000.0,96,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,405,"",Water,2600.0,96,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,409,"",Materials & Supplies,13000.0,97,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,410,"",Building Maintenance,65000.0,97,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,420,"",Contractual,15000.0,97,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,426,"",Books,40000.0,97,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,427,"",Periodicals,6500.0,97,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,428,"",Westchester Library System,65000.0,97,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,429,"",Audio Visual,23000.0,97,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,445,"",Postage,1500.0,97,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,447,"",Computer Software,1000.0,97,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,448,"",Books Processed,1450.0,97,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,7410,449,"",Administrative Expenses,3000.0,97,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,1910,450,INSURANCE,Insurance,55017.0,98,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,1980,450,RESERVE FOR TAXES,MTA Tax,0.0,98,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,1990,450,CONTINGENCY,Contingency,25000.0,98,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,9010,800,"",State Retirement,64332.0,99,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,9030,800,"",Social Security,71444.0,99,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,9040,800,"",Workers Compensation,6782.0,99,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,9050,800,"",Unemployment Insurance,5555.0,99,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,9060,800,"",Hospital/Medical Insurance,308425.0,99,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,9710,600,"",Principal,44019.0,99,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,9710,700,"",Interest,24184.0,99,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,9730,600,"",Principal,0.0,100,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+expense,L,9730,700,"",Interest,0.0,100,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1001,"","",Real Property Taxes,18937076.0,111,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1081,"","",Payments In Lieu of Taxes,17702.0,111,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1090,"","",Interest & Penalties on Taxes,55000.0,111,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1120,"","",Sales Tax,2510000.0,111,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1131,"","",Gross Receipts Electric,195000.0,111,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1132,"","",Gross Receipts Gas,18000.0,111,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1133,"","",Gross Receipts Telephone,30000.0,111,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1134,"","",Cable Franchise Fee,155000.0,111,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1255,"","",Clerk Fees,4500.0,112,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1521,"","",Police Fees DWI,2000.0,112,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1523,"","",Police fees Prisoner Trans,40000.0,112,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1524,"","",Police Fees Reimb,0.0,112,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1520,"","",Police Fees,5000.0,112,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1560,"","",Safety Inspection,60000.0,112,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1589,"","",Alarms,45000.0,112,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1710,"","",Public Works,60000.0,112,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1710,02,"",Garbage Fees,12623.0,112,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1720,"","",Parking Lots,215100.0,112,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,1740,"","",Street Parking,616500.0,112,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2001,"","",Recreation Fees,50000.0,113,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2001,03,"",Day Camp,99000.0,113,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2001,05,"",Tot Camp,20000.0,113,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2001,01,"",Recreation Center Fees,55000.0,113,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2001,02,"",Pool Fees,110000.0,113,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2060,"","",Skate Fees,2000.0,113,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2110,"","",Zoning Fees,8000.0,113,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2115,"","",Planning Fees,13000.0,113,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2113,"","",ARB Fees,15000.0,113,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2160,"","",Emergency Tenant Prot,4000.0,113,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2260,"","",Fire Protection,290000.0,113,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2300,"","",Snow Removal,15000.0,113,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2401,"","",Interest Earnings,5000.0,114,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2410,"","",Rent of Property,125000.0,114,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2412,"","",Rent from Government,5000.0,114,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2450,"","",Commissions,800.0,114,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2501,"","","Bus Sidewalk,Vending,Peddlers",15000.0,114,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2502,"","",Film Permits,28000.0,114,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2503,"","",Green Bus/Landscaping,25000.0,114,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2504,"","",Taxi,500.0,114,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2505,"","","Kayak, Fishing",3000.0,114,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2545,"","",Sr. Van NTGB,0.0,114,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2590,"","",Building Permits,720000.0,114,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2610,"","",Fines and Bails,481250.0,115,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2655,"","",Minor Sales,3500.0,115,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2660,"","",Sale of Land,0.0,115,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2665,"","",Sale of Equipment,35000.0,115,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2680,"","",Insurance Recoverables,100000.0,115,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2701,"","",Refund Prior Years Exp.,0.0,116,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2710,"","",Premium on Bond,0.0,116,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2773,"","",Foil Request Revenue,200.0,116,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2771,"","",Bid Deposits,0.0,116,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2772,"","",Briarcliff Manor easement payt,41000.0,116,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2770,"","",Unclassified,10000.0,116,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2850,"","",Transfer from Capital,0.0,116,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2851,"","",Transfer from Water Fund,200000.0,116,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2852,"","",Transfer From Water Fund,35000.0,116,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,3001,"","",State Aid Per Capita,83637.0,117,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,3005,"","",Mortgage Tax,250000.0,117,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,3006,"","",Hotel Tax,360000.0,117,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,3060,"","",Records Mgmt,0.0,117,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,3089,1,"",State Aid LC Grant PD/FD,0.0,117,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,3089,4,"",Youth programs,0.0,117,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,2853,"","",Transfer from special fund,0.0,117,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,4389,"","",AARPA,583075.0,117,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,5710,"","","",0.0,117,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,4795,"","",Use of undesignated surplus,775000.0,117,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,A,4796,"","",Use of reserve for debt service,75000.0,117,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,F,2140,"","",Meter Sales,5699040.0,119,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,F,2144,"","",Service charges,0.0,119,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,F,2660,"","",Meter Sales (equipment),15000.0,119,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,F,2680,"","",Insurance Recovery,500.0,119,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,F,2690,"","",Unclassified,500.0,119,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,F,2710,"","",Ban Premiums,0.0,119,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,F,4796,"","",Use of reserve for debt service,0.0,119,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,G,2120,"","",Sewer fees,220677.0,120,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,G,2122,"","",Sewer charges,0.0,120,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,L,2080,"","",Library Fines,5000.0,118,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,L,2360,"","",Sleepy Hollow,791242.0,118,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,L,2401,"","",Endowment Interest,40000.0,118,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,L,2760,"","",Westchester Library System,5400.0,118,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,L,2770,"","",Unclassified,8500.0,118,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,L,2810,"","",Tarrytown Appropriation,901979.0,118,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,L,4796,"","",Use of reserve for debt service,10000.0,118,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,L,5710,"","",Serial Bond Revenue,0.0,118,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
+revenue,L,5999,"","",Appropriated Fund Balance,81000.0,118,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf

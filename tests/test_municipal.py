@@ -140,8 +140,10 @@ def test_general_funds_balance():
         general = m.general_fund(r["fund"] for r in rows)
         spent, raised = (sum(float(r["amount"]) for r in rows if r["fund"] == general and r["side"] == side) for side in ("expense", "revenue"))
         assert spent, path
-        if path.parent.name != "village-of-tuckahoe" or path.stem != "2013":  # that book counts $6,000 in its library fund's spending and here as revenue
-            assert raised <= spent + 2, path
+        # Tuckahoe 2013 counts $6,000 in its library fund's spending and here as revenue. Tarrytown 2024-25 prints equal totals, but its
+        # lines leave the cents out, and over 461 lines that comes to $3.
+        known = {("village-of-tuckahoe", "2013"): 6_000, ("village-of-tarrytown", "2024-25"): 3}.get((path.parent.name, path.stem), 2)
+        assert raised <= spent + known, path
         equal += abs(spent - raised) <= 2
         unequal += abs(spent - raised) > 2
     assert equal > 2 * unequal

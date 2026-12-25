@@ -1,0 +1,1309 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,0101,LEGISLATIVE BOARD,SALARIES,80500.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0201,LEGISLATIVE BOARD,AV RM EQUIPMENT,0.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0401,LEGISLATIVE BOARD,SUPPLIES,1000.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0401.0001,LEGISLATIVE BOARD,AV RM SUPPLIES,325.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0401.0030,LEGISLATIVE BOARD,SUPPLIES.COVID 19,0.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0405,LEGISLATIVE BOARD,TRAINING/CONF,500.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0406,LEGISLATIVE BOARD,AV ROOM CABLE,175.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0406.0001,LEGISLATIVE BOARD,CELLULAR TELEPHONE..,1275.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0418,LEGISLATIVE BOARD,AV RM EQUIP MAINT,6500.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0423,LEGISLATIVE BOARD,TB MTG EXPENSES,1500.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0479,LEGISLATIVE BOARD,SPECIAL PROJECTS,0.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0490,LEGISLATIVE BOARD,CABLE PROF SERVICES,60800.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0490.0030,LEGISLATIVE BOARD,PROFESSIONAL,0.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0810,LEGISLATIVE BOARD,MEDICAL INSURANCE,48750.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0811,LEGISLATIVE BOARD,DENTAL INSURANCE,5500.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1010,0812,LEGISLATIVE BOARD,VISION INSURANCE,1300.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0101,MUNICIPAL COURT,SALARIES,476500.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0105,MUNICIPAL COURT,OVERTIME,7500.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0106,MUNICIPAL COURT,LONGEVITY,2900.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0108,MUNICIPAL COURT,LUMP SUM PAY,0.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0110,MUNICIPAL COURT,PART TIME SALARIES,37000.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0201,MUNICIPAL COURT,EQUIPMENT,0.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0202,MUNICIPAL COURT,COMPUTER HARDWARE,0.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0401,MUNICIPAL COURT,SUPPLIES,3000.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0401.0001,MUNICIPAL COURT,SUPPLIES.INK & TONER,2000.0,46,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0406,MUNICIPAL COURT,TELECOMMUNICATIONS,5000.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0410,MUNICIPAL COURT,BOOKS/PERIODICALS,1500.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0416,MUNICIPAL COURT,BLDG MAINT,15000.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0416.0001,MUNICIPAL COURT,BLDG MAINT RESTROOM,750.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0416.0030,MUNICIPAL COURT,BUILDING,0.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0417,MUNICIPAL COURT,COPIER MAINTENANCE,500.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0418,MUNICIPAL COURT,EQUIP MAINT,500.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0421.0001,MUNICIPAL COURT,COMPUTER,1250.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0423,MUNICIPAL COURT,TRAINING,2500.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0428,MUNICIPAL COURT,DUES,800.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0434,MUNICIPAL COURT,UNIFORMS,1000.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0440,MUNICIPAL COURT,AUDITOR,1500.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0450,MUNICIPAL COURT,WATER PURCHASE,100.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0490,MUNICIPAL COURT,CONTRACTUAL,40000.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0810,MUNICIPAL COURT,MEDICAL INSURANCE,97250.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0811,MUNICIPAL COURT,DENTAL INSURANCE,10500.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1110,0812,MUNICIPAL COURT,VISION INSURANCE,2750.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0101,SUPERVISOR,SALARIES,340750.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0105,SUPERVISOR,OVERTIME,0.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0106,SUPERVISOR,LONGEVITY,1250.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0108,SUPERVISOR,LUMP SUM PAYMENT,0.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0110,SUPERVISOR,PART TIME SALARIES,0.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0131,SUPERVISOR,STIPEND,0.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0201,SUPERVISOR,EQUIPMENT,0.0,47,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0202,SUPERVISOR,OFFICE FURNITURE,0.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0401,SUPERVISOR,SUPPLIES,750.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0401.0001,SUPERVISOR,SUPPLIES.INK & TONER,250.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0401.0030,SUPERVISOR,SUPPLIES.COVID 19,0.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0402,SUPERVISOR,DEPT SUPPLIES,500.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0404,SUPERVISOR,MILEAGE/TOLLS,100.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0405,SUPERVISOR,CONFERENCES,0.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0406.0001,SUPERVISOR,CELLULAR TELEPHONE..,1025.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0423,SUPERVISOR,TRAINING,0.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0428,SUPERVISOR,DUES,1250.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0442.0001,SUPERVISOR,COMMUNICATION,60000.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0470,SUPERVISOR,GAS & OIL,0.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0489,SUPERVISOR,YOUTH BUREAU,55000.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0490,SUPERVISOR,PROF SERVICES,5000.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0810,SUPERVISOR,MEDICAL INSURANCE,59500.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0811,SUPERVISOR,DENTAL INSURANCE,4000.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1220,0812,SUPERVISOR,VISION INSURANCE,1100.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0101,COMPTROLLER,SALARIES,523250.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0105,COMPTROLLER,OVERTIME,2500.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0106,COMPTROLLER,LONGEVITY,4700.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0108,COMPTROLLER,LUMP SUM PAY,0.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0110,COMPTROLLER,PART TIME HELP,5000.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0131,COMPTROLLER,STIPEND,10000.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0201,COMPTROLLER,OFFICE EQUIPMENT,0.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0202,COMPTROLLER,OFFICE FURNITURE,0.0,48,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0401,COMPTROLLER,SUPPLIES,1250.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0401.0001,COMPTROLLER,SUPPLIES.INK & TONER,1000.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0401.0030,COMPTROLLER,SUPPLIES.COVID 19,0.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0402,COMPTROLLER,DEPT SUPPLIES,2500.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0406.0001,COMPTROLLER,CELLULAR TELEPHONE..,400.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0421.0001,COMPTROLLER,COMPUTER,25000.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0423,COMPTROLLER,TRAINING,5000.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0428,COMPTROLLER,DUES,720.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0810,COMPTROLLER,MEDICAL INSURANCE,125750.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0811,COMPTROLLER,DENTAL INSURANCE,8500.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1315,0812,COMPTROLLER,VISION INSURANCE,1750.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1320,0440,AUDITOR,AUDIT EXPENSES,50000.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0101,TAX COLLECTION,SALARIES,172300.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0105,TAX COLLECTION,OVERTIME,500.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0106,TAX COLLECTION,LONGEVITY,1500.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0108,TAX COLLECTION,LUMP SUM,0.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0110,TAX COLLECTION,PART TIME SALARIES,3850.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0401,TAX COLLECTION,SUPPLIES,1000.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0401.0001,TAX COLLECTION,SUPPLIES.INK & TONER,500.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0401.0030,TAX COLLECTION,SUPPLIES.COVID 19,0.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0402,TAX COLLECTION,DEPT SUPPLIES,3500.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0410,TAX COLLECTION,BOOKS,500.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0417,TAX COLLECTION,COPIER MAINTENANCE,500.0,49,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0421.0001,TAX COLLECTION,COMPUTER,11250.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0428,TAX COLLECTION,DUES,500.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0442,TAX COLLECTION,LEGAL NOTICES,2500.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0444,TAX COLLECTION,FILING FEES,3250.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0810,TAX COLLECTION,MEDICAL INSURANCE,48750.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0811,TAX COLLECTION,DENTAL INSURANCE,3500.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1330,0812,TAX COLLECTION,VISION INSURANCE,750.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1345,0201,PURCHASING,EQUIPMENT,1500.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1345,0202,PURCHASING,COMPUTER HARDWARE,85000.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1345,0401,PURCHASING,SUPPLIES,10000.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1345,0401.0030,PURCHASING,SUPPLIES.COVID 19,0.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1345,0418,PURCHASING,EQUIP MAINT,500.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1345,0421.0001,PURCHASING,COMPUTER,104000.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0101,ASSESSMENT,SALARIES,379000.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0105,ASSESSMENT,OVERTIME,6500.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0106,ASSESSMENT,LONGEVITY,2250.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0108,ASSESSMENT,LUMP SUM PAY,0.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0201,ASSESSMENT,EQUIPMENT,500.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0401.0001,ASSESSMENT,SUPPLIES.INK & TONER,950.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0401.0030,ASSESSMENT,SUPPLIES.COVID 19,0.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0402,ASSESSMENT,DEPT SUPPLIES,950.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0410,ASSESSMENT,BOOKS,600.0,50,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0417,ASSESSMENT,COPIER MAINTENANCE,600.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0418,ASSESSMENT,EQUIP MAINT,500.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0420,ASSESSMENT,VEHICLE MAINTENANCE,1000.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0421.0001,ASSESSMENT,COMPUTER,15500.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0423,ASSESSMENT,TRAINING,3000.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0428,ASSESSMENT,DUES,700.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0437,ASSESSMENT,APPRAISALS,20000.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0442,ASSESSMENT,LEGAL NOTICES,700.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0470,ASSESSMENT,GAS & OIL,500.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0490,ASSESSMENT,PROF SERVICES,10000.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0490.0001,ASSESSMENT,TAX MAP MAINTENANCE,10800.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0810,ASSESSMENT,MEDICAL INSURANCE,73000.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0811,ASSESSMENT,DENTAL INSURANCE,6500.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1355,0812,ASSESSMENT,VISION INSURANCE,1450.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0101,CLERK,SALARIES,348750.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0105,CLERK,OVERTIME,0.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0106,CLERK,LONGEVITY,3750.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0108,CLERK,LUMP SUM PAYMENT,0.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0110,CLERK,PART TIME SALARIES,16750.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0113,CLERK,TEMP BINGO,3000.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0202,CLERK,OFFICE FURNITURE,0.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0401,CLERK,SUPPLIES,2250.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0401.0001,CLERK,SUPPLIES.INK & TONER,500.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0401.0030,CLERK,SUPPLIES.COVID 19,0.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0402,CLERK,DEPT SUPPLIES,2250.0,51,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0405,CLERK,CONFERENCES,2250.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0406.0001,CLERK,CELLULAR TELEPHONE..,1300.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0411,CLERK,PRINTING,10000.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0417,CLERK,COPIER MAINTENANCE,1000.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0418,CLERK,EQUIP MAINT,0.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0421.0001,CLERK,COMPUTER,6000.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0428,CLERK,DUES,500.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0442,CLERK,LEGAL NOTICES,7500.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0442.0030,CLERK,LEGAL NOTICES.COVID,0.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0444,CLERK,FILING FEES,50.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0499,CLERK,RECORDS,1250.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0810,CLERK,MEDICAL INSURANCE,35000.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0811,CLERK,DENTAL INSURANCE,6500.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1410,0812,CLERK,VISION INSURANCE,1500.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0101,LEGAL,SALARIES,61100.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0401,LEGAL,SUPPLIES,500.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0401.0001,LEGAL,SUPPLIES.INK & TONER,0.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0410,LEGAL,BOOKS/ADVERTISING,0.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0417,LEGAL,COPIER MAINTENANCE,250.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0424.0001,LEGAL,NON-RETAIN TAX CERTS,25000.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0425.0001,LEGAL,LABOR NON-RETAINER,10000.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0426,LEGAL,NON-LIT OUTSIDE,1000.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0426.0001,LEGAL,PROSECUTOR,22000.0,52,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0427,LEGAL,OUTSIDE EXPENSES,500.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0437,LEGAL,FORECLOSE/SALE EXP,27500.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0438,LEGAL,LEGAL RESEARCH,0.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0439,LEGAL,LIT OUTSIDE COUNSEL,500.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0443,LEGAL,LEGAL SETTLEMENTS,60000.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0444,LEGAL,FILING FEES,1000.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0490,LEGAL,PROF SERVICES,171700.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0811,LEGAL,DENTAL INSURANCE,575.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1420,0812,LEGAL,VISION INSURANCE,350.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0101,ENGINEER,SALARIES,475150.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0105,ENGINEER,OVERTIME,0.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0106,ENGINEER,LONGEVITY,3750.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0108,ENGINEER,LUMP SUM PAY,0.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0110,ENGINEER,PT/SEASONAL SALARIES,0.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0401,ENGINEER,SUPPLIES,750.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0401.0001,ENGINEER,SUPPLIES.INK & TONER,300.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0401.0030,ENGINEER,SUPPLIES.COVID 19,0.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0402,ENGINEER,DEPT SUPPLIES,500.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0404,ENGINEER,MILEAGE,500.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0406.0001,ENGINEER,CELLULAR TELEPHONE,425.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0417,ENGINEER,COPIER MAINTENANCE,500.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0418,ENGINEER,EQUIP MAINT,0.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0420,ENGINEER,VEHICLE MAINTENANCE,200.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0421.0001,ENGINEER,COMPUTER,3750.0,53,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0423,ENGINEER,EMPLOYEE TRAINING,1000.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0428,ENGINEER,DUES,500.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0434,ENGINEER,UNIFORMS,300.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0470,ENGINEER,GAS AND OIL,500.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0479,ENGINEER,SPECIAL PROJECTS,0.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0490,ENGINEER,PROF SERVICES,5000.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0490.0001,ENGINEER,PROF SVC,0.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0810,ENGINEER,MEDICAL INSURANCE,80500.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0811,ENGINEER,DENTAL INSURANCE,5700.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1440,0812,ENGINEER,VISION INSURANCE,1650.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1450,0101,ELECTIONS,SALARIES,11500.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1450,0442,ELECTIONS,LEGAL NOTICES,1000.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1450,0490,ELECTIONS,CONTRACTUAL,103250.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0105,TOWN HALL,OVERTIME,0.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0406,TOWN HALL,TOWN HALL PHONE,20500.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0406.0003,TOWN HALL,REC MGMT PHONE..,500.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0407,TOWN HALL,TOWN HALL ELECTRIC,22500.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0407.0003,TOWN HALL,RECORDS CTR ELEC,7500.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0408,TOWN HALL,FUEL OIL,16500.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0408.0003,TOWN HALL,RECORDS CTR FUEL OIL,2000.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0416,TOWN HALL,TOWN HALL MAINT,50000.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0416.0001,TOWN HALL,BLDG MAINT RESTROOM,1500.0,54,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0416.0003,TOWN HALL,RECORDS CTR MAINT,2500.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0416.0030,TOWN HALL,BUILDING,0.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0450,TOWN HALL,WATER,1000.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1620,0490.0001,TOWN HALL,PROF SVCS.ACA,16000.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0200,YCCC,EQUIPMENT,0.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0201,YCCC,FURNITURE,0.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0401,YCCC,OFFICE SUPPLIES,500.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0401.0001,YCCC,SUPPLIES.INK & TONER,250.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0406,YCCC,TELECOMMUNICATIONS,8000.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0407,YCCC,ELECTRIC,40000.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0407.0002,YCCC,YCCC.NATURAL GAS,7500.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0408,YCCC,FUEL OIL,100000.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0416,YCCC,BLDG MAINT,120000.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0416.0001,YCCC,BLDG MAINT RESTROOM,2000.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0416.0030,YCCC,BUILDING,0.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0418,YCCC,EQUIP MAINT,100.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0420,YCCC,VEHICLE MAINTENANCE,0.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0421.0001,YCCC,COMPUTER SOFTWARE,0.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0450,YCCC,WATER PURCHASE,4500.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0470,YCCC,GASOLINE AND OIL,0.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1625,0470.0001,YCCC,DIESEL.,0.0,55,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0101,BUILDING MAINTENANCE,SALARIES,559525.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0105,BUILDING MAINTENANCE,OVERTIME,30000.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0106,BUILDING MAINTENANCE,LONGEVITY,6600.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0108,BUILDING MAINTENANCE,LUMP SUM,0.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0110,BUILDING MAINTENANCE,PT/SEASONAL SALARIES,37000.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0131,BUILDING MAINTENANCE,STIPEND,0.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0133,BUILDING MAINTENANCE,NIGHT DIFF,3000.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0201,BUILDING MAINTENANCE,EQUIPMENT,0.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0210,BUILDING MAINTENANCE,VEHICLES,0.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0406.0001,BUILDING MAINTENANCE,CELLULAR TELEPHONE..,1750.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0418,BUILDING MAINTENANCE,EQUIPMENT,75.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0420,BUILDING MAINTENANCE,VEHICLE MAINTENANCE,1500.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0434,BUILDING MAINTENANCE,UNIFORMS,3750.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0470,BUILDING MAINTENANCE,GAS & OIL,1000.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0470.0001,BUILDING MAINTENANCE,DIESEL,1000.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0810,BUILDING MAINTENANCE,MEDICAL INSURANCE,155500.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0811,BUILDING MAINTENANCE,DENTAL INSURANCE,10250.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1630,0812,BUILDING MAINTENANCE,VISION INSURANCE,2750.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0101,PUBLIC SAFETY,SALARIES,121725.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0105,PUBLIC SAFETY,OVERTIME,1000.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0106,PUBLIC SAFETY,LONGEVITY,1750.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0108,PUBLIC SAFETY,LUMP SUM PAY,0.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0201.0001,PUBLIC SAFETY,ANIMAL CONTROL,500.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0406.0001,PUBLIC SAFETY,CELLULAR TELEPHONE,0.0,56,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0407,PUBLIC SAFETY,ELECTRIC,35000.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0408,PUBLIC SAFETY,FUEL OIL,20000.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0416,PUBLIC SAFETY,MAINTENANCE,5000.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0418,PUBLIC SAFETY,EQUIP MAINT,25.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0425,PUBLIC SAFETY,ANIMAL CONTROL - DOG,1500.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0425.0001,PUBLIC SAFETY,ANIMAL CONTROL -,1500.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0434,PUBLIC SAFETY,UNIFORMS,1250.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0490,PUBLIC SAFETY,PROFESSIONAL,0.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0810,PUBLIC SAFETY,MEDICAL INSURANCE,24500.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0811,PUBLIC SAFETY,DENTAL INSURANCE,3000.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1640,0812,PUBLIC SAFETY,VISION INSURANCE,750.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1670,0412,CENTRAL SERVICES,POSTAGE,42720.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1670,0417,CENTRAL SERVICES,COPIER MAINTENANCE,1500.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1670,0418,CENTRAL SERVICES,EQUIP MAINT,5000.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1670,0420,CENTRAL SERVICES,VEHICLE MAINTENANCE,750.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1670,0470,CENTRAL SERVICES,GASOLINE AND OIL,750.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1910,0467,UNALLOCATED INSURANCE,LIABILITY,325000.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1920,0428,MUNICIPAL ASSOCIATION DUES,ANNUAL DUES/WMOA,3000.0,57,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1950,0497,TAXES ON TOWN PROPERTY,TAXES,50000.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1964,0498,REFUND OF REAL PROPERTY TAXES,TAX REFUNDS,100000.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1990,0499,CONTINGENCY,CONTINGENCY,100000.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,1990,0499.0001,CONTINGENCY,CONTINGENCY.CAPITAL,350000.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0101,LAW ENFORCEMENT,SALARIES NON-,481400.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0102,LAW ENFORCEMENT,SALARIES UNIFORMED,6925000.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0105,LAW ENFORCEMENT,OVERTIME CIVIL,35000.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0106,LAW ENFORCEMENT,LONGEVITY,121500.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0106.0001,LAW ENFORCEMENT,SICK REWARD..,250000.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0107,LAW ENFORCEMENT,HOLIDAY,283750.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0108,LAW ENFORCEMENT,LUMP SUM,0.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0111,LAW ENFORCEMENT,OVERTIME POLICE,375000.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0111.0003,LAW ENFORCEMENT,OT.EVENTS,27500.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0111.0004,LAW ENFORCEMENT,OT.TRAFFIC CONTROL,0.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0111.0005,LAW ENFORCEMENT,OT.TWN HALL SECURITY,7500.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0112,LAW ENFORCEMENT,HOLIDAY PAY CIVILIAN,8750.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0114,LAW ENFORCEMENT,LUMP SUM VACATION,25750.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0116,LAW ENFORCEMENT,CLOTHING ALLOWANCE,7500.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0117,LAW ENFORCEMENT,K9 STIPEND,7750.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0131,LAW ENFORCEMENT,STIPEND,20950.0,58,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0133,LAW ENFORCEMENT,NIGHT DIFF,46000.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0201,LAW ENFORCEMENT,POLICE EQUIPMENT,22500.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0201.0030,LAW ENFORCEMENT,EQUIPMENT.COVID 19,0.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0202,LAW ENFORCEMENT,OFFICE FURNITURE,0.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0210,LAW ENFORCEMENT,VEHICLES,35000.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0210.0001,LAW ENFORCEMENT,VEHICLE EQUIPMENT,5600.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0401,LAW ENFORCEMENT,SUPPLIES.OFFICE,2500.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0401.0001,LAW ENFORCEMENT,SUPPLIES.INK & TONER,1500.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0402,LAW ENFORCEMENT,TACTICAL SUPPLIES,15000.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0404,LAW ENFORCEMENT,MILEAGE/TOLLS,0.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0406,LAW ENFORCEMENT,TELECOMMUNICATIONS,13500.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0406.0001,LAW ENFORCEMENT,CELLULAR,8750.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0406.0002,LAW ENFORCEMENT,TELECOMMUN.VEH,12500.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0410,LAW ENFORCEMENT,PUBLICATIONS,500.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0411,LAW ENFORCEMENT,PRINTING,250.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0412,LAW ENFORCEMENT,POSTAGE,50.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0416,LAW ENFORCEMENT,BUILDING,16500.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0416.0001,LAW ENFORCEMENT,BLDG MAINT RESTROOM,1500.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0416.0030,LAW ENFORCEMENT,BUILDING,0.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0417,LAW ENFORCEMENT,COPIER MAINTENANCE,0.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0418,LAW ENFORCEMENT,EQUIP MAINT,10000.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0420,LAW ENFORCEMENT,VEHICLE MAINTENANCE,25000.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0420.0030,LAW ENFORCEMENT,VEHICLE,0.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0421,LAW ENFORCEMENT,COMPUTER,0.0,59,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0421.0001,LAW ENFORCEMENT,COMPUTER,62500.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0423,LAW ENFORCEMENT,TRAINING,17500.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0424,LAW ENFORCEMENT,COMMUNICATION,0.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0425.0001,LAW ENFORCEMENT,ANIMAL CONTROL,0.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0426,LAW ENFORCEMENT,FERAL CAT CONTROL,0.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0428,LAW ENFORCEMENT,DUES & MEMBERSHIP,1000.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0430,LAW ENFORCEMENT,NEIGHBOR WATCH,1000.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0431,LAW ENFORCEMENT,K9 EXPENSE,2500.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0432,LAW ENFORCEMENT,INVEST EXPEN,750.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0434,LAW ENFORCEMENT,UNIFORMS,40000.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0435,LAW ENFORCEMENT,UNIFORM CLEANING,20000.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0448,LAW ENFORCEMENT,COLLEGE TUITION,0.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0450,LAW ENFORCEMENT,WATER,2000.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0467,LAW ENFORCEMENT,INSURANCE,125000.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0470,LAW ENFORCEMENT,GAS AND OIL,90000.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0470.0001,LAW ENFORCEMENT,DIESEL FUEL..,75.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0490,LAW ENFORCEMENT,PROF SERVICES,7500.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0810,LAW ENFORCEMENT,MEDICAL INSURANCE,1410375.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0810.0001,LAW ENFORCEMENT,PD RETIREE MED,57500.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0811,LAW ENFORCEMENT,DENTAL INSURANCE,7750.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0812,LAW ENFORCEMENT,VISION INSURANCE,2500.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3120,0813,LAW ENFORCEMENT,PBA WELFARE CONTRIB,115000.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3150,0426,JAIL,PRIS.SUB,500.0,60,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3310,0429,TRAFFIC CONTROL,ST SI MARKING,10000.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3310,0431,TRAFFIC CONTROL,PAVEMENT MARKING,15000.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0101,BUILDING DEPARTMENT,SALARIES,785000.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0105,BUILDING DEPARTMENT,OVERTIME,5000.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0106,BUILDING DEPARTMENT,LONGEVITY,2550.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0108,BUILDING DEPARTMENT,LUMP SUM PAYMENT,0.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0110,BUILDING DEPARTMENT,PART TIME SALARIES,2500.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0401,BUILDING DEPARTMENT,SUPPLIES,3500.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0401.0030,BUILDING DEPARTMENT,SUPPLIES.COVID 19,0.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0406.0001,BUILDING DEPARTMENT,CELLULAR TELEPHONE..,5700.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0410,BUILDING DEPARTMENT,PUBLICATIONS,0.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0418,BUILDING DEPARTMENT,EQUIP MAINT,1250.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0420,BUILDING DEPARTMENT,VEHICLE MAINTENANCE,2500.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0421.0001,BUILDING DEPARTMENT,COMPUTER,7500.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0423,BUILDING DEPARTMENT,TRAINING,2500.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0428,BUILDING DEPARTMENT,DUES,500.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0434,BUILDING DEPARTMENT,UNIFORMS,1000.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0470,BUILDING DEPARTMENT,GASOLINE AND OIL,4000.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0490,BUILDING DEPARTMENT,PROFESSIONAL,0.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0810,BUILDING DEPARTMENT,MEDICAL INSURANCE,139750.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0811,BUILDING DEPARTMENT,DENTAL INSURANCE,10750.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,3620,0812,BUILDING DEPARTMENT,VISION INSURANCE,3000.0,61,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,4562,0493,HEALTH SERVICE,HUDSON RIVER,1250.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,5010,0101,HIGHWAY ADMINISTRATION,SALARIES,221250.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,5010,0106,HIGHWAY ADMINISTRATION,LONGEVITY,1750.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,5010,0401,HIGHWAY ADMINISTRATION,OFFICE SUPPLIES,750.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,5010,0401.0001,HIGHWAY ADMINISTRATION,SUPPLIES.INK & TONER,500.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,5010,0406,HIGHWAY ADMINISTRATION,TELECOMMUNICATIONS,3000.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,5010,0417,HIGHWAY ADMINISTRATION,COPIER MAINTENANCE,500.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,5010,0428,HIGHWAY ADMINISTRATION,DUES,300.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,5010,0810,HIGHWAY ADMINISTRATION,MEDICAL INSURANCE,35250.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,5010,0811,HIGHWAY ADMINISTRATION,DENTAL INSURANCE,2500.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,5010,0812,HIGHWAY ADMINISTRATION,VISION INSURANCE,750.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,5182,0407,STREET LIGHTING,ELECTRICITY,112500.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,5182,0418,STREET LIGHTING,EQUIP MAINT,50000.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6510,0430,VETERANS SERVICES,PROGRAM EXPENSE,2500.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0101,PROGRAMS FOR AGED,SALARIES,440300.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0105,PROGRAMS FOR AGED,OVERTIME,1500.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0106,PROGRAMS FOR AGED,LONGEVITY,2150.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0108,PROGRAMS FOR AGED,LUMP SUM PAYMENT,0.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0110,PROGRAMS FOR AGED,TEMP HELP,23700.0,62,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0201,PROGRAMS FOR AGED,EQUIPMENT,2500.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0401,PROGRAMS FOR AGED,SUPPLIES,500.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0401.0001,PROGRAMS FOR AGED,SUPPLIES.INK & TONER,250.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0401.0002,PROGRAMS FOR AGED,SUPP.INK/TONER-COMP,250.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0401.0030,PROGRAMS FOR AGED,SUPPLIES.COVID 19,0.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0402,PROGRAMS FOR AGED,DEPT SUPPLIES,10000.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0402.0001,PROGRAMS FOR AGED,DEPT SUPPLIES,250.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0402.0030,PROGRAMS FOR AGED,DEPT SUPPLIES.COVID,0.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0406.0001,PROGRAMS FOR AGED,CELLULAR TELEPHONE..,500.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0412,PROGRAMS FOR AGED,POSTAGE,116.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0416,PROGRAMS FOR AGED,FACILITY MAINTENANCE,2000.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0416.0030,PROGRAMS FOR AGED,BUILDING,0.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0417,PROGRAMS FOR AGED,COPIER MAINTENANCE,500.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0418,PROGRAMS FOR AGED,EQUIP MAINT,4500.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0420,PROGRAMS FOR AGED,VEHICLE MAINTENANCE,3500.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0423,PROGRAMS FOR AGED,EMPLOYEE TRAINING,400.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0425,PROGRAMS FOR AGED,FOOD SERVICE,197700.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0425.0030,PROGRAMS FOR AGED,COVID 19.FOOD,0.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0434,PROGRAMS FOR AGED,UNIFORMS,1400.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0470,PROGRAMS FOR AGED,GAS AND OIL,7850.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0470.0001,PROGRAMS FOR AGED,DIESEL FUEL..,2000.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0490,PROGRAMS FOR AGED,PROFESSIONAL,0.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0810,PROGRAMS FOR AGED,MEDICAL INSURANCE,142750.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0811,PROGRAMS FOR AGED,DENTAL INSURANCE,11500.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,6772,0812,PROGRAMS FOR AGED,VISION INSURANCE,2750.0,63,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0101,RECREATION ADMINISTRATION,SALARIES,457925.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0105,RECREATION ADMINISTRATION,OVERTIME,1000.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0106,RECREATION ADMINISTRATION,LONGEVITY,3500.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0108,RECREATION ADMINISTRATION,LUMP SUM PAY,0.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0110,RECREATION ADMINISTRATION,TEMP HELP,22500.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0200,RECREATION ADMINISTRATION,EQUIPMENT,500.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0202,RECREATION ADMINISTRATION,OFFICE FURNITURE,0.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0401,RECREATION ADMINISTRATION,SUPPLIES,2500.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0401.0001,RECREATION ADMINISTRATION,SUPPLIES.INK & TONER,500.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0402,RECREATION ADMINISTRATION,DEPT SUPPLIES,2000.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0406,RECREATION ADMINISTRATION,TELECOMMUNICATIONS,5000.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0406.0001,RECREATION ADMINISTRATION,CELLULAR TELEPHONE..,2000.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0407,RECREATION ADMINISTRATION,ELECTRICITY,7500.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0411,RECREATION ADMINISTRATION,PRINTING,14000.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0412,RECREATION ADMINISTRATION,POSTAGE,5500.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0416,RECREATION ADMINISTRATION,REC BUILDING,3000.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0416.0001,RECREATION ADMINISTRATION,BLDG MAINT RESTROOM,300.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0416.0030,RECREATION ADMINISTRATION,BUILDING,0.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0417,RECREATION ADMINISTRATION,COPIER MAINTENANCE,1000.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0418,RECREATION ADMINISTRATION,EQUIP MAINT,345.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0420,RECREATION ADMINISTRATION,VEHICLE MAINTENANCE,2000.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0421,RECREATION ADMINISTRATION,COMPUTER,0.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0421.0001,RECREATION ADMINISTRATION,COMPUTER,7500.0,64,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0425,RECREATION ADMINISTRATION,CONTRACTUAL,1500.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0428,RECREATION ADMINISTRATION,DUES,1000.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0434,RECREATION ADMINISTRATION,UNIFORMS,450.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0450,RECREATION ADMINISTRATION,WATER PURCHASE,100.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0490,RECREATION ADMINISTRATION,SPECIAL PROGRAM,37500.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0810,RECREATION ADMINISTRATION,MEDICAL INSURANCE,91500.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0811,RECREATION ADMINISTRATION,DENTAL INSURANCE,6250.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7020,0812,RECREATION ADMINISTRATION,VISION INSURANCE,1950.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0101,PARKS,SALARIES,975025.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0105,PARKS,OVERTIME,15000.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0106,PARKS,LONGEVITY,13500.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0108,PARKS,LUMP SUM PAY,0.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0110,PARKS,TEMP HELP,50000.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0110.0001,PARKS,TEMP HELP.LEGACY,0.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0201,PARKS,EQUIPMENT,17500.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0401,PARKS,SUPPLIES,250.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0401.0001,PARKS,SUPPLIES.INK & TONER,125.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0406,PARKS,TELECOMMUNICATIONS,4500.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0406.0001,PARKS,CELLULAR TELEPHONE..,3250.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0407,PARKS,ELECTRIC,40000.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0407.0001,PARKS,ELECTRICITY.LEGACY,12500.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0407.0002,PARKS,NATURAL GAS,4000.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0407.0003,PARKS,ELECTRICITY.GRANITE,55000.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0408,PARKS,FUEL OIL,3000.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0416,PARKS,GROUNDS MAINT,110000.0,65,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0416.0001,PARKS,BLDG MAINT RESTROOM,1500.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0416.0030,PARKS,GROUNDS,0.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0417,PARKS,COPIER MAINTENANCE,150.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0418,PARKS,EQUIPMENT,27500.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0420,PARKS,VEHICLE MAINTENANCE,13000.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0423,PARKS,TRAINING,2500.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0434,PARKS,UNIFORMS,5700.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0450,PARKS,WATER PURCHASE,5500.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0454,PARKS,PARK IMPROVEMENTS,15000.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0463,PARKS,FEES,250.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0470,PARKS,GAS OIL,10000.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0470.0001,PARKS,DIESEL FUEL..,11500.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0490,PARKS,PROF SERVICES,0.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0810,PARKS,MEDICAL INSURANCE,250500.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0811,PARKS,DENTAL INSURANCE,18000.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7110,0812,PARKS,VISION INSURANCE,4525.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,242500.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0201,BEACH & POOL FACILITIES,POOL EQUIP,10000.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0402,BEACH & POOL FACILITIES,DEPT SUPPLIES,1000.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0406,BEACH & POOL FACILITIES,TELECOMMUNICATIONS/,3000.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0407,BEACH & POOL FACILITIES,ELECTRICITY,22500.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0416,BEACH & POOL FACILITIES,FACILITY MAINTENANCE,20000.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0416.0001,BEACH & POOL FACILITIES,BLDG MAINT.RESTROOM,750.0,66,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0416.0030,BEACH & POOL FACILITIES,BUILDING,0.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0421,BEACH & POOL FACILITIES,SYSTEMS,0.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0423,BEACH & POOL FACILITIES,TRAINING,1000.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0430,BEACH & POOL FACILITIES,PROGRAM EXPENSE,4500.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0434,BEACH & POOL FACILITIES,UNIFORMS,5000.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,6000.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0451,BEACH & POOL FACILITIES,CHEMICALS,17500.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7180,0453,BEACH & POOL FACILITIES,POOL MAINTENANCE,48500.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7190,0110,AQUATICS,PART TIME & SEASONAL,20000.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7190,0446,AQUATICS,CUSTODIAL FEES,2000.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0101,CENTRAL GARAGE,SALARIES,238750.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0105,CENTRAL GARAGE,OVERTIME,250.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0106,CENTRAL GARAGE,LONGEVITY,2900.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0108,CENTRAL GARAGE,LUMP SUM,0.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0132,CENTRAL GARAGE,STIPEND-,2700.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0201,CENTRAL GARAGE,EQUIP,10000.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0401,CENTRAL GARAGE,SUPPLIES,100.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0401.0001,CENTRAL GARAGE,SUPPLIES.INK & TONER,0.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0402,CENTRAL GARAGE,DEPT SUPPLIES,1750.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0406,CENTRAL GARAGE,TELECOMMUNICATIONS,2000.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0406.0001,CENTRAL GARAGE,CELLULAR TELEPHONE..,1350.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0407,CENTRAL GARAGE,ELECTRICITY,5500.0,67,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0411,CENTRAL GARAGE,PRINTING,400.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0416,CENTRAL GARAGE,BUILDING,5000.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0416.0001,CENTRAL GARAGE,BLDG MAINT.RESTROOM,150.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0418,CENTRAL GARAGE,EQUIP MAINT,750.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0420,CENTRAL GARAGE,VEHICLE MAINTENANCE,500.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0421.0001,CENTRAL GARAGE,COMPUTER,1000.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0423,CENTRAL GARAGE,EMPLOYEE TRAINING,500.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0425,CENTRAL GARAGE,OUT CONTRACT,750.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0434,CENTRAL GARAGE,UNIFORMS,3150.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0450,CENTRAL GARAGE,CG WATER,125.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0470,CENTRAL GARAGE,AUTOMOTIVE FLUIDS,3500.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0470.0001,CENTRAL GARAGE,DIESEL FUEL,1000.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0470.0003,CENTRAL GARAGE,UNLEADED FUEL,15000.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0471,CENTRAL GARAGE,SPARE PARTS,8000.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0472,CENTRAL GARAGE,TIRES BATT,3500.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0473,CENTRAL GARAGE,MISC SERV,0.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0810,CENTRAL GARAGE,MEDICAL INSURANCE,35250.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0811,CENTRAL GARAGE,DENTAL INSURANCE,2750.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7215,0812,CENTRAL GARAGE,VISION INSURANCE,1000.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7270,0105,FAMILY/SPECIAL EVENTS,OVERTIME,9500.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7270,0110,FAMILY/SPECIAL EVENTS,PART TIME & SEASONAL,350.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7270,0425,FAMILY/SPECIAL EVENTS,CONTRACTUAL,4000.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7270,0430,FAMILY/SPECIAL EVENTS,PROGRAM EXPENSES,8500.0,68,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7310,0110,CAMP PROGRAMS,TEMP HELP,275000.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7310,0402,CAMP PROGRAMS,DEPT SUPPLIES,2000.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7310,0404,CAMP PROGRAMS,MILEAGE,750.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7310,0406.0001,CAMP PROGRAMS,CELLULAR TELEPHONE..,500.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7310,0423,CAMP PROGRAMS,TRAINING,2500.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7310,0425,CAMP PROGRAMS,CONTRACTUAL SVS,15000.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7310,0430,CAMP PROGRAMS,CAMP PROGRAM EXP,12500.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7310,0434,CAMP PROGRAMS,UNIFORMS,7500.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7310,0446,CAMP PROGRAMS,CUST FEES,3000.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7310,0447,CAMP PROGRAMS,TRANSPORTATION,52250.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7310,0448,CAMP PROGRAMS,TRIP BOOKING,57000.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7320,0105,YOUTH PROGRAMS,OVERTIME,2000.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7320,0110,YOUTH PROGRAMS,PART TIME & SEASONAL,0.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7320,0425,YOUTH PROGRAMS,CONTRACTUAL,130000.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7320,0425.0001,YOUTH PROGRAMS,ATHLETIC CLUB,82700.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7320,0430,YOUTH PROGRAMS,MISC PROGRAM EXP,1250.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7450,0110,MUSEUM,PART TIME HELP,60175.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7450,0131,MUSEUM,STIPEND,5000.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7450,0401,MUSEUM,SUPPLIES,750.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7450,0401.0001,MUSEUM,SUPPLIES.INK & TONER,500.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7450,0417,MUSEUM,COPIER MAINTENANCE,75.0,69,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7450,0421.0001,MUSEUM,COMPUTER,700.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7450,0428,MUSEUM,DUES,375.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7450,0450,MUSEUM,WATER PURCHASE,50.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7450,0490,MUSEUM,PROF SERVICES,0.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7450,0810,MUSEUM,MEDICAL INSURANCE,10750.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7450,0811,MUSEUM,DENTAL INSURANCE,750.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7450,0812,MUSEUM,VISION INSURANCE,375.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7610,0425,ADULT PROGRAMS,CONTRACTUAL,42500.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7610,0430,ADULT PROGRAMS,PROGRAM EXPENSES,5000.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7620,0411,SENIOR PROGRAMS,PRINTING,500.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7620,0425,SENIOR PROGRAMS,CONTRACTUAL,15000.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7620,0430,SENIOR PROGRAMS,PROGRAM EXPENSE,750.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,7620,0447,SENIOR PROGRAMS,TRANSPORTATION,14500.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8010,0442,ZONING,LEGAL NOTICES,1500.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8010,0490,ZONING,CONTRACTUAL,1500.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0101,PLANNING,SALARIES,389350.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0105,PLANNING,OVERTIME,2500.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0106,PLANNING,LONGEVITY,3500.0,70,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0108,PLANNING,LUMP SUM PAYMENT,0.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0110,PLANNING,PART TIME & SEASONAL,5000.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0131,PLANNING,STIPEND,8000.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0201,PLANNING,EQUIPMENT,2000.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0401,PLANNING,SUPPLIES,1500.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0401.0001,PLANNING,SUPPLIES.INK & TONER,2000.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0401.0030,PLANNING,SUPPLIES.COVID 19,0.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0402,PLANNING,DEPT SUPPLIES,500.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0405,PLANNING,CONFERENCES,1000.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0406.0001,PLANNING,CELLULAR TELEPHONE..,400.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0410,PLANNING,BOOKS,125.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0411,PLANNING,PRINTING,250.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0412,PLANNING,POSTAGE,0.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0417,PLANNING,COPIER MAINTENANCE,1200.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0418,PLANNING,EQUIP MAINT,0.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0421.0001,PLANNING,COMPUTER,5500.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0423,PLANNING,TRAINING,500.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0428,PLANNING,DUES,3000.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0434,PLANNING,UNIFORMS,300.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0442,PLANNING,LEGAL NOTICES,2500.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0450,PLANNING,WATER PURCHASE,100.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0479,PLANNING,SPECIAL PROJECTS,0.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0479.0004,PLANNING,TOWN PLANTERS,5000.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0479.0005,PLANNING,LANDMARKS,2500.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0490,PLANNING,PROF SERVICES,5000.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0810,PLANNING,MEDICAL INSURANCE,83500.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0811,PLANNING,DENTAL INSURANCE,5000.0,71,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8020,0812,PLANNING,VISION INSURANCE,1500.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0101,SECTION 8,SALARIES,108700.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0106,SECTION 8,LONGEVITY,0.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0108,SECTION 8,LUMP SUM,0.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0401,SECTION 8,SUPPLIES,700.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0401.0001,SECTION 8,SUPPLIES.INK & TONER,0.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0401.0030,SECTION 8,SUPPLIES.COVID 19,0.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0406.0001,SECTION 8,CELLULAR TELEPHONE..,450.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0418,SECTION 8,EQUIP MAINT,150.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0421.0001,SECTION 8,COMPUTER,1250.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0440,SECTION 8,AUDIT FEE,2500.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0810,SECTION 8,MEDICAL INSURANCE,24500.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0811,SECTION 8,DENTAL INSURANCE,1700.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8030,0812,SECTION 8,VISION INSURANCE,375.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8090,0110,CONSERVATION BOARD,PART TIME & SEASONAL,0.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8090,0423,CONSERVATION BOARD,TRAINING,0.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8090,0428,CONSERVATION BOARD,DUES,0.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8090,0490,CONSERVATION BOARD,PROF SERVICES,3000.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,8730,0425,OPEN SPACE FORESTRY,CONTRACTUAL,50000.0,72,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9000,0108,EMPLOYEE BENEFITS,MEDICAL LUMP SUM,90750.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,1298740.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9000,0801,EMPLOYEE BENEFITS,MTA TAX,58250.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9000,0810,EMPLOYEE BENEFITS,RETIREE MEDICAL,1837500.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9000,0811,EMPLOYEE BENEFITS,STATE RETIREMENT,1207500.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9000,0812,EMPLOYEE BENEFITS,POLICE RETIREMENT,2175500.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9000,0812.0001,EMPLOYEE BENEFITS,POLICE CIVILIAN,75500.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9000,0813,EMPLOYEE BENEFITS,WORKERS,186000.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9000,0815,EMPLOYEE BENEFITS,EMPLOYEE ASSIST,4500.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9000,0818,EMPLOYEE BENEFITS,UNEMPLOYMENT,7500.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9000,0819,EMPLOYEE BENEFITS,FSA ADMINISTRATION,1500.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9000,0821,EMPLOYEE BENEFITS,TRAINING/TESTING,35000.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9700,0490,DEBT SERVICES,PROF SERVICES,1500.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,560000.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9730,0710,BOND ANTICIPATION NOTES,INTEREST,9500.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9901,0900,TRANSFERS TO OTHER FUNDS,TRANS TO WORKERS,0.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9901,0901,TRANSFERS TO OTHER FUNDS,TRANS TO LIAB SELF,0.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9901,0902,TRANSFERS TO OTHER FUNDS,TRANSFER TO HIGHWAY,25000.0,73,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,A,9950,0900,TRNSFR TO CAPITAL PROJECTS FND,TRANSFER TO CAPITAL,0.0,74,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,AP,7180,0401,BEACH & POOL FACILITIES,SUPPLIES,1500.0,144,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,AP,7180,0407,BEACH & POOL FACILITIES,ELECTRIC,100.0,144,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,AP,7180,0412,BEACH & POOL FACILITIES,POSTAGE,100.0,144,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,AP,7180,0416,BEACH & POOL FACILITIES,PROPERTY,4500.0,144,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,AP,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,250.0,144,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,AP,7180,0460,BEACH & POOL FACILITIES,MAINT & REPAIR,1500.0,144,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,AP,7180,0467,BEACH & POOL FACILITIES,LIABILITY INSURANCE,0.0,144,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,AP,7180,0497,BEACH & POOL FACILITIES,TAXES,1250.0,144,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,AP,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,3500.0,144,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,BA,9700,0710,DEBT SERVICES,INTEREST EXPENSE,0.0,146,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,BA,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,2500.0,146,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0101,STREET MAINTENANCE,SALARIES,1750450.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0105,STREET MAINTENANCE,OVERTIME,25000.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0106,STREET MAINTENANCE,LONGEVITY,10900.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0108,STREET MAINTENANCE,LUMP SUM,0.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0110,STREET MAINTENANCE,PART TIME & SEASONAL,25000.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0201,STREET MAINTENANCE,EQUIPMENT,180000.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0403,STREET MAINTENANCE,SUPPLIES,115000.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0406,STREET MAINTENANCE,TELECOMMUNICATIONS,1000.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0406.0001,STREET MAINTENANCE,CELLULAR TELEPHONE..,5000.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0407,STREET MAINTENANCE,ELECTRICITY,14000.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0407.0002,STREET MAINTENANCE,NATURAL GAS..,16500.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0416,STREET MAINTENANCE,BUILDING,10000.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0416.0001,STREET MAINTENANCE,BLDG MAINT.RESTROOM,500.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0416.0030,STREET MAINTENANCE,BUILDING,0.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0418,STREET MAINTENANCE,EQUIP MAINT,1000.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0421.0001,STREET MAINTENANCE,COMPUTER,2750.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0423,STREET MAINTENANCE,EMPLOYEE TRAINING,3500.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0425,STREET MAINTENANCE,OUTSIDE SERVICES,63500.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0434,STREET MAINTENANCE,UNIFORMS,15750.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0443,STREET MAINTENANCE,LEGAL SETTLEMENTS,0.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0467,STREET MAINTENANCE,INSURANCE,154500.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0470,STREET MAINTENANCE,GAS AND OIL,2000.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0470.0001,STREET MAINTENANCE,DIESEL FUEL..,72500.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0479,STREET MAINTENANCE,DRAINAGE,0.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0490,STREET MAINTENANCE,PROF SERVICE,0.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0491,STREET MAINTENANCE,EASEMENT AND TAX,2750.0,76,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0810,STREET MAINTENANCE,MEDICAL INSURANCE,463000.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0811,STREET MAINTENANCE,DENTAL INSURANCE,31250.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5110,0812,STREET MAINTENANCE,VISION INSURANCE,8500.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5112,0200,STREET MAINTENANCE CHIPS PROG,CHIPS,475000.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5112,0200.0001,STREET MAINTENANCE CHIPS PROG,WINTER RECOVERY,125000.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5112,0210,STREET MAINTENANCE CHIPS PROG,PAVING,1200000.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5130,0101,MACHINERY,SALARIES,327350.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5130,0105,MACHINERY,OVERTIME,2000.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5130,0106,MACHINERY,LONGEVITY,6200.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5130,0132,MACHINERY,STIPEND-,2200.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5130,0220,MACHINERY,TOOLS,4000.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5130,0403,MACHINERY,SUPPLIES AND,200000.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5130,0425,MACHINERY,OUTSIDE SERVICES,25000.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5130,0450,MACHINERY,WATER,675.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5130,0470,MACHINERY,FLUIDS,15000.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5130,0810,MACHINERY,MEDICAL INSURANCE,83500.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5130,0811,MACHINERY,DENTAL INSURANCE,5250.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5130,0812,MACHINERY,VISION INSURANCE,1300.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5140,0414,MISCELLANEOUS/TREE WORK,EQUIP RENT/MAINT,0.0,77,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5140,0496,MISCELLANEOUS/TREE WORK,COMPOST EXPENSES,20000.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5142,0105,SNOW REMOVAL,OVERTIME,325000.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5142,0200,SNOW REMOVAL,EQUIPMENT,0.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5142,0403,SNOW REMOVAL,MATERIALS & SUPPLIES,500000.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5142,0407,SNOW REMOVAL,SALT SHED ELECTRIC,1250.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5142,0414,SNOW REMOVAL,EQUIPMENT RENTAL,25000.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,5142,0416,SNOW REMOVAL,FACILITY MAINTENANCE,0.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,9000,0108,EMPLOYEE BENEFITS,MEDICAL LUMP SUM,6250.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,190000.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,9000,0801,EMPLOYEE BENEFITS,MTA TAX,8500.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,9000,0810,EMPLOYEE BENEFITS,RETIREE MEDICAL,165000.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,9000,0811,EMPLOYEE BENEFITS,STATE RETIREMENT,403000.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,9000,0813,EMPLOYEE BENEFITS,WORKERS,25000.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,9000,0815,EMPLOYEE BENEFITS,EMPLOYEE ASSIST,1500.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,9000,0818,EMPLOYEE BENEFITS,UNEMPLOYMENT,0.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,9730,0610,BOND ANTICIPATION NOTES,BAN PRINCIPAL,0.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,9730,0710,BOND ANTICIPATION NOTES,BAN INTEREST,0.0,78,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,9901,0900,TRANSFERS TO OTHER FUNDS,TRANSFER TO,0.0,79,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,D,9950,0900,TRNSFR TO CAPITAL PROJECTS FND,TRANSFER TO CAPITAL,0.0,79,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GA,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,7500.0,96,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GB,9700,0490,DEBT SERVICES,PROF SERVICES,4090.0,98,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GB,9700,0710,DEBT SERVICES,INTEREST EXPENSE,0.0,98,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GB,9710,0610.0003,SERIAL BONDS,2003 EFC BOND,79200.0,98,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GB,9710,0610.0004,SERIAL BONDS,2004B BOND,112980.0,98,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GB,9710,0710.0003,SERIAL BONDS,2003C EFC BOND,5180.0,98,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GB,9710,0710.0004,SERIAL BONDS,2004B EFC BOND,24575.0,98,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GB,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,17750.0,98,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GC,9700,0490,DEBT SERVICES,PROF SERVICES,570.0,100,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GC,9710,0610.0002,SERIAL BONDS,2002A BOND,15000.0,100,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GC,9710,0610.0003,SERIAL BONDS,2003C EFC BOND,40800.0,100,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GC,9710,0710.0002,SERIAL BONDS,2002A BOND INTEREST..,2395.0,100,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GC,9710,0710.0003,SERIAL BONDS,2003C EFC BOND,2670.0,100,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GC,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,8750.0,100,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GD,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS,825.0,102,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GD,8130,0407,SEWAGE TREATMENT,ELECTRIC,42500.0,102,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GD,8130,0420,SEWAGE TREATMENT,FEES,0.0,102,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GD,8130,0450,SEWAGE TREATMENT,WATER PURCHASE,750.0,102,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GD,8130,0459,SEWAGE TREATMENT,HUNTERBROOK,50000.0,102,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GD,8130,0462,SEWAGE TREATMENT,MNT&RPR PUMP,35000.0,102,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GD,8130,0491,SEWAGE TREATMENT,EASEMENT AND TAX,2500.0,102,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GD,9700,0490,DEBT SERVICES,PROF SERVICES,3750.0,102,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GD,9710,0610.0003,SERIAL BONDS,2003C EFC BOND,140000.0,102,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GD,9710,0710.0003,SERIAL BONDS,2003C EFC BOND,34320.0,102,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GD,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,0.0,102,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GD,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,92500.0,102,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GE,9700,0490,DEBT SERVICES,FEES,150.0,104,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GE,9710,0610.0002,SERIAL BONDS,2002A BOND,0.0,104,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GE,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,8000.0,104,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GF,9700,0490,DEBT SERVICES,PROF SERVICES,1705.0,106,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GF,9710,0610.0004,SERIAL BONDS,2004B EFC BOND,51870.0,106,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GF,9710,0710.0004,SERIAL BONDS,2004B EFC BOND,11285.0,106,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GF,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,13750.0,106,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GG,9700,0490,DEBT SERVICES,PROF SERVICES,850.0,108,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GG,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,65000.0,108,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GG,9730,0710,BOND ANTICIPATION NOTES,INTEREST,29750.0,108,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GG,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,12500.0,108,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GH,9700,0490,DEBT SERVICES,PROF SERVICES,450.0,110,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GH,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,31500.0,110,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GH,9730,0710,BOND ANTICIPATION NOTES,INTEREST,18500.0,110,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GH,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,7500.0,110,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GI,9700,0490,DEBT SERVICES,PROF SERVICES,300.0,112,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GI,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,30750.0,112,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GI,9730,0710,BOND ANTICIPATION NOTES,INTEREST,12000.0,112,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GI,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,7500.0,112,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GJ,8130,0421,SEWAGE TREATMENT,ALARM MAINTENANCE,1250.0,114,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GJ,8130,0462,SEWAGE TREATMENT,MNT&RPR PUMP,2500.0,114,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,GJ,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,7500.0,114,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,7000.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0401,BEACH & POOL FACILITIES,OFFICE SUPPLIES,100.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0407,BEACH & POOL FACILITIES,ELECTRICITY,9500.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0411,BEACH & POOL FACILITIES,PRINTING,450.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0412,BEACH & POOL FACILITIES,POSTAGE,800.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0416,BEACH & POOL FACILITIES,MAINTENANCE,350.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0418,BEACH & POOL FACILITIES,EQUIP MAINT,1200.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0423,BEACH & POOL FACILITIES,TRAINING,1875.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0428,BEACH & POOL FACILITIES,DUES,600.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0467,BEACH & POOL FACILITIES,INSURANCE,0.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0470,BEACH & POOL FACILITIES,GAS AND OIL,175.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0475,BEACH & POOL FACILITIES,AERSYS MAINT,82000.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0479,BEACH & POOL FACILITIES,SPECIAL PROJECTS,75900.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0480.0002,BEACH & POOL FACILITIES,SPECIAL PROJECTS,11500.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0490,BEACH & POOL FACILITIES,SERVICES,15545.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0497,BEACH & POOL FACILITIES,TAXES,0.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0498,BEACH & POOL FACILITIES,TAX REFUNDS,250.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,7180,0818,BEACH & POOL FACILITIES,UNEMPLOYMENT,100.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,435.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,9000,0801,EMPLOYEE BENEFITS,MTA TAX,25.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,ID,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,7000.0,148,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0101,LIBRARY,SALARIES,1184025.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0105,LIBRARY,OVERTIME,5000.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0106,LIBRARY,LONGEVITY,12350.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0108,LIBRARY,LUMP SUM PAYMENT,0.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0110,LIBRARY,PART TIME HELP,267500.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0113,LIBRARY,SUNDAY HELP,15000.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0201,LIBRARY,EQUIP,0.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0401,LIBRARY,OFFICE SUPPLIES,3000.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0401.0001,LIBRARY,SUPPLIES.INK & TONER,3500.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0402,LIBRARY,DEPT SUPPLIES,5500.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0405,LIBRARY,CONFERENCES,1500.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0406,LIBRARY,TELECOMMUNICATIONS,5950.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0406.0001,LIBRARY,CELLULAR TELEPHONE..,250.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0407,LIBRARY,ELECTRIC,47000.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0407.0002,LIBRARY,NATURAL GAS,10500.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0409,LIBRARY,LIB MATERIAL,210000.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0409.0030,LIBRARY,LIBRARY,0.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0412,LIBRARY,POSTAGE,750.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0416,LIBRARY,MAINT/REAL PRO.,35000.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0416.0001,LIBRARY,BLDG MAINT.RESTROOM,2000.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0416.0030,LIBRARY,BUILDING,0.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0418,LIBRARY,EQUIP MAINT,128000.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0420,LIBRARY,VEHICLE MAINTENANCE,500.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0421.0001,LIBRARY,COMPUTER,0.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0423,LIBRARY,TRAINING,1000.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0428,LIBRARY,DUES,800.0,81,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0430,LIBRARY,PROG. EXP,12500.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0434,LIBRARY,UNIFORMS,450.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0450,LIBRARY,WATER PURCHASE,775.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0467,LIBRARY,INS,12500.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0470,LIBRARY,GAS & OIL,100.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0490,LIBRARY,PROF SERVICES,0.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0497,LIBRARY,COUNTY SEWER TAX,6100.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0810,LIBRARY,MEDICAL INSURANCE,196000.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0811,LIBRARY,DENTAL INSURANCE,18500.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,7410,0812,LIBRARY,VISION INSURANCE,5000.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,9000,0108,EMPLOYEE BENEFITS,MEDICAL LUMP SUM,6250.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,110500.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,9000,0801,EMPLOYEE BENEFITS,MTA TAX,0.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,9000,0810,EMPLOYEE BENEFITS,RETIREE MEDICAL,90000.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,9000,0811,EMPLOYEE BENEFITS,STATE RETIREMENT,222100.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,9000,0813,EMPLOYEE BENEFITS,WORKERS COMP,14000.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,9000,0815,EMPLOYEE BENEFITS,EMPLOYEE ASSIST,720.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,L,9000,0818,EMPLOYEE BENEFITS,UNEMPLOYMENT,0.0,82,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,14000.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,7180,0401,BEACH & POOL FACILITIES,SUPPLIES,750.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,7180,0402,BEACH & POOL FACILITIES,DEPT SUPPLIES,300.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,7180,0407,BEACH & POOL FACILITIES,ELECTRIC,225.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,7180,0412,BEACH & POOL FACILITIES,POSTAGE,500.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,7180,0416,BEACH & POOL FACILITIES,MAINT AND REPAIR,15000.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,7180,0423,BEACH & POOL FACILITIES,TRAINING,0.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,7180,0447,BEACH & POOL FACILITIES,COMMUNITY,3000.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,50.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,7180,0467,BEACH & POOL FACILITIES,INSURANCE,0.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,7180,0483,BEACH & POOL FACILITIES,CAPITAL PROJECTS,25000.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,7180,0497,BEACH & POOL FACILITIES,TAXES,1250.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,1120.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,9000,0801,EMPLOYEE BENEFITS,MTA TAX,140.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MB,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,6000.0,151,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,7180,0110,BEACH & POOL FACILITIES,TEMP HELP,8000.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,7180,0200,BEACH & POOL FACILITIES,EQUIPMENT,0.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,7180,0401,BEACH & POOL FACILITIES,BEACH SUPPLIES,1500.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,7180,0407,BEACH & POOL FACILITIES,ELECTRIC,100.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,7180,0411,BEACH & POOL FACILITIES,PRINTING,100.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,7180,0412,BEACH & POOL FACILITIES,POSTAGE,150.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,7180,0416,BEACH & POOL FACILITIES,MAINT & REPAIR,10000.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,7180,0423,BEACH & POOL FACILITIES,TRAINING,250.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,7180,0430,BEACH & POOL FACILITIES,SPECIAL EVENTS,750.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,50.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,7180,0467,BEACH & POOL FACILITIES,INSURANCE,3500.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,7180,0487,BEACH & POOL FACILITIES,TAXES,8000.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,625.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,9000,0801,EMPLOYEE BENEFITS,MTA TAX,50.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,MH,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,3000.0,153,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,OS,8130,0200,SEWAGE TREATMENT,EQUIPMENT,12000.0,116,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,OS,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS,500.0,116,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,OS,8130,0407,SEWAGE TREATMENT,ELECTRICITY,10000.0,116,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,OS,8130,0459,SEWAGE TREATMENT,INFIL CONT,0.0,116,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,OS,8130,0461,SEWAGE TREATMENT,MAIN REP ROAD,0.0,116,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,OS,8130,0462,SEWAGE TREATMENT,MNT&RPR PUMP,10000.0,116,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,OS,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,0.0,116,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,OS,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO YS,25000.0,116,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SC,7180,0402,BEACH & POOL FACILITIES,DEPT SUPPLIES,1000.0,155,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SC,7180,0405,BEACH & POOL FACILITIES,COMMUNITY EVENTS,500.0,155,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SC,7180,0407,BEACH & POOL FACILITIES,ELECTRICITY,1500.0,155,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SC,7180,0411,BEACH & POOL FACILITIES,PRINTING,500.0,155,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SC,7180,0412,BEACH & POOL FACILITIES,POSTAGE,500.0,155,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SC,7180,0416,BEACH & POOL FACILITIES,MAINTENANCE,20000.0,155,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SC,7180,0441,BEACH & POOL FACILITIES,PROFESSIONAL,7500.0,155,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SC,7180,0454,BEACH & POOL FACILITIES,PROPERTY,20000.0,155,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SC,7180,0467,BEACH & POOL FACILITIES,INSURANCE,0.0,155,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SC,7180,0477,BEACH & POOL FACILITIES,WEED CONTROL,10000.0,155,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SC,7180,0497,BEACH & POOL FACILITIES,TAXES,250.0,155,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SC,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,5000.0,155,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SL,7180,0401,BEACH & POOL FACILITIES,SUPPLIES,1000.0,157,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SL,7180,0411,BEACH & POOL FACILITIES,PRINTING,500.0,157,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SL,7180,0412,BEACH & POOL FACILITIES,POSTAGE,500.0,157,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SL,7180,0416,BEACH & POOL FACILITIES,MAINT AND REPAIR,20000.0,157,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SL,7180,0430,BEACH & POOL FACILITIES,PROGRAM EXPENSE,1000.0,157,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SL,7180,0450,BEACH & POOL FACILITIES,WATER PURCHASE,0.0,157,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SL,7180,0467,BEACH & POOL FACILITIES,INSURANCE,0.0,157,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SL,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,2750.0,157,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SM,4540,0425,EMERGENCY MEDICAL SERVICES ALS,PARAMEDIC CONTRACT,715000.0,141,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SM,4540,0430,EMERGENCY MEDICAL SERVICES ALS,YVAC: PARAMEDIC,11700.0,141,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SM,4540,0498,EMERGENCY MEDICAL SERVICES ALS,TAX REFUNDS,1500.0,141,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SM,9700,0710,DEBT SERVICES,INTEREST EXPENSE,250.0,141,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0101,DEC,SALARIES,903500.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0105,DEC,OVERTIME,4000.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0106,DEC,LONGEVITY,12800.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0108,DEC,LUMP SUM PAYMENTS,0.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0110,DEC,SEASONAL SALARIES,4000.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0131,DEC,STIPEND,19850.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0132,DEC,STIPEND-,900.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0200,DEC,EQUIPMENT,0.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0202,DEC,COMPUTER HARDWARE,0.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0401,DEC,SUPPLIES,750.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0401.0001,DEC,SUPPLIES.INK & TONER,500.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0401.0030,DEC,SUPPLIES.COVID 19,0.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0402,DEC,DEPT SUPPLIES,150.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0404,DEC,MILEAGE&TOLLS,100.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0406,DEC,TELECOMMUNICATIONS,2500.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0406.0001,DEC,CELLULAR TELEPHONE..,1200.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0407,DEC,ELECTRIC,4500.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0411,DEC,PRINTING,3500.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0412,DEC,POSTAGE,3000.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0416,DEC,BUILDING,750.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0416.0001,DEC,BLDG MAINT.RESTROOM,300.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0416.0030,DEC,BUILDING,0.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0417,DEC,COPIER MAINTENANCE,250.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0418,DEC,EQUIP MAINT,500.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0420,DEC,VEHICLE MAINTENANCE,50000.0,92,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0420.0030,DEC,VEHICLE,0.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0421.0001,DEC,COMPUTER,3000.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0423,DEC,TRAINING,200.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0428,DEC,DUES,100.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0434,DEC,UNIFORMS,3500.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0434.0030,DEC,UNIFORMS.COVID 19,0.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0442,DEC,LEGAL NOTICES,3500.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0450,DEC,DEC WATER,250.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0467,DEC,INSURANCE,38500.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0470,DEC,GAS AND OIL,5500.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0470.0001,DEC,DIESEL FUEL..,30000.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0473,DEC,MISC SERV,200.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0484,DEC,RECYCLING,27500.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0486,DEC,DUMPING FEES,2000.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0496,DEC,COMPOST EXPENSES,12500.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0810,DEC,MEDICAL INSURANCE,185250.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0811,DEC,DENTAL INSURANCE,16050.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,7210,0812,DEC,VISION INSURANCE,4525.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,8160,0425,REFUSE & GARBAGE COLLECT,OUTSIDE CONTRACTOR,2050000.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,8160,0450,REFUSE & GARBAGE COLLECT,DUMPING FEES,415000.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,8160,0452,REFUSE & GARBAGE COLLECT,INTERMUNICIPAL,10500.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,8160,0490,REFUSE & GARBAGE COLLECT,PROF SERVICES,0.0,93,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,9000,0108,EMPLOYEE BENEFITS,MEDICAL LUMP SUM,4500.0,94,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,70750.0,94,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,9000,0801,EMPLOYEE BENEFITS,MTA TAX,3150.0,94,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,9000,0810,EMPLOYEE BENEFITS,RETIREE MEDICAL,57750.0,94,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,9000,0811,EMPLOYEE BENEFITS,STATE RETIREMENT,132500.0,94,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,9000,0813,EMPLOYEE BENEFITS,WORKERS COMP,9000.0,94,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,9000,0815,EMPLOYEE BENEFITS,EMPLOYEE ASSIST,300.0,94,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,9700,0710,DEBT SERVICES,INTEREST EXPENSE,0.0,94,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,9901,0900,TRANSFERS TO OTHER FUNDS,TRANSFER TO,0.0,94,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,9901,0902,TRANSFERS TO OTHER FUNDS,TRANSFER TO HIGHWAY,75000.0,94,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SR,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,250000.0,94,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0101,WATER ADMINISTRATION,SALARIES,256225.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0106,WATER ADMINISTRATION,LONGEVITY,3000.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0108,WATER ADMINISTRATION,LUMP SUM PAYMENTS,0.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0110,WATER ADMINISTRATION,PART TIME HELP,0.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0200,WATER ADMINISTRATION,EQUIPMENT,10000.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0201,WATER ADMINISTRATION,OFFICE FURNITURE,500.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0202,WATER ADMINISTRATION,COMPUTER HARDWARE,4500.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0401,WATER ADMINISTRATION,SUPPLIES,1000.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0401.0001,WATER ADMINISTRATION,SUPPLIES.INK & TONER,500.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0405,WATER ADMINISTRATION,CONFERENCES,0.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0406,WATER ADMINISTRATION,TELECOMMUNICATIONS,16500.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0406.0001,WATER ADMINISTRATION,CELLULAR TELEPHONE,7500.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0411,WATER ADMINISTRATION,PRINTING,4000.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0412,WATER ADMINISTRATION,POSTAGE,150.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0416,WATER ADMINISTRATION,MAINTENANCE,2900.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0416.0001,WATER ADMINISTRATION,BLDG MAINT RESTROOM,500.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0416.0030,WATER ADMINISTRATION,BUILDING,0.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0417,WATER ADMINISTRATION,COPIER MAINTENANCE,1250.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0418,WATER ADMINISTRATION,EQUIP MAINT,500.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0421.0001,WATER ADMINISTRATION,COMPUTER,14750.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0423,WATER ADMINISTRATION,TRAINING,1000.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0428,WATER ADMINISTRATION,DUES,2800.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0440,WATER ADMINISTRATION,AUDIT FEES,14000.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0442,WATER ADMINISTRATION,LEGAL NOTICES,6200.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0450,WATER ADMINISTRATION,WATER PURCHASE,500.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8310,0498,WATER ADMINISTRATION,TAX REFUNDS,0.0,84,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8320,0200,WATER SUPPLY,EQUIPMENT,15000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8320,0407,WATER SUPPLY,ELECTRIC,40000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8320,0408,WATER SUPPLY,FUEL OIL,20000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8320,0416,WATER SUPPLY,MAINT/REAL PR,37500.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8320,0450,WATER SUPPLY,WATER PURCHASE,4350000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8320,0467,WATER SUPPLY,INSURANCE,98000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8320,0491,WATER SUPPLY,EASEMENT AND TAX,25000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8330,0449,WATER PURIFICATION,ANALYSIS,15000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0101,WATER TRANSMISSION,SALARIES,1231750.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0105,WATER TRANSMISSION,OVERTIME,97500.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0106,WATER TRANSMISSION,LONGEVITY,18850.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0108,WATER TRANSMISSION,LUMP SUM PAYMENT,0.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0132,WATER TRANSMISSION,STIPEND-,900.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0134,WATER TRANSMISSION,STANDBY,50000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0201,WATER TRANSMISSION,EQUIPMENT,15000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0201.0001,WATER TRANSMISSION,EQUIPMENT.HYDRANTS,20000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0201.0002,WATER TRANSMISSION,EQUIPMENT.VEHICLE,100000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0210,WATER TRANSMISSION,METERS,85000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0403,WATER TRANSMISSION,MATERIALS & SUPPLIES,80000.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0403.0030,WATER TRANSMISSION,COVID,0.0,85,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0409,WATER TRANSMISSION,PROPANE,500.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0414,WATER TRANSMISSION,RENTAL,0.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0416,WATER TRANSMISSION,MAINTENANCE,3000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0418,WATER TRANSMISSION,EQUIP MAINT,27000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0419,WATER TRANSMISSION,MAINT/METERS,5000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0420,WATER TRANSMISSION,VEHICLE MAINTENANCE,32000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0421,WATER TRANSMISSION,COMPUTER,0.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0421.0001,WATER TRANSMISSION,COMPUTER,41500.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0434,WATER TRANSMISSION,UNIFORMS,8500.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0461,WATER TRANSMISSION,MAINT REP RDS,75000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0470,WATER TRANSMISSION,GAS AND OIL,12000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0470.0001,WATER TRANSMISSION,DIESEL FUEL..,35000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0478,WATER TRANSMISSION,SERVICE LINES,20000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0483.0001,WATER TRANSMISSION,CEMENT LINING,600000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0483.0003,WATER TRANSMISSION,TELEMETRY,5000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0490,WATER TRANSMISSION,PROF SERVICES,20000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0490.0002,WATER TRANSMISSION,PROF,775000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,8340,0491,WATER TRANSMISSION,OUTSIDE SERVICES,0.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9000,0108,EMPLOYEE BENEFITS,MEDICAL LUMP SUM,0.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,119150.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9000,0801,EMPLOYEE BENEFITS,MTA TAX,5750.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9000,0810,EMPLOYEE BENEFITS,RETIREE MEDICAL,103000.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9000,0811,EMPLOYEE BENEFITS,STATE RETIREMENT,286325.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9000,0812,EMPLOYEE BENEFITS,VISION INSURANCE,6500.0,86,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9000,0813,EMPLOYEE BENEFITS,WORKERS,16000.0,87,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9000,0815,EMPLOYEE BENEFITS,EMPLOYEE ASSIST,850.0,87,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9060,0810,HOSPITAL & MEDICAL INSURANCE,MEDICAL INS,390250.0,87,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9060,0811,HOSPITAL & MEDICAL INSURANCE,DENTAL INSURANCE,24500.0,87,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9700,0490,DEBT SERVICES,FEES,450.0,87,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9730,0610,BOND ANTICIPATION NOTES,PRINCIPAL,225000.0,87,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9730,0710,BOND ANTICIPATION NOTES,INTEREST,4000.0,87,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9901,0900,TRANSFERS TO OTHER FUNDS,TRANSFER TO,0.0,87,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9901,0902,TRANSFERS TO OTHER FUNDS,TRANSFER TO HIGHWAY,95000.0,87,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,569500.0,87,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW,9950,0900,TRNSFR TO CAPITAL PROJECTS FND,TRANSFER TO CAPITAL,0.0,87,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW2,8310,0200,WATER ADMINISTRATION,EQUIPMENT,0.0,90,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW2,8310,0401,WATER ADMINISTRATION,SUPPLIES,150.0,90,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW2,8320,0407,WATER SUPPLY,ELECTRICITY,5500.0,90,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW2,8320,0450,WATER SUPPLY,WATER PURCHASE,28000.0,90,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW2,8320,0491,WATER SUPPLY,EASEMENT AND TAX,350.0,90,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW2,8330,0449,WATER PURIFICATION,ANALYSIS,250.0,90,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,SW2,8340,0419,WATER TRANSMISSION,MAINT/METERS,5000.0,90,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0101,SEWAGE TREATMENT,SALARIES,771900.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0101.0001,SEWAGE TREATMENT,DEP SALARIES..,0.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0105,SEWAGE TREATMENT,OVERTIME,155000.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0106,SEWAGE TREATMENT,LONGEVITY,11450.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0108,SEWAGE TREATMENT,LUMP SUM PAYMENT,0.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0131,SEWAGE TREATMENT,STIPEND,20000.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0201,SEWAGE TREATMENT,EQUIPMENT,15000.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0202,SEWAGE TREATMENT,COMPUTER EQUIPMENT,5000.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0401,SEWAGE TREATMENT,OFFICE SUPPLIES,100.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0401.0001,SEWAGE TREATMENT,SUPPLIES.INK & TONER,200.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0402,SEWAGE TREATMENT,DEPT SUPPLIES,2500.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0404,SEWAGE TREATMENT,MILEAGE/TOLLS,0.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0406,SEWAGE TREATMENT,TELECOMMUNICATIONS/,4500.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0406.0001,SEWAGE TREATMENT,CELLULAR TELEPHONE,3000.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0407,SEWAGE TREATMENT,ELECTRICITY-PLANT,135000.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0407.0002,SEWAGE TREATMENT,NATURAL GAS,3750.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0407.0003,SEWAGE TREATMENT,ELECTRICITY.DEP-YS,150000.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0408,SEWAGE TREATMENT,FUEL OIL,60000.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0408.0002,SEWAGE TREATMENT,FUEL OIL. DEP/MICRO,15000.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0409,SEWAGE TREATMENT,PROPANE,2500.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0412,SEWAGE TREATMENT,POSTAGE,0.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0414,SEWAGE TREATMENT,RENTAL EQUIPMENT,0.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0416,SEWAGE TREATMENT,BUILDING,10000.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0416.0001,SEWAGE TREATMENT,BLDG MAINT.RESTROOM,1000.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0416.0002,SEWAGE TREATMENT,BUILDING,1500.0,118,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0416.0030,SEWAGE TREATMENT,BUILDING,0.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0418,SEWAGE TREATMENT,EQUIP MAINT,20000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0418.0002,SEWAGE TREATMENT,EQUIP MAINT.DEP,25000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0420,SEWAGE TREATMENT,VEHICLE EXPENSE,10000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0421,SEWAGE TREATMENT,ALARM SERVICE,10000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0421.0001,SEWAGE TREATMENT,COMPUTER,10000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0422,SEWAGE TREATMENT,CONSULTANT,0.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0423,SEWAGE TREATMENT,EMPLOYEE TRAINING,5000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0434,SEWAGE TREATMENT,UNIFORMS,8750.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0440,SEWAGE TREATMENT,AUDIT FEES,8500.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0449,SEWAGE TREATMENT,ANALYSIS,20000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0450,SEWAGE TREATMENT,WATER PURCHASE,5000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0456,SEWAGE TREATMENT,CHEM SUPPLY,125000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0456.0001,SEWAGE TREATMENT,CHEM SUPP PLA.DEP,75000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0459,SEWAGE TREATMENT,INFIL. CONTR.,20000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0460,SEWAGE TREATMENT,MAINT & REPAIR,115000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0460.0002,SEWAGE TREATMENT,SLUDGE REMOVAL..,210000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0460.0003,SEWAGE TREATMENT,MAINT & REPAIR.DEP,50000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0460.0030,SEWAGE TREATMENT,MAINT & REPAIR.COVID,0.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0461,SEWAGE TREATMENT,MAINT REP ROAD,10000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0462,SEWAGE TREATMENT,MNT&RPR PUMP,25000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0463,SEWAGE TREATMENT,FEES,12500.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0467,SEWAGE TREATMENT,INSURANCE,85500.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0470,SEWAGE TREATMENT,GASOLINE,15000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0470.0001,SEWAGE TREATMENT,DIESEL FUEL..,5000.0,119,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0479.0001,SEWAGE TREATMENT,SPECIAL,0.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0490,SEWAGE TREATMENT,PROF SERVICES,0.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0490.0001,SEWAGE TREATMENT,PROF SERVICES.DEP,0.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0496,SEWAGE TREATMENT,COMPOST EXPENSES,0.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0498,SEWAGE TREATMENT,TAX REFUNDS,0.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0810,SEWAGE TREATMENT,MEDICAL INSURANCE,229500.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0811,SEWAGE TREATMENT,DENTAL INSURANCE,14500.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,8130,0812,SEWAGE TREATMENT,VISION INSURANCE,3500.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9000,0108,EMPLOYEE BENEFITS,MEDICAL LUMP SUM,0.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9000,0800,EMPLOYEE BENEFITS,FICA/MEDICARE,70925.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9000,0801,EMPLOYEE BENEFITS,MTA TAX,3175.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9000,0810,EMPLOYEE BENEFITS,RETIREE MEDICAL,90750.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9000,0811,EMPLOYEE BENEFITS,STATE RETIREMENT,171000.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9000,0813,EMPLOYEE BENEFITS,WORKERS,9750.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9000,0815,EMPLOYEE BENEFITS,EMPLOYEE ASSIST,250.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9700,0490,DEBT SERVICES,PROF SERVICES,19285.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9710,0610.0004,SERIAL BONDS,2004B EFC BOND,45150.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9710,0610.0007,SERIAL BONDS,2007D BOND,395000.0,120,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9710,0710.0004,SERIAL BONDS,2004B EFC BOND,9825.0,121,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9710,0710.0007,SERIAL BONDS,2007D AMONIA,141895.0,121,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9901,0900,TRANSFERS TO OTHER FUNDS,TRANSFER TO,0.0,121,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9901,0902,TRANSFERS TO OTHER FUNDS,TRANSFER TO HIGHWAY,13000.0,121,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9901,0903,TRANSFERS TO OTHER FUNDS,TRANSFER TO GENERAL,649150.0,121,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9901,0904,TRANSFERS TO OTHER FUNDS,TRANSFER TO GF,0.0,121,town-of-yorktown_2023_adopted_2299fb01.pdf
+expense,YS,9950,0900,TRNSFR TO CAPITAL PROJECTS FND,TRANSFER TO CAPITAL,0.0,121,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1001,"",REAL PROPERTY TAXES,13449966.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1002,"",APPR FUND BALANCE,1006500.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1002.0008,"",APPR FUND BAL RES,0.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1081,"",PAYMENTS IN LIEU OF,59250.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1090,"",PROPERTY TAX,800000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1120,"",SALES TAX,6850000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1170,"",FRANCHISE,850000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1170.0001,"",TOWING CONTRACT..,106500.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1170.0002,"",PUBLIC EDUCATION,15000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1232,"",TAX COLLECTOR FEES,3000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1233,"",TAX ADJUSTMENTS,50000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1234,"",TITLE SEARCH FEE,1500.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1250,"",ASSESSOR FEES,1000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1255,"",TOWN CLERK FEES,25000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1255.0001,"",BIRTH/DEATH,15500.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1315,"",BAD CHECK FEE,250.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1520,"",POLICE FEES,4500.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1521,"",PERMITS,15000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,1989,"",SECTION 8,171500.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2001,"",RECREATION FEES,65000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2001.0003,"",LEGACY REVENUE,20000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2001.0004,"",RECREATION,485000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2001.0005,"",RECREATION,375000.0,42,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2001.0006,"",RECREATION,175000.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2001.0007,"",RECREATION,62500.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2001.0008,"",RECREATION,75000.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2001.0009,"",RECREATION,0.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2025,"",YCCC FIXED ANNUAL,165000.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2026,"",YCCC ONE TIME USE,35000.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2027,"",OVERTIME,12500.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2110,"",ZONING FEES,13500.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2113,"",WETLANDS PERMITS,2500.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2114,"",ABACA,7500.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2115,"",PLANNING FEES,75750.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2116,"",INSPECTION FEES,175000.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2118,"",GEN DEVELOPMENT,17500.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2210,"",SERVICE TO OTHER,260000.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2401,"",INTEREST EARNINGS,87750.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2401.0001,"",CAPITAL INTEREST..,4500.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2410.0001,"",ANTENNA RENT..,429000.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2530,"",BINGO LICENSE FEE,0.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2544,"",DOG LICENSE FEE,14500.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2555,"",BUILDING PERMITS,1000000.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2556,"",CERTIFICATES OF,27500.0,43,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2557,"",NON-CONFORMING,0.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2558,"",LOCAL ORDINANCE,13500.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2559,"",SEARCH FEES,40000.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2560,"",OTHER BLDG FEES,0.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2560.0001,"",OTHER BLDG GARBAGE,0.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2561,"",ELECTRICAL PERMITS,45000.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2565,"",PLUMBING FEES,95000.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2566,"",MECHANICAL FEES,130000.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2590,"",CAFE PERMITS,0.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2610,"",FINES AND FORFEITED,450000.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2655,"",MINOR SALES,2500.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2665,"",SALE OF EQUIPMENT,0.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2680,"",INSURANCE,0.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2701,"",REFUND OF PRIOR,5000.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2750,"",AIM - RELATED,0.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2765,"",MEALS ON WHEELS,42500.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2769,"",NUTRITION,25000.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2770,"",MISCELLANEOUS,25000.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2770.0002,"",MISCELLANEOUS.LITTE,0.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2771,"",SRO AGREEMENT,1167250.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2772,"",YOUTH BUREAU,35000.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2775,"",DWI/MULTIPLE,2250.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,2778,"",COUNTY AID,10000.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,3005,"",MORTGAGE TAX,1740000.0,44,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,3089,"",STATE AID:OTHER,0.0,45,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,3090,"",STATE AID:COURT,0.0,45,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,3100,"",FEMA STATE AID,0.0,45,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,3490,"",STATE AID:NUTRITION,50000.0,45,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,4100,"",FEMA FEDERAL AID,0.0,45,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,4300,"",FEDERAL AID,0.0,45,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,4489,"",FEDERAL,60000.0,45,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,5031.0001,"",WATER..,569500.0,45,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,5031.0002,"",SEWERS..,649150.0,45,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,5031.0003,"",REFUSE..,250000.0,45,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,5031.0004,"",OTHER FUNDS..,29750.0,45,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,A,0000,5031.0006,"",CAPITAL..,0.0,45,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,AP,0000,1001,"",TAXES,12400.0,143,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,AP,0000,2401,"",INTEREST EARNINGS,300.0,143,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,BA,0000,1001,"",TAXES,2500.0,145,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,BA,0000,2401,"",INTEREST EARNINGS,0.0,145,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,1001,"",TAXES,6248825.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,1002,"",APPR FUND BALANCE,0.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,2401,"",INTEREST EARNINGS,5500.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,2560,"",FEES,5000.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,2565,"",STREET OPENING FEES,45000.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,2655,"",COMPOST PERMITS,2500.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,2665,"",SALE OF EQUIPMENT,0.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,2680,"",INSURANCE,0.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,2770,"",MISCELLANEOUS,2500.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,3089,"",GENERAL,0.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,3501,"",STATE AID CHIPS,475000.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,3501.0001,"",WINTER RECOVERY,125000.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,3510,"",FEMA STATE AID,0.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,4510,"",FEMA FEDERAL AID,0.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,5031,"",TRANSFER,25000.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,5031.0001,"",TRANSFER FROM,95000.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,5031.0002,"",TRANSFER FROM,13000.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,D,0000,5031.0003,"",TRANSFER FROM,75000.0,75,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GA,0000,1001,"",TAXES,7350.0,95,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GA,0000,2122,"",SEWER CHARGES,0.0,95,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GA,0000,2401,"",INTEREST EARNED,150.0,95,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GB,0000,1001,"",TAXES,243650.0,97,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GB,0000,2401,"",INTEREST EARNED,125.0,97,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GC,0000,1001,"",TAXES,70035.0,99,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GC,0000,2401,"",INTEREST EARNINGS,150.0,99,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GD,0000,1001,"",TAXES,381545.0,101,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GD,0000,1002,"",APPR FUND BALANCE,20000.0,101,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GD,0000,2401,"",INTEREST EARNINGS,600.0,101,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GE,0000,1001,"",REAL PROPERTY TAXES,7500.0,103,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GE,0000,2401,"",INTEREST EARNINGS,150.0,103,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GE,0000,2401.0001,"",CAPITAL INTEREST..,500.0,103,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GE,0000,2770,"",MISCELLANEOUS,0.0,103,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GF,0000,1001,"",REAL PROPERTY TAXES,70710.0,105,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GF,0000,1002.0009,"",APPROPRIATED FUND,7500.0,105,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GF,0000,2401,"",INTEREST EARNINGS,400.0,105,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GG,0000,1001,"",REAL PROPERTY TAXES,95200.0,107,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GG,0000,1002.0009,"",APPROPRIATED FUND,12500.0,107,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GG,0000,2401,"",INTEREST EARNINGS,400.0,107,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GH,0000,1001,"",REAL PROPERTY TAXES,50000.0,109,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GH,0000,1002,"",APPR FUND BALANCE,7500.0,109,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GH,0000,2401,"",INTEREST EARNINGS,450.0,109,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GI,0000,1001,"",REAL PROPERTY TAXES,47950.0,111,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GI,0000,1002,"",APPR FUND BALANCE,2500.0,111,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GI,0000,2401,"",INTEREST EARNINGS,100.0,111,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GJ,0000,1001,"",REAL PROPERTY TAXES,5850.0,113,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GJ,0000,1002,"",APPR FUND BALANCE,5000.0,113,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GJ,0000,2401,"",INTEREST EARNINGS,400.0,113,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,GJ,0000,5031,"",TRANSFER IN,0.0,113,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,ID,0000,1001,"",TAXES,74555.0,147,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,ID,0000,1002,"",APPR FUND BALANCE,126750.0,147,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,ID,0000,2300,"",CORTLANDT TAXES,12500.0,147,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,ID,0000,2401,"",INTEREST EARNINGS,1000.0,147,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,ID,0000,2770,"",MISCELLANEOUS,0.0,147,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,L,0000,1001,"",TAXES,2164670.0,80,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,L,0000,1002,"",APPR FUND BALANCE,65000.0,80,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,L,0000,1002.0008,"",APPR FUND BAL RES,0.0,80,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,L,0000,1289,"",PASSPORT FEES,0.0,80,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,L,0000,2082,"",FINES,12750.0,80,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,L,0000,2360,"",CORTLANDT LIBRARY,375000.0,80,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,L,0000,2401,"",INTEREST EARNINGS,6200.0,80,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,L,0000,2770,"",MISCELLANEOUS,1000.0,80,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,L,0000,3840,"",STATE AID,10000.0,80,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,MB,0000,1001,"",TAXES,55000.0,150,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,MB,0000,1002,"",APPROPRIATED FUND,10935.0,150,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,MB,0000,2401,"",INTEREST EARNINGS,1400.0,150,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,MH,0000,1001,"",TAXES,35925.0,152,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,MH,0000,2401,"",INTEREST EARNINGS,150.0,152,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,OS,0000,1001,"",TAXES,44550.0,115,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,OS,0000,1002,"",APPROPRIATED FUND,12500.0,115,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,OS,0000,2401,"",INTEREST EARNINGS,450.0,115,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SC,0000,1001,"",PROPERTY TAXES,63500.0,154,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SC,0000,1002,"",APPROPRIATED FUND,2500.0,154,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SC,0000,2401,"",INTEREST EARNINGS,750.0,154,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SL,0000,1001,"",TAXES,15250.0,156,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SL,0000,1002,"",APPROPRIATED FUND,10000.0,156,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SL,0000,2401,"",INTEREST EARNINGS,500.0,156,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SM,0000,1001,"",REAL PROPERTY TAXES,728050.0,140,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SM,0000,1081,"",PAYMENTS IN LIEU OF,0.0,140,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SM,0000,1625,"",PATIENT BILLING,0.0,140,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SM,0000,2401,"",INTEREST EARNINGS,400.0,140,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SR,0000,1001,"",TAXES,4331600.0,91,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SR,0000,1002,"",APPROPRIATED FUND,0.0,91,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SR,0000,1081,"",PAYMENTS IN LIEU OF,25750.0,91,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SR,0000,2130,"",REFUSE AND GARBAGE,2250.0,91,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SR,0000,2401,"",INTEREST EARNINGS,2725.0,91,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SR,0000,2650,"",RECYCLING FEES,45500.0,91,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SR,0000,2650.0001,"",TEXTILE RECOVERY,6250.0,91,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SR,0000,2665,"",SALE OF EQUIPMENT,0.0,91,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SR,0000,2777,"",WEST CO:BUS SHELTER,10000.0,91,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,1001,"",TAXES,1680550.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,1002,"",APPROPRIATED FUND,70000.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,1002.0008,"",APPROPRIATED FUND,0.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,2140,"",METERED WATER,8000000.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,2141,"",MANUAL BILLINGS,10000.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,2144,"",NEW TAPS,10000.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,2146,"",BACKFLOW,18000.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,2148,"",PENALTY ON WATER,325000.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,2401,"",INTEREST EARNINGS,7500.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,2650,"",SALE OF SCRAP,0.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,2655,"",MINOR SALES,25000.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,2680,"",INSURANCE,0.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,2690,"",RECOVERY FOR,0.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,2701,"",REFUND PRIOR YEARS,0.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,2770,"",MISCELLANEOUS,7500.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,3089,"",STATE AID:OTHER,0.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,3510,"",FEMA STATE AID,0.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW,0000,4510,"",FEMA FEDERAL AID,0.0,83,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW2,0000,1001,"",REAL PROPERTY TAXES,6250.0,89,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW2,0000,1002,"",APPROPRIATED FUND,6250.0,89,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW2,0000,2140,"",METERED WATER,25750.0,89,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW2,0000,2148,"",PENALTY ON,500.0,89,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,SW2,0000,2401,"",INTEREST EARNINGS,500.0,89,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,YS,0000,1001,"",TAXES,2271439.0,117,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,YS,0000,1002,"",APPROPRIATED FUND,173500.0,117,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,YS,0000,1081,"",PAYMENTS IN LIEU OF,95000.0,117,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,YS,0000,2120,"",SEWER RENTS,450000.0,117,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,YS,0000,2148,"",PENALTY ON,25000.0,117,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,YS,0000,2401,"",INTEREST EARNING,9500.0,117,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,YS,0000,2401.0001,"",CAPITAL INTEREST,5250.0,117,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,YS,0000,2770,"",MISCELLANEOUS,0.0,117,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,YS,0000,3501,"",NYSDEP EXP REIMB,866366.0,117,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,YS,0000,3510,"",FEMA STATE AID,0.0,117,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,YS,0000,4510,"",FEMA FEDERAL AID,0.0,117,town-of-yorktown_2023_adopted_2299fb01.pdf
+revenue,YS,0000,5031,"",INTERFUND TRANSFER,208250.0,117,town-of-yorktown_2023_adopted_2299fb01.pdf
