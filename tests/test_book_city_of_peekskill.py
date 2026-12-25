@@ -90,3 +90,27 @@ def test_spreadsheet_with_rounded_totals(tmp_path):
     assert budget.problems() == []
     assert len(budget.lines) == 1 + 9 * 2 and len(budget.blank) == 9
     assert budget.names["1010"] == "OFFICE" and float(budget.lines[1].amount) == 2000.4
+
+
+def test_line_items_take_fund_and_department_from_the_headings(tmp_path):
+    for heading, found in (("ADOPTED", True), ("PROPOSED", False)):
+        book = pymupdf.open()
+        for fund in ("GENERAL FUND", "WATER FUND"):
+            for n in range(5):
+                page = book.new_page(width=720, height=540)
+                row(page, 20, "", "2021", "2021", "2021", "2021", "2022")
+                row(page, 32, "ACCT DESCRIPTION", "ACTUAL", "PERCENT", "BUDGET", "PROJECTION", heading)
+                if n == 0:
+                    row(page, 44, "1001 REAL PROPERTY TAXES", "300", "50.0%", "350", "360", "400")
+                    row(page, 56, "TOTAL REVENUE", "300", "100.0%", "350", "360", "400")
+                else:
+                    row(page, 44, f"DEPT 10{n}0 OFFICE")
+                    row(page, 56, "402 POSTAGE", "90", "90", "90", "90", "100")
+                    row(page, 68, "OFFICE TOTALS", "90", "0.2%", "90", "90", "100")
+                row(page, 500, f"BUDGET BY LINE ITEM {fund} - {n + 1}")
+        budget = city_of_peekskill.read(save(book, tmp_path), "2022")
+        assert (budget is not None) == found
+        if found:
+            assert budget.problems() == []
+            assert [(x.fund, x.function, x.object, x.side) for x in budget.lines[5:7]] == [("002", "0002", "1001", "revenue"), ("002", "1010", "402", "expense")]
+            assert sum(x.amount for x in budget.lines) == 4 * 400

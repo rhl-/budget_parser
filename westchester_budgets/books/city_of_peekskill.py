@@ -1,11 +1,13 @@
 """The City of Peekskill's budget books, from the same accounting program as the Village of Ossining's oldest ones, and from a spreadsheet.
 
+2019 to 2022   a spreadsheet: a heading for each department, then an object (402), its name and the amounts, the adopted budget last
 2023 to 2026   reports of the accounting program: an account code (001.1210.0100) and its name, then the amounts on a row
                of their own. Under many accounts stand the items asked for, which add up to the account's amount
 2027 on        a spreadsheet: the account code, its name and the amounts on one row, and the adopted budget last
 
 The older books also hold the reports of the city manager's and the departments' requests. Their column for the adopted
 budget was still empty when they were printed, so they are left out, even where a fund (section 8 in 2025) has no other report.
+The water fund's pages of 2019 to 2022 do not print every account, so two of its departments add up to less than their totals.
 """
 from __future__ import annotations
 
@@ -25,6 +27,9 @@ ITEMS = re.compile(r"^Rank \S+ Type\b")
 TABLE_START = re.compile(r"(Type|Fund|Dept|Total|Grand) |\d{3}\.\d{4}\.\d{4}")
 SCANNED_CODE = re.compile(r"\W*(0\d\d)\d?[.,]+([\dB]{4})[., ]+([\dB]{4})(?:[.,]+(\d{4}))?\b")
 SHEET_CODE = re.compile(r"^(?P<fund>\d{3})\.(?P<function>\d{4})\.(?P<object>\d{4}|\dXXX)\b")
+LINE_ITEMS = re.compile(r"BUDGET BY LINE ITEM (?P<fund>GENERAL|WATER|SEWER|SECTION 8) FUND\b")
+FUNDS = {"GENERAL": "001", "WATER": "002", "SEWER": "003", "SECTION 8": "018"}  # the codes that the books from 2023 on print
+LINE_ITEM = re.compile(r"^(?P<object>\d{3,4}) (?=[A-Z])")
 SHEET_TOTAL = re.compile(r"\bTOTALS?\b")
 SHEET_DEPARTMENT = re.compile(r"^DEPT (?P<function>\d{4}) (?P<name>[A-Z].*)$")
 FOOTER = re.compile(r"[A-Z][A-Za-z0-9 ]+ - Page \d+ of \d+$")
@@ -152,20 +157,31 @@ def left_out(budget: MunicipalBudget, pages: list[tuple[int, list]]) -> list[str
 
 
 def read_sheets(pages: list[tuple[int, list]], year: str) -> MunicipalBudget:
-    """Reads the spreadsheet, whose last column is the adopted budget. A row with fewer amounts was left blank there."""
+    """Reads the spreadsheets, whose last column is the adopted budget. A row with fewer amounts was left blank there."""
     budget = MunicipalBudget("spreadsheet", year)
     stack: list[tuple[Decimal, list]] = []
-    right = 0.0
+    right, fund, function = 0.0, "", ""
     for number, rows in pages:
         rows = [[w for w in r if w[2] != "$"] for r in rows]
-        right = max((w[1] for r in rows if SHEET_CODE.match(_text(r)) for w in r), default=right)
+        if m := next(filter(None, (LINE_ITEMS.search(_text(r)) for r in rows)), None):
+            if FUNDS[m["fund"]] != fund:
+                fund = FUNDS[m["fund"]]
+                function = "0" + fund  # its revenue, up to the first department
+            rows = [r for r in rows if not LINE_ITEMS.search(_text(r))]
+        right = max((r[-1][1] for r in rows if SHEET_CODE.match(_text(r)) or fund and len(shared._trailing_amounts(r)[1]) >= 5), default=right)
+        if fund:
+            heading = [w[2] for r in rows[:9] for w in r if w[1] > right - 55 and w[0] < right + 5]
+            if year not in heading or not {"ADOPTED", "ADPOTED"} & set(heading):  # one book misspells it
+                budget.skipped.append(number)
+                continue
         budget.columns[f"{year} ADOPTED BUDGET"] += 1
         for row in rows:
             words, amounts = shared._trailing_amounts(row)
             label = _text(words)
             if m := SHEET_DEPARTMENT.match(label):
-                budget.names.setdefault(m["function"], m["name"])
-            m = SHEET_CODE.match(label)
+                function = m["function"]
+                budget.names.setdefault(function, m["name"])
+            m = LINE_ITEM.match(label) if fund else SHEET_CODE.match(label)
             if not m and not (SHEET_TOTAL.search(label) and amounts):
                 continue
             here = [v for x, v in amounts if abs(x - right) < 12]
@@ -174,8 +190,8 @@ def read_sheets(pages: list[tuple[int, list]], year: str) -> MunicipalBudget:
             elif len(here) > 1:
                 budget.unread.append((number, _text(row)))
             elif m:
-                side = "revenue" if m["function"].startswith("0") else "expense"
-                line = Line(number, m["fund"], m["function"], m["object"], label[m.end():].strip(), here[0], "", side)
+                code = (fund, function) if fund else (m["fund"], m["function"])
+                line = Line(number, *code, m["object"], label[m.end():].strip(), here[0], "", "revenue" if code[1].startswith("0") else "expense")
                 budget.lines.append(line)
                 stack.append((line.amount, [line]))
             else:
@@ -194,8 +210,10 @@ def read_book(book, year: str) -> MunicipalBudget | None:
         pages = [(n, rows) for n, p in enumerate(doc, 1) if (rows := shared.page_rows(p) if scanned else village.rows_of(p))]
     sheets = [(n, rows) for n, rows in pages if f"{year} ADOPTED BUDGET" in map(_text, rows[:4])
               and any(SHEET_CODE.match(t) or t.startswith("TOTAL ") for t in map(_text, rows))]
-    if len(sheets) >= 10:
-        return read_sheets(sheets, year)
+    items = [(n, rows) for n, rows in pages if any(LINE_ITEMS.search(_text(r)) for r in rows)]
+    if max(len(sheets), len(items)) >= 10:
+        budget = read_sheets(sheets if len(sheets) > len(items) else items, year)
+        return budget if budget.lines else None  # a proposed budget has no such column
     if scanned:
         pages = [(n, mend(rows)) for n, rows in pages]
     tables, blank = without_items([(n, one_heading(rows)) for n, rows in adopted_reports(pages, year)])
@@ -219,9 +237,9 @@ def read(path, year: str, scan=None) -> MunicipalBudget | None:
 
     # A fund's revenue has one total, so a page can read right and still count for nothing until another page does too.
     for _ in range(2):
-        before = len(budget.problems())
+        before = len(budget.problems()), -len(budget.lines)
         scans.second_look(path, scan, lambda book: read_book(book, year).bad_pages(), check)
         budget = read_book(scan, year)
-        if not 0 < len(budget.problems()) < before:
+        if not budget.problems() or (len(budget.problems()), -len(budget.lines)) >= before:
             break
     return budget
