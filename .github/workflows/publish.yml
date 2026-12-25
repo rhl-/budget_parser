@@ -2,8 +2,8 @@ name: Publish website
 on:
   push:
     branches: [main]
-  workflow_run:  # commits made by the refresh job do not trigger a push event
-    workflows: [Refresh state data]
+  workflow_run:  # commits made by these jobs do not trigger a push event
+    workflows: [Refresh state data, Find budget documents]
     types: [completed]
     branches: [main]
   workflow_dispatch:

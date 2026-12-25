@@ -1,0 +1,723 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,A,1110,Administration 100,Village Court,Administration: Personal Services,350149.0,27,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1110,Administration 412,Village Court,Administration: Office Supplies,2800.0,27,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1110,Administration 425,Village Court,Administration: Books & Periodicals,1500.0,27,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1110,Administration 469,Village Court,Administration: Printing & Forms,1665.0,27,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1110,Administration 496,Village Court,Administration: Professional Development,4000.0,27,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1110,Administration 499,Village Court,Administration: Contractual Expense,148500.0,27,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Administration 100,Village Manager,Administration: Personal Services,526445.0,30,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Administration 20,Village Manager,Administration: Equipment,0.0,30,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Administration 412,Village Manager,Administration: Office Supplies,4000.0,30,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Administration 435,Village Manager,Administration: Prof Business Exp,7500.0,30,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Administration 454,Village Manager,Administration: Travel,1500.0,30,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Administration 458,Village Manager,Administration: Supplemental Services,0.0,30,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Administration 485,Village Manager,Administration: Postage,600.0,30,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Administration 496,Village Manager,Administration: Professional Development,7500.0,30,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Central Alarms 100,Village Manager,Central Alarms: Personal Services,61052.0,31,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Central Alarms 20,Village Manager,Central Alarms: Equipment,200.0,31,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Central Alarms 412,Village Manager,Central Alarms: Office Supplies,200.0,31,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Central Alarms 449,Village Manager,Central Alarms: Miscellaneous Supplies,200.0,31,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Central Alarms 485,Village Manager,Central Alarms: Postage,3000.0,31,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Central Alarms 499,Village Manager,Central Alarms: Contractual,0.0,31,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Cable Television 20,Village Manager,Cable Television: Equipment,0.0,32,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Cable Television 412,Village Manager,Cable Television: Office Supplies,250.0,32,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Cable Television 460,Village Manager,Cable Television: Repairs To Equipment,100.0,32,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Cable Television 499,Village Manager,Cable Television: Contractual Expense,70000.0,32,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Purchasing 100,Village Manager,Purchasing: Personal Services,44060.0,33,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Purchasing 412,Village Manager,Purchasing: Office Supplies,1500.0,33,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Purchasing 435,Village Manager,Purchasing: Prof Business Exp,1500.0,33,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Purchasing 454,Village Manager,Purchasing: Travel,750.0,33,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Purchasing 496,Village Manager,Purchasing: Professional Development,500.0,33,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Purchasing 499,Village Manager,Purchasing: Contractual Expense,1000.0,33,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Parking 100,Village Manager,Parking: Personal Services,162292.0,34,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Parking 20,Village Manager,Parking: Equipment,2000.0,34,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Parking 411,Village Manager,"Parking: Fuel, Light & Power",45000.0,34,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Parking 422,Village Manager,Parking: Meter & Parking Maint,1500.0,34,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Parking 435,Village Manager,Parking: Prof Business Exp,1500.0,34,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Parking 461,Village Manager,Parking: Maint/Repairs to Buildings/Meters,15000.0,34,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Parking 469,Village Manager,Parking: Printing & Forms,5000.0,34,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1230,Parking 499,Village Manager,Parking: Contractual Expense,63000.0,34,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 100,Treasurer,Administration: Personal Services,478333.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 20,Treasurer,Administration: Equipment,0.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 412,Treasurer,Administration: Office Supplies,5400.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 435,Treasurer,Administration: Prof Business Exp,1950.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 454,Treasurer,Administration: Travel,1200.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 458,Treasurer,Administration: Supplemental Services,4200.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 460,Treasurer,Administration: Repairs To Equipment,1100.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 469,Treasurer,Administration: Printing & Forms,9700.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 475,Treasurer,Administration: Bank Fees,49000.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 477,Treasurer,Administration: Independent Audit,79240.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 485,Treasurer,Administration: Postage,3600.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 496,Treasurer,Administration: Professional Development,2300.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1325,Administration 499,Treasurer,Administration: Contractual Expense,17115.0,37,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1355,Administration 100,Assessor,Administration: Personal Services,330964.0,41,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1355,Administration 20,Assessor,Administration: Equipment,1000.0,41,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1355,Administration 409,Assessor,Administration: Computer Software,10000.0,41,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1355,Administration 412,Assessor,Administration: Office Supplies,3750.0,41,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1355,Administration 435,Assessor,Administration: Prof Business Exp,10000.0,41,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1355,Administration 454,Assessor,Administration: Travel,0.0,41,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1355,Administration 458,Assessor,Administration: Supplemental Services,15000.0,41,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1355,Administration 459,Assessor,Administration: Program Expenses,40000.0,41,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1355,Administration 496,Assessor,Administration: Professional Development,4000.0,41,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1355,Administration 499,Assessor,Administration: Contractual,0.0,41,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1410,Administration 100,Village Clerk,Administration: Personal Services,192725.0,44,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1410,Administration 20,Village Clerk,Administration: Equipment,0.0,44,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1410,Administration 405,Village Clerk,Administration: Village Code Update,5200.0,44,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1410,Administration 412,Village Clerk,Administration: Office Supplies,3100.0,44,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1410,Administration 435,Village Clerk,Administration: Prof Business Exp,900.0,44,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1410,Administration 454,Village Clerk,Administration: Travel,1000.0,44,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1410,Administration 457,Village Clerk,Administration: Legal Advertising,3600.0,44,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1410,Administration 486,Village Clerk,Administration: Village Election,4500.0,44,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1410,Administration 488,Village Clerk,Administration: Primary/General Election,15500.0,44,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1410,Administration 496,Village Clerk,Administration: Professional Development,800.0,44,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1410,Administration 499,Village Clerk,Administration: Contractual Expense,3000.0,44,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1420,Administration 100,Village Attorney,Administration: Personal Services,238375.0,47,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1420,Administration 20,Village Attorney,Administration: Equipment,0.0,47,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1420,Administration 412,Village Attorney,Administration: Office Supplies,600.0,47,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1420,Administration 425,Village Attorney,Administration: Books & Periodicals,22000.0,47,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1420,Administration 435,Village Attorney,Administration: Prof Business Exp,5000.0,47,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1420,Administration 454,Village Attorney,Administration: Travel,4500.0,47,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1420,Administration 458,Village Attorney,Administration: Supplemental Services,200000.0,47,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1420,Administration 458-.1,Village Attorney,Administration: Popham Rd Brdg Consulting,0.0,47,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Personnel/Labor Relations 100,Human Resources,Personnel/Labor Relations: Personal Services,131280.0,50,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Personnel/Labor Relations 412,Human Resources,Personnel/Labor Relations: Office Supplies,2100.0,50,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Personnel/Labor Relations 435,Human Resources,Personnel/Labor Relations: Prof Business Exp,2500.0,50,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Personnel/Labor Relations 454,Human Resources,Personnel/Labor Relations: Travel,1150.0,50,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Personnel/Labor Relations 458,Human Resources,Personnel/Labor Relations: Supplemental Services,6000.0,50,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Personnel/Labor Relations 472,Human Resources,Personnel/Labor Relations: Wellness Program,3500.0,50,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Personnel/Labor Relations 496,Human Resources,Personnel/Labor Relations: Professional Development,1200.0,50,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Personnel/Labor Relations 499,Human Resources,Personnel/Labor Relations: Contractual,26500.0,50,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Risk/Insurance Management 100,Human Resources,Risk/Insurance Management: Personal Services,83564.0,51,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Risk/Insurance Management 412,Human Resources,Risk/Insurance Management: Office Supplies,5100.0,51,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Risk/Insurance Management 435,Human Resources,Risk/Insurance Management: Prof Business Exp,1200.0,51,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Risk/Insurance Management 454,Human Resources,Risk/Insurance Management: Travel,1300.0,51,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1430,Risk/Insurance Management 496,Human Resources,Risk/Insurance Management: Professional Development,1100.0,51,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1680,Information Technology 100,Information Technology,Personal Services,179907.0,54,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1680,Information Technology 20,Information Technology,Equipment,17500.0,54,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1680,Information Technology 408,Information Technology,Computer Supplies,2000.0,54,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1680,Information Technology 409,Information Technology,Personal Comp Software,12000.0,54,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1680,Information Technology 412,Information Technology,Office Supplies,3000.0,54,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1680,Information Technology 435,Information Technology,Prof Business Exp,600.0,54,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1680,Information Technology 450,Information Technology,Telecommunications Services,210000.0,54,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1680,Information Technology 454,Information Technology,Travel,2200.0,54,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1680,Information Technology 496,Information Technology,Professional Development,1200.0,54,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1680,Information Technology 499,Information Technology,Contractual Expense,153500.0,54,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,8020,Administration 100,Planning,Administration: Personal Services,189688.0,57,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,8020,Administration 412,Planning,Administration: Office Supplies,1200.0,57,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,8020,Administration 435,Planning,Administration: Prof Business Exp,1200.0,57,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,8020,Administration 454,Planning,Administration: Travel,1000.0,57,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,8020,Administration 458,Planning,Administration: Supplemental Services,25000.0,57,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,8020,Administration 480,Planning,Administration: Dues & Subscriptions,1000.0,57,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,8020,Administration 496,Planning,Administration: Professional Development,2000.0,57,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,8020,Administration 499,Planning,Administration: Contractual Expense,2000.0,57,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Administration 100,Public Works,Administration: Personal Services,404590.0,62,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Administration 412,Public Works,Administration: Office Supplies,2500.0,62,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Administration 431,Public Works,Administration: Food Supplies,4000.0,62,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Administration 435,Public Works,Administration: Prof Business Exp,2000.0,62,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Administration 454,Public Works,Administration: Travel,1500.0,62,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Administration 455,Public Works,Administration: Travel (Local),200.0,62,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Administration 469,Public Works,Administration: Printing & Forms,700.0,62,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Administration 480,Public Works,Administration: Dues & Subscriptions,1700.0,62,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Administration 496,Public Works,Administration: Professional Development,1000.0,62,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Administration 499,Public Works,Administration: Contractual Expense,9000.0,62,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Engineer 100,Public Works,Engineer: Personal Services,304669.0,63,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Engineer 20,Public Works,Engineer: Equipment,5000.0,63,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Engineer 412,Public Works,Engineer: Office Supplies,1000.0,63,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Engineer 435,Public Works,Engineer: Prof Business Exp,400.0,63,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Engineer 454,Public Works,Engineer: Travel,1500.0,63,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Engineer 469,Public Works,Engineer: Printing & Forms,1000.0,63,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Engineer 480,Public Works,Engineer: Dues & Subscriptions,1000.0,63,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Engineer 496,Public Works,Engineer: Professional Development,1000.0,63,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Engineer 499,Public Works,Engineer: Contractual Expense,1000.0,63,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 100,Public Works,Facilities Maintenance: Personal Services,741289.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 21,Public Works,Facilities Maintenance: Office Equipment,3000.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 22,Public Works,Facilities Maintenance: Furniture & Fixtures,2000.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 23,Public Works,Facilities Maintenance: Maintenance Equipment,1500.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 411,Public Works,"Facilities Maintenance: Fuel, Light & Power",246200.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 412,Public Works,Facilities Maintenance: Office Supplies,13000.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 414,Public Works,Facilities Maintenance: Maint Supplies,9000.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 419,Public Works,Facilities Maintenance: Tools & Hardware,3000.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 438,Public Works,"Facilities Maintenance: Fuel, Heating",9000.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 443,Public Works,Facilities Maintenance: Electrical Supplies,0.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 446,Public Works,Facilities Maintenance: Construction Supplies,66000.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 452,Public Works,Facilities Maintenance: Painting,0.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 456,Public Works,Facilities Maintenance: Equipment Rental,10000.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 458,Public Works,Facilities Maintenance: Supplemental Services,0.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 460,Public Works,Facilities Maintenance: Repairs to Equipment,0.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 461,Public Works,Facilities Maintenance: Repairs to Buildings,22000.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 485,Public Works,Facilities Maintenance: Postage,27000.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 495,Public Works,Facilities Maintenance: HVAC System Maint,33000.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Facilities Maintenance 499,Public Works,Facilities Maintenance: Contractual Expense,61000.0,64,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 100,Public Works,Highway: Personal Services,2160511.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 20,Public Works,Highway: Equipment,45000.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 411,Public Works,Highway: Light & Power (Street Lights),207100.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 412,Public Works,Highway: Office Supplies,2500.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 419,Public Works,Highway: Tools & Hardware,22500.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 421,Public Works,Highway: Uniforms,600.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 423,Public Works,Highway: Pipe & Fittings,7500.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 430,Public Works,Highway: Street Maint Supplies,340000.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 435,Public Works,Highway: Prof Business Exp,500.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 443,Public Works,Highway: Electrical Supplies,20000.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 444,Public Works,"Highway: Seed, Fertilizer",3000.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 445,Public Works,Highway: Shrubs & Trees,18000.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 446,Public Works,Highway: Construction Supplies,4000.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 454,Public Works,Highway: Travel,500.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 458,Public Works,Highway: Supplemental Services,170000.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 462,Public Works,Highway: Equipment Supplies,61500.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 468,Public Works,Highway: Street Signs & Materials,20000.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 480,Public Works,Highway: Dues & Subscriptions,500.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 483,Public Works,Highway: Care of Trees,80000.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 496,Public Works,Highway: Professional Development,500.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Highway 499,Public Works,Highway: Contractual Expense,155500.0,65,Transportation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 100,Public Works,Sanitation: Personal Services,1986144.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 20,Public Works,Sanitation: Equipment,3500.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 412,Public Works,Sanitation: Office Supplies,1250.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 419,Public Works,Sanitation: Tools & Hardware,4500.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 437,Public Works,Sanitation: Maint of Grounds,0.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 448,Public Works,Sanitation: Waste Disposal Fees,220000.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 454,Public Works,Sanitation: Travel,500.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 458,Public Works,Sanitation: Supplemental Services,1500.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 460,Public Works,Sanitation: Repairs to Equipment,1000.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 461,Public Works,Sanitation: Repairs to Buildings,3000.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 462,Public Works,Sanitation: Equipment Supplies,7000.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 497,Public Works,Sanitation: Recycling,120000.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1490,Sanitation 499,Public Works,Sanitation: Contractual Expense,20000.0,66,Sanitation,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 100,Police,Administration: Personal Services,350515.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 21,Police,Administration: Office Equipment,1500.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 412,Police,Administration: Office Supplies,6800.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 414,Police,Administration: Maint Supplies,6900.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 421,Police,Administration: Uniforms,700.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 426,Police,Administration: Special Dept Supplies,3000.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 435,Police,Administration: Prof Business Exp,4400.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 454,Police,Administration: Travel,10000.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 456,Police,Administration: Equipment Rental,5150.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 460,Police,Administration: Repairs to Equipment,2400.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 461,Police,Administration: Repairs to Buildings,8000.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 469,Police,Administration: Printing & Forms,3100.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 474,Police,Administration: Traffic Signals,6000.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 496,Police,Administration: Professional Development,5000.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Administration 499,Police,Administration: Contractual Expense,26500.0,71,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Investigations 100,Police,Investigations: Personal Services,519780.0,72,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Investigations 21,Police,Investigations: Office Equipment,750.0,72,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Investigations 22,Police,Investigations: Furniture & Fixtures,900.0,72,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Investigations 24,Police,Investigations: Photo Equipment,3600.0,72,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Investigations 421,Police,Investigations: Uniforms,2650.0,72,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Investigations 435,Police,Investigations: Prof Business Exp,1015.0,72,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Investigations 456,Police,Investigations: Equipment Rental,350.0,72,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Investigations 460,Police,Investigations: Repairs to Equipment,200.0,72,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Investigations 496,Police,Investigations: Professional Development,2150.0,72,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Investigations 499,Police,Investigations: Contractual Expense,3000.0,72,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 100,Police,Patrol: Personal Services,4796970.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 20,Police,Patrol: Equipment,0.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 22,Police,Patrol: Furniture & Fixtures,4500.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 24,Police,Patrol: Photo Equipment,29000.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 421,Police,Patrol: Uniforms,36650.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 426,Police,Patrol: Special Dept Supplies,14000.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 435,Police,Patrol: Prof Business Exp,400.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 436,Police,Patrol: Radio Repairs,2200.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 456,Police,Patrol: Equipment Rental,1200.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 460,Police,Patrol: Repairs to Equipment,1200.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 469,Police,Patrol: Printing & Forms,6400.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 492,Police,Patrol: Sch Guards Car Allow,11250.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 496,Police,Patrol: Professional Development,1300.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Patrol 499,Police,Patrol: Contractual Expense,47000.0,73,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Support 100,Police,Support: Personal Services,249383.0,74,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Support 21,Police,Support: Office Equipment,7700.0,74,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Support 24,Police,Support: Photo Equipment,0.0,74,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Support 426,Police,Support: Special Dept Supplies,18500.0,74,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Support 435,Police,Support: Prof Business Exp,2000.0,74,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Support 460,Police,Support: Repairs to Equipment,3000.0,74,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Support 496,Police,Support: Professional Development,6000.0,74,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3120,Support 499,Police,Support: Contractual Expense,19300.0,74,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Administration 100,Fire Department,Administration: Personal Services,579610.0,77,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Administration 21,Fire Department,Administration: Office Equipment,6000.0,77,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Administration 412,Fire Department,Administration: Office Supplies,3000.0,77,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Administration 413,Fire Department,Administration: Auto Supplies,500.0,77,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Administration 435,Fire Department,Administration: Prof Business Exp,4300.0,77,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Administration 449,Fire Department,Administration: Miscellaneous Supplies,1300.0,77,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Administration 454,Fire Department,Administration: Travel,6000.0,77,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Administration 460,Fire Department,Administration: Repairs to Equipment,1500.0,77,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Administration 461,Fire Department,Administration: Repairs to Buildings,2500.0,77,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Administration 469,Fire Department,Administration: Printing & Forms,1900.0,77,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Administration 496,Fire Department,Administration: Professional Development,7000.0,77,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Administration 499,Fire Department,Administration: Contractual Expense,4000.0,77,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 100,Fire Department,Suppression Operations: Personal Services,4934924.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 21,Fire Department,Suppression Operations: Office Equipment,4000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 25,Fire Department,Suppression Operations: Fire Equipment,40000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 412,Fire Department,Suppression Operations: Office Supplies,1400.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 413,Fire Department,Suppression Operations: Auto Supplies,1000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 420,Fire Department,Suppression Operations: Hose & Tools,30000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 421,Fire Department,Suppression Operations: Uniforms,44000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 435,Fire Department,Suppression Operations: Prof Business Exp,2000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 436,Fire Department,Suppression Operations: Radio Repairs,9000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 449,Fire Department,Suppression Operations: Miscellaneous Supplies,12000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 452,Fire Department,Suppression Operations: Painting,11000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 454,Fire Department,Suppression Operations: Travel,2000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 460,Fire Department,Suppression Operations: Repairs to Equipment,31000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 461,Fire Department,Suppression Operations: Repairs to Buildings,22000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 469,Fire Department,Suppression Operations: Printing & Forms,1600.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 496,Fire Department,Suppression Operations: Professional Development,10000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Suppression Operations 499,Fire Department,Suppression Operations: Contractual Expense,46000.0,78,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 100,Fire Department,Training: Personal Services,151194.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 21,Fire Department,Training: Office Equipment,1000.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 25,Fire Department,Training: Fire Equipment,6500.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 401,Fire Department,Training: Equip & Train Exp Vol Co #1,11525.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 402,Fire Department,Training: Equip & Train Exp Vol Co #2,11525.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 403,Fire Department,Training: Equip & Train Exp Vol Co #3,11525.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 412,Fire Department,Training: Office Supplies,600.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 413,Fire Department,Training: Auto Supplies,200.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 435,Fire Department,Training: Prof Business Exp,750.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 436,Fire Department,Training: Radio Repairs,4700.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 449,Fire Department,Training: Miscellaneous Supplies,3500.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 454,Fire Department,Training: Travel,2000.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 460,Fire Department,Training: Repairs to Equipment,500.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 461,Fire Department,Training: Repairs to Buildings,3000.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 469,Fire Department,Training: Printing & Forms,500.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 496,Fire Department,Training: Professional Development,11000.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3410,Training 499,Fire Department,Training: Contractual Expense,13000.0,79,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3620,Administration 100,Building & Safety Inspection,Administration: Personal Services,540699.0,83,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3620,Administration 20,Building & Safety Inspection,Administration: Equipment,2000.0,83,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3620,Administration 412,Building & Safety Inspection,Administration: Office Supplies,2500.0,83,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3620,Administration 435,Building & Safety Inspection,Administration: Prof Business Exp,2000.0,83,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3620,Administration 454,Building & Safety Inspection,Administration: Travel,1500.0,83,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3620,Administration 458,Building & Safety Inspection,Administration: Supplemental Services,7000.0,83,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3620,Administration 469,Building & Safety Inspection,Administration: Printing & Forms,7500.0,83,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3620,Administration 480,Building & Safety Inspection,Administration: Dues & Subscriptions,1500.0,83,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3620,Administration 496,Building & Safety Inspection,Administration: Professional Development,2000.0,83,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,3620,Administration 499,Building & Safety Inspection,Administration: Contractual Expense,1000.0,83,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 100,Recreation,Administration: Personal Services,421660.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 20,Recreation,Administration: Equipment,1000.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 412,Recreation,Administration: Office Supplies,5500.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 425,Recreation,Administration: Books & Periodicals,200.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 435,Recreation,Administration: Prof Business Exp,1000.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 451,Recreation,Administration: Insurance,19566.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 453,Recreation,Administration: Telephone,6000.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 454,Recreation,Administration: Travel,1000.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 460,Recreation,Administration: Repairs to Equipment,500.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 469,Recreation,Administration: Printing & Forms,12500.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 479,Recreation,Administration: Transaction Fees,75000.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 480,Recreation,Administration: Dues & Subscriptions,1000.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 485,Recreation,Administration: Postage,4500.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 496,Recreation,Administration: Professional Development,2500.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Administration 499,Recreation,Administration: Contractual Expense,5000.0,88,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Youth Camps 100,Recreation,Youth Camps: Personal Services,511743.0,89,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Youth Camps 20,Recreation,Youth Camps: Equipment,2000.0,89,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Youth Camps 412,Recreation,Youth Camps: Office Supplies,1500.0,89,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Youth Camps 415,Recreation,Youth Camps: Athletic Supplies,2500.0,89,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Youth Camps 417,Recreation,Youth Camps: Arts & Crafts Supplies,2500.0,89,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Youth Camps 421,Recreation,Youth Camps: Uniforms,8000.0,89,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Youth Camps 431,Recreation,Youth Camps: Food Supplies,10750.0,89,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Youth Camps 432,Recreation,Youth Camps: First Aid Supplies,3000.0,89,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Youth Camps 449,Recreation,Youth Camps: Miscellaneous Supplies,2000.0,89,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Youth Camps 463,Recreation,Youth Camps: Buses/Trips,27000.0,89,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Youth Camps 499,Recreation,Youth Camps: Contractual Expense,137000.0,89,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 100,Recreation,Weinberg Nature Center: Personal Services,35410.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 20,Recreation,Weinberg Nature Center: Equipment,0.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 411,Recreation,"Weinberg Nature Center: Fuel, Light & Power",10500.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 412,Recreation,Weinberg Nature Center: Office Supplies,450.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 414,Recreation,Weinberg Nature Center: Maint Supplies,400.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 417,Recreation,Weinberg Nature Center: Arts & Crafts Supplies,600.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 425,Recreation,Weinberg Nature Center: Books & Periodicals,50.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 426,Recreation,Weinberg Nature Center: Special Dept Supplies,1540.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 431,Recreation,Weinberg Nature Center: Food Supplies,3200.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 435,Recreation,Weinberg Nature Center: Prof Business Exp,250.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 451,Recreation,Weinberg Nature Center: Insurance,1835.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 453,Recreation,Weinberg Nature Center: Telephone,300.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 460,Recreation,Weinberg Nature Center: Repairs to Equipment,750.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 461,Recreation,Weinberg Nature Center: Repairs to Buildings,1000.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 480,Recreation,Weinberg Nature Center: Dues & Subscriptions,0.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 483,Recreation,Weinberg Nature Center: Care of Grounds,400.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 485,Recreation,Weinberg Nature Center: Postage,200.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Weinberg Nature Center 499,Recreation,Weinberg Nature Center: Contractual Expense,9375.0,90,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Facilities 100,Recreation,Facilities: Personal Services,218498.0,91,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Facilities 20,Recreation,Facilities: Equipment,3000.0,91,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Facilities 411,Recreation,"Facilities: Fuel, Light & Power",5500.0,91,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Facilities 414,Recreation,Facilities: Maint Supplies,3000.0,91,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Facilities 449,Recreation,Facilities: Miscellaneous Supplies,2000.0,91,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Facilities 460,Recreation,Facilities: Repairs to Equipment,3000.0,91,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Facilities 461,Recreation,Facilities: Repairs to Buildings,18000.0,91,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Facilities 483,Recreation,Facilities: Care of Grounds,48000.0,91,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Facilities 483-1,Recreation,Facilities: Care of Trees,6000.0,91,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Facilities 499,Recreation,Facilities: Contractual Expense,165000.0,91,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Recreation 100,Recreation,Personal Services,140271.0,92,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Recreation 20,Recreation,Equipment,0.0,92,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Recreation 411,Recreation,"Fuel, Light & Power",4500.0,92,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Recreation 414,Recreation,Maint Supplies,0.0,92,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Recreation 415,Recreation,Athletic Supplies,6630.0,92,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Recreation 421,Recreation,Uniforms,13735.0,92,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Recreation 427,Recreation,Trophies,1180.0,92,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Recreation 432,Recreation,First Aid Supplies,0.0,92,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Recreation 449,Recreation,Miscellaneous Supplies,5250.0,92,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Recreation 461,Recreation,Repairs to Buildings,7000.0,92,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Recreation 469,Recreation,Printing & Forms,630.0,92,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Recreation 499,Recreation,Contractual Expense,363289.0,92,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Senior Citizens 100,Recreation,Senior Citizens: Personal Services,28065.0,93,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Senior Citizens 431,Recreation,Senior Citizens: Food Supplies,250.0,93,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Senior Citizens 435,Recreation,Senior Citizens: Prof Business Exp,125.0,93,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Senior Citizens 449,Recreation,Senior Citizens: Miscellaneous Supplies,200.0,93,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Senior Citizens 463,Recreation,Senior Citizens: Buses/Trips,1000.0,93,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Senior Citizens 485,Recreation,Senior Citizens: Postage,800.0,93,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Senior Citizens 499,Recreation,Senior Citizens: Contractual Expense,22700.0,93,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Tennis 100,Recreation,Tennis: Personal Services,147070.0,94,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Tennis 20,Recreation,Tennis: Equipment,0.0,94,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Tennis 411,Recreation,"Tennis: Fuel, Light & Power",15000.0,94,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Tennis 414,Recreation,Tennis: Maint Supplies,1000.0,94,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Tennis 421,Recreation,Tennis: Uniforms,450.0,94,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Tennis 449,Recreation,Tennis: Miscellaneous Supplies,800.0,94,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Tennis 453,Recreation,Tennis: Telephone,250.0,94,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Tennis 483,Recreation,Tennis: Care of Grounds,6200.0,94,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,7020,Tennis 499,Recreation,Tennis: Contractual Expense,63043.0,94,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9990,Human Services 490,Non-Departmental Items,Human Services: Senior Outreach,49524.0,97,Community services,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9990,Human Services 493,Non-Departmental Items,Human Services: Meals on Wheels,10500.0,97,Community services,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9990,Human Services 400,Non-Departmental Items,Human Services: SVAC,85000.0,97,Community services,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9990,Human Services 499,Non-Departmental Items,Human Services: Contr Exp (Youth),386816.0,97,Community services,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9990,Special 451,Non-Departmental Items,Special: General Liability Insurance,648237.0,98,General government,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9990,Special 453,Non-Departmental Items,Special: Telephone,40000.0,98,General government,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9990,Special 453,Non-Departmental Items,Special: Emergency Notification System,10000.0,98,General government,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9990,Special 499,Non-Departmental Items,Special: Contractual Expense,1100.0,98,General government,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1920,500,"",Municipal Assoc Dues,10000.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1921,500,"",Unallocated,98000.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1930,500,"",Judgements and Claims,0.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1950,500,"",Taxes on Village Property,76632.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1964,500,"",Refund Real Property Tax,200000.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1980,500,"",Reserve for Uncoll Tax,220000.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1980,500-.4,"",MTA Payroll Tax,75561.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,1990,500,"",Contingent Account,250000.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,8684,500,"",Plan/Manage Christie Pl,0.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9710,600,"",Serial Bonds,1111837.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9720,600,"",EFC Contractual Bonds,75000.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9730,600,"",Bond Anticipation Note Principal,220000.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9711,700,"",Interest on Serial Bonds,570641.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9721,700,"",Interest on EFC Contractual Oblig,51540.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9731,700,"",Interest on BANS,11935.0,98,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9010,800,"",State Retirement Employees,2016573.0,99,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9015,800,"",State Retirement Police/Fire,2912692.0,99,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9030,800,"",Social Security,1700123.0,99,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9040,800,"",Workers Compensation,635765.0,99,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9040,800-.1,"",Workers Compensation Claims,150000.0,99,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9045,800,"",Life Insurance,37825.0,99,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9050,800,"",Unemployment Insurance,40000.0,99,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9055,800,"",Dental Insurance,210715.0,99,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9060,800,"",Health Insurance,6304850.0,99,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9070,800,"",Compensated Absences Prior Yrs,200000.0,99,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9512,950,"",To Library Fund,3657808.0,100,Transfers to other funds,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9511,950,"",To Enterprise Fund Swim Pool,0.0,100,Transfers to other funds,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9514,950,"",To Internal Svce Cen/Gar,1957134.0,100,Transfers to other funds,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9519,950,"",To Expendable Trust-Volunteer Fire,0.0,100,Transfers to other funds,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,A,9550,950,"",To Capital Fund,1125000.0,100,Transfers to other funds,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 100,"",Personal Services,72145.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 411,"","Fuel, Light & Power",85000.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 412,"",Office Supplies,3000.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 421,"",Uniforms,4000.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 439,"","Fuel, Gasoline",405000.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 440,"","Fuel, Diesel",350000.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 451,"",Insurance,28239.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 453,"",Telephone,2000.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 454,"",Travel,2500.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 455,"",Travel (Local),500.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 461,"",Repairs to Buildings,5000.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 469,"",Printing & Forms,2000.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 496,"",Professional Development,3500.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Administration,Administration 499,"",Contractual Expense,20000.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,1980,500,"",.4 MTA Tax,3503.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,1990,500,"",Contingent Account,0.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,9710,600,"",Serial Bonds,0.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,9711,700,"",Interest on Serial Bonds,0.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,9010,800,"",State Retirement-ERS,185598.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,9030,800,"",Social Security,78827.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,9040,800,"",Workers Compensation,52500.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,9045,800,"",Life Insurance,1530.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,9055,800,"",Dental Insurance,13100.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,9060,800,"",Health Insurance,322100.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,9070,800,"",Compensated absences,0.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,9089,800,"",OPEB Expense,0.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,9901,950,"",Municipal Svc Chg Gen,26500.0,155,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Operations,Operations 100,"",Personal Services,958272.0,156,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Operations,Operations 20,"",Equipment,15000.0,156,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Operations,Operations 413,"",Auto Supplies,270000.0,156,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Operations,Operations 414,"",Maint Supplies,24000.0,156,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Operations,Operations 436,"",Radio Repairs,7000.0,156,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Operations,Operations 441,"",Tires & Repairs,120000.0,156,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Operations,Operations 442,"","Oil, Lubricants",24000.0,156,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Operations,Operations 460,"",Repairs to Equipment,30000.0,156,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Operations,Operations 462,"",Equipment Supplies,40000.0,156,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Central garage fund,Operations,Operations 464,"","Repairs to Cars, Trucks",115000.0,156,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Administration,Administration 100,"",Personal Services,421899.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Administration,Administration 20,"",Equipment,9000.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Administration,Administration 435,"",Prof Business Exp,3000.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Administration,Administration 454,"",Travel,3000.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Administration,Administration 456,"",Equipment Rental,1000.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Administration,Administration 499,"",Contractual Expense,23000.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,1980,500,"",.4 MTA Tax,7271.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,1990,500,"",Contingent Account,20000.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,9010,800,"",State Retirement ERS,352889.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,9030,800,"",Social Security,163590.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,9040,800,"",Workers Compensation,13755.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,9045,800,"",Life Insurance,3000.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,9055,800,"",Dental Insurance,24000.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,9060,800,"",Health Insurance,490783.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,9550,950,"",Transfer to Capital,0.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,9901,950,"",Municipal Svc Chg General,5130.0,147,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Adult,Adult 100,"",Personal Services,554193.0,148,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Adult,Adult 412,"",Office Supplies,2000.0,148,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Adult,Adult 425,"",Books & Periodicals,215000.0,148,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Adult,Adult 434,"",Library Supplies,4000.0,148,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Adult,Adult 459,"",Program Expenses,4000.0,148,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Adult,Adult 482,"",Binding,200.0,148,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Children's Services,Children's Services 100,"",Personal Services,367647.0,149,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Children's Services,Children's Services 412,"",Office Supplies,1000.0,149,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Children's Services,Children's Services 425,"",Books & Periodicals,65000.0,149,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Children's Services,Children's Services 434,"",Library Supplies,5000.0,149,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Children's Services,Children's Services 459,"",Program Expenses,7000.0,149,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Circulation,Circulation 100,"",Personal Services,653946.0,150,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Circulation,Circulation 412,"",Office Supplies,4000.0,150,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Circulation,Circulation 434,"",Library Supplies,12000.0,150,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Circulation,Circulation 449,"",Miscellaneous Supplies,3000.0,150,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Circulation,Circulation 485,"",Postage,1000.0,150,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Facilities Maintenance,Facilities Maintenance 100,"",Personal Services,140756.0,151,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Facilities Maintenance,Facilities Maintenance 411,"","Fuel, Light & Power",70000.0,151,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Facilities Maintenance,Facilities Maintenance 414,"",Maint Supplies,8000.0,151,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Facilities Maintenance,Facilities Maintenance 451,"",General Liability Insurance,6849.0,151,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Facilities Maintenance,Facilities Maintenance 453,"",Telephone,0.0,151,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Facilities Maintenance,Facilities Maintenance 460,"",Repairs to Equipment,3000.0,151,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Facilities Maintenance,Facilities Maintenance 461,"",Repairs to Buildings,12000.0,151,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Facilities Maintenance,Facilities Maintenance 483,"",Care of Grounds,5000.0,151,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Facilities Maintenance,Facilities Maintenance 484,"",System Maint Westlynx,100000.0,151,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Library fund,Facilities Maintenance,Facilities Maintenance 499,"",Contractual Expense,20000.0,151,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 100,"",Personal Services,356147.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 20,"",Equipment,10000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 411,"","Fuel, Light & Power",59000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 412,"",Office Supplies,2500.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 414,"",Maint Supplies,3500.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 415,"",Athletic Supplies,1000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 421,"",Uniforms,8000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 427,"",Trophies,300.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 428,"",Cleaning & Sanitary Supplies,3500.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 429,"",Purchase of Water,45000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 432,"",First Aid Supplies,3000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 433,"",Chemicals,17000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 449,"",Miscellaneous Supplies,7500.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 451,"",General Liability Insurance,30835.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 453,"",Telephone,1000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 460,"",Repairs to Equipment,12000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 461,"",Repairs to Buildings,15000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 479,"",Transaction Fees,36000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 483,"",Care of Grounds,9000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 496,"",Professional Development,250.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,Swim Pool,Swim Pool 499,"",Contractual Expense,75000.0,107,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,1950,500,"",County Sewer Tax on Village Property,5670.0,108,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,1980,500-.4,"",MTA Tax,1193.0,108,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,0050,500,"",Capital Improvements,70000.0,108,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,9710,600,"",Principal on Serial Bonds,0.0,108,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,9730,600,"",Principal on BANS,0.0,108,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,9711,700,"",Interest on Serial Bonds,0.0,108,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,9731,700,"",Interest on BANS,0.0,108,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,9030,800,"",Social Security,27628.0,108,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,9040,800,"",Workers Compensation,14175.0,108,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,9901,950,"",Municipal Svc Chg Gen,50000.0,108,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Pool fund,9902,950,"",Municipal Svc Chg Water,4650.0,108,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Administration,Administration 100,"",Personal Services,245164.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Administration,Administration 20,"",Equipment,600.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Administration,Administration 412,"",Office Supplies,6500.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Administration,Administration 431,"",Food Supplies,1000.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Administration,Administration 435,"",Prof Business Exp,4200.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Administration,Administration 451,"",General Liability Insurance,89327.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Administration,Administration 453,"",Telephone,3760.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Administration,Administration 454,"",Travel,4000.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Administration,Administration 475,"",Bank Fees,17000.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Administration,Administration 485,"",Postage,12500.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Administration,Administration 496,"",Professional Development,500.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Administration,Administration 499,"",Contractual Expense,10200.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,1950,500,"",Taxes on Village Property,57000.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,1980,500-.4,"",MTA Tax,3250.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,1990,500,"",Contingent Account,0.0,113,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9710,600,"",Serial Bonds,178163.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9711,700,"",Interest on Serial Bonds,238464.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9010,800,"",State Retirement (ERS),165117.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9030,800,"",Social Security,71680.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9040,800,"",Workers Compensation,51450.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9060,800,"",Health Insurance,266142.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9045,800,"",Life Insurance,2500.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9055,800,"",Dental Insurance,10500.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9070,800,"",Compensated Absences Prior Yrs,22000.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9089,800,"",OPEB Expense,0.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9514,950,"",To Internal Svce Central Garage,111680.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9550,950,"",To Capital Fund,171000.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,9901,950,"",Municipal Svc Chg General,449000.0,114,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Distribution,Distribution 100,"",Personal Services,556947.0,115,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Distribution,Distribution 413,"",Auto Supplies,2000.0,115,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Distribution,Distribution 414,"",Maint Supplies,15000.0,115,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Distribution,Distribution 416,"",Restoration Supplies,45000.0,115,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Distribution,Distribution 423,"",Pipe & Fittings,85000.0,115,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Distribution,Distribution 424,"",Meters & Meter Maint,57700.0,115,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Distribution,Distribution 460,"",Repairs to Equipment,6000.0,115,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Distribution,Distribution 461,"",Repairs to Buildings,9300.0,115,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Distribution,Distribution 499,"",Contractual,14000.0,115,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Distribution,Distribution 50,"",Capital Improvements,328500.0,115,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 100,"",Personal Services,153437.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 20,"",Equipment,10500.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 410,"",Elec Power for Pumping,150000.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 433,"",Chemicals,90000.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 438,"","Fuel, Heating",5000.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 446,"",Construction Supplies,10000.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 453,"",Telephone,4000.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 461,"",Repairs to Buildings,10000.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 466,"",Purchase of Water NYC,576000.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 467,"",Purchase of Water West Cty,1504000.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 468,"",Purch Excess Wtr NYC,1188000.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 499,"",Contractual Expense,91800.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+expense,Water fund,Pumping,Pumping 50,"",Capital Improvements,0.0,116,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1001,0,"",Real Property Taxes,36116001.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1028,0,"",Special Assessments,0.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1050,0,"",Delinquent Taxes,135000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1081,0,"",PILOT Payment,2729.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1090,0,"",Interest & Penalties on Taxes,585000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1110,0,Village Court,Sales Tax Distribution,2500000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1130,1,"",Public Utility Tax Elec,230000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1130,2,"",Public Utility Tax Gas,136000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1130,3,"",Public Utility Tax Phone,20000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1170,0,"",Cable TV Franchise Fees,370000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1255,1,"",Clerks Fees Hunt/Fish,0.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1255,2,"",Clerks Notary Fees,1000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1255,3,"",Clerks Fees Transcripts,2000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1520,0,"",Police Department Fees,9000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1540,0,"",Fire Department Fees,1000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1560,0,"",Safety Inspect Fees COs,90000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1710,0,"",Public Works Fees,8000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1720,1,"",Parking Permits Christie,418250.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1720,2,"",Parking Permits Freightway,555000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1720,3,"",Pkg Permits Open Lots (Res & Merchant,19500.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1740,1,"",Pkg Meter Fees - Street,950000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1740,2,"",Pkg Meter Fees Freightway,0.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1740,3,"",Pkg Fees Christie Place,0.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1740,4,"",GDC Christie Place,0.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,1740,5,"",Valet Parking,156071.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2001,1,"",Rec Fees Tennis,287737.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2001,2,"",Rec Fees Youth Camp,672388.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2001,3,"",Rec Fees Special Events,15050.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2001,4,"",Rec Fees Cultural Arts,0.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2001,5,"",Rec Fees Platform Tennis,17200.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2001,6,"",Rec Fees Athletics,463985.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2001,7,"",Rec Fees Center Program,0.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2001,8,"",Rec Fees Teen Travel Camp,92400.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2001,9,"",Rec Fees Nature Center,29562.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2001,10,"",Rec Fees ISO Field Use,54000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2001,11,"",Rec Fees Seniors,7400.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2001,12,"",Rec Fees Other Programs,49035.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2110,0,"","Zoning, Appeals Board Fees",18000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2115,0,"",Planning Board Fees,20000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2128,0,"",Sewer Rents,360000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2130,0,"",Disposal Site Fees,15000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2188,0,"",Land Use Notification,1800.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2189,0,"",Board of Architectural Review Fees,20000.0,102,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2302,1,"",Snow Removal Chgs Govts,25000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2401,0,"",Interest Earnings,40000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2401,1,"",Interest Earnings from Town,110000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2410,0,"",Rental of Real Property,679918.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2410,1,"",Rental - 307 Mamk Rd Property,40000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2450,1,"",Public Phone Commissions,0.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2501,4,"",Occupational Lic Peddler,1000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2501,5,"",Occupational Lic Taxi,8000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2544,0,"",Dog Licenses,7500.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2545,0,"",Marriage Licenses,3000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2555,0,"",Building Permits,1500000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2555,1,"",Storm Wat/Erosion Ctrl Permits,80000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2560,0,"",Street Opening Permits,50000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2565,0,"",Plumbing Permits,70000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2590,0,"",Alarm User Annual Permits,245000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2590,1,"",Blasting Permits,0.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2590,2,"",Oil Burner Permits,10000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2590,3,"",Special Highway Permits,8000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2590,5,"",Electrical Permits,35000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2610,0,"",Fines Justice Court,945000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2610,2,"",False Alarm Fines,40000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2128,0,"",Penalties on Sewer Arrears,0.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2148,0,"",Penalties on Arrears,3000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2651,0,"",Sale of Aluminum & Glass,4000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2655,0,"",Minor Sales,40000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2660,0,"",Sale of Real Property,0.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2665,0,"",Sale Equipt Truck & Cars,20000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2680,0,"",Worker's Comp Ins Recovry,73000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2690,0,"",Reimb Damage to Vill Prop,0.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2701,1,"",Refund Prior Yr Appr Exp,10000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2705,0,"",Gifts & Donations,0.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2770,0,"",Other Unclassified,10000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2770,1,"",Employee Health Ins Co-Pay,177600.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2770,2,"",Health Ins-Retiree/Cobra,70000.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2770,3,"",Medicare Part D Reimbursement,0.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2798,0,"",Police O/T Reimb,172400.0,103,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2801,2,"",Pool - Municipal Service Charge,50000.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2801,3,"",Water - Municipal Service Charge,449000.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2801,4,"",Garage - Municipal Service Charge,26500.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2801,5,"",Capital - Municipal Service Charge,0.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2838,8,"",Transfer in from Agency,0.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,5031,5,"",Transfer in from Capital,0.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2801,6,"",Library - Municipal Service Charge,5130.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,3001,0,"",St Aid Rev Sharing Vill,186589.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,3005,0,"",St Aid Mortgage Tax Vill,1825000.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,3089,1,"",St Aid Star Reimb,0.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,3089,3,"",St Aid LISWC,0.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,3389,1,"",St Aid Criminal Justice Grt,0.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,3389,2,"",St Aid Criminal E911 Grt,0.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,3785,0,"",Disaster Assist State,0.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,3820,0,"",St Aid Youth Programs,5000.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,4389,0,"",Grant Public Safety,0.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,4785,0,"",Disaster Assist Federal,0.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,2801,9,"",Trans from Board of Ed,65000.0,104,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,9999,0,"",Surplus (Earned) Used,0.0,104,Savings from earlier years,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,9999,1,"",Designated Fund Balance - Contractual,0.0,104,Savings from earlier years,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,9999,1,"",Designated Fund Balance - Pension,0.0,104,Savings from earlier years,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,9999,1,"",Designated Fund Balance - Tax Relief,1073000.0,104,Savings from earlier years,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,9999,1,"",Designated Fund Balance - Work. Comp,100000.0,104,Savings from earlier years,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,A,9999,1,"",Designated Fund Bal - Capital,0.0,104,Savings from earlier years,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Central garage fund,2401,0,"",Interest Earnings,1000.0,157,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Central garage fund,2680,1,"",Ins Recoveries Other,0.0,157,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Central garage fund,2701,1,"",Refund Prior Yr Appr Exp,0.0,157,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Central garage fund,2770,0,"",Other Unclassified,0.0,157,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Central garage fund,4785,0,"",Disaster Assist Federal,0.0,157,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Central garage fund,2801,1,"",From General Fund,1957134.0,157,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Central garage fund,2801,3,"",From Water Fund,111680.0,157,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Central garage fund,2801,9,"",From Board of Education,1200000.0,157,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Central garage fund,9999,0,"",Surplus (Earned) Used,0.0,157,Savings from earlier years,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,2082,0,"",Library Charges & Fines,50000.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,2401,0,"",Interest Earnings,2000.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,2410,0,"",Rental of Real Property,7000.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,2655,0,"",Minor Sales,1000.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,2701,1,"",Refund Prior Yr Appr Exp,0.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,2760,2,"",West Lib Sys Direct Use,0.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,2770,0,"",Other Unclassified,3100.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,2770,01,"",Health Ins Reimbursement,10000.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,2760,1,"",West Lib Sys State Aid,5000.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,3840,10,"",State Aid Library,0.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,4840,0,"",Federal Aid Library,0.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,2810,0,"",From General Fund,3657808.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,2838,0,"",From Gift Fund,20000.0,152,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Library fund,9999,0,"",Surplus (Earned) Used,50000.0,152,Savings from earlier years,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Pool fund,2025,2,"",Daily Pool Admissions,85000.0,109,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Pool fund,2025,3,"",Pool Snack Bar Concess,14000.0,109,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Pool fund,2025,4,"",Misc Pool Fees Spec Pgms,99400.0,109,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Pool fund,2025,5,"",Pool Permits,722000.0,109,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Pool fund,2025,6,"",Guest Passes,0.0,109,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Pool fund,2401,0,"",Interest Earnings,1750.0,109,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Pool fund,2701,1,"",Refund Prior Yr Appr Exp,7000.0,109,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Pool fund,2810,0,"",From General Fund,0.0,109,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Pool fund,2731,0,"",Bond Anticipation Notes,0.0,109,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Pool fund,9999,0,"",Surplus (Earned) Used,-60302.0,109,Savings from earlier years,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2140,0,"",Metered Sales - Residential,236000.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2140,1,"",Metered Sales - Residential,4490000.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2140,2,"",Metered Sales - Commercl,367000.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2142,1,"",Metered Sale - Public Auth,325000.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2148,0,"",Penalties on Arrears,30000.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2378,0,"",Eastchester Water Services,450000.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2401,0,"",Interest Earnings,9000.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2650,0,"",Sale Scrap Excess Mtls,2000.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2655,0,"",Minor Sales,15000.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2665,0,"",Sale Trucks/Cars,0.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2680,0,"",Work Comp Ins Recovery,0.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2690,0,"",Reimb Damage to Vill Prop,2000.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2701,1,"",Refund Prior Yr Appr Exp,0.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2770,0,"",Other Unclassified,19000.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2810,03,"",Trans from East. Water,0.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,2810,14,"",Trans from Pool,4650.0,117,,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,9999,0,"",Surplus (Earned) Used for Capital,0.0,117,Savings from earlier years,village-of-scarsdale_2014-15_adopted_69464a8e.pdf
+revenue,Water fund,9999,0,"",Surplus (Earned) Used,1155231.0,117,Savings from earlier years,village-of-scarsdale_2014-15_adopted_69464a8e.pdf

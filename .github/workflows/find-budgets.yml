@@ -9,17 +9,17 @@ concurrency: find-budgets
 jobs:
   find:
     runs-on: ubuntu-latest
-    timeout-minutes: 350  # the first run after a change to scans.py reads about 10,000 scanned pages
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11", cache: pip, cache-dependency-path: pyproject.toml}
       - run: pip install -e ".[test]"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
-      - uses: actions/cache@v4  # scanned books already turned into text
+      - uses: actions/cache/restore@v4  # scanned books already turned into text
         with:
           path: raw/scans
-          key: scans-${{ hashFiles('westchester_budgets/scans.py') }}-${{ github.run_id }}
+          key: scans-${{ hashFiles('westchester_budgets/scans.py') }}-${{ github.run_id }}-${{ github.run_attempt }}-schools
           restore-keys: scans-${{ hashFiles('westchester_budgets/scans.py') }}-
       - run: python -m westchester_budgets websites
       - run: python -m westchester_budgets find
@@ -29,6 +29,11 @@ jobs:
             echo "::error::The school budget books failed their checks; keeping the last good ones"
             git checkout -- data/budgets && git clean -fdq data/budgets
           }
+      - uses: actions/cache/save@v4
+        if: always()  # a run that is out of time keeps what it has read, and the next one goes on from there
+        with:
+          path: raw/scans
+          key: scans-${{ hashFiles('westchester_budgets/scans.py') }}-${{ github.run_id }}-${{ github.run_attempt }}-schools
       - run: python -m westchester_budgets contracts
         continue-on-error: true  # the budget documents do not depend on it
       - run: python -m westchester_budgets contract-ends
@@ -52,16 +57,47 @@ jobs:
               --notes "Copies of budget PDFs posted on official websites. data/documents/found.csv lists where each one came from."
             find "$folder" -name '*.pdf' -print0 | xargs -0 -n 20 gh release upload "$tag" --clobber
           done
-      - name: Read the adopted municipal budgets
-        run: |
-          python -m westchester_budgets municipal && pytest tests/test_municipal.py || {
-            echo "::error::The new municipal budgets failed their checks; keeping the last good ones"
-            git checkout -- data/municipal && git clean -fdq data/municipal
-          }
       - name: Commit what changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "Refresh list of budget documents"
+          git pull --rebase
+          git push
+  read:
+    needs: find
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}  # with the list the first job has just committed
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip, cache-dependency-path: pyproject.toml}
+      - run: pip install -e ".[test]"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
+      - uses: actions/cache/restore@v4  # scanned books already turned into text
+        with:
+          path: raw/scans
+          key: scans-${{ hashFiles('westchester_budgets/scans.py') }}-${{ github.run_id }}-${{ github.run_attempt }}-towns
+          restore-keys: scans-${{ hashFiles('westchester_budgets/scans.py') }}-
+      - name: Read the adopted municipal budgets
+        timeout-minutes: 325  # with no saved text, about 15,000 scanned pages take longer than one run
+        run: |
+          python -m westchester_budgets municipal && pytest tests/test_municipal.py || {
+            echo "::error::The new municipal budgets failed their checks; keeping the last good ones"
+            git checkout -- data/municipal && git clean -fdq data/municipal
+          }
+      - uses: actions/cache/save@v4
+        if: always()  # a run that is out of time keeps what it has read, and the next one goes on from there
+        with:
+          path: raw/scans
+          key: scans-${{ hashFiles('westchester_budgets/scans.py') }}-${{ github.run_id }}-${{ github.run_attempt }}-towns
+      - name: Commit what changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Read the newest municipal budgets"
+          git pull --rebase
           git push

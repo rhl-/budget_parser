@@ -1,0 +1,423 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,0403,LEGISLATIVE BOARD,CABLE TV - SUPPLIES,4500.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1010,0412,LEGISLATIVE BOARD,CABLE TV - EQUIPMENT REPAIRS,1000.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1010,0445,LEGISLATIVE BOARD,CABLE TV - INDEPENDENT CONTRACTORS,12000.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0100,MUNICIPAL COURT,VILLAGE JUSTICE - FULL-TIME,153210.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0102,MUNICIPAL COURT,VILLAGE JUSTICE O/T 1.5,22000.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0110,MUNICIPAL COURT,VILLAGE JUSTICE - PART TI,85747.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0115,MUNICIPAL COURT,VILLAGE JUSTICE - P/T NIG,25000.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0140,MUNICIPAL COURT,VILLAGE JUSTICE - SICK IN,2400.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0403,MUNICIPAL COURT,VILLAGE JUSTICE - SUPPLIES,4000.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0404,MUNICIPAL COURT,VILLAGE JUSTICE - COURT REPORTERS,20000.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0405,MUNICIPAL COURT,VILLAGE JUSTICE - TELEPHONE,3800.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0408,MUNICIPAL COURT,VILLAGE JUSTICE - PRINTIN,500.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0426,MUNICIPAL COURT,VILLAGE JUSTICE - CONFERENCE & ED,7000.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0437,MUNICIPAL COURT,JC - DUES & SUBSCRIPTIONS,2000.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0445,MUNICIPAL COURT,VILLAGE JUSTICE -FEES,30000.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0460,MUNICIPAL COURT,VILLAGE JUSTICE - POSTAGE,1000.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1110,0470,MUNICIPAL COURT,VILLAGE JUSTICE - EQUIPMENT,500.0,1,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1210,0110,MAYOR,STIPEND - MAYOR,10000.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1210,0426,MAYOR,MAYOR - CONFERENCES,2500.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1210,0437,MAYOR,MAYOR - DUES & SUBSCRIPTIONS,5100.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0100,TREASURER,TREAS - FULL-TIME P/R,418106.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0102,TREASURER,TREAS - O/T 1.5,3500.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0110,TREASURER,TREAS - PART TIME SEASONA,4000.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0120,TREASURER,TREAS - PAID VACATION,12250.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0140,TREASURER,TREAS - SICK INCENTIVE,4800.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0403,TREASURER,TREAS - SUPPLIES,26700.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0406,TREASURER,TREAS - ADVERTISING,1000.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0407,TREASURER,TREAS - EDP SERVICES,77650.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0426,TREASURER,TREAS - CONFERENCES,2000.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0428,TREASURER,TREAS - EQUIPMENT RENTAL,1000.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0437,TREASURER,TREAS - PROFESSIONAL DUES,3600.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0445,TREASURER,TREAS - CONSULTING FEES,8500.0,2,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0446,TREASURER,TREAS - EDUCATION,1000.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0460,TREASURER,TREAS - POSTAGE,10000.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1325,0470,TREASURER,TREAS - EQUIPMENT MAINTEN,6100.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1355,0110,ASSESSMENT,ASSESSOR PART TIME,161000.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1355,0403,ASSESSMENT,ASSESSOR - SUPPLIES,3000.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1355,0445,ASSESSMENT,ASSESSOR - OUTSIDE CONTRACTS,53000.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1355,0455,ASSESSMENT,ASSESSOR - LEGAL FEES,15000.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0100,CLERK,VILLAGE ADMIN - FULL-TIME,451551.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0102,CLERK,VILLAGE ADMIN. O/T 1.5,2500.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0103,CLERK,VILLAGE ADMIN. O/T 2.0,0.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0110,CLERK,VILLAGE ADMIN. PART-TIME,5000.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0120,CLERK,VILLAGE ADMIN - PAID VACA,10000.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0140,CLERK,VILLAGE ADMIN - SICK INCENTIVE,3600.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0403,CLERK,VILLAGE ADMIN - SUPPLIES,12000.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0406,CLERK,VILLAGE ADMIN - ADVERTISING,5000.0,3,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0410,CLERK,VILLAGE ADMIN - VILLAGE CODE BOOK,1000.0,4,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0424,CLERK,VILLAGE ADMIN - BULLETIN/WEB SITE,16840.0,4,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0426,CLERK,VILLAGE ADMIN - CONFERENCES,7500.0,4,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0437,CLERK,VILLAGE ADMIN - DUES,5000.0,4,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0445,CLERK,VILLAGE ADMIN - OUTSIDE CONTRACTS,4800.0,4,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0446,CLERK,VILLAGE ADMIN - EDUCATION,0.0,4,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1410,0470,CLERK,VILLAGE ADMIN - EQUIPMENT/MAINT,1000.0,4,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1420,0445,LAW,VILLAGE ATTORNEY - OUTSIDE CONTRACTS,132500.0,4,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1440,0100,"",VILLAGE ENGINEER,0.0,4,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1440,0120,"",VILLAGE ENGINEER - SICK INCENTIVE,0.0,4,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1440,0445,"",ENGINEERING FEES,2500.0,4,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1620,0403,VILLAGE HALL/BUILDINGS,SUPPLIES,8500.0,4,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1620,0405,VILLAGE HALL/BUILDINGS,TELEPHONE,25140.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1620,0412,VILLAGE HALL/BUILDINGS,EQUIPMENT REPAIRS,1500.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1620,0414,VILLAGE HALL/BUILDINGS,WATER,1800.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1620,0415,VILLAGE HALL/BUILDINGS,ENERGY,33000.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1620,0417,VILLAGE HALL/BUILDINGS,HEATING,12000.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1620,0434,VILLAGE HALL/BUILDINGS,BLDG REPAIRS - GENERAL,38500.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1620,0470,VILLAGE HALL/BUILDINGS,BUILDING MAINTENANCE,68200.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0100,CENTRAL GARAGE,CENTRAL GARAGE - FULL-TIM,97500.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0102,CENTRAL GARAGE,CENTRAL GARAGE O/T 1.5,1000.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0103,CENTRAL GARAGE,CENTRAL GARAGE O/T 2.0,500.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0120,CENTRAL GARAGE,CENTRAL GARAGE - PAID VAC,3660.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0130,CENTRAL GARAGE,CENTRAL GARAGE - LONGEVIT,1925.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0140,CENTRAL GARAGE,CENTRAL GARAGE - SICK INC,1200.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0403,CENTRAL GARAGE,CENTRAL GARAGE - SUPPLIES,32000.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0412,CENTRAL GARAGE,CENTRAL GARAGE - EQUIPMENT,5000.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0414,CENTRAL GARAGE,CENTRAL GARAGE - WATER,8000.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0415,CENTRAL GARAGE,CENTRAL GARAGE - HEATING & ELECTRIC,40000.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0418,CENTRAL GARAGE,CENTRAL GARAGE -TOOLS,3000.0,5,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0419,CENTRAL GARAGE,CENTRAL GARAGE - DIESEL,50160.0,6,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0420,CENTRAL GARAGE,CENTRAL GARAGE - UNLEADED GAS,45375.0,6,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0421,CENTRAL GARAGE,CENTRAL GARAGE - UNIFORM & TOOL ALLOWANCE,14200.0,6,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0434,CENTRAL GARAGE,CENTRAL GARAGE - BUILDING,8500.0,6,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0445,CENTRAL GARAGE,CENTRAL GARAGE SUBCONTRACTED REPAIRS,45000.0,6,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0467,CENTRAL GARAGE,CENTRAL GARAGE - TIRES,24000.0,6,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0468,CENTRAL GARAGE,CENTRAL GARAGE - FLUIDS &,12000.0,6,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0469,CENTRAL GARAGE,AUTO & TRUCK PARTS,75000.0,6,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1640,0470,CENTRAL GARAGE,CENTRAL GARAGE - BLDG & EQUIP MAINT,26700.0,6,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1910,0500,UNALLOCATED INSURANCE,UNALLOCATED INSURANCE,400000.0,6,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1922,0500,AUDIT,AUDIT,37000.0,6,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1923,0500,MISCELLANEOUS,MISCELLANEOUS,7600.0,6,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1924,0500,CONSULTING IT,CONSULTING IT,115152.0,7,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1925,0500,BOND ISSUE,BOND ISSUE,3100.0,7,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1930,0500,JUDGMENTS & CLAIMS,JUDGMENTS AND CLAIMS,10000.0,7,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,1990,0500,CONTINGENT ACCOUNT,CONTINGENT ACCOUNT,130000.0,7,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0100,POLICE,PD - FULL-TIME P/R,3260941.0,7,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0102,POLICE,PD O/T 1.5,405716.0,7,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0105,POLICE,PD SGT DIFFERENTIAL,7000.0,7,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0115,POLICE,PD O/T REIMBURSABLE EXP,82500.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0120,POLICE,PD PAID VACATION,92874.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0130,POLICE,PD LONGEVITY,37500.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0140,POLICE,PD SICK INCENTIVE,21550.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0150,POLICE,PD - HOLIDAY,183664.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0160,POLICE,PD COMP TIME,0.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0403,POLICE,PD SUPPLIES,14000.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0404,POLICE,PD MISCELLANEOUS,14000.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0405,POLICE,PD TELEPHONE,61000.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0412,POLICE,PD EQUIPMENT REPAIRS,12000.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0413,POLICE,SECURITY CAMERA MAINTENANCE,25000.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0421,POLICE,PD UNIFORM & TOOL ALLOWANCE,65000.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0422,POLICE,PD RADIO MAINTENANCE,3500.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0423,POLICE,PD AMMUNITION,23000.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0426,POLICE,PD CONFERENCES,28000.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0427,POLICE,PD DOG CONTROL,500.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0445,POLICE,OUTSIDE CONTRACTS/PROSECUTOR,15000.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0446,POLICE,PD EDUCATION,16710.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3120,0470,POLICE,PD MAINTENANCE AGREEMENTS,72740.0,8,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3189,0110,OTHER TRAFFIC,CROSSING GUARDS - PART TIME,55000.0,9,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3189,0421,OTHER TRAFFIC,CROSSING GUARDS - UNIFORM & TOOL ALLOWANCE,750.0,9,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3310,0403,TRAFFIC CONTROL,TRAFFIC CONTROL - SUPPLIE,12000.0,9,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3311,0412,TRAFFIC LIGHTING,TRAFFIC LIGHTING - EQUIPMENT REPAIR,10000.0,9,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3311,0415,TRAFFIC LIGHTING,TRAFFIC LIGHTING - ENERGY,8000.0,9,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0100,ON & OFF STREET PARKING,PARKING - FULL-TIME P/R,36100.0,9,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0110,ON & OFF STREET PARKING,PARKING - PART-TIME & SEASONAL,15000.0,9,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0403,ON & OFF STREET PARKING,PARKING - SUPPLIES,20000.0,9,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0404,ON & OFF STREET PARKING,PARKING - SMART METER FEES,3000.0,9,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0405,ON & OFF STREET PARKING,PARKING - TELEPHONE,4080.0,9,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0407,ON & OFF STREET PARKING,PARKING PERMIT FEES,12000.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0408,ON & OFF STREET PARKING,PARKING - PRINTING,18700.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0415,ON & OFF STREET PARKING,KENSINGTON PARKING GARAGE - ELECTRIC,13200.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0426,ON & OFF STREET PARKING,PARKING - CONFERENCES,500.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0432,ON & OFF STREET PARKING,PARKING - LOT MAINTENANCE,8500.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0446,ON & OFF STREET PARKING,PAY STATION OPERATING FEES,22800.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0470,ON & OFF STREET PARKING,PARKING MAINT AGREEMENT,2740.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0471,ON & OFF STREET PARKING,PARKING - KENSINGTON LOT,4000.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0483,ON & OFF STREET PARKING,"PARKING METER SUPPLIES, R",2800.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0484,ON & OFF STREET PARKING,PARKING - SIGNS,6000.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3320,0486,ON & OFF STREET PARKING,PARKING - STRIPING,1000.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3321,0100,METER REPAIR,PEO - FULL-TIME P/R,140725.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3321,0102,METER REPAIR,PEO - O/T 1.5,1500.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3321,0110,METER REPAIR,PEO - PART-TIME & SEASONAL,70000.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3321,0120,METER REPAIR,PEO - PYMT IN LIEU OF VACATION,2650.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3321,0130,METER REPAIR,PEO - LONGEVITY,1925.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3321,0140,METER REPAIR,PEO - SICK INCENTIVE,2400.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3321,0403,METER REPAIR,PEO - SUPPLIES,1000.0,10,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3321,0412,METER REPAIR,PEO - EQUIPMENT REPAIRS,300.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3321,0421,METER REPAIR,PEO - UNIFORM & TOOL ALLOWANCE,5000.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3321,0422,METER REPAIR,PEO - RADIO MAINTENANCE,2000.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3620,0100,SAFETY INSPECTION,BUILDING DEPT - PERSONAL SVC,395412.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3620,0102,SAFETY INSPECTION,BUILDING DEPT - O/T 1.5,2000.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3620,0110,SAFETY INSPECTION,BLDG DEPT P/T & SEASONAL STAFF,32000.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3620,0140,SAFETY INSPECTION,BUILDING DEPT - SICK INCENTIVE,1200.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3620,0403,SAFETY INSPECTION,BUILDING DEPT - SUPPLIES,8000.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3620,0405,SAFETY INSPECTION,BUILDING DEPT - TELEPHONE,5200.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3620,0407,SAFETY INSPECTION,BUILDING DEPT - EDP SERVICES,13400.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3620,0426,SAFETY INSPECTION,BUILDING DEPT - CONFERENCES,0.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3620,0437,SAFETY INSPECTION,BUILDING DEPT - PROF FEES & DUES,2900.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3620,0445,SAFETY INSPECTION,BLDG DEPT OUTSIDE CONSULTANTS,20000.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3620,0446,SAFETY INSPECTION,BUILDING DEPT - EDUCATION,500.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,3620,0470,SAFETY INSPECTION,BUILDING DEPT - EQUIP MAINT,1000.0,11,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0100,HIGHWAY ADMINISTRATION,STREETS ADMIN. FULL-TIME,161627.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0102,HIGHWAY ADMINISTRATION,STREETS ADMIN. O/T 1.5,16000.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0103,HIGHWAY ADMINISTRATION,STREETS ADMIN. O/T 2.0,0.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0110,HIGHWAY ADMINISTRATION,STREETS ADMIN. PART-TIME,500.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0130,HIGHWAY ADMINISTRATION,STREETS ADMIN. LONGEVITY,1925.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0140,HIGHWAY ADMINISTRATION,STREETS ADMIN. SICK LEAVE,0.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0403,HIGHWAY ADMINISTRATION,STREETS ADMIN - SUPPLIES,2000.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0405,HIGHWAY ADMINISTRATION,STREETS ADMIN - TELEPHONE,5280.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0421,HIGHWAY ADMINISTRATION,STREETS ADMIN - UNIFORM & TOOL ALLOWANCE,725.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0426,HIGHWAY ADMINISTRATION,STREETS ADMIN. CONFERENCE,1000.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0437,HIGHWAY ADMINISTRATION,STREETS ADMIN - PROF FEES & DUES,500.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0446,HIGHWAY ADMINISTRATION,STREETS ADMIN. - EDUCATIO,300.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0465,HIGHWAY ADMINISTRATION,STREETS ADMIN - CDL TESTI,2000.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5010,0470,HIGHWAY ADMINISTRATION,STREETS ADMIN - EQUIPMENT,0.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0100,MAINTENANCE OF ROADS,STREETS MAINT. FULL-TIME,922575.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0102,MAINTENANCE OF ROADS,STREETS MAINT. O/T 1.5,30000.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0103,MAINTENANCE OF ROADS,STREETS MAINT. O/T 2.0,25000.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0110,MAINTENANCE OF ROADS,STREETS MAINT. PART-TIME,50000.0,12,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0120,MAINTENANCE OF ROADS,STREETS MAINT. PAID VACAT,10000.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0130,MAINTENANCE OF ROADS,STREET MAINT. - LONGEVITY,7100.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0140,MAINTENANCE OF ROADS,STREETS MAINT - SICK INCE,7200.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0403,MAINTENANCE OF ROADS,STREETS MAINT SUPPLIES,25000.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0412,MAINTENANCE OF ROADS,STREETS MAINT EQUIPMENT RENTAL,500.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0421,MAINTENANCE OF ROADS,STREETS MAINT - UNIFORM & TOOL ALLOWANCE,7975.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0429,MAINTENANCE OF ROADS,STREETS MAINT. STREET SIGNS,19500.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0445,MAINTENANCE OF ROADS,STREETS MAINT - FEES,100.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5110,0486,MAINTENANCE OF ROADS,STREETS MAINT - STRIPING,15000.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5142,0102,SNOW REMOVAL,SNOW REMOVAL O/T 1.5,20000.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5142,0103,SNOW REMOVAL,SNOW REMOVAL O/T 2.0,30000.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5142,0403,SNOW REMOVAL,SNOW REMOVAL SUPPLIES,37000.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5142,0428,SNOW REMOVAL,EQUIPMENT RENTAL,1000.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5182,0403,STREET LIGHTING,STREET LIGHTING - SUPPLIES,5000.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5182,0412,STREET LIGHTING,STREET LIGHTING - EQUIPMENT REPAIR,2000.0,13,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5182,0415,STREET LIGHTING,STREET LIGHTING - ENERGY,70000.0,14,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,5182,0431,STREET LIGHTING,STREET LIGHTING - FACILIT,1200.0,14,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,6989,0452,OTHER ECONOMIC OPPORTUNITY & DEVELOPMENT,SENIOR CITIZENS,10000.0,14,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7136,0110,TENNIS,TENNIS - P/T & SEASONAL,1000.0,14,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7136,0403,TENNIS,TENNIS SUPPLIES,3000.0,14,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7136,0412,TENNIS,TENNIS EQUIPMENT REPAIRS,1000.0,14,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7136,0414,TENNIS,TENNIS COURTS - WATER,1500.0,14,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7136,0415,TENNIS,TENNIS ENERGY,600.0,14,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7136,0435,TENNIS,TENNIS COURT MAINTENANCE,17900.0,14,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7136,0445,TENNIS,OUTSIDE CONTRACTORS,22000.0,14,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7136,0600,TENNIS,SERIAL BOND PRIN - TENNIS,6729.0,14,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7136,0700,TENNIS,SERIAL BOND INT - TENNIS,1315.0,14,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7137,0403,PADDLE TENNIS,PADDLE - SUPPLIES,4000.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7137,0412,PADDLE TENNIS,PADDLE - COURT MAINTENANCE,7500.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7137,0415,PADDLE TENNIS,PADDLE - ENERGY,8600.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7137,0445,PADDLE TENNIS,OUTSIDE CONTRACTORS,18000.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7137,0464,PADDLE TENNIS,PADDLE - SNOW REMOVAL,4000.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7137,0600,PADDLE TENNIS,SERIAL BOND PRIN - PADDLE TENNIS,7672.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7137,0700,PADDLE TENNIS,SERIAL BOND INT - PADDLE TENNIS,2806.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7140,0403,PLAYGROUNDS AND RECREATION CENTERS,SUPPLIES,0.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7140,0459,PLAYGROUNDS AND RECREATION CENTERS,CHAMBER OF COMMERCE ACTIVITIES,10000.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7141,0403,PARKS,SUPPLIES,39600.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7141,0412,PARKS,EQUIPMENT REPAIRS,2000.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7141,0414,PARKS,UTILITIES - WATER,36000.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7141,0436,PARKS,PARK MAINTENANCE,25000.0,15,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7510,0403,HISTORIAN,SUPPLIES,2500.0,16,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7510,0440,HISTORIAN,ACQUISITIONS,2500.0,16,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7510,0445,HISTORIAN,CONSULTANT,4200.0,16,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7510,0449,HISTORIAN,QUASQUICENTENIAL,0.0,16,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7550,0403.0001,"",MEMORIAL DAY PARADE SUPPLIES,10000.0,16,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,7550,0403.0002,"",HOLIDAY DECORATIONS/SUPPLIES,12000.0,16,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8010,0403,ZONING,ZBA SUPPLIES,500.0,16,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8010,0406,ZONING,ZBA ADVERTISING,1500.0,16,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8010,0426,ZONING,BD MEMBER TRAINING,500.0,16,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8010,0445,ZONING,ZBA FEES,5000.0,16,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8020,0102,PLANNING,PLANNING BD OT 1.5,3500.0,16,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8020,0403,PLANNING,PLANNING BD SUPPLIES,200.0,16,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8020,0426,PLANNING,BD MEMBER TRAINING,500.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8020,0445,PLANNING,PLANNING BD FEES - LEGAL,5000.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8020,0446,PLANNING,PLANNING BD FEES - PLANNI,40000.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8120,0100,SANITARY SEWERS,SANITARY SEWERS PERSONAL SVC,98464.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8120,0102,SANITARY SEWERS,SANITARY SEWERS,2500.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8120,0103,SANITARY SEWERS,SANITARY SEWERS,1500.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8120,0403,SANITARY SEWERS,SEWER SUPPLIES,2500.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8120,0413,SANITARY SEWERS,SEWERS REPAIRS,5000.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8120,0438,SANITARY SEWERS,ROOT CONTROL,5000.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8120,0445,SANITARY SEWERS,SEWER USER FEES,35000.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8140,0102,STORM SEWERS,STORM SEWERS OT 1.5X,10000.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8140,0403,STORM SEWERS,SUPPLIES,12600.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8140,0412,STORM SEWERS,EQUIPMENT REPAIRS,0.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8140,0413,STORM SEWERS,STORM SEWER REPAIRS,1000.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8140,0428,STORM SEWERS,EQUIPMENT RENTAL,0.0,17,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8160,0100,REFUSE AND GARBAGE,REFUSE COLLECTION - F/T,354638.0,18,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8160,0102,REFUSE AND GARBAGE,REFUSE COLLECTION O/T 1.5,3000.0,18,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8160,0103,REFUSE AND GARBAGE,REFUSE COLLECTION O/T 2.0,0.0,18,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8160,0120,REFUSE AND GARBAGE,REFUSE COLLECTION PAID VA,7500.0,18,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8160,0130,REFUSE AND GARBAGE,REFUSE COLLECTION LONGEVI,5750.0,18,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8160,0140,REFUSE AND GARBAGE,REFUSE COLLECTION SICK IN,4800.0,18,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8160,0150,REFUSE AND GARBAGE,REFUSE COLLECTION RECYCLING,8320.0,18,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8160,0403,REFUSE AND GARBAGE,REFUSE COLLECTION SUPPLIES,4500.0,18,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8160,0421,REFUSE AND GARBAGE,REFUSE COLLECTION - UNIFORM & TOOL ALLOWANCE,1450.0,18,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8160,0435,REFUSE AND GARBAGE,FOOD SCRAP RECYCLING PROGRAM COSTS,1000.0,18,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8160,0445,REFUSE AND GARBAGE,REFUSE COLLECTION FEES,141900.0,18,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8170,0403,STREET CLEANING,STREET CLEANING SUPPLIES,500.0,18,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,8560,0430,SHADE TREES,SHADE TREE MAINTENANCE,100000.0,19,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9010,0800,STATE RETIREMENT,NY STATE & LOCAL RETIREMENT - ERS,580000.0,19,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9015,0800,FIRE AND POLICE RETIREMENT,NY STATE & LOCAL RETIREMENT - PFRS,1294000.0,19,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9030,0800,SOCIAL SECURITY,SOCIAL SECURITY,496000.0,19,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9031,0800,MEDICARE,MEDICARE,125000.0,19,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9035,0800,MTA TAX,MTA P/R TAX,35000.0,19,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9040,0800,WORKERS COMPENSATION,WORKMENS COMPENSATION,306100.0,20,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9045,0800,LIFE INSURANCE,LIFE INSURANCE,30000.0,20,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9050,0800,UNEMPLOYMENT INSURANCE,UNEMPLOYMENT COMPENSATION,10000.0,20,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9060,0800,HOSPITAL AND MEDICAL INSURANCE,HOSPITAL INSURANCE,2300000.0,20,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9060,0801,HOSPITAL AND MEDICAL INSURANCE,MEDICARE - RETIREE REIMBURSEMENT,100000.0,20,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9065,0800,DENTAL & VISION INSURANCE,DENTAL INSURANCE,87500.0,20,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9070,0800,UNION WELFARE BENEFITS,FLEX PLAN,1500.0,21,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9512,0900,TRANSFER TO LIBRARY FUND,TRANSFER TO PUB. LIBRARY,1723924.0,21,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9550,0900,TRANSFER TO CAPITAL FUND,TRANSFER TO CAPITAL FUND,200000.0,21,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9710,0600,SERIAL BONDS,SERIAL BONDS (PRINCIPLE),2147645.0,21,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9710,0700,SERIAL BONDS,SERIAL BONDS (INTEREST),578912.0,21,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9730,0600,BOND ANTICIPATION NOTES,BOND ANT. NOTES (PRINCP.),0.0,21,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,A,9730,0700,BOND ANTICIPATION NOTES,BOND ANTICIPATION NOTES (BAN) - INTEREST,0.0,21,village-of-bronxville_2026-27_adopted_e2514f30.pdf
+expense,L,1989,0407,OTHER ECONOMIC ASSTANCE AND OPPOR INCOM,LIBRARY IT SUPPORT - OUTSIDE CONTRACTOR,26000.0,1,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,1990,0500,CONTINGENT ACCOUNT,CONTINGENT ACCOUNT,40000.0,1,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0100,LIBRARY,PERSONAL SERVICES,226180.0,1,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0102,LIBRARY,LIBRARY O/T 1/5,4000.0,1,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0103,LIBRARY,OVERTIME 2.0,1000.0,1,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0110,LIBRARY,PART TIME & SEASONAL,85000.0,1,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0130,LIBRARY,LIBRARY LONGEVITY,0.0,2,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0140,LIBRARY,SICK INCENTIVE,4800.0,2,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0402,LIBRARY,INSURANCE,45000.0,2,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0403,LIBRARY,SUPPLIES,12000.0,2,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0405,LIBRARY,TELEPHONE & INTERNET,9500.0,2,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0407,LIBRARY,WLS - SERVICES,32000.0,2,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0412,LIBRARY,EQUIPMENT REPAIRS,2000.0,2,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0414,LIBRARY,WATER,9500.0,2,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0415,LIBRARY,ELECTRICITY,37000.0,2,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0417,LIBRARY,HEATING,25000.0,2,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0421,LIBRARY,UNIFORM ALLOWANCE,725.0,3,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0426,LIBRARY,CONTINUING EDUCATION,4000.0,3,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0432,LIBRARY,BUILDING CLEANING,13000.0,3,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0433,LIBRARY,BUILDING SUPPLIES,12000.0,3,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0434,LIBRARY,BUILDING REPAIRS (412B),35000.0,3,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0435,LIBRARY,BUILDING SECURITY,6000.0,3,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0436,LIBRARY,MAINTENANCE - LAWN,15000.0,3,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0437,LIBRARY,LIBRARY ASSOCIATION DUES,500.0,4,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0439,LIBRARY,NON-BOOK MATERIAL,2500.0,4,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0440,LIBRARY,BOOKS,65000.0,4,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0441,LIBRARY,E-LIBRARY,25000.0,4,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0442,LIBRARY,PERIODICALS,11000.0,4,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0443,LIBRARY,LIBRARY ASSOC MEETINGS,1000.0,4,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0444,LIBRARY,PUBLICITY,5000.0,4,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0445,LIBRARY,FEES,10000.0,4,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0448,LIBRARY,AUDIO VISUAL (440A),7500.0,4,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0460,LIBRARY,POSTAGE,1000.0,4,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0470,LIBRARY,BUILDING MAINTENANCE,40000.0,5,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0483,LIBRARY,SPECIAL PROGRAMS,0.0,5,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0484,LIBRARY,FRIENDS SPECIAL PROGRAMS,15000.0,5,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0485,LIBRARY,ADULT PROGRAMMING,27500.0,5,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0486,LIBRARY,YOUNG ADULT PROGRAMS,10000.0,5,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7410,0487,LIBRARY,CHILDREN'S ROOM PROGRAMMING,17500.0,5,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7411,0100,"",LIBRARIANS,413065.0,5,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7411,0102,"",LIBRARY DEPT 0/T 1.5,0.0,6,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7411,0110,"",LIBRARIAN PART-TIME,82000.0,6,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7411,0130,"",LIBRARIANS - LONGEVITY,0.0,6,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,7411,0140,"",LIBRARIAN SICK INCENTIVE,3600.0,6,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9010,0800,STATE RETIREMENT,LIBRARY - NY STATE & LOCAL RETIREMENT - ERS,114500.0,6,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9030,0800,SOCIAL SECURITY,SOCIAL SECURITY,45000.0,6,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9031,0800,MEDICARE,MEDICARE,12500.0,6,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9035,0800,MTA TAX,MTA P/R TAX,3000.0,7,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9040,0800,WORKERS COMPENSATION,WORKMEN'S COMPENSATION,8500.0,7,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9045,0800,LIFE INSURANCE,LIFE INSURANCE,3000.0,7,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9050,0800,UNEMPLOYMENT INSURANCE,UNEMPLOYMENT COMPENSATION,1000.0,7,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9060,0800,HOSPITAL AND MEDICAL INSURANCE,HOSPITAL INSURANCE,175000.0,7,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9065,0800,DENTAL & VISION INSURANCE,DENTAL INSURANCE,10000.0,7,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9550,0900,TRANSFER TO CAPITAL FUND,TRF TO CAPITAL FUND,0.0,8,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9710,0600,SERIAL BONDS,SERIAL BONDS - PRINCIPLE,44626.0,8,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9710,0700,SERIAL BONDS,SERIAL BONDS - INTEREST,9028.0,8,village-of-bronxville_2026-27_adopted_b3396515.pdf
+expense,L,9730,0700,BOND ANTICIPATION NOTES,BAN (INTEREST),0.0,8,village-of-bronxville_2026-27_adopted_b3396515.pdf
+revenue,A,0100,1001,REAL PROPERTY & TAX ITEMS,REAL ESTATE TAXES,13035462.0,1,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0100,1090,REAL PROPERTY & TAX ITEMS,INT. AND PEN. PROP. TAXES,115000.0,1,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0110,1125,NON-PROPERTY TAXES,LOCAL SALES TAX,1700000.0,1,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0110,1130,NON-PROPERTY TAXES,UTILITIES GROSS REC. TAX,210000.0,1,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0110,1170,NON-PROPERTY TAXES,FRANCHISE TAX,140000.0,1,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0120,1230,GENERAL GOVERNMENT,BOOTING FEES,1500.0,1,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0120,1235,GENERAL GOVERNMENT,CHGS. FOR TAX ADVERTISING,800.0,1,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0120,1289,GENERAL GOVERNMENT,GARDENER'S PERMITS,500.0,1,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0150,1520,PUBLIC SAFETY,POLICE FEES,500.0,1,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0150,1560,PUBLIC SAFETY,SAFETY INSPECTION FEES (CO),45000.0,1,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0150,1589,PUBLIC SAFETY,POLICE ALARM FEES,45000.0,1,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0150,1590,PUBLIC SAFETY,FALSE ALARM FEES,1000.0,1,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0160,1601,HEALTH,HEALTH FEES,60000.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1010,TRANSPORTATION,CHARGEPOINT STATION EV REVENUE,7500.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1720.0010,TRANSPORTATION,KENSINGTON GARAGE RESERVED PARKING PERMITS,140000.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1720.0020,TRANSPORTATION,KENSINGTON GARAGE PAY STATION REV,0.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1720.0030,TRANSPORTATION,KENSINGTON GARAGE MERCHANT BUYOUTS,55000.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1720.0040,TRANSPORTATION,KENSINGTON GARAGE COMMUTER BUYOUT,39000.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1720.0050,TRANSPORTATION,KENSINGTON GARAGE - VILLA BXV,0.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0001,TRANSPORTATION,PLP - PARKWAY RD LOT COMMUTER BUYOUT,30000.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0002,TRANSPORTATION,PLP - PARKWAY RD LOT RESERVED PARKING,60000.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0005,TRANSPORTATION,PLP - PARKWAY RD LOT MERCHANT BUYOUT,11000.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0010,TRANSPORTATION,PLP - OVERNIGHT PARKING PERMITS - ALL LOTS,30000.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0012,TRANSPORTATION,PLP - KRAFT NON RESIDENT COMMUTER PERMITS,0.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0014,TRANSPORTATION,PLP - KRAFT NON RESIDENT COMMUTER BUYOUT PERMITS,55000.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0015,TRANSPORTATION,PLP - GENERAL RESIDENT PERMITS,30000.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0016,TRANSPORTATION,PLP - FLEXIBLE COMMUTER BUYOUT,0.0,2,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0017,TRANSPORTATION,PLP - FLEXIBLE MERCHANT BUYOUTS,0.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0018,TRANSPORTATION,PLP - GENERAL MERCHANT PERMITS,12000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0019,TRANSPORTATION,PLP - SCOOTER/CYCLE PERMITS,1500.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0021,TRANSPORTATION,PLP - EV CHARGING STATION PERMIT,1500.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0025,TRANSPORTATION,PLP - COLODNY LOT RESERVED PARKING,80000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0030,TRANSPORTATION,PLP - GARDEN AVE LOT MERCHANT BUYOUTS,75000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0040,TRANSPORTATION,PLP - KRAFT/MALTBY/CEDAR LOT MERCHANT BUYOUT,45000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0041,TRANSPORTATION,PLP - KRAFT LOT COMMUTER BUYOUTS,100000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0042,TRANSPORTATION,PLP - KRAFT LOT RESERVED PARKING,5000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0045,TRANSPORTATION,TEACHER BUYOUTS - BUFSD,30000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0050,TRANSPORTATION,PLP - MALTBY LOT RESERVED PARKING,40000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0051,TRANSPORTATION,PLP - TEMPORARY PERMITS,3000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0052,TRANSPORTATION,PLP - MALTBY LOT - EAST SIDE MERCHANTS,3000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0060,TRANSPORTATION,PLP - STONE PLACE RESERVED PARKING,10000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0061,TRANSPORTATION,PLP - STONE PLACE TANDEM PARKING,3000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1721.0070,TRANSPORTATION,PLP - UPPER KENSINGTON LOT RESERVED PKG,89000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1750,TRANSPORTATION,PARKING METER FEES,860000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0170,1751,TRANSPORTATION,PARKING LOT METER FEES,525000.0,3,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0200,2051,CULTURE & RECREATION,TENNIS PERMITS,50000.0,4,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0200,2052,CULTURE & RECREATION,TENNIS GUEST FEES,0.0,4,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0200,2053,CULTURE & RECREATION,TENNIS LESSONS & CLINICS,0.0,4,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0200,2054,CULTURE & RECREATION,TENNIS LESSONS,0.0,4,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0200,2066,CULTURE & RECREATION,PADDLE TENNIS,10000.0,4,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0200,2067,CULTURE & RECREATION,PADDLE LESSONS & CLINICS,0.0,4,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0210,2110,HOME & COMMUNITY SERVICES,ZONING BOARD FEES,3000.0,4,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0210,2115,HOME & COMMUNITY SERVICES,PLANNING BOARD FEES,50000.0,4,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0210,2130,HOME & COMMUNITY SERVICES,REFUSE CHARGES (BULKY WASTE),12000.0,4,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0210,2135,HOME & COMMUNITY SERVICES,FOOD SCRAP RECYCLE STARTER KIT,1000.0,4,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0220,2200,"",WESTCHESTER CTY REIMBURSEMENT,5000.0,4,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0230,2389,"",MISC REVENUE - OTHER GOV'T,45000.0,4,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0240,2401,USE OF MONEY & PROPERTY,INTEREST EARNINGS,350000.0,5,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0240,2410,USE OF MONEY & PROPERTY,RENTAL OF REAL PROPERTY,21000.0,5,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0250,2501,LICENSES & PERMITS,BUSINESS AND OCCUP. LICENSES,1000.0,5,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0250,2590,LICENSES & PERMITS,PERMITS,725000.0,5,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0260,2610,"",FINES AND FORFEITED BAIL,125000.0,5,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0260,2611,"",PARKING TICKETS,650000.0,5,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0260,2655,"",MINOR SALES OTHER,500.0,5,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0260,2665,"",ASSET SALES,5000.0,5,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0260,2680,"",INSURANCE RECOVERIES,5000.0,5,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0260,2690,"",OTHER COMP. FOR LOSSES,1000.0,5,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0270,2705,MISCELLANEOUS,GIFTS AND DONATIONS,1000.0,6,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0270,2770,MISCELLANEOUS,OTHER UNCLASSIFIED REV,12000.0,6,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0270,2771,MISCELLANEOUS,TRAFFIC DETAIL REIMBURSEMENT,85000.0,6,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0270,2772,MISCELLANEOUS,RECYCLE BIN SALES,500.0,6,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0300,2750,STATE AID,STATE AID - AIM DISTRIBUTION,0.0,6,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0300,3005,STATE AID,MORTGAGE TAX,200000.0,6,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0300,3089,STATE AID,STATE AID - OTHER,69213.0,6,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0300,3589,STATE AID,STATE AID - SNOW REMOVAL,5100.0,6,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0300,3989,STATE AID,STATE AID - DISASTER RELIEF,0.0,6,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0400,4089,FEDERAL AID,FEDERAL AID - OTHER,0.0,6,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0400,4989,FEDERAL AID,FEDERAL AID - DISASTER RE,0.0,6,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0500,5730,INTERFUND TRANSFERS,BAN PROCEEDS - PREMIUM,0.0,6,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0570,5710,OBLIGATIONS,BOND PREMIUM,0.0,7,village-of-bronxville_2026-27_adopted_79a855d0.pdf
+revenue,A,0599,"","",Tax Stabilitzation Reserve,200000.0,1,village-of-bronxville_2026-27_adopted_ec210ef0.pdf
+revenue,A,0599,"","",Debt Service Reserve,50000.0,1,village-of-bronxville_2026-27_adopted_ec210ef0.pdf
+revenue,A,0599,"","",Assigned Fund Balance for Capital Improvements,200000.0,1,village-of-bronxville_2026-27_adopted_ec210ef0.pdf
+revenue,A,0599,"","",Appropriated Fund Balance,700000.0,1,village-of-bronxville_2026-27_adopted_ec210ef0.pdf
+revenue,L,0200,2082,CULTURE & RECREATION,LIBRARY CHARGE (FINES),100.0,1,village-of-bronxville_2026-27_adopted_fb623401.pdf
+revenue,L,0240,2401,USE OF MONEY & PROPERTY,INTEREST EARNINGS,1000.0,1,village-of-bronxville_2026-27_adopted_fb623401.pdf
+revenue,L,0240,2410,USE OF MONEY & PROPERTY,RENTAL OF REAL PROPERTY,10000.0,1,village-of-bronxville_2026-27_adopted_fb623401.pdf
+revenue,L,0270,2705,MISCELLANEOUS,GIFTS & DONATIONS,70000.0,1,village-of-bronxville_2026-27_adopted_fb623401.pdf
+revenue,L,0270,2770,MISCELLANEOUS,OTHER UNCLASSIFIED REV,0.0,1,village-of-bronxville_2026-27_adopted_fb623401.pdf
+revenue,L,0380,3840,"",STATE AID FOR LIBRARIES,3000.0,1,village-of-bronxville_2026-27_adopted_fb623401.pdf
+revenue,L,0500,5031,INTERFUND TRANSFERS,INTERFUND TRANSFERS,1723924.0,1,village-of-bronxville_2026-27_adopted_fb623401.pdf
