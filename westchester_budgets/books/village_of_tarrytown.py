@@ -12,13 +12,15 @@ from __future__ import annotations
 import re
 from dataclasses import replace
 from decimal import Decimal
+from difflib import SequenceMatcher
+from functools import lru_cache
 from pathlib import Path
 
 import pymupdf
 
 from ..municipal_pdf import MOST_PAGES_AGAIN, ROUNDING, Line, MunicipalBudget, Total, clean_description, page_rows, parse_amount
 from .town_of_cortlandt import _again
-from .village_of_pelham import CODE, NEAR, _name, _text, online_rows
+from .village_of_pelham import CODE, NEAR, _name, _text, online_rows, voted
 
 FUNDS = {"general": "A", "water": "F", "library": "L", "sewer": "G"}  # in the order of the budget summary
 FUND_HEADING = re.compile(r"(General|Library|Water|Sewer) Fund\b", re.I)
@@ -29,7 +31,7 @@ DEPARTMENT = re.compile(r"([AFGL])[-. ]{0,2}(\d{4})(?![\d.])")
 ACCOUNT = re.compile(r"([AFGL])[-.](\d{4})(?:\.(\d))?\.(\d{3})")
 OBJECT = re.compile(r"\d{3}(?:\.\d{1,2}|[A-Z]{2})?")  # 122DC and 122TC are those of the two camps
 SOURCE = re.compile(r"(\d),?(\d{3})(?:[.-](\d{1,2}))?")  # one is printed as 2,412
-YEARS = re.compile(r"20\d\d-20\d\d")
+YEARS = re.compile(r"[\d§$]{4}-[\d§$]{2,4}")  # 2021-2022 and 2021-22; a digit of a scan can be misread
 FOOT = re.compile(r"(Page )?\d{1,3}|(Page \d+ )?(Expenditure|Estimated Revenue|Revenue) (Detail|Summary)", re.I)
 ABOVE = re.compile(r"Total\b[^\d]*:? \$[\d,]+$")  # what a department comes to, printed in the title of each of its pages
 SUBTOTAL = re.compile(r"(sub-?)?total\b|use of various fund balances", re.I)
@@ -53,14 +55,16 @@ def read(path, year: str, scan=None) -> MunicipalBudget | None:
     return budget
 
 
-def next_book(path: Path, year: str) -> MunicipalBudget | None:
-    """This year's budget as the next year's book prints it, if that book is in the same folder and has text."""
+def next_book(path: Path, year: str, scans: Path | None = None, known: Known | None = None) -> MunicipalBudget | None:
+    """This year's budget as the next year's book prints it, if that book is in the same folder. The copies of scans are in another."""
     after = f"{int(year[:4]) + 1}-{int(year[-2:]) + 1:02}"
     for file in sorted(path.parent.glob(path.name.replace(year, after).rsplit("_", 1)[0] + "_*.pdf")):
+        if scans and (scans / file.name).exists():
+            file = scans / file.name
         with pymupdf.open(file) as doc:
             pages = [(n, page_rows(p)) for n, p in enumerate(doc, 1)]
         if sum(bool(sheet_columns(rows, after)) for _, rows in pages) >= 20:
-            return read_sheets(pages, after, 1)
+            return read_sheets(pages, after, 1, known=known if file.parent == scans else None)
     return None
 
 
@@ -129,6 +133,19 @@ def budget_summary(pages) -> tuple[int, str, dict] | None:
     return None
 
 
+def levy_summary(pages) -> list[tuple[int, str, dict]]:
+    """Revenue, savings and spending of each fund, from the last page of the tables."""
+    found = {}
+    at = 0
+    for number, rows in pages:
+        if rows and re.match("levy summary", _text(rows[0]), re.I):
+            for row in rows:
+                amounts = [a for w in row if (a := parse_amount(w[2])) is not None]
+                if (m := FUND_HEADING.match(_text(row))) and len(amounts) >= 3 and amounts[0] + amounts[1] == amounts[2]:
+                    found[FUNDS[m[1].lower()]], at = amounts[2], number
+    return [(at, "Levy summary", found)] if found else []
+
+
 # The village's worksheets
 
 
@@ -137,7 +154,10 @@ def sheet_columns(rows: list[list[tuple]], year: str) -> list[tuple[float, float
     for row in rows[:14]:
         years = [w for w in row if YEARS.fullmatch(w[2])]
         if len(years) == 3:
-            return [(w[0], w[1]) for w in years] if years[2][2] == f"{year[:4]}-20{year[-2:]}" else None
+            start = int(year[:4])
+            wanted = [{f"{y}-{y + 1}", f"{y}-{(y + 1) % 100:02}"} for y in range(start - 2, start + 1)]
+            right = [w[2] in names for w, names in zip(years, wanted)]
+            return [(w[0], w[1]) for w in years] if right[2] or right[:2] == [True, True] else None
     return None
 
 
@@ -158,9 +178,10 @@ def _cells(row: list[tuple], columns: list[tuple[float, float]]) -> tuple[list, 
 class Sheets:
     """The tables, read row by row. An account can stand above its amounts, and an amount below the others of its row."""
 
-    def __init__(self, year: str, column: int):
+    def __init__(self, year: str, column: int, known: Known | None = None):
         self.budget = MunicipalBudget("tarrytown-worksheets", year)
         self.column = column  # 2 for the book's own year, 1 for the year before
+        self.known = known  # for a scan
         self.lone = None  # a department number alone on its row: the heading of a table, or an account whose object is not printed
         self.fund = self.function = ""
         self.stack: list = []
@@ -199,6 +220,8 @@ class Sheets:
         """The account a row starts with, as (fund, function, object), and the name after it."""
         text = _text(words)
         first, _, name = text.partition(" ")
+        if self.known and (found := self.known.account(self.fund, self.function, first, name, self.revenue)):
+            return found, name
         if self.revenue:
             m = SOURCE.fullmatch(first)
             return m and ((self.fund, m[1] + m[2], m[3] or ""), name)
@@ -214,6 +237,10 @@ class Sheets:
         cells, words = _cells(row, columns)
         text = _text(words)
         some = any(c is not None for c in cells)
+        if self.known and not self.revenue and "ACTUAL" in text.upper().split() and not self.lone:
+            self.function = ""  # a table starts whose number is still to come
+        if self.known and not self.revenue and not some and (found := self.known.department(text)):
+            text = "-".join(found)
         if self.revenue and (m := FUND_HEADING.match(text)) and not some:
             if self.fund != FUNDS[m[1].lower()]:
                 self.fund, self.stack, self.codes = FUNDS[m[1].lower()], [], []
@@ -259,6 +286,10 @@ class Sheets:
         self.above = None
 
     def keep(self, number: int, code, name: str, amount) -> None:
+        if code and not code[1]:
+            self.budget.unread.append((number, f"{name}: the number of its department cannot be read"))
+            return
+        self.lone = None if code else self.lone
         if code:
             line = Line(number, *code, clean_description(name), amount, "", "revenue" if self.revenue else "expense")
             self.budget.lines.append(line)
@@ -278,30 +309,38 @@ class Sheets:
         stated = [(self.at, "Expenditure summary", self.stated)] if self.stated else []
         if summary := budget_summary(pages):
             stated.append(summary)
+        stated += levy_summary(pages)
         if later and stated:
-            take_changes(budget, later, stated[0][2])
+            budget.scanned = bool(self.known)
+            take_changes(budget, later, {fund: amount for *_, amounts in reversed(stated) for fund, amount in amounts.items()}, budget.scanned)
         return finish(budget, self.parts, stated)
 
 
-def take_changes(budget: MunicipalBudget, later: MunicipalBudget, funds: dict) -> None:
+def take_changes(budget: MunicipalBudget, later: MunicipalBudget, funds: dict, scanned: bool) -> None:
     """Changes made at the adoption can be in the total of a table, or of a fund, but not in its lines.
 
     The next year's book prints the adopted budget of the year before beside its own. Where a table there comes to the very
     total that this book prints, its lines are the ones the total was made of. A table that was not changed at all is told
     by its fund: with the table of the next year's book, and only then, the fund comes to its total.
+    In a scan the same puts right what was misread, and one misread digit of the total itself; the total of the fund proves it.
     """
     exact = [t for t in later.totals if t.matches and t.lines and abs(t.amount - sum(x.amount for x in t.lines)) <= ROUNDING]
     for total in (t for t in budget.totals if not t.matches and t.after):
-        if same := next((t for t in exact if t.amount == total.amount and _account(total.after)[:3] in {_account(x)[:3] for x in t.lines}), None):
+        if same := next((t for t in exact if same_amount(t.amount, total.amount, scanned) and _account(total.after)[:3] in {_account(x)[:3] for x in t.lines}), None):
             _exchange(budget, total, same)
-    for fund, amount in funds.items():
-        gap = amount - sum(x.amount for x in budget.lines if (x.fund, x.side) == (fund, "expense"))
+    for fund, side, amount in ((f, side, amount) for f, amount in funds.items() for side in ("expense", "revenue")):
+        gap = amount - sum(x.amount for x in budget.lines if (x.fund, x.side) == (fund, side))
         if abs(gap) <= ROUNDING:
             continue
         fits = [(ours, theirs) for ours in budget.totals for theirs in exact if ours.matches and ours.lines and abs(theirs.amount - ours.amount - gap) <= ROUNDING
-                and {_account(x) for x in ours.lines} == {_account(x) for x in theirs.lines} and ours.lines[0].fund == fund]
+                and {_account(x) for x in ours.lines} == {_account(x) for x in theirs.lines} and (ours.lines[0].fund, ours.lines[0].side) == (fund, side)]
         if len(fits) == 1:
             _exchange(budget, *fits[0])
+
+
+def same_amount(one, other, scanned: bool) -> bool:
+    a, b = f"{one:,.0f}", f"{other:,.0f}"
+    return one == other or scanned and (abs(one - other) <= ROUNDING or len(a) == len(b) and [frozenset(p) for p in zip(a, b) if p[0] != p[1]] in [[c] for c in CONFUSED])
 
 
 def _account(x: Line) -> tuple:
@@ -324,12 +363,17 @@ def _exchange(budget: MunicipalBudget, total: Total, same: Total) -> None:
     rest = [x for x in budget.lines if _account(x)[:3] not in whose]
     budget.lines = rest[:first] + lines + rest[first:]
     total.amount, total.matches, total.after, total.lines, total.off_by = same.amount, True, None, lines, same.amount - sum(x.amount for x in lines)
+    page = [t for p, t in budget.unread if p == total.page]
+    budget.unread = [(p, t) for p, t in budget.unread if not (t in page and any(x.description and x.description in t and _account(x) not in old for x in lines))]
+    if budget.scanned:
+        budget.remarks += [f"{EXCHANGED}{total.page}"] if changed else []
+        return
     budget.remarks.append(f"page {total.page}: this table does not show a change that the book's totals include; the next year's book, which prints this budget too, has {'; '.join(changed)}")
 
 
-def read_sheets(pages, year: str, column: int = 2, later: MunicipalBudget | None = None) -> MunicipalBudget:
+def read_sheets(pages, year: str, column: int = 2, later: MunicipalBudget | None = None, known: Known | None = None) -> MunicipalBudget:
     before = f"{int(year[:4]) - 1}-{year[2:4]}"
-    sheets = Sheets(year if column == 2 else before, column)
+    sheets = Sheets(year if column == 2 else before, column, known)
     last = (0, None)
     for number, rows in pages:
         columns = sheet_columns(rows, year)
@@ -341,9 +385,119 @@ def read_sheets(pages, year: str, column: int = 2, later: MunicipalBudget | None
     return sheets.result(pages, later) if column == 2 else sheets.result([])
 
 
+EXCHANGED = "taken from the next book: page "
+LOOKALIKES = str.maketrans("iIlLoOQsSBzZ§$", "11110005582255")
+
+
+class Known:
+    """The accounts of the books with text. A scan's account that is one sign away from one of them, with its name, is that one."""
+
+    def __init__(self, lines: list[Line]):
+        self.names = {_account(x): x.description for x in lines}
+        self.departments = {(f, function) for f, side, function, _ in self.names if side == "expense"}
+
+    @staticmethod
+    def bare(text: str) -> str:
+        """The digits of a number, without points and with the letters that look like digits as digits."""
+        return re.sub(r"\D", "", text.translate(LOOKALIKES))
+
+    def account(self, fund: str, function: str, first: str, name: str, revenue: bool) -> tuple[str, str, str] | None:
+        side = "revenue" if revenue else "expense"
+        if not re.search(r"\d", first) or len(first) > 14 or parse_amount(first) is not None and "," in first and not revenue:
+            return None
+        whole = not revenue and re.match(r"\W?[A-Z14]\W{0,2}\d{4}", first) and len(self.bare(first)) >= 6
+        if whole:
+            read_, options = self.bare(first[1:]), {f + self.printed(o): (fu, f, o) for fu, s, f, o in self.names if s == side and o and fu in self.letters(first[0])}
+        elif revenue:
+            read_, options = self.bare(first), {f + o: (fu, f, o) for fu, s, f, o in self.names if s == side and fu == fund}
+        else:
+            letters = re.search(r"[A-Z]{2}$", first)
+            read_, options = self.bare(first[:letters.start()] if letters else first), {self.bare(o): (fu, f, o) for fu, s, f, o in self.names if s == side and (fu, f) == (fund, function)
+                                                                                       and bool(re.search(r"[A-Z]{2}$", o)) == bool(letters) and (not letters or o.endswith(letters[0]))}
+        close_ = [(alike(name, self.names[a[0], side, *a[1:]]), a) for number, a in options.items() if one_apart(read_, number)]
+        best = max(close_, default=(0, None))
+        own = options.get(read_)
+        if own and (best[0] < ALIKE or alike(name, self.names[own[0], side, *own[1:]]) > UNLIKE):
+            return own
+        return best[1] if best[0] >= ALIKE else None
+
+    @staticmethod
+    def printed(object_: str) -> str:
+        """The object as it stands in a whole account: A.9089.1.800 is object 800.1 of department 9089."""
+        whole, _, part = object_.partition(".")
+        return part + whole
+
+    @staticmethod
+    def letters(first: str) -> str:
+        return {"4": "A", "1": "L"}.get(first, first)
+
+    def department(self, text: str) -> tuple[str, str] | None:
+        """The fund and number in the heading of a table, such as A-1010."""
+        m = re.match(r"\W?([A-Z41])[-. ]{0,2}([\dilO]{3,5})(?= |$)", text)
+        if not m:
+            return None
+        fund, number = self.letters(m[1]), self.bare(m[2])
+        if (fund, number) in self.departments:
+            return fund, number
+        near = [(f, n) for f, n in self.departments if f == fund and one_apart(number, n)]
+        if len(near) > 1:
+            near = [(f, n) for f, n in near if len(n) == len(number) and {frozenset(pair) for pair in zip(n, number) if pair[0] != pair[1]} <= CONFUSED]
+        return near[0] if len(near) == 1 else (fund, number) if len(number) == 4 and fund in FUNDS.values() and not near else None
+
+
+ALIKE, UNLIKE = 0.75, 0.5  # how much two names of an account have in common, from 0 to 1
+CONFUSED = {frozenset(pair) for pair in ("38", "56", "68", "17", "14")}  # digits that are taken for each other
+
+
+def alike(one: str, other: str) -> float:
+    return SequenceMatcher(None, *(re.sub(r"[^a-z]", "", x.lower()) for x in (one, other))).ratio()
+
+
+def one_apart(one: str, other: str) -> bool:
+    """Whether one sign was changed, lost or added."""
+    if len(one) == len(other):
+        return sum(a != b for a, b in zip(one, other)) == 1
+    short, long = sorted((one, other), key=len)
+    return len(long) - len(short) == 1 and any(long[:i] + long[i + 1:] == short for i in range(len(long)))
+
+
+@lru_cache
+def known_accounts(folder: Path, place: str) -> Known:
+    """From the worksheets in the folder that have text."""
+    lines = []
+    for file in sorted(folder.glob(f"{place}_*_adopted_*.pdf")):
+        with pymupdf.open(file) as doc:
+            if sum(bool(p.get_text().strip()) for p in doc) > len(doc) / 2:
+                year = file.name.split("_")[1]
+                pages = [(n, page_rows(p)) for n, p in enumerate(doc, 1)]
+                lines += [x for x in read_sheets(pages, year).lines] if any(sheet_columns(r, year) for _, r in pages) else []
+    return Known(lines)
+
+
 def read_scan(path, scan, pages, year: str) -> MunicipalBudget:
-    budget = read_sheets(pages, year)
-    budget.scanned = True
+    """A scanned book. Pages with something odd are read again in other ways, and the readings vote."""
+    path, scan = Path(path), Path(scan)
+    known = known_accounts(path.parent, path.name.split("_")[0])
+    later = next_book(path, year, scan.parent, known)
+    readings = {n: [rows] for n, rows in pages}
+    for ways in ((), *WAYS):
+        if ways:
+            bad = {n for n in budget.bad_pages() | {t.after.page for t in budget.totals if not t.matches and t.after} if n}
+            if not bad or len(bad) > MOST_PAGES_AGAIN:
+                break
+            for n, more in _again(path, scan, bad, ways).items():
+                readings[n] += more
+            pages = [(n, voted(r) if len(r) > 1 else r[0]) for n, r in readings.items()]
+        budget = read_sheets(pages, year, later=later, known=known)
+        budget.scanned = True
+        # An account that a book with text has too was not misread; these books do not list all their revenue in order.
+        budget.looked_twice = all(_account(x) in known.names for x in budget.misread_codes())
+        if not budget.problems():
+            break
+    if taken := [r.removeprefix(EXCHANGED) for r in budget.remarks if r.startswith(EXCHANGED)]:
+        budget.remarks = [r for r in budget.remarks if not r.startswith(EXCHANGED)]
+        budget.remarks.append(f"pages {', '.join(dict.fromkeys(taken))}: some amounts could not be made out in the scan, or do not show a change that the totals include; "
+                              "they are taken from the next year's book, which prints this budget too, and come to the totals printed here")
     return budget
 
 
