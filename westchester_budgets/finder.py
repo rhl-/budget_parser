@@ -9,6 +9,7 @@ from __future__ import annotations
 import hashlib
 import heapq
 import html
+import http.client
 import re
 import time
 import urllib.error
@@ -203,6 +204,8 @@ class Browser:
             if error.code in REFUSED:
                 raise Refused(f"HTTP {error.code}") from None
             raise
+        except http.client.HTTPException as error:  # an answer that breaks off, for example
+            raise OSError(f"broken answer: {error!r}") from None
         finally:
             self.last = time.monotonic()
 

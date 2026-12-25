@@ -1,3 +1,4 @@
+import http.client
 import http.server
 import threading
 
@@ -138,3 +139,12 @@ def test_follows_a_page_that_sends_readers_on():
                   "https://x.gov/cms/": "<a href='/cms/budgets'>Town Budget</a>", "https://x.gov/cms/budgets": button})
     documents, _ = finder.explore("https://x.gov/", site)
     assert [(d["text"], d["budget_year"], d["stage"]) for d in documents] == [("2027 adopted budget", "2027", "adopted")]
+
+
+def test_an_answer_that_breaks_off_is_a_failed_page(town, monkeypatch):
+    def cut(request, timeout):
+        raise http.client.IncompleteRead(b"half")
+
+    monkeypatch.setattr(finder.urllib.request, "urlopen", cut)
+    documents, report = finder.explore(town[0] + "/", finder.Browser(wait=0))
+    assert documents == [] and report["status"] == "failed"
