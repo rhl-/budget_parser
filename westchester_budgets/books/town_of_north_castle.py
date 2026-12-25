@@ -45,6 +45,7 @@ TOTAL = re.compile(r"^\W*Tota\S? ?(?P<what>Dept|Fund)\b ?(?P<code>[A-Z0-9]*)")
 DOLLARS, CENTS = re.compile(r"^\W*\$\W?(\d|[OoS]\W*$)"), re.compile(r"\d[.,]\d\d\W*$")  # what the amounts of the two kinds of report look like
 DISTRICT = re.compile(r"S[SWLMF]\d|S1B|[A-R]{1,2}")  # sewer, water, light, ambulance and fire districts, or one of the town's own funds
 KINDS = {"SEWER": "SS", "WATER": "SW", "STREET": "SL", "AMBULANCE": "SM", "FIRE": "SF"}
+WHOLE = re.compile(r"\(?\$?\d{1,3}(,\d{3})+(\.\d\d)?\)?")
 NEAR = 12  # a heading and its amounts end this close to the same place
 MOST_WAYS = 400  # of adding up a department or a fund that are kept
 SURE = 1  # what is changed more than this to reach a total is read again, for a closer look
@@ -75,8 +76,9 @@ def rows_of(page) -> list[list[tuple]]:
         out.append([])
         for x0, x1, text in row:
             before = out[-1][-1] if out[-1] else (0, 0, "")
-            if x0 - before[1] < 5 and re.fullmatch(r"\$\d{1,3}(,\d{3})*,?", before[2]) and re.fullmatch(r",?\d{3}(,\d{3})*", text):
-                out[-1][-1] = before[0], x1, f"{before[2].strip(',')},{text.strip(',')}"  # $27 421
+            whole = next((t for glue in ("", ",") if WHOLE.fullmatch(t := before[2] + glue + text)), None) if x0 - before[1] < 5 else None
+            if whole and not WHOLE.fullmatch(text):  # $27 421
+                out[-1][-1] = before[0], x1, whole
             else:
                 out[-1].append((x0, x1, text))
     return out
@@ -282,7 +284,8 @@ def cells(row: Row) -> list[tuple[int, Decimal]]:
         text = str(a)
         for m in re.finditer("4", text):
             one = Decimal(text[:m.start()] + "1" + text[m.end():])
-            out.setdefault(one, 2 if one in row.beside else 5)
+            if one in row.beside or row.kind == "line":  # a total must be what it seems, or it would prove nothing
+                out.setdefault(one, 2 if one in row.beside else 5)
     return sorted((cost, a) for a, cost in out.items())
 
 
@@ -375,27 +378,22 @@ class Side:
             plain = [[Way(cost, a, ()) for cost, a in cells(x)] or [Way(0, Decimal(0), ())] for x in lines]
             found = ways_to_reach(added(plain), total, numbered)[:MOST_WAYS] if total else []
             choices.append(found or [Way(0, sum((o[0].spent for o in plain), Decimal(0)), tuple(o[0] for o in plain), Decimal(-1))])
-        ways = added(choices)
-        self.reached = ways_to_reach(ways, self.last, numbered) if self.last else []
-        self.best = (self.reached or ways)[0]
-        self.balanced = True
-        self.other_total = False  # whether the other side adds up to the same, and to its own total
+        self.ways = added(choices)
+        self.reached = ways_to_reach(self.ways, self.last, numbered) if self.last else []
+        self.best = (self.reached or self.ways)[0]
+        self.balanced = False  # whether the other side is the same
 
     def agree(self, other: Side | None) -> None:
         """A fund takes in what it spends. Where the likeliest readings of the two sides differ, the likeliest that are the same are taken."""
         most = 2 * ROUNDING if self.numbered else 0
         if not other:
             return
-        self.other_total = bool(other.reached) and self.best.spent == other.best.spent
-        if abs(self.best.spent - other.best.spent) <= most:
-            return
-        both = [(a.cost + b.cost, n, m) for n, a in enumerate(self.reached) for m, b in enumerate(other.reached) if abs(a.spent - b.spent) <= most]
-        if both:
+        mine, others = self.reached or self.ways, other.reached or other.ways
+        both = [(a.cost + b.cost, n, m) for n, a in enumerate(mine) for m, b in enumerate(others) if abs(a.spent - b.spent) <= most]
+        self.balanced = other.balanced = bool(both) and bool(self.reached or other.reached)
+        if self.balanced:
             _, n, m = min(both)
-            self.reached, other.reached = self.reached[n:], other.reached[m:]
-            self.best, other.best = self.reached[0], other.reached[0]
-        else:
-            self.balanced = other.balanced = False
+            self.best, other.best = mine[n], others[m]
 
     def add_to(self, budget: MunicipalBudget) -> set[int]:
         """Adds the lines and the totals to the budget. Returns the pages that need a closer look."""
@@ -423,12 +421,13 @@ class Side:
         budget.lines += side
         if not side:
             return wrong
-        # A total of the fund that cannot be made out is no loss where the other side has the same amount, and its total.
-        proven = self.reached or self.other_total
-        printed = self.reached[0].printed if self.reached else self.best.spent if proven else self.last.amounts[0] if self.last and self.last.amounts else Decimal(-1)
+        # A total of the fund that cannot be made out is no loss where the other side reaches its own with the same amount.
+        # And two sides that differ must each be what most readings say.
+        proven = self.balanced or self.reached and self.best.cost <= SURE
+        printed = self.best.printed if self.reached and proven else self.best.spent if proven else self.last.amounts[0] if self.last and self.last.amounts else Decimal(-1)
         budget.totals.append(Total(self.last.page if self.last else side[-1].page, f"fund {self.rows[0].fund}, {self.rows[0].side}", printed, bool(proven), side[-1], side,
                                    printed - self.best.spent if proven else Decimal(0)))
-        if not self.reached or self.reached[0].cost > SURE + sum(w.cost for w in self.best.amounts):
+        if not self.reached or self.best.cost > SURE + sum(w.cost for w in self.best.amounts):
             wrong.add(budget.totals[-1].page)
         return wrong
 
