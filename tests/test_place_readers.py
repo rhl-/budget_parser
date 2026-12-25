@@ -1,0 +1,57 @@
+from collections import Counter
+from decimal import Decimal
+
+from westchester_budgets import books, change_books, school_books
+from westchester_budgets.school_pdf import Line, SchoolBudget, _mend
+
+
+def words(*cells):
+    return [(x1 - 5 * len(t), x1, t) for x1, t in cells]
+
+
+def page(*rows):
+    """Rows of (label, this budget, spent, next budget, change); None leaves a cell out."""
+    return [words((60 + 5 * len(label), label), *((x, t) for x, t in zip((300, 400, 500, 600, 700), figures) if t is not None))
+            for label, *figures in rows]
+
+
+ROWS = [(f"A101{n}.400 SUPPLIES", "900.00", f"{n}00.00", "5.00", f"{n + 1}00.00", "100.00") for n in range(1, 7)]
+
+
+def test_only_places_with_odd_books_have_a_reader():
+    assert books.reader_for("lakeland-central-school-district")
+    assert books.reader_for("village-of-nowhere") is None
+
+
+def test_the_printed_change_settles_a_figure_the_readings_disagree_on():
+    wrong = [("A1011.400 SUPPLIES", "900.00", "700.00", "5.00", "200.00", "100.00"), *ROWS[1:]]
+    book = change_books.read([[page(*wrong)], [page(*wrong)], [page(*ROWS)]])
+    assert (book.lines[0].before, book.lines[0].after) == (100, 200)
+    assert change_books.is_change_book([page(*ROWS)] * 5)
+
+
+def test_a_budget_that_cannot_be_read_follows_from_its_change():
+    seen = lambda amount: Counter([Decimal(amount)])
+    assert change_books._settle({0: seen(100), 2: seen(20)}, 0, 1, 2) == (100, 120, True)
+    assert change_books._settle({1: seen(120), 2: seen(20)}, 0, 1, 2) == (100, 120, True)
+
+
+def test_an_account_code_in_two_words_is_not_a_staff_count():
+    assert [w[2] for w in _mend(words((20, "A"), (60, "1010.400"), (200, "34.514")))] == ["A", "1010.400", "*"]
+
+
+def test_actual_spending_is_compared_with_the_st3_report():
+    filed = school_books.st3_functions([
+        {"beds_code": "660001030000", "year": "2025", "account": a, "amount": v}
+        for a, v in (("A1010.0", "30"), ("A1010.16", "10"), ("A1010.4", "20"), ("A9060.0", "70"), ("AT9999.0", "100"))])
+    assert filed == {"660001": {"2024-25": {"1010": 30, "9060": 70}}}
+    budget = SchoolBudget("2024-25", lines=[Line(1, "1010", "400", "", "", Decimal(32)), Line(1, "9060", "800", "", "", Decimal(170))])
+    result = school_books.against_st3(budget, filed["660001"]["2024-25"])
+    assert result["share_matching"] == 0.3 and result["off"] == {"9060": 100}
+
+
+def test_a_district_that_reports_no_budget_is_held_to_its_books_own_total():
+    budget = SchoolBudget("2025-26", lines=[Line(1, "1010", "400", "", "", Decimal(100))], stated=Decimal(100))
+    assert budget.problems(None) == []
+    budget.stated = Decimal(150)
+    assert "own total" in budget.problems(None)[0]

@@ -1,0 +1,30 @@
+"""Readers for single places, for budget books that the shared readers cannot make out.
+
+A place's module is named after the place, with underscores: `lakeland_central_school_district.py`. It holds
+only what is particular to that place's books and builds on the shared readers (school_pdf, five_columns,
+change_books, municipal_pdf). A place without a module goes through the shared readers alone.
+
+A school district's module defines
+
+    read(readings, year) -> dict[str, SchoolBudget]      budgets by school year: the book's own and the one before
+    actuals(readings, year) -> dict[str, SchoolBudget]   optional: what the book says was really spent, by school year
+
+where `readings` holds the pages of the book, as `school_pdf.load` gives them: once, or, for a scan, once for
+every way it was read. Actual spending is checked against the ST-3 reports the district files with the state.
+
+A city's, town's or village's module defines
+
+    read(path, year, scan) -> MunicipalBudget | None     scan: the copy of a scanned book that has text, or None
+
+and returns None for a book it does not know, which then goes to the shared readers.
+"""
+from __future__ import annotations
+
+import importlib
+import importlib.util
+
+
+def reader_for(place: str):
+    """The place's own module, or None."""
+    name = f"{__name__}.{place.replace('-', '_')}"
+    return importlib.import_module(name) if importlib.util.find_spec(name) else None

@@ -8,12 +8,13 @@ from __future__ import annotations
 
 import csv
 import hashlib
+import re
 import urllib.request
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
 
-from . import finder, five_columns, school_pdf
+from . import books, finder, five_columns, school_pdf
 
 RELEASE = "https://github.com/rhl-/budget_parser/releases/download/documents-school"
 
@@ -21,14 +22,17 @@ RELEASE = "https://github.com/rhl-/budget_parser/releases/download/documents-sch
 SCAN = "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"
 
 
-def fetch(books: list[dict], found: list[dict], fresh: Path, cache: Path) -> tuple[list[dict], list[dict]]:
+ST3_ROUNDING = 5  # dollars; books round every line
+
+
+def fetch(listed_books: list[dict], found: list[dict], fresh: Path, cache: Path) -> tuple[list[dict], list[dict]]:
     """Each book with the path of its PDF, and the rows to add to the list of documents.
 
     Books that are not in the release yet are saved in `fresh`, which the weekly job uploads.
     """
     listed = {(d["place"], d["url"]): d for d in found if d["result"] == "ok"}
     browser, out, added = finder.Browser(), [], []
-    for book in books:
+    for book in listed_books:
         row = listed.get((book["place"], book["url"]))
         path = next((f / row["file"] for f in (fresh, cache) if (f / row["file"]).exists()), None) if row else None
         if row and not path:
@@ -68,11 +72,40 @@ def reported_budgets(tax_cap: list[dict]) -> dict[tuple[str, str], dict[str, int
     return out
 
 
+def st3_functions(spending: list[dict]) -> dict[str, dict[str, dict[str, int]]]:
+    """Actual spending by function from the ST-3 reports: {district: {school year: {"2110": dollars}}}."""
+    out: dict[str, dict[str, dict[str, int]]] = {}
+    totals: dict[str, dict[str, dict[str, int]]] = {}
+    for r in spending:
+        if re.match(r"A[1-9]\d{3}\.", r["account"]):
+            end, function = int(r["year"]), r["account"][1:5]
+            kind = totals if r["account"].endswith(".0") else out
+            year = kind.setdefault(r["beds_code"][:6], {}).setdefault(f"{end - 1}-{end % 100:02}", {})
+            year[function] = year.get(function, 0) + int(r["amount"])
+    for district, years in totals.items():
+        for year, functions in years.items():
+            for function, amount in functions.items():  # a function without objects has only its total
+                out.setdefault(district, {}).setdefault(year, {}).setdefault(function, amount)
+    return out
+
+
 def year_before(year: str) -> str:
     return f"{int(year[:4]) - 1}-{year[2:4]}"
 
 
-def read(book: dict, reported: dict[str, dict[str, int]]) -> tuple[dict, dict]:
+def against_st3(budget: school_pdf.SchoolBudget, filed: dict[str, int]) -> dict:
+    """How a book's column of actual spending compares with the ST-3 report, function by function."""
+    sums: dict[str, int] = {}
+    for x in budget.lines:
+        sums[x.function] = sums.get(x.function, 0) + x.amount
+    book, state = sum(sums.values()), sum(filed.values())
+    off = {f: plain(sums.get(f, 0) - filed.get(f, 0)) for f in sums | filed if abs(sums.get(f, 0) - filed.get(f, 0)) > ST3_ROUNDING}
+    agree = sum(v for f, v in filed.items() if f not in off)
+    return {"book": plain(book), "st3": state, "share_matching": round(agree / state, 4) if state else 0,
+            "off": dict(sorted(off.items(), key=lambda kv: -abs(kv[1]))[:12])}
+
+
+def read(book: dict, reported: dict[str, dict[str, int]], st3: dict[str, dict[str, int]] | None = None) -> tuple[dict, dict]:
     """The report on one book; its lines, keyed by where they are printed: {(page, row): {year: Line}}; and its names for functions."""
     result = {"place": book["place"], "budget_year": book["budget_year"], "stage": book["stage"], "url": book["url"], "file": book["file"],
               "layout": "school-book", "verified": False, "total": None, "lines": 0, "errors": [], "notes": [], "off": []}
@@ -83,7 +116,9 @@ def read(book: dict, reported: dict[str, dict[str, int]]) -> tuple[dict, dict]:
     lines: dict[tuple[int, int], dict] = {}
     own = None
     wide = None
-    if five_columns.is_five_columns(pages):
+    place = books.reader_for(book["place"])
+    own_books = place.read(readings, book["budget_year"]) if place else {}
+    if not own_books and five_columns.is_five_columns(pages):
         wide = five_columns.read_scan(readings) if len(readings) > 1 else five_columns.read(pages)
     if len(readings) > 1:
         result["notes"].append(SCAN)
@@ -92,7 +127,7 @@ def read(book: dict, reported: dict[str, dict[str, int]]) -> tuple[dict, dict]:
         # The later report comes first: a budget can change between the first report and the vote.
         budget = None
         for amount in [filed[k] for k in sorted(filed, reverse=True)] or [None]:
-            budget = wide.budget(year, book["budget_year"]) if wide else school_pdf.read(pages, year, amount, own)
+            budget = own_books.get(year) or (wide.budget(year, book["budget_year"]) if wide else school_pdf.read(pages, year, amount, own))
             if not budget.problems(amount):
                 break
         result["errors"] += [f"{year}: {p}" for p in budget.problems(amount)]
@@ -104,6 +139,8 @@ def read(book: dict, reported: dict[str, dict[str, int]]) -> tuple[dict, dict]:
         result["notes"] += [f"{year}: {n}" for n in budget.notes()]
         for x in budget.lines:
             lines.setdefault((x.page, x.row), {})[year] = x
+    if place and hasattr(place, "actuals"):
+        result["st3"] = {year: against_st3(spent, st3[year]) for year, spent in place.actuals(readings, book["budget_year"]).items() if (st3 or {}).get(year)}
     names = own.names if any(x.object for x in own.lines) else {}  # a book without objects prints line names, not function names
     return {**result, "verified": not result["errors"]}, {"lines": lines, "names": names}
 
