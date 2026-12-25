@@ -24,8 +24,8 @@ USER_AGENT = "westchester-budgets/0.1 (+https://github.com/rhl-/budget_parser)"
 WAIT = 1.0
 MAX_PAGES = 40
 MAX_SECONDS = 420
-MAX_BYTES = 60_000_000
-MAX_DOCUMENTS = 30
+MAX_BYTES = 100_000_000
+MAX_DOCUMENTS = 120
 REFUSED = {401, 403, 406, 429, 451, 503}
 
 BUDGET = re.compile(r"budget", re.I)
@@ -218,6 +218,12 @@ def wants_budget(text: str, link: str, on_page: bool, heading: str) -> bool:
                                         and stage(f"{text} {link}") != "unlabeled")
 
 
+def page_of_one_budget(url: str) -> str:
+    """The words of an address such as /537/Adopted-Budget-for-Fiscal-Year-2026-2027. Every file on that page is part of that budget."""
+    words = urllib.parse.unquote(urllib.parse.urlsplit(url).path.rstrip("/").split("/")[-1])
+    return re.sub(r"[-_ ]+", " ", words) if stage(re.sub(r"[-_]+", " ", words)) == "adopted" and names_budget("", url) and budget_year(words) else ""
+
+
 def describe_budget(text: str, link: str, heading: str) -> dict:
     name = link.split("/")[-1]
     return {
@@ -266,9 +272,12 @@ def explore(home: str, browser: Browser, start: str | None = None, max_pages=MAX
         if kind != "text/html" or site_of(final) not in sites:
             continue
         on_page = bool(subject.page.search(f"{final} {url}"))
+        whole = page_of_one_budget(final) if subject is BUDGETS else ""
         for link, text, heading in read_links(final, body.decode("utf-8", "replace")):
             if subject.document.search(link):
-                if subject.wants(text, link, on_page, heading):
+                if whole and names_budget(f"budget {text}", link) and not budget_year(text, link):
+                    documents[link] = {"url": link, "text": text[:200], "page": final, **subject.describe(text, link, whole)}
+                elif subject.wants(text, link, on_page, heading):
                     documents.setdefault(link, {"url": link, "text": text[:200], "page": final, **subject.describe(text, link, heading)})
             elif link not in seen and site_of(link) in sites and not SKIP_PAGE.search(link):
                 bonus = 3 if on_page else 0

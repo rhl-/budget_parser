@@ -113,6 +113,7 @@ class Line:
     heading: str
     side: str = ""
     group: str = ""  # what the line pays for, where the reader knows it
+    file: str = ""  # the file it is from, where a year's budget is spread over several
 
 
 @dataclass
@@ -144,6 +145,8 @@ class MunicipalBudget:
     looked_twice: bool = False  # a scan whose odd pages were read again, so an odd code that is left is printed that way
     columns: Counter = field(default_factory=Counter)
     detail: str = ""  # "department" for a book that does not list the accounts of every department
+    remarks: list[str] = field(default_factory=list)  # what a reader of the page should know about this book
+    earlier: list[MunicipalBudget] = field(default_factory=list)  # budgets of the years before that the book prints too
 
     def misprints(self) -> list[Total]:
         """Subtotals the book itself has wrong: their lines are part of a later total that does match."""
@@ -868,5 +871,5 @@ def table(budget: MunicipalBudget):
     return pl.DataFrame([{
         "side": x.side, "fund": x.fund, "function": x.function, "object": x.object,
         "department": tidy(budget.names.get(x.function, "")), "description": tidy(re.sub(r"^(- |[RE] )", "", re.sub(FLAGS, "", x.description) if budget.style == "numbered-funds" else x.description)),
-        "amount": float(x.amount), "page": x.page, **({"group": x.group} if x.group else {}),
+        "amount": float(x.amount), "page": x.page, **({"group": x.group} if x.group else {}), **({"file": x.file} if x.file else {}),
     } for x in budget.lines], infer_schema_length=None)

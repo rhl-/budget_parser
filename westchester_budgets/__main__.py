@@ -186,9 +186,10 @@ def _read_municipal(job) -> dict:
             else:
                 budget = municipal_pdf.read(path, row["budget_year"])
             if budget and own and not budget.problems():
-                pass
+                earlier = [b for b in budget.earlier if not b.problems()]
             elif scan and (budget is None or budget.problems() or len(budget.lines) < MINIMUM_LINES):
-                budget = municipal_pdf.read_scan(path, scan, row["budget_year"])
+                # The place's own reading stays when the shared one finds nothing: a fund that is wrong can still be left out.
+                budget = municipal_pdf.read_scan(path, scan, row["budget_year"]) or (budget if own else None)
             else:
                 scan = None  # the pages that matter have text of their own
     except Exception as error:  # one odd PDF must not stop the others
@@ -213,10 +214,11 @@ def _read_municipal(job) -> dict:
               for t in budget.misprints()]
     notes += [f"page {t.page}: {t.label}: the book prints these lines twice; counted once" for t in budget.repeated]
     notes += [f"fund {fund} is left out, because its lines could not be matched to its totals ({'; '.join(why[:3])})" for fund, why in left_out.items()]
-    if scan:
+    if scan or getattr(budget, "scanned", False):
         notes.append("this book is a scan; a program turned its pages into text, and the lines were then checked against its totals")
     notes += [f"page {x.page}: account {x.fund}{x.function} {x.object} is out of order, but every reading of the scan gave the same code"
               for x in (budget.misread_codes() if isinstance(budget, municipal_pdf.MunicipalBudget) else [])]
+    notes += getattr(budget, "remarks", [])
     if budget.tentative:
         notes.append(f"{budget.tentative} pages of this book are still marked \"Tentative Budget\", though its amounts are headed as adopted")
     if budget.preliminary:
@@ -224,7 +226,7 @@ def _read_municipal(job) -> dict:
     if budget.skipped:
         notes.append(f"pages {', '.join(map(str, budget.skipped))}: accounts listed without a column headed as adopted for this year; not read")
     return {**result, "layout": budget.style, "verified": not problems, "lines": len(budget.lines),
-            "totals": len(budget.totals), "problems": problems[:5], "problem_count": len(problems),
+            "totals": len(budget.totals), "detail": getattr(budget, "detail", ""), "problems": problems[:5], "problem_count": len(problems),
             "notes": notes, "tables": {} if problems else {b.year: municipal_pdf.table(b) for b in (budget, *earlier)}}
 
 
@@ -260,7 +262,9 @@ def municipal(args) -> int:
         for year, lines in result.pop("tables", {}).items():
             own = year == result["budget_year"]  # a year's own book comes before what the next one prints for it
             for side in lines["side"].unique():
-                part = lines.filter(pl.col("side") == side).with_columns(file=pl.lit(result["file"]))
+                part = lines.filter(pl.col("side") == side)
+                if "file" not in part.columns:  # otherwise the reader has put a year together from several files
+                    part = part.with_columns(file=pl.lit(result["file"]))
                 key = (result["place"], year, side)
                 if key not in best or (own, part.height) > (best[key][0], best[key][1].height):
                     best[key] = own, part
