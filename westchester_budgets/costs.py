@@ -25,7 +25,7 @@ def buys(account: str) -> str:
         return "debt"
     if number >= 9900:
         return "transfers"
-    if object_[:2] in ("12", "13", "14", "15", "16"):
+    if object_.startswith("1"):  # every object from 100 to 199 is pay, among them the 10 and 11 of young children's teachers
         return "pay"
     if 5500 <= number < 5600:
         return "busing"
