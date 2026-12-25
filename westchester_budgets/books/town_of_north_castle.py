@@ -1,0 +1,425 @@
+"""The Town of North Castle's budget books, all scans, with reports of two accounting programs. Both name every fund.
+
+Since 2024 an account is a long number, and the adopted amounts are the last column of a year's amounts:
+
+    TOWN BOARD (1010)
+    A00-1010-0110-0000-0000  SALARIES           $72,544  $72,544  $72,544  $64,174  $72,544  $72,544  $72,544
+                             Total:             $87,555  $88,896  $87,862  $80,288  $89,016  $89,016  $89,020
+
+Up to 2023 accounts have only a name, and money coming in is totaled as a negative amount:
+
+    Dept 7110      PARKS
+    WORKERS COMPENSATION....   29,105.75  23,121.67  16,864.28  18,880.16  24,236.16  22,485.03  22,485.03  22,485.03  -7.23%
+    Total Dept 7110
+     PARKS
+                              875,081.24  ...
+
+Every department and both sides of every fund have a total, and a fund takes in what it spends. Pages that do not add up
+are read again in other ways, so that a row has a few possible amounts. In this type a 1 often comes out as a 4 in every
+reading, so a 4 may also be a 1. The amounts that reach the total of the department and the total of the fund are taken,
+with as little change as possible to what most readings say.
+"""
+from __future__ import annotations
+
+import copy
+import re
+from collections import Counter
+from dataclasses import dataclass, field
+from decimal import Decimal
+from difflib import SequenceMatcher
+from pathlib import Path
+
+import pymupdf
+
+from .. import scans
+from ..municipal_pdf import GROUPED, OTHER_REVENUE, ROUNDING, Line, MunicipalBudget, Total, _straighten, parse_amount
+
+FIGURES = r"((?:[\dOoQCDIl] ?){4})"
+NUMBER = re.compile(rf"^[^\w$]?([\w$./]{{1,5}}) ?- ?{FIGURES}- ?{FIGURES}- ?{FIGURES}- ?[\dOoQCDIl ]{{3,5}}(?:\W+|$)(.*)$")
+SECTION = re.compile(r"^(?P<fund>[A-Z].*\S) ?- ?(?P<side>Rev|Exp)\w*\W*$")
+FUND_TOTAL = re.compile(r"\b(Revenue|Expenditur\w*)\W*$")
+HEADING = re.compile(r"^(?P<name>[A-Z].*?) *\((?P<function>\d{4})\)$")
+FUND = re.compile(r"^Fund (?P<code>[A-Z][A-Z0-9]{0,2}) (?P<name>\S.*)$")
+DEPARTMENT = re.compile(r"^Dept (?P<function>\d{4})\b ?(?P<name>.*)$")
+TOTAL = re.compile(r"^Total (?P<what>Dept|Fund) (?P<code>[A-Z0-9]+)\b")
+PERCENT = re.compile(r"^-?[\d,.]*%\W?$|^\*+$")
+NEAR = 12  # a heading and its amounts end this close to the same place
+MOST_WAYS = 400  # of adding up a department or a fund that are kept
+SURE = 1  # what is changed more than this to reach a total is read again, for a closer look
+BENEFITS = re.compile(r"RETIREMENT|SOCIAL SECURITY|MTA TAX|WORKERS COMP|(HEALTH|DISABILITY) INS|DENTAL|UNEMPLOYMENT|MEDICARE|LIFE INS")
+SAVINGS = "Savings from earlier years"
+SOURCES = (  # the older books give revenue no codes, so its name decides on the site's own group
+    (r"FUND BALANCE", SAVINGS), (r"^PROPERTY TAX|^REAL PROPERTY TAX", "Property tax"),
+    (r"LIEU OF TAX|TAX PENALT|SPEC.*ASSESS", "Other property charges"), (r"^SALES TAX|HOTEL", "Sales and use taxes"),
+    (r"FRANCHISE", "Other taxes"), (r"STATE AID|MORTGAGE TAX|PER CAPITA", "State aid"), (r"FEDERAL AID", "Federal aid"),
+    (r"INTERFUND|TRANSFER", "Transfers from other funds"), (r"INTEREST EARN|RENTAL|LEASE|SALE OF|SALES$|FINES|RECOVER|REFUND|DONATION|UNCLASS|MISC|GIFT|AIM", OTHER_REVENUE),
+    (r"FEE|PERMIT|LICEN|CHARGE|METER|WATER|REC |CONCESSION|INSPECTION|REIMBURSE|REPAYMENT|PENALT|SERVICE", "Fees and charges"))
+
+
+def text_of(row) -> str:
+    return " ".join(w[2] for w in row)
+
+
+def rows_of(page) -> list[list[tuple]]:
+    """The page's words as (x0, x1, text), straightened up and grouped into printed rows."""
+    rows, height = [], None
+    for y, x0, x1, text in sorted(_straighten([((w[1] + w[3]) / 2, w[0], w[2], w[4]) for w in page.get_text("words")])):
+        if height is None or y - height >= 4:
+            rows.append([])
+            height = y
+        rows[-1].append((x0, x1, text))
+    out = []
+    for row in map(sorted, rows):
+        out.append([])
+        for x0, x1, text in row:
+            before = out[-1][-1] if out[-1] else (0, 0, "")
+            if x0 - before[1] < 5 and re.fullmatch(r"\$\d{1,3}(,\d{3})*,?", before[2]) and re.fullmatch(r",?\d{3}(,\d{3})*", text):
+                out[-1][-1] = before[0], x1, f"{before[2].strip(',')},{text.strip(',')}"  # $27 421
+            else:
+                out[-1].append((x0, x1, text))
+    return out
+
+
+def money(text: str) -> Decimal | None:
+    """An amount, with the marks text recognition adds taken off. Only signs and stray marks are mended, never a digit."""
+    text = re.sub(r"^[^\w$(-]+|[^\w)]+$", "", text)
+    if ("(" in text) != (")" in text):
+        text = f"({text.strip('()')})"  # one of the two was too faint to see
+    if re.fullmatch(r"\$?[$S]?[Oo0]", text):  # $0, in which the sign and the figure often come out as letters
+        return Decimal(0)
+    text = re.sub(r"^(\(?-?)S(?=\d)", r"\1$", text)
+    if m := GROUPED.fullmatch(text):
+        text = m[1] + m[2].replace(".", ",") + m[3]
+    return parse_amount(text)
+
+
+def with_signs(rows: list[list[tuple]]) -> list[list[tuple]]:
+    """In a report that prints a dollar sign on every amount, the first figure of one without it is the sign, misread."""
+    return [[(x0, x1, re.sub(r"^([-(]?)[58](?=\d[\d,.]*\)?$)", r"\1$", t) if i > 1 else t) for i, (x0, x1, t) in enumerate(r)] for r in rows]
+
+
+def split(row) -> tuple[str, list[tuple[float, Decimal]]]:
+    """The words of a row, and the amounts after them by their right edge."""
+    cut = len(row)
+    while cut and (PERCENT.match(row[cut - 1][2]) or money(row[cut - 1][2]) is not None or not re.search(r"\w", row[cut - 1][2])):
+        cut -= 1
+    return text_of(row[:cut]).strip(), [(x1, a) for _, x1, t in row[cut:] if (a := money(t)) is not None]
+
+
+def _figures(text: str) -> str:
+    return text.replace(" ", "").translate(str.maketrans("OoQCDIl", "0000011"))
+
+
+@dataclass
+class Row:
+    """A row of a report that matters: a line, or the total of a department or of one side of a fund."""
+    page: int
+    kind: str  # line, department or fund
+    fund: str
+    side: str
+    function: str
+    object: str
+    label: str
+    amounts: list[Decimal]  # what the readings of the page say, the usual one first; none where the amount is missing
+    beside: list[Decimal] = field(default_factory=list)  # what the column to the left says, which is often the same
+    codes: list[str] = field(default_factory=list)  # what the readings say the code of the account is, the usual one first
+
+
+def adopted_edge(rows, year: str) -> float | None:
+    """Where the amounts of the adopted column end. The last column of a year's amounts is the adopted one.
+
+    One year's report heads it "Request", and says at the top of the page that these are the adopted amounts.
+    """
+    top = next((r for r in rows if text_of(r).startswith("Ledger")), None)
+    if top is None:
+        return None
+    pairs = [(b[1], b[2]) for a, b in zip(top, top[1:]) if a[2] == year]
+    if not pairs:
+        return None
+    edge, called = pairs[-1]
+    marked = any(w[2] == "Adopted" for r in rows[:4] for w in r)
+    return edge if re.match(r"Ad", called) or re.match(r"Re.uest", called) and marked else None
+
+
+def fund_of(codes: list[str]) -> str:
+    """The fund of a page, on which every account is in the same one. The general fund is printed as A00, the highway fund as DA0."""
+    code = Counter(re.sub(r"\W", "", c.replace("$", "S").replace("Q", "0")) for c in codes).most_common(1)[0][0]
+    return re.sub(r"(?<=[A-Z])[0O]+$", "", code)
+
+
+class Page:
+    """What one reading of a page says: its rows, and the names of its departments."""
+
+    def __init__(self, number: int, rows: list[list[tuple]], year: str):
+        self.number, self.year = number, year
+        self.rows: list[Row] = []
+        self.names: dict[str, str] = {}
+        self.edge: float | None = None
+        self.style = ""
+        self.heading = ""  # the department whose total is still to come at the end of the page
+        texts = [text_of(r) for r in rows]
+        front = " ".join(texts[:9])
+        if any(map(SECTION.match, texts[:12])) and any(map(NUMBER.match, texts)) or re.search(r"Line Item Report", front):
+            self.style = "line-item-report"
+            self._numbered(with_signs(rows), texts)
+        elif re.search(r"Account Table: ?(REV|EXP)", front):
+            self.style = "publication"
+            self._named(rows, texts)
+
+    def _add(self, kind: str, fund: str, side: str, function: str, object_: str, label: str, amounts: list[tuple[float, Decimal]]) -> None:
+        here = [a for x, a in amounts if self.edge and abs(x - self.edge) < NEAR]
+        if side == "revenue" and kind != "line":
+            here = [abs(a) for a in here]  # the older reports total money coming in as a negative amount
+        left = [a for x, a in amounts if self.edge and x < self.edge - NEAR][-1:]
+        self.rows.append(Row(self.number, kind, fund, side, function, object_, label, here if len(here) == 1 else [], [abs(a) for a in left] if side == "revenue" and kind != "line" else left))
+
+    def _numbered(self, rows, texts) -> None:
+        """The reports with long account numbers, for 2024 and later."""
+        title = next(filter(None, map(SECTION.match, texts[:12])), None)
+        accounts = [m[1] for t in texts if (m := NUMBER.match(t))]
+        side = "revenue" if title and title["side"] == "Rev" else "expense" if title else ""
+        fund = fund_of(accounts) if accounts else ""
+        self.edge = adopted_edge(rows, self.year)
+        for row in rows:
+            label, amounts = split(row)
+            if m := NUMBER.match(label):
+                function, object_, part = map(_figures, m.group(2, 3, 4))
+                object_ += "." + part if part != "0000" else ""
+                account = ("", object_) if side == "revenue" else (function, object_)
+                self._add("line", fund, side, *account, m[5].strip(" ."), amounts)
+            elif m := HEADING.match(text_of(row)):
+                self.heading = m["function"]
+                self.names[self.heading] = m["name"]
+            elif amounts and (re.fullmatch(r"\W*Total\W*", label) or FUND_TOTAL.search(label)):
+                self._add("fund" if FUND_TOTAL.search(label) else "department", fund, side, self.heading, "", label, amounts)
+                self.heading = ""
+
+    def _named(self, rows, texts) -> None:
+        """The reports up to 2023, in which accounts have only a name. Every page repeats the fund and the department."""
+        front = " ".join(texts[:9])
+        side = "revenue" if re.search(r"Account Table: ?REV", front) else "expense"
+        top = next((i for i, t in enumerate(texts) if t.startswith("Description")), 9)
+        if f"Fiscal Year: {self.year}" in front:
+            self.edge = next((w[1] for r in rows[:top + 1] for w in r if w[2] == "ADOPTED"), None)
+        fund, function, waiting, last = "", "", None, None
+        for row, whole in zip(rows[top + 1:], texts[top + 1:]):
+            label, amounts = split(row)
+            if m := FUND.match(whole):
+                fund, function, waiting, last = m["code"], "", None, None
+            elif m := DEPARTMENT.match(whole):
+                function, waiting, last = m["function"], None, None
+                self.names[function] = m["name"]
+            elif m := TOTAL.match(label):
+                waiting, last = ("fund" if m["what"] == "Fund" else "department", m[0]), None
+            elif not amounts:
+                if last and not waiting:
+                    last.label, last = f"{last.label} {label}", None  # a long name goes on in the next row
+            elif waiting or not label:  # a page that begins with a total repeats only the headings above it
+                self._add(*(waiting[:1] if waiting else ("department" if function else "fund",)), fund, side, function, "", waiting[1] if waiting else "Total", amounts)
+                waiting = None
+            else:
+                self._add("line", fund, side, function, "", label, amounts)
+                last = self.rows[-1]
+
+
+def merged(readings: list[Page]) -> Page:
+    """The page as the reading that made out the most of it has it, with the amounts and codes of the others beside its own."""
+    best = max(readings, key=lambda p: sum(bool(x.amounts) for x in p.rows))
+    same = [[x] for x in best.rows]
+    for other in readings:
+        if other is not best:
+            blocks = SequenceMatcher(None, *([(x.kind, x.object, re.sub(r"[^A-Z]", "", x.label)[:5] if x.kind == "line" else "") for x in p.rows] for p in (best, other)), autojunk=False)
+            for _, a, end, b, other_end in blocks.get_opcodes():
+                if end - a == other_end - b:  # the same rows, even where a name was read differently
+                    for i in range(end - a):
+                        if best.rows[a + i].kind == other.rows[b + i].kind:
+                            same[a + i].append(other.rows[b + i])
+
+    def usual(values) -> list:
+        return [v for v, _ in Counter(v for v in values if v).most_common()] or [""]
+
+    out = copy.copy(best)
+    fund, side = (usual(getattr(p.rows[0], name) for p in readings if p.rows)[0] for name in ("fund", "side"))
+    one = best.style == "line-item-report"  # the other reports can start a new fund in the middle of a page
+    out.rows = [Row(x.page, x.kind, fund if one else usual(o.fund for o in rows)[0], side, *(usual(getattr(o, name) for o in rows)[0] for name in ("function", "object")),
+                    x.label, [a for a, _ in Counter(a for o in rows for a in o.amounts).most_common()],
+                    [a for o in rows for a in o.beside], usual(o.object for o in rows)) for x, rows in zip(best.rows, same)]
+    for before, x, after in zip(out.rows, out.rows[1:], out.rows[2:]):  # accounts are in the order of their codes
+        if before.function == x.function == after.function and before.object <= after.object and not before.object <= x.object <= after.object:
+            x.object = next((c for c in x.codes if before.object <= c <= after.object), x.object)
+    return out
+
+
+def cells(row: Row) -> list[tuple[int, Decimal]]:
+    """The amounts a row can have, each with how far it is from what most readings say."""
+    out = {a: int(n > 0) for n, a in enumerate(row.amounts)}
+    for a in row.amounts:
+        text = str(a)
+        for m in re.finditer("4", text):
+            one = Decimal(text[:m.start()] + "1" + text[m.end():])
+            out.setdefault(one, 2 if one in row.beside else 5)
+    return sorted((cost, a) for a, cost in out.items())
+
+
+@dataclass
+class Way:
+    """One way to read some rows: what it changes, what the rows then add up to, and the amount of each."""
+    cost: int
+    spent: Decimal
+    amounts: tuple
+    printed: Decimal = Decimal(0)
+
+
+def ways_to_reach(ways: list[Way], total: Row, rounded: bool) -> list[Way]:
+    """The ways that reach a total, the one that changes the least first. A report in whole dollars rounds each total by itself, so it can be a dollar or two off."""
+    out = [Way(w.cost + cost + int(3 * abs(printed - w.spent)), w.spent, w.amounts, printed) for w in ways for cost, printed in cells(total)
+           if abs(printed - w.spent) <= (ROUNDING if rounded else 0)]
+    return sorted(out, key=lambda w: w.cost)
+
+
+def added(choices: list[list[Way]]) -> list[Way]:
+    """Every way to add up one choice for each row or department, but only the cheapest for each sum, and not the far-fetched ones."""
+    ways = [Way(0, Decimal(0), ())]
+    for options in choices:
+        best: dict[Decimal, Way] = {}
+        for w in ways:
+            for o in options:
+                spent, cost = w.spent + o.spent, w.cost + o.cost
+                if spent not in best or cost < best[spent].cost:
+                    best[spent] = Way(cost, spent, (*w.amounts, o))
+        ways = sorted(best.values(), key=lambda w: w.cost)[:MOST_WAYS]
+    return ways
+
+
+def add_up(pages: list[Page], year: str) -> tuple[MunicipalBudget, set[int]]:
+    """The budget, and the pages on which something is wrong."""
+    budget = MunicipalBudget(next(p.style for p in pages if p.style), year, scanned=True)
+    names = Counter((function, name) for page in pages for function, name in page.names.items())
+    for (function, name), _ in names.most_common():
+        budget.names.setdefault(function, name)
+    for page in pages:
+        if page.style and not page.edge:
+            budget.skipped.append(page.number)
+
+    sides: list[list[Row]] = []  # the rows of one side of one fund
+    for before, page in zip(pages, pages[1:]):  # a department that runs on has its number on the page before
+        if (first := next((x for x in page.rows if x.kind == "department"), None)) and not first.function:
+            first.function = before.heading
+    for x in (x for page in pages for x in page.rows):
+        before = sides[-1][-1] if sides else None
+        if before and not x.fund and x.side == before.side:
+            x.fund = before.fund  # a page with nothing but totals names no account
+        if not before or (x.fund, x.side) != (before.fund, before.side):
+            sides.append([])
+        sides[-1].append(x)
+    wrong = set().union(*(_add_side(budget, rows) for rows in sides))
+
+    for total in [t for t in budget.totals if not t.matches and t.amount == -1 and t.label.startswith("fund")]:  # one that could not be made out, but the other side of the fund must be the same
+        first = total.lines[0]
+        spent = sum(x.amount for x in total.lines)
+        if any(t.matches and t.lines and t.lines[0].fund == first.fund and t.lines[0].side != first.side and abs(t.amount - spent) <= ROUNDING
+               for t in budget.totals if t.label.startswith("fund")):
+            budget.totals.remove(total)
+    return budget, wrong | {x.page for x in budget.misread_codes()}
+
+
+def _add_side(budget: MunicipalBudget, rows: list[Row]) -> set[int]:
+    """Adds one side of a fund to the budget. Returns the pages on which something is wrong."""
+    wrong: set[int] = set()
+    numbered = budget.style == "line-item-report"
+    departments: list[tuple[list[Row], Row | None]] = []
+    block: list[Row] = []
+    for x in rows:
+        if x.kind == "line":
+            block.append(x)
+        elif x.kind == "department" or block:
+            departments.append((block, x if x.kind == "department" else None))
+            block = []
+    if block:
+        departments.append((block, None))
+    last = next((x for x in reversed(rows) if x.kind == "fund"), None)
+
+    choices = []
+    for lines, total in departments:
+        # A row without an amount has blank cells, if the total is reached without it.
+        plain = [[Way(cost, a, ()) for cost, a in cells(x)] or [Way(0, Decimal(0), ())] for x in lines]
+        found = ways_to_reach(added(plain), total, numbered)[:MOST_WAYS] if total else []
+        choices.append(found or [Way(0, sum((o[0].spent for o in plain), Decimal(0)), tuple(o[0] for o in plain), Decimal(-1))])
+        if not found or found[0].cost > SURE:
+            wrong |= {x.page for x in lines} | ({total.page} if total else set())
+    ways = added(choices)
+    reached = ways_to_reach(ways, last, numbered) if last else []
+    best = (reached or ways)[0]
+
+    side = []
+    for (lines, total), way in zip(departments, best.amounts):
+        function = Counter(x.function for x in (*([total] if total else []), *lines) if x.function).most_common(1)
+        made = []
+        for x, cell in zip(lines, way.amounts):
+            if not x.amounts:
+                (budget.blank if way.printed >= 0 else budget.unread).append((x.page, f"{x.function} {x.object} {x.label}"))
+                continue
+            account = (x.object[:4], x.object[5:]) if x.side == "revenue" and numbered else (function[0][0] if x.side == "expense" and function else "", x.object)
+            made.append(Line(x.page, x.fund, *account, _name(x.label), cell.spent, "", x.side, "" if numbered else _group(x)))
+        side += made
+        if not total:
+            budget.uncovered += [x for x in made if x.amount]
+            continue
+        spent = sum((x.amount for x in made), Decimal(0))
+        right = way.printed >= 0 or way.spent < 0
+        budget.totals.append(Total(total.page, f"department {function[0][0] if function else ''} of {total.fund}", way.printed if right else total.amounts[0] if total.amounts else Decimal(-1),
+                                   right, made[-1] if made else None, made, way.printed - spent if right else Decimal(0)))
+    budget.lines += side
+    if side:
+        name = f"fund {rows[0].fund}, {rows[0].side}"
+        amount = reached[0].printed if reached else last.amounts[0] if last and last.amounts else Decimal(-1)
+        budget.totals.append(Total(last.page if last else side[-1].page, name, amount, bool(reached), side[-1], side, amount - best.spent if reached else Decimal(0)))
+        if not reached or reached[0].cost > SURE + sum(w.cost for w in best.amounts):
+            wrong.add(budget.totals[-1].page)
+    return wrong
+
+
+def _name(text: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"\.{2,}", " ", text)).strip(" .:|-_")
+
+
+def _group(row: Row) -> str:
+    """What a line without a code is for, in the site's own groups, by its name."""
+    if row.side == "expense":
+        return "Employee benefits" if BENEFITS.search(row.label) else ""
+    return next((g for pattern, g in SOURCES if re.search(pattern, row.label)), OTHER_REVENUE)
+
+
+def again(path: Path, scan: Path, numbers: set[int], dpi: int, wipe_rules: bool) -> dict[int, list[list[tuple]]]:
+    """The rows of some pages in another way of reading them, which is kept in a file beside the scan's copy."""
+    kept = scan.with_name(f"{scan.stem}.{dpi}{'' if wipe_rules else '-ruled'}-pages.pdf")
+    with pymupdf.open(kept) if kept.exists() else pymupdf.open() as book:
+        have = [int(n) for n in (book.metadata.get("keywords") or "").split()]
+        if missing := sorted(numbers - set(have)):
+            for n in missing:
+                with pymupdf.open(stream=scans._read_page((path, n - 1), dpi, wipe_rules), filetype="pdf") as page:
+                    book.insert_pdf(page)
+            have += missing
+            book.set_metadata({"producer": scans.PRODUCER, "keywords": " ".join(map(str, have))})
+            partial = kept.with_suffix(".part")
+            book.save(partial, garbage=3, deflate=True)
+            partial.replace(kept)
+    with pymupdf.open(kept) as book:
+        return {n: rows_of(page) for n, page in zip(have, book) if n in numbers}
+
+
+def read(path, year: str, scan=None) -> MunicipalBudget | None:
+    if scan is None:
+        return None
+    with pymupdf.open(scan) as doc:
+        readings = {n: [Page(n, rows_of(p), year)] for n, p in enumerate(doc, 1)}
+    if sum(bool(r[0].style) for r in readings.values()) < 20:
+        return None
+    for way in (None, *scans.SECOND):
+        if way:
+            for n, rows in again(Path(path), Path(scan), wrong, *way).items():
+                readings[n].append(Page(n, rows, year))
+        budget, wrong = add_up([merged(r) for r in readings.values()], year)
+        if not wrong:
+            break
+    return budget
