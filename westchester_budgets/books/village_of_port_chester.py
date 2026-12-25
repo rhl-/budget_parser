@@ -1,10 +1,11 @@
 """The Village of Port Chester's budget books, from three programs.
 
-2012 to 2020   a spreadsheet: a page for each department, whose lines carry only an object, "403 - EDUCATION & TRAINING"; 2012 and 2013 are scans
+2014 to 2020   a spreadsheet: a page for each department, whose lines carry only an object, "403 - EDUCATION & TRAINING"
 2021 to 2024   scanned reports of the accounting program that the Village of Ossining used too
 2025 on        tables from a newer accounting program, with an account number such as A -1010-0403- before each line
 
 Every book also lists the salary of each position, which repeats the lines for pay, so those pages are left out.
+The books of 2012 and 2013 are scans of the spreadsheet in which 1 is often read as 4, in totals too, so they are not read.
 """
 from __future__ import annotations
 
@@ -25,10 +26,9 @@ SHEET_FUNDS = {"GENERAL": "001", "SEWER": "002"}  # as the headings of the same 
 CODE = re.compile(r"^(?P<code>\d{4}|\d\.?\d\d)(?: ?- ?(?=[A-Z0-9])| (?=[A-Z]))(?P<name>.*)$")  # one book has 1.97 for 197
 YEARS = re.compile(r"\bFY (?:20)?\d\d-\d\d\b")
 NEAR = 25  # points an amount may stand from the right edge of its heading
-LAST_HEADING = re.compile(r"% I ?\(D\)|^GENERAL FUND ?- ?001 .*ADOPTED$|^SEWER .*FUND ?- ?002.* ADOPTED$")
+LAST_HEADING = re.compile(r"% I ?\(D\)|^SEWER .*FUND ?- ?002.* ADOPTED$")
 
 
-MOST_PAGES_AGAIN = 40  # the scans of 2012 and 2013 have a page for each department, and 1 is often read as 4
 REPORT = re.compile(r"\bBUD4050\b")
 SCANNED_CODE = re.compile(r"(\d{3})[., ]{1,2}(\d{4})[., ]{1,2}(\d{4})")  # its points can be read as commas, or not at all
 REVENUE = "000"  # the reports list a fund's revenue under a department numbered as the fund, 0001 for 001
@@ -81,7 +81,7 @@ def read_sheets(pages: list[tuple[int, list, re.Match]], year: str) -> Municipal
         fund, side = SHEET_FUNDS[title["fund"]], "revenue" if title["side"] == "REVENUES" else "expense"
         first = next((i for i, r in enumerate(rows) if LAST_HEADING.search(_text(r))), -1) + 1
         if first:
-            column = adopted_edge(rows[:first], year) or column  # a scan can garble a heading, which stands at the same place on every page
+            column = adopted_edge(rows[:first], year)
         if column is None:
             budget.skipped.append(number)
             continue
@@ -156,11 +156,10 @@ def read_copy(copy, year: str) -> MunicipalBudget | None:
     """A scanned book, from a copy with text, given as a file or as bytes."""
     with pymupdf.open(stream=copy, filetype="pdf") if isinstance(copy, bytes) else pymupdf.open(copy) as doc:
         reports = [(n, rows) for n, p in enumerate(doc, 1) if "BUD" in p.get_text() and REPORT.search(" ".join(map(_text, (rows := report_rows(p))[:3])))]
-        sheets = [] if len(reports) >= 10 else find_sheets(doc)
         looked_twice = doc.metadata.get("subject") == scans.TWICE
-    if max(len(reports), len(sheets)) < 10:
+    if len(reports) < 10:
         return None
-    budget = read_reports(reports, year) if len(reports) >= 10 else read_sheets(sheets, year)
+    budget = read_reports(reports, year)
     budget.scanned, budget.looked_twice = True, looked_twice
     return budget
 
@@ -168,7 +167,7 @@ def read_copy(copy, year: str) -> MunicipalBudget | None:
 def read_scan(path, copy, year: str) -> MunicipalBudget | None:
     """A scanned book. Pages that do not add up are read a second time."""
     budget = read_copy(copy, year)
-    if budget and budget.problems() and not budget.looked_twice and len(budget.bad_pages()) <= MOST_PAGES_AGAIN:
+    if budget and budget.problems() and not budget.looked_twice and len(budget.bad_pages()) <= shared.MOST_PAGES_AGAIN:
         def check(book):
             now = read_copy(book, year)
             return now.problems(), len(now.lines)
