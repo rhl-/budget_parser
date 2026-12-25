@@ -470,14 +470,14 @@ PAGE_LINE = re.compile(r"^(?:(?P<function>\d{4}) - (?P<object>\d{4})|(?P<long>\d
 OBJECT_TOTAL = re.compile(r"^\d [A-Z]")  # "1 PERSONAL SERVICES" sums the 1xxxx lines above it
 
 
-def read_department_pages(doc, year: str) -> MunicipalBudget:
+def read_department_pages(doc, year: str, pages: list[list[list[tuple]]] | None = None) -> MunicipalBudget:
     """New Rochelle's books: each page names its fund and department, and lines carry only an object code."""
     budget = MunicipalBudget("department-pages", year)
-    pages = [page_rows(p) for p in doc]
+    pages = pages or [page_rows(p) for p in doc]
     texts = [[" ".join(w[2] for w in r) for r in rows] for rows in pages]
     titles = [next(filter(None, map(PAGE_TITLE.search, t[:5])), None) for t in texts]
-    if printed := {t["year"] for t in titles if t}:
-        budget.year = max(printed)
+    if printed := Counter(t["year"] for t in titles if t):
+        budget.year = printed.most_common(1)[0][0]  # one page can carry the wrong year
     wanted = year_pattern(budget.year)
     stack: list[tuple[Decimal, list[Line]]] = []
     for number, (rows, text, title) in enumerate(zip(pages, texts, titles), 1):
