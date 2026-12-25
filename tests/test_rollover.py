@@ -96,11 +96,20 @@ def test_rates_name_their_source():
             assert all(r["source"].startswith("http") for r in csv.DictReader(handle) if path.stem != "health_plans" or r["plan"] not in ("", "unknown")), path.name
 
 
-def test_a_district_figure_our_range_missed_is_said_to_be_outside_it(model):
-    stated = model.school_page("new-rochelle-city-school-district")["stated"]
-    own = next(s for s in stated if s["year"] == "FY2025-26" and s["percent"])
-    assert own["percent"] == 9.6 and own["against"] == "above" and not own["news"]
-    assert next(s for s in stated if s["year"] == "FY2026-27")["against"] == "above"
+def test_a_districts_own_rollover_is_used_in_place_of_our_estimate(model):
+    years = {y["end"]: y for y in model.school_page("new-rochelle-city-school-district")["years"]}
+    for end, cost, gap in ((2026, 379_684_914, 31_351_914), (2027, 391_624_081, 25_240_274)):
+        own = years[end]["own"]
+        assert (own["cost"], own["gap"], own["against"]) == (cost, gap, "above")
+        assert years[end]["shown"]["middle"] == own["rise"]
+    assert years[2025]["own"] is None and years[2025]["shown"] == years[2025]["rise"]
+
+
+def test_a_published_cost_agrees_with_its_percentage(model):
+    for r in model.stated:
+        if r["cost"] and r["place"]:
+            end = int(r["budget_year"][:4]) + 1
+            assert (float(r["cost"]) / model.cards[r["place"]][end - 1]["budget"] - 1) * 100 == pytest.approx(float(r["rollover_percent"]), abs=0.06)
 
 
 def test_every_bus_contract_names_a_real_place_and_its_source(model):

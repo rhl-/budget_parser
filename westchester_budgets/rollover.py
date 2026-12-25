@@ -549,6 +549,18 @@ class Rollover:
                  "link": self.link(p["source"]), **{k: change(p, at) for k, at in (("low", "low"), ("middle", "next"), ("high", "high"))}}
                 for p in parts if round(p["base"])]
 
+    def own(self, place: str, year: dict) -> dict | None:
+        """The rollover cost a district published for itself, and the gap it leaves at the tax cap without savings."""
+        row = next((r for r in self.stated if r["place"] == place and int(r["budget_year"][:4]) + 1 == year["end"] and r["use"] == "yes" and r["rollover_percent"]), None)
+        if not row:
+            return None
+        base = year["estimate"].base
+        cost = float(row["cost"] or base * (1 + float(row["rollover_percent"]) / 100))
+        money = float(row["money"]) if row["money"] else year["gap"]["available"] if year["gap"] else None
+        rise, ours = (cost / base - 1) * 100, year["rise"]
+        return {"cost": cost, "rise": rise, "money": money, "own_money": bool(row["money"]), "gap": None if money is None else cost - money,
+                "news": row["kind"] == "news", "link": row["source"], "against": "above" if rise > ours["high"] else "below" if rise < ours["low"] else "inside"}
+
     def school_page(self, place: str) -> dict | None:
         years = []
         for year in range(FIRST_SCHOOL, max(self.cards[place], default=0) + 1):
@@ -560,11 +572,17 @@ class Rollover:
                                        (("low", estimate.low), ("middle", estimate.middle), ("high", estimate.high), ("budget", card["budget"]))}})
         if not years:
             return None
-        ends = [v for y in years for v in y["rise"].values()]
+        for y in years:
+            y["own"] = own = self.own(place, y)
+            if own:  # the district's figure stands in for ours, so our range is not drawn
+                y["shown"] = {"middle": own["rise"], "budget": y["rise"]["budget"]}
+            else:
+                y["shown"] = y["rise"]
+        ends = [v for y in years for v in y["shown"].values()]
         low, high = min(0, *ends), max(ends)
         at = lambda v: 2 + 96 * (v - low) / (high - low)
         for y in years:
-            y["at"] = {k: at(v) for k, v in y["rise"].items()}
+            y["at"] = {k: at(v) for k, v in y["shown"].items()}
         closed = max((y for y in self.spent[place] if y in self.cards[place]), default=None)
         over = None
         if closed:
