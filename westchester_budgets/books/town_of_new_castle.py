@@ -185,7 +185,7 @@ def add_summary(budget: MunicipalBudget, pages, under: dict[int, tuple]) -> None
     rest: list[Total] = []  # rows of this side of the fund that differ
     for number, rows in pages:
         texts = [_text(r) for r in rows]
-        if any(t == "FOR OPERATING FOR CAPITAL FUND BALANCE TO BE RAISED" for t in texts):  # the table of all funds
+        if any(t.endswith("FUND BALANCE TO BE RAISED") for t in texts):  # the table of all funds
             whole = [r for r in rows if len(r) == 6 and None not in [parse_amount(w[2]) for w in r]]
             if len(whole) == 1:
                 _add(budget, number, "summary: all funds", parse_amount(whole[0][0][2]), [x for x in budget.lines if x.side == "expense"], ROUNDING)
