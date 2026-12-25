@@ -241,9 +241,8 @@ class Sheets:
             self.function = ""  # a table starts whose number is still to come
         if self.known and not self.revenue and not some and (found := self.known.department(text)):
             text = "-".join(found)
-        if self.revenue and (m := FUND_HEADING.match(text)) and not some:
-            if self.fund != FUNDS[m[1].lower()]:
-                self.fund, self.stack, self.codes = FUNDS[m[1].lower()], [], []
+        if self.revenue and (m := FUND_HEADING.match(text)) and not some and self.fund != FUNDS[m[1].lower()]:
+            self.fund, self.stack, self.codes = FUNDS[m[1].lower()], [], []
         if not some:
             if not self.revenue and (m := DEPARTMENT.match(text)) and not ACCOUNT.match(text):
                 self.fund, self.function = m[1], m[2]
@@ -405,21 +404,21 @@ class Known:
         side = "revenue" if revenue else "expense"
         if not re.search(r"\d", first) or len(first) > 14 or parse_amount(first) is not None and "," in first and not revenue:
             return None
-        whole = not revenue and re.match(r"\W?[A-Z14]\W{0,2}\d{4}", first) and len(self.bare(first)) >= 6
-        if whole:
-            read_, options = self.bare(first[1:]), {f + self.printed(o): (fu, f, o) for fu, s, f, o in self.names if s == side and o and fu in self.letters(first[0])}
+        mine = [a for a in self.names if a[1] == side]
+        ending = re.search(r"[A-Z]{2}$", first)  # 122DC
+        if not revenue and re.match(r"\W?[A-Z14]\W{0,2}\d{4}", first) and len(self.bare(first)) >= 6:  # a whole account, such as A-9010.800
+            read_ = self.bare(first[1:])
+            options = {a[2] + self.printed(a[3]): a for a in mine if a[3] and a[0] == self.letters(first[0])}
         elif revenue:
-            read_, options = self.bare(first), {f + o: (fu, f, o) for fu, s, f, o in self.names if s == side and fu == fund}
+            read_ = self.bare(first)
+            options = {a[2] + a[3]: a for a in mine if a[0] == fund}
         else:
-            letters = re.search(r"[A-Z]{2}$", first)
-            read_, options = self.bare(first[:letters.start()] if letters else first), {self.bare(o): (fu, f, o) for fu, s, f, o in self.names if s == side and (fu, f) == (fund, function)
-                                                                                       and bool(re.search(r"[A-Z]{2}$", o)) == bool(letters) and (not letters or o.endswith(letters[0]))}
-        close_ = [(alike(name, self.names[a[0], side, *a[1:]]), a) for number, a in options.items() if one_apart(read_, number)]
-        best = max(close_, default=(0, None))
+            read_ = self.bare(first[:ending.start()] if ending else first)
+            options = {self.bare(a[3]): a for a in mine if (a[0], a[2]) == (fund, function) and (a[3].endswith(ending[0]) if ending else not a[3][-1:].isalpha())}
+        likeness, near = max(((alike(name, self.names[a]), a) for number, a in options.items() if one_apart(read_, number)), default=(0, None))
         own = options.get(read_)
-        if own and (best[0] < ALIKE or alike(name, self.names[own[0], side, *own[1:]]) > UNLIKE):
-            return own
-        return best[1] if best[0] >= ALIKE else None
+        found = own if own and (likeness < ALIKE or alike(name, self.names[own]) > UNLIKE) else near if likeness >= ALIKE else None
+        return found and (found[0], *found[2:])
 
     @staticmethod
     def printed(object_: str) -> str:
@@ -480,8 +479,9 @@ def read_scan(path, scan, pages, year: str) -> MunicipalBudget:
     known = known_accounts(path.parent, path.name.split("_")[0])
     later = next_book(path, year, scan.parent, known)
     readings = {n: [rows] for n, rows in pages}
+    budget = None
     for ways in ((), *WAYS):
-        if ways:
+        if budget:
             bad = {n for n in budget.bad_pages() | {t.after.page for t in budget.totals if not t.matches and t.after} if n}
             if not bad or len(bad) > MOST_PAGES_AGAIN:
                 break
