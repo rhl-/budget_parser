@@ -112,3 +112,16 @@ def test_a_one_time_transfer_is_not_called_overspending(model):
     # New Rochelle moved $10.5 million to its capital fund in 2024-25, against $250,000 in the budget.
     assert model.school_page("new-rochelle-city-school-district")["over"] is None
     assert model.school_page("mount-vernon-school-district")["over"]["more"] > 5_000_000
+
+
+def test_a_line_budgeted_below_real_spending_starts_from_the_spending(model):
+    health = next(p for p in model.school(HERE, 2026).parts if p["part"] == "health")
+    assert health["base"] == 39_981_584 and "already been spending" in health["why"]
+    assert health["next"] / health["base"] > 1.08  # the state plan's premium alone would give less than 5%
+    pay = next(p for p in model.school(HERE, 2026).parts if p["part"] == "pay")
+    assert "already been spending" not in pay["why"]
+
+
+def test_estimates_do_not_lean_high_or_low_against_real_spending(model):
+    test = model.spending_test()
+    assert test["count"] > 250 and abs(test["lean"]) < 0.5 and test["miss"] < 2.2

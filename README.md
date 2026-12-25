@@ -62,6 +62,10 @@ that no data file has are in `reference/rates/`, each with the page it was read 
 there lists rollovers and gaps that districts published; the width of the range was set on the rows marked `tuning`, and the rows marked `test` were left for checking it.
 For cities, towns and villages only benefits are published, because pay and purchases failed the test.
 
+Where a district's line budget has been read, health insurance, busing and tuition start from the newest real
+spending if the budget line was lower. `spending_test` compares the estimates with what districts spent a year later.
+A district's own published rollover is never an input.
+
 ## The data model
 
 The files in `data/` keep each source as its agency publishes it. `model.py` turns them into one

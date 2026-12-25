@@ -26,6 +26,8 @@ FIRST_SCHOOL = 2015  # the first budget year with two earlier years of spending 
 FIRST_MUNICIPAL = 2020  # the first with raises from at least three unions of each kind
 MUNICIPAL_STEPS = (0.0, 0.25, 1.0)
 NEW_YORK_CITY = "300000"
+FIXED_NEEDS = ("health", "busing", "tuition")  # costs that follow premiums, routes and placements more than choices
+TEACHING = 0.75  # roughly the share of pay that goes to the professional staff whose numbers the state publishes
 FRESH = 18  # months after which a debt schedule is too old to use
 FEWEST_UNIONS = 3
 AT_REST = {2020, 2021, 2022}  # years in which closed schools, or their reopening, moved busing
@@ -128,6 +130,9 @@ class Rollover:
         for r in sorted(_rows(rates / "debt_changes.csv"), key=lambda r: r["known"]):
             if int(r["age_months"]) <= FRESH:
                 self.debts[r["place"], int(r["fiscal_year_end"])] = r
+        self.staff = defaultdict(lambda: defaultdict(float))  # district code: year: full-time equivalents
+        for r in _rows(data / "staff.csv"):
+            self.staff[r["beds_code"][:6]][int(r["school_year"][:4]) + 1] += float(r["fte"] or 0)
         self.stated = _rows(rates / "stated_rollovers.csv")
         self.bus_contracts = {r["place"]: r for r in _rows(rates / "bus_contracts.csv")}
 
@@ -405,9 +410,20 @@ class Rollover:
             elif part == "transfers":
                 parts.append({"part": part, "base": base, "next": base, "low": base * 0.5, "high": base, "why": "held at last year's amount", "source": ""})
             else:
-                parts.append(self.priced(part, base, self.school_rate(part, place, year, pay)))
+                rate = self.school_rate(part, place, year, pay)
+                parts.append(self.priced(part, base, rate))
+                floor = self.already_spent(part, place, year, pay) if mix is book else 0
+                if floor > base:  # the budget had less for it than had already been spent, at a year's higher price
+                    parts[-1] = {**self.priced(part, floor, rate), "base": base}
+                    parts[-1]["why"] += ". Last year's budget had less than the district had already been spending, so this starts from the spending"
         parts.sort(key=lambda p: -p["base"])
         return Estimate(place, year, card["budget"], parts, *together(parts, WIDER), notes)
+
+    def already_spent(self, part: str, place: str, year: int, pay: Rate) -> float:
+        """The newest closed year's spending on a cost the district has little say over, moved up one year at its own rate."""
+        if part not in FIXED_NEEDS:
+            return 0
+        return self.spent[place].get(year - 2, {}).get(part, 0) * (1 + self.school_rate(part, place, year - 1, pay).middle / 100)
 
     def anywhere(self, code: str, year: int) -> tuple[float, float, float] | None:
         """The same estimate for any New York district, from the state's broad cost groups, in percent. Debt and transfers are held."""
@@ -511,6 +527,27 @@ class Rollover:
                 theirs = float(r["rollover_percent"])
                 found[r["group"]].append((abs(ours[1] - theirs), ours[0] <= theirs <= ours[2]))
         return {group: {"count": len(f), "miss": statistics.median(m for m, _ in f), "inside": sum(i for _, i in f)} for group, f in (*found.items(), ("all", [x for f in found.values() for x in f]))}
+
+    def spending_test(self) -> dict:
+        """The growth we would have estimated beside what each district's spending did a year later, corrected for the change
+        in its staff. Debt and transfers are left out. Real spending also moves with choices, so a miss is not all ours."""
+        misses = []
+        for place, code in ((p, c) for c, p in self.by_code.items() if p in self.cards):
+            for year in range(FIRST_SCHOOL, max(self.spent[place], default=0) + 1):
+                estimate, now, before = self.school(place, year), self.spent[place].get(year), self.spent[place].get(year - 1)
+                staff = self.staff[code].get(year, 0) / (self.staff[code].get(year - 1) or 1)
+                if not (estimate and now and before) or abs(staff - 1) > 0.15:  # a bigger change is a change in reporting
+                    continue
+                ours = actual = 0
+                for p in estimate.parts:
+                    part, spent = p["part"], before.get(p["part"], 0)
+                    if part in ("debt", "transfers") or spent < 100_000 or not p["base"]:
+                        continue
+                    share = {"pay": TEACHING, "social_security": TEACHING, "health": TEACHING, "teacher_pensions": 1}.get(part, 0)
+                    ours += spent * p["next"] / p["base"]
+                    actual += now.get(part, 0) / (1 + (staff - 1) * share)
+                misses.append((actual - ours) / sum(before.values()) * 100)
+        return {"count": len(misses), "lean": statistics.median(misses), "miss": statistics.median(map(abs, misses))}
 
     def municipal_test(self) -> dict:
         """The typical miss against what each place spent a year later, beside that of assuming inflation, for all costs and for benefits."""

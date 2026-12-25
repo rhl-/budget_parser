@@ -549,7 +549,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
     trends = Trends(data, model, prices.load(data / "prices.csv"))
     rollover = Rollover(data, data.parent / "reference", prices.load(data / "prices.csv"))
     rollover.export(out / "data" / "rollover.csv")
-    env.globals["rollover_test"] = {"stated": rollover.stated_test(), "municipal": rollover.municipal_test()}
+    env.globals["rollover_test"] = {"stated": rollover.stated_test(), "spending": rollover.spending_test(), "municipal": rollover.municipal_test()}
     pages = {}
     for slug_, place in places.items():
         is_school = place["kind"] == "school"
