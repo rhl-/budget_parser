@@ -635,13 +635,14 @@ def find_style(doc) -> Style | None:
     return next((s for s in STYLES if counts[s] >= 5), None)
 
 
-def read(path: str | Path | bytes, year: str) -> MunicipalBudget | None:
+def read(path: str | Path | bytes, year: str, style: Style | None = None) -> MunicipalBudget | None:
+    """The budget in a book. A place's own module can give the style, for a book that none of STYLES fits."""
     with pymupdf.open(stream=path, filetype="pdf") if isinstance(path, bytes) else pymupdf.open(path) as doc:
         if sum("BUDGET - APPROPRIATIONS - " in p.get_text() for p in doc) >= 5:
             return read_department_pages(doc, year)
         if sum(len(ONLINE_CODE.findall(p.get_text())) for p in doc) >= 500:
             return read_online_book(doc, year)
-        style = find_style(doc)
+        style = style or find_style(doc)
         if style is None:
             return None
         budget = MunicipalBudget(style.name, year, scanned=doc.metadata.get("producer") == scans.PRODUCER,
