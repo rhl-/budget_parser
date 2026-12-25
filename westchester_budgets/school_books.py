@@ -145,7 +145,8 @@ def read(book: dict, reported: dict[str, dict[str, int]], st3: dict[str, dict[st
         result["errors"] += [f"{year}: {p}" for p in budget.problems(amount)]
         if own is None:
             own = budget
-            result |= {"total": plain(budget.total), "lines": len(budget.lines), "voted": filed.get(following(year)) == amount}
+            result |= {"total": plain(budget.total), "lines": len(budget.lines), "voted": bool(filed) and filed.get(following(year)) == amount,
+                       "checked_against": "state" if filed else "book"}
         if amount and 0 < abs(budget.total - amount) <= amount * school_pdf.CLOSE:
             result["off"].append(f"the FY{year} lines come to ${abs(budget.total - amount):,.0f} {'less' if budget.total < amount else 'more'}")
         result["notes"] += [f"{year}: {n}" for n in budget.notes()]

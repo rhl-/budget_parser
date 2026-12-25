@@ -85,6 +85,9 @@ def test_published_lines_add_up_to_what_the_state_was_told(entry):
             for year in (entry["budget_year"], school_books.year_before(entry["budget_year"])):
                 sums[year] += float(row[year] or 0)
     for year, total in sums.items():
+        if entry["checked_against"] == "book":  # a district that reports no budget to the state; its own total was the check
+            assert not reported.get((code, year))
+            continue
         assert any(abs(total - amount) <= max(2, amount * 0.0001) for amount in reported[code, year].values()), (year, total)
 
 
