@@ -32,32 +32,6 @@
   ]
  },
  {
-  "place": "new-rochelle-city-school-district",
-  "budget_year": "2025-26",
-  "path": "Board_Adopted_Budget_Book_3-21-25.pdf",
-  "layout": "nrps-change",
-  "verified": true,
-  "total": 359468597,
-  "lines": 1085,
-  "errors": [],
-  "notes": [
-   "page 2: A 1345.160-39-0000: blank adopted",
-   "page 3: A 1620.160-39-0000: blank adopted",
-   "page 4: A 1621.400-00-6001: blank proposed, adopted",
-   "page 5: A 1623.400-39-0000: blank proposed",
-   "page 7: A 2015.158-00-0000: blank proposed, adopted",
-   "page 8: A 2020.200-04-0000: printed change 0 but 0 - 3,000 = -3,000",
-   "page 8: A 2020.501-04-0000: printed change 0 but 7,000 - 4,000 = 3,000",
-   "page 14: A 2110.200-11-0000: printed change 0 but 0 - 1,000 = -1,000",
-   "page 16: A 2110.490-39-2010: blank proposed, adopted",
-   "page 16: A 2110.501-11-0000: printed change 2,614 but 8,200 - 4,586 = 3,614",
-   "page 19: A 2259.159-39-0000: blank adopted",
-   "page 26: A 2855.201-00-0000: blank proposed",
-   "page 27: A 5540.412-39-0074: blank adopted",
-   "2024-25 total is 347,485,714 here but 347,487,639 in that year's own book"
-  ]
- },
- {
   "place": "ardsley-union-free-school-district",
   "budget_year": "2026-27",
   "stage": "adopted",
@@ -225,6 +199,54 @@
    "the FY2026-27 lines come to $5,002 less",
    "the FY2025-26 lines come to $1 more"
   ],
+  "voted": false
+ },
+ {
+  "place": "new-rochelle-city-school-district",
+  "budget_year": "2021-22",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2207/Nrps/46cace73-12aa-4d92-befa-b9644eebf495/21-22_Budget_FINAL_Searchable_May_18_2021.pdf",
+  "file": "new-rochelle-city-school-district_2021-22_adopted_9a1b7237.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 290659688,
+  "lines": 523,
+  "errors": [],
+  "notes": [],
+  "off": [
+   "the FY2021-22 lines come to $1 less",
+   "the FY2020-21 lines come to $3 more"
+  ],
+  "voted": true
+ },
+ {
+  "place": "new-rochelle-city-school-district",
+  "budget_year": "2025-26",
+  "stage": "adopted",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2207/Nrps/f5c20f77-d6f8-4d89-bc40-0d089c42cfa6/Approved_Budget_Book_5-20-25.pdf",
+  "file": "new-rochelle-city-school-district_2025-26_adopted_74c7b526.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 359468597,
+  "lines": 1016,
+  "errors": [],
+  "notes": [],
+  "off": [],
+  "voted": true
+ },
+ {
+  "place": "new-rochelle-city-school-district",
+  "budget_year": "2026-27",
+  "stage": "proposed",
+  "url": "https://aptg.co/hnDzPN",
+  "file": "new-rochelle-city-school-district_2026-27_proposed_79a756be.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 370369165,
+  "lines": 954,
+  "errors": [],
+  "notes": [],
+  "off": [],
   "voted": false
  },
  {

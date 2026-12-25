@@ -37,7 +37,7 @@ def test_budget_groups_keep_the_verified_total():
 
 
 def test_pages_say_which_budget_they_show(built):
-    assert re.search(r"The FY2025-26 budget is <strong[^>]*>\$359\.5 million</strong>", (built / f"{SCHOOL}.html").read_text())
+    assert re.search(r"The proposed FY2026-27 budget is <strong[^>]*>\$370\.4 million</strong>", (built / f"{SCHOOL}.html").read_text())
     assert "$181.9 million" in (built / "city-of-new-rochelle.html").read_text()
     assert "The adopted budget is not on this site yet" in (built / "city-of-white-plains.html").read_text()
 
@@ -165,7 +165,7 @@ def test_every_change_names_the_year_it_is_measured_from(built):
             years = json.loads(html.unescape(years))
             assert [y["end"] for y in years] == sorted({y["end"] for y in years}, reverse=True), path.name
     school = (built / f"{SCHOOL}.html").read_text()
-    assert 'Change from <span class="from">FY2024-25</span>' in school
+    assert 'Change from <span class="from">FY2025-26</span>' in school
     city = (built / "city-of-new-rochelle.html").read_text()
     assert 'Percent change from <span class="from">FY2024</span>' in city
     assert '<option value="2011">FY2011</option>' in city

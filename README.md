@@ -51,7 +51,7 @@ GitHub Actions rebuilds and publishes the site after every change to `main` and
 after the weekly data refresh. The front page is the county. Every municipality
 has an overview with its whole tax bill, and each government and school district
 has its own page built from the state data, and a place with a
-verified budget in `documents.csv` also gets its budget, line by line.
+verified school budget also gets its budget, line by line.
 
 ## The rollover estimate
 

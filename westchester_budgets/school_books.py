@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
 
-from . import finder, school_pdf
+from . import finder, five_columns, school_pdf
 
 RELEASE = "https://github.com/rhl-/budget_parser/releases/download/documents-school"
 
@@ -78,12 +78,13 @@ def read(book: dict, reported: dict[str, dict[str, int]]) -> tuple[dict, dict]:
     pages = school_pdf.load(book["path"])
     lines: dict[tuple[int, int], dict] = {}
     own = None
+    wide = five_columns.read(pages) if five_columns.is_five_columns(pages) else None
     for year in (book["budget_year"], year_before(book["budget_year"])):
         filed = reported.get(year, {})
         # The later report comes first: a budget can change between the first report and the vote.
         budget = None
         for amount in [filed[k] for k in sorted(filed, reverse=True)] or [None]:
-            budget = school_pdf.read(pages, year, amount, own)
+            budget = wide.budget(year, book["budget_year"]) if wide else school_pdf.read(pages, year, amount, own)
             if not budget.problems(amount):
                 break
         result["errors"] += [f"{year}: {p}" for p in budget.problems(amount)]

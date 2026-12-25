@@ -178,6 +178,9 @@ class Browser:
                     raise OSError(f"larger than {limit:,} bytes")
                 return response.url, response.headers.get_content_type(), body
         except urllib.error.HTTPError as error:
+            # Amazon's file storage answers "access denied" when a file does not exist, so this is a host without rules.
+            if error.code == 403 and url.endswith("/robots.txt") and error.headers.get("Server") == "AmazonS3" and b"<Code>AccessDenied</Code>" in error.read(2000):
+                raise OSError("no robots.txt") from None
             if error.code in REFUSED:
                 raise Refused(f"HTTP {error.code}") from None
             raise
