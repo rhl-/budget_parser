@@ -129,3 +129,10 @@ def test_a_department_that_does_not_add_up_is_not_hidden_by_the_grand_total():
     add_up(budget, rows)
     assert [t.matches for t in budget.totals] == [False, False, True, True, False]
     assert budget.problems()
+
+
+def test_a_department_whose_total_was_not_read_waits_for_the_grand_total():
+    rows = [line(("A", "1010", "0401"), 300), line(("A", "1020", "0401"), 200), total("Total Dept 1020", 200), total("Grand Total", 500)]
+    budget = municipal_pdf.MunicipalBudget("kvs-scan", "2031", scanned=True)
+    add_up(budget, rows)
+    assert [(len(t.lines), t.matches) for t in budget.totals[:2]] == [(1, True), (2, True)]

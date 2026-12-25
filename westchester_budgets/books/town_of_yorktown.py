@@ -7,7 +7,7 @@ its own, which is the budget the town adopted for that year. So
 * a book whose final column is empty gives the adopted budget of the year before, and never its own;
 * an adopted book that follows a preliminary one gives that year too, as `earlier`.
 
-The books to 2022 are scans. Their totals are the proof of every amount: where a department does not add up, the amounts of that
+The books to 2022 are scans; so far only that of 2020 adds up. Their totals are the proof of every amount: where a department does not add up, the amounts of that
 department are read again, each cell by itself, and another reading of a cell is taken only if the total then matches exactly.
 """
 from __future__ import annotations
@@ -158,7 +158,12 @@ class Scan:
         usual = sorted(e for e in edges.values() if e)
         if not usual:
             return []
-        return [r for n, rows in self.pages for r in parse_page(rows, n, edges[n] or usual[len(usual) // 2])]
+        middle = usual[len(usual) // 2]
+        out = []
+        for n, rows in self.pages:  # a heading can be read beside its place, so the edge is the one that more amounts keep to
+            tried = [parse_page(rows, n, right) for right in (edges[n] or middle, middle)]
+            out += max(tried, key=lambda found: sum(r.amount is not None for r in found))
+        return out
 
     def is_empty(self, heading: str) -> bool:
         """Whether a column holds nothing but blanks and zeros, some of which are misread."""
@@ -235,7 +240,8 @@ def blocks(rows: list[Row]):
             continue
         parts = []
         if height := level(row):
-            while stack and level(stack[-1]) < height:
+            named = DEPARTMENT_TOTAL.match(row.label)  # where the total above was not read, its lines wait for the grand total
+            while stack and level(stack[-1]) < height and not (named and parts and stack[-1].code and stack[-1].code[1] != parts[0].code[1]):
                 parts.insert(0, stack.pop())
             yield parts, row
         if height < 4:
@@ -327,6 +333,8 @@ def mend_codes(rows: list[Row]) -> None:
             row.code = (fund, *row.code[1:])
     among = []
     for row in rows:
+        if row.code and row.code[0] == "Dept" and among and row.code[1] not in {r.code[1] for r in among}:
+            among = []  # the total of the department above was not read
         if row.code:
             among.append(row)
         elif m := DEPARTMENT_TOTAL.match(row.label):
