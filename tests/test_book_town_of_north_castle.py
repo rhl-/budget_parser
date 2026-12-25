@@ -80,6 +80,9 @@ def test_the_percentage_of_a_row_says_which_4_is_a_1():
         return [READER.Row(1, "line", "A", "expense", "1410", "", label, [Decimal(a)], grown=[(Decimal(before), Decimal(change))]) for label, a, before, change in lines]
     retirement, education = kinds(("RETIREMENT", 4806, 4806, 0), ("EDUCATION", 4000, 1000, 0))
     assert READER.cells(retirement)[0][1] == 4806 and READER.cells(education)[0][1] == 1000
+    # An amount that was read and fits is kept, though 237,018.72 would nearly fit too.
+    clerk, = kinds(("SALARIES", "237048.72", "304689.25", "-22.20"))
+    assert READER.cells(clerk)[0][1] == Decimal("237048.72")
     assert READER.growth([*row("DUES"), *((40 * n, 40 * n + 30, "1,880.00") for n in range(5, 13)), (520, 550, "0.00%")], 510) == [(Decimal(1880), Decimal("0.00"))]
 
 

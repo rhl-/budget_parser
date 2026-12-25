@@ -326,13 +326,14 @@ def cells(row: Row) -> list[tuple[int, Decimal]]:
                 out.setdefault(one, 2 if one in row.beside else 5)
 
     def fits(a: Decimal, before: Decimal, change: Decimal) -> bool:
-        return before != 0 and abs((a / before - 1) * 100 - change) <= Decimal("0.011")
+        return before != 0 and abs((a / before - 1) * 100 - change) <= Decimal("0.0051")
 
     # The year before can have the same misread 1, so it proves less when one has to be put back there too.
     plain = {a for a in out for before, change in row.grown if fits(a, before, change)}
     mended = {a for a in out for before, change in row.grown for one in with_ones(before) if fits(a, one, change)} - plain
     if plain or mended:
-        out = {a: 0 if a in plain and a not in row.amounts else min(cost, 2) if a in mended else cost if a in plain else cost + 4 for a, cost in out.items()}
+        read = plain & set(row.amounts)  # one that was read and fits needs no other in its place
+        out = {a: 0 if a in plain and a not in row.amounts and not read else min(cost, 2) if a in mended else cost if a in plain else cost + 4 for a, cost in out.items()}
     return sorted((cost, a) for a, cost in out.items())
 
 
