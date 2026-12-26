@@ -22,7 +22,7 @@ from pathlib import Path
 
 import pymupdf
 
-from .. import scans
+from .. import book_errors, scans
 from ..municipal_pdf import OTHER_REVENUE, ROUNDING, Line, MunicipalBudget, Total, page_rows, parse_amount
 
 HEADING = re.compile(r"^[\W_]*(?P<kind>FUND|DEPT)\W+(?P<code>\d{2,4})(?!\d)\W*(?P<name>.*)")
@@ -517,6 +517,7 @@ def _tables(pages: dict[int, list[list[Row]]], year: str, last: bool = False) ->
     return add_up([x for x in rows if x.kind == "total" or x.code or any(x.amounts)], year)  # without specks read as a line of zeros
 
 
+@book_errors.checked
 def read(path: Path, year: str, scan: Path | None) -> MunicipalBudget | None:
     if scan is None:
         return None

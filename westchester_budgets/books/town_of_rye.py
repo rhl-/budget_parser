@@ -20,6 +20,7 @@ from pathlib import Path
 
 import pymupdf
 
+from .. import book_errors
 from ..municipal_pdf import (
     ROUNDING,
     Line,
@@ -69,6 +70,7 @@ STATED_GAP = "the page of this book that says how much of the town's savings is 
 CALLED = 'the pages of this book head the budget column "{}", though the town publishes the book as its adopted budget'
 
 
+@book_errors.checked
 def read(path: Path, year: str, scan: Path | None) -> MunicipalBudget | None:
     with pymupdf.open(path) as doc:
         front = " ".join(doc[n].get_text() for n in range(min(2, len(doc))))

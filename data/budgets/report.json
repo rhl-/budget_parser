@@ -222,13 +222,10 @@
   "url": "https://resources.finalsite.net/images/v1714495559/briarcliffschoolsorg/nelgv8gsh0m9ixrk235d/2024-25BriarcliffManorUFSDBudgetBook.pdf",
   "file": "briarcliff-manor-union-free-school-district_2024-25_adopted_fa9fe97c.pdf",
   "layout": "school-book",
-  "verified": false,
+  "verified": true,
   "total": 59381631,
   "lines": 169,
-  "errors": [
-   "2024-25: the lines add up to $59,381,631, but the district reported $59,293,785 to the state",
-   "2023-24: the lines add up to $57,786,718, but the district reported $57,719,409 to the state"
-  ],
+  "errors": [],
   "notes": [],
   "off": [],
   "voted": true,
@@ -265,7 +262,16 @@
      "2250": -2244
     }
    }
-  }
+  },
+  "book_errors": [
+   "Page 13 prints $5,159,266 for operations, maintenance and security for FY2024-25, but the amounts on pages 28 and 44 add up to $5,248,566, which is $89,300 more.",
+   "Page 13 prints $1,759,882 for co-curricular activities and athletics for FY2024-25, but the amounts on page 40 add up to $1,758,425, which is $1,457 less.",
+   "Page 13 prints $5,011,808 for operations, maintenance and security for FY2023-24, but the amounts on pages 28 and 44 add up to $5,094,109, which is $82,301 more.",
+   "Page 13 prints $1,627,440 for co-curricular activities and athletics for FY2023-24, but the amounts on page 40 add up to $1,617,640, which is $9,800 less.",
+   "Page 13 prints $5,174,669 for special and occupational education for FY2023-24, but the amounts on page 34 add up to $5,169,475, which is $5,194 less.",
+   "FY2024-25: the lines add up to $59,381,631, but the district reported $59,293,785 to the state.",
+   "FY2023-24: the lines add up to $57,786,718, but the district reported $57,719,409 to the state."
+  ]
  },
  {
   "place": "chappaqua-central-school-district",
@@ -1842,19 +1848,23 @@
   "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2207/Nrps/d2fb0c33-da6b-47ea-9cb9-6f583659861c/City_School_District_of_New_Rochelle_2017-2018.pdf?disposition=inline",
   "file": "new-rochelle-city-school-district_2017-18_proposed_b4f5d208.pdf",
   "layout": "school-book",
-  "verified": false,
+  "verified": true,
   "total": 259761790,
   "lines": 378,
-  "errors": [
-   "2017-18: the lines add up to $259,761,790, but the district reported $259,622,488 to the state"
-  ],
+  "errors": [],
   "notes": [],
   "off": [
    "the FY2016-17 lines come to $20,002 more"
   ],
   "voted": true,
   "checked_against": "state",
-  "remarks": []
+  "remarks": [],
+  "book_errors": [
+   "Page 12 prints $25,276,607 for special education, but the amounts on pages 71 and 73 add up to $25,489,387, which is $212,780 more.",
+   "Page 93 prints $11,750,179 for pupil personnel services, but the lines add up to $11,676,681, which is $73,498 less.",
+   "Page 71 prints $24,179,659 for special education programs, but the lines add up to $24,179,679, which is $20 more.",
+   "FY2017-18: the lines add up to $259,761,790, but the district reported $259,622,488 to the state."
+  ]
  },
  {
   "place": "new-rochelle-city-school-district",
@@ -1886,7 +1896,7 @@
   "layout": "school-book",
   "verified": true,
   "total": 316135242,
-  "lines": 560,
+  "lines": 561,
   "errors": [],
   "notes": [
    "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"

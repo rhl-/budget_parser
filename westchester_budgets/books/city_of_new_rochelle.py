@@ -38,6 +38,7 @@ from pathlib import Path
 
 import pymupdf
 
+from .. import book_errors
 from ..municipal_pdf import (OTHER_REVENUE, PAGE_TITLE, ROUNDING, TOTAL, Line, MunicipalBudget, Total, _collapse, _trailing_amounts,
                              page_rows, parse_amount, read_department_pages)
 
@@ -474,6 +475,7 @@ def _read_online(doc, year: str) -> MunicipalBudget:
     return budget
 
 
+@book_errors.checked
 def read(path: Path, year: str, scan: Path | None) -> MunicipalBudget | None:
     with pymupdf.open(path) as doc:
         if sum(bool(ONLINE_FOOTER.search(p.get_text())) for p in doc) > len(doc) / 2:

@@ -343,6 +343,12 @@ def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) 
             "stage": files[used[0]].get("stage", "adopted"), "detail": files[used[0]].get("detail", ""), "parts": [files[f]["copy"] for f in used[1:]]}
 
 
+def disagreeing(documents: list[dict]) -> list[dict]:
+    """The budgets on a page whose books print figures that do not agree, the newest first."""
+    found = [{"year": d["budget_year"], "url": d.get("copy", d.get("url")), "notes": d["book_errors"]} for d in documents if d["verified"] and d.get("book_errors")]
+    return sorted(found, key=lambda d: d["year"], reverse=True)
+
+
 def revenue_group(line: dict) -> str | None:
     """The group a budget's revenue line belongs to, or None for a code this does not know."""
     if line.get("group"):
@@ -612,6 +618,7 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
             "tax": tax_bills(model, pairs, "school" if is_school else "municipal"), "documents": docs,
             "budget": school_budget(data, slug_, read) if read and is_school else None,
             "adopted": None if is_school else municipal_budget(model, data, slug_, municipal),
+            "book_errors": disagreeing(docs if is_school else [r for r in municipal if r["place"] == slug_]),
             "actual": actual_spending(model, slug_), "revenue": actual_revenue(model, slug_),
             "holdings": holdings.table(slug_, docs) if is_school else None, "checks": line_checks(data, slug_, is_school),
             "category_notes": [note for (g, _, figure), note in model.issues.items() if (g, figure) == (slug_, "categories")],

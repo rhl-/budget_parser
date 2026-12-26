@@ -11,6 +11,7 @@ from decimal import Decimal
 
 import pymupdf
 
+from .. import book_errors
 from ..municipal_pdf import ROUNDING, TOTAL, Line, MunicipalBudget, Total, _collapse, _trailing_amounts, page_rows
 
 COLUMNS = ["ACTUAL", "ADOPTED", "ESTIMATED", "BUDGET"]  # this year's budget is the last; "ADOPTED" is last year's
@@ -181,6 +182,7 @@ def _compare_with_summary(budget: MunicipalBudget, pages, stacks: dict[str, list
             budget.totals.append(total)
 
 
+@book_errors.checked
 def read(path, year: str, scan) -> MunicipalBudget | None:
     with pymupdf.open(path) as doc:
         pages = [page_rows(p) for p in doc]

@@ -24,7 +24,7 @@ from pathlib import Path
 
 import pymupdf
 
-from .. import scans
+from .. import book_errors, scans
 from ..municipal_pdf import OTHER_REVENUE, ROUNDING, Line, MunicipalBudget, Total, _is_heading, clean_description, page_rows, parse_amount
 
 YEAR = re.compile(r"20[012]\d")
@@ -599,6 +599,7 @@ def _read_before(path: Path, scan: Path) -> list[list]:
     return readings
 
 
+@book_errors.checked
 def read(path: Path, year: str, scan: Path | None) -> MunicipalBudget | None:
     if scan:
         readings, later = _read_before(path, scan), []

@@ -16,7 +16,7 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
 
-from . import books, finder, five_columns, school_pdf
+from . import book_errors, books, finder, five_columns, school_pdf
 
 RELEASE = "https://github.com/rhl-/budget_parser/releases/download/documents-school"
 
@@ -169,6 +169,8 @@ def read(book: dict, reported: dict[str, dict[str, int]], st3: dict[str, dict[st
         result["st3"] = {year: against_st3(spent, st3[year]) for year, spent in place.actuals(readings, book["budget_year"]).items() if (st3 or {}).get(year)}
     # In the shared reader, a book without objects prints line names, not function names. A place's own reader knows which it has.
     names = own.names if own_books or any(x.object for x in own.lines) else {}
+    if result["errors"] and (known := book_errors.listed().get(book["file"])) and result["errors"] == known["problems"]:
+        result |= {"errors": [], "book_errors": [*book_errors.notes(book["file"]), *(f"FY{e}." for e in result["errors"])]}
     return {**result, "verified": not result["errors"]}, {"lines": lines, "names": names}
 
 

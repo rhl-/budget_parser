@@ -18,7 +18,7 @@ from pathlib import Path
 
 import pymupdf
 
-from .. import municipal_pdf
+from .. import book_errors, municipal_pdf
 from ..municipal_pdf import ROUNDING, Line, MunicipalBudget, Total, page_rows, parse_amount, year_pattern
 
 FUNDS = tuple((re.compile(words, re.I), fund) for words, fund in (
@@ -462,6 +462,7 @@ def year_before(year: str) -> str:
     return f"{int(year[:4]) - 1}-{year[2:4]}"
 
 
+@book_errors.checked
 def read(path: Path, year: str, scan: Path | None) -> MunicipalBudget | None:
     with pymupdf.open(path) as doc:
         pages = [page_rows(page) for page in doc]

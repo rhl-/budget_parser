@@ -305,17 +305,17 @@
   "source": "https://www.mountvernonny.gov/DocumentCenter/View/8215/2024--Adopted-Budget-",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-mount-vernon_2024_adopted_04e42d95.pdf",
   "layout": "mount-vernon",
-  "verified": false,
+  "verified": true,
   "lines": 468,
-  "problems": [
-   "page 33: GRAND TOTALS: printed 149,625,733 does not match the lines above it",
-   "page 0: spending, which the revenue must pay for: printed 150,992,865 does not match the lines above it"
-  ],
+  "problems": [],
   "totals": 61,
   "detail": "",
-  "problem_count": 2,
+  "problem_count": 0,
   "notes": [
    "The book heads this column \"Proposed\", though it is the budget that the city council adopted."
+  ],
+  "book_errors": [
+   "The $1,367,132 for parking ticket collection on page 24 is not in the total on page 33."
   ]
  },
  {
@@ -457,18 +457,17 @@
   "source": "https://www.newrochelleny.gov/DocumentCenter/View/10394/2019-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-new-rochelle_2019_adopted_f5ab165e.pdf",
   "layout": "department-pages",
-  "verified": false,
+  "verified": true,
   "lines": 2269,
-  "problems": [
-   "page 0: general fund total in the book's summary: printed 140,727,536 does not match the lines above it",
-   "page 161: 10 PUBLIC SAFETY, in the summary of departments: printed 71,528,798 does not match the lines above it",
-   "page 43: GENERAL expense in Summary Table I: printed 140,727,536 does not match the lines above it"
-  ],
+  "problems": [],
   "totals": 571,
   "detail": "",
-  "problem_count": 3,
+  "problem_count": 0,
   "notes": [
    "page 186 heads its last column \"Proposed\", not \"Adopted\"; its amounts are the ones that the summaries of the adopted budget add up"
+  ],
+  "book_errors": [
+   "Page 161 prints $71,528,798 for all public safety departments, but the lines add up to $71,520,598, which is $8,200 less."
   ]
  },
  {
@@ -491,18 +490,16 @@
   "source": "https://www.newrochelleny.gov/DocumentCenter/View/11735/2020-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-new-rochelle_2020_adopted_8da7d139.pdf",
   "layout": "department-pages",
-  "verified": false,
+  "verified": true,
   "lines": 2400,
-  "problems": [
-   "page 0: general fund total in the book's summary: printed 143,344,585 does not match the lines above it",
-   "page 67: 1230 CITY MANAGER, in the summary of departments: printed 737,643 does not match the lines above it",
-   "page 67: 02 EXECUTIVE, in the summary of departments: printed 4,634,736 does not match the lines above it",
-   "page 41: GENERAL expense in Summary Table I: printed 143,344,585 does not match the lines above it"
-  ],
+  "problems": [],
   "totals": 592,
   "detail": "",
-  "problem_count": 4,
-  "notes": []
+  "problem_count": 0,
+  "notes": [],
+  "book_errors": [
+   "Page 67 prints $737,643 for the City Manager's office, but the amounts on page 70 add up to $734,694, which is $2,949 less."
+  ]
  },
  {
   "place": "city-of-new-rochelle",
@@ -1910,18 +1907,17 @@
   "source": "https://www.townofcortlandtny.gov/documents/compt/2016adoptedbudget.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-cortlandt_2016_adopted_3e929348.pdf",
   "layout": "cortlandt-tables",
-  "verified": false,
+  "verified": true,
   "lines": 1000,
-  "problems": [
-   "page 54: TOTAL: AGING: printed 377,434 does not match the lines above it",
-   "page 71: TOTAL: APPROPRIATIONS: printed 11,342,544 does not match the lines above it",
-   "page 54: 0106772.411 44,000 is in no total"
-  ],
+  "problems": [],
   "totals": 361,
   "detail": "",
-  "problem_count": 3,
+  "problem_count": 0,
   "notes": [
    "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals"
+  ],
+  "book_errors": [
+   "The $44,000 for heating fuel in the program for the aging on page 54 is not in the total on page 71."
   ]
  },
  {
@@ -1994,8 +1990,8 @@
    "page 67: TOTAL: APPROPRIATIONS: printed total differs from its lines by $1",
    "page 107: TOTAL: DEBT SERVICE: printed total differs from its lines by $1",
    "page 107: TOTAL APPROPRIATIONS: printed total differs from its lines by $1",
-   "fund 093 is left out, because its lines could not be matched to its totals (page 150: TOTAL APPROPRIATIONS: printed 587,628)",
    "fund 020 is left out, because its lines could not be matched to its totals (page 98: TOTAL: APPROPRIATIONS: printed 11,593,209)",
+   "fund 093 is left out, because its lines could not be matched to its totals (page 150: TOTAL APPROPRIATIONS: printed 587,628)",
    "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals"
   ]
  },
@@ -2555,16 +2551,12 @@
   "source": "https://www.mtpleasantny.gov/DocumentCenter/View/4501/2027-Adopted-Budget-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-mount-pleasant_2027_adopted_a4171987.pdf",
   "layout": "four-years",
-  "verified": false,
+  "verified": true,
   "lines": 1050,
-  "problems": [
-   "page 12: : printed 6,045 does not match the lines above it",
-   "page 22: : printed 119,000 does not match the lines above it",
-   "page 22: : printed 602,172 does not match the lines above it"
-  ],
+  "problems": [],
   "totals": 519,
   "detail": "",
-  "problem_count": 3,
+  "problem_count": 0,
   "notes": [
    "page 11: TOTAL GENERAL GOVERNMENT SUPPORT: printed total differs from its lines by $2",
    "page 12: : printed total differs from its lines by $1",
@@ -2594,6 +2586,11 @@
    "page 5: spending of fund A in the summary: printed total differs from its lines by $296",
    "page 5: spending of fund B in the summary: printed total differs from its lines by $26995",
    "page 6: revenue of fund SW in the summary: printed total differs from its lines by $1"
+  ],
+  "book_errors": [
+   "Page 12 prints $6,045 for contractual costs of animal control, but the lines add up to $5,745, which is $300 less.",
+   "Page 22 prints $119,000 for contractual costs of adult programs, but the lines add up to $112,000, which is $7,000 less.",
+   "Page 22 prints $602,172 for pool staff, but the lines add up to $582,172, which is $20,000 less."
   ]
  },
  {
@@ -4077,18 +4074,17 @@
   "source": "https://www.ryetownny.gov/Documents/Government/Budgets Financial Reports/000 2024 ADOPTED Budget 12.18.23.pdf?t=202506171041140",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-rye_2024_adopted_c5b1bb66.pdf",
   "layout": "website-book",
-  "verified": false,
+  "verified": true,
   "lines": 223,
-  "problems": [
-   "page 0: unread row: revenue and savings of 7,498,591 do not equal spending of 7,365,732",
-   "page 16: Contractual Services: printed 2,188,560 does not match the lines above it",
-   "page 17: Total Expenditures: printed 7,498,591 does not match the lines above it"
-  ],
+  "problems": [],
   "totals": 57,
   "detail": "",
-  "problem_count": 3,
+  "problem_count": 0,
   "notes": [
    "the page of this book that says how much of the town's savings is used is a picture, so the amount is taken from its fund summary, as spending less revenue"
+  ],
+  "book_errors": [
+   "Page 17 prints $7,498,591 for all spending, but the amounts on the department pages (21 to 71) add up to $7,365,732, which is $132,859 less."
   ]
  },
  {
@@ -20189,20 +20185,15 @@
   "source": "https://scarsdale.gov/Archive.aspx?ADID=51",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-scarsdale_2016-17_adopted_848a2f28.pdf",
   "layout": "division-pages",
-  "verified": false,
+  "verified": true,
   "lines": 721,
-  "problems": [
-   "page 72: Public Works, Highway, .400 Other: printed 1,166,000 does not match the lines above it",
-   "page 72: Public Works, Highway, Division Total: printed 3,310,798 does not match the lines above it",
-   "page 67: Public Works, Department Total: printed 7,835,392 does not match the lines above it",
-   "page 108: all spending of the general fund: printed 55,464,539 does not match the lines above it",
-   "page 0: the general fund's revenue less its spending: printed 0 does not match the lines above it"
-  ],
+  "problems": [],
   "totals": 231,
   "detail": "",
-  "problem_count": 5,
-  "notes": [
-   "the general fund is budgeted to take in $25,000 less than it spends"
+  "problem_count": 0,
+  "notes": [],
+  "book_errors": [
+   "Page 72 prints $1,166,000 for other highway costs, but the amounts in the breakdown below it add up to $1,191,000, which is $25,000 more."
   ]
  },
  {
@@ -20412,22 +20403,21 @@
   "source": "https://sleepyhollowny.gov/Archive.aspx?ADID=76",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-sleepy-hollow_2011-12_adopted_d9f38e16.pdf",
   "layout": "lettered-funds",
-  "verified": false,
+  "verified": true,
   "lines": 216,
-  "problems": [
-   "page 12: TOTAL FINANCIAL: printed 274,763 does not match the lines above it",
-   "page 16: TOTAL GENERAL GOVERNMENT SUPPORT: printed 2,290,155 does not match the lines above it",
-   "page 39: TOTAL EXPENDITURES: printed 12,243,950 does not match the lines above it",
-   "page 39: TOTAL TRANSFERS: printed 1,309,532 does not match the lines above it",
-   "page 39: TOTAL GENERAL FUND: printed 13,553,482 does not match the lines above it"
-  ],
+  "problems": [],
   "totals": 112,
   "detail": "",
-  "problem_count": 7,
+  "problem_count": 0,
   "notes": [
+   "page 58: TOTAL GENERAL REVENUES: printed total differs from its lines by $1",
+   "page 58: TOTAL GENERAL FUND REVENUES: printed total differs from its lines by $1",
    "page 15: : the book prints 214,000, which is not what its lines add up to; the larger total they belong to is right",
    "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
    "pages 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74: accounts listed without a column headed as adopted for this year; not read"
+  ],
+  "book_errors": [
+   "The $36,000 for the village assessor on page 12 is not in the total on the same page."
   ]
  },
  {
@@ -20831,18 +20821,16 @@
   ],
   "totals": 95,
   "detail": "",
-  "problem_count": 90,
+  "problem_count": 77,
   "notes": [
    "page 32: Total Serial Bonds: printed total differs from its lines by $1",
    "page 46: Total Library Fund: printed total differs from its lines by $1",
    "page 4: Expenditure summary, fund A expense: printed total differs from its lines by $206515",
    "page 4: Expenditure summary, fund L expense: printed total differs from its lines by $10901",
-   "page 4: Expenditure summary, fund F expense: printed total differs from its lines by $11302",
+   "page 4: Expenditure summary, fund F expense: printed total differs from its lines by $10102",
    "page 4: Expenditure summary, fund A revenue: printed total differs from its lines by $15262430",
    "page 4: Expenditure summary, fund L revenue: printed total differs from its lines by $1",
    "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
-   "page 28: account A9189 450 is out of order, but every reading of the scan gave the same code",
-   "page 28: account A9089 800.1 is out of order, but every reading of the scan gave the same code",
    "page 36: account F9040 800 is out of order, but every reading of the scan gave the same code",
    "page 40: account A1520  is out of order, but every reading of the scan gave the same code",
    "page 41: account A2770  is out of order, but every reading of the scan gave the same code",
@@ -21050,15 +21038,12 @@
   "source": "https://www.tarrytownny.gov/DocumentCenter/View/2603/2021-2022-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-tarrytown_2021-22_adopted_1b53ac1a.pdf",
   "layout": "tarrytown-worksheets",
-  "verified": false,
+  "verified": true,
   "lines": 463,
-  "problems": [
-   "page 55: Total General Fund Revenues: printed 26,965,544 does not match the lines above it",
-   "page 14: Expenditure summary, fund A revenue: printed 26,965,544 does not match the lines above it"
-  ],
+  "problems": [],
   "totals": 101,
   "detail": "",
-  "problem_count": 2,
+  "problem_count": 0,
   "notes": [
    "page 46: Total Employee Benefits: printed total differs from its lines by $1",
    "page 14: Expenditure summary, fund L expense: printed total differs from its lines by $1",
@@ -21073,6 +21058,9 @@
    "page 55: account A2853  is out of order, but every reading of the scan gave the same code",
    "page 55: account A5710  is out of order, but every reading of the scan gave the same code",
    "pages 18, 21, 24, 26, 28, 29, 32, 35, 38, 42, 43, 44, 47: some amounts could not be made out in one reading of the scan, or do not show a change that the totals include; they are taken from other readings of it and from the next year's book, which prints this budget too, and come to the printed totals"
+  ],
+  "book_errors": [
+   "The total on page 55 counts the $75,000 taken from the debt service reserve twice."
   ]
  },
  {

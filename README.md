@@ -62,6 +62,10 @@ that no data file has are in `reference/rates/`, each with the page it was read 
 there lists rollovers and gaps that districts published; the width of the range was set on the rows marked `tuning`, and the rows marked `test` were left for checking it.
 For cities, towns and villages only benefits are published, because pay and purchases failed the test.
 
+`reference/book_errors.json` lists budget books whose own printed figures do not agree. A listed book is published with a note
+as long as the errors found are exactly the ones listed. To take them all off the site, set `"show": false` there; to take one off,
+delete its entry. Then run `municipal` and `school-books`.
+
 Where a district's line budget has been read, health insurance, busing and tuition start from the newest real
 spending if the budget line was lower. `spending_test` compares the estimates with what districts spent a year later.
 `dependent_revenue.csv` has the revenue of Yonkers schools, which cannot levy taxes and so are in no tax cap report: their gap uses state

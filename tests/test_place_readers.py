@@ -73,6 +73,16 @@ def test_a_scan_that_added_up_is_kept(tmp_path):
     assert kept["a.pdf"]["tables"]["2020"]["amount"].to_list() == [5.0]
 
 
+def test_a_scan_let_through_with_a_note_goes_when_it_is_no_longer_listed(tmp_path):
+    from westchester_budgets.__main__ import SCANNED, _proven_scans
+
+    report = [{"place": "x", "budget_year": "2020", "file": "a.pdf", "verified": True, "notes": [SCANNED], "book_errors": ["Page 1 is off."]}]
+    (tmp_path / "report.json").write_text(json.dumps(report))
+    (tmp_path / "x").mkdir()
+    (tmp_path / "x/2020.csv").write_text("side,fund,amount,page,file\nexpense,A,5.0,1,a.pdf\n")
+    assert _proven_scans(tmp_path) == {}
+
+
 def test_only_a_place_that_changed_is_read_again():
     from westchester_budgets.__main__ import _reading_keys
 
@@ -90,6 +100,8 @@ def test_the_code_a_place_is_read_with():
     names = {p.name for p in books.code_for("village-of-tarrytown")}  # it borrows from two other places' readers
     assert {"municipal_pdf.py", "scans.py", "village_of_tarrytown.py", "village_of_pelham.py", "town_of_cortlandt.py"} <= names
     assert "village_of_pelham.py" not in {p.name for p in books.code_for("village-of-larchmont")}
+    assert {p.name for p in books.code_for("county-of-westchester")} >= {"county_pdf.py", "county_budget_lines.csv"}
+    assert "county_pdf.py" not in names  # a change to the county's reader leaves the other places as they are
 
 
 def test_new_rochelles_older_books_list_some_accounts_by_school():

@@ -1,0 +1,1001 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,010,1010,110,TOWN BOARD,SALARIES (4 MEMBERS),90839.0,14,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1010,413,TOWN BOARD,SUPPLIES MISCELLANEOUS,15000.0,14,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,110,TOWN JUSTICES,SALARIES,354530.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,114,TOWN JUSTICES,TEMP. SVCS.,25000.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,119,TOWN JUSTICES,LIQUIDATION,0.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,120,TOWN JUSTICES,LONGEVITY,2435.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,199,TOWN JUSTICES,OVERTIME,4000.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,210,TOWN JUSTICES,EQUIPMENT,0.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,413,TOWN JUSTICES,SUPPLIES MISC.,7000.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,421,TOWN JUSTICES,TELEPHONE,800.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,422,TOWN JUSTICES,LIGHT POWER,0.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,442,TOWN JUSTICES,EQUIPMENT RENTAL,200.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,444,TOWN JUSTICES,EQUIPMENT MAINTENANCE,2000.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,454,TOWN JUSTICES,JUROR FEES,500.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,455,TOWN JUSTICES,COURT ATTENDANT,17000.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,462,TOWN JUSTICES,POSTAGE,0.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,463,TOWN JUSTICES,EDUCATION TRAINING,0.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1110,468,TOWN JUSTICES,COURT STENO,26116.0,16,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1220,110,TOWN SUPERVISOR,SALARIES,360916.0,18,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1220,114,TOWN SUPERVISOR,TEMPORARY SERVICES,0.0,18,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1220,119,TOWN SUPERVISOR,LIQUIDATION PAY,0.0,18,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1220,120,TOWN SUPERVISOR,LONGEVITY,4234.0,18,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1220,199,TOWN SUPERVISOR,OVERTIME,1336.0,18,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1220,210,TOWN SUPERVISOR,EQUIPMENT,0.0,18,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1220,413,TOWN SUPERVISOR,SUPPLIES MISC.,25000.0,18,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1220,421,TOWN SUPERVISOR,TELEPHONE,3300.0,18,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1220,464,TOWN SUPERVISOR,AUTO,500.0,18,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1315,110,TOWN COMPTROLLER,SALARIES,407046.0,20,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1315,114,TOWN COMPTROLLER,TEMPORARY SERVICES,10000.0,20,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1315,119,TOWN COMPTROLLER,LIQUIDATION PAY,0.0,20,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1315,120,TOWN COMPTROLLER,LONGEVITY,6290.0,20,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1315,199,TOWN COMPTROLLER,OVERTIME,2117.0,20,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1315,210,TOWN COMPTROLLER,EQUIPMENT,2000.0,20,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1315,413,TOWN COMPTROLLER,SUPPLIES MISC.,6000.0,20,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1315,421,TOWN COMPTROLLER,TELEPHONE,1400.0,20,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1315,456,TOWN COMPTROLLER,CONSULTANTS,8000.0,20,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1315,463,TOWN COMPTROLLER,EDUCATION CONVENTIONS,2000.0,20,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1320,453,AUDITOR,PROFESSIONAL SERVICES,53493.0,22,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1330,110,TAX COLLECTION,SALARIES,279378.0,24,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1330,114,TAX COLLECTION,TEMPORARY SERVICES,10000.0,24,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1330,119,TAX COLLECTION,LIQUIDATION PAY,0.0,24,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1330,120,TAX COLLECTION,LONGEVITY,3040.0,24,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1330,199,TAX COLLECTION,OVERTIME,0.0,24,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1330,210,TAX COLLECTION,EQUIPMENT,0.0,24,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1330,413,TAX COLLECTION,SUPPLIES MISC.,5000.0,24,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1330,421,TAX COLLECTION,TELEPHONE,1000.0,24,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1330,441,TAX COLLECTION,PRINTING,4000.0,24,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1330,444,TAX COLLECTION,EQUIPMENT MAINTENANCE,8500.0,24,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1330,463,TAX COLLECTION,EDUCATION,500.0,24,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1330,464,TAX COLLECTION,AUTO,500.0,24,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1345,110,PURCHASING,SALARIES,429884.0,26,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1345,114,PURCHASING,TEMP SVCS.,5000.0,26,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1345,119,PURCHASING,LIQUIDATION PAY,0.0,26,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1345,120,PURCHASING,LONGEVITY,11710.0,26,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1345,199,PURCHASING,OVERTIME,0.0,26,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1345,210,PURCHASING,EQUIPMENT,0.0,26,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1345,413,PURCHASING,SUPPLIES MISC.,6000.0,26,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1345,421,PURCHASING,TELEPHONE,3000.0,26,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1345,443,PURCHASING,BUILDING MAINTENANCE,500.0,26,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1345,444,PURCHASING,MAINTENANCE OF EQUIPMENT,500.0,26,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1345,463,PURCHASING,EDUCATION CONVENTIONS,2000.0,26,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1345,464,PURCHASING,AUTO,1000.0,26,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,110,ASSESSMENT,SALARIES,252948.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,114,ASSESSMENT,TEMPORARY SERVICES,26000.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,119,ASSESSMENT,LIQUIDATION,0.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,120,ASSESSMENT,LONGEVITY,2290.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,199,ASSESSMENT,OVERTIME,3000.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,210,ASSESSMENT,EQUIPMENT,0.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,412,ASSESSMENT,FUEL,500.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,413,ASSESSMENT,SUPPLIES MISC.,5000.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,414,ASSESSMENT,AUTO PARTS,0.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,421,ASSESSMENT,TELEPHONE,250.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,444,ASSESSMENT,EQUIPMENT MAINTENANCE,5400.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,453,ASSESSMENT,PROFESSIONAL SERVICES,25000.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,456,ASSESSMENT,CONSULTANTS,20000.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,463,ASSESSMENT,EDUCATION CONVENTIONS,1000.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,464,ASSESSMENT,AUTO,500.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1355,475,ASSESSMENT,TOWN APPOINTED BOARDS,450.0,28,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1410,110,TOWN CLERK,SALARIES,283703.0,30,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1410,114,TOWN CLERK,TEMPORARY SERVICES,3884.0,30,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1410,119,TOWN CLERK,LIQUIDATION PAY,0.0,30,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1410,120,TOWN CLERK,LONGEVITY,4835.0,30,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1410,199,TOWN CLERK,OVERTIME,0.0,30,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1410,210,TOWN CLERK,EQUIPMENT,0.0,30,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1410,413,TOWN CLERK,SUPPLIES MISC.,20000.0,30,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1410,421,TOWN CLERK,TELEPHONE,1300.0,30,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1410,463,TOWN CLERK,EDUCATION CONVENTIONS,700.0,30,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1410,464,TOWN CLERK,AUTO,0.0,30,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1420,110,LAW,SALARIES,247829.0,32,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1420,114,LAW,TEMPORARY SERVICES,0.0,32,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1420,119,LAW,LIQUIDATION,0.0,32,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1420,120,LAW,LONGEVITY,4000.0,32,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1420,199,LAW,OVERTIME,0.0,32,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1420,210,LAW,EQUIPMENT,0.0,32,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1420,413,LAW,SUPPLIES MISC.,25000.0,32,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1420,421,LAW,TELEPHONE,0.0,32,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1420,452,LAW,LEGAL COUNSEL,175000.0,32,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,110,ENGINEERING,SALARIES,530532.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,114,ENGINEERING,TEMPORARY SERVICES,2500.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,119,ENGINEERING,LIQUIDATION PAY,0.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,120,ENGINEERING,LONGEVITY,7875.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,199,ENGINEERING,OVERTIME,0.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,210,ENGINEERING,EQUIPMENT,0.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,220,ENGINEERING,VEHICLES,0.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,412,ENGINEERING,FUEL,2500.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,413,ENGINEERING,SUPPLIES MISC.,12000.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,414,ENGINEERING,AUTO PARTS,0.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,421,ENGINEERING,TELEPHONE,4000.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,441,ENGINEERING,PRINTING,1000.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,451,ENGINEERING,SURVEYING/MAP PREPARATION,7500.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,456,ENGINEERING,CONSULTANTS,50366.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,463,ENGINEERING,EDUCATION CONVENTIONS,5000.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1440,464,ENGINEERING,AUTO,0.0,34,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1450,114,ELECTIONS,TEMPORARY SERVICES,0.0,36,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1450,210,ELECTIONS,EQUIPMENT,0.0,36,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1450,413,ELECTIONS,SUPPLIES MISC.,0.0,36,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1450,421,ELECTIONS,TELEPHONE,0.0,36,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1450,440,ELECTIONS,COUNTY CONTRACT,45061.0,36,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1450,444,ELECTIONS,EQUIPMENT MAINTENANCE,0.0,36,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1450,449,ELECTIONS,RENTAL POLLS,0.0,36,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1450,450,ELECTIONS,CUSTODIANS,0.0,36,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1450,458,ELECTIONS,PARTY REPS,0.0,36,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1450,461,ELECTIONS,TRANSPORTATION EQUIPMENT,15000.0,36,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1450,464,ELECTIONS,AUTO MILEAGE,0.0,36,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,110,DEPARTMENT OF ENVIRONMENTAL SERVICES,SALARIES,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,114,DEPARTMENT OF ENVIRONMENTAL SERVICES,TEMPORARY SERVICES,20000.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,120,DEPARTMENT OF ENVIRONMENTAL SERVICES,LONGEVITY,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,119,DEPARTMENT OF ENVIRONMENTAL SERVICES,LIQUIDATION PAY,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,210,DEPARTMENT OF ENVIRONMENTAL SERVICES,EQUIPMENT,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,220,DEPARTMENT OF ENVIRONMENTAL SERVICES,VEHICLES,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,429,DEPARTMENT OF ENVIRONMENTAL SERVICES,HOMELAND SECURITY,7800.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,413,DEPARTMENT OF ENVIRONMENTAL SERVICES,SUPPLIES MISC.,500.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,421,DEPARTMENT OF ENVIRONMENTAL SERVICES,TELEPHONE,200.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,422,DEPARTMENT OF ENVIRONMENTAL SERVICES,LIGHT POWER,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,440,DEPARTMENT OF ENVIRONMENTAL SERVICES,OUTSIDE CONTRACTS,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,441,DEPARTMENT OF ENVIRONMENTAL SERVICES,PRINTING,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,442,DEPARTMENT OF ENVIRONMENTAL SERVICES,RENTAL,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,443,DEPARTMENT OF ENVIRONMENTAL SERVICES,BLDG MAINTENANCE,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,450,DEPARTMENT OF ENVIRONMENTAL SERVICES,CUSTODIANS,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,456,DEPARTMENT OF ENVIRONMENTAL SERVICES,CONSULTANTS,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,448,DEPARTMENT OF ENVIRONMENTAL SERVICES,SAFETY COMMITTEE,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,463,DEPARTMENT OF ENVIRONMENTAL SERVICES,EDU. CONVENTIONS,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1490,464,DEPARTMENT OF ENVIRONMENTAL SERVICES,AUTO,0.0,38,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,110,BUILDINGS - DES,SALARIES,71252.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,114,BUILDINGS - DES,TEMPORARY SERVICES,25000.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,120,BUILDINGS - DES,LONGEVITY,1455.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,199,BUILDINGS - DES,OVERTIME,62000.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,201,BUILDINGS - DES,CAPITAL CONSTRUCTION,0.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,205,BUILDINGS - DES,PURCHASE OF PROPERTY,0.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,210,BUILDINGS - DES,EQUIPMENT,0.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,220,BUILDINGS - DES,VEHICLES,0.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,411,BUILDINGS - DES,HEATING FUEL,64000.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,412,BUILDINGS - DES,FUEL OIL,2000.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,413,BUILDINGS - DES,SUPPLIES MISC.,20000.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,416,BUILDINGS - DES,UNIFORMS,0.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,420,BUILDINGS - DES,MAINT. MATERIALS,0.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,421,BUILDINGS - DES,TELEPHONE,38000.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,422,BUILDINGS - DES,LIGHT POWER,75000.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,423,BUILDINGS - DES,WATER,4000.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,442,BUILDINGS - DES,RENTALS,15500.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,443,BUILDINGS - DES,BUILDING MAINTENANCE,65000.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,444,BUILDINGS - DES,EQUIPMENT MAINTENANCE,0.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,453,BUILDINGS - DES,PROFESSIONAL SERVICES,0.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1620,448,BUILDINGS - DES,SAFETY COMMITTEE,0.0,40,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,110,CENTRAL GARAGE - DES,SALARIES,80767.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,114,CENTRAL GARAGE - DES,TEMPORARY SERVICES,0.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,119,CENTRAL GARAGE - DES,LIQUIDATION PAY,0.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,120,CENTRAL GARAGE - DES,LONGEVITY,2600.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,199,CENTRAL GARAGE - DES,OVERTIME,0.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,210,CENTRAL GARAGE - DES,EQUIPMENT,0.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,220,CENTRAL GARAGE - DES,VEHICLES,0.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,412,CENTRAL GARAGE - DES,FUEL,7000.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,413,CENTRAL GARAGE - DES,SUPPLIES MISC.,6000.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,414,CENTRAL GARAGE - DES,AUTO PARTS,2000.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,416,CENTRAL GARAGE - DES,UNIFORMS,0.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,420,CENTRAL GARAGE - DES,MAINTENANCE MATERIALS,0.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,442,CENTRAL GARAGE - DES,RENTAL,0.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,443,CENTRAL GARAGE - DES,BUILDING MAINTENANCE,0.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,444,CENTRAL GARAGE - DES,EQUIPMENT MAINTENANCE,0.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,463,CENTRAL GARAGE - DES,EDUCATION CONVENTIONS,0.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1640,464,CENTRAL GARAGE - DES,AUTO TRAVEL,0.0,42,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1670,210,CENTRAL PRINTING,EQUIPMENT,5000.0,44,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1670,413,CENTRAL PRINTING,SUPPLIES MISC.,10000.0,44,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1670,441,CENTRAL PRINTING,PRINTING ADVERTISING,7500.0,44,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1670,444,CENTRAL PRINTING,EQUIPMENT MAINTENANCE,3000.0,44,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1670,462,CENTRAL PRINTING,POSTAGE,50000.0,44,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1680,210,CENTRAL DATA PROCESSING,EQUIPMENT,50000.0,45,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1680,413,CENTRAL DATA PROCESSING,SUPPLIES MISC.,25000.0,45,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1680,421,CENTRAL DATA PROCESSING,TELEPHONE,0.0,45,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1680,444,CENTRAL DATA PROCESSING,EQUIPMENT MAINTENANCE,20650.0,45,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1680,456,CENTRAL DATA PROCESSING,CONSULTANTS,25000.0,45,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1900,434,SPECIAL ITEMS,INSURANCE,100000.0,46,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1900,460,SPECIAL ITEMS,CONTINGENCY,222464.0,46,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1900,476,SPECIAL ITEMS,JUDGEMENTS CLAIMS,50000.0,46,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1900,480,SPECIAL ITEMS,MUNICIPAL ASSOCIATION DUES,10000.0,46,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1900,481,SPECIAL ITEMS,CODIFICATION OF TOWN LAW,0.0,46,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1900,482,SPECIAL ITEMS,TAXES - TOWN PROPERTY,10000.0,46,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1900,485,SPECIAL ITEMS,BOND ISSUANCE EXPENSE,0.0,46,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,1980,400,"",CONTRIBUTION TO NYS MTA TAX,20000.0,46,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,3150,442,PUBLIC SAFETY - JAIL,RENTAL,7000.0,47,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,3310,241,TRAFFIC CONTROL,SIGNS,25000.0,48,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,3310,242,TRAFFIC CONTROL,SIGNALS,5000.0,48,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,3310,413,TRAFFIC CONTROL,SUPPLIES MISCELLANEOUS,5000.0,48,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,3310,422,TRAFFIC CONTROL,LIGHT POWER,80000.0,48,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,3310,444,TRAFFIC CONTROL,MAINTENANCE,0.0,48,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,4525,477,"",NORTHWEST GUIDANCE,0.0,49,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,4525,478,"",PEEKSKILL HEALTH CARE,15000.0,49,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,4525,479,"",NORTHERN WEST. SHELTER,0.0,49,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,4540,453,AMBULANCE,PROFESSIONAL SERVICES,17500.0,49,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,4560,453,"",PROFESSIONAL SERVICES,0.0,49,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5010,110,SUPERINTENDENT OF HIGHWAY,SALARIES,291996.0,50,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5010,114,SUPERINTENDENT OF HIGHWAY,TEMPORARY SERVICES,0.0,50,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5010,119,SUPERINTENDENT OF HIGHWAY,LIQUIDATION PAY,0.0,50,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5010,120,SUPERINTENDENT OF HIGHWAY,LONGEVITY,5035.0,50,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5010,199,SUPERINTENDENT OF HIGHWAY,OVERTIME,0.0,50,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5010,210,SUPERINTENDENT OF HIGHWAY,EQUIPMENT,0.0,50,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5010,220,SUPERINTENDENT OF HIGHWAY,VEHICLES,0.0,50,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5010,413,SUPERINTENDENT OF HIGHWAY,SUPPLIES MISC.,14000.0,50,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5010,448,SUPERINTENDENT OF HIGHWAY,SAFETY COMMITTEE,0.0,50,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5010,453,SUPERINTENDENT OF HIGHWAY,PROFESSIONAL SERVICES,0.0,50,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5010,463,SUPERINTENDENT OF HIGHWAY,EDUCATIONS CONVENTIONS,0.0,50,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5010,421,SUPERINTENDENT OF HIGHWAY,TELEPHONE,11000.0,50,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5132,210,HIGHWAY GARAGE - VERPLANCK,EQUIPMENT,0.0,52,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5132,411,HIGHWAY GARAGE - VERPLANCK,HEATING FUEL,25000.0,52,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5132,413,HIGHWAY GARAGE - VERPLANCK,SUPPLIES MISC.,16500.0,52,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5132,422,HIGHWAY GARAGE - VERPLANCK,LIGHT POWER,15000.0,52,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,5132,443,HIGHWAY GARAGE - VERPLANCK,PROPERTY MAINTENANCE,4000.0,52,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6510,472,VETERANS,ROOMS FOR VET. ORGS.,750.0,53,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6510,473,VETERANS,MEMORIAL DAY EXPENSES,2500.0,53,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,110,PROGRAMS FOR THE AGING,SALARIES,236734.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,114,PROGRAMS FOR THE AGING,TEMPORARY SERVICES,20000.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,120,PROGRAMS FOR THE AGING,LONGEVITY,4000.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,119,PROGRAMS FOR THE AGING,LIQUIDATION PAY,0.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,199,PROGRAMS FOR THE AGING,OVERTIME,0.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,210,PROGRAMS FOR THE AGING,EQUIPMENT,6000.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,220,PROGRAMS FOR THE AGING,VEHICLES,0.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,411,PROGRAMS FOR THE AGING,HEATING FUEL,44000.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,412,PROGRAMS FOR THE AGING,FUEL,0.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,413,PROGRAMS FOR THE AGING,SUPPLIES MISC.,10000.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,414,PROGRAMS FOR THE AGING,AUTO PARTS,500.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,421,PROGRAMS FOR THE AGING,TELEPHONE,6000.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,422,PROGRAMS FOR THE AGING,LIGHT POWER,27000.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,443,PROGRAMS FOR THE AGING,BUILDING MAINTENANCE,17000.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,440,PROGRAMS FOR THE AGING,OUTSIDE CONTRACTS,1600.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,453,PROGRAMS FOR THE AGING,PROFESSIONAL SERVICES,26000.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,463,PROGRAMS FOR THE AGING,EDUCATION SEMINARS,100.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,464,PROGRAMS FOR THE AGING,AUTO TRAVEL,16000.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6772,466,PROGRAMS FOR THE AGING,ENTERTAINMENT,6500.0,54,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6773,110,NUTRITION,SALARIES,118069.0,56,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6773,119,NUTRITION,LIQUIDATION PAY,0.0,56,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6773,120,NUTRITION,LONGEVITY,1300.0,56,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6773,210,NUTRITION,EQUIPMENT,0.0,56,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6773,220,NUTRITION,VEHICLES,0.0,56,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6773,410,NUTRITION,FOOD SUPPLIES,35000.0,56,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6773,412,NUTRITION,FUEL,6000.0,56,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6773,413,NUTRITION,SUPPLIES MISC.,6000.0,56,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6773,414,NUTRITION,AUTO PARTS,1700.0,56,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6773,421,NUTRITION,TELEPHONE,2500.0,56,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6773,440,NUTRITION,OUTSIDE CONTRACTS,77000.0,56,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6773,444,NUTRITION,EQUIPMENT REPAIRS,0.0,56,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6774,110,TITLE IIB,SALARIES,0.0,58,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6774,413,TITLE IIB,SUPPLIES MISC,0.0,58,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6774,414,TITLE IIB,AUTO PARTS,0.0,58,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6774,421,TITLE IIB,TELEPHONE,850.0,58,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6774,440,TITLE IIB,OUTSIDE CONTRACTS,22000.0,58,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,6774,464,TITLE IIB,AUTO TRAVEL,0.0,58,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,110,RECREATION ADMINISTRATION,SALARIES,626697.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,114,RECREATION ADMINISTRATION,TEMPORARY SERVICES,0.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,119,RECREATION ADMINISTRATION,LIQUIDATION PAY,0.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,120,RECREATION ADMINISTRATION,LONGEVITY,17890.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,199,RECREATION ADMINISTRATION,OVERTIME,10000.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,210,RECREATION ADMINISTRATION,EQUIPMENT,2000.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,220,RECREATION ADMINISTRATION,VEHICLES,0.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,412,RECREATION ADMINISTRATION,FUEL,4000.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,413,RECREATION ADMINISTRATION,SUPPLIES MISC.,9000.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,414,RECREATION ADMINISTRATION,AUTO PARTS,500.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,421,RECREATION ADMINISTRATION,TELEPHONE,4000.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,441,RECREATION ADMINISTRATION,PRINTING,40000.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,444,RECREATION ADMINISTRATION,EQUIPMENT MAINTENANCE,9000.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,456,RECREATION ADMINISTRATION,PRINTING ADVERTISING,0.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,457,RECREATION ADMINISTRATION,INSTRUCTORS,0.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,462,RECREATION ADMINISTRATION,POSTAGE,11000.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,463,RECREATION ADMINISTRATION,EDUCATION CONVENTIONS,2000.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7020,464,RECREATION ADMINISTRATION,AUTO TRAVEL,500.0,60,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7270,466,BAND CONCERTS/PARAMOUNT CENTER,ENTERTAINMENT,15000.0,62,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7550,469,CELEBRATIONS/SPECIAL PROJECTS,CELEBRATIONS,0.0,62,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,8820,470,CEMETERIES,VAN CORTLANDTVILLE,11000.0,62,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,8820,443,CEMETERIES,MAINTENANCE,0.0,62,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,8820,471,CEMETERIES,POTTERS FIELD,2000.0,62,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7510,475,HISTORIAN,HISTORIAN,8000.0,64,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7310,114,YOUTH ACTIVITIES,TEPORARY SERVICES,70000.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7310,199,YOUTH ACTIVITIES,OVERTIME,1200.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7310,210,YOUTH ACTIVITIES,EQUIPMENT,0.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7310,409,YOUTH ACTIVITIES,PROGRAM SUPPLIES,18000.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7310,413,YOUTH ACTIVITIES,SUPPLIES MISC.,3000.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7310,415,YOUTH ACTIVITIES,ATHLETIC SUPPLIES,35000.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7310,442,YOUTH ACTIVITIES,SCHOOL RENTAL,35000.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7310,457,YOUTH ACTIVITIES,INSTRUCTORS,165000.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7310,464,YOUTH ACTIVITIES,AUTO TRAVEL,0.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7311,110,YOUTH EMPLOYMENT SERVICE,SALARIES,11000.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7311,413,YOUTH EMPLOYMENT SERVICE,SUPPLIES MISC.,500.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7311,421,YOUTH EMPLOYMENT SERVICE,TELEPHONE,0.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7311,441,YOUTH EMPLOYMENT SERVICE,PRINTING,250.0,65,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,110,PARKS - TEEN CENTER (DSAS),SALARIES,136164.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,114,PARKS - TEEN CENTER (DSAS),TEMPORARY SERVICES,30200.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,120,PARKS - TEEN CENTER (DSAS),LONGEVITY,0.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,199,PARKS - TEEN CENTER (DSAS),OVERTIME,0.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,210,PARKS - TEEN CENTER (DSAS),EQUIPMENT,0.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,220,PARKS - TEEN CENTER (DSAS),VEHICLES,0.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,409,PARKS - TEEN CENTER (DSAS),PROGRAM SUPPLIES,3000.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,410,PARKS - TEEN CENTER (DSAS),FOOD,1000.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,411,PARKS - TEEN CENTER (DSAS),HEATING FUEL,0.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,413,PARKS - TEEN CENTER (DSAS),SUPPLIES,4000.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,415,PARKS - TEEN CENTER (DSAS),REG. SUPPLIES,500.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,421,PARKS - TEEN CENTER (DSAS),TELEPHONE,1800.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,422,PARKS - TEEN CENTER (DSAS),LIGHT POWER,12000.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,423,PARKS - TEEN CENTER (DSAS),WATER,150.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,440,PARKS - TEEN CENTER (DSAS),OUTSIDE CONTRACTS,5000.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,443,PARKS - TEEN CENTER (DSAS),BUILDING MAINTENANCE,1500.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,453,PARKS - TEEN CENTER (DSAS),PROFESSIONAL SERVICES,0.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,457,PARKS - TEEN CENTER (DSAS),INSTRUCTORS,3500.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,463,PARKS - TEEN CENTER (DSAS),EDUCATION CONVENTIONS,500.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,466,PARKS - TEEN CENTER (DSAS),ENTERTAINMENT,3500.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,464,PARKS - TEEN CENTER (DSAS),AUTO /TRAVEL,1200.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7312,494,PARKS - TEEN CENTER (DSAS),DRUG FREE COMM. GRANT,100000.0,66,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7315,220,N.O.R.W.E.S.T.,VEHICLES,0.0,68,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,7315,440,N.O.R.W.E.S.T.,SERVICE CONTRACT,50169.0,68,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9010,805,"",STATE RETIREMENT,740500.0,70,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9030,810,"",SOCIAL SECURITY,430000.0,70,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9040,815,"",WORKMAN'S COMPENSATION,110000.0,70,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9045,820,"",LIFE INSURANCE,30000.0,70,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9050,825,"",UNEMPLOYMENT INSURANCE,5000.0,70,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9060,830,"",HEALTH INSURANCE,1765500.0,70,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9070,835,"",DENTAL INSURANCE,100000.0,70,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9710,610,"",PRINCIPAL,182190.0,71,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9710,710,"",INTEREST,82003.0,71,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9720,610,"",PRINCIPAL,51000.0,71,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9720,710,"",INTEREST,11322.0,71,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9730,610,"",PRINCIPAL,0.0,71,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9730,710,"",INTEREST,0.0,71,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,010,9710,710,"",INTEREST,0.0,71,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,015,7410,453,LIBRARY,PROFESSIONAL SEI,605000.0,75,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,1320,453,AUDITOR,PROFESSIONAL SERVICES,38300.0,78,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,1900,434,SPECIAL ITEMS,INSURANCE,85000.0,79,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,1900,476,SPECIAL ITEMS,JUDGMENTS CLAIMS,10000.0,79,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,1900,485,SPECIAL ITEMS,BOND ISSUANCE EXPENSE,0.0,79,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,1990,460,"",CONTINGENCY,250299.0,79,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,1980,480,"",CONTRIBUTION TO NYS MTA TAX,16000.0,79,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,110,POLICE,SALARIES,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,114,POLICE,TEMPORARY SERVICES,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,119,POLICE,LIQUIDATION PAY,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,120,POLICE,LONGEVITY,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,181,POLICE,UNIFORM ALLOWANCE,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,182,POLICE,HOLIDAY PAY,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,183,POLICE,NIGHT DIFFERENTIAL,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,199,POLICE,OVERTIME,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,210,POLICE,EQUIPMENT,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,413,POLICE,SUPPLIES MISC.,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,416,POLICE,UNIFORMS,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,421,POLICE,TELEPHONE,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,431,POLICE,DARE/SRO PROGRAM,100000.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,440,POLICE,OUTSIDE CONTRACTS,898051.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,442,POLICE,EQUIPMENT RENTAL,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,443,POLICE,BUILDING MAINTENANCE,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,444,POLICE,EQUIPMENT MAINTENANCE,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,453,POLICE,PROF. OUTPLACEMENT SERVICES,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,463,POLICE,EDUCATION CONVENTIONS,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3120,464,POLICE,AUTOMOBILE,0.0,80,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,110,DOG CONTROL,SALARIES,0.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,114,DOG CONTROL,TEMP SERVICES,50000.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,120,DOG CONTROL,LONGEVITY,0.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,181,DOG CONTROL,UNIFORM ALLOWANCE,0.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,183,DOG CONTROL,NIGHT DIFFERENTIAL,0.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,199,DOG CONTROL,OVERTIME,0.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,210,DOG CONTROL,EQUIPMENT,0.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,220,DOG CONTROL,VEHICLES,0.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,413,DOG CONTROL,SUPPLIES MISC.,0.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,412,DOG CONTROL,FUEL,0.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,443,DOG CONTROL,OFFICE - BUILDING MAINT,0.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,453,DOG CONTROL,PROFESSIONAL SERVICES,25000.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,463,DOG CONTROL,EDUCATION CONVENTIONS,0.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3510,464,DOG CONTROL,AUTOMOBILE,0.0,82,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,110,CODE ENFORCEMENT,SALARIES,318183.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,114,CODE ENFORCEMENT,TEMPORARY SERVICES,15000.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,119,CODE ENFORCEMENT,LIQUIDATION,0.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,120,CODE ENFORCEMENT,LONGEVITY,8185.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,199,CODE ENFORCEMENT,OVERTIME,5000.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,210,CODE ENFORCEMENT,EQUIPMENT,0.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,220,CODE ENFORCEMENT,VEHICLES,0.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,412,CODE ENFORCEMENT,FUEL.,7500.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,413,CODE ENFORCEMENT,SUPPLIES MISC.,9000.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,414,CODE ENFORCEMENT,AUTO PARTS,0.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,421,CODE ENFORCEMENT,TELEPHONE,3500.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,440,CODE ENFORCEMENT,SERVICE CONTRACTS,6000.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,441,CODE ENFORCEMENT,PRINTING,500.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,444,CODE ENFORCEMENT,EQUIPMENT MAINTENANCE,0.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,462,CODE ENFORCEMENT,POSTAGE,0.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,463,CODE ENFORCEMENT,EDUCATION CONVENTIONS,750.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,464,CODE ENFORCEMENT,AUTOMOBILE,0.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,3620,475,CODE ENFORCEMENT,TOWN APPOINTED BOARDS,0.0,84,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,4020,110,REGISTRAR VITAL STATISTICS,SALARIES,16807.0,86,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,4020,413,REGISTRAR VITAL STATISTICS,SUPPLIES MISC.,0.0,86,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,110,PARKS - RECREATION a,SALARIES,596398.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,114,PARKS - RECREATION a,TEMPORARY SERVICES,35000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,119,PARKS - RECREATION a,LIQUIDATION PAY,0.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,120,PARKS - RECREATION a,LONGEVITY,14510.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,199,PARKS - RECREATION a,OVERTIME,16000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,210,PARKS - RECREATION a,EQUIPMENT,0.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,220,PARKS - RECREATION a,VEHICLES,0.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,411,PARKS - RECREATION a,HEATING FUEL,14000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,412,PARKS - RECREATION a,FUEL OIL,13000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,413,PARKS - RECREATION a,SUPPLIES,21000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,414,PARKS - RECREATION a,AUTO PARTS,13000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,416,PARKS - RECREATION a,UNIFORMS,4000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,418,PARKS - RECREATION a,SAND CLAY,0.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,420,PARKS - RECREATION a,MAINTENANCE MATERIALS,20000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,421,PARKS - RECREATION a,TELEPHONE,4000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,422,PARKS - RECREATION a,LIGHT POWER,19000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,440,PARKS - RECREATION a,OUTSIDE CONTRACTS,75000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,442,PARKS - RECREATION a,RENTAL,8500.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,443,PARKS - RECREATION a,BUILDINGS GROUNDS,15000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,444,PARKS - RECREATION a,EQUIPMENT REPAIRS,4500.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,453,PARKS - RECREATION a,PROFESSIONAL SVCS,0.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,463,PARKS - RECREATION a,EDUCATION CONVENTIONS,2000.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,464,PARKS - RECREATION a,AUTO TRAVEL,0.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7110,475,PARKS - RECREATION a,TOWN APPOINTED BOARDS,1500.0,88,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7140,114,PLAYGROUNDS REC CENTERS,TEMPORARY SERVICES,220000.0,90,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7140,199,PLAYGROUNDS REC CENTERS,OVERTIME,0.0,90,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7140,210,PLAYGROUNDS REC CENTERS,EQUIPMENT,0.0,90,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7140,409,PLAYGROUNDS REC CENTERS,PROGRAM SUPPLIES,5000.0,90,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7140,413,PLAYGROUNDS REC CENTERS,SUPPLIES MISC.,3500.0,90,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7140,415,PLAYGROUNDS REC CENTERS,ATHLETIC SUPPLIES,0.0,90,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7140,421,PLAYGROUNDS REC CENTERS,TELEPHONE,0.0,90,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7140,440,PLAYGROUNDS REC CENTERS,OUTSIDE CONTRACTS,155000.0,90,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7140,442,PLAYGROUNDS REC CENTERS,RENTAL,0.0,90,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7140,463,PLAYGROUNDS REC CENTERS,EDUCATION,250.0,90,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7140,464,PLAYGROUNDS REC CENTERS,AUTO TRAVEL,700.0,90,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7140,466,PLAYGROUNDS REC CENTERS,ENTERTAINMENT,62000.0,90,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,114,C.J. COOK POOL,TEMPORARY SERVICES,321236.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,199,C.J. COOK POOL,OVERTIME,10000.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,201,C.J. COOK POOL,CAPITAL CONSTRUCTION,0.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,210,C.J. COOK POOL,EQUIPMENT,0.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,413,C.J. COOK POOL,MISC. SUPPLIES,10000.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,415,C.J. COOK POOL,ATHLETIC SUPPLIES,6000.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,417,C.J. COOK POOL,POOL SUPPLIES,16000.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,421,C.J. COOK POOL,TELEPHONE,4000.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,422,C.J. COOK POOL,LIGHT POWER,20000.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,423,C.J. COOK POOL,WATER,20000.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,440,C.J. COOK POOL,OUTSIDE CONTRACTS,22000.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,443,C.J. COOK POOL,MAINTENANCE,20000.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,453,C.J. COOK POOL,PROFESSIONAL SERVICES,1000.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7180,464,C.J. COOK POOL,AUTO/TRAVEL,200.0,91,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,114,SPROUT BROOK PARK,TEMPORARY SERVICES,0.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,199,SPROUT BROOK PARK,OVERTIME,0.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,201,SPROUT BROOK PARK,CAPITAL CONSTRUCTION,0.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,210,SPROUT BROOK PARK,EQUIPMENT,0.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,413,SPROUT BROOK PARK,MISC. SUPPLIES,1500.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,415,SPROUT BROOK PARK,ATHLETIC SUPPLIES,0.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,417,SPROUT BROOK PARK,POOL SUPPLIES,0.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,420,SPROUT BROOK PARK,MAINTENANCE MATERIALS,0.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,421,SPROUT BROOK PARK,TELEPHONE,0.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,422,SPROUT BROOK PARK,LIGHT POWER,20000.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,423,SPROUT BROOK PARK,WATER,250.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,443,SPROUT BROOK PARK,MAINTENANCE,2500.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,453,SPROUT BROOK PARK,PROFESSIONAL SERVICES,1000.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7181,464,SPROUT BROOK PARK,AUTO,0.0,92,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7620,114,ADULT RECREATION,TEMPORARY SERVICES,14000.0,93,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7620,409,ADULT RECREATION,PROGRAM SUPPLIES,1000.0,93,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7620,413,ADULT RECREATION,SUPPLIES MISC.,300.0,93,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7620,415,ADULT RECREATION,ATHLETIC SUPPLIES,5000.0,93,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7620,442,ADULT RECREATION,RENTAL,17000.0,93,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,7620,457,ADULT RECREATION,INSTRUCTORS,21000.0,93,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8010,110,ZONING,SALARIES,25448.0,94,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8010,114,ZONING,TEMPORARY SERVICES,0.0,94,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8010,119,ZONING,LIQUIDATION PAY,0.0,94,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8010,120,ZONING,LONGEVITY,0.0,94,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8010,199,ZONING,OVERTIME,0.0,94,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8010,210,ZONING,EQUIPMENT,0.0,94,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8010,413,ZONING,SUPPLIES MISC.,0.0,94,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8010,441,ZONING,PRINTING ADVERTISING,1000.0,94,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8010,440,ZONING,SERVICE CONTRACTS,1500.0,94,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,110,PLANNING,SALARIES,438586.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,114,PLANNING,TEMPORARY SERVICES,0.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,199,PLANNING,LIQUIDATION PAY,0.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,120,PLANNING,LONGEVITY,7436.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,199,PLANNING,OVERTIME,0.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,210,PLANNING,EQUIPMENT,0.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,220,PLANNING,VEHICLES,0.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,413,PLANNING,SUPPLIES MISC.,20000.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,421,PLANNING,TELEPHONE,1000.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,440,PLANNING,OUTSIDE CONTRACTS,0.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,441,PLANNING,PRINTING ADVERTISING,3500.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,452,PLANNING,LEGAL COUNSEL,0.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,456,PLANNING,CONSULTANTS,20000.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,463,PLANNING,EDUCATION CONVENTIONS,1500.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,464,PLANNING,AUTO TRAVEL,2000.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,474,PLANNING,CAC.,3000.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8020,475,PLANNING,TOWN APPOINTED BOARDS,0.0,96,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,110,SANITATION,SALARIES,2415820.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,114,SANITATION,TEMPORARY SERVICES,80000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,119,SANITATION,LIQUIDATION PAY,0.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,120,SANITATION,LONGEVITY,50000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,199,SANITATION,OVERTIME,6000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,210,SANITATION,EQUIPMENT,0.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,220,SANITATION,VEHICLES,53471.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,411,SANITATION,HEATING OIL,22000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,412,SANITATION,FUEL,110000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,413,SANITATION,SUPPLIES MISC.,28000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,414,SANITATION,AUTO PARTS,147000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,416,SANITATION,UNIFORMS,9000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,420,SANITATION,MAINTENANCE MATERIALS,2000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,421,SANITATION,TELEPHONE,3000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,422,SANITATION,LIGHT POWER,25000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,440,SANITATION,SERVICE CONTRACTS,0.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,442,SANITATION,RENTAL,0.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,443,SANITATION,BUILDING MAINTENANCE,25000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,444,SANITATION,EQUIPMENT MAINTENANCE,7000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,447,SANITATION,TIPPING FEES,420000.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,448,SANITATION,SAFETY COMMITTEE,0.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8160,463,SANITATION,EDUCATION CONVENTIONS,0.0,98,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,110,RECYCLING,SALARIES,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,114,RECYCLING,TEMPORARY SERVICES.,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,120,RECYCLING,LONGEVITY,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,199,RECYCLING,OVERTIME,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,210,RECYCLING,EQUIPMENT,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,220,RECYCLING,VEHICLES,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,411,RECYCLING,HEATING OIL,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,412,RECYCLING,FUEL,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,413,RECYCLING,SUPPLIES MISC.,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,414,RECYCLING,AUTO PARTS,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,416,RECYCLING,UNIFORMS,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,422,RECYCLING,LIGHT POWER,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,421,RECYCLING,TELEPHONE,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,441,RECYCLING,PRINTING,2000.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,443,RECYCLING,BUILDING MAINTENANCE,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,444,RECYCLING,EQUIPMENT MAINTENANCE,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,453,RECYCLING,PROFESSIONAL SERVICES,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,447,RECYCLING,TIPPING FEES,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,462,RECYCLING,POSTAGE,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,8165,463,RECYCLING,EDUCATION CONVENTIONS,0.0,100,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,9010,805,"",STATE RETIREMENT,555000.0,102,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,9030,810,"",SOCIAL SECURITY,340000.0,102,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,9040,815,"",WORKMAN'S COMPENSATION,210000.0,102,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,9045,820,"",LIFE INSURANCE,6525.0,102,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,9050,825,"",UNEMPLOYMENT INSURANCE,4000.0,102,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,9060,830,"",HEALTH INSURANCE,1380000.0,102,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,9070,835,"",DENTAL INSURANCE,100000.0,102,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,9720,610,"",PRINCIPAL,0.0,103,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,020,9720,710,"",INTEREST,0.0,103,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,1900,480,SPECIAL ITEMS,Contribution to NYS MTA tax,8500.0,107,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,110,GENERAL REPAIRS,SALARIES,1903593.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,114,GENERAL REPAIRS,TEMPORARY SERVICE,70000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,119,GENERAL REPAIRS,LIQUIDATION PAY,0.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,120,GENERAL REPAIRS,LONGEVITY,30000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,199,GENERAL REPAIRS,OVERTIME,20000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,412,GENERAL REPAIRS,FUEL OIL,125000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,413,GENERAL REPAIRS,SUPPLIES MISC.,25000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,414,GENERAL REPAIRS,AUTO PARTS,0.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,416,GENERAL REPAIRS,UNIFORMS,9000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,418,GENERAL REPAIRS,SAND GRAVEL,35000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,420,GENERAL REPAIRS,MAINTENANCE MATERIALS,10000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,421,GENERAL REPAIRS,TELEPHONE,0.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,424,GENERAL REPAIRS,ASPHALT PATCHING,100000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,448,GENERAL REPAIRS,SAFETY COMMITTEE,500.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,426,GENERAL REPAIRS,DRAINAGE MATERIALS,40000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,434,GENERAL REPAIRS,INSURANCE,60000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,440,GENERAL REPAIRS,SERVICE CONTRACTS,100000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,442,GENERAL REPAIRS,RENTAL,24000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,443,GENERAL REPAIRS,BUILDING MAINTENANCE,204378.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,444,GENERAL REPAIRS,EQUIPMENT MAINTENANCE,0.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5110,476,GENERAL REPAIRS,JUDGEMENTS CLAIMS,100000.0,108,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5112,420,IMPROVEMENTS,MAINTENANCE MATERIALS,0.0,110,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5112,440,IMPROVEMENTS,OUTSIDE CONTRACTS,1300000.0,110,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5112,910,IMPROVEMENTS,TRANSFER FOR RESERVE,0.0,110,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5130,210,MACHINERY,EQUIPMENT,0.0,110,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5130,220,MACHINERY,VEHICLES,81750.0,110,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5130,413,MACHINERY,SUPPLIES MISC.,8000.0,110,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5130,414,MACHINERY,AUTO PARTS,175000.0,110,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5130,420,MACHINERY,MAINTENANCE MATERIALS,0.0,110,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5130,444,MACHINERY,EQUIPMENT MAINTENANCE,90000.0,110,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5130,440,MACHINERY,OUTSIDE CONTRACTS,25000.0,110,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5140,199,BRUSH WEEDS,OVERTIME,20000.0,111,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5140,413,BRUSH WEEDS,MISC. SUPPLIES,5000.0,111,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5140,440,BRUSH WEEDS,SERVICE CONTRACTS,20000.0,111,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5142,199,SNOW ICE,OVERTIME,230000.0,111,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5142,210,SNOW ICE,EQUIPMENT,0.0,111,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5142,413,SNOW ICE,SUPPLIES MISC.,15000.0,111,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5142,414,SNOW ICE,AUTO PARTS,20000.0,111,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5142,418,SNOW ICE,SAND,0.0,111,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5142,449,SNOW ICE,SALT,400000.0,111,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,5142,440,SNOW ICE,SERVICE CONTRACTS,125000.0,111,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9010,805,"",STATE RETIREMENT,250000.0,112,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9030,810,"",SOCIAL SECURITY,170000.0,112,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9040,815,"",WORKMAN'S COMPENSATION,200000.0,112,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9045,820,"",LIFE INSURANCE,1500.0,112,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9050,825,"",UNEMPLOYMENT INSURANCE,5000.0,112,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9060,830,"",HEALTH INSURANCE,860000.0,112,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9070,835,"",DENTAL INSURANCE,60000.0,112,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9710,610,"",PRINCIPAL,26474.0,113,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9710,710,"",INTEREST,14049.0,113,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9720,610,"",PRINCIPAL,0.0,113,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9720,710,"",INTEREST,0.0,113,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9730,610,"",PRINCIPAL,0.0,113,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,032,9730,710,"",INTEREST,0.0,113,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,034,5122,420,CONSTRUCTION,MAINT. MATERIALS,0.0,115,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,034,9550,900,TRANSFER TO CAPITAL FUND,TRSFR TO CAPITAL,27500.0,115,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,1320,453,AUDITOR,PROFESSIONAL SERVICES,24476.0,117,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,1900,476,SPECIAL ITEMS,JUDGEMENTS CLAIMS,15000.0,117,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,1900,485,SPECIAL ITEMS,BOND ISSUANCE EXPENSE,16000.0,117,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,1900,460,SPECIAL ITEMS,CONTINGENCY,102614.0,117,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,4980,480,"",CONTRIBUTION TO NYS MTA TAX,3200.0,117,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,110,WATER DISTRIBUTION,SALARIES,735063.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,114,WATER DISTRIBUTION,TEMPORARY SERVICES,35000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,119,WATER DISTRIBUTION,LIQUIDATION PAY,0.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,120,WATER DISTRIBUTION,LONGEVITY,14000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,199,WATER DISTRIBUTION,OVERTIME,100000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,210,WATER DISTRIBUTION,EQUIPMENT,15000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,220,WATER DISTRIBUTION,VEHICLES,0.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,225,WATER DISTRIBUTION,TESTING EQUIPMENT,0.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,251,WATER DISTRIBUTION,METERS,10000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,201,WATER DISTRIBUTION,CAPITAL IMPROVEMENTS,0.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,411,WATER DISTRIBUTION,HEATING FUEL,15000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,412,WATER DISTRIBUTION,FUEL OIL/GASOLINE,7000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,413,WATER DISTRIBUTION,SUPPLIES MISC.,75500.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,414,WATER DISTRIBUTION,AUTO PARTS,20000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,416,WATER DISTRIBUTION,UNIFORMS,3000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,420,WATER DISTRIBUTION,MAINTENANCE MATERIALS,55000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,421,WATER DISTRIBUTION,TELEPHONE,17000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,422,WATER DISTRIBUTION,LIGHT POWER,50000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,423,WATER DISTRIBUTION,WATER PURCHASE,3500000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,434,WATER DISTRIBUTION,INSURANCE,55000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,435,WATER DISTRIBUTION,TESTING,4000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,440,WATER DISTRIBUTION,SERVICE CONTRACTS,200000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,443,WATER DISTRIBUTION,BUILDING MAINTENANCE,5000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,444,WATER DISTRIBUTION,EQUIPMENT MAINTENANCE,4000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,451,WATER DISTRIBUTION,MAP PREPARATION,0.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,463,WATER DISTRIBUTION,EDUCATION CONVENTION,3500.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,464,WATER DISTRIBUTION,AUTOMOBILE,2000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,8340,484,WATER DISTRIBUTION,TRANSFER TO JOINT WATER WORK,550000.0,118,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9010,805,"",STATE RETIREMENT,135000.0,120,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9030,810,"",SOCIAL SECURITY,71500.0,120,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9040,815,"",WORKMAN'S COMPENSATION,90000.0,120,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9045,820,"",LIFE INSURANCE,1500.0,120,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9050,825,"",UNEMPLOYMENT INSURANCE,1500.0,120,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9060,830,"",HEALTH INSURANCE,342000.0,120,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9070,835,"",DENTAL INSURANCE,36000.0,120,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9510,914,"",DATA PROCESSING,25000.0,121,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9510,912,"",POSTAGE,25000.0,121,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9710,610,"",PRINCIPAL,977444.0,122,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9710,710,"",INTEREST,62196.0,122,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9730,610,"",PRINCIPAL,25000.0,122,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,041,9730,710,"",INTEREST,5000.0,122,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,063,8130,440,MAINTENANCE,SERVICE CONTRACT,0.0,127,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,063,9720,610,"",STATUTORY BONDS PRINCIPAL,4487.0,127,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,063,9720,710,"",STATUTORY BONDS INTEREST,687.0,127,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,065,3410,440,FIRE PROTECTION,SERVICE CONTRACT,55444.0,128,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,066,3410,440,FIRE PROTECTION,SERVICE CONTRACT,411150.0,129,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,068,3410,440,FIRE PROTECTION,SERVICE CONTRACT,117000.0,130,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,068,9010,"","",RETIREMENT,40500.0,130,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,069,8130,422,MAINTENANCE,LIGHT POWER,0.0,154,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,069,8130,444,MAINTENANCE,MAINTENANCE,0.0,154,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,069,9730,610,"",BONDS PRINCIPAL,3894.0,154,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,069,9713,710,"",BONDS INTEREST,2066.0,154,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,070,8130,422,MAINTENANCE,LIGHT POWER,0.0,153,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,070,8130,444,MAINTENANCE,MAINTENANCE,0.0,153,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,070,9720,610,"",STATUTORY BONDS PRINCIPAL,9154.0,153,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,070,9720,710,"",STATUTORY BONDS INTEREST,1402.0,153,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,071,5182,422,LIGHTING,ELECTRICITY,85000.0,131,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,071,5182,444,LIGHTING,MAINTENANCE,0.0,131,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,072,5182,422,LIGHTING,ELECTRICITY,30000.0,132,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,072,5182,444,LIGHTING,MAINTENANCE,0.0,132,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,073,5182,422,LIGHTING,ELECTRICITY,500.0,133,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,073,5182,444,LIGHTING,MAINTENANCE,0.0,133,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,074,8130,422,MAINTENANCE,LIGHT POWER,0.0,134,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,074,8130,444,MAINTENANCE,MAINTENANCE,0.0,134,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,074,9720,610,"",STATUTORY BONDS PRINCIPAL,13731.0,134,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,074,9720,710,"",STATUTORY BONDS INTEREST,2111.0,134,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,074,8130,910,MAINTENANCE,TRANSFER FOR RESERVE,0.0,134,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,075,8130,444,MAINTENANCE,MAINTENANCE,1500.0,135,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,075,8130,910,MAINTENANCE,TRANSFER FOR RESERVE,0.0,135,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,076,8130,444,MAINTENANCE,MAINTENANCE,3000.0,136,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,076,8130,910,MAINTENANCE,TRANSFER FOR RESERVE,0.0,136,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,077,8130,444,MAINTENANCE,MAINTENANCE,3000.0,137,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,077,8130,910,MAINTENANCE,TRANSFER FOR RESERVE,0.0,137,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,078,8130,476,MAINTENANCE,JUDGEMENTS CLAIMS,0.0,138,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,078,8130,444,MAINTENANCE,MAINTENANCE,0.0,138,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,078,8130,910,MAINTENANCE,TRANSFER TO CAPITAL,0.0,138,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,079,8130,476,MAINTENANCE,JUDGEMENTS CLAIMS,0.0,139,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,079,8130,444,MAINTENANCE,MAINTENANCE,2000.0,139,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,079,8130,910,MAINTENANCE,TRANSFER TO CAPITAL,0.0,139,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,080,8130,444,MAINTENANCE,MAINTENANCE,1000.0,140,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,080,8130,910,MAINTENANCE,TRANSFER TO CAPITAL,0.0,140,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,081,8130,444,MAINTENANCE,MAINTENANCE,10000.0,141,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,081,9720,610,"",STATUTORY BONDS-PRINCIPAL,0.0,141,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,081,9720,710,"",STATUTORY BONDS-INTEREST,0.0,141,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,081,9550,910,TRANSFER TO CAPITAL FUND,TRANSFER TO CAPITAL,0.0,141,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,083,9550,910,TRANSFER TO CAPITAL FUND,TRANSFER TO CAPITAL,0.0,142,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,084,8790,444,GENERAL NAT. RESOURCES,MAINTENANCE,10500.0,143,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,086,8790,444,GENERAL NAT. RESOURCES,MAINTENANCE,10000.0,144,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,087,8790,443,GENERAL NAT. RESOURCES,BUILDING MAINTENANCE,0.0,145,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,087,8790,910,GENERAL NAT. RESOURCES,TRANSFER CAPITAL,10000.0,145,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,088,8130,444,MAINTENANCE,MAINTENANCE,1500.0,146,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,088,8130,910,MAINTENANCE,TRANSFER CAPITAL,0.0,146,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,089,8130,413,MAINTENANCE,SUPPLIES MISC.,2000.0,147,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,089,8130,485,MAINTENANCE,BOND ISSUANCE EXP.,0.0,147,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,089,9720,610,"",BONDS-PRINCIPAL,0.0,147,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,089,9720,710,"",BONDS-INTEREST,0.0,147,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,089,9550,910,TRANSFER TO CAPITAL FUND,TRANSFER TO CAPITAL,0.0,147,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,090,4540,411,AMBULANCE,FUEL,0.0,148,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,090,4540,440,AMBULANCE,SERVICE CONTRACT,105000.0,148,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,090,9010,"","",RETIREMENT,40000.0,148,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,090,9540,"","",INTERFUND TRANSFER,155000.0,148,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,091,7110,114,PARKS - RECREATION a,TEMPORARY SERVICES,0.0,149,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,091,7110,417,PARKS - RECREATION a,LAKE SUPPLIES,0.0,149,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,091,7110,421,PARKS - RECREATION a,TELEPHONE,0.0,149,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,091,7110,443,PARKS - RECREATION a,REPAIRS MAINTENANCE,0.0,149,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,091,9030,810,"",EMPLOYEE BENEFITS VARIOUS,0.0,149,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,091,9550,910,TRANSFER TO CAPITAL FUND,TRANSFER TO CAPITAL FOR RESERVE,0.0,149,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,210,AMBULANCE,EQUIPMENT,0.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,220,AMBULANCE,VEHICLES,0.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,412,AMBULANCE,FUEL,15000.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,413,AMBULANCE,SUPPLIES MISC,20000.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,414,AMBULANCE,AUTO PARTS,8000.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,416,AMBULANCE,UNIFORMS,2500.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,421,AMBULANCE,TELEPHONE,8000.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,434,AMBULANCE,INSURANCE,0.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,440,AMBULANCE,SERVICE CONTRACT,690000.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,444,AMBULANCE,EQUIPMENT MAINTENANCE,0.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,438,AMBULANCE,ADMINISTRATIVE O/H,10000.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,464,AMBULANCE,AUTO,0.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,4540,476,AMBULANCE,JUDGEMENTS CLAIMS,0.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,9720,710,"",BONDS-INTEREST,1998.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,092,9720,610,"",BONDS-PRINCIPAL,9000.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,110,N.O.R.W.E.S.T.,SALARIES,213700.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,114,N.O.R.W.E.S.T.,TEMP SVCS,86300.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,199,N.O.R.W.E.S.T.,OVERTIME,2000.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,220,N.O.R.W.E.S.T.,VEHICLES,0.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,405,N.O.R.W.E.S.T.,FAMILY REIMBURSEMENT PROGRAM,0.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,409,N.O.R.W.E.S.T.,PROGRAM SUPPLIES,2500.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,410,N.O.R.W.E.S.T.,CLIENT FOOD,7500.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,412,N.O.R.W.E.S.T.,FUEL OIL,5775.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,413,N.O.R.W.E.S.T.,SUPPLIES MISC.,4000.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,421,N.O.R.W.E.S.T.,TELEPHONE,4000.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,422,N.O.R.W.E.S.T.,LIGHT POWER,0.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,434,N.O.R.W.E.S.T.,INSURANCE,18000.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,436,N.O.R.W.E.S.T.,METER RENTAL,0.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,437,N.O.R.W.E.S.T.,CLIENT TRANSPORTATION,6500.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,438,N.O.R.W.E.S.T.,ADMINISTRATIVE O/H,17000.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,439,N.O.R.W.E.S.T.,RENT,7200.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,440,N.O.R.W.E.S.T.,SERVICE CONTRACTS,3800.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,441,N.O.R.W.E.S.T.,PRINTING,1400.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,442,N.O.R.W.E.S.T.,FACILITY RENTAL,5000.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,443,N.O.R.W.E.S.T.,BUILDING MAINTENANCE,1800.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,452,N.O.R.W.E.S.T.,LEGAL,2000.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,457,N.O.R.W.E.S.T.,INSTRUCTORS,500.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,462,N.O.R.W.E.S.T.,POSTAGE,3000.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,463,N.O.R.W.E.S.T.,EDUCATIONS CONVENTIONS,350.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,464,N.O.R.W.E.S.T.,AUTO/TRAVEL,3500.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,466,N.O.R.W.E.S.T.,ENTERTAINMENT,28000.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,490,N.O.R.W.E.S.T.,GRANT SALARIES,0.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,491,N.O.R.W.E.S.T.,GRANT EXPENSES,0.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,7315,492,N.O.R.W.E.S.T.,GRANT FRINGES,0.0,155,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,9010,805,"",STATE RETIREMENT,34500.0,156,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,9030,810,"",SOCIAL SECURITY,22000.0,156,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,9040,815,"",WORKER'S COMPENSATION,15000.0,156,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,9045,820,"",LIFE INSURANCE,150.0,156,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,9050,825,"",UNEMPLOYMENT INSURANCE,2500.0,156,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,9060,830,"",HEALTH INSURANCE,65000.0,156,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,093,9070,835,"",DENTAL INSURANCE,5000.0,156,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,094,8130,422,MAINTENANCE,LIGHT POWER,15000.0,152,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,094,8130,444,MAINTENANCE,MAINTENANCE,10000.0,152,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,094,9720,610,"",STATUTORY BONDS PRINCIPAL,7628.0,152,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,094,9720,710,"",STATUTORY BONDS INTEREST,1168.0,152,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,094,8130,910,MAINTENANCE,TRANSFER FOR RESERVE,0.0,152,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,097,4540,440,AMBULANCE,SERVICE CONTRACT,0.0,151,,town-of-cortlandt_2016_adopted_3e929348.pdf
+expense,097,9540,"","",INTERFUND TRANSFER,245000.0,151,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,1001,"","",REAL PROPERTY TAXES,2794000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,1051,"","",GAIN PROP. ACQUIRED FOR TAXES,0.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,1061,"","",PAYMENTS IN LIEU OF TAXES,800000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,1090,"","",INTEREST PENALTIES ON TAXES,700000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,3001,"","",STATE AID PER CAPITA,190000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,3003,"","",COUNTY SALES TAX,3110000.0,72,Sales and use taxes,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,3005,"","",MORTGAGE TAX,1050000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,3009,"","",STAR PROGRAM,0.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,3089,"","",MISC. STATE AID Y.E.S.,3500.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,3097,"","",STATE AID MEMBER ITEMS,0.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,4210,"","",DRUG FREE COMMUNITIES GRANT,125000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,3820,"","",YOUTH PROGRAMS,4000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,3090,"","",DSAS,80000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2349,"","",OUTREACH TITLE IIIB,30000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2350,"","",NUTRITION COMM FUND,20000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2351,"","",COMMUNITY SERVICES,10000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,4170,"","",FRANCHISE FEES,250000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,1230,"","",ENGINEERING FEES,0.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,1255,"","",TOWN CLERK FEES,65000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2001,"","",PRC CHARGES MISC.,500.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2002,"","",PRC CHARGES YOUTH,355000.0,72,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2229,"","",OTHER GEN. SVCS. OTHER GOV'T,90000.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2401,"","",INTEREST EARNINGS,10000.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2610,"","",FINES FORFEITED BAIL,225000.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2550,"","",CONSTRUCTION INSPECTION FEES,60000.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2620,"","",FORFEITED DEPOSIT,0.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2705,"","",GIFTS - NUTRITION,5000.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2706,"","",GIFTS - HOME MEALS,12000.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2707,"","",GIFTS - BUS SERVICE,25000.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2755,"","",ENDOWMENT TRUST FUND INCOME,500.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,8020,"",PLANNING,TAX STABILIZATION FUND,0.0,73,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,717000.0,73,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2660,"","",SALE OF REAL PROPERTY,0.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2665,"","",SALE OF EQUIPMENT,0.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2680,"","",INSURANCE RECOVERIES,0.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2701,"","",REFUND PRIOR YEAR EXPENDITURE,50000.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2770,01,"","",0.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2770,02,"","",50000.0,73,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2801,01,"","",65000.0,73,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2801,02,"","",20044.0,73,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2800,08,"","",400000.0,73,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,010,2801,06,"","",26000.0,73,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,015,1001,"","",REAL PROPERTY TAXES,593000.0,75,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,015,2401,"","",INTEREST EARNINGS,0.0,75,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,015,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,12000.0,75,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,1001,"","",REAL PROPERTY TAXES,7991205.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,3003,"","",COUNTY SALES TAX,850000.0,104,Sales and use taxes,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,3960,"","",DISASTER ASSISTANCE,0.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,3776,"","",STATE CONSERVATION AID,0.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,3777,"","",STATE AID CODE ENFORCEMENT,0.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,1560,"","",SAFETY INSPECTION FEES,275000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2001,"","",PARKS RECREATION INCOME,10000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2004,"","",ADULT EDUCATION,80000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2005,"","",CHARLES J. COOK PARK,70000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2006,"","",SWIM PERMITS,85000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2007,"","",TENNIS PERMITS,0.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2008,"","",SWIM INSTRUCTION,25000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2009,"","",DAY CAMP,300000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2010,"","",SPROUT BROOK PARK,0.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2011,"","",WATER SLIDE,0.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2013,"","",DAY PLAY,35000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2014,"","",SPORTS CAMP,125000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2012,"","",RECREATION CONCESSIONS,0.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2110,"","",ZONING FEES,5000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2115,"","",PLANNING BOARD FEES,40000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2130,"","",REFUSE GARBAGE CHARGES,15000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2544,"","",DOG LICENSES,8000.0,104,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2229,"","",OTHER GEN. SVCS. OTHER GOV'T,50000.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2401,"","",INTEREST EARNINGS,3000.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2310,"","",PRISONER TRANSPORT,0.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2315,"","",SEAS PROGRAM,0.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2376,"","",REFUSE OTHER GOV'TS,0.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2450,"","",COMMISSIONS,0.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2610,"","",FINES PENALTIES FIRE,0.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2611,"","",FINES PENALTIES DOGS,0.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2615,"","",CIVIL COMPROMISES,2500.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2650,"","",SALE OF SCRAP,0.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2651,"","",RECYCLING,0.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,250000.0,105,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2655,"","",MINOR SALES,0.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2660,"","",SALE OF PROPERTY,0.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2801,"","",INTERFUND REVENUES,0.0,105,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2680,"","",INSURANCE RECOVERIES,0.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2701,"","",REFUND PRIOR YEAR EXPENDITURE,1000.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,020,2770,"","",MISCELLANEOUS,25000.0,105,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,1001,"","",REAL PROPERTY TAXES,5981750.0,114,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,2302,"","",SNOW REMOVAL OTHER GOV'T,21000.0,114,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,3001,"","",STATE REVENUE SHARING,0.0,114,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,3003,"","",COUNTY SALES TAX,390000.0,114,Sales and use taxes,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,3501,"","",C.H.LP.S.,302000.0,114,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,4785,"","",FEDERAL DISASTER AID,0.0,114,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,2226,"","",SALE OF SUPPLIES,0.0,114,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,2560,"","",STREET OPENING PERMITS,10000.0,114,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,2401,"","",INTEREST EARNINGS,2494.0,114,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,2801,"","",INTERFUND REVENUES,14500.0,114,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,215000.0,114,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,2665,"","",SALE OF EQUIPMENT,5000.0,114,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,2680,"","",INSURANCE RECOVERIES,5000.0,114,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,2701,"","",REFUND PRIOR YEAR EXPENDITURE,0.0,114,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,032,2770,"","",UNCLASSIFIED REVENUES,20000.0,114,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,034,1001,"","",REAL PROPERTY TAXES,27500.0,115,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,034,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,115,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,1001,"","",REAL PROPERTY TAXES,1243765.0,124,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2140,"","",METERED WATER SALES,5531728.0,124,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2142,"","",UNMETERED WATER SALES,0.0,124,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2144,"","",WATER SERVICE CHARGES,3000.0,124,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2148,"","",INTEREST PENALTIES,85000.0,124,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2401,"","",INTEREST INCOME,2500.0,124,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2377,"","",MONTROSE IMPROVEMENT DIST.,195000.0,124,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,115000.0,124,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2410,"","",RENTAL OF PROPERTY,120000.0,124,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2665,"","",SALE OF EQUIPMENT,0.0,124,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2680,"","",INSURANCE RECOVERIES,0.0,124,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2701,"","",REFUND PRIOR YEAR EXPENDITURE,0.0,124,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2770,"","",UNCLASSIFIED REVENUES,14000.0,124,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2800,01,"","",10000.0,125,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2800,02,"","",4000.0,125,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2800,03,"","",3000.0,125,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2800,05,"","",4000.0,125,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2800,06,"","",1000.0,125,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2800,07,"","",500.0,125,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2800,94,"","",16000.0,125,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2800,08,"","",85000.0,125,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,2800,04,"","",0.0,125,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,041,5060,"","",FEDERAL DISASTER ASSISSTANCE,0.0,125,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,063,1001,"","",REAL PROPERTY TAXES,5174.0,127,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,063,2401,"","",INTEREST INCOME,0.0,127,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,063,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,127,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,065,1001,"","",REAL PROPERTY TAXES,51444.0,128,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,065,2401,"","",INTEREST INCOME,0.0,128,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,065,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,4000.0,128,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,066,1001,"","",REAL PROPERTY TAXES,422300.0,129,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,066,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,-11150.0,129,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,068,1001,"","",REAL PROPERTY TAXES,155000.0,130,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,068,2401,"","",INTEREST INCOME,0.0,130,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,068,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,2500.0,130,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,069,1001,"","",REAL PROPERTY TAXES,5960.0,154,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,069,2401,"","",INTEREST INCOME,0.0,154,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,069,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,154,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,070,1001,"","",REAL PROPERTY TAXES,10556.0,153,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,070,2401,"","",INTEREST INCOME,0.0,153,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,070,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,153,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,071,1001,"","",REAL PROPERTY TAXES,107000.0,131,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,071,2401,"","",INTEREST INCOME,0.0,131,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,071,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,-22000.0,131,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,072,1001,"","",REAL PROPERTY TAXES,30000.0,132,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,072,2401,"","",INTEREST INCOME,0.0,132,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,072,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,132,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,073,1001,"","",REAL PROPERTY TAXES,0.0,133,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,073,2401,"","",INTEREST INCOME,0.0,133,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,073,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,500.0,133,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,074,1001,"","",REAL PROPERTY TAXES,5842.0,134,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,074,2401,"","",INTEREST INCOME,0.0,134,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,074,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,10000.0,134,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,075,1001,"","",REAL PROPERTY TAXES,0.0,135,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,075,2401,"","",INTEREST INCOME,0.0,135,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,075,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,1500.0,135,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,076,1001,"","",REAL PROPERTY TAXES,3000.0,136,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,076,2401,"","",INTEREST INCOME,0.0,136,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,076,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,136,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,077,1001,"","",REAL PROPERTY TAXES,3000.0,137,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,077,2401,"","",INTEREST INCOME,0.0,137,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,077,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,137,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,078,1001,"","",REAL PROPERTY TAXES,0.0,138,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,078,2401,"","",INTEREST INCOME,0.0,138,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,078,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,138,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,079,1001,"","",REAL PROPERTY TAXES,2000.0,139,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,079,2401,"","",INTEREST INCOME,0.0,139,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,079,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,139,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,080,1001,"","",REAL PROPERTY TAXES,1000.0,140,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,080,2401,"","",INTEREST INCOME,0.0,140,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,080,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,140,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,081,1001,"","",REAL PROPERTY TAXES,10000.0,141,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,081,2401,"","",INTEREST INCOME,0.0,141,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,081,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,141,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,083,1001,"","",REAL PROPERTY TAXES,0.0,142,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,083,2401,"","",INTEREST INCOME,0.0,142,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,083,2801,"","",INTERFUND REVENUES,0.0,142,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,083,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,142,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,084,1001,"","",REAL PROPERTY TAXES,500.0,143,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,084,2401,"","",INTEREST INCOME,0.0,143,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,084,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,10000.0,143,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,086,1001,"","",REAL PROPERTY TAXES,10000.0,144,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,086,2401,"","",INTEREST INCOME,0.0,144,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,086,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,144,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,087,1001,"","",REAL PROPERTY TAXES,10000.0,145,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,087,2401,"","",INTEREST INCOME,0.0,145,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,087,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,145,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,088,1001,"","",REAL PROPERTY TAXES,1500.0,146,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,088,2401,"","",INTEREST INCOME,0.0,146,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,088,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,146,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,089,1001,"","",REAL PROPERTY TAXES,2000.0,147,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,089,2401,"","",INTEREST EARNINGS,0.0,147,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,089,2801,"","",TRANSFER FROM DEBT SERVICE,0.0,147,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,089,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,147,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,090,1001,"","",REAL PROPERTY TAXES,290000.0,148,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,090,2401,"","",INTEREST INCOME,0.0,148,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,090,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,10000.0,148,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,091,1001,"","",REAL PROPERTY TAXES,0.0,149,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,091,2401,"","",INTEREST INCOME,0.0,149,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,091,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,149,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,092,1001,"","",REAL PROPERTY TAXES,79498.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,092,2401,"","",INTEREST INCOME,0.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,092,2260,"","",PUBLIC SAFETY OTHER GOVTS,165000.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,092,2701,"","",REFUND OF PRIOR YRS EXPS,0.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,092,2770,"","",UNCLASSIFIED REVENUES,0.0,150,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,092,2801,"","",INTERFUND REVENUES,400000.0,150,Transfers from other funds,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,092,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,120000.0,150,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,093,1870,"","",PATIENT FEES,75000.0,157,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,093,2350,"","",SERVICES OTHER GOVT'S,0.0,157,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,093,2390,"","",JOINT ACTIVITY CONTRACTS,156288.0,157,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,093,2401,"","",INTEREST EARNINGS,0.0,157,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,093,2701,"","",REFUND PRIOR YEAR,0.0,157,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,093,2770,"","",UNCLASSIFIED REVENUES,0.0,157,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,093,3089,01,"","",331687.0,157,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,093,3092,02,"",STATE AID OPTS,5000.0,157,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,093,3089,03,"","",0.0,157,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,093,4050,01,"","",0.0,157,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,094,1001,"","",REAL PROPERTY TAXES,30796.0,152,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,094,2401,"","",INTEREST INCOME,0.0,152,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,094,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,3000.0,152,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,097,1001,"","",REAL PROPERTY TAXES,245000.0,151,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,097,2401,"","",INTEREST INCOME,0.0,151,,town-of-cortlandt_2016_adopted_3e929348.pdf
+revenue,097,9000,"",EMPLOYEE BENEFITS,UNEXPENDED BALANCE,0.0,151,Savings from earlier years,town-of-cortlandt_2016_adopted_3e929348.pdf

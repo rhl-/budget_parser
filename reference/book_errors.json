@@ -1,0 +1,244 @@
+{
+ "show": true,
+ "books": [
+  {
+   "file": "briarcliff-manor-union-free-school-district_2024-25_adopted_fa9fe97c.pdf",
+   "errors": [
+    {
+     "page": 13,
+     "what": "operations, maintenance and security",
+     "printed": 5159266,
+     "lines": 5248566,
+     "where": "on pages 28 and 44",
+     "year": "2024-25"
+    },
+    {
+     "page": 13,
+     "what": "co-curricular activities and athletics",
+     "printed": 1759882,
+     "lines": 1758425,
+     "where": "on page 40",
+     "year": "2024-25"
+    },
+    {
+     "page": 13,
+     "what": "operations, maintenance and security",
+     "printed": 5011808,
+     "lines": 5094109,
+     "where": "on pages 28 and 44",
+     "year": "2023-24"
+    },
+    {
+     "page": 13,
+     "what": "co-curricular activities and athletics",
+     "printed": 1627440,
+     "lines": 1617640,
+     "where": "on page 40",
+     "year": "2023-24"
+    },
+    {
+     "page": 13,
+     "what": "special and occupational education",
+     "printed": 5174669,
+     "lines": 5169475,
+     "where": "on page 34",
+     "year": "2023-24"
+    }
+   ],
+   "problems": [
+    "2024-25: the lines add up to $59,381,631, but the district reported $59,293,785 to the state",
+    "2023-24: the lines add up to $57,786,718, but the district reported $57,719,409 to the state"
+   ]
+  },
+  {
+   "file": "city-of-mount-vernon_2024_adopted_04e42d95.pdf",
+   "errors": [
+    {
+     "page": 24,
+     "what": "parking ticket collection",
+     "left_out": 1367132,
+     "total_page": 33
+    }
+   ],
+   "problems": [
+    "page 33: GRAND TOTALS: printed 149,625,733 does not match the lines above it",
+    "page 0: spending, which the revenue must pay for: printed 150,992,865 does not match the lines above it"
+   ]
+  },
+  {
+   "file": "city-of-new-rochelle_2019_adopted_f5ab165e.pdf",
+   "errors": [
+    {
+     "page": 161,
+     "what": "all public safety departments",
+     "printed": 71528798,
+     "lines": 71520598
+    }
+   ],
+   "problems": [
+    "page 0: general fund total in the book's summary: printed 140,727,536 does not match the lines above it",
+    "page 161: 10 PUBLIC SAFETY, in the summary of departments: printed 71,528,798 does not match the lines above it",
+    "page 43: GENERAL expense in Summary Table I: printed 140,727,536 does not match the lines above it"
+   ]
+  },
+  {
+   "file": "city-of-new-rochelle_2020_adopted_8da7d139.pdf",
+   "errors": [
+    {
+     "page": 67,
+     "what": "the City Manager's office",
+     "printed": 737643,
+     "lines": 734694,
+     "where": "on page 70"
+    }
+   ],
+   "problems": [
+    "page 0: general fund total in the book's summary: printed 143,344,585 does not match the lines above it",
+    "page 67: 1230 CITY MANAGER, in the summary of departments: printed 737,643 does not match the lines above it",
+    "page 67: 02 EXECUTIVE, in the summary of departments: printed 4,634,736 does not match the lines above it",
+    "page 41: GENERAL expense in Summary Table I: printed 143,344,585 does not match the lines above it"
+   ]
+  },
+  {
+   "file": "new-rochelle-city-school-district_2017-18_proposed_b4f5d208.pdf",
+   "errors": [
+    {
+     "page": 12,
+     "what": "special education",
+     "printed": 25276607,
+     "lines": 25489387,
+     "where": "on pages 71 and 73"
+    },
+    {
+     "page": 93,
+     "what": "pupil personnel services",
+     "printed": 11750179,
+     "lines": 11676681
+    },
+    {
+     "page": 71,
+     "what": "special education programs",
+     "printed": 24179659,
+     "lines": 24179679
+    }
+   ],
+   "problems": [
+    "2017-18: the lines add up to $259,761,790, but the district reported $259,622,488 to the state"
+   ]
+  },
+  {
+   "file": "town-of-cortlandt_2016_adopted_3e929348.pdf",
+   "errors": [
+    {
+     "page": 54,
+     "what": "heating fuel in the program for the aging",
+     "left_out": 44000,
+     "total_page": 71
+    }
+   ],
+   "problems": [
+    "page 54: TOTAL: AGING: printed 377,434 does not match the lines above it",
+    "page 71: TOTAL: APPROPRIATIONS: printed 11,342,544 does not match the lines above it",
+    "page 54: 0106772.411 44,000 is in no total"
+   ]
+  },
+  {
+   "file": "town-of-mount-pleasant_2027_adopted_a4171987.pdf",
+   "errors": [
+    {
+     "page": 12,
+     "what": "contractual costs of animal control",
+     "printed": 6045,
+     "lines": 5745
+    },
+    {
+     "page": 22,
+     "what": "contractual costs of adult programs",
+     "printed": 119000,
+     "lines": 112000
+    },
+    {
+     "page": 22,
+     "what": "pool staff",
+     "printed": 602172,
+     "lines": 582172
+    }
+   ],
+   "problems": [
+    "page 12: : printed 6,045 does not match the lines above it",
+    "page 22: : printed 119,000 does not match the lines above it",
+    "page 22: : printed 602,172 does not match the lines above it"
+   ]
+  },
+  {
+   "file": "town-of-rye_2024_adopted_c5b1bb66.pdf",
+   "errors": [
+    {
+     "page": 17,
+     "what": "all spending",
+     "printed": 7498591,
+     "lines": 7365732,
+     "where": "on the department pages (21 to 71)"
+    }
+   ],
+   "problems": [
+    "page 0: unread row: revenue and savings of 7,498,591 do not equal spending of 7,365,732",
+    "page 16: Contractual Services: printed 2,188,560 does not match the lines above it",
+    "page 17: Total Expenditures: printed 7,498,591 does not match the lines above it"
+   ]
+  },
+  {
+   "file": "village-of-scarsdale_2016-17_adopted_848a2f28.pdf",
+   "errors": [
+    {
+     "page": 72,
+     "what": "other highway costs",
+     "printed": 1166000,
+     "lines": 1191000,
+     "where": "in the breakdown below it"
+    }
+   ],
+   "problems": [
+    "page 72: Public Works, Highway, .400 Other: printed 1,166,000 does not match the lines above it",
+    "page 72: Public Works, Highway, Division Total: printed 3,310,798 does not match the lines above it",
+    "page 67: Public Works, Department Total: printed 7,835,392 does not match the lines above it",
+    "page 108: all spending of the general fund: printed 55,464,539 does not match the lines above it",
+    "page 0: the general fund's revenue less its spending: printed 0 does not match the lines above it"
+   ],
+   "explains": [
+    "the general fund is budgeted to take in $25,000 less than it spends"
+   ]
+  },
+  {
+   "file": "village-of-sleepy-hollow_2011-12_adopted_d9f38e16.pdf",
+   "errors": [
+    {
+     "page": 12,
+     "what": "the village assessor",
+     "left_out": 36000,
+     "total_page": 12
+    }
+   ],
+   "problems": [
+    "page 12: TOTAL FINANCIAL: printed 274,763 does not match the lines above it",
+    "page 16: TOTAL GENERAL GOVERNMENT SUPPORT: printed 2,290,155 does not match the lines above it",
+    "page 39: TOTAL EXPENDITURES: printed 12,243,950 does not match the lines above it",
+    "page 39: TOTAL GENERAL FUND: printed 13,553,482 does not match the lines above it"
+   ]
+  },
+  {
+   "file": "village-of-tarrytown_2021-22_adopted_1b53ac1a.pdf",
+   "errors": [
+    {
+     "page": 55,
+     "what": "taken from the debt service reserve",
+     "twice": 75000
+    }
+   ],
+   "problems": [
+    "page 55: Total General Fund Revenues: printed 26,965,544 does not match the lines above it",
+    "page 14: Expenditure summary, fund A revenue: printed 26,965,544 does not match the lines above it"
+   ]
+  }
+ ]
+}

@@ -15,7 +15,7 @@ from pathlib import Path
 
 import pymupdf
 
-from .. import municipal_pdf
+from .. import book_errors, municipal_pdf
 from ..municipal_pdf import ROUNDING, Line, MunicipalBudget, Total, _trailing_amounts, page_rows
 
 TITLE = re.compile(r"VILLAGE OF SLEEPY HOLLOW 20\d\d/20\d\d (FINAL )?BUDGET")
@@ -35,10 +35,14 @@ MISPRINT = "page {} of this book gives {:,} as the general fund's {}, but the li
 BESIDE = "this book also prints the {} budget as adopted, beside its own, but does not say how much of the village's savings that one used"
 
 
+@book_errors.checked
 def read(path: Path, year: str, scan: Path | None) -> MunicipalBudget | None:
     with pymupdf.open(path) as doc:
         exhibit = next(((n, found) for n, page in enumerate(doc, 1) if EXHIBIT in page.get_text() and (found := read_exhibit(page_rows(page)))), None)
         titled = sum(bool(TITLE.search(" ".join(page.get_text().split()))) for page in doc)
+        if not exhibit and scan:
+            budget = municipal_pdf.read_scan(path, scan, year)
+            return budget and sort_sides(budget)
         if not exhibit or titled < 20:
             return None
         for page in doc:
@@ -55,6 +59,26 @@ def read(path: Path, year: str, scan: Path | None) -> MunicipalBudget | None:
         if not past.problems() and in_order(past):
             budget.remarks.append(BESIDE.format(before))
             budget.earlier = [past]
+    return budget
+
+
+def sort_sides(budget: MunicipalBudget) -> MunicipalBudget:
+    """The scanned book of 2011-12 has all revenue behind all spending, but not every page of it says so."""
+    first = min((x.page for x in budget.lines if x.side == "revenue" and x.function == PROPERTY_TAX), default=None)
+    for x in budget.lines if first else ():
+        x.side = "revenue" if x.page >= first else "expense"
+    general = {side: [x for x in budget.lines if (x.fund, x.side) == ("A", side)] for side in ("expense", "revenue")}
+    whole = {
+        "TOTAL EXPENDITURES": [x for x in general["expense"] if x.function != TRANSFERS],
+        "TOTAL TRANSFERS": [x for x in general["expense"] if x.function == TRANSFERS],
+        "TOTAL GENERAL FUND": general["expense"],
+        "TOTAL GENERAL REVENUES": general["revenue"],
+        "TOTAL GENERAL FUND REVENUES": general["revenue"],
+    }
+    budget.totals = [t if t.matches or t.label.upper() not in whole else compared(t.page, t.label, t.amount, whole[t.label.upper()]) for t in budget.totals]
+    covered = {id(x) for t in budget.totals if t.matches for x in t.lines}
+    budget.uncovered = [x for x in budget.uncovered if id(x) not in covered]
+    budget.scanned = True
     return budget
 
 

@@ -89,7 +89,8 @@ def test_published_lines_add_up_to_what_the_state_was_told(entry):
         if entry["checked_against"] == "book":  # a district that reports no budget to the state; its own total was the check
             assert not reported.get((code, year))
             continue
-        assert any(abs(total - amount) <= max(2, amount * 0.0001) for amount in reported[code, year].values()), (year, total)
+        said = any(f"FY{year}: the lines add up to ${total:,.0f}" in note for note in entry.get("book_errors", []))  # the page then says so
+        assert said or any(abs(total - amount) <= max(2, amount * 0.0001) for amount in reported[code, year].values()), (year, total)
 
 
 def test_every_listed_book_is_published_or_says_why():

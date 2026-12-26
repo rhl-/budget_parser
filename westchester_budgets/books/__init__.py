@@ -35,7 +35,10 @@ def reader_for(place: str):
 def code_for(place: str) -> list[Path]:
     """The files that decide how a place's municipal budgets are read: the shared readers, its own, and what those import from here."""
     package = Path(__file__).parent.parent
-    waiting = [package / f"{n}.py" for n in ("municipal_pdf", "county_pdf", "scans")] + [Path(__file__)]
+    if place.startswith("county-of-"):
+        waiting = [package / "county_pdf.py", package.parent / "reference/county_budget_lines.csv"]
+    else:
+        waiting = [package / f"{n}.py" for n in ("municipal_pdf", "scans")] + [Path(__file__)]
     waiting += [own] if (own := Path(__file__).parent / f"{place.replace('-', '_')}.py").exists() else []
     seen = set()
     while waiting:
@@ -43,6 +46,8 @@ def code_for(place: str) -> list[Path]:
         if path in seen or not path.exists():
             continue
         seen.add(path)
+        if path.suffix != ".py":
+            continue
         for node in ast.walk(ast.parse(path.read_text())):
             if isinstance(node, ast.ImportFrom) and node.level:
                 folder = path.parents[node.level - 1]

@@ -21,6 +21,7 @@ from pathlib import Path
 
 import pymupdf
 
+from .. import book_errors
 from ..municipal_pdf import MOST_PAGES_AGAIN, ROUNDING, Line, MunicipalBudget, Total, clean_description, page_rows, parse_amount
 from .town_of_cortlandt import _again
 from .village_of_pelham import CODE, NEAR, _name, _text, online_rows, voted
@@ -40,6 +41,7 @@ ABOVE = re.compile(r"Total\b[^\d]*:? \$[\d,]+$")  # what a department comes to, 
 SUBTOTAL = re.compile(r"(sub-?)?tota(?:[li1]\b|[)\]!](?= [A-Z]))|use of various fund balances", re.I)
 
 
+@book_errors.checked
 def read(path, year: str, scan=None) -> MunicipalBudget | None:
     with pymupdf.open(scan or path) as doc:
         texts = [p.get_text() for p in doc]

@@ -134,7 +134,10 @@ def test_general_funds_balance():
     """A general fund cannot plan to raise more than it spends. It can show less, when the levy or the savings it uses are printed
     on a page the reader does not take, and the site then leaves its revenue out. In most books the two sides are equal."""
     equal = unequal = 0
+    noted = {(r["place"], r["budget_year"]) for r in json.loads((DATA / "municipal/report.json").read_text()) if r.get("book_errors")}
     for path in (DATA / "municipal").glob("*/*.csv"):
+        if (path.parent.name, path.stem) in noted:  # the book's own figures do not agree, and its page says so
+            continue
         with path.open() as handle:
             rows = list(csv.DictReader(handle))
         general = m.general_fund(r["fund"] for r in rows)

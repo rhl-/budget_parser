@@ -19,7 +19,7 @@ from urllib.error import HTTPError
 import polars as pl
 import pymupdf
 
-from . import books as place_books, boundaries, comptroller, contracts, costs, council, county_pdf, crosscheck, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, scans, school_books, site, st3, staff, statements, steps, teacher_raises as teacher_table, verify, websites as directory
+from . import book_errors, books as place_books, boundaries, comptroller, contracts, costs, council, county_pdf, crosscheck, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, scans, school_books, site, st3, staff, statements, steps, teacher_raises as teacher_table, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -283,7 +283,9 @@ def _proven_scans(out: Path) -> dict[str, dict]:
     listing = out / "report.json"
     if not listing.exists():
         return {}
-    results = [r for r in json.loads(listing.read_text()) if r["verified"] and any(n.startswith(SCANNED) for n in r["notes"])]
+    known = book_errors.listed()
+    results = [r for r in json.loads(listing.read_text()) if r["verified"] and any(n.startswith(SCANNED) for n in r["notes"])
+               and not (r.get("book_errors") and r["file"] not in known)]  # one that is no longer listed comes off the site
     years = {place: {path.stem: pl.read_csv(path, schema_overrides={"amount": pl.Float64, "page": pl.Int64}, infer_schema=False)
                      for path in sorted((out / place).glob("*.csv"))} for place in {r["place"] for r in results}}
     proven = {}
@@ -297,10 +299,11 @@ def _proven_scans(out: Path) -> dict[str, dict]:
 
 def _reading_keys(rows: list[dict]) -> dict[str, str]:
     """For each place, a fingerprint of its list of budgets and of the code that reads them."""
-    shared = inspect.getsource(_read_municipal) + county_pdf.GROUPS.read_text()
-    keys = {}
+    shared = inspect.getsource(_read_municipal)
+    keys, known = {}, book_errors.listed()
     for place in {r["place"] for r in rows}:
         code = [shared, *(path.read_text() for path in place_books.code_for(place))]
+        code += [json.dumps(known[r["file"]]) for r in rows if r["place"] == place and r["file"] in known]
         files = sorted([r["file"], r["budget_year"], r["url"]] for r in rows if r["place"] == place)
         keys[place] = hashlib.sha256(json.dumps([code, files]).encode()).hexdigest()
     return keys
@@ -351,6 +354,8 @@ def municipal(args) -> int:
     results.sort(key=lambda r: (r["place"], r["budget_year"], r["file"]))
 
     for result in results:
+        if result["verified"] and (wrong := book_errors.notes(result["file"])):
+            result["book_errors"] = wrong
         # The other files a year is put together from. Each must be one we list and keep a copy of.
         parts = {f for t in result.get("tables", {}).values() if "file" in t.columns for f in t["file"].drop_nulls()} - {result["file"]}
         if missing := sorted(parts - set(copies)):

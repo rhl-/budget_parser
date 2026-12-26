@@ -72,3 +72,18 @@ def test_the_year_before_must_balance_except_for_savings():
     short = book()
     short.lines[-1].amount -= 500
     assert not sleepy.in_order(short)
+
+
+def test_a_scan_has_its_revenue_behind_its_spending():
+    from decimal import Decimal
+
+    from westchester_budgets.books.village_of_sleepy_hollow import sort_sides
+    from westchester_budgets.municipal_pdf import Line, MunicipalBudget, Total
+
+    def line(page, function, amount, side):
+        return Line(page, "A", function, "", "", Decimal(amount), "", side)
+
+    lines = [line(5, "1010", 700, "expense"), line(6, "9901", 300, "expense"), line(8, "1001", 900, "revenue"), line(9, "3001", 100, "expense")]
+    totals = [Total(6, name, Decimal(n)) for name, n in (("TOTAL EXPENDITURES", 700), ("TOTAL TRANSFERS", 300), ("TOTAL GENERAL FUND", 1000))]
+    budget = sort_sides(MunicipalBudget("", "2011-12", lines=lines, totals=[*totals, Total(9, "TOTAL GENERAL REVENUES", Decimal(1000))], uncovered=lines[:]))
+    assert [x.side for x in budget.lines] == ["expense", "expense", "revenue", "revenue"] and budget.problems() == []
