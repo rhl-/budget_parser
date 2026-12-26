@@ -125,6 +125,7 @@ def test_a_line_budgeted_below_real_spending_starts_from_the_spending(model):
 def test_estimates_do_not_lean_high_or_low_against_real_spending(model):
     test = model.spending_test()
     assert test["count"] > 150 and abs(test["lean"]) < 0.5 and test["miss"] < 2.2
+    assert test["inside"] + test["below"] + test["above"] == test["count"]
 
 
 def test_next_year_uses_no_budget_or_filing_of_that_year(model):
