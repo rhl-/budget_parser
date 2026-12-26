@@ -24,6 +24,7 @@ from pathlib import Path
 from .cites import SOURCES
 from .costs import buys
 from .model import Period
+from .school_books import year_columns
 
 FIRST_SCHOOL = 2015  # the first budget year with two earlier years of spending on file and a year of growth to work from
 FIRST_MUNICIPAL = 2020  # the first with raises from at least three unions of each kind
@@ -184,14 +185,14 @@ class Rollover:
         self.steps = defaultdict(dict)  # district code: year: what pay steps add, in percent
         for r in _rows(data / "steps.csv"):
             self.steps[r["beds_code"]][int(r["school_year"][:4]) + 1] = float(r["step_percent"])
-        self.books = {}  # adopted budgets read line by line. A book also has the year before; a year's own book comes first
+        self.books = {}  # adopted budgets read line by line. A book also has a year or two before; a year's own book comes first
         for path in sorted((data / "budgets").glob("*/*.csv")):
             rows = _rows(path)
             if not all(r["object"] for r in rows):  # what a line buys is not coded
                 continue
-            for year in (int(path.stem[:4]) + 1, int(path.stem[:4])):
-                parts, column = defaultdict(float), f"{year - 1}-{year % 100:02d}"
-                if column not in rows[0] or (year == int(path.stem[:4]) and (path.parent.name, year) in self.books):
+            for column in year_columns(rows[0]):
+                parts, year = defaultdict(float), int(column[:4]) + 1
+                if column != path.stem and (path.parent.name, year) in self.books:
                     continue
                 for r in rows:
                     parts[school_part(f"A{r['function']}.{r['object']}")] += float(r[column] or 0)
