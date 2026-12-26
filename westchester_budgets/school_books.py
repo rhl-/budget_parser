@@ -10,6 +10,8 @@ import csv
 import hashlib
 import re
 import urllib.request
+from collections import Counter
+from decimal import Decimal
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
@@ -117,8 +119,11 @@ def against_st3(budget: school_pdf.SchoolBudget, filed: dict[str, int]) -> dict:
             "off": dict(sorted(off.items(), key=lambda kv: -abs(kv[1]))[:12])}
 
 
-def read(book: dict, reported: dict[str, dict[str, int]], st3: dict[str, dict[str, int]] | None = None) -> tuple[dict, dict]:
-    """The report on one book; its lines, keyed by where they are printed: {(page, row): {year: Line}}; and its names for functions."""
+def read(book: dict, reported: dict[str, dict[str, int]], st3: dict[str, dict[str, int]] | None = None, next_book: dict | None = None) -> tuple[dict, dict]:
+    """The report on one book; its lines, keyed by where they are printed: {(page, row): {year: Line}}; and its names for functions.
+
+    `next_book` is this budget by account as the next year's book prints it, for places whose reader uses it.
+    """
     result = {"place": book["place"], "budget_year": book["budget_year"], "stage": book["stage"], "url": book["url"], "file": book["file"],
               "layout": "school-book", "verified": False, "total": None, "lines": 0, "errors": [], "notes": [], "off": []}
     if not book["path"]:
@@ -129,7 +134,8 @@ def read(book: dict, reported: dict[str, dict[str, int]], st3: dict[str, dict[st
     own = None
     wide = None
     place = books.reader_for(book["place"])
-    own_books = place.read(readings, book["budget_year"]) if place else {}
+    more = {"next_book": next_book} if uses_next_book(book["place"]) else {}
+    own_books = place.read(readings, book["budget_year"], **more) if place else {}
     if not own_books and five_columns.is_five_columns(pages):
         wide = five_columns.read_scan(readings) if len(readings) > 1 else five_columns.read(pages)
     if len(readings) > 1:
@@ -157,6 +163,27 @@ def read(book: dict, reported: dict[str, dict[str, int]], st3: dict[str, dict[st
     # In the shared reader, a book without objects prints line names, not function names. A place's own reader knows which it has.
     names = own.names if own_books or any(x.object for x in own.lines) else {}
     return {**result, "verified": not result["errors"]}, {"lines": lines, "names": names}
+
+
+def uses_next_book(place: str) -> bool:
+    return getattr(books.reader_for(place), "USES_NEXT_BOOK", False)
+
+
+def read_in_turn(jobs: list[tuple]) -> list[tuple[dict, dict]]:
+    """Read one place's books, the newest first, each with the help of the one after it if that one adds up."""
+    out, newer = {}, {}
+    for job in sorted(jobs, key=lambda job: job[0]["budget_year"], reverse=True):
+        year = job[0]["budget_year"]
+        result, lines = out[id(job)] = read(*job, next_book=newer.get(following(year)))
+        if result["verified"]:
+            newer[year] = by_account([years[year_before(year)] for years in lines["lines"].values() if year_before(year) in years])
+    return [out[id(job)] for job in jobs]
+
+
+def by_account(lines: list) -> dict[str, Decimal]:
+    """Amounts by account, without accounts that are listed twice."""
+    often = Counter(x.code for x in lines)
+    return {x.code: x.amount for x in lines if often[x.code] == 1}
 
 
 def following(year: str) -> str:

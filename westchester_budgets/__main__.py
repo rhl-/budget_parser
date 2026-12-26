@@ -11,6 +11,7 @@ import sys
 import urllib.request
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from datetime import date, timedelta
+from decimal import Decimal
 from pathlib import Path
 from urllib.error import HTTPError
 
@@ -95,8 +96,8 @@ def budgets(args) -> int:
     return int(failed)
 
 
-def _read_school_book(job):
-    return school_books.read(*job)
+def _read_school_books(jobs):
+    return school_books.read_in_turn(jobs)
 
 
 def _filed_spending(data: Path) -> dict:
@@ -113,7 +114,9 @@ def check_book(args) -> int:
         book = {"place": args.place, "budget_year": args.year, "stage": "", "url": "", "file": args.file.name, "path": args.file, "why": ""}
         if scans.is_scan(args.file):
             book["readings"] = scans.readings(args.file, args.scans)
-        result, lines = school_books.read(book, reported, _filed_spending(args.data).get(code, {}))
+        newer = args.data / "budgets" / args.place / f"{school_books.following(args.year)}.csv"
+        next_book = {r["code"]: Decimal(r[args.year]) for r in pl.read_csv(newer, infer_schema=False).unique("code", keep="none").to_dicts() if r[args.year]} if newer.exists() else None
+        result, lines = school_books.read(book, reported, _filed_spending(args.data).get(code, {}), next_book)
         print(json.dumps({"reported to the state": {y: reported.get(y) for y in (args.year, school_books.year_before(args.year))}} | result, indent=1))
         if args.lines:
             for (page, _), years in sorted(lines["lines"].items()):
@@ -150,8 +153,13 @@ def read_school_books(args) -> int:
             book["readings"] = scans.readings(book["path"], args.files.parent.parent / "scans")
     filed = _filed_spending(args.data)
     jobs = [(b, {year: v for (code, year), v in reported.items() if code == codes[b["place"]]}, filed.get(codes[b["place"]], {})) for b in books]
+    # A book that needs the next year's waits for it; all others are read side by side.
+    turns: dict[str, list] = {}
+    for n, job in enumerate(jobs):
+        turns.setdefault(job[0]["place"] if school_books.uses_next_book(job[0]["place"]) else str(n), []).append(job)
     with ProcessPoolExecutor() as pool:
-        results = list(pool.map(_read_school_book, jobs))
+        read = {id(job): result for group, results in zip(turns.values(), pool.map(_read_school_books, turns.values())) for job, result in zip(group, results)}
+    results = [read[id(job)] for job in jobs]
     report = args.out / "report.json"
     own = [r for r in json.loads(report.read_text()) if "url" not in r]
     for entry in (r for r in json.loads(report.read_text()) if "url" in r):

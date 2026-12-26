@@ -1263,20 +1263,17 @@
   "file": "lakeland-central-school-district_2019-20_proposed_f68c74e6.pdf",
   "layout": "school-book",
   "verified": true,
-  "total": 174869235,
-  "lines": 430,
+  "total": 174870235,
+  "lines": 431,
   "errors": [],
   "notes": [],
-  "off": [
-   "the FY2019-20 lines come to $1,000 less",
-   "the FY2018-19 lines come to $1,000 less"
-  ],
+  "off": [],
   "voted": true,
   "checked_against": "state",
   "remarks": [],
   "st3": {
    "2015-16": {
-    "book": 156136444,
+    "book": 156144887,
     "st3": 144997700,
     "share_matching": 0.0044,
     "off": {
@@ -1295,7 +1292,7 @@
     }
    },
    "2016-17": {
-    "book": 174869235,
+    "book": 174870235,
     "st3": 151368807,
     "share_matching": 0.0042,
     "off": {
@@ -1336,28 +1333,95 @@
  },
  {
   "place": "lakeland-central-school-district",
+  "budget_year": "2021-22",
+  "stage": "proposed",
+  "url": "https://www.lakelandschools.org/2021-22 Proposed Budget.pdf?t=202211181409070",
+  "file": "lakeland-central-school-district_2021-22_proposed_5f7b9286.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 168255026,
+  "lines": 447,
+  "errors": [],
+  "notes": [
+   "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"
+  ],
+  "off": [],
+  "voted": true,
+  "checked_against": "state",
+  "remarks": [],
+  "st3": {
+   "2017-18": {
+    "book": 156444887,
+    "st3": 156144887,
+    "share_matching": 0.8309,
+    "off": {
+     "2020": -554624,
+     "2022": 554624,
+     "1622": 332529,
+     "1621": -332528,
+     "2250": 300000,
+     "2330": -59013,
+     "2520": 59013
+    }
+   },
+   "2018-19": {
+    "book": 191117335,
+    "st3": 161087299,
+    "share_matching": 0.5442,
+    "off": {
+     "2250": 29999936,
+     "2020": -568817,
+     "2022": 568817,
+     "1622": 368639,
+     "1621": -368636,
+     "2110": 297519,
+     "2259": -297456,
+     "2520": 82369,
+     "2330": -80070,
+     "1680": 30000,
+     "1670": -2299,
+     "1430": 21
+    }
+   },
+   "2019-20": {
+    "book": 171176865,
+    "st3": 171226862,
+    "share_matching": 0.6569,
+    "off": {
+     "2020": -578469,
+     "2022": 578469,
+     "1621": -361350,
+     "1622": 361350,
+     "2259": -252176,
+     "2110": 252175,
+     "5510": -49999,
+     "2330": -15804,
+     "2520": 15804
+    }
+   }
+  }
+ },
+ {
+  "place": "lakeland-central-school-district",
   "budget_year": "2022-23",
   "stage": "unlabeled",
   "url": "https://www.lakelandschools.org/2022-2023 Budget Statement.pdf?t=202211181409080",
   "file": "lakeland-central-school-district_2022-23_unlabeled_20962db2.pdf",
   "layout": "school-book",
   "verified": true,
-  "total": 175664662,
-  "lines": 454,
+  "total": 175669662,
+  "lines": 455,
   "errors": [],
   "notes": [],
-  "off": [
-   "the FY2022-23 lines come to $5,000 less",
-   "the FY2021-22 lines come to $5,000 less"
-  ],
+  "off": [],
   "voted": true,
   "checked_against": "state",
   "remarks": [],
   "st3": {
    "2018-19": {
-    "book": 161080101,
+    "book": 161087306,
     "st3": 161087299,
-    "share_matching": 0.5461,
+    "share_matching": 0.5505,
     "off": {
      "2020": -568817,
      "2022": 568817,
@@ -1367,15 +1431,14 @@
      "2259": -297456,
      "2520": 82369,
      "2330": -80070,
-     "1310": -7204,
      "1670": -2299,
      "2250": -64
     }
    },
    "2019-20": {
-    "book": 171223065,
+    "book": 171226859,
     "st3": 171226862,
-    "share_matching": 0.6879,
+    "share_matching": 0.692,
     "off": {
      "2020": -578469,
      "2022": 578469,
@@ -1384,14 +1447,13 @@
      "2259": -252176,
      "2110": 252175,
      "2330": -15804,
-     "2520": 15804,
-     "1310": -3794
+     "2520": 15804
     }
    },
    "2020-21": {
-    "book": 157787784,
+    "book": 157795797,
     "st3": 157831936,
-    "share_matching": 0.659,
+    "share_matching": 0.6633,
     "off": {
      "2020": -456996,
      "2022": 420856,
@@ -1399,9 +1461,170 @@
      "2259": -211298,
      "9732": 69326,
      "9730": -69326,
-     "1310": -8013,
      "2330": -5529,
      "2520": 5529
+    }
+   }
+  }
+ },
+ {
+  "place": "lakeland-central-school-district",
+  "budget_year": "2024-25",
+  "stage": "adopted",
+  "url": "https://www.lakelandschools.org/BOE 2024-2025/LCSD Proposed 2024-25 Budget.pdf?t=202405071403500",
+  "file": "lakeland-central-school-district_2024-25_adopted_f118b6fc.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 191419760,
+  "lines": 470,
+  "errors": [],
+  "notes": [
+   "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"
+  ],
+  "off": [
+   "the FY2024-25 lines come to $6,007 more",
+   "the FY2023-24 lines come to $4,554 more"
+  ],
+  "voted": true,
+  "checked_against": "state",
+  "remarks": [],
+  "st3": {
+   "2020-21": {
+    "book": 226762590,
+    "st3": 157831936,
+    "share_matching": 0.2075,
+    "off": {
+     "2250": 32172999,
+     "9060": 30000000,
+     "1620": 5999912,
+     "9010": -3154019,
+     "9732": 3069326,
+     "2815": 1388858,
+     "2820": -1388857,
+     "1621": 599999,
+     "2022": 420804,
+     "2020": -417856,
+     "5510": 303000,
+     "2110": 235129
+    }
+   },
+   "2021-22": {
+    "book": 178761896.89,
+    "st3": 161745130,
+    "share_matching": 0.3637,
+    "off": {
+     "1620": 13030827.19,
+     "2815": 4422022.16,
+     "2820": -1422016,
+     "2022": 429623.77,
+     "2020": -429618.76,
+     "2110": 312670.12,
+     "5510": 300021.31,
+     "2010": 279663.3,
+     "1228": 94898.77,
+     "1325": -94898.7,
+     "1060": 74790.59,
+     "4310": 67724.15
+    }
+   },
+   "2022-23": {
+    "book": 171845143,
+    "st3": 188641713,
+    "share_matching": 0.2362,
+    "off": {
+     "9950": -20729212,
+     "1622": 3160722,
+     "2815": 1816818,
+     "2820": -1516815,
+     "2022": 442782,
+     "2020": -440068,
+     "2630": 300000,
+     "1310": 236656,
+     "1621": -157712,
+     "1620": -114969,
+     "1228": 100892,
+     "1325": -100892
+    }
+   }
+  }
+ },
+ {
+  "place": "lakeland-central-school-district",
+  "budget_year": "2025-26",
+  "stage": "adopted",
+  "url": "https://www.lakelandschools.org/BOE 2025-2026/25-26 Budget Presentations/Proposed 2025-26 Budget Book.pdf?t=202505051118380",
+  "file": "lakeland-central-school-district_2025-26_adopted_a9730da0.pdf",
+  "layout": "school-book",
+  "verified": true,
+  "total": 196921502,
+  "lines": 470,
+  "errors": [],
+  "notes": [
+   "this book is a scan; a program read each page several times, and the lines were then checked against its totals and the reported budget"
+  ],
+  "off": [
+   "the FY2025-26 lines come to $6,006 more",
+   "the FY2024-25 lines come to $6,005 more"
+  ],
+  "voted": true,
+  "checked_against": "state",
+  "remarks": [],
+  "st3": {
+   "2021-22": {
+    "book": 188707590,
+    "st3": 161745130,
+    "share_matching": 0.0,
+    "off": {
+     "9950": 20250000,
+     "2110": 2154275,
+     "1622": 2094824,
+     "2850": -1272924,
+     "9060": 1120792,
+     "2250": 778313,
+     "9020": 709514,
+     "9732": 452837,
+     "2022": 445782,
+     "9010": -371454,
+     "9711": -366750,
+     "2855": 330889
+    }
+   },
+   "2022-23": {
+    "book": 174511258,
+    "st3": 188641713,
+    "share_matching": 0.0,
+    "off": {
+     "9950": -19750000,
+     "9060": 1201063,
+     "9711": 1061919,
+     "2250": 623400,
+     "2810": 504787,
+     "9789": 496880,
+     "2022": 430621,
+     "5510": 406859,
+     "9010": 385533,
+     "9020": -383086,
+     "2020": -314138,
+     "9732": -270344
+    }
+   },
+   "2023-24": {
+    "book": 64707989,
+    "st3": 174478244,
+    "share_matching": 0.0,
+    "off": {
+     "2110": -36739545,
+     "2250": -17647563,
+     "9060": -13375349,
+     "5510": -5255678,
+     "9030": -5245194,
+     "9020": -5189763,
+     "1620": -5090351,
+     "2020": -3121218,
+     "2810": -2446482,
+     "2630": -2434492,
+     "1930": 2357251,
+     "1622": -1900949
     }
    }
   }
