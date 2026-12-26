@@ -272,7 +272,7 @@
 <tbody>{% for c in page.checks %}<tr><td style="white-space:nowrap">{{ c.budget_year | fy }}</td><td class="n" data-fact="lines|{{ page.slug }}|{{ c.budget_year }}">{{ "{:,}".format(c.lines) }}</td><td class="n" data-fact="checked|{{ page.slug }}|{{ c.budget_year }}">{{ "{:,}".format(c.confirmed) }}</td><td class="n" data-fact="differ|{{ page.slug }}|{{ c.budget_year }}">{{ "{:,}".format(c.differs) }}</td></tr>
 {% endfor %}</tbody></table>
 <p class="note">Lines that are not confirmed had nothing to compare with, for example because the next year's book is not here or prints no earlier budget. A figure can differ because the budget was changed during the year, or because a digit in the other column of a scan was misread.</p></details>
-<p class="note cite">Source: the budget books linked below. <a href="data/line_checks.csv">Every check as a table</a>, and <a href="data/line_differences.csv">every line where the other figure differs</a>.</p>
+<p class="note cite">Source: the budget books linked below. <a href="data/line_checks.csv">Every check as a table</a>, and <a href="data/line_differences.csv">every line where the other figure differs</a>, with the likeliest reason.</p>
 </section>
 {% endif %}
 

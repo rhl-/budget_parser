@@ -139,12 +139,12 @@ town-of-new-castle,2024,721,0,695,695,0
 town-of-new-castle,2025,718,0,704,704,0
 town-of-new-castle,2026,713,0,0,0,0
 town-of-north-castle,2016,1000,684,751,912,14
-town-of-north-castle,2017,996,780,716,905,42
-town-of-north-castle,2018,939,595,764,850,28
+town-of-north-castle,2017,996,782,718,908,39
+town-of-north-castle,2018,939,596,764,850,28
 town-of-north-castle,2019,979,776,867,954,10
 town-of-north-castle,2020,970,873,809,945,14
-town-of-north-castle,2021,916,679,726,850,18
-town-of-north-castle,2022,905,0,791,791,5
+town-of-north-castle,2021,916,679,726,849,19
+town-of-north-castle,2022,905,0,793,793,3
 town-of-north-castle,2023,902,738,0,738,82
 town-of-north-castle,2024,910,666,851,869,7
 town-of-north-castle,2025,909,0,839,839,9
@@ -210,6 +210,8 @@ village-of-buchanan,2022-23,169,0,169,169,0
 village-of-buchanan,2023-24,168,0,165,165,3
 village-of-buchanan,2024-25,170,0,0,0,0
 village-of-buchanan,2026-27,164,0,0,0,0
+village-of-croton-on-hudson,2013-14,437,0,388,388,0
+village-of-croton-on-hudson,2014-15,432,0,341,341,0
 village-of-croton-on-hudson,2015-16,404,0,317,317,1
 village-of-croton-on-hudson,2016-17,414,0,403,403,1
 village-of-croton-on-hudson,2017-18,413,0,371,371,0
