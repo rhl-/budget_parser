@@ -58,7 +58,7 @@ class Book:
         return self._year(year, lambda x: x.others.get(number, Decimal(0)))
 
 
-def _rows(page) -> list:
+def _rows(page, fewest: int = 5) -> list:
     """[row on the page, label, {right edge: amount}] for the rows with figures."""
     out = []
     for i, row in enumerate(page):
@@ -69,7 +69,7 @@ def _rows(page) -> list:
             out[-1][2].update(cells)  # on a warped page the right half of a row stands a little lower
         elif words and amounts:
             out.append([i, " ".join(w[2] for w in words), cells])
-    return [r for r in out if len(r[2]) >= 5]
+    return [r for r in out if len(r[2]) >= fewest]
 
 
 def _mend(text: str) -> str:
@@ -133,13 +133,14 @@ def is_change_book(pages) -> bool:
     return found >= 5
 
 
-def read(readings: list) -> Book:
+def read(readings: list, fewest: int = 5) -> Book:
+    """The accounts of a book; `fewest` is how many figures a row has at least, and how many rows a page of them (five at most)."""
     book = Book()
     pages = []
     for number, versions in enumerate(zip(*readings), 1):
-        tables = [_rows(rows) for rows in versions]
+        tables = [_rows(rows, fewest) for rows in versions]
         base = max(tables, key=lambda t: sum(bool(CODE.match(r[1])) for r in t))
-        if sum(bool(CODE.match(r[1])) for r in base) < 5:
+        if sum(bool(CODE.match(r[1])) for r in base) < min(fewest, 5):
             continue
         edges = _columns(tables)
         labels = [Counter() for _ in base]

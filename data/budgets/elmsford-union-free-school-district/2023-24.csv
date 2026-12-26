@@ -1,0 +1,425 @@
+code,function,object,section,description,2023-24,2022-23,printed_change,page
+1010.411.00.0000,1010,411,Board of Education,Bd Of Ed Advertising,1500,1500,,1
+1010.434.00.0000,1010,434,Board of Education,Bd Of Ed Dues,18972,18972,,1
+1010.441.00.0000,1010,441,Board of Education,Bd Of Ed Postage,2000,2000,,1
+1010.443.00.0000,1010,443,Board of Education,Bd Of Ed Conference,4000,4000,,1
+1010.446.00.0000,1010,446,Board of Education,Bd Of Ed Consultants,18000,18000,,1
+1010.449.00.0000,1010,449,Board of Education,Bd Of Ed - Bd Docs,9180,9180,,1
+1010.501.00.0000,1010,501,Board of Education,Bd Of Ed Supply,7300,4500,,1
+1040.163.01.0000,1040,163,District Clerk,Dist Clerk Sal/Stipend,10075,10075,,1
+1040.501.00.0000,1040,501,District Clerk,Dist Clerk Supply,500,500,,1
+1060.160.00.0000,1060,160,District Meeting,Dist Mtg Election Workers,700,700,,1
+1060.443.00.0000,1060,443,District Meeting,Dist Mtg Elections,18200,18200,,1
+1060.501.00.0000,1060,501,District Meeting,Dist Mtg Supply,2000,2000,,1
+1240.150.01.0000,1240,150,Chief school administrator,CSA Instr Sal- Supt,230000,245864,,1
+1240.160.01.0000,1240,160,Chief school administrator,CSA Noninstr Sal,97587,94778,,1
+1240.430.00.0000,1240,430,Chief school administrator,CSA Equip Rep,5633,5633,,1
+1240.434.00.0000,1240,434,Chief school administrator,CSA Dues,8729,8729,,1
+1240.441.00.0000,1240,441,Chief school administrator,CSA Postage,200,200,,1
+1240.443.00.0000,1240,443,Chief school administrator,CSA Conferences,2800,2800,,1
+1240.449.00.0000,1240,449,Chief school administrator,CSA Contractual,5450,5450,,1
+1240.501.00.0000,1240,501,Chief school administrator,CSA Supply,2100,2100,,1
+1310.150.01.0000,1310,150,Business Administration,Bus Adm Inst-Sal,229604,222916,,1
+1310.160.01.0000,1310,160,Business Administration,Bus Adm Noninstr Sal,207047,204236,,1
+1310.162.01.0000,1310,162,Business Administration,Bus Adm Noninstr Sal Othr,6000,6000,,1
+1310.430.00.0000,1310,430,Business Administration,Bus Adm Equip Rep,2060,2060,,1
+1310.433.00.0000,1310,433,Business Administration,Bus Adm Subscriptions,200,200,,1
+1310.434.00.0000,1310,434,Business Administration,Bus Adm Dues,1550,1550,,1
+1310.435.00.0000,1310,435,Business Administration,Bus Adm Mileage,300,300,,1
+1310.441.00.0000,1310,441,Business Administration,Bus Adm Postage,9650,9650,,1
+1310.443.00.0000,1310,443,Business Administration,Bus Adm Conferences,5731,4250,,1
+1310.446.00.0000,1310,446,Business Administration,Bus Adm Consultants,2000,2000,,1
+1310.449.00.0000,1310,449,Business Administration,Bus Adm Contractual,5000,5000,,1
+1310.501.00.0000,1310,501,Business Administration,Bus Adm Supply,8300,7850,,1
+1320.410.00.0000,1320,410,Auditing,Auditing Int/Claims,22500,22500,,1
+1320.442.00.0000,1320,442,Auditing,Auditing External,50350,49360,,1
+1325.160.01.0000,1325,160,Treasurer,Treasurer Salary,136187,132220,,1
+1325.162.01.0000,1325,162,Treasurer,Deputy Treasurer,3090,3000,,1
+1325.501.00.0000,1325,501,Treasurer,Treasurer Supplies,300,300,,1
+1420.442.00.0000,1420,442,Legal,Legal Services Atty Fees,70390,70390,,2
+1420.449.00.0000,1420,449,Legal,Legal Services-Hearings,6000,6000,,2
+1420.491.00.5501,1420,491,Legal,BOCES Coop Neg,4200,4200,,2
+1480.441.00.0000,1480,441,Public Information and Services,School Comm Rel Postage,8200,8200,,2
+1480.446.00.0000,1480,446,Public Information and Services,School Comm Rel Consult,4000,4000,,2
+1480.449.00.0000,1480,449,Public Information and Services,School Comm Rel Other,8166,8166,,2
+1480.501.00.0000,1480,501,Public Information and Services,School Comm Rel Supply,2000,2000,,2
+1620.160.01.0000,1620,160,Operation of Plant,Operations Clerical Sup,28435,27607,,2
+1620.160.01.6000,1620,160,Operation of Plant,Operations Salaries,605016,661280,,2
+1620.163.01.6000,1620,163,Operation of Plant,Operations Salary PT,45000,0,,2
+1620.163.30.6000,1620,163,Operation of Plant,Operations Salary PT,0,42000,,2
+1620.164.01.6000,1620,164,Operation of Plant,Operations Salaries OT,40000,25000,,2
+1620.400.00.6002,1620,400,Operation of Plant,Operations Fuel Oil Util,228410,228410,,2
+1620.400.00.6003,1620,400,Operation of Plant,Operations Electric Util,228191,228191,,2
+1620.400.00.6004,1620,400,Operation of Plant,Operations Gas Util,79937,79937,,2
+1620.400.00.6005,1620,400,Operation of Plant,Operations Telephone Util,43513,43513,,2
+1620.400.00.6006,1620,400,Operation of Plant,Operations Water Util,16510,16510,,2
+1620.501.00.6000,1620,501,Operation of Plant,Operations Supply Gen,2000,2000,,2
+1621.160.01.6000,1621,160,Maintenance of Plant,Maint Salaries,431768,341918,,2
+1621.163.01.6000,1621,163,Maintenance of Plant,Maint Salaries Part Time,35000,35000,,2
+1621.164.01.6000,1621,164,Maintenance of Plant,Maint Salaries Overtime,50000,40000,,2
+1621.200.00.6001,1621,200,Maintenance of Plant,Maint Equipment,78000,50000,,2
+1621.200.00.6002,1621,200,Maintenance of Plant,Maint Equip- Grounds,9000,9000,,2
+1621.200.00.6003,1621,200,Maintenance of Plant,Maint Equip- Vehicles,5000,5000,,2
+1621.402.00.6007,1621,402,Maintenance of Plant,Maint Equip Rental,4000,4000,,2
+1621.402.00.6008,1621,402,Maintenance of Plant,Maint Equip Repair,15000,15000,,2
+1621.402.00.6009,1621,402,Maintenance of Plant,Maint Boilers,32000,32000,,2
+1621.402.00.6010,1621,402,Maintenance of Plant,Maint Burglar Alarms,8758,8758,,2
+1621.402.00.6012,1621,402,Maintenance of Plant,Maint Electric Repairs,16000,16000,,2
+1621.402.00.6013,1621,402,Maintenance of Plant,Maint Exterm & Sanit,3500,3500,,2
+1621.402.00.6014,1621,402,Maintenance of Plant,Maint Fire Alarms,9000,9000,,2
+1621.402.00.6015,1621,402,Maintenance of Plant,Maint Fire Exiting,2500,2500,,2
+1621.402.00.6016,1621,402,Maintenance of Plant,Maint Floors & Doors,26000,26000,,2
+1621.402.00.6018,1621,402,Maintenance of Plant,Maint Intercom/Clocks,5000,5000,,2
+1621.402.00.6019,1621,402,Maintenance of Plant,Maint Lawns & Fields,43000,30000,,2
+1621.402.00.6020,1621,402,Maintenance of Plant,Maint Masonry,6000,6000,,3
+1621.402.00.6021,1621,402,Maintenance of Plant,Maint Mop Service,2000,2000,,3
+1621.402.00.6022,1621,402,Maintenance of Plant,Maint Plumbing Repair,20000,20000,,3
+1621.402.00.6023,1621,402,Maintenance of Plant,Maint Roofs,10000,10000,,3
+1621.402.00.6024,1621,402,Maintenance of Plant,"Maint Shades,Blind,Window",6000,6000,,3
+1621.402.00.6025,1621,402,Maintenance of Plant,Maint Snow Removal,67000,67000,,3
+1621.402.00.6026,1621,402,Maintenance of Plant,Maint Temp Controls,30000,30000,,3
+1621.402.00.6027,1621,402,Maintenance of Plant,Maint Vehicle Service,3500,3500,,3
+1621.402.00.6028,1621,402,Maintenance of Plant,Maint Waste Removal,4700,4700,,3
+1621.402.00.6029,1621,402,Maintenance of Plant,Maint Window Cleaning,4900,4900,,3
+1621.402.00.6030,1621,402,Maintenance of Plant,Maint Welding,1000,1000,,3
+1621.402.00.6034,1621,402,Maintenance of Plant,Maint Ahera,12000,12000,,3
+1621.402.00.6036,1621,402,Maintenance of Plant,Maint Inspections,16500,16500,,3
+1621.403.00.6031,1621,403,Maintenance of Plant,Maint Projects-Hamilton,65000,65000,,3
+1621.403.00.6032,1621,403,Maintenance of Plant,Maint Project-Grady,100000,125000,,3
+1621.403.00.6033,1621,403,Maintenance of Plant,Maint Projects-Dixson,25000,25000,,3
+1621.403.00.6036,1621,403,Maintenance of Plant,Maint-Tech Infrastructure,10000,10000,,3
+1621.446.00.6033,1621,446,Maintenance of Plant,Maint Consultant-Expert,5000,5000,,3
+1621.446.00.6035,1621,446,Maintenance of Plant,Maint Consult-Architect,27000,15000,,3
+1621.501.00.0000,1621,501,Maintenance of Plant,Maint Contract Unif Allow,2000,2000,,3
+1621.501.00.6000,1621,501,Maintenance of Plant,Maint Supply General,10000,10000,,3
+1621.501.00.6050,1621,501,Maintenance of Plant,Maint Supply Electrical,5500,5500,,3
+1621.501.00.6051,1621,501,Maintenance of Plant,Maint Supply Plumbing,8500,8500,,3
+1621.501.00.6052,1621,501,Maintenance of Plant,Maint Supply Glass,8000,8000,,3
+1621.501.00.6053,1621,501,Maintenance of Plant,Maint Sup Lmbr Hdwr Paint,49000,44000,,3
+1621.501.00.6054,1621,501,Maintenance of Plant,Maint Gasoline,5000,5000,,3
+1680.430.00.0000,1680,430,Central Data Processing,Computer Services,31535,31535,,3
+1680.491.00.5512,1680,491,Central Data Processing,BOCES Computer E-School,86000,82000,,3
+1910.420.00.0000,1910,420,Unallocated Insurance,Insurance General Package,106237,98362,,3
+1910.421.00.0000,1910,421,Unallocated Insurance,Insurance Vehicle Liab,5765,5543,,3
+1910.422.00.0000,1910,422,Unallocated Insurance,Insurance Board Liability,10465,8847,,3
+1910.423.00.0000,1910,423,Unallocated Insurance,Insurance Bonding,3497,3299,,3
+1910.424.00.0000,1910,424,Unallocated Insurance,Insurance Stud Accident,7750,7600,,3
+1930.448.00.0001,1930,448,Judgment and Claims,Judgements & Claims (Res),150000,0,,3
+1930.449.00.0000,1930,449,Judgment and Claims,Judgements & Claims,0,150000,,3
+1950.449.00.0000,1950,449,Assessments on School Property,Sewer Tax Assessment,39100,39100,,4
+1964.449.00.0000,1964,449,Refund on Real Property Taxes,Bi-Sected Dwellings,30000,25000,,4
+1981.491.00.5502,1981,491,BOCES Administrative Costs,BOCES Admin Charge,145001,142288,,4
+1981.491.00.5503,1981,491,BOCES Administrative Costs,BOCES Facilities Charge,29332,31068,,4
+2010.153.10.9000,2010,153,Curriculum Development and Supervision,Curr Dev Stipends,600,600,,4
+2010.153.20.9000,2010,153,Curriculum Development and Supervision,Curr Dev Stipends,1500,1010,,4
+2010.153.30.9000,2010,153,Curriculum Development and Supervision,Curr Dev Stipends,4750,4750,,4
+2010.160.00.1000,2010,160,Curriculum Development and Supervision,Curr Dev Sal Adm Assist,66774,64829,,4
+2010.433.00.9000,2010,433,Curriculum Development and Supervision,Schools Conference Day,3000,1000,,4
+2010.437.00.9000,2010,437,Curriculum Development and Supervision,Curr Dev Testing,19450,19450,,4
+2010.443.00.9000,2010,443,Curriculum Development and Supervision,Curr Dev Conferences,9000,9000,,4
+2010.446.00.9000,2010,446,Curriculum Development and Supervision,Curr Dev Consultant,6000,5000,,4
+2010.446.00.9001,2010,446,Curriculum Development and Supervision,Prof Dev't With Manhattan,5000,5000,,4
+2010.449.00.9000,2010,449,Curriculum Development and Supervision,Curr Dev Contractual,4400,4200,,4
+2010.491.00.9000,2010,491,Curriculum Development and Supervision,Emp Asst Prg,8000,8000,,4
+2010.501.00.9000,2010,501,Curriculum Development and Supervision,Curr Dev Supply,4000,1000,,4
+2020.150.01.9000,2020,150,Supervision - Regular School,Supvsn Adm Sal+AP,160000,0,,4
+2020.150.10.9000,2020,150,Supervision - Regular School,Supvsn Adm Sal+AP,338506,294935,,4
+2020.150.20.9000,2020,150,Supervision - Regular School,Supvsn Adm Sal+AP,212491,169319,,4
+2020.150.30.9000,2020,150,Supervision - Regular School,Supvsn Adm Sal+AP,129881,109011,,4
+2020.160.10.9000,2020,160,Supervision - Regular School,Supvsn Cler Sal,131776,128004,,4
+2020.160.20.9000,2020,160,Supervision - Regular School,Supvsn Cler Sal,106606,107538,,4
+2020.160.30.9000,2020,160,Supervision - Regular School,Supvsn Cler Sal,76533,75111,,4
+2020.163.10.9000,2020,163,Supervision - Regular School,Supvsn Cler Sal Other,1800,1800,,4
+2020.163.20.9000,2020,163,Supervision - Regular School,Supvsn Cler Sal Other,2600,2600,,4
+2020.163.30.9000,2020,163,Supervision - Regular School,Supvsn Cler Sal Other,3500,3500,,4
+2020.430.10.9000,2020,430,Supervision - Regular School,Supvsn HS Equip Repair,13250,12689,,4
+2020.430.30.9000,2020,430,Supervision - Regular School,Supv Dixson Equip Repair,300,300,,4
+2020.433.10.9000,2020,433,Supervision - Regular School,Supvsn HS Subscriptions,1000,1200,,4
+2020.434.10.9000,2020,434,Supervision - Regular School,Title Mid States Dues,800,788,,4
+2020.443.10.9000,2020,443,Supervision - Regular School,Supvsn HS Conferences,3000,4000,,4
+2020.443.20.9000,2020,443,Supervision - Regular School,Supvsn Grady Conferences,3100,600,,4
+2020.443.30.9000,2020,443,Supervision - Regular School,Supvsn Dixson Conferences,500,500,,4
+2020.447.10.9000,2020,447,Supervision - Regular School,Supvsn HS Printing,3000,2500,,4
+2020.447.20.9000,2020,447,Supervision - Regular School,Supvsn Grady Printing,500,1000,,4
+2020.447.30.9000,2020,447,Supervision - Regular School,Supvsn Dixson Printing,1000,1000,,4
+2020.449.30.9000,2020,449,Supervision - Regular School,Supvsn Dixson Contractual,500,500,,5
+2020.501.10.9000,2020,501,Supervision - Regular School,Supvsn HS Supply,8500,8050,,5
+2020.501.20.9000,2020,501,Supervision - Regular School,Supvsn Grady Supply,600,650,,5
+2020.501.30.9000,2020,501,Supervision - Regular School,Supvsn Dixson Supply,350,350,,5
+2070.153.10.9000,2070,153,Inservice Training - Instruction,Inservice Training Sal,3500,1466,,5
+2070.153.20.9000,2070,153,Inservice Training - Instruction,Inservice Training Sal,3000,1625,,5
+2070.153.30.9000,2070,153,Inservice Training - Instruction,Inservice Training Sal,800,800,,5
+2070.445.00.9000,2070,445,Inservice Training - Instruction,Inservice Teachers Center,16135,16135,,5
+2070.449.00.9000,2070,449,Inservice Training - Instruction,Inservice Training,180,180,,5
+2070.491.00.6039,2070,491,Inservice Training - Instruction,BOCES Safety/Risk,17500,17500,,5
+2070.491.00.9000,2070,491,Inservice Training - Instruction,BOCES Staff Dev,30000,25000,,5
+2070.501.00.9000,2070,501,Inservice Training - Instruction,Inservice/Safety Supplies,3000,3000,,5
+2110.100.30.9000,2110,100,Teaching - Regular School,Instr Sal Pre-K,37126,106747,,5
+2110.105.30.9000,2110,105,Teaching - Regular School,Tchg Asst Sal Pre-K,21934,41631,,5
+2110.120.20.9000,2110,120,Teaching - Regular School,Instr Sal K-6,3531243,3483798,,5
+2110.120.30.9000,2110,120,Teaching - Regular School,Instr Sal K-6,1319000,1274004,,5
+2110.123.10.9000,2110,123,Teaching - Regular School,Salaries - Other,6850,6850,,5
+2110.123.20.9000,2110,123,Teaching - Regular School,Salaries - Other,4560,4560,,5
+2110.123.20.9001,2110,123,Teaching - Regular School,Salaries-Class Coverage,16070,8250,,5
+2110.123.20.9002,2110,123,Teaching - Regular School,Salaries Elem School Prog,10000,10000,,5
+2110.123.30.9000,2110,123,Teaching - Regular School,Salaries - Other,4445,4445,,5
+2110.123.30.9001,2110,123,Teaching - Regular School,Salaries-Class Coverage,24105,6115,,5
+2110.125.20.9000,2110,125,Teaching - Regular School,Tchg Asst Sal K-6,54420,52795,,5
+2110.125.30.9000,2110,125,Teaching - Regular School,Tchg Asst Sal K-6,368254,283107,,5
+2110.130.10.9000,2110,130,Teaching - Regular School,Instr Sal 7-12,4254476,4213571,,5
+2110.130.10.9002,2110,130,Teaching - Regular School,Instr-Monitor,110000,78000,,5
+2110.133.01.9000,2110,133,Teaching - Regular School,Salaries - Other TLC,0,19400,,5
+2110.133.01.9001,2110,133,Teaching - Regular School,After School Homework,0,7040,,5
+2110.133.10.9000,2110,133,Teaching - Regular School,Salaries - Other TLC,35000,35000,,5
+2110.133.10.9002,2110,133,Teaching - Regular School,Detention,12000,12000,,5
+2110.133.20.9001,2110,133,Teaching - Regular School,After School Homework,3000,2500,,5
+2110.135.10.9000,2110,135,Teaching - Regular School,Tchg Asst Sal 7-12,40925,40331,,5
+2110.140.01.9000,2110,140,Teaching - Regular School,Teacher Subs Sal-On Call,0,7500,,5
+2110.140.10.9000,2110,140,Teaching - Regular School,Teacher Subs Sal-On Call,35520,22100,,5
+2110.140.10.9001,2110,140,Teaching - Regular School,Internal Class Coverage,106628,106628,,5
+2110.140.20.9000,2110,140,Teaching - Regular School,Teacher Subs Sal-On Call,76602,63835,,5
+2110.140.20.9001,2110,140,Teaching - Regular School,Internal Class Coverage,89150,89150,,5
+2110.140.20.9005,2110,140,Teaching - Regular School,Teacher Subs Contact,7519,7300,,5
+2110.140.30.9000,2110,140,Teaching - Regular School,Teacher Subs Sal-On Call,23107,16840,,5
+2110.140.30.9001,2110,140,Teaching - Regular School,Internal Class Coverage,54668,54668,,5
+2110.153.30.9000,2110,153,Teaching - Regular School,ESL Tchg Asst,42225,40331,,5
+2110.162.01.9003,2110,162,Teaching - Regular School,Non Instr Sal Monitor,126815,48697,,5
+2110.163.01.0000,2110,163,Teaching - Regular School,Clerical Aides,12000,12000,,5
+2110.200.10.0000,2110,200,Teaching - Regular School,Equipment,25340,4500,,5
+2110.430.10.1800,2110,430,Teaching - Regular School,Phys Ed HS Equip Repair,500,300,,5
+2110.430.10.2200,2110,430,Teaching - Regular School,Music HS Equip Repair,3000,2650,,5
+2110.430.20.2200,2110,430,Teaching - Regular School,Music Grady Equip Repair,500,500,,5
+2110.430.20.9000,2110,430,Teaching - Regular School,Grady Equip Repair,11103,9689,,5
+2110.430.30.2200,2110,430,Teaching - Regular School,Music Dixson Equip Repair,200,200,,5
+2110.430.30.9000,2110,430,Teaching - Regular School,Dixson Equip Repair,5831,5831,,6
+2110.433.20.9000,2110,433,Teaching - Regular School,Tch Gen Grady Subscript,3000,4000,,6
+2110.433.30.9000,2110,433,Teaching - Regular School,Tch Gen Dixson Subscript,1000,1000,,6
+2110.436.10.9000,2110,436,Teaching - Regular School,Tch Gen HS Graduation,15000,13300,,6
+2110.436.20.9000,2110,436,Teaching - Regular School,Tch Gen Grady Graduation,700,1000,,6
+2110.436.30.9000,2110,436,Teaching - Regular School,Tch Gen Dixson Graduation,300,300,,6
+2110.438.20.9000,2110,438,Teaching - Regular School,Tch Gen Grady Assemblies,1500,3000,,6
+2110.438.30.9000,2110,438,Teaching - Regular School,Tch Gen Dixson Assemblies,1000,1000,,6
+2110.441.10.9000,2110,441,Teaching - Regular School,Tch Gen HS Postage,2150,2150,,6
+2110.441.20.9000,2110,441,Teaching - Regular School,Tch Gen Grady Postage,75,100,,6
+2110.441.30.9000,2110,441,Teaching - Regular School,Tch Gen Dixson Postage,250,250,,6
+2110.443.10.9000,2110,443,Teaching - Regular School,Tch Gen HS Conferences,7500,7693,,6
+2110.443.20.9000,2110,443,Teaching - Regular School,Tch Gen Grady Conferences,4000,3000,,6
+2110.443.30.9000,2110,443,Teaching - Regular School,Tch Gen Dixson Conference,2500,1000,,6
+2110.446.00.9000,2110,446,Teaching - Regular School,Home & Hosp Instruction,42950,42950,,6
+2110.446.10.9000,2110,446,Teaching - Regular School,Tch Gen HS Consultants,2500,2500,,6
+2110.446.20.9000,2110,446,Teaching - Regular School,Grady Field Day,500,600,,6
+2110.446.30.9000,2110,446,Teaching - Regular School,Dixson Field Day,250,250,,6
+2110.465.20.9000,2110,465,Teaching - Regular School,Tch Gen Grady Field Trips,500,500,,6
+2110.465.30.9000,2110,465,Teaching - Regular School,Tch Gen Dixson Field Trip,1000,1000,,6
+2110.471.00.9000,2110,471,Teaching - Regular School,Tuition K-12 Foster,65000,65000,,6
+2110.473.00.0000,2110,473,Teaching - Regular School,Tuition Charter Schools,212650,179382,,6
+2110.480.00.0000,2110,480,Teaching - Regular School,Texts/Wkbooks-Literacy,10000,10000,,6
+2110.481.10.1500,2110,481,Teaching - Regular School,English HS Texts,6400,6400,,6
+2110.481.10.1600,2110,481,Teaching - Regular School,For Lang HS Texts,1500,1500,,6
+2110.481.10.2100,2110,481,Teaching - Regular School,Math HS Texts,3500,3500,,6
+2110.481.10.2270,2110,481,Teaching - Regular School,PSEN HS Texts,1000,1000,,6
+2110.481.10.2300,2110,481,Teaching - Regular School,Science HS Texts,7300,7300,,6
+2110.481.10.2500,2110,481,Teaching - Regular School,Soc Stud HS Texts,3600,3600,,6
+2110.481.10.9000,2110,481,Teaching - Regular School,Tch Gen HS Texts,12500,12500,,6
+2110.481.20.1500,2110,481,Teaching - Regular School,English Grady Texts,6000,0,,6
+2110.481.20.2100,2110,481,Teaching - Regular School,Math Grady Texts,5000,2700,,6
+2110.481.20.2300,2110,481,Teaching - Regular School,Science Grady Texts,14000,1100,,6
+2110.481.20.2500,2110,481,Teaching - Regular School,Soc Stud Grady Texts,2000,2000,,6
+2110.481.20.3300,2110,481,Teaching - Regular School,Reading Grady Texts,4000,4000,,6
+2110.481.20.9000,2110,481,Teaching - Regular School,Tch Gen Grady Texts,4650,2000,,6
+2110.481.30.9000,2110,481,Teaching - Regular School,Tch Gen Dixson Texts,31000,11000,,6
+2110.481.40.8000,2110,481,Teaching - Regular School,Priv & Paroch Texts,14500,14500,,6
+2110.491.00.5512,2110,491,Teaching - Regular School,BOCES Reg Alt HS,30000,273000,,7
+2110.491.00.5518,2110,491,Teaching - Regular School,BOCES Services,201329,201329,,7
+2110.501.10.1200,2110,501,Teaching - Regular School,Art HS Supplies,5000,5000,,7
+2110.501.10.1300,2110,501,Teaching - Regular School,Bus/Tech Ed HS Supply,4500,4500,,7
+2110.501.10.1500,2110,501,Teaching - Regular School,English HS Supply,3500,3500,,7
+2110.501.10.1600,2110,501,Teaching - Regular School,For Lang HS Supply,700,700,,7
+2110.501.10.1700,2110,501,Teaching - Regular School,Health Ed HS Supply,700,700,,7
+2110.501.10.1800,2110,501,Teaching - Regular School,Phys Ed HS Supply,1500,1200,,7
+2110.501.10.1900,2110,501,Teaching - Regular School,Home Ec HS Supply,2500,2200,,7
+2110.501.10.2100,2110,501,Teaching - Regular School,Math HS Supply,3000,3000,,7
+2110.501.10.2200,2110,501,Teaching - Regular School,Music HS Supply,3500,3700,,7
+2110.501.10.2270,2110,501,Teaching - Regular School,PSEN HS Supply,500,500,,7
+2110.501.10.2300,2110,501,Teaching - Regular School,Science HS Supply,6500,6500,,7
+2110.501.10.2500,2110,501,Teaching - Regular School,Soc Stud HS Supply,2000,2000,,7
+2110.501.10.9000,2110,501,Teaching - Regular School,Tch Gen HS Supply,38000,37500,,7
+2110.501.20.1200,2110,501,Teaching - Regular School,Art Grady Supply,2000,3000,,7
+2110.501.20.1800,2110,501,Teaching - Regular School,Phys Ed Grady Supply,700,700,,7
+2110.501.20.2100,2110,501,Teaching - Regular School,Math Grady Supply,700,700,,7
+2110.501.20.9000,2110,501,Teaching - Regular School,Tch Gen Grady Supply,37408,52697,,7
+2110.501.30.1200,2110,501,Teaching - Regular School,Art Dixson Supply,1500,1500,,7
+2110.501.30.1800,2110,501,Teaching - Regular School,Phys Ed Dixson Supply,300,300,,7
+2110.501.30.2100,2110,501,Teaching - Regular School,Math Dixson Supply,500,500,,7
+2110.501.30.3300,2110,501,Teaching - Regular School,Reading Dixson Supply,500,500,,7
+2110.501.30.9000,2110,501,Teaching - Regular School,Tch Gen Dixson Supply,16500,16000,,7
+2110.505.10.1500,2110,505,Teaching - Regular School,Tch Gen HS Misc,3800,3750,,7
+2110.505.10.1600,2110,505,Teaching - Regular School,For Lang HS A/V Supply,700,700,,7
+2110.505.10.1700,2110,505,Teaching - Regular School,Health Ed HS A/V Supply,500,500,,7
+2110.505.10.1900,2110,505,Teaching - Regular School,Home Ec HS A/V Supply,500,500,,7
+2110.505.10.2200,2110,505,Teaching - Regular School,Music HS A/V Supply,700,700,,7
+2110.506.30.9000,2110,506,Teaching - Regular School,Tch Gen Dix Supp Cl Lib,700,700,,7
+2110.507.20.9000,2110,507,Teaching - Regular School,Tch Gen Grady Supp Cl Per,300,300,,7
+2110.507.30.9000,2110,507,Teaching - Regular School,Tch Gen Dixson Sup Cl Per,700,700,,7
+2250.150.01.3600,2250,150,Program for Students with Disabilities - School Age-School Year,Sal Coord Spec Serv,240215,162343,,7
+2250.150.10.3610,2250,150,Program for Students with Disabilities - School Age-School Year,Sal Sp Ed Tchrs,1018724,987269,,7
+2250.150.20.3610,2250,150,Program for Students with Disabilities - School Age-School Year,Sal Sp Ed Tchrs,716494,648435,,7
+2250.150.30.3610,2250,150,Program for Students with Disabilities - School Age-School Year,Sal Sp Ed Tchrs,367672,248484,,7
+2250.151.01.3610,2250,151,Program for Students with Disabilities - School Age-School Year,SWD Teach Stipends,4000,4000,,7
+2250.153.01.3610,2250,153,Program for Students with Disabilities - School Age-School Year,Salaries - Other,0,1000,,7
+2250.155.10.3610,2250,155,Program for Students with Disabilities - School Age-School Year,Sal Tchg Asst Sp Ed,108749,107568,,8
+2250.155.20.3610,2250,155,Program for Students with Disabilities - School Age-School Year,Sal Tchg Asst Sp Ed,0,500,,8
+2250.160.01.3600,2250,160,Program for Students with Disabilities - School Age-School Year,CSE Cler Sal,76239,75298,,8
+2250.162.10.9000,2250,162,Program for Students with Disabilities - School Age-School Year,Sp Ed Teacher Aides,28994,28425,,8
+2250.162.20.9000,2250,162,Program for Students with Disabilities - School Age-School Year,Sp Ed Teacher Aides,53350,52304,,8
+2250.162.30.9000,2250,162,Program for Students with Disabilities - School Age-School Year,Sp Ed Teacher Aides,22568,22125,,8
+2250.163.01.3600,2250,163,Program for Students with Disabilities - School Age-School Year,CSE Cler Sal Other,3500,3500,,8
+2250.200.50.3600,2250,200,Program for Students with Disabilities - School Age-School Year,CSE Equip,2500,2500,,8
+2250.430.50.3600,2250,430,Program for Students with Disabilities - School Age-School Year,CSE Equip Repair,5000,5000,,8
+2250.441.50.3600,2250,441,Program for Students with Disabilities - School Age-School Year,CSE Postage,7500,7500,,8
+2250.443.50.3600,2250,443,Program for Students with Disabilities - School Age-School Year,CSE Conf & Visits,2000,2000,,8
+2250.446.50.3610,2250,446,Program for Students with Disabilities - School Age-School Year,SWD Home Instruction,40000,21500,,8
+2250.446.50.3612,2250,446,Program for Students with Disabilities - School Age-School Year,Occ Therapy - Consultant,63000,63000,,8
+2250.449.50.3600,2250,449,Program for Students with Disabilities - School Age-School Year,CSE Contractual,35000,35000,,8
+2250.449.50.3610,2250,449,Program for Students with Disabilities - School Age-School Year,SWD Misc - Phys Therapy,7200,7200,,8
+2250.471.50.9000,2250,471,Program for Students with Disabilities - School Age-School Year,Sp Ed Placement Tuitions,1287222,1181648,,8
+2250.491.50.5115,2250,491,Program for Students with Disabilities - School Age-School Year,BOCES Therap Supp,1791340,1701719,,8
+2250.491.50.5119,2250,491,Program for Students with Disabilities - School Age-School Year,BOCES Related Srv/Sm Prog,297000,247000,,8
+2250.501.50.3600,2250,501,Program for Students with Disabilities - School Age-School Year,CSE Supply,8000,7000,,8
+2259.150.10.9000,2259,150,Programs for ELL,Sal ELL/MLL HS Tchrs,228446,237736,,8
+2259.150.20.9000,2259,150,Programs for ELL,Sal ELL/MLL ES Tchrs,364211,355393,,8
+2259.150.30.9000,2259,150,Programs for ELL,Sal ELL/MLL PS Tchrs,178275,174703,,8
+2280.491.00.5511,2280,491,Occupational Education,BOCES Oc Ed Tuit101,347980,358376,,8
+2610.150.10.3500,2610,150,School Library and Audiovisual,Lib Instr Salaries,149431,147400,,8
+2610.150.20.3500,2610,150,School Library and Audiovisual,Lib Instr Salaries,77590,74590,,8
+2610.430.10.3500,2610,430,School Library and Audiovisual,Lib HS Equip Repair,2800,2725,,8
+2610.430.10.9000,2610,430,School Library and Audiovisual,A/V Gen HS Equip Repair,500,500,,8
+2610.430.30.3500,2610,430,School Library and Audiovisual,Lib Dixson Equ Repair,150,150,,8
+2610.430.30.9100,2610,430,School Library and Audiovisual,A/V Gen Dixson Equip Rep,150,150,,8
+2610.460.20.3500,2610,460,School Library and Audiovisual,Lib Grady Books,500,4000,,8
+2610.460.30.3500,2610,460,School Library and Audiovisual,Lib Dixson Books,600,600,,8
+2610.461.20.3500,2610,461,School Library and Audiovisual,Lib Grady Mags & Period,1500,1500,,8
+2610.461.30.3500,2610,461,School Library and Audiovisual,Lib Dixson Mags & Period,500,500,,8
+2610.464.30.3500,2610,464,School Library and Audiovisual,Lib Dixson Sa Material,1200,1200,,8
+2610.501.20.3500,2610,501,School Library and Audiovisual,Lib Grady Supply,3500,350,,8
+2610.501.30.3500,2610,501,School Library and Audiovisual,Lib Dixson Supply,1000,1000,,9
+2610.505.20.9100,2610,505,School Library and Audiovisual,A/V General Grady Supply,250,250,,9
+2610.505.30.9100,2610,505,School Library and Audiovisual,A/V General Dixson Supply,150,150,,9
+2630.150.01.9000,2630,150,Computer Assisted Instruction,Director Tech- Instr Sal,183965,178606,,9
+2630.160.01.9000,2630,160,Computer Assisted Instruction,Computer Non-Instructuct,305405,299417,,9
+2630.160.01.9001,2630,160,Computer Assisted Instruction,Computer Non-Inst Stipend,6500,6500,,9
+2630.163.01.9000,2630,163,Computer Assisted Instruction,Computer Non-Inst Sal Oth,14600,14600,,9
+2630.200.00.9001,2630,200,Computer Assisted Instruction,Computer Equipment,610000,265200,,9
+2630.200.00.9002,2630,200,Computer Assisted Instruction,Computer Equip-Replace,23500,23500,,9
+2630.430.00.9001,2630,430,Computer Assisted Instruction,Computer Equip Repair,5000,5000,,9
+2630.449.00.9000,2630,449,Computer Assisted Instruction,Computer Tech Support,10000,10000,,9
+2630.449.00.9001,2630,449,Computer Assisted Instruction,Computer Contractual,220000,75500,,9
+2630.460.00.9001,2630,460,Computer Assisted Instruction,Computer Software Sa,70000,70000,,9
+2630.501.00.9001,2630,501,Computer Assisted Instruction,Computer Supply,80000,70000,,9
+2810.150.10.9000,2810,150,Guidance - Regular School,Guidance Instr Sal,292810,288789,,9
+2810.153.01.9000,2810,153,Guidance - Regular School,Guidance Salaries - Other,16000,16000,,9
+2810.153.10.9000,2810,153,Guidance - Regular School,Guidance Salaries - Other,15950,13560,,9
+2810.160.10.9000,2810,160,Guidance - Regular School,Guidance Clerical,76982,76166,,9
+2810.163.10.9000,2810,163,Guidance - Regular School,Guidance Clerical Other,4530,2400,,9
+2810.430.10.9000,2810,430,Guidance - Regular School,Guidance Contractual,1600,1588,,9
+2810.437.10.9000,2810,437,Guidance - Regular School,Guidance HS Test Scoring,7200,7000,,9
+2810.441.10.9000,2810,441,Guidance - Regular School,Guidance HS Postage,2250,2250,,9
+2810.443.10.9000,2810,443,Guidance - Regular School,Guidance HS Conf & Coll,2400,2400,,9
+2810.446.10.9000,2810,446,Guidance - Regular School,Guid HS Cris Inter Conslt,50000,50000,,9
+2810.447.10.9000,2810,447,Guidance - Regular School,Guidance HS Printing,1500,1000,,9
+2810.449.10.9000,2810,449,Guidance - Regular School,Guidance HS Contractual,1000,1000,,9
+2810.501.10.9000,2810,501,Guidance - Regular School,Guidance HS Supply,3000,3000,,9
+2815.161.01.0000,2815,161,Health Services - Regular School,Health/Safety Officer,3000,2636,,9
+2815.161.10.9000,2815,161,Health Services - Regular School,Health Serv Nurses Sal,81161,80085,,9
+2815.161.20.9000,2815,161,Health Services - Regular School,Health Serv Nurses Sal,81161,80085,,9
+2815.161.30.9000,2815,161,Health Services - Regular School,Health Serv Nurses Sal,77173,66190,,9
+2815.161.40.8000,2815,161,Health Services - Regular School,Health Serv Pri/Par Nrse,31000,31000,,9
+2815.163.01.9000,2815,163,Health Services - Regular School,Health Serv Sub Nurse Sal,0,4000,,9
+2815.163.10.9000,2815,163,Health Services - Regular School,Health Serv Sub Nurse Sal,4000,3000,,9
+2815.163.20.9000,2815,163,Health Services - Regular School,Health Serv Sub Nurse Sal,3000,0,,9
+2815.163.30.9000,2815,163,Health Services - Regular School,Health Serv Sub Nurse Sal,3000,3000,,9
+2815.430.10.9000,2815,430,Health Services - Regular School,Nurse HS Equip Repair,1000,1750,,9
+2815.444.40.8000,2815,444,Health Services - Regular School,Health Serv Pri&Par Contr,204862,204862,,9
+2815.449.00.9000,2815,449,Health Services - Regular School,Health Serv Contractual,101500,101500,,9
+2815.449.00.9001,2815,449,Health Services - Regular School,Nurse HS Ctrl,2400,2400,,9
+2815.450.00.9000,2815,450,Health Services - Regular School,Health Serv Physician Sup,10500,10500,,9
+2815.501.10.9000,2815,501,Health Services - Regular School,Nurse HS Supply,2700,2400,,9
+2815.501.20.9000,2815,501,Health Services - Regular School,Nurse Grady Supply,2600,2600,,9
+2815.501.30.9000,2815,501,Health Services - Regular School,Nurse Dixson Supply,1200,1000,,9
+2815.501.40.8000,2815,501,Health Services - Regular School,Pri & Par Nurse Supply,800,800,,9
+2820.150.10.9000,2820,150,Psychological Services - Regular School,Psych Sal Regular,152130,150063,,9
+2820.150.20.9000,2820,150,Psychological Services - Regular School,Psych Sal Regular,125200,123519,,9
+2820.150.30.9000,2820,150,Psychological Services - Regular School,Psych Sal Regular,31300,30880,,9
+2820.153.10.9000,2820,153,Psychological Services - Regular School,Psych Sal Regular Other,1000,1000,,9
+2820.501.50.9000,2820,501,Psychological Services - Regular School,Psych Services Supply,3500,3000,,9
+2825.150.01.9000,2825,150,Social Work Services - Regular School,Social Worker Sal,0,73888,,9
+2825.150.20.9000,2825,150,Social Work Services - Regular School,Social Worker Sal,145062,143065,,10
+2825.501.50.9000,2825,501,Social Work Services - Regular School,Social Work Supply,150,150,,10
+2850.151.10.9000,2850,151,Co-Curricular Activities - Regular School,Cocurric Stipends HS,147549,147549,,10
+2850.151.20.9000,2850,151,Co-Curricular Activities - Regular School,Cocurric Stipends Grady,90237,90237,,10
+2850.151.30.9000,2850,151,Co-Curricular Activities - Regular School,Cocurric Stipends Dixson,11475,11475,,10
+2850.152.10.9000,2850,152,Co-Curricular Activities - Regular School,Cocurric Chaperone HS,14791,14791,,10
+2850.152.20.9000,2850,152,Co-Curricular Activities - Regular School,Cocurric Chaperone Grady,5592,5592,,10
+2850.406.10.9000,2850,406,Co-Curricular Activities - Regular School,Cocurric HS Awards,200,0,,10
+2850.465.10.1853,2850,465,Co-Curricular Activities - Regular School,Cocurric HS Un Club Fldtr,3800,3800,,10
+2850.501.10.1502,2850,501,Co-Curricular Activities - Regular School,Cocurric HS Lit Magazine,2000,2000,,10
+2850.501.10.1850,2850,501,Co-Curricular Activities - Regular School,Cocurric HS Drama Club,20000,19050,,10
+2850.501.10.1855,2850,501,Co-Curricular Activities - Regular School,Cocurric HS Yearbook,4500,4500,,10
+2850.501.10.1856,2850,501,Co-Curricular Activities - Regular School,Cocurric HS Newspaper,1500,3000,,10
+2850.501.10.9000,2850,501,Co-Curricular Activities - Regular School,Cocurric HS Gen Supply,2200,2000,,10
+2850.501.20.1850,2850,501,Co-Curricular Activities - Regular School,Cocurric Grady Drama,0,8900,,10
+2850.501.20.1855,2850,501,Co-Curricular Activities - Regular School,Cocurric Grady Yearbook,3400,3000,,10
+2850.501.30.1850,2850,501,Co-Curricular Activities - Regular School,Cocurric Dixson Drama,2100,2100,,10
+2850.501.30.1855,2850,501,Co-Curricular Activities - Regular School,Cocurr Dixson Yearbook,3250,3200,,10
+2855.151.01.1800,2855,151,Interscholastic Athletics - Regular School,Interschol Stipends,26625,0,,10
+2855.151.10.1800,2855,151,Interscholastic Athletics - Regular School,Interschol Stipends,190558,188205,,10
+2855.151.20.1800,2855,151,Interscholastic Athletics - Regular School,Interschol Stipends,15000,15000,,10
+2855.152.10.1800,2855,152,Interscholastic Athletics - Regular School,Interschol Chaperones,31426,29272,,10
+2855.153.01.1800,2855,153,Interscholastic Athletics - Regular School,Athletic Director Sal,14641,14353,,10
+2855.401.10.1800,2855,401,Interscholastic Athletics - Regular School,Interschol Officials,2500,1800,,10
+2855.401.10.1806,2855,401,Interscholastic Athletics - Regular School,Inters Sports Entry Fees,6000,5500,,10
+2855.403.10.1800,2855,403,Interscholastic Athletics - Regular School,Interschol Uniform Recond,10000,7500,,10
+2855.406.10.1800,2855,406,Interscholastic Athletics - Regular School,Interschol Awards,2600,2500,,10
+2855.430.10.1800,2855,430,Interscholastic Athletics - Regular School,Interschol Equip Repair,500,500,,10
+2855.434.10.1800,2855,434,Interscholastic Athletics - Regular School,Interschol Dues,5500,5500,,10
+2855.449.10.1800,2855,449,Interscholastic Athletics - Regular School,Interschol Other Fees,1300,1000,,10
+2855.491.10.1800,2855,491,Interscholastic Athletics - Regular School,Interscho BOCES Adm,70000,63038,,10
+2855.501.10.1800,2855,501,Interscholastic Athletics - Regular School,Interschol Gen Supply,2000,1000,,10
+2855.501.10.1801,2855,501,Interscholastic Athletics - Regular School,Interschol Baseball Suppl,2200,2000,,10
+2855.501.10.1802,2855,501,Interscholastic Athletics - Regular School,Boys & Girls BskBl Supp,2200,2000,,10
+2855.501.10.1806,2855,501,Interscholastic Athletics - Regular School,Interschol Track Supply,2000,2000,,10
+2855.501.10.1810,2855,501,Interscholastic Athletics - Regular School,Interschol Soccer Supply,2000,2000,,10
+2855.501.10.1812,2855,501,Interscholastic Athletics - Regular School,Inters First Aid Supply,2200,2000,,10
+2855.501.10.1814,2855,501,Interscholastic Athletics - Regular School,Inters Girls Sftbl Supply,1300,1200,,10
+2855.501.10.1815,2855,501,Interscholastic Athletics - Regular School,Inters Girls Vollyb Suppl,750,750,,10
+5510.160.01.0000,5510,160,District Transportation Services,Transp Adm,38471,37350,,11
+5510.162.01.0000,5510,162,District Transportation Services,Transp Noninstr Sal Other,5150,5000,,11
+5510.162.20.0000,5510,162,District Transportation Services,Transp Noninstr Sal Other,90000,90000,,11
+5510.162.30.0000,5510,162,District Transportation Services,Transp Noninstr Sal Other,54386,35839,,11
+5540.461.00.9900,5540,461,Contract Transportation,Transp In District,1155929,1090499,,11
+5540.462.40.8000,5540,462,Contract Transportation,Transp Pri & Par,1340933,1265031,,11
+5540.463.00.9900,5540,463,Contract Transportation,Transp Sp Ed Contracts,1476150,693558,,11
+5540.464.00.9900,5540,464,Contract Transportation,Transp In District-Other,79565,76505,,11
+5540.465.10.1800,5540,465,Contract Transportation,Transp Interscholastic,108371,104203,,11
+5540.466.10.1800,5540,466,Contract Transportation,Transp Field Trips MS&HS,5000,3000,,11
+5540.467.20.1900,5540,467,Contract Transportation,Transp Field Trips Grady,10500,7500,,11
+5540.468.30.1900,5540,468,Contract Transportation,Trans Field Trips Dixson,1560,1500,,11
+8070.160.01.0000,8070,160,Census,Census Salaries,3090,3000,,11
+9010.810.00.0000,9010,810,State Retirement,Emp Ben NYS Emp Ret,483015,475456,,11
+9020.820.00.0000,9020,820,Teachers' Retirement,Emp Ben NYS TRS,1728165,1704633,,11
+9030.830.00.0000,9030,830,Social Security,Emp Ben FICA,1552238,1474802,,11
+9040.840.00.0000,9040,840,Workers' Compensation,Emp Ben Workers Comp,110837,108188,,11
+9045.845.00.0000,9045,845,Life Insurance,Emp Ben Life Insurance,1500,1500,,11
+9050.850.00.0000,9050,850,Unemployment Insurance,Emp Ben Unempl Ins,90000,90000,,11
+9055.855.00.0000,9055,855,Disability Insurance,Emp Ben NYS Disab Ins,33000,33000,,12
+9060.860.00.0000,9060,860,"Hospital, Medical, and Dental Insurance",Emp Ben Health Insurance,3263937,2700642,,12
+9060.862.00.0000,9060,862,"Hospital, Medical, and Dental Insurance",Retiree Ben Health Insura,1422073,1122344,,12
+9060.865.00.0000,9060,865,"Hospital, Medical, and Dental Insurance",Emp Ben Dental Insurance,71156,67768,,12
+9070.875.00.0000,9070,875,Union Welfare Benefits,Emp Ben ETA Union Welfare,172000,170000,,12
+9089.150.01.0000,9089,150,Other Employee Benefits,Emp Ben Admin Contractual,12000,12000,,12
+9089.870.00.0000,9089,870,Other Employee Benefits,Emp Ben Admin Ben,69600,68893,,12
+9711.610.00.0000,9711,610,Serial Bonds - School Construction,Debt Serv Bonds Princ,365000,355000,,12
+9711.710.00.0000,9711,710,Serial Bonds - School Construction,Debt Serv Bonds Int,221638,232438,,12
+9901.930.00.0000,9901,930,Transfer to Debt Service Fund for Other Than School Construction,Transfer To School Lunch,12000,8500,,12
+9901.950.00.0000,9901,950,Transfer to Debt Service Fund for Other Than School Construction,Transfer To Spec Aid Fund,110000,75000,,12
+9950.990.00.0000,9950,990,Transfer to Capital Funds for School Construction,Transfer To Capital Fund,740000,740000,,12

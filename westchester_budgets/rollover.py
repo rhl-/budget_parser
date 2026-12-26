@@ -480,6 +480,8 @@ class Rollover:
         """The newest closed year's spending on a cost the district has little say over, moved up to last year at its own rate."""
         if part not in FIXED_NEEDS:
             return 0
+        if self.closed(year) - 2 < min(min(years) for years in self.state.values() if years):
+            return 0  # no two years of accounts had closed yet, so nothing says how fast the cost was growing
         spent = self.spent[place].get(self.closed(year), {}).get(part, 0)
         for y in range(self.closed(year) + 1, year):
             spent *= 1 + self.school_rate(part, place, y, pay).middle / 100

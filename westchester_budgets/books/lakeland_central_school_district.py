@@ -15,9 +15,13 @@ def _year(book_year: str, before: int) -> str:
 
 def read(readings, year: str) -> dict[str, SchoolBudget]:
     book = change_books.read(readings)
+    if not book.lines:  # some years print only two budgets and the change
+        book = change_books.read(readings, fewest=3)
     return {year: book.budget(year, after=True), (last := _year(year, 1)): book.budget(last, after=False)}
 
 
 def actuals(readings, year: str) -> dict[str, SchoolBudget]:
     book = change_books.read(readings)
+    if not book.lines:
+        return {}
     return {(y := _year(year, before)): book.column(y, 2 * i + 1) for i, before in enumerate(YEARS_OF_ACTUALS)}

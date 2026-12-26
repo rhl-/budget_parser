@@ -1,0 +1,714 @@
+code,function,object,section,description,2024-25,2023-24,printed_change,page
+1010-400-36,1010,400,Board of Education,Contractual,10000,10000,,20
+1010-415-36,1010,415,Board of Education,Travel/Conferences,10000,10000,,20
+1010-450-36,1010,450,Board of Education,Supplies,1000,1000,,20
+1040-160-36,1040,160,District Clerk,Salaries,21416,36136,,20
+1040-400-36,1040,400,District Clerk,Contractual,1000,1000,,20
+1040-450-36,1040,450,District Clerk,Supplies,500,500,,20
+1060-160-36,1060,160,District Meeting,Salaries,8600,8600,,20
+1060-400-36,1060,400,District Meeting,Contractual,13000,12000,,20
+1240-150-36,1240,150,Chief school administrator,Instructional Salary - Superintendent,325000,312541,,21
+1240-150-36,1240,150,Chief school administrator,Auto Allowance,6000,6000,,21
+1240-160-36,1240,160,Chief school administrator,Non-Instructional Salary,105475,103422,,21
+1240-161-36,1240,161,Chief school administrator,Salary Other,1500,2500,,21
+1240-400-36,1240,400,Chief school administrator,Contractual,20000,20000,,21
+1240-415-36,1240,415,Chief school administrator,Travel/Conferences,7500,10000,,21
+1240-450-36,1240,450,Chief school administrator,Supplies,2500,2500,,21
+1310-150-30,1310,150,Business Administration,Instructional Salary - Assistant Superintendent,265640,258188,,22
+1310-160-30,1310,160,Business Administration,Non-Instructional Salaries,687245,720210,,22
+1310-161-30,1310,161,Business Administration,Salary Other,20000,20000,,22
+1310-400-30,1310,400,Business Administration,Contractual,45000,60000,,22
+1310-410-30,1310,410,Business Administration,Postage,25000,20000,,22
+1310-412-30,1310,412,Business Administration,Memberships,1900,1500,,22
+1310-413-30,1310,413,Business Administration,Advertising,2000,3000,,22
+1310-415-30,1310,415,Business Administration,Travel/Conferences,750,750,,22
+1310-448-30,1310,448,Business Administration,Reproduction Services,35000,40000,,22
+1310-450-30,1310,450,Business Administration,Supplies,13000,15000,,22
+1310-490-30,1310,490,Business Administration,BOCES,100000,93983,,22
+1320-400-30,1320,400,Auditing,Internal Auditor,26000,26500,,22
+1320-401-30,1320,401,Auditing,Claims Auditor - Contractual,26000,26000,,22
+1320-403-30,1320,403,Auditing,External Auditor,52500,52500,,22
+1420-404-36,1420,404,Legal,Technical Services,350000,350000,,23
+1420-405-36,1420,405,Legal,Financial Services,75000,75000,,23
+1430-150-31,1430,150,Personnel,Instructional Salary - Assistant Superintendent,268681,263540,,23
+1430-150-31,1430,150,Personnel,Instructional Salary - Assistant to Asst. Sup. for HR,12000,12000,,23
+1430-150-31,1430,150,Personnel,Auto Allowance,4800,4800,,23
+1430-150-31,1430,150,Personnel,Belonging,178296,175053,,23
+1430-160-31,1430,160,Personnel,Non-Instructional Salaries,164370,159272,,23
+1430-161-31,1430,161,Personnel,Salary Other,2130,2130,,23
+1430-400-31,1430,400,Personnel,Contractual,50000,35000,,23
+1430-401-31,1430,401,Personnel,Leadership Development,25000,25000,,23
+1430-410-31,1430,410,Personnel,Postage,500,1000,,23
+1430-415-31,1430,415,Personnel,Travel/Conferences,2500,3000,,23
+1430-450-31,1430,450,Personnel,Supplies,1500,1500,,23
+1430-490-31,1430,490,Personnel,BOCES,48078,47905,,23
+1480-160-36,1480,160,Public Information and Services,Salaries,78979,75912,,23
+1480-400-36,1480,400,Public Information and Services,Contractual,20000,10000,,23
+1480-448-36,1480,448,Public Information and Services,Printing/Reproduction,2500,2500,,23
+1480-450-36,1480,450,Public Information and Services,Supplies,500,500,,23
+1480-490-36,1480,490,Public Information and Services,BOCES,0,1000,,23
+1620-160-11,1620,160,Operation of Plant,Salaries - DG,356267,318774,,24
+1620-160-12,1620,160,Operation of Plant,Salaries - RB,280463,296709,,24
+1620-160-13,1620,160,Operation of Plant,Salaries - WO,349508,336750,,24
+1620-160-21,1620,160,Operation of Plant,Salaries - Bell,488787,517724,,24
+1620-160-22,1620,160,Operation of Plant,Salaries - SB,577186,566745,,24
+1620-160-26,1620,160,Operation of Plant,Salaries - HG,956879,875315,,24
+1620-160-34,1620,160,Operation of Plant,Salaries - Clerical/Mail Courier/Cleaner,173161,170548,,24
+1620-160-34,1620,160,Operation of Plant,Salaries - Director,191250,188788,,24
+1620-161-34,1620,161,Operation of Plant,Overtime,55000,55000,,24
+1620-161-11,1620,161,Operation of Plant,Overtime - DG,30000,30000,,24
+1620-161-12,1620,161,Operation of Plant,Overtime - RB,25000,25000,,24
+1620-161-13,1620,161,Operation of Plant,Overtime - WO,25000,25000,,24
+1620-161-21,1620,161,Operation of Plant,Overtime - Bell,40000,40000,,24
+1620-161-22,1620,161,Operation of Plant,Overtime - SB,40000,40000,,24
+1620-161-26,1620,161,Operation of Plant,Overtime - HG,60000,65000,,24
+1620-161-36,1620,161,Operation of Plant,Overtime - Facilities Use,10000,10000,,24
+1620-161-34,1620,161,Operation of Plant,Construction Management - (Capital Projects),0,,,24
+1620-162-34,1620,162,Operation of Plant,Summer Help,17500,26500,,24
+1620-164-11,1620,164,Operation of Plant,Substitutes - DG,9000,9000,,24
+1620-164-12,1620,164,Operation of Plant,Substitutes - RB,9000,9000,,24
+1620-164-13,1620,164,Operation of Plant,Substitutes - WO,11000,11000,,24
+1620-164-21,1620,164,Operation of Plant,Substitutes - Bell,7000,7000,,24
+1620-164-22,1620,164,Operation of Plant,Substitutes - SB,7000,7000,,24
+1620-164-26,1620,164,Operation of Plant,Substitutes - HG,7000,7000,,24
+1620-165-34,1620,165,Operation of Plant,Comp/Vacation Reimbursement,0,,,24
+1620-165-11,1620,165,Operation of Plant,Comp/Vacation Reimbursement - DG,5000,6000,,24
+1620-165-12,1620,165,Operation of Plant,Comp/Vacation Reimbursement - RB,5000,6000,,24
+1620-165-13,1620,165,Operation of Plant,Comp/Vacation Reimbursement - WO,5000,6000,,24
+1620-165-21,1620,165,Operation of Plant,Comp/Vacation Reimbursement - Bell,5000,6000,,24
+1620-165-22,1620,165,Operation of Plant,Comp/Vacation Reimbursement - SB,5000,6000,,24
+1620-165-26,1620,165,Operation of Plant,Comp/Vacation Reimbursement - HG,6750,6750,,24
+1620-167-34,1620,167,Operation of Plant,Snow Removal,0,,,24
+1620-167-11,1620,167,Operation of Plant,Snow Removal - DG,2800,5000,,24
+1620-167-12,1620,167,Operation of Plant,Snow Removal - RB,2800,6000,,24
+1620-167-13,1620,167,Operation of Plant,Snow Removal - WO,2800,6000,,24
+1620-167-21,1620,167,Operation of Plant,Snow Removal - Bell,2800,6000,,24
+1620-167-22,1620,167,Operation of Plant,Snow Removal - SB,2800,6000,,24
+1620-167-26,1620,167,Operation of Plant,Snow Removal - HG,3000,6000,,24
+1620-200-34,1620,200,Operation of Plant,Equipment,200000,200000,,24
+1620-400-34,1620,400,Operation of Plant,Contractual,135000,125000,,25
+1620-404-34,1620,404,Operation of Plant,Uniforms,30000,30000,,25
+1620-415-34,1620,415,Operation of Plant,Travel,2000,2000,,25
+1620-421-34,1620,421,Operation of Plant,Heating Fuel,450000,500000,,25
+1620-422-34,1620,422,Operation of Plant,LP/Natural Gas,625000,650000,,25
+1620-423-34,1620,423,Operation of Plant,Cartage,134600,134600,,25
+1620-424-34,1620,424,Operation of Plant,Extermination Services,9530,12540,,25
+1620-425-34,1620,425,Operation of Plant,Electricity,800000,825000,,25
+1620-426-34,1620,426,Operation of Plant,Water,130000,130000,,25
+1620-427-34,1620,427,Operation of Plant,Telephone Service & Repair,78000,90000,,25
+1620-435-34,1620,435,Operation of Plant,Equipment Rental,2500,5000,,25
+1620-447-34,1620,447,Operation of Plant,Security System,150000,150000,,25
+1620-448-34,1620,448,Operation of Plant,Security Guards D/W,485000,485000,,25
+1620-448-34,1620,448,Operation of Plant,School Resource Officer,524165,143455,,25
+1620-449-34,1620,449,Operation of Plant,Technical Services,2000,2000,,25
+1620-450-34,1620,450,Operation of Plant,Supplies - D/W,475000,475000,,25
+1620-451-34,1620,451,Operation of Plant,Supplies - Maintenance,65000,65000,,25
+1620-452-34,1620,452,Operation of Plant,Supplies - Grounds,65000,65000,,25
+1620-490-34,1620,490,Operation of Plant,BOCES Services,149386,149386,,25
+1621-160-34,1621,160,Maintenance of Plant,Salaries,513982,541617,,26
+1621-161-34,1621,161,Maintenance of Plant,Salaries - Extra Staff,30000,40000,,26
+1621-200-34,1621,200,Maintenance of Plant,Equipment,20000,20000,,26
+1621-400-34,1621,400,Maintenance of Plant,Contractual,520000,510000,,26
+1621-401-34,1621,401,Maintenance of Plant,Service Contracts,740000,700000,,26
+1621-403-34,1621,403,Maintenance of Plant,Storm Water Management Program,7000,7000,,26
+1621-429-34,1621,429,Maintenance of Plant,Landscaping,30000,25000,,26
+1621-430-34,1621,430,Maintenance of Plant,Snow Removal - Salt/Sand,5000,5000,,26
+1621-436-34,1621,436,Maintenance of Plant,Building Repair,400000,400000,,26
+1621-437-34,1621,437,Maintenance of Plant,Plant Repair,50000,40000,,26
+1621-438-34,1621,438,Maintenance of Plant,Equipment Repair,4000,4000,,26
+1621-440-34,1621,440,Maintenance of Plant,Field Maintenance,240000,240000,,26
+1621-400-34,1621,400,Maintenance of Plant,Blacktop Paving/Sealing,110000,110000,,26
+1621-401-34,1621,401,Maintenance of Plant,Heating System Maintenance,110000,110000,,26
+1621-402-34,1621,402,Maintenance of Plant,O&M Capital & Maintenance D/W,350000,350000,,26
+1621-429-34,1621,429,Maintenance of Plant,Tree Maintenance,35000,35000,,26
+1621-440-34,1621,440,Maintenance of Plant,Field Maintenance - Special Projects,22000,55000,,26
+1621-447-34,1621,447,Maintenance of Plant,Safety/Security/Lighting,100000,60000,,26
+1910-414-36,1910,414,Unallocated Insurance,Unallocated Insurance,705000,572669,,27
+1920-400-36,1920,400,School Association Dues,School Association Dues,23500,23500,,27
+1930-400-36,1930,400,Judgment and Claims,Judgments/Claims,250000,250000,,27
+1950-400-36,1950,400,Assessments on School Property,Assessments,70000,70000,,27
+1964-400-36,1964,400,Refund on Real Property Taxes,Refund on Real Property Taxes,50000,50000,,27
+1981-490-36,1981,490,BOCES Administrative Costs,BOCES Admin Services,771822,764483,,27
+1981-491-36,1981,491,BOCES Administrative Costs,BOCES Capital Services,108203,97403,,27
+2010-150-32,2010,150,Curriculum Development and Supervision,Instructional Salary - Assistant Superintendent,279940,274539,,28
+2010-160-32,2010,160,Curriculum Development and Supervision,Non-Instructional Salaries,130704,124037,,28
+2010-200-32,2010,200,Curriculum Development and Supervision,Equipment,18000,20000,,28
+2010-400-32,2010,400,Curriculum Development and Supervision,Contractual,134000,126875,,28
+2010-400-32,2010,400,Curriculum Development and Supervision,Program Development - Communication,45000,50000,,28
+2010-410-32,2010,410,Curriculum Development and Supervision,Postage,200,500,,28
+2010-415-32,2010,415,Curriculum Development and Supervision,Travel/Conferences,25000,25000,,28
+2010-448-32,2010,448,Curriculum Development and Supervision,Reproduction Services,3000,3000,,28
+2010-450-32,2010,450,Curriculum Development and Supervision,Supplies,30000,25000,,28
+2010-490-32,2010,490,Curriculum Development and Supervision,BOCES,60000,35000,,28
+2020-150-11,2020,150,Supervision - Regular School,Principals Salaries - DG,358311,351139,,29
+2020-150-12,2020,150,Supervision - Regular School,Principals Salaries - RB,373625,357409,,29
+2020-150-13,2020,150,Supervision - Regular School,Principals Salaries - WO,346186,383490,,29
+2020-150-21,2020,150,Supervision - Regular School,Principals Salaries - Bell,383882,367415,,29
+2020-150-22,2020,150,Supervision - Regular School,Principals Salaries - SB,381651,380496,,29
+2020-150-26,2020,150,Supervision - Regular School,Principals Salaries - HG,967176,971039,,29
+2020-150-36,2020,150,Supervision - Regular School,Admin Vacation Reimbursement,75000,75000,,29
+2020-160-11,2020,160,Supervision - Regular School,Non-Instr Salaries - DG,145009,140616,,29
+2020-160-12,2020,160,Supervision - Regular School,Non-Instr Salaries - RB,130911,126687,,29
+2020-160-13,2020,160,Supervision - Regular School,Non-Instr Salaries - WO,143254,138676,,29
+2020-160-21,2020,160,Supervision - Regular School,Non-Instr Salaries - Bell,260873,272591,,29
+2020-160-22,2020,160,Supervision - Regular School,Non-Instr Salaries - SB,255573,284291,,29
+2020-160-26,2020,160,Supervision - Regular School,Non-Instr Salaries - HG,387884,382980,,29
+2020-161-11,2020,161,Supervision - Regular School,Non-Instr Salaries - Other DG,1102,1102,,29
+2020-161-12,2020,161,Supervision - Regular School,Non-Instr Salaries - Other RB,1102,1102,,29
+2020-161-13,2020,161,Supervision - Regular School,Non-Instr Salaries - Other WO,1102,1102,,29
+2020-161-21,2020,161,Supervision - Regular School,Non-Instr Salaries - Other Bell,1102,1102,,29
+2020-161-22,2020,161,Supervision - Regular School,Non-Instr Salaries - Other SB,1102,1102,,29
+2020-161-26,2020,161,Supervision - Regular School,Non-Instr Salaries - Other HG,1102,1102,,29
+2020-200-13,2020,200,Supervision - Regular School,Equipment WO,0,500,,29
+2020-200-33,2020,200,Supervision - Regular School,Equipment Athletics,2000,3570,,29
+2020-400-11,2020,400,Supervision - Regular School,Contractual DG,300,300,,29
+2020-400-12,2020,400,Supervision - Regular School,Contractual RB,300,300,,29
+2020-400-13,2020,400,Supervision - Regular School,Contractual WO,300,400,,29
+2020-400-21,2020,400,Supervision - Regular School,Contractual Bell,2000,4000,,29
+2020-400-22,2020,400,Supervision - Regular School,Contractual SB,2000,2175,,29
+2020-400-33,2020,400,Supervision - Regular School,Contractual Athletics,11220,2040,,29
+2020-412-11,2020,412,Supervision - Regular School,Memberships DG,500,500,,29
+2020-412-12,2020,412,Supervision - Regular School,Memberships RB,400,400,,29
+2020-412-13,2020,412,Supervision - Regular School,Memberships WO,250,250,,29
+2020-412-21,2020,412,Supervision - Regular School,Memberships Bell,250,370,,29
+2020-412-22,2020,412,Supervision - Regular School,Memberships SB,250,130,,29
+2020-412-26,2020,412,Supervision - Regular School,Memberships HG,800,800,,29
+2020-415-11,2020,415,Supervision - Regular School,Travel/Conferences DG,500,500,,29
+2020-415-12,2020,415,Supervision - Regular School,Travel/Conferences RB,500,500,,29
+2020-415-13,2020,415,Supervision - Regular School,Travel/Conferences WO,400,600,,29
+2020-415-21,2020,415,Supervision - Regular School,Travel/Conferences Bell,1110,1110,,29
+2020-415-22,2020,415,Supervision - Regular School,Travel/Conferences SB,87,87,,29
+2020-415-26,2020,415,Supervision - Regular School,Travel/Conferences HG,2500,5000,,29
+2020-415-33,2020,415,Supervision - Regular School,Travel/Conferences Athletics,70,3570,,30
+2020-415-36,2020,415,Supervision - Regular School,Auto Allowance,15200,16800,,30
+2020-434-11,2020,434,Supervision - Regular School,Equipment Repair DG,300,300,,30
+2020-450-11,2020,450,Supervision - Regular School,Supplies DG,400,400,,30
+2020-450-12,2020,450,Supervision - Regular School,Supplies RB,400,400,,30
+2020-450-13,2020,450,Supervision - Regular School,Supplies WO,800,800,,30
+2020-450-21,2020,450,Supervision - Regular School,Supplies Bell,500,500,,30
+2020-450-26,2020,450,Supervision - Regular School,Supplies HG,5000,5000,,30
+2020-450-33,2020,450,Supervision - Regular School,Supplies PE,1530,1530,,30
+2060-416-32,2060,416,"Research, Planning, and Evaluation",Research,5000,5000,,30
+2060-417-32,2060,417,"Research, Planning, and Evaluation",Testing,60000,60000,,30
+2110-120-11,2110,120,Teaching - Regular School,Instr Salaries - S/W,2848687,2800115,,31
+2110-120-11,2110,120,Teaching - Regular School,Instr Salaries - Art,97594,142952,,31
+2110-120-11,2110,120,Teaching - Regular School,Instr Salaries - Phys Ed,265749,239787,,31
+2110-120-11,2110,120,Teaching - Regular School,Instr Salaries - Vocal Music,139201,133657,,31
+2110-120-12,2110,120,Teaching - Regular School,Instr Salaries - S/W,2900639,2886423,,31
+2110-120-12,2110,120,Teaching - Regular School,Instr Salaries - Art,78918,112639,,31
+2110-120-12,2110,120,Teaching - Regular School,Instr Salaries - Phys Ed,275380,250138,,31
+2110-120-12,2110,120,Teaching - Regular School,Instr Salaries - Vocal Music,166639,163637,,31
+2110-120-13,2110,120,Teaching - Regular School,Instr Salaries - S/W,2839812,2745896,,31
+2110-120-13,2110,120,Teaching - Regular School,Instr Salaries - Art,86939,104592,,31
+2110-120-13,2110,120,Teaching - Regular School,Instr Salaries - Phys Ed,174743,258474,,31
+2110-120-13,2110,120,Teaching - Regular School,Instr Salaries - Vocal Music,110271,105054,,31
+2110-127-21,2110,127,Teaching - Regular School,Intramurals Bell,1500,1500,,31
+2110-127-22,2110,127,Teaching - Regular School,Intramurals SB,1500,1500,,31
+2110-127-26,2110,127,Teaching - Regular School,Intramurals HG,2400,2400,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - 5th Grade,966496,938336,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - 6th Grade,1105389,1111490,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - English,476504,402171,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - Language,702693,554373,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - Math,412834,257247,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - Science,503298,520310,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - Social Studies,510314,542980,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - Art,171549,166478,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - Reading,177947,170448,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - Phys Ed,375961,379559,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - Instr Music,277526,193874,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - Vocal Music,159486,153688,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - Health Education,143363,138098,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - Home & Careers,150586,147638,,31
+2110-130-21,2110,130,Teaching - Regular School,Instr Salaries - Technology,308469,254844,,31
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - 5th Grade,921639,996087,,31
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - 6th Grade,896668,874750,,31
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - English,406143,454699,,31
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - Language,698785,728139,,31
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - Math,482353,525553,,31
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - Science,412610,537246,,31
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - Social Studies,445929,355252,,31
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - Art,182638,208697,,31
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - Reading,110663,105408,,31
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - Phys Ed,351789,342595,,32
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - Inst. Music,464035,528295,,32
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - Health Education,101512,96824,,32
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - Home & Careers,161773,158825,,32
+2110-130-22,2110,130,Teaching - Regular School,Instr Salaries - Technology,309214,158338,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Student Life Coordinator,128184,126296,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - English,1464143,1504004,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Language,1658087,1667193,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Math,1537145,1577127,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Science,2330436,2420346,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Social Studies,1487486,1558904,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Fine/Pract Arts,707835,806716,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Phys Ed,738962,864128,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Perf Arts/Music,378055,466207,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Theatre Arts,143499,70328,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Health Education,98319,100216,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Business Ed,158706,152908,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Technology,143993,,,32
+2110-130-26,2110,130,Teaching - Regular School,Instr Salaries - Life School,589258,465838,,32
+2110-130-32,2110,130,Teaching - Regular School,Instr Salaries - Staff Developers,738031,906219,,32
+2110-130-39,2110,130,Teaching - Regular School,Instr Salaries - Technology,0,145000,,32
+2110-132-26,2110,132,Teaching - Regular School,Instr Salaries - Co-Facilitators,18032,25000,,32
+2110-133-32,2110,133,Teaching - Regular School,Instr Salaries - Innovation Fellows,0,,,32
+2110-133-32,2110,133,Teaching - Regular School,Instr Salaries - ChappEquity,62500,62500,,32
+2110-133-32,2110,133,Teaching - Regular School,Instr Salaries - Wilson Reading System Fellows,9000,25000,,32
+2110-134-36,2110,134,Teaching - Regular School,Mentoring - Orientation,13700,13700,,32
+2110-135-36,2110,135,Teaching - Regular School,Educational Advance,150000,150000,,32
+2110-136-32,2110,136,Teaching - Regular School,Curriculum Development,17500,17500,,32
+2110-136-32,2110,136,Teaching - Regular School,Curriculum Implementation (SE),8500,8500,,32
+2110-136-32,2110,136,Teaching - Regular School,Instr & Support: In-Service,18000,18000,,32
+2110-136-32,2110,136,Teaching - Regular School,Instr & Support: Prof Learning,12000,12000,,32
+2110-136-32,2110,136,Teaching - Regular School,Leadership,100000,100000,,32
+2110-136-32,2110,136,Teaching - Regular School,District Initiatives,88900,88900,,32
+2110-136-32,2110,136,Teaching - Regular School,Curriculum Development Summer,150000,150000,,32
+2110-138-11,2110,138,Teaching - Regular School,ENL Program - DG,218320,214102,,32
+2110-138-12,2110,138,Teaching - Regular School,ENL Program - RB,178588,174205,,32
+2110-138-13,2110,138,Teaching - Regular School,ENL Program - WO,114795,188951,,32
+2110-138-21,2110,138,Teaching - Regular School,ENL Program - Bell,121230,79419,,32
+2110-138-22,2110,138,Teaching - Regular School,ENL Program - SB,75590,100673,,32
+2110-138-26,2110,138,Teaching - Regular School,ENL Program - HG,115982,111887,,33
+2110-139-36,2110,139,Teaching - Regular School,Sick Leave Substitute Long Term,300000,300000,,33
+2110-139-36,2110,139,Teaching - Regular School,Sick/Compensated Absences,100000,100000,,33
+2110-139-36,2110,139,Teaching - Regular School,Special Stipend D/W,8000,8000,,33
+2110-141-36,2110,141,Teaching - Regular School,Summer Academic Program,40000,50000,,33
+2110-149-11,2110,149,Teaching - Regular School,Substitutes DG,80000,80000,,33
+2110-149-12,2110,149,Teaching - Regular School,Substitutes RB,80000,80000,,33
+2110-149-13,2110,149,Teaching - Regular School,Substitutes WO,8000,80000,,33
+2110-149-21,2110,149,Teaching - Regular School,Substitutes Bell,75000,75000,,33
+2110-149-22,2110,149,Teaching - Regular School,Substitutes SB,75000,75000,,33
+2110-149-26,2110,149,Teaching - Regular School,Substitutes HG,95000,95000,,33
+2110-150-36,2110,150,Teaching - Regular School,Director K-12 Literacy / Elementary Education,0,210000,,33
+2110-150-11,2110,150,Teaching - Regular School,Compensatory Education/Salaries - DG,363805,310901,,33
+2110-150-12,2110,150,Teaching - Regular School,Compensatory Education/Salaries - RB,363250,310326,,33
+2110-150-13,2110,150,Teaching - Regular School,Compensatory Education/Salaries - WO,344190,286036,,33
+2110-150-21,2110,150,Teaching - Regular School,Compensatory Education/Salaries - Bell,95692,244892,,33
+2110-150-22,2110,150,Teaching - Regular School,Compensatory Education/Salaries - SB,158316,152518,,33
+2110-151-36,2110,151,Teaching - Regular School,Compensatory Education/TAssts,23570,23357,,33
+2110-152-11,2110,152,Teaching - Regular School,Grade Level Chairperson - DG,25704,24745,,33
+2110-152-12,2110,152,Teaching - Regular School,Grade Level Chairperson - RB,25704,24745,,33
+2110-152-13,2110,152,Teaching - Regular School,Grade Level Chairperson - WO,25704,24745,,33
+2110-152-21,2110,152,Teaching - Regular School,Department Chairperson - Bell,56348,57520,,33
+2110-152-22,2110,152,Teaching - Regular School,Department Chairperson - SB,56348,60520,,33
+2110-152-26,2110,152,Teaching - Regular School,Department Chairperson - HG,90915,107666,,33
+2110-152-36,2110,152,Teaching - Regular School,Department Chairperson - D/W,72755,58580,,33
+2110-155-36,2110,155,Teaching - Regular School,Tech Learning,40000,70000,,33
+2110-163-36,2110,163,Teaching - Regular School,Tournament OT,5000,5000,,33
+2110-166-11,2110,166,Teaching - Regular School,Teacher Aides DG,231180,191683,,33
+2110-166-12,2110,166,Teaching - Regular School,Teacher Aides RB,292678,297017,,33
+2110-166-13,2110,166,Teaching - Regular School,Teacher Aides WO,268412,259072,,33
+2110-166-21,2110,166,Teaching - Regular School,Teacher Aides Bell,33612,35612,,33
+2110-166-22,2110,166,Teaching - Regular School,Teacher Aides SB,14116,20116,,33
+2110-166-26,2110,166,Teaching - Regular School,Teacher Aides HG,42000,42000,,33
+2110-167-11,2110,167,Teaching - Regular School,Computer Aides Technology - DG,32370,30370,,33
+2110-167-12,2110,167,Teaching - Regular School,Computer Aides Technology - RB,49832,46861,,33
+2110-167-13,2110,167,Teaching - Regular School,Computer Aides Technology - WO,34309,33280,,33
+2110-167-21,2110,167,Teaching - Regular School,Computer Aides Technology - Bell,37220,34249,,33
+2110-167-22,2110,167,Teaching - Regular School,Computer Aides Technology - SB,0,38131,,33
+2110-167-26,2110,167,Teaching - Regular School,Computer Aides Technology - HG,48475,95969,,33
+2110-200-11,2110,200,Teaching - Regular School,Equipment - S/W DG,5000,11500,,34
+2110-200-12,2110,200,Teaching - Regular School,Equipment - S/W RB,5000,5000,,34
+2110-200-13,2110,200,Teaching - Regular School,Equipment - S/W WO,20000,20000,,34
+2110-200-13,2110,200,Teaching - Regular School,Equipment - Instr Music,6000,8400,,34
+2110-200-21,2110,200,Teaching - Regular School,Equipment - Physical Education,2310,2310,,34
+2110-200-21,2110,200,Teaching - Regular School,Equipment - S/W Bell,2773,14930,,34
+2110-200-22,2110,200,Teaching - Regular School,Equipment - Physical Education,6000,870,,34
+2110-200-22,2110,200,Teaching - Regular School,Equipment - S/W SB,5655,5655,,34
+2110-200-26,2110,200,Teaching - Regular School,Equipment - Science Research,10000,10000,,34
+2110-200-26,2110,200,Teaching - Regular School,Equipment - Science,6000,6000,,34
+2110-200-26,2110,200,Teaching - Regular School,Equipment - Art,6000,6000,,34
+2110-200-26,2110,200,Teaching - Regular School,Equipment - Music,4750,4750,,34
+2110-200-26,2110,200,Teaching - Regular School,Equipment - S/W HG,75000,75000,,34
+2110-200-26,2110,200,Teaching - Regular School,Equipment - Life School,1184,1184,,34
+2110-200-36,2110,200,Teaching - Regular School,Equipment - D/W,120000,140000,,34
+2110-200-36,2110,200,Teaching - Regular School,Equipment - D/W STEAM,15000,,,34
+2110-400-13,2110,400,Teaching - Regular School,Contractual/CORE WO,3000,2000,,34
+2110-400-21,2110,400,Teaching - Regular School,Contractual S/W Bell,5500,5500,,34
+2110-400-26,2110,400,Teaching - Regular School,Contractual - Performing Arts,10000,10000,,34
+2110-400-26,2110,400,Teaching - Regular School,Contractual/HG Graduation,50000,50000,,34
+2110-400-32,2110,400,Teaching - Regular School,Contractual Curriculum Studies,250000,250000,,34
+2110-400-36,2110,400,Teaching - Regular School,Contractual D/W,50000,50000,,34
+2110-401-26,2110,401,Teaching - Regular School,Contractual - S/W HG,15000,15000,,34
+2110-401-36,2110,401,Teaching - Regular School,Contractual/Sub Finder,15000,15000,,34
+2110-402-36,2110,402,Teaching - Regular School,Contractual/Project Adventure,10000,10000,,34
+2110-403-36,2110,403,Teaching - Regular School,Contractual/Projects D/W,50000,50000,,34
+2110-410-11,2110,410,Teaching - Regular School,Postage DG,600,600,,34
+2110-410-12,2110,410,Teaching - Regular School,Postage RB,500,500,,34
+2110-410-13,2110,410,Teaching - Regular School,Postage WO,600,600,,34
+2110-410-21,2110,410,Teaching - Regular School,Postage Bell,1390,1390,,34
+2110-410-22,2110,410,Teaching - Regular School,Postage SB,2175,2175,,34
+2110-410-26,2110,410,Teaching - Regular School,Postage HG,5700,5700,,34
+2110-415-11,2110,415,Teaching - Regular School,Travel/Conferences DG,500,500,,34
+2110-415-12,2110,415,Teaching - Regular School,Travel/Conferences RB,500,500,,34
+2110-415-13,2110,415,Teaching - Regular School,Travel/Conferences WO,600,600,,34
+2110-415-21,2110,415,Teaching - Regular School,Travel/Conferences Bell,3700,3700,,34
+2110-415-22,2110,415,Teaching - Regular School,Travel/Conferences SB,2175,2175,,34
+2110-415-26,2110,415,Teaching - Regular School,Travel/Conferences HG,20000,12000,,35
+2110-431-32,2110,431,Teaching - Regular School,Elementary Science Program,3500,3500,,35
+2110-434-11,2110,434,Teaching - Regular School,Equipment Repair/Instr Music DG,180,180,,35
+2110-434-12,2110,434,Teaching - Regular School,Equipment Repair/CORE RB,250,250,,35
+2110-434-12,2110,434,Teaching - Regular School,Equipment Repair - Instr Music,200,200,,35
+2110-434-13,2110,434,Teaching - Regular School,Equipment Repair/CORE WO,350,350,,35
+2110-434-13,2110,434,Teaching - Regular School,Equipment Repair/Instr Music WO,800,500,,35
+2110-434-21,2110,434,Teaching - Regular School,Equipment Repair - S/W Bell,3700,5000,,35
+2110-434-22,2110,434,Teaching - Regular School,Equipment Repair - S/W SB,5228,5228,,35
+2110-434-26,2110,434,Teaching - Regular School,Equipment Repair - Instr Music,6650,6650,,35
+2110-437-36,2110,437,Teaching - Regular School,Professional Improvement/Admin,2000,2000,,35
+2110-441-32,2110,441,Teaching - Regular School,Home/Hospital Tutoring,15000,15000,,35
+2110-444-32,2110,444,Teaching - Regular School,Gifted Program,3000,3000,,35
+2110-448-11,2110,448,Teaching - Regular School,Reproduction Services DG,20000,20000,,35
+2110-448-12,2110,448,Teaching - Regular School,Reproduction Services RB,21000,21000,,35
+2110-448-13,2110,448,Teaching - Regular School,Reproduction Services WO,21500,20000,,35
+2110-448-21,2110,448,Teaching - Regular School,Reproduction Services Bell,32352,32352,,35
+2110-448-22,2110,448,Teaching - Regular School,Reproduction Services SB,31946,31946,,35
+2110-448-26,2110,448,Teaching - Regular School,Reproduction Services HG,47500,47500,,35
+2110-450-11,2110,450,Teaching - Regular School,Supplies - DG S/W,36500,30000,,35
+2110-450-11,2110,450,Teaching - Regular School,Supplies - DG Art,3500,3500,,35
+2110-450-11,2110,450,Teaching - Regular School,Supplies - DG Physical Education,2500,2500,,35
+2110-450-11,2110,450,Teaching - Regular School,Supplies - DG Instructional Music,1000,1000,,35
+2110-450-11,2110,450,Teaching - Regular School,Supplies - DG Vocal Music,400,400,,35
+2110-450-11,2110,450,Teaching - Regular School,Supplies - DG Learning Resources,3500,3500,,35
+2110-450-11,2110,450,Teaching - Regular School,Supplies - DG STEAM,2000,,,35
+2110-450-12,2110,450,Teaching - Regular School,Supplies - RB S/W,32480,30000,,35
+2110-450-12,2110,450,Teaching - Regular School,Supplies - RB Art,3800,3800,,35
+2110-450-12,2110,450,Teaching - Regular School,Supplies - RB Intructional Music,500,500,,35
+2110-450-12,2110,450,Teaching - Regular School,Supplies - RB Vocal Music,450,450,,35
+2110-450-12,2110,450,Teaching - Regular School,Supplies - RB Learning Resources,3500,3500,,35
+2110-450-12,2110,450,Teaching - Regular School,Supplies - RB Computer Lab,0,2480,,35
+2110-450-12,2110,450,Teaching - Regular School,Supplies - RB STEAM,2000,,,35
+2110-450-13,2110,450,Teaching - Regular School,Supplies - WO CORE,21600,21000,,35
+2110-450-13,2110,450,Teaching - Regular School,Supplies - WO Art,2500,2500,,35
+2110-450-13,2110,450,Teaching - Regular School,Supplies - WO Physical Education,1900,1400,,35
+2110-450-13,2110,450,Teaching - Regular School,Supplies - WO Instructional Music,400,400,,35
+2110-450-13,2110,450,Teaching - Regular School,Supplies - WO Vocal Music,250,250,,36
+2110-450-13,2110,450,Teaching - Regular School,Supplies - WO Learning Resources,4000,3500,,36
+2110-450-13,2110,450,Teaching - Regular School,Supplied - WO STEAM,2000,,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell English,4621,4621,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Languages,2773,2773,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Mathematics,4159,4159,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Science,6267,6267,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Social Studies,4714,4714,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Art,6821,6821,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Combined Art,1391,1391,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Physical Education,2773,2773,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Instructional Music,3522,3522,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Vocal Music,3429,3429,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Learning Resources,2310,2310,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Health Education,550,550,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Home & Careers,7500,7500,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Technology,4083,5083,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Computer Education,5000,5000,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell STEAM,4000,,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell S/W,25450,25450,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Reading/ENL,1110,1110,,36
+2110-450-21,2110,450,Teaching - Regular School,Supplies - Bell Learning Space,1475,3475,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB English,1740,1740,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Language,2175,2175,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Math,2784,2784,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Science,4785,4785,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Soc. Studies,2262,2262,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Art,6525,6525,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Physical Education,4350,4350,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Instructional Music,3045,3045,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Vocal Music,1305,1305,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Learning Resource,1305,1305,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Health,435,435,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Home & Careers,5228,5228,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Technology,3350,4350,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB Computer Education,6007,6007,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB STEAM,4000,,,36
+2110-450-22,2110,450,Teaching - Regular School,Supplies - SB S/W,26970,26970,,36
+2110-450-26,2110,450,Teaching - Regular School,Supplies - HG Science Research,20000,13000,,36
+2110-450-26,2110,450,Teaching - Regular School,Supplies - HG English,15000,20000,,36
+2110-450-26,2110,450,Teaching - Regular School,Supplies - HG Language,5000,3500,,37
+2110-450-26,2110,450,Teaching - Regular School,Supplies - HG Mathematics,8000,7000,,37
+2110-450-26,2110,450,Teaching - Regular School,Supplies - HG Science,60000,45000,,37
+2110-450-26,2110,450,Teaching - Regular School,Supplies - HG Social Studies,4500,4500,,37
+2110-450-26,2110,450,Teaching - Regular School,Supplies - HG Fine/Practical Arts,30000,20900,,37
+2110-450-26,2110,450,Teaching - Regular School,Supplies - HG Physical Education,5700,5700,,37
+2110-450-26,2110,450,Teaching - Regular School,Supplies - HG Performing Arts,15000,15000,,37
+2110-450-26,2110,450,Teaching - Regular School,Supplies - HG Learning Resources,20000,3000,,37
+2110-450-26,2110,450,Teaching - Regular School,"Supplies - HG Bus., Business & Health Ed.",10000,10000,,37
+2110-450-26,2110,450,Teaching - Regular School,Supplies - HG STEAM,10000,,,37
+2110-450-26,2110,450,Teaching - Regular School,Supplies - HG S/W,25000,25000,,37
+2110-450-26,2110,450,Teaching - Regular School,Supplies - LIFE School,15000,20000,,37
+2110-450-36,2110,450,Teaching - Regular School,Supplies - Furniture D/W,50000,128000,,37
+2110-450-36,2110,450,Teaching - Regular School,Supplies - STEAM D/W,20000,20000,,37
+2110-472-36,2110,472,Teaching - Regular School,Tuition/Borderline Properties,77250,77250,,37
+2110-480-11,2110,480,Teaching - Regular School,Textbooks - DG S/W,10000,10000,,37
+2110-480-11,2110,480,Teaching - Regular School,Textbooks - DG Learning Resources,500,500,,37
+2110-480-12,2110,480,Teaching - Regular School,Textbooks - RB S/W,11000,11000,,37
+2110-480-12,2110,480,Teaching - Regular School,Textbooks - RB Learning Resources,600,10600,,37
+2110-480-13,2110,480,Teaching - Regular School,Textbooks - WO S/W,10786,10480,,37
+2110-480-13,2110,480,Teaching - Regular School,Textbooks - WO Instr Music,350,350,,37
+2110-480-13,2110,480,Teaching - Regular School,Textbooks - WO Vocal Music,200,200,,37
+2110-480-13,2110,480,Teaching - Regular School,Textbooks - WO Learning Resources,2400,1800,,37
+2110-480-21,2110,480,Teaching - Regular School,Textbooks - Bell English,3520,3520,,37
+2110-480-21,2110,480,Teaching - Regular School,Textbooks - Bell Languages,2400,2400,,37
+2110-480-21,2110,480,Teaching - Regular School,Textbooks - Bell Mathematics,350,350,,37
+2110-480-21,2110,480,Teaching - Regular School,Textbooks - Bell Science,550,550,,37
+2110-480-21,2110,480,Teaching - Regular School,Textbooks - Bell Social Studies,1475,1475,,37
+2110-480-21,2110,480,Teaching - Regular School,Textbooks - Bell Health Education,350,350,,37
+2110-480-26,2110,480,Teaching - Regular School,Textbooks - English,12000,12000,,38
+2110-480-26,2110,480,Teaching - Regular School,Textbooks - Languages,15000,11400,,38
+2110-480-26,2110,480,Teaching - Regular School,Textbooks - Mathematics,10925,10925,,38
+2110-480-26,2110,480,Teaching - Regular School,Textbooks - Sciences,15000,15000,,38
+2110-480-26,2110,480,Teaching - Regular School,Textbooks - Social Studies,30000,14250,,38
+2110-480-26,2110,480,Teaching - Regular School,Textbooks - Physical Education,475,475,,38
+2110-480-26,2110,480,Teaching - Regular School,Textbooks - Learning Resources,950,950,,38
+2110-480-26,2110,480,Teaching - Regular School,Textbooks - Business & Health Ed,475,475,,38
+2110-480-32,2110,480,Teaching - Regular School,Textbooks - Curriculum Development,400000,422000,,38
+2110-480-36,2110,480,Teaching - Regular School,Textbooks - Parochial/Private Schools,6500,6500,,38
+2110-490-36,2110,490,Teaching - Regular School,BOCES Services - Regular School,739292,739293,,38
+2110-490-36,2110,490,Teaching - Regular School,BOCES Services - Arts In Education,75000,75000,,38
+2110-490-36,2110,490,Teaching - Regular School,BOCES Services - Environmental Education,450000,450000,,38
+2250-150-35,2250,150,Program for Students with Disabilities - School Age-School Year,Instr Salary - Assistant Superintedent,268681,263540,,39
+2250-150-35,2250,150,Program for Students with Disabilities - School Age-School Year,Instr Salary - Director,201531,197579,,39
+2250-150-35,2250,150,Program for Students with Disabilities - School Age-School Year,Instr Salaries - CSE/CPSE Chairpersons,50000,50000,,39
+2250-150-35,2250,150,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teachers,0,,,39
+2250-150-11,2250,150,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teachers - DG,453063,507856,,39
+2250-150-12,2250,150,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teachers - RB,327414,312446,,39
+2250-150-13,2250,150,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teachers - WO,381548,357215,,39
+2250-150-21,2250,150,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teachers - Bell,1102288,900256,,39
+2250-150-22,2250,150,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teachers - SB,837056,856061,,39
+2250-150-26,2250,150,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teachers - HG,1822467,1806926,,39
+2250-151-11,2250,151,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teaching Assts,239316,281605,,39
+2250-151-12,2250,151,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teaching Assts,182188,157597,,39
+2250-151-13,2250,151,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teaching Assts,149093,139393,,39
+2250-151-21,2250,151,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teaching Assts,321042,305092,,39
+2250-151-22,2250,151,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teaching Assts,277260,278570,,39
+2250-151-26,2250,151,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Teaching Assts,561433,529809,,39
+2250-152-11,2250,152,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Speech - DG,154503,148858,,39
+2250-152-12,2250,152,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Speech - RB,153732,150838,,39
+2250-152-13,2250,152,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Speech - WO,155214,152320,,39
+2250-152-21,2250,152,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Speech - Bell,156017,153110,,39
+2250-152-22,2250,152,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Speech - SB,111953,106773,,39
+2250-152-26,2250,152,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Speech - HG,147268,219955,,39
+2250-158-35,2250,158,Program for Students with Disabilities - School Age-School Year,Instr Salaries - Student Mentoring,6000,,,39
+2250-160-35,2250,160,Program for Students with Disabilities - School Age-School Year,Non-Instr Salaries - Clerical,382702,364160,,39
+2250-161-35,2250,161,Program for Students with Disabilities - School Age-School Year,Non-Instr Overtime - Clerical,5000,5000,,39
+2250-162-35,2250,162,Program for Students with Disabilities - School Age-School Year,Non-Instr- Occupational Therapists,252066,252066,,39
+2250-163-35,2250,163,Program for Students with Disabilities - School Age-School Year,Non-Instr-Physical Therapists,132592,132592,,39
+2251-150-35,2251,150,Program for Students with Disabilities - School Age-School Year (account 2251),Instr Salaries - CSE SY Teacher,5000,5000,,39
+2251-151-35,2251,151,Program for Students with Disabilities - School Age-School Year (account 2251),Instr Salaries - CSE SY General Ed Teacher,5000,5000,,39
+2251-152-35,2251,152,Program for Students with Disabilities - School Age-School Year (account 2251),Instr Salaries - CSE Speech,4000,4000,,39
+2251-153-35,2251,153,Program for Students with Disabilities - School Age-School Year (account 2251),Instr Salaries - CSE Psychologist,5000,5000,,39
+2252-150-35,2252,150,Program for Students with Disabilities - School Age-School Year (account 2252),Instr Salaries - CSE Summer Teacher,17000,22000,,39
+2252-151-35,2252,151,Program for Students with Disabilities - School Age-School Year (account 2252),Instr Salaries - CSE Summer General Ed Teacher,5000,5000,,39
+2252-152-35,2252,152,Program for Students with Disabilities - School Age-School Year (account 2252),Instr Salaries - CSE Summer Speech,4000,4000,,39
+2252-153-35,2252,153,Program for Students with Disabilities - School Age-School Year (account 2252),Instr Salaries - CSE Summer Psychologist,15000,15000,,39
+2252-155-35,2252,155,Program for Students with Disabilities - School Age-School Year (account 2252),Instr Salaries - Summer Curr Development,45000,60000,,39
+2252-162-35,2252,162,Program for Students with Disabilities - School Age-School Year (account 2252),Non-Instr - Occupational Therapists,5000,5000,,39
+2253-151-35,2253,151,Program for Students with Disabilities - School Age-School Year (account 2253),TAssts July/August Program,35000,40000,,39
+2250-200-35,2250,200,Program for Students with Disabilities - School Age-School Year,Equipment/Student Services,15000,35000,,39
+2250-201-35,2250,201,Program for Students with Disabilities - School Age-School Year,Equipment/Office,3500,3500,,40
+2250-400-35,2250,400,Program for Students with Disabilities - School Age-School Year,Contractual/Services to Students,1030783,1010782,,40
+2250-401-35,2250,401,Program for Students with Disabilities - School Age-School Year,Contractual/Office,10000,30000,,40
+2250-405-35,2250,405,Program for Students with Disabilities - School Age-School Year,SEDCAR 611,75000,75000,,40
+2250-406-35,2250,406,Program for Students with Disabilities - School Age-School Year,SEDCAR 619,15000,15000,,40
+2250-410-35,2250,410,Program for Students with Disabilities - School Age-School Year,Postage,300,2000,,40
+2250-415-35,2250,415,Program for Students with Disabilities - School Age-School Year,Travel/Conferences,3500,15000,,40
+2250-415-35,2250,415,Program for Students with Disabilities - School Age-School Year,Travel/Conferences - Supervision,5000,10000,,40
+2250-441-35,2250,441,Program for Students with Disabilities - School Age-School Year,Hospital/Home Instruction,3000,8000,,40
+2250-450-35,2250,450,Program for Students with Disabilities - School Age-School Year,Supplies/Student Services,35000,25000,,40
+2250-451-35,2250,451,Program for Students with Disabilities - School Age-School Year,Supplies/Office,6000,6000,,40
+2250-471-35,2250,471,Program for Students with Disabilities - School Age-School Year,Tuition/NYS Public,902593,912593,,40
+2250-472-35,2250,472,Program for Students with Disabilities - School Age-School Year,Tuition/Private,1260326,1260326,,40
+2250-490-35,2250,490,Program for Students with Disabilities - School Age-School Year,BOCES Services,1480000,1522526,,40
+2280-490-26,2280,490,Occupational Education,BOCES Occupational Education,125000,124688,,41
+2330-150-37,2330,150,Teaching - Special Schools,Salary - Director,46975,52500,,41
+2330-151-37,2330,151,Teaching - Special Schools,Salary - Instructional Salaries,16000,16000,,41
+2330-400-37,2330,400,Teaching - Special Schools,Contractual - Instructional,106300,106300,,41
+2330-400-37,2330,400,Teaching - Special Schools,Contractual - Driver Ed,130000,130000,,41
+2330-401-37,2330,401,Teaching - Special Schools,Contractual - Other,3000,3000,,41
+2330-402-37,2330,402,Teaching - Special Schools,Bank Fees,4500,4500,,41
+2330-410-37,2330,410,Teaching - Special Schools,Postage,4500,4500,,41
+2330-448-37,2330,448,Teaching - Special Schools,Reproduction Services,12000,12000,,41
+2330-450-37,2330,450,Teaching - Special Schools,Supplies,1000,1000,,41
+2610-150-11,2610,150,School Library and Audiovisual,Instr Salary - DG,115086,110127,,42
+2610-150-12,2610,150,School Library and Audiovisual,Instr Salary - RB,161286,158338,,42
+2610-150-13,2610,150,School Library and Audiovisual,Instr Salary - WO,100470,95835,,42
+2610-150-21,2610,150,School Library and Audiovisual,Instr Salary - Bell,152332,149438,,42
+2610-150-22,2610,150,School Library and Audiovisual,Instr Salary - SB,147928,142233,,42
+2610-150-26,2610,150,School Library and Audiovisual,Instr Salary - HG,147682,141938,,42
+2610-160-21,2610,160,School Library and Audiovisual,Non-Instr Salary - Bell,55650,71844,,42
+2610-160-22,2610,160,School Library and Audiovisual,Non-Instr Salary - SB,54000,59824,,42
+2610-160-26,2610,160,School Library and Audiovisual,Non-Instr Salary - HG,103283,97093,,42
+2610-200-13,2610,200,School Library and Audiovisual,Library Equipment - WO,300,300,,42
+2610-412-26,2610,412,School Library and Audiovisual,Memberships - HG,500,500,,42
+2610-450-11,2610,450,School Library and Audiovisual,Supplies - DG,500,500,,42
+2610-450-12,2610,450,School Library and Audiovisual,Supplies - RB,600,600,,42
+2610-450-13,2610,450,School Library and Audiovisual,Supplies - WO,1000,1000,,42
+2610-450-21,2610,450,School Library and Audiovisual,Supplies - Bell,925,925,,42
+2610-450-22,2610,450,School Library and Audiovisual,Supplies - SB,1305,1305,,42
+2610-450-26,2610,450,School Library and Audiovisual,Supplies - HG,11400,11400,,42
+2610-456-11,2610,456,School Library and Audiovisual,Books - DG,3500,3500,,42
+2610-456-12,2610,456,School Library and Audiovisual,Books - RB,4000,4000,,42
+2610-456-13,2610,456,School Library and Audiovisual,Books - WO,900,900,,42
+2610-456-21,2610,456,School Library and Audiovisual,Books - Bell,7120,7120,,42
+2610-456-22,2610,456,School Library and Audiovisual,Books - SB,4000,6090,,42
+2610-456-26,2610,456,School Library and Audiovisual,Books - HG,6000,6000,,42
+2610-460-11,2610,460,School Library and Audiovisual,Library/Av Aid Program - DG,2900,2900,,43
+2610-460-12,2610,460,School Library and Audiovisual,Library/Av Aid Program - RB,2900,2900,,43
+2610-460-13,2610,460,School Library and Audiovisual,Library/Av Aid Program - WO,2900,2900,,43
+2610-460-21,2610,460,School Library and Audiovisual,Library/Av Aid Program - Bell,4100,4100,,43
+2610-460-22,2610,460,School Library and Audiovisual,Library/Av Aid Program - SB,3567,3567,,43
+2610-460-26,2610,460,School Library and Audiovisual,Library/Av Aid Program - HG,8100,8100,,43
+2610-490-36,2610,490,School Library and Audiovisual,Library BOCES,92000,91532,,43
+2610-200-13,2610,200,School Library and Audiovisual,Equipment WO,1200,1200,,43
+2610-200-22,2610,200,School Library and Audiovisual,Equipment - SB,400,265,,43
+2610-434-22,2610,434,School Library and Audiovisual,Equipment Repair - SB,87,87,,43
+2610-450-11,2610,450,School Library and Audiovisual,Supplies - DG,7250,7250,,43
+2610-450-12,2610,450,School Library and Audiovisual,Supplies - RB,4000,4000,,43
+2610-450-13,2610,450,School Library and Audiovisual,Supplies - WO,300,300,,43
+2610-450-21,2610,450,School Library and Audiovisual,Supplies - Bell,2310,2310,,43
+2610-450-22,2610,450,School Library and Audiovisual,Supplies - SB,3045,3045,,43
+2630-150-39,2630,150,Computer Assisted Instruction,Instructional Salary - Director,219300,227962,,44
+2630-150-39,2630,150,Computer Assisted Instruction,Instructional Salary - Associate Director of Technology &,199055,190740,,44
+2630-150-39,2630,150,Computer Assisted Instruction,Car Allowance,0,,,44
+2630-160-39,2630,160,Computer Assisted Instruction,Non-Instructional Salary,91255,78033,,44
+2630-161-39,2630,161,Computer Assisted Instruction,Non-Instructional Overtime,15000,15000,,44
+2630-200-39,2630,200,Computer Assisted Instruction,Equipment,327000,382000,,44
+2630-400-39,2630,400,Computer Assisted Instruction,Contract Services,1829438,1894438,,44
+2630-415-39,2630,415,Computer Assisted Instruction,Travel/Conferences,2500,2500,,44
+2630-449-39,2630,449,Computer Assisted Instruction,Technology Training,5000,5000,,44
+2630-450-39,2630,450,Computer Assisted Instruction,Supplies,109000,125000,,44
+2630-460-39,2630,460,Computer Assisted Instruction,State Aided Computer Software,235000,290000,,44
+2630-490-39,2630,490,Computer Assisted Instruction,BOCES,470611,257611,,44
+2805-160-26,2805,160,Attendance - Regular School,Non-Instr Salary - Attendance HG,54440,51440,,45
+2810-150-21,2810,150,Guidance - Regular School,Instr Salaries - Bell,451422,448912,,45
+2810-150-22,2810,150,Guidance - Regular School,Instr Salaries - SB,493455,480933,,45
+2810-150-26,2810,150,Guidance - Regular School,Instr Salaries - HG,1263173,1226935,,45
+2810-160-21,2810,160,Guidance - Regular School,Non-Instr Salaries - Bell,61895,58395,,45
+2810-160-22,2810,160,Guidance - Regular School,Non-Instr Salaries - SB,58998,54049,,45
+2810-160-26,2810,160,Guidance - Regular School,Non-Instr Salaries - HG,201022,189670,,45
+2810-189-26,2810,189,Guidance - Regular School,Proctor - PSAT,7000,4080,,45
+2810-189-26,2810,189,Guidance - Regular School,Proctor - SAT,11000,11220,,45
+2810-189-26,2810,189,Guidance - Regular School,Proctor - AP,13000,13770,,45
+2810-189-26,2810,189,Guidance - Regular School,Proctor - Miscellaneous,1300,1300,,45
+2810-400-26,2810,400,Guidance - Regular School,Peer Leadership,12000,12000,,45
+2810-400-36,2810,400,Guidance - Regular School,Contractual - Naviance,5250,5250,,45
+2810-412-26,2810,412,Guidance - Regular School,Memberships,400,400,,45
+2810-415-26,2810,415,Guidance - Regular School,Travel/Conferences,15000,20000,,45
+2810-448-26,2810,448,Guidance - Regular School,Reproduction Services,4000,4000,,45
+2810-450-21,2810,450,Guidance - Regular School,Supplies - Bell,600,1000,,45
+2810-450-22,2810,450,Guidance - Regular School,Supplies - SB,435,435,,45
+2810-450-26,2810,450,Guidance - Regular School,Supplies - HG,10000,10000,,45
+2810-490-26,2810,490,Guidance - Regular School,BOCES Services,0,10000,,45
+2815-160-11,2815,160,Health Services - Regular School,RN Salaries - DG,81009,74385,,46
+2815-160-12,2815,160,Health Services - Regular School,RN Salaries - RB,90726,86180,,46
+2815-160-13,2815,160,Health Services - Regular School,RN Salaries - WO,77500,83759,,46
+2815-160-21,2815,160,Health Services - Regular School,RN Salaries - Bell,125850,130119,,46
+2815-160-22,2815,160,Health Services - Regular School,RN Salaries - SB,69097,63083,,46
+2815-160-26,2815,160,Health Services - Regular School,RN Salaries - HG,149510,136252,,46
+2815-161-11,2815,161,Health Services - Regular School,Non-Instr Salary - DG Clerk,19922,19510,,46
+2815-161-12,2815,161,Health Services - Regular School,Non-Instr Salary - RB Clerk,29332,28582,,46
+2815-161-13,2815,161,Health Services - Regular School,Non-Instr Salary - WO Clerk,14542,14128,,46
+2815-200-36,2815,200,Health Services - Regular School,Nursing & Emergency Health Equipment,25000,25000,,46
+2815-400-36,2815,400,Health Services - Regular School,Health Services - Other Districts,65000,65000,,46
+2815-400-11,2815,400,Health Services - Regular School,Health Services - Nurse Subs - DG,5000,5000,,46
+2815-400-12,2815,400,Health Services - Regular School,Health Services - Nurse Subs - RB,5000,5000,,46
+2815-400-13,2815,400,Health Services - Regular School,Health Services - Nurse Subs - WO,5000,5000,,46
+2815-400-21,2815,400,Health Services - Regular School,Health Services - Nurse Subs - Bell,5000,5000,,46
+2815-400-22,2815,400,Health Services - Regular School,Health Services - Nurse Subs - SB,5000,5000,,46
+2815-400-26,2815,400,Health Services - Regular School,Health Services - Nurse Subs - HG,5000,5000,,46
+2815-415-13,2815,415,Health Services - Regular School,Travel/Conferences - WO,100,100,,46
+2815-420-36,2815,420,Health Services - Regular School,Physicians Fees,85000,85000,,46
+2815-434-11,2815,434,Health Services - Regular School,Equipment Repair - DG,500,500,,46
+2815-434-22,2815,434,Health Services - Regular School,Equipment Repair - SB,130,130,,46
+2815-450-11,2815,450,Health Services - Regular School,Supplies - DG,2000,2000,,46
+2815-450-12,2815,450,Health Services - Regular School,Supplies - RB,2000,2000,,46
+2815-450-13,2815,450,Health Services - Regular School,Supplies -WO,2000,1500,,46
+2815-450-21,2815,450,Health Services - Regular School,Supplies - Bell,3000,3000,,46
+2815-450-22,2815,450,Health Services - Regular School,Supplies - SB,3000,1479,,46
+2815-450-26,2815,450,Health Services - Regular School,Supplies - HG,7000,7000,,46
+2820-150-11,2820,150,Psychological Services - Regular School,Instr Salaries - DG,85372,82855,,47
+2820-150-12,2820,150,Psychological Services - Regular School,Instr Salaries - RB,69503,67415,,47
+2820-150-13,2820,150,Psychological Services - Regular School,Instr Salaries - WO,64271,39323,,47
+2820-150-21,2820,150,Psychological Services - Regular School,Instr Salaries - Bell,160821,155010,,47
+2820-150-22,2820,150,Psychological Services - Regular School,Instr Salaries - SB,154367,151460,,47
+2820-150-26,2820,150,Psychological Services - Regular School,Instr Salaries - HG,426215,415298,,47
+2820-150-36,2820,150,Psychological Services - Regular School,Instr Salaries - DW / CSE CPSE Chairpersons,407591,379510,,47
+2825-150-21,2825,150,Social Work Services - Regular School,Instr Salaries - Bell,118448,67417,,47
+2825-150-22,2825,150,Social Work Services - Regular School,Instr Salaries - SB,140247,67417,,47
+2825-150-26,2825,150,Social Work Services - Regular School,Instr Salaries - HG,0,113424,,47
+2825-400-26,2825,400,Social Work Services - Regular School,Student Assistance Counselor,83557,80732,,47
+2850-151-11,2850,151,Co-Curricular Activities - Regular School,Chaperones - DG,518,518,,48
+2850-151-12,2850,151,Co-Curricular Activities - Regular School,Chaperones - RB,518,518,,48
+2850-151-13,2850,151,Co-Curricular Activities - Regular School,Chaperones - WO,518,518,,48
+2850-151-21,2850,151,Co-Curricular Activities - Regular School,Chaperones - Bell,12000,12000,,48
+2850-151-22,2850,151,Co-Curricular Activities - Regular School,Chaperones - SB,10805,10805,,48
+2850-151-26,2850,151,Co-Curricular Activities - Regular School,Chaperones - HG,20000,20000,,48
+2850-152-36,2850,152,Co-Curricular Activities - Regular School,Extra Duty Pay - Salaries,343604,343604,,48
+2850-400-22,2850,400,Co-Curricular Activities - Regular School,Contractual - SB,11000,11000,,48
+2850-400-26,2850,400,Co-Curricular Activities - Regular School,Senior Musical - PTA Funded,50000,50000,,48
+2850-400-36,2850,400,Co-Curricular Activities - Regular School,PAC Tech Services,20000,20000,,48
+2850-401-36,2850,401,Co-Curricular Activities - Regular School,Performing Arts Assistants,15000,15000,,48
+2850-408-26,2850,408,Co-Curricular Activities - Regular School,Student Activities - HG,27500,15000,,48
+2855-150-40,2855,150,Interscholastic Athletics - Regular School,Instructional Salary - Director,221282,216828,,49
+2855-152-40,2855,152,Interscholastic Athletics - Regular School,Coaching Salaries,729245,715345,,49
+2855-153-40,2855,153,Interscholastic Athletics - Regular School,Athletic Trainer,124809,124809,,49
+2855-154-40,2855,154,Interscholastic Athletics - Regular School,Chaperones,23000,23000,,49
+2855-156-40,2855,156,Interscholastic Athletics - Regular School,Athletic Coordinator,14500,14500,,49
+2855-160-40,2855,160,Interscholastic Athletics - Regular School,Non-Instr Salary,107448,105909,,49
+2855-161-40,2855,161,Interscholastic Athletics - Regular School,Salary Other,500,500,,49
+2855-200-40,2855,200,Interscholastic Athletics - Regular School,Equipment,51000,50000,,49
+2855-400-40,2855,400,Interscholastic Athletics - Regular School,Contractual,36100,30600,,49
+2855-400-40,2855,400,Interscholastic Athletics - Regular School,Ice Hockey Program,41500,28050,,49
+2855-401-40,2855,401,Interscholastic Athletics - Regular School,Athletic Services,18360,18000,,49
+2855-402-40,2855,402,Interscholastic Athletics - Regular School,Event Security,20808,20400,,49
+2855-412-40,2855,412,Interscholastic Athletics - Regular School,Memberships/Dues,5202,5100,,49
+2855-415-40,2855,415,Interscholastic Athletics - Regular School,Travel/Conferences,10000,10000,,49
+2855-432-40,2855,432,Interscholastic Athletics - Regular School,Facility Rental,45700,40800,,49
+2855-433-40,2855,433,Interscholastic Athletics - Regular School,Laundry/Reconditioning,29580,29000,,49
+2855-434-40,2855,434,Interscholastic Athletics - Regular School,Equipment Repair,31732,31110,,49
+2855-445-40,2855,445,Interscholastic Athletics - Regular School,Awards,5500,1530,,49
+2855-446-40,2855,446,Interscholastic Athletics - Regular School,Tournament Entry Fees & Dues,16800,15300,,49
+2855-448-40,2855,448,Interscholastic Athletics - Regular School,Printing,520,510,,49
+2855-450-40,2855,450,Interscholastic Athletics - Regular School,Supplies,107161,105060,,49
+2855-490-40,2855,490,Interscholastic Athletics - Regular School,BOCES,200444,190941,,49
+5510-160-26,5510,160,District Transportation Services,Salaries,10000,10000,,50
+5510-160-36,5510,160,District Transportation Services,Salaries,35000,39453,,50
+5510-400-36,5510,400,District Transportation Services,Contractual,33600,33600,,50
+5510-450-36,5510,450,District Transportation Services,Gas & Supplies,275000,275000,,50
+5540-402-11,5540,402,Contract Transportation,Field Trips - DG,1800,1800,,50
+5540-402-12,5540,402,Contract Transportation,Field Trips - RB,1800,1800,,50
+5540-402-13,5540,402,Contract Transportation,Field Trips - WO,1800,1800,,50
+5540-402-21,5540,402,Contract Transportation,Field Trips - Bell,2500,2500,,50
+5540-402-22,5540,402,Contract Transportation,Field Trips - SB,2175,2175,,50
+5540-402-26,5540,402,Contract Transportation,Field Trips - HG,10000,10000,,50
+5540-402-35,5540,402,Contract Transportation,Special Education,1665940,1606500,,50
+5540-402-35,5540,402,Contract Transportation,Van Monitors,671976,648856,,50
+5540-402-36,5540,402,Contract Transportation,General Education (Public & Private),4936845,4760700,,50
+5540-402-40,5540,402,Contract Transportation,Athletic Trips,270000,210000,,50
+8070-160-41,8070,160,Census,Non-Instructional Salary - Census,20000,26172,,50
+9010-800-36,9010,800,State Retirement,Employees Retirement - NYS ERS,1621000,1366195,,51
+9020-800-36,9020,800,Teachers' Retirement,Teachers Retirement - NYS TRS,5799565,5675000,,51
+9030-800-36,9030,800,Social Security,FICA,5393000,5295000,,51
+9040-800-36,9040,800,Workers' Compensation,Workers Compensation,310000,308192,,51
+9045-800-36,9045,800,Life Insurance,Life Insurance,16500,16500,,51
+9050-800-36,9050,800,Unemployment Insurance,Unemployment,50000,50000,,51
+9055-800-36,9055,800,Disability Insurance,Administrators LTD,20852,20852,,51
+9060-150-36,9060,150,"Hospital, Medical, and Dental Insurance",Health Insurance Buy-Out CCT,22000,22000,,51
+9060-160-36,9060,160,"Hospital, Medical, and Dental Insurance",Health Insurance Buy-Out COSA,8250,8250,,51
+9060-490-36,9060,490,"Hospital, Medical, and Dental Insurance",Health Insurance - Consortium Fee,92000,92000,,51
+9060-800-36,9060,800,"Hospital, Medical, and Dental Insurance",Health Insurance Buy-Out CCT,0,0,,51
+9060-800-36,9060,800,"Hospital, Medical, and Dental Insurance",Health Insurance Buy-Out COSA,0,0,,51
+9060-800-36,9060,800,"Hospital, Medical, and Dental Insurance",Health Insurance - Active,9467187,8950000,,51
+9060-800-36,9060,800,"Hospital, Medical, and Dental Insurance",Health Insurance - Inactive,6860600,6175000,,51
+9060-800-36,9060,800,"Hospital, Medical, and Dental Insurance",Medicare Reimbursement,1200000,1129000,,51
+9060-802-36,9060,802,"Hospital, Medical, and Dental Insurance",Dental/Custodians,100135,100135,,51
+9070-800-36,9070,800,Union Welfare Benefits,Joint Benefit Fund - CCT/ADMIN/COSA,902265,859300,,51
+9089-490-36,9089,490,Other Employee Benefits,Employee Assistance Program (EAP),18500,18500,,51
+9089-802-36,9089,802,Other Employee Benefits,Vision/Custodians,15772,15772,,51
+9089-880-36,9089,880,Other Employee Benefits,Compensated Absences,25000,,,51
+9711-600-36,9711,600,Serial Bonds - School Construction,Bonds - Principal,3450000,3360000,,52
+9711-700-36,9711,700,Serial Bonds - School Construction,Bonds - Interest,1314231,1423431,,52
+9731-700-36,9731,700,Bond Anticipation Notes - School Construction,BAN - Interest,378813,,,52
+9785-600-39,9785,600,Installment Purchase Debt - Other,Lease/Purchase Technology - Principal & Interest,860000,890000,,52
+9789-600-36,9789,600,Other Debt,Lease/Purchase EPC I - Principal & Interest,1096410,1071004,,52
+9789-600-36,9789,600,Other Debt,Lease/Purchase EPC II - Principal & Interest,108511,133917,,52
+9991-400-00,9991,400,Account 9991,Payment to Escrow Agent - Bond Refunding,0,0,,52
+9901-950-35,9901,950,Transfer to Debt Service Fund for Other Than School Construction,Transfer to Special Aid - Summer School Program,150000,150000,,52
+9950-900-34,9950,900,Transfer to Capital Funds for School Construction,Transfer to Capital Projects,1871187,2250000,,52

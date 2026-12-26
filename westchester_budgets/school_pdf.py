@@ -34,6 +34,7 @@ UNWANTED = re.compile(r"actual|projected|estimated|expend|change|diff|\bfte\b|\b
 # A book can round every line, or leave one out of a table of hundreds, and miss its own total by a few dollars.
 # This much of the total is accepted, and the difference is always reported.
 CLOSE = Decimal("0.0001")
+DASH_OFF = 25  # points between the right edge of a dash and that of its column, at most
 
 
 @dataclass
@@ -110,7 +111,7 @@ def _mend(row):
                 continue
         if re.fullmatch(r"\d[\dQO]*(,[\dQO]{3})+", text):  # a scan's zeros
             text = re.sub("[QO]", "0", text)
-        text = text.replace("\u2010", "-").replace("\u2013", "-").replace("\u2014", "-")
+        text = text.replace("\u00ad", "-").replace("\u2010", "-").replace("\u2013", "-").replace("\u2014", "-")
         account = len(out) == 1 and re.fullmatch(r"\W*[A4]\W*", out[0][2])  # "A 1010.400" is a code
         if out and not account and re.fullmatch(r"\d+\.\d{3}|[nN]/[aA]|[1-9](?:/[1-9])+|\u221e", text):
             text = "*"
@@ -137,7 +138,9 @@ def budget_column(rows, first: int, year: re.Pattern, edge: float | None = None)
             table.append(amounts)
         elif table and _is_table_heading(" ".join(w[2] for w in row)):
             break
-    edges = sorted(x for a in table for x, _ in a)
+    # The dash of an empty cell can stand a little off the figures above it, and is not a column of its own.
+    figures = sorted(x for a in table for x, v in a if v)
+    edges = sorted(figures + [x for a in table for x, v in a if not v and not any(12 <= abs(x - f) < DASH_OFF for f in figures)])
     if not edges:
         return None
     groups = [[edges[0]]]
