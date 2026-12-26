@@ -1525,21 +1525,16 @@
   "source": "https://www.westchestercountyny.gov/images/stories/budget/2015/2015AdoptedOperating.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2015_adopted_526ef032.pdf",
   "layout": "county-comparison",
-  "verified": false,
-  "lines": 54,
-  "problems": [
-   "page 35: Office for the Disabled: printed 699,044 does not match the lines above it",
-   "page 35: General Government & Support: printed 51,548,767 does not match the lines above it",
-   "page 36: (4280) Insurance: printed 670,500 does not match the lines above it",
-   "page 36: Misc & Fixed Expenditures: printed 502,170,532 does not match the lines above it",
-   "page 37: TOTAL: printed 1,749,060,745 does not match the lines above it"
-  ],
-  "totals": 19,
+  "verified": true,
+  "lines": 64,
+  "problems": [],
+  "totals": 9,
   "detail": "",
-  "problem_count": 30,
+  "problem_count": 0,
   "notes": [
    "page 35: Home & Community Services: printed total differs from its lines by $1",
-   "page 36: Roads, Transportation & Parks: printed total differs from its lines by $1"
+   "page 36: Roads, Transportation & Parks: printed total differs from its lines by $1",
+   "page 37: TOTAL: printed total differs from its lines by $1"
   ]
  },
  {
@@ -1575,18 +1570,12 @@
   "source": "https://www.westchestercountyny.gov/images/stories/budget/2016/2016adoptedOperating.pdf",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2016_adopted_4aef983e.pdf",
   "layout": "county-comparison",
-  "verified": false,
-  "lines": 56,
-  "problems": [
-   "page 39: (4280) Insurance: printed 646,000 does not match the lines above it",
-   "page 39: Misc & Fixed Expenditures: printed 514,594,338 does not match the lines above it",
-   "page 40: TOTAL: printed 1,803,048,909 does not match the lines above it",
-   "page 41: Sales Tax: printed 525,769,000 does not match the lines above it",
-   "page 41: Auto Use Tax: printed 15,942,000 does not match the lines above it"
-  ],
-  "totals": 18,
+  "verified": true,
+  "lines": 65,
+  "problems": [],
+  "totals": 9,
   "detail": "",
-  "problem_count": 17,
+  "problem_count": 0,
   "notes": []
  },
  {
@@ -1662,7 +1651,7 @@
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2026_adopted_a5e471cf.pdf",
   "layout": "county-comparison",
   "verified": true,
-  "lines": 67,
+  "lines": 68,
   "problems": [],
   "totals": 9,
   "detail": "",
@@ -1695,7 +1684,7 @@
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2027_proposed_d0539470.pdf",
   "layout": "county-comparison",
   "verified": true,
-  "lines": 64,
+  "lines": 65,
   "problems": [],
   "totals": 9,
   "detail": "",
@@ -5144,32 +5133,34 @@
   "file": "village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf",
   "source": "https://www.briarcliffmanor.gov/DocumentCenter/View/390",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf",
-  "layout": "org-numbers",
-  "verified": false,
-  "lines": 867,
-  "problems": [
-   "page 146: TOTAL FUND A: printed 16,914,481 does not match the lines above it",
-   "page 169: TOTAL PUBLIC WORKS: printed 3,260,799 does not match the lines above it",
-   "page 169: TOTAL FUND F: printed 5,860,383 does not match the lines above it"
-  ],
-  "totals": 98,
+  "layout": "software-report",
+  "verified": true,
+  "lines": 996,
+  "problems": [],
+  "totals": 119,
   "detail": "",
-  "problem_count": 3,
+  "problem_count": 0,
   "notes": [
    "page 44: TOTAL ORG A1230: printed total differs from its lines by $1",
    "page 52: TOTAL ORG A1325: printed total differs from its lines by $1",
+   "page 54: TOTAL TREASURER: printed total differs from its lines by $1",
    "page 81: TOTAL ORG A1490: printed total differs from its lines by $1",
    "page 86: TOTAL ORG A1640: printed total differs from its lines by $1",
    "page 90: TOTAL ORG A5110: printed total differs from its lines by $1",
    "page 107: TOTAL PUBLIC WORKS: printed total differs from its lines by $2",
    "page 113: TOTAL ORG A3620: printed total differs from its lines by $1",
    "page 113: TOTAL BUILDING INSP/ENGINEER: printed total differs from its lines by $1",
+   "page 141: TOTAL RECREATION: printed total differs from its lines by $1",
+   "page 146: TOTAL FUND A: printed total differs from its lines by $3",
    "page 154: TOTAL ORG F1640: printed total differs from its lines by $1",
    "page 165: TOTAL ORG F8320: printed total differs from its lines by $2",
    "page 169: TOTAL ORG F8340: printed total differs from its lines by $2",
+   "page 169: TOTAL PUBLIC WORKS: printed total differs from its lines by $4",
+   "page 169: TOTAL FUND F: printed total differs from its lines by $4",
    "page 178: TOTAL ORG L7410: printed total differs from its lines by $1",
    "page 178: TOTAL LIBRARY: printed total differs from its lines by $1",
-   "page 178: TOTAL FUND L: printed total differs from its lines by $1"
+   "page 178: TOTAL FUND L: printed total differs from its lines by $1",
+   "Debt Service Fund: the revenue listed is $50,000 less than the spending, and the list does not say why"
   ]
  },
  {
@@ -5236,19 +5227,18 @@
   "source": "https://www.briarcliffmanor.gov/DocumentCenter/View/295/Adopted-Budget-Fiscal-Year-2020-to-2021-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-briarcliff-manor_2020-21_adopted_06624b97.pdf",
   "layout": "software-report",
-  "verified": false,
+  "verified": true,
   "lines": 961,
-  "problems": [
-   "page 47: TOTAL ORG A1325: printed 313,322 does not match the lines above it"
-  ],
+  "problems": [],
   "totals": 122,
   "detail": "",
-  "problem_count": 1,
+  "problem_count": 0,
   "notes": [
    "page 24: TOTAL ORG A0101: printed total differs from its lines by $1",
    "page 28: TOTAL FUND A: printed total differs from its lines by $1",
    "page 37: TOTAL ORG A1230: printed total differs from its lines by $1",
    "page 42: TOTAL ORG A9060: printed total differs from its lines by $1",
+   "page 47: TOTAL ORG A1325: printed total differs from its lines by $3",
    "page 49: TOTAL TREASURER: printed total differs from its lines by $3",
    "page 61: TOTAL ORG A3120: printed total differs from its lines by $2",
    "page 61: TOTAL POLICE: printed total differs from its lines by $1",
@@ -17909,11 +17899,23 @@
   "file": "village-of-mamaroneck_2015-16_adopted_02353bcc.pdf",
   "source": "https://www.villageofmamaroneckny.gov/DocumentCenter/View/2317/Fiscal-Year-2015-2016-Final-Budget-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-mamaroneck_2015-16_adopted_02353bcc.pdf",
-  "layout": null,
+  "layout": "kvs",
   "verified": false,
-  "lines": 0,
+  "lines": 609,
   "problems": [
-   "could not be read: TypeError('sequence item 0: expected str instance, NoneType found')"
+   "page 67: Total Group 4 CONTRACTUAL EXPENSE: printed 423,518.00 does not match the lines above it",
+   "page 67: Total Dept 3120 POLICE DEPT: printed 7,713,795.00 does not match the lines above it",
+   "page 75: Total Group 4 CONTRACTUAL EXPENSE: printed 436,440.00 does not match the lines above it",
+   "page 75: Total Dept 3410 FIRE DEPARTMENT: printed 648,352.00 does not match the lines above it",
+   "page 77: Total Group 2 EQUIPMENT CAPITAL: printed 3,700.00 does not match the lines above it"
+  ],
+  "totals": 250,
+  "detail": "",
+  "problem_count": 59,
+  "notes": [
+   "page 119: Total Group 4 CONTRACTUAL EXPENSE: the book prints 414,500.00, which is not what its lines add up to; the larger total they belong to is right",
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "pages 56, 58, 60, 114, 115, 128, 129, 131, 138, 140: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
  {
@@ -17962,29 +17964,15 @@
   "file": "village-of-mamaroneck_2017-18_adopted_756212a5.pdf",
   "source": "https://www.villageofmamaroneckny.gov/DocumentCenter/View/2314/Fiscal-Year-2017-2018-Final-Budget-PDF",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-mamaroneck_2017-18_adopted_756212a5.pdf",
-  "layout": "kvs",
-  "verified": false,
-  "lines": 629,
-  "problems": [
-   "page 70: Total Group 9 TRANSFERS: printed 150,000.00 does not match the lines above it",
-   "page 70: Total Dept 1990 CONTINGENT: printed 450,000.00 does not match the lines above it",
-   "page 124: Total Dept 7318 YOUTH PROG. - CO-: printed 19,000.00 does not match the lines above it",
-   "page 155: Total Fund A GENERAL FUND: printed 35,264,509.00 does not match the lines above it",
-   "page 155: Grand Total: printed 35,264,509.00 does not match the lines above it"
-  ],
-  "totals": 278,
+  "layout": "mamaroneck-report",
+  "verified": true,
+  "lines": 643,
+  "problems": [],
+  "totals": 297,
   "detail": "",
-  "problem_count": 21,
+  "problem_count": 0,
   "notes": [
-   "page 134: Total Group 2 EQUIPMENT: the book prints 4,000.00, which is not what its lines add up to; the larger total they belong to is right",
-   "page 167: Total Rev Div 000300 STATE AID: the book prints 950,000.00, which is not what its lines add up to; the larger total they belong to is right",
-   "page 167: Total Fund A GENERAL FUND: the book prints 10,067,522.00, which is not what its lines add up to; the larger total they belong to is right",
-   "page 167: Grand Total: the book prints 10,067,522.00, which is not what its lines add up to; the larger total they belong to is right",
-   "page 183: Total Expdiv 009000 UNDISTRIBUTED: the book prints 160,000.00, which is not what its lines add up to; the larger total they belong to is right",
-   "page 183: Total Fund V DEBT SERVICE FUND: the book prints 160,000.00, which is not what its lines add up to; the larger total they belong to is right",
-   "page 183: Grand Total: the book prints 160,000.00, which is not what its lines add up to; the larger total they belong to is right",
-   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
-   "pages 93, 178: accounts listed without a column headed as adopted for this year; not read"
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals"
   ]
  },
  {
@@ -20833,7 +20821,7 @@
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-tarrytown_2014-15_adopted_cf720fa6.pdf",
   "layout": "tarrytown-worksheets",
   "verified": false,
-  "lines": 414,
+  "lines": 416,
   "problems": [
    "page 13: unread row: 4150 Misc. Other 1,921 0 0 Misc. expenses reimbursables",
    "page 17: unread row: Alt Fire Dept Fund 100,628 98,500 98,500 Glenville Fire Contract percentage to companics",
@@ -20843,17 +20831,16 @@
   ],
   "totals": 95,
   "detail": "",
-  "problem_count": 91,
+  "problem_count": 90,
   "notes": [
    "page 32: Total Serial Bonds: printed total differs from its lines by $1",
    "page 46: Total Library Fund: printed total differs from its lines by $1",
-   "page 4: Expenditure summary, fund A expense: printed total differs from its lines by $199515",
+   "page 4: Expenditure summary, fund A expense: printed total differs from its lines by $206515",
    "page 4: Expenditure summary, fund L expense: printed total differs from its lines by $10901",
    "page 4: Expenditure summary, fund F expense: printed total differs from its lines by $11302",
    "page 4: Expenditure summary, fund A revenue: printed total differs from its lines by $15262430",
    "page 4: Expenditure summary, fund L revenue: printed total differs from its lines by $1",
    "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
-   "page 10: account A4450 450 is out of order, but every reading of the scan gave the same code",
    "page 28: account A9189 450 is out of order, but every reading of the scan gave the same code",
    "page 28: account A9089 800.1 is out of order, but every reading of the scan gave the same code",
    "page 36: account F9040 800 is out of order, but every reading of the scan gave the same code",
@@ -20877,19 +20864,19 @@
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-tarrytown_2015-16_adopted_9c1a4853.pdf",
   "layout": "tarrytown-worksheets",
   "verified": false,
-  "lines": 415,
+  "lines": 411,
   "problems": [
    "page 8: unread row: All Advertising 8,226 12,000 12,000 Legal Ads. Classified Ads. Journal Ads",
-   "page 11: unread row: Tota! Elections 7,988 7,000 0",
-   "page 15: unread row: Tota! Taxes Assessments 49,901 55,000 60,000",
    "page 18: unread row: At Fire Dept Fund 100,628 98,500 100,000 Glenville Fire Contract percentage to companies",
-   "page 23: unread row: 4103 Heat 13,818 10,000 8,500 Energy fuel recreation/ senior center"
+   "page 23: unread row: 4103 Heat 13,818 10,000 8,500 Energy fuel recreation/ senior center",
+   "page 35: unread row: 4103 Heat 7,788 8,500 8,500 10",
+   "page 37: unread row: F-90-10.800 Workers Compensation 21,115 26,809 24,823 Insurance cost for injured employees."
   ],
-  "totals": 93,
+  "totals": 95,
   "detail": "",
-  "problem_count": 134,
+  "problem_count": 114,
   "notes": [
-   "page 5: Expenditure summary, fund A expense: printed total differs from its lines by $236458",
+   "page 5: Expenditure summary, fund A expense: printed total differs from its lines by $141459",
    "page 5: Expenditure summary, fund L expense: printed total differs from its lines by $330",
    "page 5: Expenditure summary, fund F expense: printed total differs from its lines by $35351",
    "page 5: Expenditure summary, fund A revenue: printed total differs from its lines by $15161092",
@@ -20905,7 +20892,7 @@
    "page 46: account A3380  is out of order, but every reading of the scan gave the same code",
    "page 48: account F2144  is out of order, but every reading of the scan gave the same code",
    "page 48: account F2142  is out of order, but every reading of the scan gave the same code",
-   "pages 8, 9, 10, 13, 16, 21, 25, 34, 37: some amounts could not be made out in one reading of the scan, or do not show a change that the totals include; they are taken from other readings of it and from the next year's book, which prints this budget too, and come to the printed totals"
+   "pages 8, 9, 10, 13, 16, 21, 29, 34, 37: some amounts could not be made out in one reading of the scan, or do not show a change that the totals include; they are taken from other readings of it and from the next year's book, which prints this budget too, and come to the printed totals"
   ]
  },
  {
@@ -20918,19 +20905,18 @@
   "verified": false,
   "lines": 418,
   "problems": [
-   "page 13: unread row: Tota! Reserve for Taxes 28,141 30,000 30,000",
    "page 16: unread row: did Fire Dept Fund 104,404 100,000 102,750 Glenville Fire Contract percentaye to companies",
    "page 23: unread row: Fotat Social Service Programs 28,900 28,900 28,900",
    "page 23: unread row: Tutu! Planning Board - 4,454 10,500 10,500",
-   "page 35: unread row: Fotal Employee Benefits 347,397 373,981 373,264"
+   "page 35: unread row: Fotal Employee Benefits 347,397 373,981 373,264",
+   "page 16: Total Fire Department: printed 564,160 does not match the lines above it"
   ],
-  "totals": 91,
+  "totals": 92,
   "detail": "",
-  "problem_count": 64,
+  "problem_count": 61,
   "notes": [
    "page 4: Expenditure summary, fund A expense: printed total differs from its lines by $91542",
    "page 4: Expenditure summary, fund F expense: printed total differs from its lines by $1",
-   "page 4: Expenditure summary, fund A revenue: printed total differs from its lines by $15408536",
    "page 46: Total Water Fund Revenues: the book prints 619,791, which is not what its lines add up to; the larger total they belong to is right",
    "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
    "page 23: account A1910 450 is out of order, but every reading of the scan gave the same code",
@@ -20940,6 +20926,7 @@
    "page 43: account A2773  is out of order, but every reading of the scan gave the same code",
    "page 43: account A2770  is out of order, but every reading of the scan gave the same code",
    "page 44: account A2853  is out of order, but every reading of the scan gave the same code",
+   "the list of revenue on page 38 has no amount for property taxes; the $15,408,536 is from the levy summary on page 49",
    "pages 7, 8, 10, 14, 17, 22, 26, 31, 32: some amounts could not be made out in one reading of the scan, or do not show a change that the totals include; they are taken from other readings of it and from the next year's book, which prints this budget too, and come to the printed totals"
   ]
  },
@@ -20950,31 +20937,24 @@
   "source": "https://www.tarrytownny.gov/DocumentCenter/View/2599/2017-2018-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-tarrytown_2017-18_adopted_ef391fbb.pdf",
   "layout": "tarrytown-worksheets",
-  "verified": false,
-  "lines": 420,
-  "problems": [
-   "page 11: unread row: Tota) Village Attorney 222,836 302,000 227,000",
-   "page 15: unread row: Tota] Reserve for Taxes 30,466 30,000 31,000",
-   "page 27: unread row: Tota! Social Service Programs 28,900 28,900 28,900",
-   "page 34: unread row: AAT Computer Software 208 1,000 1,000 Computer supplica",
-   "page 5: Expenditure summary, fund A revenue: printed 23,868,696 does not match the lines above it"
-  ],
-  "totals": 96,
+  "verified": true,
+  "lines": 421,
+  "problems": [],
+  "totals": 99,
   "detail": "",
-  "problem_count": 16,
+  "problem_count": 0,
   "notes": [
    "page 41: Total Employee Benefits: printed total differs from its lines by $1",
    "page 5: Expenditure summary, fund F expense: printed total differs from its lines by $1",
-   "page 5: Expenditure summary, fund A revenue: printed total differs from its lines by $15833010",
    "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
-   "page 11: account A1855 450 is out of order, but every reading of the scan gave the same code",
    "page 21: account A1010 450 is out of order, but every reading of the scan gave the same code",
    "page 47: account A1520  is out of order, but every reading of the scan gave the same code",
    "page 52: account A2773  is out of order, but every reading of the scan gave the same code",
    "page 52: account A2770  is out of order, but every reading of the scan gave the same code",
    "page 53: account A2853  is out of order, but every reading of the scan gave the same code",
    "page 53: account A5710  is out of order, but every reading of the scan gave the same code",
-   "pages 9, 10, 12, 15, 17, 18, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30, 35, 37, 38, 41, 43, 51, 54: some amounts could not be made out in one reading of the scan, or do not show a change that the totals include; they are taken from other readings of it and from the next year's book, which prints this budget too, and come to the printed totals"
+   "the list of revenue on page 46 has no amount for property taxes; the $15,833,010 is from the levy summary on page 59",
+   "pages 9, 10, 11, 12, 15, 17, 18, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30, 37, 38, 41, 43, 51, 54: some amounts could not be made out in one reading of the scan, or do not show a change that the totals include; they are taken from other readings of it and from the next year's book, which prints this budget too, and come to the printed totals"
   ]
  },
  {
@@ -20984,29 +20964,22 @@
   "source": "https://www.tarrytownny.gov/DocumentCenter/View/2600/2018-2019-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-tarrytown_2018-19_adopted_6750a9d3.pdf",
   "layout": "tarrytown-worksheets",
-  "verified": false,
-  "lines": 441,
-  "problems": [
-   "page 29: unread row: a.9916.900 Transfer to Water Fund 338,964 0 0",
-   "page 4: Expenditure summary, fund G expense: printed 195,063 does not match the lines above it",
-   "page 4: Expenditure summary, fund A revenue: printed 25,149,127 does not match the lines above it",
-   "page 4: Expenditure summary, fund G revenue: printed 195,063 does not match the lines above it"
-  ],
+  "verified": true,
+  "lines": 440,
+  "problems": [],
   "totals": 99,
   "detail": "",
-  "problem_count": 4,
+  "problem_count": 0,
   "notes": [
    "page 29: Total Serial Bonds: printed total differs from its lines by $1",
    "page 36: Total Employee Benefits: printed total differs from its lines by $1",
-   "page 4: Expenditure summary, fund G expense: printed total differs from its lines by $10",
-   "page 4: Expenditure summary, fund A revenue: printed total differs from its lines by $16438666",
-   "page 4: Expenditure summary, fund G revenue: printed total differs from its lines by $10",
    "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
    "page 40: account A1520  is out of order, but every reading of the scan gave the same code",
    "page 44: account A2773  is out of order, but every reading of the scan gave the same code",
    "page 44: account A2770  is out of order, but every reading of the scan gave the same code",
    "page 45: account A2853  is out of order, but every reading of the scan gave the same code",
    "page 45: account A5710  is out of order, but every reading of the scan gave the same code",
+   "the list of revenue on page 39 has no amount for property taxes; the $16,438,666 is from the levy summary on page 50",
    "pages 8, 28, 36: some amounts could not be made out in one reading of the scan, or do not show a change that the totals include; they are taken from other readings of it and from the next year's book, which prints this budget too, and come to the printed totals"
   ]
  },
@@ -21017,17 +20990,12 @@
   "source": "https://www.tarrytownny.gov/DocumentCenter/View/2601/2019-2020-Adopted-Budget",
   "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-tarrytown_2019-20_adopted_2ec408b9.pdf",
   "layout": "tarrytown-worksheets",
-  "verified": false,
-  "lines": 440,
-  "problems": [
-   "page 30: unread row: a.9916.900 Transfer to Water Fund 0 0 0",
-   "page 5: Expenditure summary, fund F expense: printed 6,622,344 does not match the lines above it",
-   "page 5: Expenditure summary, fund A revenue: printed 26,272,389 does not match the lines above it",
-   "page 5: Expenditure summary, fund F revenue: printed 6,622,344 does not match the lines above it"
-  ],
+  "verified": true,
+  "lines": 441,
+  "problems": [],
   "totals": 99,
   "detail": "",
-  "problem_count": 4,
+  "problem_count": 0,
   "notes": [
    "page 29: Total Employee Benefits: printed total differs from its lines by $1",
    "page 33: Total Serial Bonds: printed total differs from its lines by $1",
@@ -21035,16 +21003,15 @@
    "page 38: Total Serial Bonds: printed total differs from its lines by $1",
    "page 38: Total Sanitary Sewers: printed total differs from its lines by $1",
    "page 5: Expenditure summary, fund A expense: printed total differs from its lines by $1",
-   "page 5: Expenditure summary, fund F expense: printed total differs from its lines by $999998",
+   "page 5: Expenditure summary, fund F expense: printed total differs from its lines by $2",
    "page 5: Expenditure summary, fund G expense: printed total differs from its lines by $1",
-   "page 5: Expenditure summary, fund A revenue: printed total differs from its lines by $17263266",
-   "page 5: Expenditure summary, fund F revenue: printed total differs from its lines by $1000000",
    "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
    "page 41: account A1520  is out of order, but every reading of the scan gave the same code",
    "page 45: account A2773  is out of order, but every reading of the scan gave the same code",
    "page 45: account A2770  is out of order, but every reading of the scan gave the same code",
    "page 46: account A2853  is out of order, but every reading of the scan gave the same code",
-   "page 46: account A5710  is out of order, but every reading of the scan gave the same code"
+   "page 46: account A5710  is out of order, but every reading of the scan gave the same code",
+   "pages 40: some amounts could not be made out in one reading of the scan, or do not show a change that the totals include; they are taken from other readings of it and from the next year's book, which prints this budget too, and come to the printed totals"
   ]
  },
  {
@@ -21073,7 +21040,7 @@
    "page 56: account A2770  is out of order, but every reading of the scan gave the same code",
    "page 57: account A2853  is out of order, but every reading of the scan gave the same code",
    "page 57: account A5710  is out of order, but every reading of the scan gave the same code",
-   "pages 19, 20, 21, 22, 24, 25, 26, 27, 29, 31, 33, 34, 36, 39, 40, 43, 44, 45, 47, 49: some amounts could not be made out in one reading of the scan, or do not show a change that the totals include; they are taken from other readings of it and from the next year's book, which prints this budget too, and come to the printed totals"
+   "pages 19, 20, 21, 22, 24, 25, 26, 27, 29, 31, 33, 34, 36, 39, 43, 44, 45, 47, 49: some amounts could not be made out in one reading of the scan, or do not show a change that the totals include; they are taken from other readings of it and from the next year's book, which prints this budget too, and come to the printed totals"
   ]
  },
  {
@@ -21205,6 +21172,34 @@
    "page 22: Appropriations, fund A expense: printed total differs from its lines by $3",
    "page 22: Appropriations, fund L revenue: printed total differs from its lines by $1",
    "the table of the whole fund on page 40 leaves out 19 lines that come to $1,070,080, though its totals count them; they are taken from page 81 on"
+  ]
+ },
+ {
+  "place": "village-of-tarrytown",
+  "budget_year": "2025-26",
+  "file": "village-of-tarrytown_2025-26_tentative_fdeb8127.pdf",
+  "stage": "tentative",
+  "source": "https://www.tarrytownny.gov/DocumentCenter/View/2593/2025-2026-Tentative-Budget",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-tarrytown_2025-26_tentative_fdeb8127.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
+  "place": "village-of-tarrytown",
+  "budget_year": "2027",
+  "file": "village-of-tarrytown_2027_tentative_0e9f77eb.pdf",
+  "stage": "tentative",
+  "source": "https://www.tarrytownny.gov/DocumentCenter/View/2694/Tentative-Budget-Fy-2027-April-8-2026",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-tarrytown_2027_tentative_0e9f77eb.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
   ]
  },
  {

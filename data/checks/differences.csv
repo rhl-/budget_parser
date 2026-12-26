@@ -1193,6 +1193,8 @@ city-of-white-plains,2024-25,next,expense,Water,6000,6.000,Debt Service - Intere
 city-of-white-plains,2025-26,next,expense,A,1800,4.000,Direct Costs,300.0,0.0,the other book has our amount in another column,116,city-of-white-plains_2025-26_adopted_de8000b5.pdf
 city-of-white-plains,2025-26,next,expense,Water,6000,6.000,Debt Service - Interest,1584447.0,0.0,not explained,127,city-of-white-plains_2025-26_adopted_de8000b5.pdf
 city-of-white-plains,2025-26,next,expense,Sewer rent,6350,6.000,Debt Service - Interest,254154.0,0.0,not explained,129,city-of-white-plains_2025-26_adopted_de8000b5.pdf
+county-of-westchester,2015,next,revenue,A,,,Payments in Lieu of Taxes,10902640.0,10198000.0,"our book is not a scan, so the budget was probably changed later",38,county-of-westchester_2015_adopted_526ef032.pdf
+county-of-westchester,2015,next,revenue,A,,,Miscellaneous,12797168.0,13501808.0,"our book is not a scan, so the budget was probably changed later",38,county-of-westchester_2015_adopted_526ef032.pdf
 katonah-lewisboro-union-free-school-district,2017-18,next,expense,,9785,600,INSTALLMENT LEASE PURCHASE DEBT (PRINCIPAL),357962.0,366868.0,the budget was probably changed between the two books,108,
 katonah-lewisboro-union-free-school-district,2017-18,next,expense,,9785,700,INSTALLMENT LEASE PURCHASE DEBT (INTEREST),176357.0,167451.0,the budget was probably changed between the two books,108,
 katonah-lewisboro-union-free-school-district,2019-20,next,expense,,2110,500,INSTRUCTIONAL SUPPLIES - JJHS,155185.0,153644.0,the budget was probably changed between the two books,83,
@@ -2396,6 +2398,7 @@ town-of-yorktown,2024,row,expense,SW,9000,0800,FICA/MEDICARE,133825.0,,our amoun
 town-of-yorktown,2024,row,expense,SW,9000,0801,MTA TAX,5935.0,,our amount is printed more than once on its row,86,town-of-yorktown_2024_adopted_f6be4c0f.pdf
 town-of-yorktown,2024,row,revenue,ID,0000,1001,TAXES,75673.0,,our amount is printed more than once on its row,149,town-of-yorktown_2024_adopted_f6be4c0f.pdf
 town-of-yorktown,2024,row,revenue,ID,0000,2401,INTEREST EARNINGS,1507.0,,our amount is printed more than once on its row,149,town-of-yorktown_2024_adopted_f6be4c0f.pdf
+village-of-briarcliff-manor,2019-20,next,expense,A,9060,805,Medicare Reimbursement,82500.0,0.0,our amount is printed more than once on its row,36,village-of-briarcliff-manor_2019-20_adopted_787fba42.pdf
 village-of-buchanan,2014-15,next,expense,A,1420,100,PER SER-REG,51575.0,46575.0,our amount is printed more than once on its row,3,village-of-buchanan_2014-15_adopted_f66d419a.pdf
 village-of-buchanan,2014-15,next,expense,A,5110,100,PER SER-REG,420000.0,485000.0,our amount is printed more than once on its row,6,village-of-buchanan_2014-15_adopted_f66d419a.pdf
 village-of-buchanan,2014-15,next,expense,A,7140,463,DAYCAMP,9000.0,12000.0,our amount is printed more than once on its row,7,village-of-buchanan_2014-15_adopted_f66d419a.pdf
@@ -2475,6 +2478,43 @@ village-of-larchmont,2022-23,next,expense,L1,7410,4335,Library System Fees,12000
 village-of-larchmont,2022-23,next,expense,L1,7410,4395,Programming,80000.0,22000.0,"our book is not a scan, so the budget was probably changed later",50,village-of-larchmont_2022-23_adopted_4e8f1cc2.pdf
 village-of-larchmont,2025-26,next,expense,F1,1670,4025,Postage,1000.0,0.0,the other book has our amount in another column,62,village-of-larchmont_2025-26_adopted_7275a298.pdf
 village-of-larchmont,2025-26,next,revenue,L1,0000,2670,Sale of Instructnl Mate,1000.0,0.0,the other book has our amount in another column,71,village-of-larchmont_2025-26_adopted_7275a298.pdf
+village-of-mamaroneck,2017-18,row,expense,A,1230,0421,CONTRACT SERVICES,140000.0,,not explained,31,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,expense,A,1440,0210,ENGINEER.OFFICE FURNITURE,1000.0,14000.0,the other book has our amount in another column,45,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,expense,A,1460,0424,LEASE-RECORD STORAG,19800.0,,our amount is printed more than once on its row,46,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,expense,A,1622,0410,SUPPLIES,1300.0,,our amount is printed more than once on its row,60,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,expense,A,3120,0222,POLICE PATROL CARS,142000.0,,our amount is printed more than once on its row,75,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,expense,A,3120,0260,UNIFORM ACCESSORIES,2900.0,2300.0,the other book has our amount in another column,75,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,expense,A,3120,0407,AUTOMOTIVE REPAIRS,25000.0,690.54,the other book has our amount in another column,76,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,expense,A,3310,0410,SUPPLIES,10000.0,40000.0,the other book has our amount in another column,78,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,expense,A,3310,0421,CONTRACT SERVICES,18000.0,27.0,the other book has our amount in another column,78,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,expense,A,3321,0421.0001,CALLE MULTIPACE METERS MONTHLY FEE,70000.0,76000.0,the other book has our amount in another column,80,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,expense,A,3410,0257,FIRE HOSE,10000.0,,our amount is printed more than once on its row,83,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,expense,A,3410,0450,CHIEF OPERATING EXP,21000.0,,our amount is printed more than once on its row,84,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,expense,A,3410,0420,BUILDING MAINTENANCE,21150.0,150.0,our amount is printed more than once on its row,84,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,expense,A,3620,0210,OFFICE FURNITURE,1500.0,,our amount is printed more than once on its row,86,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,expense,A,3620,0407,AUTOMOTIVE REPAIRS,1000.0,,our amount is printed more than once on its row,86,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,expense,A,4540,0421,CONTRACT SERVICES,130000.0,,our amount is printed more than once on its row,94,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,expense,A,7144,0403,PRINTING STATIONERY,2000.0,,our amount is printed more than once on its row,114,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,expense,A,7318,0130,SEASONAL SALARIES,19000.0,49000.0,the other book has our amount in another column,124,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,expense,A,8160,0250,UNIFORMS,10500.0,,our amount is printed more than once on its row,135,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,expense,A,9060,0804.0003,PAYMENTS IN- LIEU OF HEALTH INSURANCE,77000.0,77.0,the other book has our amount in another column,148,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,expense,A,9070,0807,DENTAL INSURANCE,110000.0,410000.0,the other book has our amount in another column,149,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,expense,A,9075,0808,OPTICAL INSURANCE,26000.0,26.0,the other book has our amount in another column,150,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,revenue,A,0170,1721,"RR""RESIDENT COMMUTER PERMITS- RESIDENT",200000.0,,our amount is printed more than once on its row,160,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,revenue,A,0170,1725,"ON""OVERNIGHTRESIDENT PARKING PERMITS",1600.0,,our amount is printed more than once on its row,160,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,revenue,A,0160,1603,VITAL STATISTICS FEES,10000.0,40000.0,the other book has our amount in another column,160,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,revenue,A,0170,1721,"RR""RESIDENT COMMUTER PERMITS- RESIDENT",200000.0,206000.0,the other book has our amount in another column,160,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,revenue,A,0170,1725,"ON""OVERNIGHTRESIDENT PARKING PERMITS",1600.0,4600.0,the other book has our amount in another column,160,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,revenue,A,0200,2001.0120,SOFTBALL SUMMER,31200.0,,our amount is printed more than once on its row,162,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,revenue,A,0200,2001.0160,CAMP OUT HARBOR ISLAND,1000.0,,our amount is printed more than once on its row,162,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,revenue,A,0200,2001.0110,SOCCER CLINIC,7000.0,7900.0,the other book has our amount in another column,162,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,revenue,A,0200,2001.0140,TURKEY TROT,35000.0,35200.0,the other book has our amount in another column,162,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,revenue,A,0200,2001.0142,TREE LIGHTING SOCIAL,600.0,500.0,the other book has our amount in another column,162,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,revenue,A,0220,2389,BUS SHELTERS,9700.0,,our amount is printed more than once on its row,164,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,revenue,A,0240,2410,RENTAL OF PROPERTY LAND,165000.0,,our amount is printed more than once on its row,164,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,revenue,A,0220,2388,SELECTIVE ENFORCEMENT,10900.0,9700.0,not explained,164,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,row,revenue,A,0300,3001,REVENUE SHARING,169000.0,,our amount is printed more than once on its row,166,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
+village-of-mamaroneck,2017-18,next,revenue,A,0265,2680,INSURANCE RECOVERIES,160000.0,460000.0,the other book has our amount in another column,166,village-of-mamaroneck_2017-18_adopted_756212a5.pdf
 village-of-mamaroneck,2018-19,row,expense,A,1440,0210,ENGINEER.OFFICE FURNITURE,1000.0,,our amount is printed more than once on its row,45,village-of-mamaroneck_2018-19_adopted_6ef2037c.pdf
 village-of-mamaroneck,2018-19,row,expense,A,3120,0260,UNIFORM ACCESSORIES,2900.0,,our amount is printed more than once on its row,79,village-of-mamaroneck_2018-19_adopted_6ef2037c.pdf
 village-of-mamaroneck,2018-19,row,expense,A,3120,0407,AUTOMOTIVE REPAIRS,25000.0,,our amount is printed more than once on its row,80,village-of-mamaroneck_2018-19_adopted_6ef2037c.pdf
@@ -3405,6 +3445,28 @@ village-of-sleepy-hollow,2015-16,next,expense,F,9901,900,Interfund Transfer,8821
 village-of-sleepy-hollow,2015-16,next,expense,G,8110,100,Personal Services,302372.0,308981.0,our amount is printed more than once on its row,53,village-of-sleepy-hollow_2015-16_adopted_a2116d65.pdf
 village-of-sleepy-hollow,2015-16,next,expense,G,9901,900,Interfund Transfer,45300.0,38692.0,our amount is printed more than once on its row,54,village-of-sleepy-hollow_2015-16_adopted_a2116d65.pdf
 village-of-sleepy-hollow,2016-17,next,expense,A,1210,100,Personal Services,12000.0,15000.0,the other book has our amount in another column,11,village-of-sleepy-hollow_2016-17_adopted_d3751b95.pdf
+village-of-tarrytown,2017-18,next,expense,A,5110,404,Telephone,900.0,107.0,not explained,22,village-of-tarrytown_2017-18_adopted_ef391fbb.pdf
+village-of-tarrytown,2017-18,next,expense,A,9060,800,Hospital/Medical Insurance,2696192.0,192.0,not explained,31,village-of-tarrytown_2017-18_adopted_ef391fbb.pdf
+village-of-tarrytown,2018-19,next,expense,L,1910,450,Insurance,51214.0,50210.0,not explained,30,village-of-tarrytown_2018-19_adopted_6750a9d3.pdf
+village-of-tarrytown,2018-19,next,revenue,G,2120,,Sewer fees,195053.0,185311.0,not explained,48,village-of-tarrytown_2018-19_adopted_6750a9d3.pdf
+village-of-tarrytown,2019-20,next,expense,A,1230,150,Admin.Asst. p/t,33448.0,88448.0,not explained,9,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,A,3310,420,Contractual,3000.0,8000.0,our amount is printed more than once on its row,16,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,A,5110,101,Personal Services,827253.0,827258.0,not explained,19,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,A,5110,409.1,Small tools,3000.0,8000.0,our amount is printed more than once on its row,19,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,A,7140,125,Park Personal Services,18350.0,18850.0,our amount is printed more than once on its row,22,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,A,7140,410,Building Maintenance,13500.0,18500.0,not explained,22,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,A,7141,101,Personal Services,334912.0,884912.0,not explained,23,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,A,7141,450,Misc. Other,2000.0,1000.0,not explained,23,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,A,7241,101,Personal Services,23537.0,2910.0,not explained,24,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,A,9010,451,State Retirement,530946.0,580946.0,not explained,29,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,A,9060,800,Hospital/Medical Insurance,3097456.0,8097456.0,not explained,29,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,F,8310,101,Personal Services,337786.0,837786.0,not explained,34,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,F,8320,103,Overtime,3500.0,8500.0,our amount is printed more than once on its row,35,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,F,8330,101,Personal Services,103960.0,108960.0,not explained,36,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,F,8340,103,Overtime,23000.0,28000.0,not explained,36,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,F,9040,800,Workers Compensation,37078.0,87078.0,our amount is printed more than once on its row,37,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,expense,G,9060,800,Health Insurance,13515.0,18515.0,our amount is printed more than once on its row,38,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
+village-of-tarrytown,2019-20,next,revenue,G,2120,,Sewer fees,196302.0,185311.0,not explained,49,village-of-tarrytown_2019-20_adopted_2ec408b9.pdf
 village-of-tarrytown,2022-23,next,expense,A,1420,450,Misc. Other,2000.0,1500.0,our amount is printed more than once on its row,48,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
 village-of-tarrytown,2022-23,next,revenue,A,3005,,Mortgage Tax,250000.0,175000.0,"our book is not a scan, so the budget was probably changed later",117,village-of-tarrytown_2022-23_adopted_ab7dbdf8.pdf
 village-of-tarrytown,2023-24,next,revenue,F,2770,,Unclassified,500.0,0.0,our amount is printed more than once on its row,106,village-of-tarrytown_2023-24_adopted_cb4e9283.pdf

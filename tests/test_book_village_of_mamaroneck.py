@@ -167,3 +167,18 @@ def test_funds_listed_by_group_start_their_departments_over():
     order = "9710.0600", "9730.0600", "9710.0700", "9730.0700"
     assert misread(*order) == [] and misread(*order, by_group=False) == ["9730", "9710"]
     assert misread("8120.0410", "8720.0411", "8120.0421") == ["8720"]
+
+
+def misread(text, *rows):
+    """The book with the adopted amount of $1,000 read as something else, in the first page's rows with these words."""
+    return {**BOOK, 1: [[*r[:-2], (*r[-2][:2], text), r[-1]] if {w[2] for w in r} & set(rows) and len(r) > 8 else r for r in BOOK[1]]}
+
+
+def test_the_tentative_budget_is_a_choice_where_the_change_belongs_to_it():
+    best = mamaroneck.settle(misread("7,300.00", "A.1010.0120"), {}, "2025-26", {})[2]
+    assert not best.faults() and best.budget.lines[0].amount == 1000
+
+
+def test_the_total_of_a_single_account_can_be_misread_like_the_account():
+    best = mamaroneck.settle(misread("7,300.00", "A.1010.0120", "PERSONAL"), {}, "2025-26", {})[2]
+    assert not best.faults() and best.budget.lines[0].amount == 1000

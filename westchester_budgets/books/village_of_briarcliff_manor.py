@@ -1,9 +1,9 @@
-"""Briarcliff Manor's books of 2020-21 to 2022-23, printed by its accounting software. The shared reader has the others.
+"""Briarcliff Manor's books of 2017-18 and 2020-21 to 2022-23, printed by its accounting software. The shared reader has the others.
 
 The accounts of an office add up to its "TOTAL ORG", those to the total of a department, and those to the total
 of the fund. The software adds amounts with cents and prints whole dollars, so the difference grows with the
-number of lines. Every total is therefore compared with the totals right below it. An office whose own lines
-do not add up is reported, and no larger total makes up for it.
+number of lines. Every total is therefore compared with the totals right below it. The lines of an office can
+miss its total by half a dollar each. An office that is further off is reported, and no larger total makes up for it.
 """
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ import pymupdf
 
 from ..municipal_pdf import ROUNDING, Line, MunicipalBudget, Total, page_rows, parse_amount
 
-YEARS = ("2020-21", "2021-22", "2022-23")
+YEARS = ("2017-18", "2020-21", "2021-22", "2022-23")
 TITLE = "CURRENT YEAR / NEXT YEAR BUDGET COMPARISON REPORT"
 FUND = re.compile(r"^FUND (?P<code>[A-Z]) - (?P<name>.+)$")
 ACCOUNT = re.compile(r"^(?P<fund>[A-Z])(?P<function>\d{4}) (?P<object>\d{3,4})\b ?(?P<name>.*)$")
@@ -66,7 +66,8 @@ def read_pages(pages, year: str, plain=()) -> MunicipalBudget:
         """Compares a total with the items right below it."""
         budget.totals.append(total)
         below = [x for _, group in items for x in group]
-        total.matches = bool(items) and abs(total.amount - sum(value for value, _ in items)) <= ROUNDING
+        rounded = sum(value != 0 for value, _ in items) if total.label.startswith("TOTAL ORG") else 0
+        total.matches = bool(items) and abs(total.amount - sum(value for value, _ in items)) <= max(ROUNDING, Decimal(rounded) / 2)
         if total.matches:
             total.lines = [x for x in below if id(x) not in failed]
             total.off_by = total.amount - sum(x.amount for x in below)

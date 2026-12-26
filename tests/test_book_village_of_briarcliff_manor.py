@@ -75,3 +75,11 @@ def test_savings_are_added_only_where_they_are_what_revenue_is_short_by():
 
 def test_leaves_other_years_to_the_shared_reader():
     assert briarcliff.read("not opened.pdf", "2023-24") is None
+
+
+def test_the_lines_of_an_office_can_miss_its_total_by_half_a_dollar_each():
+    lines = lambda n: [row(f"A1010 {100 + i} Item", "10") for i in range(n)]  # noqa: E731
+    total = [row("TOTAL ORG A1010", "63"), row("TOTAL FUND A", "63")]
+    assert not briarcliff.read_pages([page(*lines(6), *total)], "2021-22").problems()
+    five = [*lines(5), row("A1010 200 None", "0")]
+    assert briarcliff.read_pages([page(*five, row("TOTAL ORG A1010", "53"), row("TOTAL FUND A", "53"))], "2021-22").problems()

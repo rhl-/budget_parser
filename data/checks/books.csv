@@ -57,6 +57,9 @@ city-of-white-plains,2023-24,283,62,0,62,0
 city-of-white-plains,2024-25,412,0,125,125,9
 city-of-white-plains,2025-26,411,0,142,142,3
 city-of-white-plains,2026-27,414,0,0,0,0
+county-of-westchester,2014,61,23,0,23,0
+county-of-westchester,2015,64,60,61,64,0
+county-of-westchester,2016,64,63,0,63,0
 county-of-westchester,2025,62,35,0,35,0
 county-of-westchester,2026,62,61,60,62,0
 county-of-westchester,2027,63,60,0,60,0
@@ -218,7 +221,9 @@ town-of-yorktown,2027,1061,1014,0,1014,0
 tuckahoe-union-free-school-district,2024-25,177,0,0,0,0
 union-free-school-district-of-the-tarrytowns,2025-26,55,0,0,0,0
 union-free-school-district-of-the-tarrytowns,2026-27,581,0,0,0,0
-village-of-briarcliff-manor,2019-20,689,0,0,0,0
+village-of-briarcliff-manor,2017-18,876,0,0,0,0
+village-of-briarcliff-manor,2019-20,689,0,687,687,1
+village-of-briarcliff-manor,2020-21,843,0,740,740,0
 village-of-briarcliff-manor,2021-22,838,0,741,741,0
 village-of-briarcliff-manor,2022-23,862,0,756,756,0
 village-of-briarcliff-manor,2023-24,759,0,759,759,0
@@ -266,6 +271,7 @@ village-of-larchmont,2023-24,471,0,462,462,0
 village-of-larchmont,2024-25,466,0,453,453,0
 village-of-larchmont,2025-26,459,0,448,448,2
 village-of-larchmont,2026-27,444,0,0,0,0
+village-of-mamaroneck,2017-18,560,458,451,522,9
 village-of-mamaroneck,2018-19,566,433,78,461,15
 village-of-mamaroneck,2019-20,272,198,75,204,9
 village-of-mamaroneck,2020-21,613,359,544,567,9
@@ -389,6 +395,9 @@ village-of-sleepy-hollow,2022-23,207,0,203,203,0
 village-of-sleepy-hollow,2023-24,208,0,0,0,0
 village-of-sleepy-hollow,2024-25,208,0,0,0,0
 village-of-sleepy-hollow,2025-26,209,0,0,0,0
+village-of-tarrytown,2017-18,376,0,342,342,2
+village-of-tarrytown,2018-19,388,0,369,369,2
+village-of-tarrytown,2019-20,396,0,340,340,18
 village-of-tarrytown,2020-21,406,0,0,0,0
 village-of-tarrytown,2022-23,423,0,399,399,2
 village-of-tarrytown,2023-24,438,0,408,408,1

@@ -133,3 +133,34 @@ def test_two_choices_that_come_to_the_total_are_no_proof():
 
 def test_digits_that_look_alike_can_each_be_right_in_another_reading():
     assert 134832 in tarrytown.mixtures([184832, 134882]) and tarrytown.mixtures([134832, 124832]) == []
+
+
+def test_one_digit_of_a_scanned_total_is_put_right_by_the_change_beside_it():
+    def total(*amounts):
+        return tarrytown.by_change(row("Total General Fund", *amounts), tarrytown.parse_amount(amounts[1]))
+
+    assert total("23,000,000", "24,900,000", "1,500,000") == 24500000
+    assert total("23,000,000", "24,500,000", "1,500,000") == 24500000
+    assert total("23,000,000", "29,900,000", "1,500,000") == 29900000  # two digits are off, so it proves nothing
+
+
+def test_property_tax_comes_from_the_levy_summary_where_the_revenue_has_none():
+    def levy(*amounts):
+        edges = (200, 270, 340, 410)
+        return (9, [row("Levy Summary"), [*row("General Fund"), *((e - 40, e, a) for e, a in zip(edges, amounts))]])
+
+    revenue = (REVENUE[0], row("1001 Real Property Taxes", "1", "1", "0"), REVENUE[2], row("Total General Fund Revenues", "2", "2", "1,000"))
+    def tax(*amounts):
+        budget = tarrytown.read_sheets([*book(revenue=revenue), levy(*amounts)], "2023-24")
+        return next(int(x.amount) for x in budget.lines if x.function == "1001"), budget.remarks
+
+    amount, remarks = tax("1,000", "0", "35,000", "34,000")
+    assert amount == 34000 and "levy summary on page 9" in remarks[0]
+    assert tax("900", "0", "35,000", "34,100")[0] == 0  # its other revenue is not what the list comes to
+
+
+def test_letters_for_a_number_need_the_name_beside_them():
+    names = tarrytown.Known([Line(1, "A", "1410", "447", "Training", tarrytown.parse_amount("1"), "", "expense")])
+    assert names.account("A", "1410", "AAT", "Training", False) == ("A", "1410", "447")
+    assert names.account("A", "1410", "AAT", "Travel", False) is None
+    assert names.account("A", "1410", "THE", "Training", False) is None

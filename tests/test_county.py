@@ -48,4 +48,9 @@ def test_the_published_county_budget_balances(path):
     with path.open() as handle:
         rows = list(csv.DictReader(handle))
     spent, raised = (sum(float(r["amount"]) for r in rows if r["side"] == s) for s in ("expense", "revenue"))
-    assert spent == pytest.approx(raised, abs=2) and spent > 2e9
+    assert spent == pytest.approx(raised, abs=2) and spent > 1.7e9
+
+
+def test_the_year_before_is_left_out_where_the_book_does_not_print_its_revenue(tmp_path):
+    expenses = [(name, *cells[:1], "999", *cells[2:]) if name == "Health (27)" else (name, *cells) for name, *cells in EXPENSES]
+    assert len(county_pdf.read(book(tmp_path / "a.pdf", expenses), "2026")) == 1

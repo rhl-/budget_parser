@@ -66,3 +66,13 @@ revenue,WCHCC Rent,"Fines, interest, rent and other"
 revenue,Interest on Investments,"Fines, interest, rent and other"
 revenue,Tobacco Settlement Payment,"Fines, interest, rent and other"
 revenue,Miscellaneous,"Fines, interest, rent and other"
+expense,Office for the Disabled,General government
+expense,Insurance,Other shared costs
+revenue,Sales Tax,Sales and use taxes
+revenue,Hotel Tax,Sales and use taxes
+revenue,Auto Use Tax,Other taxes
+revenue,Mortgage Tax,Other taxes
+revenue,Indirect Costs,Transfers from other funds
+revenue,Inter-Fund Interest,Transfers from other funds
+revenue,Bond Proceeds,Borrowing
+revenue,Use / (Deposit) of General Fund Balance,Savings from earlier years

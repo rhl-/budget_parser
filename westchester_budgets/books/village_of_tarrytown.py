@@ -37,7 +37,7 @@ SOURCE = re.compile(r"(\d),?(\d{3})(?:[.-](\d{1,2}))?")  # one is printed as 2,4
 YEARS = re.compile(r"[\d§$]{4}-[\d§$]{2,4}")  # 2021-2022 and 2021-22; a digit of a scan can be misread
 FOOT = re.compile(r"(Page )?\d{1,3}|(Page \d+ )?(Expenditure|Estimated Revenue|Revenue) (Detail|Summary)", re.I)
 ABOVE = re.compile(r"Total\b[^\d]*:? \$[\d,]+$")  # what a department comes to, printed in the title of each of its pages
-SUBTOTAL = re.compile(r"(sub-?)?tota[li1]\b|use of various fund balances", re.I)
+SUBTOTAL = re.compile(r"(sub-?)?tota(?:[li1]\b|[)\]!](?= [A-Z]))|use of various fund balances", re.I)
 
 
 def read(path, year: str, scan=None) -> MunicipalBudget | None:
@@ -160,6 +160,23 @@ def levy_summary(pages) -> list[tuple[int, str, dict]]:
 # The village's worksheets
 
 
+def add_levy(budget: MunicipalBudget, pages) -> None:
+    """Some books print no amount for the property tax among the revenue, and only their levy summary has it."""
+    for number, rows in pages:
+        if not rows or not re.match("levy summary", _text(rows[0]), re.I):
+            continue
+        for row in rows:
+            amounts = [a for w in row if (a := parse_amount(w[2])) is not None]
+            fund = (m := FUND_HEADING.match(_text(row))) and FUNDS[m[1].lower()]
+            if not fund or len(amounts) != 4 or not amounts[3] or amounts[0] + amounts[1] + amounts[3] != amounts[2]:
+                continue
+            listed = [x for x in budget.lines if (x.fund, x.side) == (fund, "revenue")]
+            tax = [x for x in listed if x.function == "1001"]
+            if len(tax) == 1 and not tax[0].amount and sum(x.amount for x in listed) == amounts[0] + amounts[1]:
+                budget.remarks.append(f"the list of revenue on page {tax[0].page} has no amount for property taxes; the ${amounts[3]:,} is from the levy summary on page {number}")
+                tax[0].amount, tax[0].page = amounts[3], number
+
+
 def sheet_columns(rows: list[list[tuple]], year: str) -> list[tuple[float, float]] | None:
     """Where the three columns of a page stand, by their years. The last must be the budget year."""
     for row in rows[:14]:
@@ -186,6 +203,19 @@ def _cells(row: list[tuple], columns: list[tuple[float, float]]) -> tuple[list, 
     return cells, words
 
 
+def by_change(row: list[tuple], amount: Decimal) -> Decimal:
+    """The total of a fund in a scanned summary, with one digit put right if the total of the year before and the change printed beside it call for it."""
+    amounts = [a for w in row if (a := parse_amount(w[2])) is not None]
+    i = amounts.index(amount) if amount in amounts else 0
+    if not 0 < i < len(amounts) - 1 or abs((due := amounts[i - 1] + amounts[i + 1]) - amount) <= ROUNDING:
+        return amount
+    digits = str(int(amount))
+    fits = {fixed for n in range(len(digits)) for d in "0123456789" if abs((fixed := Decimal(digits[:n] + d + digits[n + 1:])) - due) <= ROUNDING}
+    # The last digit can be off by the rounding. Of the readings that fit, the one that keeps it is meant.
+    kept = [a for a in fits if str(a)[-1] == digits[-1]]
+    return kept[0] if len(kept) == 1 else amount
+
+
 class Sheets:
     """The tables, read row by row. An account can stand above its amounts, and an amount below the others of its row."""
 
@@ -200,6 +230,7 @@ class Sheets:
         self.above = None  # the last row, as (account or None for a total, name, its three cells)
         self.parts: dict[tuple, list] = {}
         self.stated: dict = {}
+        self.mended: dict = {}  # the same totals, as the change printed beside them has them
         self.at = 0
 
     def page(self, number: int, rows, columns) -> None:
@@ -222,14 +253,15 @@ class Sheets:
             cells, words = _cells(row, columns)
             name = _text(words)
             if (m := re.search(r"total (\w+) fund", name, re.I)) and cells[self.column] is not None and m[1].lower() in FUNDS:
-                self.stated[FUNDS[m[1].lower()]] = cells[self.column]
+                self.stated[fund := FUNDS[m[1].lower()]] = cells[self.column]
+                self.mended[fund] = by_change(row, cells[self.column]) if self.known else cells[self.column]
                 self.at = self.at or number
             elif (m := re.match(r"(\d),?(\d{3}) (.+)", name)) and cells[self.column] is not None:
                 self.budget.names.setdefault(m[1] + m[2], m[3])
 
     def code(self, words: list[tuple]) -> tuple[tuple, str] | None:
         """The account a row starts with, as (fund, function, object), and the name after it."""
-        text = _text(words)
+        text = re.sub(r"^[afgl](?=[-.]\d{4}\.)", lambda m: m[0].upper(), _text(words))  # an account can be printed with a small letter
         if self.known:
             text = re.sub(r"(?<=\d)[({[](?=[A-Z])", " ", text)  # what is left of a zero before the name
         first, _, name = text.partition(" ")
@@ -318,6 +350,9 @@ class Sheets:
             if t.matches and t.lines and not taken & {id(x) for x in t.lines}:
                 taken |= {id(x) for x in t.lines}
                 self.parts.setdefault((t.lines[0].fund, t.lines[0].side), []).append(t.amount)
+        for fund, amount in self.mended.items():
+            if abs(amount - sum(x.amount for x in budget.lines if (x.fund, x.side) == (fund, "expense"))) <= ROUNDING:
+                self.stated[fund] = amount
         stated = [(self.at, "Expenditure summary", self.stated)] if self.stated else []
         if summary := budget_summary(pages):
             stated.append(summary)
@@ -325,6 +360,7 @@ class Sheets:
         if later and stated:
             budget.scanned = bool(self.known)
             take_changes(budget, later, {fund: amount for *_, amounts in reversed(stated) for fund, amount in amounts.items()}, others, budget.scanned)
+        add_levy(budget, pages)
         return finish(budget, self.parts, stated)
 
 
@@ -451,6 +487,7 @@ def read_sheets(pages, year: str, column: int = 2, later: MunicipalBudget | None
 
 
 EXCHANGED = "taken from the next book: page "
+DRAWN_ALIKE = str.maketrans("AT", "47")
 LOOKALIKES = str.maketrans("iIlLoOQsSBzZ§$", "11110005582255")
 
 
@@ -468,6 +505,9 @@ class Known:
 
     def account(self, fund: str, function: str, first: str, name: str, revenue: bool) -> tuple[str, str, str] | None:
         side = "revenue" if revenue else "expense"
+        if not revenue and re.fullmatch(r"[A-Z]{3}", first):  # 447 read as AAT: then only the name printed beside it can tell
+            named = [a for a, known in self.names.items() if a[:3] == (fund, side, function) and known and name.startswith(known)]
+            return (fund, function, named[0][3]) if len(named) == 1 and first.translate(DRAWN_ALIKE) == named[0][3] else None
         if not re.search(r"\d", first) or len(first) > 14 or parse_amount(first) is not None and "," in first and not revenue:
             return None
         mine = [a for a in self.names if a[1] == side]

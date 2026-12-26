@@ -1,0 +1,997 @@
+side,fund,function,object,department,description,amount,page,file
+expense,A,1010,103,Board of Trustees,Personal Services: Part-time,8000.0,37,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,420,Board of Trustees,General Supplies,500.0,37,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,430,Board of Trustees,Stationery And Printing,0.0,37,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,432,Board of Trustees,Village Newsletter,2500.0,37,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,433,Board of Trustees,Cable Broadcasting,360.0,37,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,434,Board of Trustees,Village Web Site,3100.0,37,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,446,Board of Trustees,General Postage,2000.0,37,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,449,Board of Trustees,Wireless Telephone-ipads,2879.0,37,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,460,Board of Trustees,Contractual Services,14000.0,38,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,460,Board of Trustees,DOT DOT Grant Contractual,0.0,38,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,475,Board of Trustees,Meals - Board of Trustees,720.0,38,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,840,Board of Trustees,Retirement & Pension,812.0,38,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,850,Board of Trustees,Social Security -BOT Sec.,612.0,38,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1010,890,Board of Trustees,Workers Compensation,15.0,38,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,101,Village Justice,Personal Services: Full-time,131203.0,38,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,103,Village Justice,Personal Services: Part-time,27918.0,39,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,106,Village Justice,Personal Services: Longevity,800.0,39,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,407,Village Justice,Software Maintenance & Support,1486.0,39,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,428,Village Justice,Office Supplies,700.0,39,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,430,Village Justice,Stationery And Printing,450.0,39,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,446,Village Justice,General Postage,500.0,39,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,450,Village Justice,Telephone,959.0,39,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,460,Village Justice,Contractual Services,11500.0,40,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,468,Village Justice,Dues & Subscriptions,330.0,40,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,476,Village Justice,Travel/Mileage Reimbursement,20.0,40,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,477,Village Justice,Professional Development,500.0,40,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,480,Village Justice,Books & Software,260.0,40,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,805,Village Justice,Medicare Reimbursement,0.0,40,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,810,Village Justice,Optical Insurance,340.0,40,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,815,Village Justice,Dental Insurance,3500.0,41,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,820,Village Justice,Hospital Insurance,27628.0,41,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,825,Village Justice,Hospital Insurance - Retirees,0.0,41,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,840,Village Justice,Retirement & Pension,13405.0,41,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,850,Village Justice,Social Security,7031.0,41,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,890,Village Justice,Workers Compensation,224.0,41,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1110,895,Village Justice,Employee Assistance Program,52.0,41,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,101,Executive,Personal Services: Full-time,96944.0,41,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,103,Executive,Personal Services: Part-time,0.0,42,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,106,Executive,Personal Services: Longevity,280.0,42,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,114,Executive,Personal Services: Auto Allwnc,3840.0,42,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,428,Executive,Office Supplies,1000.0,42,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,430,Executive,Stationery And Printing,0.0,42,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,446,Executive,General Postage,60.0,42,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,449,Executive,Wireless Telephone,760.0,42,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,450,Executive,Telephone,420.0,42,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,454,Executive,Telephone Repairs,0.0,42,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,460,Executive,Contractual Services,1000.0,42,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,463,Executive,Contractual Serv-Housing Cncl,1650.0,43,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,468,Executive,Dues & Subscriptions,620.0,43,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,475,Executive,Meals,725.0,43,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,476,Executive,Travel/Mileage Reimbursement,0.0,43,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,805,Executive,Medicare Reimbursement,881.0,43,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,810,Executive,Optical Insurance,236.0,43,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,815,Executive,Dental Insurance,350.0,43,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,820,Executive,Hospital Insurance,8505.0,44,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,825,Executive,Hospital Insurance - Retirees,3883.0,44,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,830,Executive,Life Insurance,5670.0,44,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,840,Executive,Retirement & Pension,15650.0,44,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,850,Executive,Social Security,5692.0,44,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,890,Executive,Workers Compensation,13280.0,44,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,891,Executive,WorkersCompAssessment,15000.0,44,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1230,895,Executive,Employee Assistance Program,34.0,44,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1420,460,Law,Legal Services,152000.0,45,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1460,460,Records Management,Contractual Services,3708.0,45,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1680,203,Central Data Processing,Office Equipment Purchase,6000.0,45,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1680,408,Central Data Processing,Software Purchase,4000.0,45,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1680,436,Central Data Processing,Computer Connectivity,1140.0,45,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1680,460,Central Data Processing,Contractual Services,28956.0,45,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1910,426,Unallocated Insurance,Unallocated Insurance,242000.0,46,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1920,468,Municipal Assoc. Dues,Municipal Assoc. Dues,5535.0,46,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1964,423,Refund Of Real Property Tax,Refund Of Real Property Tax,100000.0,46,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1989,425,Insurance Recovery Expense,Insurance Recovery Expense,6000.0,46,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1989,425,Insurance Recovery Expense,LwPrk Insurance Expense-Law Park,0.0,47,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1990,499,Contingent Account,Contingent Account,181728.0,47,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8010,103,Zoning Board of Appeals,Personal Services: Part-time,2000.0,47,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8010,460,Zoning Board of Appeals,Contractual Services,250.0,47,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8010,840,Zoning Board of Appeals,Retirement & Pension,243.0,47,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8010,850,Zoning Board of Appeals,Social Security,152.0,47,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8010,890,Zoning Board of Appeals,Workers Compensation,6.0,48,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8020,103,Planning Board,Personal Services: Part-time,5000.0,48,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8020,840,Planning Board,Retirement & Pension,609.0,48,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8020,850,Planning Board,Social Security,350.0,48,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8020,890,Planning Board,Workers Compensation,14.0,48,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1320,460,Auditor,Audit Service,28225.0,49,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,101,Village Treasurer,Personal Services: Full-time,137965.0,49,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,103,Village Treasurer,Personal Services: Part-time,22500.0,49,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,106,Village Treasurer,Personal Services: Longevity,800.0,49,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,115,Village Treasurer,Personal Services: Cell Phone,650.0,49,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,213,Village Treasurer,Office Equipment Maintenance,675.0,49,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,400,Village Treasurer,Other-Fees Health PCORI,500.0,50,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,407,Village Treasurer,Software Maintenance & Support,32315.0,50,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,428,Village Treasurer,Office Supplies,2500.0,50,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,430,Village Treasurer,Stationery And Printing,2000.0,50,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,446,Village Treasurer,General Postage,3000.0,50,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,449,Village Treasurer,Wireless Telephone,660.0,50,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,450,Village Treasurer,Telephone,840.0,50,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,460,Village Treasurer,Contractual Services,3000.0,51,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,468,Village Treasurer,Dues & Subscriptions,225.0,51,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,476,Village Treasurer,Travel/Mileage Reimbursement,100.0,51,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,477,Village Treasurer,Professional Development,1175.0,51,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,805,Village Treasurer,Medicare Reimbursement,907.0,51,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,810,Village Treasurer,Optical Insurance,700.0,51,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,815,Village Treasurer,Dental Insurance,3500.0,51,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,816,Village Treasurer,Ortho -Dental,1000.0,51,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,820,Village Treasurer,Hospital Insurance,38892.0,52,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,825,Village Treasurer,Hospital Insurance - Retirees,17157.0,52,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,840,Village Treasurer,Retirement & Pension,25948.0,52,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,850,Village Treasurer,Social Security,12405.0,52,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,890,Village Treasurer,Workers Compensation,300.0,52,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1325,895,Village Treasurer,Employee Assistance Program,68.0,52,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1380,497,Fiscal Agent Fees,Bond And Note Costs,3000.0,52,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1980,498,MTA Tax Expense,Emergency Expenses-MTA Tax,20500.0,53,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,9730,720,Bond Anticipation Notes-IntExp,BAN Interest Exp,7800.0,53,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,9901,910,Interfund Transfers,Transfer To Capital Fund,0.0,53,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,9901,911,Interfund Transfers,Transfer to Capital-BAN Princ.,0.0,53,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,9901,930,Interfund Transfers,Transfer To Public Library,641433.0,53,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,9901,940,Interfund Transfers,Transfer To Debt Service Fund,2190541.0,53,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,101,Police Department,Personal Services: Full-time,2329167.0,55,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,102,Police Department,Personal Services: Overtime,200000.0,55,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,103,Police Department,Personal Services: Part-time,5775.0,56,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,104,Police Department,Personal Services: Holiday Pay,114398.0,56,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,106,Police Department,Personal Services: Longevity,16804.0,56,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,107,Police Department,Personal Services: Vacation,21495.0,57,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,109,Police Department,Personal Services: Training,5000.0,57,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,110,Police Department,Personal Services: Sick/Retir,0.0,57,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,112,Police Department,PO 1 OT Off Duty Employment,10000.0,57,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,112,Police Department,LwPrk PO 1 OT Off Duty Employment,0.0,57,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,113,Police Department,PBA Uniform & Cleaning Payout,25200.0,57,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,201,Police Department,Equipment,7000.0,57,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,201,Police Department,14-15 Monitor/Tasers,0.0,57,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,202,Police Department,Radio Equipment Purchase,2000.0,58,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,203,Police Department,Office Equipment Purchase,7000.0,58,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,204,Police Department,Office Furniture Purchase,1000.0,58,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,205,Police Department,Vehicle -Leased,58700.0,58,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,211,Police Department,Gen Repair And Maintenance,500.0,58,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,212,Police Department,Radio Equipment Repair & Maint,4000.0,58,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,218,Police Department,Light Equipment Repair & Maint,1725.0,58,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,222,Police Department,Veh Repair & Maint -Police,13000.0,59,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,231,Police Department,Office Equipment - Leased,14916.0,59,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,250,Police Department,Vests/New Officer Uniform,4000.0,59,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,404,Police Department,"Transportation,Tow+ImpoundServ",150.0,59,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,407,Police Department,Software Maintenance & Support,51666.0,59,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,408,Police Department,Software Purchase,3000.0,60,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,419,Police Department,Gasoline - Unleaded,30600.0,60,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,420,Police Department,Materials & Supplies,3500.0,60,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,428,Police Department,Office Supplies,2500.0,60,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,430,Police Department,Stationery And Printing,350.0,60,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,436,Police Department,Computer Connectivity,4300.0,60,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,446,Police Department,General Postage,1250.0,60,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,449,Police Department,Wireless Telephone,3600.0,60,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,450,Police Department,Telephone,6056.0,61,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,454,Police Department,Telephone Repairs,0.0,61,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,460,Police Department,Contractual Services,11820.0,61,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,468,Police Department,Dues & Subscriptions,750.0,61,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,475,Police Department,Prisoner Meals,50.0,61,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,476,Police Department,Travel/Mileage Reimbursement,0.0,61,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,477,Police Department,Professional Development,4000.0,61,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,478,Police Department,Education Reimbursement,4000.0,62,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,487,Police Department,Physicals,10000.0,62,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,487,Police Department,207C 207C Costs,0.0,62,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,491,Police Department,Police Dept. Drug Screening,350.0,62,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,492,Police Department,Pre-Employ.Investigations,225.0,62,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,494,Police Department,Training Expenses,3000.0,62,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,805,Police Department,Medicare Reimbursement,25176.0,63,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,810,Police Department,Optical Insurance,5000.0,63,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,815,Police Department,Dental Insurance,17000.0,63,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,816,Police Department,Ortho -Dental,1000.0,63,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,820,Police Department,Hospital Insurance,487739.0,64,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,825,Police Department,Hospital Insurance - Retirees,356392.0,65,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,830,Police Department,Life Insurance,5453.0,66,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,840,Police Department,Retirement & Pension,645514.0,66,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,850,Police Department,Social Security,181470.0,66,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,850,Police Department,LwPrk Social Security-Pavilion Fire,0.0,66,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,890,Police Department,Workers Compensation,40638.0,66,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3120,895,Police Department,Employee Assistance Program,945.0,66,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3510,461,Control of Animals,Contractual Services - SPCA,7100.0,66,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,103,Fire Protection,Personal Services: Part-time,19818.0,68,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,201,Fire Protection,Equipment,32500.0,68,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,201,Fire Protection,14-15 Fire Hose,0.0,68,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,201,Fire Protection,4389 Firefighters Fed Grant Equip,0.0,68,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,202,Fire Protection,Radio Equipment Purchase,16000.0,69,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,203,Fire Protection,Office Equipment Purchase,500.0,69,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,204,Fire Protection,Office Furniture Purchase,1000.0,69,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,210,Fire Protection,Vehicle Purchase-FireTruck Add,0.0,69,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,211,Fire Protection,Gen Repair And Maintenance,6500.0,69,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,212,Fire Protection,Radio Equipment Repair & Maint,2500.0,69,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,218,Fire Protection,Light Equipment Repair & Maint,6500.0,70,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,219,Fire Protection,Heavy Equip/Veh Repair & Maint,2000.0,70,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,226,Fire Protection,Veh Repair & Maint -Fire & Amb,68500.0,70,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,241,Fire Protection,Scott Air Packs,14500.0,70,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,242,Fire Protection,Turnout Gear,13488.0,71,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,250,Fire Protection,Uniforms,3100.0,71,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,401,Fire Protection,Advertising,2500.0,71,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,407,Fire Protection,Software Maintenance & Support,8285.0,71,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,408,Fire Protection,Software Purchase,2300.0,71,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,418,Fire Protection,Fire & Ambulance Diesel,10000.0,71,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,419,Fire Protection,Gasoline - Unleaded,13000.0,72,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,420,Fire Protection,Materials & Supplies,5000.0,72,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,426,Fire Protection,Unallocated Insurance,24500.0,72,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,428,Fire Protection,Office Supplies,1000.0,72,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,430,Fire Protection,Stationery And Printing,1000.0,72,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,436,Fire Protection,Computer Connectivity -Cable,3000.0,72,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,438,Fire Protection,Building Maintenance,6000.0,73,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,439,Fire Protection,Building Improvements,6500.0,73,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,440,Fire Protection,Utilities-Electricity,23000.0,73,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,442,Fire Protection,Natural Gas -Utility,4600.0,73,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,446,Fire Protection,General Postage,200.0,73,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,449,Fire Protection,Wireless Telephone-Aircards,4800.0,74,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,450,Fire Protection,Telephone,4176.0,74,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,460,Fire Protection,Contractual Services,17700.0,74,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,464,Fire Protection,Fire Dept-35% TownFireProtServ,66150.0,74,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,468,Fire Protection,Dues & Subscriptions,820.0,74,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,469,Fire Protection,Inspection Dinner,6000.0,74,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,470,Fire Protection,Heating -1111 Fire House,10000.0,75,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,471,Fire Protection,Alarm Monitoring,690.0,75,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,477,Fire Protection,Professional Development,9500.0,75,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,480,Fire Protection,Books & Software,1000.0,75,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,485,Fire Protection,Vaccinations,2900.0,75,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,487,Fire Protection,Physicals,29000.0,75,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,495,Fire Protection,Public Education,900.0,75,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,845,Fire Protection,Service Awards Program,67000.0,76,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,850,Fire Protection,Social Security,1516.0,76,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3410,890,Fire Protection,Workers Compensation,40839.0,76,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,4540,201,Ambulance,Equipment,8400.0,76,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,4540,211,Ambulance,Gen Repair And Maintenance,2500.0,76,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,4540,212,Ambulance,Radio Equipment Repair & Maint,1000.0,77,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,4540,226,Ambulance,Veh Repair & Maint -Fire & Amb,5000.0,77,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,4540,250,Ambulance,Uniforms,750.0,77,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,4540,420,Ambulance,Materials & Supplies,3500.0,77,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,4540,430,Ambulance,Stationery And Printing,200.0,77,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,4540,449,Ambulance,Wireless Telephone,999.0,77,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,4540,460,Ambulance,Contractual Services-EMT's,68640.0,78,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,4540,462,Ambulance,Contractual Services - Fly Car,127500.0,78,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,4540,477,Ambulance,Professional Development,2900.0,78,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,4540,480,Ambulance,Books & Software,2150.0,78,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,101,Public Works Admin.,Personal Services: Full-time,234183.0,79,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,102,Public Works Admin.,Personal Services: Overtime,0.0,79,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,106,Public Works Admin.,Personal Services: Longevity,2589.0,79,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,111,Public Works Admin.,Personal Services: Diff GenFrm,4000.0,79,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,231,Public Works Admin.,Office Equipment - Leased,1848.0,79,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,428,Public Works Admin.,Office Supplies,1000.0,79,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,436,Public Works Admin.,Computer Connectivity,625.0,79,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,449,Public Works Admin.,Wireless Telephone,2160.0,80,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,450,Public Works Admin.,Telephone,3800.0,80,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,468,Public Works Admin.,Dues & Subscriptions,525.0,80,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,477,Public Works Admin.,Professional Development,600.0,80,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,491,Public Works Admin.,Drug Screening & IME's,1000.0,80,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,494,Public Works Admin.,Training Expenses,2000.0,80,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,805,Public Works Admin.,Medicare Reimbursement,2455.0,80,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,810,Public Works Admin.,Optical Insurance,500.0,80,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,815,Public Works Admin.,Dental Insurance,2500.0,81,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,820,Public Works Admin.,Hospital Insurance,56225.0,81,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,825,Public Works Admin.,Hospital Insurance - Retirees,12633.0,81,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,840,Public Works Admin.,Retirement & Pension,38072.0,81,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,850,Public Works Admin.,Social Security,18205.0,81,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,890,Public Works Admin.,Workers Compensation,2800.0,81,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1490,895,Public Works Admin.,Employee Assistance Program,133.0,81,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1620,102,Buildings,Personal Services: Overtime,0.0,82,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1620,211,Buildings,Gen Repair And Maintenance,14000.0,82,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1620,418,Buildings,Diesel-Generator,500.0,82,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1620,420,Buildings,Materials & Supplies,8000.0,82,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1620,439,Buildings,Building Improvements,16000.0,82,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1620,440,Buildings,Utilities-Electricity,20000.0,82,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1620,442,Buildings,Natural Gas -Utility-DPW Bldg,5000.0,82,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1620,460,Buildings,Contractual Services,29500.0,83,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1620,470,Buildings,Heating -Fuel Oil 1111Pleas,8000.0,83,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1620,850,Buildings,Social Security,0.0,83,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,101,Central Garage,Personal Services: Full-time,115498.0,83,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,102,Central Garage,Personal Services: Overtime,6000.0,83,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,106,Central Garage,Personal Services: Longevity,1640.0,83,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,201,Central Garage,Equipment,1500.0,83,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,218,Central Garage,Light Equipment Repair & Maint,10000.0,84,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,219,Central Garage,Heavy Equip/Veh Repair & Maint,51000.0,84,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,220,Central Garage,Vehicle Repair & Maint,23000.0,84,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,221,Central Garage,Veh Repair & Maint -Sanitation,45000.0,84,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,250,Central Garage,Uniforms,825.0,84,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,407,Central Garage,Software Maintenance & Support,5866.0,84,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,418,Central Garage,Diesel,60000.0,85,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,419,Central Garage,Gasoline - Unleaded,25000.0,85,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,420,Central Garage,Materials & Supplies,27000.0,85,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,476,Central Garage,Travel/Mileage Reimbursement,100.0,85,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,805,Central Garage,Medicare Reimbursement,944.0,85,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,810,Central Garage,Optical Insurance,500.0,85,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,815,Central Garage,Dental Insurance,2500.0,85,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,816,Central Garage,Ortho -Dental,0.0,85,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,820,Central Garage,Hospital Insurance,38920.0,86,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,825,Central Garage,Hospital Insurance - Retirees,18217.0,86,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,831,Central Garage,Disability Insurance,105.0,86,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,840,Central Garage,Retirement & Pension,15017.0,86,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,841,Central Garage,Retirement Incentive Program,0.0,86,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,850,Central Garage,Social Security,9152.0,86,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,890,Central Garage,Workers Compensation,5370.0,86,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1640,895,Central Garage,Employee Assistance Program,45.0,86,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,101,Street Maintenance,Personal Services: Full-time,515452.0,87,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,102,Street Maintenance,Personal Services: Overtime,20000.0,87,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,102,Street Maintenance,TrnSt Personal Services: Overtime,2600.0,87,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,105,Street Maintenance,Personal Services: Meal Allow,50.0,87,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,106,Street Maintenance,Personal Services: Longevity,8104.0,87,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,107,Street Maintenance,Personal Services: Vacation,0.0,87,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,108,Street Maintenance,Personal Services: Sick Bonus,1000.0,87,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,111,Street Maintenance,Personal Services: Differentl,1000.0,88,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,201,Street Maintenance,Equipment,3000.0,88,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,250,Street Maintenance,Uniforms,4400.0,88,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,420,Street Maintenance,Materials & Supplies,35000.0,88,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,457,Street Maintenance,Ranger Program,2500.0,88,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,460,Street Maintenance,Contractual Services,45000.0,88,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,476,Street Maintenance,Travel/Mileage Reimbursement,25.0,88,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,805,Street Maintenance,Medicare Reimbursement,5035.0,88,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,810,Street Maintenance,Optical Insurance,2000.0,89,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,815,Street Maintenance,Dental Insurance,10000.0,89,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,816,Street Maintenance,Ortho -Dental,1500.0,89,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,820,Street Maintenance,Hospital Insurance,178235.0,89,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,825,Street Maintenance,Hospital Insurance - Retirees,61774.0,89,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,831,Street Maintenance,Disability Insurance,200.0,89,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,840,Street Maintenance,Retirement & Pension,87578.0,89,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,850,Street Maintenance,Social Security,37267.0,90,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,850,Street Maintenance,TrnSt Social Security,145.0,90,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,890,Street Maintenance,Workers Compensation,68825.0,90,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5110,895,Street Maintenance,Employee Assistance Program,360.0,90,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5112,102,Road Construction,Paving OT,8000.0,90,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5112,460,Road Construction,Contractual Services,0.0,90,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5112,465,Road Construction,CHIPS Street Re-Paving,241404.0,90,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5112,840,Road Construction,Retirement & Pension,1047.0,90,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5112,850,Road Construction,Social Security,1050.0,91,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5142,102,Snow Removal,Personal Services: Overtime,75000.0,91,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5142,105,Snow Removal,Personal Services: Meal Allow,1000.0,91,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5142,111,Snow Removal,Personal Services Serv: Diff,250.0,91,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5142,201,Snow Removal,Equipment,20000.0,91,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5142,420,Snow Removal,Materials & Supplies,95000.0,91,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5142,840,Snow Removal,Retirement & Pension,11500.0,91,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5142,850,Snow Removal,Social Security,5355.0,92,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5142,890,Snow Removal,Workers Compensation,8211.0,92,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,101,Street Lighting,Personal Services: Full-time,74344.0,92,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,102,Street Lighting,Personal Services: Overtime,0.0,92,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,105,Street Lighting,Personal Services: Meal Allow,0.0,92,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,106,Street Lighting,Personal Services: Longevity,1566.0,92,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,111,Street Lighting,Personal Services: Differentl,0.0,92,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,250,Street Lighting,Uniforms,550.0,92,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,420,Street Lighting,Materials & Supplies,20000.0,93,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,440,Street Lighting,Utilities-Electricity,105000.0,93,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,460,Street Lighting,Contractual Service-PASNY Audt,0.0,93,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,805,Street Lighting,Medicare Reimbursement,1259.0,93,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,810,Street Lighting,Optical Insurance,300.0,93,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,815,Street Lighting,Dental Insurance,3500.0,93,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,820,Street Lighting,Hospital Insurance,25928.0,93,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,825,Street Lighting,Hospital Insurance - Retirees,0.0,93,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,831,Street Lighting,Disability Insurance,45.0,94,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,840,Street Lighting,Retirement & Pension,14500.0,94,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,850,Street Lighting,Social Security,5725.0,94,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,890,Street Lighting,Workers Compensation,10022.0,94,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,5182,895,Street Lighting,Employee Assistance Program,45.0,94,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,101,Recreation-Parks & Playgrounds,Personal Services: Full-time,224031.0,94,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,102,Recreation-Parks & Playgrounds,Personal Services: Overtime,4000.0,94,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,103,Recreation-Parks & Playgrounds,Personal Services: Part-time,18000.0,95,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,106,Recreation-Parks & Playgrounds,Personal Services: Longevity,3438.0,95,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,107,Recreation-Parks & Playgrounds,Personal Services: Vac Lieu,2500.0,95,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,111,Recreation-Parks & Playgrounds,Personal Services: Differentl,0.0,95,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,211,Recreation-Parks & Playgrounds,Gen Repair And Maintenance,21054.0,95,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,250,Recreation-Parks & Playgrounds,Uniforms,1750.0,95,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,420,Recreation-Parks & Playgrounds,Materials & Supplies,24500.0,95,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,440,Recreation-Parks & Playgrounds,Utilities-Electricity,2500.0,96,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,460,Recreation-Parks & Playgrounds,Contractual Services,45000.0,96,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,470,Recreation-Parks & Playgrounds,Heating -Propane,1000.0,96,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,477,Recreation-Parks & Playgrounds,Professional Development,0.0,96,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,810,Recreation-Parks & Playgrounds,Optical Insurance,850.0,96,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,815,Recreation-Parks & Playgrounds,Dental Insurance,500.0,96,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,820,Recreation-Parks & Playgrounds,Hospital Insurance,63189.0,97,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,831,Recreation-Parks & Playgrounds,Disability Insurance,135.0,97,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,840,Recreation-Parks & Playgrounds,Retirement & Pension,36885.0,97,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,850,Recreation-Parks & Playgrounds,Social Security,19658.0,97,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,890,Recreation-Parks & Playgrounds,Workers Compensation,5472.0,97,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7110,895,Recreation-Parks & Playgrounds,Employee Assistance Program,135.0,97,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,101,Environmental Control-Recycle,Personal Services: Full-time,77866.0,97,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,102,Environmental Control-Recycle,Personal Services: Overtime,32000.0,98,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,103,Environmental Control-Recycle,Personal Services: Part-time,10500.0,98,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,106,Environmental Control-Recycle,Personal Services: Longevity,1566.0,98,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,108,Environmental Control-Recycle,Personal Services: Sick Bonus,1000.0,98,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,111,Environmental Control-Recycle,Personal Services: Differentl,0.0,98,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,250,Environmental Control-Recycle,Uniforms,550.0,98,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,420,Environmental Control-Recycle,Materials & Supplies,2000.0,98,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,435,Environmental Control-Recycle,Disposal - Recyclable Material,52000.0,98,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,460,Environmental Control-Recycle,Contractual Services,0.0,99,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,810,Environmental Control-Recycle,Optical Insurance,550.0,99,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,815,Environmental Control-Recycle,Dental Insurance,2000.0,99,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,816,Environmental Control-Recycle,Ortho -Dental,0.0,99,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,820,Environmental Control-Recycle,Hospital Insurance,25928.0,99,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,831,Environmental Control-Recycle,Disability Insurance,45.0,99,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,840,Environmental Control-Recycle,Retirement & Pension,16231.0,99,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,850,Environmental Control-Recycle,Social Security,7760.0,99,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,890,Environmental Control-Recycle,Workers Compensation,51216.0,99,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8090,895,Environmental Control-Recycle,Employee Assistance Program,45.0,100,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,101,Refuse Collection & Disposal,Personal Services: Full-time,435880.0,100,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,106,Refuse Collection & Disposal,Personal Services: Longevity,8640.0,100,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,107,Refuse Collection & Disposal,Personal Services: Vacation,0.0,100,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,111,Refuse Collection & Disposal,Personal Services: Differentl,28000.0,100,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,201,Refuse Collection & Disposal,Equipment,1500.0,100,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,250,Refuse Collection & Disposal,Uniforms,3300.0,101,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,420,Refuse Collection & Disposal,Materials & Supplies,1000.0,101,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,435,Refuse Collection & Disposal,Cost of Disposal,82000.0,101,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,805,Refuse Collection & Disposal,Medicare Reimbursement,3776.0,101,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,810,Refuse Collection & Disposal,Optical Insurance,1700.0,101,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,815,Refuse Collection & Disposal,Dental Insurance,5000.0,101,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,816,Refuse Collection & Disposal,Ortho -Dental,0.0,101,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,820,Refuse Collection & Disposal,Hospital Insurance,126378.0,102,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,825,Refuse Collection & Disposal,Hospital Insurance - Retirees,33324.0,102,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,831,Refuse Collection & Disposal,Disability Insurance,270.0,102,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,840,Refuse Collection & Disposal,Retirement & Pension,74323.0,102,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,850,Refuse Collection & Disposal,Social Security,35077.0,102,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,890,Refuse Collection & Disposal,Workers Compensation,45768.0,102,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8160,895,Refuse Collection & Disposal,Employee Assistance Program,270.0,103,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,101,Community Beautification,Personal Services: Full-time,62595.0,103,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,102,Community Beautification,Personal Services: Overtime,10000.0,103,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,103,Community Beautification,Personal Services: Part-time,25000.0,103,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,106,Community Beautification,Personal Services: Longevity,1093.0,103,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,250,Community Beautification,Uniforms,550.0,103,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,420,Community Beautification,Materials & Supplies,18000.0,103,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,810,Community Beautification,Optical Insurance,300.0,104,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,815,Community Beautification,Dental Insurance,2000.0,104,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,820,Community Beautification,Hospital Insurance,25928.0,104,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,825,Community Beautification,Hospital Insurance - Retirees,0.0,104,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,831,Community Beautification,Disability Insurance,180.0,104,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,832,Community Beautification,Unemployment Insurance,0.0,104,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,840,Community Beautification,Retirement & Pension,13070.0,104,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,841,Community Beautification,Retirement Incentive Program,0.0,104,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,850,Community Beautification,Social Security,7473.0,104,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,890,Community Beautification,Workers Compensation,12771.0,104,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8510,895,Community Beautification,Employee Assistance Program,45.0,104,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8550,406,Celebrations,Holiday Decorations,2000.0,105,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8550,411,Celebrations,Village Events,500.0,105,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,101,Joint Construction Services,Personal Services: Full-time,151112.0,105,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,102,Joint Construction Services,Personal Services: Overtime,0.0,105,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,106,Joint Construction Services,Personal Services: Longevity,3132.0,105,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,250,Joint Construction Services,Uniforms,1100.0,105,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,420,Joint Construction Services,Materials & Supplies,50000.0,105,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,805,Joint Construction Services,Medicare Reimbursement,5035.0,106,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,810,Joint Construction Services,Optical Insurance,550.0,106,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,815,Joint Construction Services,Dental Insurance,1000.0,106,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,816,Joint Construction Services,Ortho -Dental,0.0,106,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,820,Joint Construction Services,Hospital Insurance,51856.0,106,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,825,Joint Construction Services,Hospital Insurance - Retirees,24982.0,106,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,831,Joint Construction Services,Disability Insurance,90.0,106,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,840,Joint Construction Services,Retirement & Pension,24679.0,106,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,850,Joint Construction Services,Social Security,11799.0,107,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,890,Joint Construction Services,Workers Compensation,20647.0,107,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,8989,895,Joint Construction Services,Employee Assistance Program,90.0,107,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,101,Village Engineer,Personal Services: Full-time,71281.0,108,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,103,Village Engineer,Personal Services: Part-time,0.0,108,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,106,Village Engineer,Personal Services: Longevity,368.0,108,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,114,Village Engineer,Personal Services: Auto Allwnc,1189.0,108,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,115,Village Engineer,Personal Services: Cell Phone,195.0,108,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,428,Village Engineer,Office Supplies,300.0,108,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,460,Village Engineer,Contractual Services,3600.0,108,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,805,Village Engineer,Medicare Reimbursement,1259.0,108,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,810,Village Engineer,Optical Insurance,400.0,109,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,815,Village Engineer,Dental Insurance,1500.0,109,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,820,Village Engineer,Hospital Insurance,20094.0,109,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,825,Village Engineer,Hospital Insurance - Retirees,6944.0,109,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,840,Village Engineer,Retirement & Pension,11535.0,109,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,841,Village Engineer,Retirement Incentive Program,0.0,109,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,850,Village Engineer,Social Security,9105.0,109,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,890,Village Engineer,Workers Compensation,914.0,109,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1440,895,Village Engineer,Employee Assistance Program,35.0,109,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,101,Safety Inspection,Personal Services: Full-time,71281.0,110,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,103,Safety Inspection,Personal Services: Part-time,48570.0,110,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,103,Safety Inspection,620SH Personal Svc: 620 SHR Inspect,0.0,110,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,103,Safety Inspection,LwPrk Personal Services: Pavil.Inspe,0.0,110,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,106,Safety Inspection,Personal Services: Longevity,368.0,110,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,114,Safety Inspection,Personal Services: Auto Allwnc,1189.0,110,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,115,Safety Inspection,Personal Services: Cell Phone,195.0,110,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,201,Safety Inspection,620SH Equipment,0.0,110,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,203,Safety Inspection,Office Equipment Purchase,0.0,110,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,224,Safety Inspection,Veh Rep & Maint-SftyInsp Admin,500.0,111,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,407,Safety Inspection,Software Maintenance & Support,3327.0,111,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,419,Safety Inspection,Gasoline - Unleaded,1000.0,111,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,420,Safety Inspection,Materials & Supplies,375.0,111,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,428,Safety Inspection,Office Supplies,1370.0,111,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,430,Safety Inspection,Stationery And Printing,725.0,111,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,450,Safety Inspection,Telephone,420.0,111,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,460,Safety Inspection,Contractual Services,0.0,111,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,460,Safety Inspection,Club Contractual Services,0.0,111,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,477,Safety Inspection,Professional Development,900.0,112,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,805,Safety Inspection,Medicare Reimbursement,2518.0,112,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,810,Safety Inspection,Optical Insurance,400.0,112,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,815,Safety Inspection,Dental Insurance,2000.0,112,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,820,Safety Inspection,Hospital Insurance,20095.0,112,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,825,Safety Inspection,Hospital Insurance - Retirees,12491.0,112,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,840,Safety Inspection,Retirement & Pension,11535.0,112,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,850,Safety Inspection,Social Security,8847.0,112,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,850,Safety Inspection,620SH Social Security,0.0,113,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,850,Safety Inspection,LwPrk Social Security,0.0,113,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,890,Safety Inspection,Workers Compensation,2000.0,113,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,3620,895,Safety Inspection,Employee Assistance Program,94.0,113,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,101,Recreation Administration,Personal Services: Full-time,353948.0,114,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,103,Recreation Administration,Personal Services: Part-time,3550.0,114,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,106,Recreation Administration,Personal Services: Longevity,2825.0,114,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,114,Recreation Administration,Personal Services: Auto Allwnc,4800.0,114,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,213,Recreation Administration,Office Equipment Repair& Maint,1550.0,114,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,231,Recreation Administration,Office Equipment - Leased,4740.0,115,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,400,Recreation Administration,Other Expenses-CreditCardFees,300.0,115,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,407,Recreation Administration,Software Maintenance & Support,5510.0,115,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,428,Recreation Administration,Office Supplies,1800.0,115,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,436,Recreation Administration,Computer Connectivity,2460.0,115,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,438,Recreation Administration,Building Maintenance-Cleaning,2540.0,115,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,440,Recreation Administration,Utilities-Electricity,3900.0,116,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,446,Recreation Administration,General Postage,930.0,116,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,449,Recreation Administration,Wireless Telephone,2520.0,116,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,450,Recreation Administration,Telephone,3240.0,116,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,454,Recreation Administration,Telephone Repairs,300.0,116,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,458,Recreation Administration,Fees- ASCAP,345.0,116,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,468,Recreation Administration,Dues & Subscriptions,1185.0,117,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,476,Recreation Administration,Travel/Mileage Reimbursement,995.0,117,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,477,Recreation Administration,Professional Development,1020.0,117,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,805,Recreation Administration,Medicare Reimbursement,7553.0,117,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,810,Recreation Administration,Optical Insurance,1000.0,117,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,815,Recreation Administration,Dental Insurance,4000.0,117,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,816,Recreation Administration,Ortho -Dental,0.0,118,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,820,Recreation Administration,Hospital Insurance,102081.0,118,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,825,Recreation Administration,Hospital Insurance - Retirees,41666.0,118,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,840,Recreation Administration,Retirement & Pension,54380.0,118,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,850,Recreation Administration,Social Security,27217.0,118,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,890,Recreation Administration,Workers Compensation,606.0,118,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7020,895,Recreation Administration,Employee Assistance Program,225.0,118,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7140,420,Recreation Center,Materials & Supplies,0.0,119,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7140,438,Recreation Center,Gen Repair And Maintenance,240.0,119,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7140,440,Recreation Center,Utilities-Electricity,2000.0,119,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7140,442,Recreation Center,Heating,420.0,119,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7140,460,Recreation Center,Contractual Services,0.0,119,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7150,103,Community Center,Personal Services: Part-time,3520.0,119,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7150,211,Community Center,Gen Repair And Maintenance,5000.0,119,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7150,420,Community Center,Materials & Supplies,4000.0,120,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7150,436,Community Center,Computer Connectivity,1500.0,120,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7150,442,Community Center,Natural Gas -Utility,1000.0,120,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7150,460,Community Center,Contractual Services,4800.0,120,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7160,103,After School Program,Personal Services: Part-time,3600.0,120,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7160,420,After School Program,Materials & Supplies,300.0,120,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7160,460,After School Program,Contractual Services,34280.0,120,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7160,840,After School Program,Retirement & Pension,0.0,120,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7160,850,After School Program,Social Security,276.0,121,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7160,890,After School Program,Workers Compensation,28.0,121,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,103,Swimming Pool,Personal Services: P/T Pool,88470.0,121,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,201,Swimming Pool,Equipment-Pool,18760.0,121,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,211,Swimming Pool,Gen Rep & Maint-Pool Facility,3900.0,121,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,250,Swimming Pool,Uniforms-Pool Facility,3072.0,122,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,405,Swimming Pool,Social Activities-Pool,2765.0,122,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,420,Swimming Pool,Materials & Supp Pool Facility,5380.0,122,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,436,Swimming Pool,Computer Connectivity - Pool,780.0,122,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,437,Swimming Pool,Pool Chemicals-Pool Facility,8625.0,123,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,438,Swimming Pool,Building Maintenance-Pool Fac.,2000.0,123,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,440,Swimming Pool,Utilities-Electricity,24750.0,123,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,442,Swimming Pool,Heating - Pool,2000.0,123,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,450,Swimming Pool,Telephone-Pool,480.0,123,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,458,Swimming Pool,Fees - Pool Facility,830.0,123,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,460,Swimming Pool,Contractual Services - Pool,7480.0,124,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,468,Swimming Pool,Dues & Subscriptions - Pool,900.0,124,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,471,Swimming Pool,Alarm Monitoring,1420.0,124,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,840,Swimming Pool,Retirement & Pension - Pool,0.0,124,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,850,Swimming Pool,Social Security - Pool,6770.0,124,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7181,890,Swimming Pool,Workers Compensation - Pool,844.0,124,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7311,103,Youth Programs - Other,Personal Services: P/T YthOthr,5480.0,124,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7311,250,Youth Programs - Other,Uniforms-Youth Other Programs,1728.0,125,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7311,420,Youth Programs - Other,Materials&Supp-Yth Rec Othr Pr,10640.0,125,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7311,444,Youth Programs - Other,Bus Rental-Youth Programs-Othr,4950.0,125,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7311,460,Youth Programs - Other,Cntrctl Serv-Yth Rec-Otr Prog.,35715.0,125,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7311,840,Youth Programs - Other,Retirement & Pension,160.0,125,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7311,850,Youth Programs - Other,Social Security,420.0,125,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7311,890,Youth Programs - Other,Workers Compensation,124.0,125,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7312,460,Youth Programs - Youth Tennis,Contractual Serv-Youth Tennis,9072.0,126,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7313,103,Youth Programs - Youth Center,Personal Services: P/T Yth Ctr,19572.0,126,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7313,420,Youth Programs - Youth Center,Materials & Supp -Youth Center,2675.0,126,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7313,436,Youth Programs - Youth Center,Computer Connectivity,96.0,126,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7313,438,Youth Programs - Youth Center,Building Maint-Youth Center,7905.0,126,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7313,440,Youth Programs - Youth Center,Utilities-Electricity,5000.0,126,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7313,442,Youth Programs - Youth Center,Heating-Yth Cntr,2000.0,127,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7313,444,Youth Programs - Youth Center,Bus Rental,3400.0,127,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7313,450,Youth Programs - Youth Center,Telephone-Yth Center,1200.0,127,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7313,460,Youth Programs - Youth Center,Contractual Services-Yth Cntr,5380.0,127,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7313,471,Youth Programs - Youth Center,Alarm Monitoring,300.0,127,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7313,850,Youth Programs - Youth Center,Social Security - Youth Center,1498.0,127,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7313,890,Youth Programs - Youth Center,Workers Compensation,62.0,127,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7314,103,Youth Programs - Tree Camp,Personal Services: P/T Tree,75695.0,128,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7314,250,Youth Programs - Tree Camp,Uniforms-Tree Camp,1645.0,128,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7314,405,Youth Programs - Tree Camp,SocialAct/EntranceFees-TreeCmp,1660.0,128,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7314,420,Youth Programs - Tree Camp,Materials&Sup-Youth Camp(Tree),5175.0,128,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7314,444,Youth Programs - Tree Camp,Bus Rental,8180.0,129,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7314,449,Youth Programs - Tree Camp,Wireless Telephone-Tree Camp,200.0,129,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7314,840,Youth Programs - Tree Camp,Retirement & Pension,1380.0,129,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7314,850,Youth Programs - Tree Camp,Social Security,5790.0,129,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7314,890,Youth Programs - Tree Camp,Workers Compensation,765.0,129,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7315,103,Youth Programs - Super Camp,Personal Services: P/T Super,54400.0,129,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7315,250,Youth Programs - Super Camp,Uniforms-Super Camp,1295.0,130,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7315,405,Youth Programs - Super Camp,SocialAct/EntranceFees-SuperCm,4320.0,130,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7315,420,Youth Programs - Super Camp,Materials&Supp-Yth Camp(Super),5400.0,130,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7315,444,Youth Programs - Super Camp,Bus Rental,10020.0,130,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7315,449,Youth Programs - Super Camp,Wireless Telephone-Super Camp,100.0,131,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7315,840,Youth Programs - Super Camp,Retirement & Pension,505.0,131,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7315,850,Youth Programs - Super Camp,Social Security,4160.0,131,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7315,890,Youth Programs - Super Camp,Workers Compensation,878.0,131,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7316,103,Youth Programs -Camp Adventure,Personal Services: P/T Advntr,39593.0,131,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7316,250,Youth Programs -Camp Adventure,Uniforms-Camp Adventure,1211.0,131,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7316,405,Youth Programs -Camp Adventure,SocialAct/EntranceFees-CampAdv,27506.0,132,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7316,420,Youth Programs -Camp Adventure,Materials&Supp-Yth Camp(Advntr,4975.0,132,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7316,444,Youth Programs -Camp Adventure,Bus Rental,17380.0,133,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7316,449,Youth Programs -Camp Adventure,Wireless Telephone-Camp Advntr,100.0,133,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7316,850,Youth Programs -Camp Adventure,Social Security,3028.0,133,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7316,890,Youth Programs -Camp Adventure,Workers Compensation,174.0,133,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7317,103,Youth Programs - Camp Horizon,Personal Services: PT -Horizon,14720.0,133,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7317,250,Youth Programs - Camp Horizon,Uniforms - Camp Horizon,671.0,134,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7317,405,Youth Programs - Camp Horizon,SocialAct/EntranceFees-CmpHrzn,28720.0,134,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7317,420,Youth Programs - Camp Horizon,Materials & Supplies-CmpHrzn,800.0,134,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7317,444,Youth Programs - Camp Horizon,Bus Rental - Camp Horizon,14990.0,135,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7317,449,Youth Programs - Camp Horizon,Wireless Telephone-Cmp Horizon,100.0,135,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7317,850,Youth Programs - Camp Horizon,Social Security - Camp Horizon,1127.0,135,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7317,890,Youth Programs - Camp Horizon,Workers Comp - Camp Horizon,111.0,135,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7319,103,Multi Sort Camp,Personal Services: P/T Multi,0.0,136,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7319,250,Multi Sort Camp,Uniforms-Camp Multi-Sort,0.0,136,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7319,405,Multi Sort Camp,SocialAct/EntranceFees-CampMul,0.0,136,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7319,420,Multi Sort Camp,Materials&Supp-Yth Camp-Multi,0.0,136,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7319,444,Multi Sort Camp,Bus Rental,0.0,136,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7319,449,Multi Sort Camp,Wireless Telephone-Camp Multi,0.0,137,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7319,850,Multi Sort Camp,Social Security,0.0,137,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7550,409,Rec Events,Community Day,16100.0,137,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7610,103,Senior Citizens,Personal Services: Part-time,13524.0,137,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7610,223,Senior Citizens,Veh Repair & Maint -Recreation,1000.0,137,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7610,405,Senior Citizens,Social Activities-Senior Progs,15650.0,138,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7610,418,Senior Citizens,Diesel,1920.0,138,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7610,420,Senior Citizens,Materials & Supplies,850.0,138,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7610,444,Senior Citizens,Bus Rental,8130.0,138,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7610,449,Senior Citizens,Wireless Telephone,360.0,138,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7610,460,Senior Citizens,Contractual Services,26510.0,138,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7610,840,Senior Citizens,Retirement & Pension,2620.0,138,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7610,850,Senior Citizens,Social Security,1035.0,139,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7610,890,Senior Citizens,Workers Compensation,181.0,139,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7621,103,Adult Recreation - Other,Personal Services: PT Adult Pr,3000.0,139,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7621,420,Adult Recreation - Other,Gen Supplies-Adult Rec OtherPr,65.0,139,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7621,458,Adult Recreation - Other,Fees,300.0,139,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7621,460,Adult Recreation - Other,Contractual Serv-Othr Programs,2170.0,139,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7621,840,Adult Recreation - Other,Retirement & Pension-Adult Oth,600.0,139,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7621,850,Adult Recreation - Other,Social Security - Adult OthPrg,230.0,139,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7621,890,Adult Recreation - Other,Workers Compensation-Adult Oth,71.0,140,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7622,460,Adult Recreation - Tennis,Contractual Serv-Adult Tennis,6272.0,140,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7989,103,Community Center,Personal Services: Part-time,0.0,140,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7989,438,Community Center,Building Maintenance,0.0,140,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7989,440,Community Center,Utilities-Electricity,0.0,140,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7989,442,Community Center,Natural Gas -Utility,0.0,140,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7989,450,Community Center,Telephone,0.0,140,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7989,460,Community Center,Community Center Contractual,0.0,140,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,7989,850,Community Center,Social Security,0.0,140,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,101,Village Clerk,Personal Services: Full-time,80440.0,142,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,103,Village Clerk,Personal Services: Part-time,0.0,142,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,106,Village Clerk,Personal Services: Longevity,680.0,142,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,111,Village Clerk,Personal Services: Differentl,0.0,142,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,213,Village Clerk,Office Equipment Repair& Maint,575.0,142,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,231,Village Clerk,Office Equipment - Leased,10740.0,142,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,401,Village Clerk,Advertising,2000.0,142,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,428,Village Clerk,Office Supplies,3000.0,142,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,430,Village Clerk,Stationery And Printing,1000.0,143,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,446,Village Clerk,General Postage,250.0,143,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,450,Village Clerk,Telephone,9300.0,143,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,460,Village Clerk,Contractual Services,7825.0,143,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,460,Village Clerk,Valet Contractual Services,108000.0,143,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,467,Village Clerk,FOIL Expense,0.0,143,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,468,Village Clerk,Dues & Subscriptions,410.0,144,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,476,Village Clerk,Travel/Mileage Reimbursement,75.0,144,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,477,Village Clerk,Professional Development,1515.0,144,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,805,Village Clerk,Medicare Reimbursement,3776.0,144,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,810,Village Clerk,Optical Insurance,200.0,144,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,815,Village Clerk,Dental Insurance,875.0,144,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,820,Village Clerk,Hospital Insurance,24872.0,145,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,825,Village Clerk,Hospital Insurance - Retirees,19435.0,145,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,840,Village Clerk,Retirement & Pension,14190.0,145,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,850,Village Clerk,Social Security,6161.0,145,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,890,Village Clerk,Workers Compensation,220.0,145,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1410,895,Village Clerk,Employee Assistance Program,50.0,145,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1450,401,Elections,Advertising,100.0,145,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1450,420,Elections,Materials & Supplies,670.0,146,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1450,430,Elections,Stationery And Printing,250.0,146,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1450,466,Elections,Election Inspectors/Cust.Tech.,950.0,146,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,A,1450,475,Elections,Meals,200.0,146,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1420,460,Law,Legal Services,98374.0,148,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1910,426,Unallocated Insurance,Unallocated Insurance,83000.0,148,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1950,422,Taxes and Assessments,Taxes And Assessments On Prop,35120.0,148,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1320,460,Auditor,Audit Service,13650.0,149,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1380,497,Fiscal Agent Fees,Bond And Note Costs,9788.0,149,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1980,498,MTA Tax Expense,MTA Payroll Tax,3498.0,149,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,9730,720,Bond Anticipation Notes-IntExp,BAN Interest Exp,0.0,149,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,9901,910,Interfund Transfers,Transfer-Capital Fund-,309520.0,149,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,9901,911,Interfund Transfers,Transfer to Capital-BAN Princ.,0.0,149,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,9901,940,Interfund Transfers,Transfer To Debt Service Fund,1690134.0,150,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,9901,950,Interfund Transfers,Transfer To General Fund,356500.0,150,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1620,201,Buildings,Equipment,974.0,151,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1620,211,Buildings,Gen Repair And Maintenance,3500.0,151,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1620,439,Buildings,Building Improvements,3500.0,151,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1620,440,Buildings,Utilities-Electricity-DPW,4500.0,151,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1620,442,Buildings,Natural Gas -Utility DPW Bldg,2500.0,151,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,101,Central Garage,Personal Services: Full-time,38499.0,151,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,102,Central Garage,Personal Services: Overtime,2500.0,151,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,106,Central Garage,Personal Services: Longevity,547.0,152,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,201,Central Garage,Equipment,1500.0,152,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,220,Central Garage,Vehicle Repair & Maint,4000.0,152,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,250,Central Garage,Uniforms,275.0,152,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,407,Central Garage,Software Maintenance & Support,3198.0,152,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,418,Central Garage,Diesel -Water Dept,12000.0,152,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,419,Central Garage,Gasoline - Unleaded,6000.0,152,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,805,Central Garage,Medicare Reimbursement,315.0,152,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,810,Central Garage,Optical Insurance,160.0,153,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,815,Central Garage,Dental Insurance,700.0,153,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,816,Central Garage,Ortho -Dental,0.0,153,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,820,Central Garage,Hospital Insurance,12964.0,153,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,825,Central Garage,Hospital Insurance - Retirees,6072.0,153,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,831,Central Garage,Disability Insurance,34.0,153,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,840,Central Garage,Retirement & Pension,6727.0,153,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,850,Central Garage,Social Security,3064.0,153,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,890,Central Garage,Workers Compensation,1635.0,153,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1640,895,Central Garage,Employee Assistance Program,23.0,154,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1920,468,Municipal Assoc. Dues,Municipal Assoc. Dues,3803.0,154,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,1990,499,Contingent Account,Contingent Account,50000.0,154,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,101,Sanitary Sewers,Personal Services: Full-time,73245.0,154,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,102,Sanitary Sewers,Personal Services: Overtime,6000.0,154,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,106,Sanitary Sewers,Personal Services: Longevity,1566.0,155,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,107,Sanitary Sewers,Personal Services: Vacation,0.0,155,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,211,Sanitary Sewers,Gen Repair And Maintenance,11000.0,155,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,250,Sanitary Sewers,Uniforms,550.0,155,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,420,Sanitary Sewers,Materials & Supplies,5000.0,155,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,440,Sanitary Sewers,Utilities-Electricity,24000.0,155,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,442,Sanitary Sewers,Natural Gas -Utility,3000.0,155,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,450,Sanitary Sewers,Telephone,2700.0,155,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,460,Sanitary Sewers,Contractual Services,11000.0,155,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,805,Sanitary Sewers,Medicare Reimbursement,1259.0,156,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,810,Sanitary Sewers,Optical Insurance,400.0,156,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,815,Sanitary Sewers,Dental Insurance,3000.0,156,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,820,Sanitary Sewers,Hospital Insurance,25928.0,156,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,825,Sanitary Sewers,Hospital Insurance - Retirees,5547.0,156,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,831,Sanitary Sewers,Disability Insurance,45.0,156,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,840,Sanitary Sewers,Retirement & Pension,12930.0,156,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,850,Sanitary Sewers,Social Security,6182.0,156,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,890,Sanitary Sewers,Workers Compensation,10876.0,156,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8120,895,Sanitary Sewers,Employee Assistance Program,45.0,157,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,101,Water Administration,Personal Services: Full-time,472327.0,157,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,103,Water Administration,Personal Services: Part-time,30570.0,157,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,105,Water Administration,Personal Services: Meal Allow,0.0,157,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,106,Water Administration,Personal Services: Longevity,3234.0,157,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,114,Water Administration,Personal Services: Auto Allwnc,8182.0,158,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,115,Water Administration,Personal Services: Cell Phone,715.0,158,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,211,Water Administration,Gen Repair And Maintenance,265.0,158,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,231,Water Administration,Office Equipment - Leased,1200.0,158,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,407,Water Administration,Software Maintenance & Support,26600.0,158,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,428,Water Administration,Office Supplies,1000.0,158,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,430,Water Administration,Stationery And Printing,4000.0,158,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,436,Water Administration,Computer Connectivity,315.0,159,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,446,Water Administration,General Postage,6500.0,159,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,449,Water Administration,Wireless Telephone,3000.0,159,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,450,Water Administration,Telephone,1500.0,159,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,460,Water Administration,Contractual Services,16070.0,159,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,468,Water Administration,Dues & Subscriptions,1039.0,159,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,475,Water Administration,Meals,0.0,159,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,476,Water Administration,Travel/Mileage Reimbursement,1000.0,159,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,477,Water Administration,Professional Development,1000.0,160,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,494,Water Administration,Training Expenses,2000.0,160,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,805,Water Administration,Medicare Reimbursement,2077.0,160,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,810,Water Administration,Optical Insurance,500.0,160,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,815,Water Administration,Dental Insurance,5000.0,160,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,820,Water Administration,Hospital Insurance,95679.0,161,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,825,Water Administration,Hospital Insurance - Retirees,21928.0,161,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,830,Water Administration,Life Insurance,8505.0,161,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,840,Water Administration,Retirement & Pension,77691.0,161,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,850,Water Administration,Social Security,37520.0,162,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,890,Water Administration,Workers Compensation,6723.0,162,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,891,Water Administration,WorkersCompAssessment,600.0,162,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8310,895,Water Administration,Employee Assistance Program,234.0,162,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,102,"Source of Supply,Power,Pumping",Personal Srvc: Overtime,0.0,162,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,207,"Source of Supply,Power,Pumping",Water Meter Purchase,25000.0,162,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,211,"Source of Supply,Power,Pumping",Gen Repair And Maintenance,32000.0,163,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,418,"Source of Supply,Power,Pumping",Diesel,2000.0,163,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,420,"Source of Supply,Power,Pumping",Materials & Supplies,15000.0,163,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,436,"Source of Supply,Power,Pumping",High Speed Internet-399Neperan,1300.0,163,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,440,"Source of Supply,Power,Pumping",Utilities-Electricity,160500.0,163,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,450,"Source of Supply,Power,Pumping",Telephone,11000.0,163,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,451,"Source of Supply,Power,Pumping",Water Purchases,800000.0,163,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,455,"Source of Supply,Power,Pumping",Pump Station Chemicals,30000.0,164,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,456,"Source of Supply,Power,Pumping",Pump Station Sewer Pump,12000.0,164,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,458,"Source of Supply,Power,Pumping",Fees,6350.0,164,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,459,"Source of Supply,Power,Pumping",Laboratory Fees,10000.0,164,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,460,"Source of Supply,Power,Pumping",Contractual Services,163325.0,164,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,460,"Source of Supply,Power,Pumping",3VILL Contractual Services-3Village,20000.0,164,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,460,"Source of Supply,Power,Pumping",VOS Contractual Services,0.0,164,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,471,"Source of Supply,Power,Pumping",Alarm Monitoring,2000.0,164,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,805,"Source of Supply,Power,Pumping",Medicare Reimbursement,1259.0,165,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,810,"Source of Supply,Power,Pumping",Optical Insurance,250.0,165,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,825,"Source of Supply,Power,Pumping",Hospital Insurance - Retirees,5547.0,165,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,840,"Source of Supply,Power,Pumping",Retirement & Pension,3096.0,165,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,850,"Source of Supply,Power,Pumping",Social Security,1148.0,165,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8320,890,"Source of Supply,Power,Pumping",Workers Compensation,2053.0,165,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,101,Transmission and Distribution,Personal Services: Full-time,318699.0,165,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,102,Transmission and Distribution,Personal Services: Overtime-,500.0,166,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,102,Transmission and Distribution,Emerg Personal Srvc: Emerg. Overtime,40000.0,166,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,102,Transmission and Distribution,Sched Personal Srvc: Sched. Overtime,37000.0,166,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,103,Transmission and Distribution,Personal Services: Part-time,6500.0,166,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,105,Transmission and Distribution,Personal Services: Meal Allow,100.0,166,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,106,Transmission and Distribution,Personal Services: Longevity,5413.0,166,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,107,Transmission and Distribution,Personal Services: Vacation,1922.0,166,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,111,Transmission and Distribution,Personal Services: Differentl,0.0,166,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,250,Transmission and Distribution,Uniforms,2200.0,167,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,420,Transmission and Distribution,Materials & Supplies,54600.0,167,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,457,Transmission and Distribution,Ranger Program,2500.0,167,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,460,Transmission and Distribution,Contractual Services,15540.0,167,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,477,Transmission and Distribution,Professional Development,400.0,167,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,805,Transmission and Distribution,Medicare Reimbursement,2518.0,167,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,810,Transmission and Distribution,Optical Insurance,1070.0,168,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,815,Transmission and Distribution,Dental Insurance,6000.0,168,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,816,Transmission and Distribution,Ortho -Dental,2000.0,168,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,820,Transmission and Distribution,Hospital Insurance,89117.0,168,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,825,Transmission and Distribution,Hospital Insurance - Retirees,13889.0,168,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,831,Transmission and Distribution,Disability Insurance,180.0,168,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,840,Transmission and Distribution,Retirement & Pension,64201.0,168,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,850,Transmission and Distribution,Social Security,25271.0,168,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,850,Transmission and Distribution,Emerg Social Security-Emergency,3060.0,169,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,850,Transmission and Distribution,Sched Social Security-Sched,2219.0,169,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,890,Transmission and Distribution,Workers Compensation,51659.0,169,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,F,8340,895,Transmission and Distribution,Employee Assistance Program,180.0,169,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,1420,460,Law,Legal Services,5000.0,171,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,1910,426,Unallocated Insurance,Unallocated Insurance,17063.0,171,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,1950,422,Taxes and Assessments,Taxes And Assessments On Prop,300.0,171,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,1320,460,Auditor,Audit Service,1950.0,172,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,1980,498,MTA Tax Expense,MTA Payroll Tax,0.0,172,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,101,Library Operations,Personal Services: Full-time,205468.0,173,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,103,Library Operations,Personal Services: Part-time,67600.0,173,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,106,Library Operations,Personal Services: Longevity,2625.0,173,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,206,Library Operations,Special Matching Expenses,0.0,173,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,211,Library Operations,Gen Repair And Maintenance,16000.0,173,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,231,Library Operations,Office Equipment - Leased,900.0,173,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,407,Library Operations,Software Maintenance & Support,1777.0,174,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,420,Library Operations,Materials & Supplies,1600.0,174,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,428,Library Operations,Office Supplies,4100.0,174,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,430,Library Operations,Stationery And Printing,100.0,174,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,439,Library Operations,Building Improvements,10000.0,174,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,440,Library Operations,Utilities-Electricity,17797.0,174,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,442,Library Operations,Natural Gas -Utility,6000.0,174,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,446,Library Operations,General Postage,100.0,174,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,450,Library Operations,Telephone,4799.0,175,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,460,Library Operations,Contractual Services,7200.0,175,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,461,Library Operations,Contractual Services - WLS,36640.0,175,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,471,Library Operations,Alarm Monitoring,780.0,175,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,477,Library Operations,Professional Development,350.0,175,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,480,Library Operations,Books & Software,39000.0,175,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,481,Library Operations,Video Tapes/DVDs,9052.0,176,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,482,Library Operations,Periodicals & Magazines,4618.0,176,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,483,Library Operations,Children's Programs,3200.0,176,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,484,Library Operations,Books on Tape,4200.0,176,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,486,Library Operations,Adult Programs-Library,1000.0,176,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,499,Library Operations,Contingent Account,21481.0,176,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,805,Library Operations,Medicare Reimbursement,1284.0,176,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,810,Library Operations,Optical Insurance,1500.0,176,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,815,Library Operations,Dental/Ortho Insurance,5000.0,177,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,820,Library Operations,Hospital Insurance,83596.0,177,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,825,Library Operations,Hospital Insurance - Retirees,5824.0,177,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,832,Library Operations,Unemployment Insurance,2500.0,177,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,840,Library Operations,Retirement & Pension,45700.0,177,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,841,Library Operations,Retirement Incentive Program,0.0,177,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,850,Library Operations,Social Security,21248.0,177,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,890,Library Operations,Workers Compensation,1145.0,177,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,891,Library Operations,WorkersCompAssessment,2663.0,177,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,7410,895,Library Operations,Employee Assistance Program,450.0,178,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,L,9050,832,Unemployment Insurance,Unemployment Insurance,0.0,178,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,V,9710,610,Serial Bonds,Serial Bonds (Principal),2810000.0,180,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,V,9710,710,Serial Bonds,Serial Bonds Interest Exp,1070675.0,180,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,V,9901,950,Interfund Transfers,Transfer To Gen Fund-,200159.0,181,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+expense,V,9901,960,Interfund Transfers,Transfer to Wtr Fund-,433033.0,181,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,1120,Revenue - Executive,Local Sales Tax,1197890.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,1130,Revenue - Executive,Utilities Gross Receipts Tax,180750.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,1170,Revenue - Executive,Franchise Fees,182630.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,1289,Revenue - Executive,Legal Chgs-Recovery,0.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,1522,Revenue - Executive,"Special Events- Races,etc",0.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2110,Revenue - Executive,Zoning Board Fees,4000.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2115,Revenue - Executive,Planning Board Fees,9000.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2410,Revenue - Executive,2410A Rental -Scarb P.O.,25752.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2415,Revenue - Executive,Rental Of Real Prop (Wireless),209016.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2610,Revenue - Executive,Fines And Forfeited Bail,120000.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2666,Revenue - Executive,Sale Of Equipment,7000.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2680,Revenue - Executive,Insurance Recoveries-Prop.Dmg.,6000.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2680,Revenue - Executive,LwPrk Insurance -Prop.Dmg. Law Park,0.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2681,Revenue - Executive,Insurance Recoveries-WrkrsComp,15000.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2705,Revenue - Executive,Gifts And Donations,0.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2770,Revenue - Executive,Other Unclassified Revenue,6000.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2771,Revenue - Executive,Misc. Rev Court- County Reimbu,0.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,2774,Revenue - Executive,Misc.Rev-Empl.Hlth &Dent Reimb,2990.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,3001,Revenue - Executive,State Rev Sharing - Per Capita,44794.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,3005,Revenue - Executive,Mortgage Tax,180000.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,3560,Revenue - Executive,SEMO,0.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0101,4560,Revenue - Executive,FEMA,0.0,20,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0102,1001,Revenue - Treasurer,Real Property Tax,10846173.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0102,1089,Revenue - Treasurer,Canceled Exemptions,0.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0102,1090,Revenue - Treasurer,Int & Pen - Prop Taxes-Curr Yr,45000.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0102,1092,Revenue - Treasurer,Int & Pen -PropTaxes-Prior Yrs,5000.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0102,1235,Revenue - Treasurer,Delinquent Tax Letter Fee,300.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0102,2401,Revenue - Treasurer,Interest & Earnings,2600.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0102,2701,Revenue - Treasurer,Refund Of Prior Years Exp.,0.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0102,2774,Revenue - Treasurer,Misc.Rev-Empl.Hlth &Dent Reimb,2500.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0102,5031,Revenue - Treasurer,Interfund - Transfers In,0.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0102,5033,Revenue - Treasurer,Transfer In- From Water Fund,356500.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0102,5034,Revenue - Treasurer,Transfer In- From Capital Fund,0.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0102,5036,Revenue - Treasurer,Transfer In -From Debt Service,1174722.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0103,1520,Revenue - Police,Police Fees,10500.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0103,1521,Revenue - Police,PO 1 OT Off Duty Fees,20000.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0103,1522,Revenue - Police,Special Events-Triathlon,3000.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0103,1588,Revenue - Police,Police Alarm Permit Renewals,37700.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0103,1589,Revenue - Police,Police Alarm Fees & Fines,11000.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0103,2774,Revenue - Police,Misc.Rev-Empl.Hlth &Dent Reimb,23500.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0103,2776,Revenue - Police,Health Ins-Retirees SpouseCntr,9000.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0104,2261,Revenue - Fire,Ambulance Serv MTPL-Intergov,3850.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0104,2262,Revenue - Fire,Fire Protection Serv-Intergov,189000.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0104,4389,Revenue - Fire,Fed Pub Safety -Fire Fighter,0.0,21,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0105,2123,Revenue - Public Works,Sanitation Fees,17500.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0105,2131,Revenue - Public Works,DPW-Sale Leaf Bags/Recyc Boxe,2500.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0105,2155,Revenue - Public Works,Sale of Unleaded/Diesel,13500.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0105,2302,Revenue - Public Works,Local Gvt -Salt reimbursement,6000.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0105,2302,Revenue - Public Works,2302A Snow Removal Chgs. State of NY,8639.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0105,2302,Revenue - Public Works,2302B Snow Removal Chgs. West. Cnty.,7835.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0105,2560,Revenue - Public Works,Street Opening Permits,44500.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0105,2650,Revenue - Public Works,Sale Of Scrap/OrganicRecycling,4000.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0105,2774,Revenue - Public Works,Misc.Rev-Empl.Hlth &Dent Reimb,30261.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0105,2776,Revenue - Public Works,Health Ins-Retirees SpouseCntr,10867.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0105,3501,Revenue - Public Works,Consolidated Highway Aid-CHIPS,241404.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0106,2553,Revenue-Building Insp/Engineer,Fire Inspections -Bldg Dept.,16200.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0106,2554,Revenue-Building Insp/Engineer,Bldg Dept-Cert of Occpncy Fees,30000.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0106,2555,Revenue-Building Insp/Engineer,Building Permits - App Fees,350000.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0106,2555,Revenue-Building Insp/Engineer,Club Building Permits Fees-Club,0.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0106,2556,Revenue-Building Insp/Engineer,Bldg Dept-Misc & CO Copy Fees,16000.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0106,2557,Revenue-Building Insp/Engineer,Electrical Permits,17250.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0106,2558,Revenue-Building Insp/Engineer,Plumbing Permits,6600.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0106,2559,Revenue-Building Insp/Engineer,Excavation Permit Fees,0.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0106,2774,Revenue-Building Insp/Engineer,Misc.Rev-Empl.Hlth &Dent Reimb,1850.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0106,2776,Revenue-Building Insp/Engineer,Health Ins-Retirees SpouseCntr,5433.0,22,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2004,Revenue - Recreation,After School Program,41640.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2012,Revenue - Recreation,Recreation Concessions,3750.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2025,Revenue - Recreation,Credit Card Fees,0.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2026,Revenue - Recreation,Rec Facility Charges - Pool,195294.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2027,Revenue - Recreation,Rec Facility Charges - Tennis,22323.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2028,Revenue - Recreation,RecFacilityChgs-PlatformTennis,4595.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2029,Revenue - Recreation,RecFacilityChgs-Community Ctr,3750.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2410,Revenue - Recreation,2410B Rental of Real Prop-Yth Center,1000.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2410,Revenue - Recreation,2410C Rental of Real Prop-Rec Center,0.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2410,Revenue - Recreation,2410D Rental of Real Prop (Law Park),2500.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2770,Revenue - Recreation,Other Unclassified Revenue,0.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2770,Revenue - Recreation,BRICK Other Unclassified Revenue,1250.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,2774,Revenue - Recreation,Misc.Rev-Empl.Hlth &Dent Reimb,5205.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,3820,Revenue - Recreation,State Aid - Youth Programs,1138.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,7311,Revenue - Recreation,Youth Rec Fees-Other Programs,60085.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,7312,Revenue - Recreation,Youth Recreation Fees-Tennis,12960.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,7313,Revenue - Recreation,Youth Recreation Fees-Yth Ctr,18800.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,7314,Revenue - Recreation,Yth Recreation Fees-Tree Camp,104425.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,7315,Revenue - Recreation,Yth Recreation Fees-Super Camp,87780.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,7316,Revenue - Recreation,Youth Rec Fees-Camp Adventure,96633.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,7317,Revenue - Recreation,Youth Rec Fees - Camp Horizon,64636.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,7318,Revenue - Recreation,Cancelled Trip Refunds,0.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,7319,Revenue - Recreation,Multi-Sort Camp,0.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,7610,Revenue - Recreation,Senior Recreation Fees,19490.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,7621,Revenue - Recreation,Adult Recreation Fees-Other,9860.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0107,7622,Revenue - Recreation,Adult Recreation Fees-Tennis,8960.0,23,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0109,1255,Revenue - Village Clerk,Clerk Fees,30000.0,24,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0109,1256,Revenue - Village Clerk,Clerk-Registrar's Fees,2500.0,24,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0109,1257,Revenue - Village Clerk,Clerk-Foil Requests,0.0,24,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0109,1258,Revenue - Village Clerk,Credit Card Fees,40.0,24,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0109,1720,Revenue - Village Clerk,Parking Lots And Fees,350000.0,24,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0109,2501,Revenue - Village Clerk,"Business Lic-Cabaret,Amuse.Dev",2000.0,24,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0109,2544,Revenue - Village Clerk,Dog Lic. Fund Apportionment,1800.0,24,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0109,2700,Revenue - Village Clerk,Reimb. Medcr Part D/P NYSHIP,0.0,24,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0109,2774,Revenue - Village Clerk,Misc.Rev-Empl.Hlth &Dent Reimb,560.0,24,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,A,0109,2775,Revenue - Village Clerk,Health Ins - COBRA Revenue,0.0,24,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0101,2122,Revenue - Executive,Annl Sewer Serv Chg-Mt Pl,2500.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0101,2680,Revenue - Executive,Insurance Recoveries-Prop.Dmg.,0.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0102,5034,Revenue - Treasurer,Transfer In- From Capital Fund,0.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0102,5050,Revenue - Treasurer,Transfer In -From Debt Serv,433033.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0105,2140,Revenue - Public Works,Metered Water Sales,5267000.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0105,2142,Revenue - Public Works,Other Gov't Water Sales,25000.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0105,2144,Revenue - Public Works,Water - Final Fee,6500.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0105,2147,Revenue - Public Works,Annual Private Hydrant Charge,8400.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0105,2148,Revenue - Public Works,Int+Pen On Water,98000.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0105,2401,Revenue - Public Works,Interest & Earnings,1350.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0105,2665,Revenue - Public Works,Permit Fees/Meter Sales,6500.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0105,2770,Revenue - Public Works,Other Unclassified Revenue,1000.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,F,0105,2774,Revenue - Public Works,Misc.Rev-Empl.Hlth &Dent Reimb,11100.0,147,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,L,0108,2082,Revenue - Library,Library Charges(Fines),11000.0,170,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,L,0108,2401,Revenue - Library,Interest & Earnings,0.0,170,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,L,0108,2410,Revenue - Library,2410L Rental Room/Basement,2400.0,170,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,L,0108,2705,Revenue - Library,"Special Rev,Gifts, Donations",0.0,170,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,L,0108,2760,Revenue - Library,Library System Grant,2188.0,170,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,L,0108,2770,Revenue - Library,Other Unclassified Revenue,900.0,170,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,L,0108,2774,Revenue - Library,Misc.Rev-Empl.Hlth &Dent Reimb,3688.0,170,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,L,0108,5031,Revenue - Library,Interfund - Transfers In,641433.0,170,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,V,0102,2401,Revenue - Treasurer,Interest & Earnings,0.0,179,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,V,0102,2710,Revenue - Treasurer,Premium on Obligations,0.0,179,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,V,0102,2770,Revenue - Treasurer,Other Unclassified Revenue,583192.0,179,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,V,0102,5032,Revenue - Treasurer,Transfer In- From General Fund,2190541.0,179,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,V,0102,5033,Revenue - Treasurer,Transfer In- From Water Fund,1690134.0,179,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,V,0102,5034,Revenue - Treasurer,Transfer In- From Capital Fund,0.0,179,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf
+revenue,V,0102,5791,Revenue - Treasurer,Refunding Bond Issue Proceeds,0.0,179,village-of-briarcliff-manor_2017-18_adopted_14d7e0e2.pdf

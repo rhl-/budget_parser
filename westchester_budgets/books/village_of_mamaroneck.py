@@ -141,7 +141,10 @@ class Reading:
         amounts = {k: amount // 1 for k, amount in row.amounts.items()} if self.budget.scanned else row.amounts  # its budgets are in whole dollars
         self.seen[key] = self.given.get(key, amounts[0])
         self.beside[key] = amounts.get(1, amounts.get(2))
-        self.vouched[key], self.options[key] = likely(amounts[0], amounts.get(columns - 3), row.change, self.beside[key])
+        before = amounts.get(columns - 3)
+        self.vouched[key], self.options[key] = likely(amounts[0], before, row.change, self.beside[key])
+        if not self.vouched[key] and None not in (before, self.beside[key]) and agrees(self.beside[key], before, row.change):
+            self.options[key] = self.options[key] | {self.beside[key]}  # a first digit can be lost altogether, or become another
         return self.seen[key]
 
     def faults(self) -> int:
@@ -576,6 +579,9 @@ def better_sum(pages: dict[int, list[list[tuple]]], year: str, given: dict[tuple
     ways = []
     for fit in fits[:MOST_WAYS]:
         now = given | {key: amount for key, amount, _ in fit}
+        # The total of a single account repeats its amount just below it, so a scan can misread both alike.
+        now |= {key: now[line] for line in lines if line in now and now[line] != best.seen[line] for key in best.seen
+                if key not in (total, *lines) and key[0] == line[0] and best.seen[key] == best.seen[line] and now[line] in best.options[key]}
         tried = add_up(pages, year, True, now)
         if tried.faults() < best.faults():
             against = sum(best.vouched[key] + (amount not in best.options[key]) + (best.seen[key] == best.beside[key]) for key, amount, _ in fit)

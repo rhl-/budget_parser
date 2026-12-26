@@ -97,4 +97,5 @@ def read(doc, year: str) -> list[MunicipalBudget]:
     for budget in budgets.values():
         if not any(t.label.upper() == "TOTAL" for t in budget.totals):
             budget.unread.append((0, "no total for the whole budget"))
-    return list(budgets.values())
+    new, old = budgets.values()
+    return [new] if old.problems() else [new, old]  # some books print no revenue for the year before
