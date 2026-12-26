@@ -662,7 +662,7 @@ class Rollover:
     def spending_test(self) -> dict:
         """The growth we would have estimated beside what each district's spending did a year later, corrected for the change
         in its staff. Debt and transfers are left out, and so are the years when schools closed and reopened. Real spending also moves with choices, so a miss is not all ours."""
-        misses = []
+        misses, inside, below = [], 0, 0
         for place, code in ((p, c) for c, p in self.by_code.items() if p in self.cards):
             for year in range(FIRST_SCHOOL, max(self.spent[place], default=0) + 1):
                 estimate, now, before = self.school(place, year), self.spent[place].get(year), self.spent[place].get(year - 1)
@@ -671,16 +671,19 @@ class Rollover:
                 staff = self.staff[code].get(year, 0) / (self.staff[code].get(year - 1) or 1)
                 if not (estimate and now and before) or abs(staff - 1) > 0.15:  # a bigger change is a change in reporting
                     continue
-                ours = actual = 0
+                actual, parts = 0, []
                 for p in estimate.parts:
                     part, spent = p["part"], before.get(p["part"], 0)
                     if part in ("debt", "transfers") or spent < 100_000 or not p["base"]:
                         continue
                     share = {"pay": TEACHING, "social_security": TEACHING, "health": TEACHING, "teacher_pensions": 1}.get(part, 0)
-                    ours += spent * p["next"] / p["base"]
+                    parts.append({"part": part} | {side: spent * p[side] / p["base"] for side in ("low", "next", "high")})
                     actual += now.get(part, 0) / (1 + (staff - 1) * share)
+                low, ours, high = together(parts, WIDER)
                 misses.append((actual - ours) / sum(before.values()) * 100)
-        return {"count": len(misses), "lean": statistics.median(misses), "miss": statistics.median(map(abs, misses))}
+                inside += low <= actual <= high
+                below += actual < low
+        return {"count": len(misses), "inside": inside, "below": below, "above": len(misses) - inside - below, "lean": statistics.median(misses), "miss": statistics.median(map(abs, misses))}
 
     def municipal_test(self) -> dict:
         """The typical miss against what each place spent a year later, beside that of assuming inflation, for all costs and for benefits."""
