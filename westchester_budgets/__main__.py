@@ -6,6 +6,7 @@ import csv
 import hashlib
 import inspect
 import json
+import re
 import shutil
 import sys
 import urllib.request
@@ -248,6 +249,30 @@ def _read_municipal(job) -> dict:
 SCANNED = "this book is a scan"
 
 
+def _drafts(found: pl.DataFrame, kinds: dict[str, str], this_year: int) -> pl.DataFrame:
+    """The drafts of budgets that are still to come: for this year or later, and for a year with no adopted budget on file.
+
+    An adopted budget replaces them as soon as the finder stores one, even one that does not add up.
+    """
+    end = pl.col("budget_year").str.slice(0, 4).cast(pl.Int64) + pl.col("budget_year").str.contains("-").cast(pl.Int64)
+    dated = found.filter((pl.col("result") == "ok") & pl.col("budget_year").str.contains(r"^\d{4}")).with_columns(end=end)
+    # A county's or town's year is the calendar year, so "2026-27" there is something else, such as the community college's budget.
+    calendar = [place for place, kind in kinds.items() if kind in ("county", "town")]
+    dated = dated.filter(~(pl.col("place").is_in(calendar) & pl.col("budget_year").str.contains("-")))
+    adopted = dated.filter(pl.col("stage") == "adopted").group_by("place").agg(last=pl.col("end").max())
+    return dated.filter(pl.col("stage").is_in(["proposed", "tentative"]) & (pl.col("end") >= this_year)).join(adopted, "place", "left").filter(
+        pl.col("end") > pl.col("last").fill_null(0)).select(found.columns)
+
+
+def _draft_stage(path: Path, found: str) -> str:
+    """What a draft calls itself in its first pages. The finder's own word, from the link, is for a book that does not say."""
+    with pymupdf.open(path) as doc:
+        for page in doc.pages(0, min(len(doc), 10)):
+            if named := re.search(r"\b(proposed|tentative|preliminary)\b.{0,60}?\bbudget\b", page.get_text(), re.I | re.S):
+                return named[1].lower()
+    return found
+
+
 def _proven_scans(out: Path) -> dict[str, dict]:
     """The scans that added up the last time, with their lines, by file.
 
@@ -282,17 +307,16 @@ def _reading_keys(rows: list[dict]) -> dict[str, str]:
 
 
 def municipal(args) -> int:
-    """Read the adopted city, town, village and county budgets the finder has stored.
+    """Read the adopted city, town, village and county budgets the finder has stored, and drafts of those still to be adopted.
 
     A place whose list of budgets and readers are the same as the last time keeps its results. To read everything afresh, delete
     the folder first.
     """
     kinds = dict(pl.read_csv(args.data / "places.csv", infer_schema=False).select("place", "kind").rows())
-    found = pl.read_csv(args.data / "documents/found.csv", infer_schema=False).filter(
-        (pl.col("result") == "ok") & (pl.col("stage") == "adopted")
-        & (pl.col("budget_year").str.slice(0, 4) >= args.since)
-        & pl.col("place").replace_strict(kinds).is_in(["city", "town", "village", "county"])
-    ).unique("file").sort("place", "budget_year", "file")
+    listed = pl.read_csv(args.data / "documents/found.csv", infer_schema=False).filter(
+        pl.col("place").replace_strict(kinds).is_in(["city", "town", "village", "county"]))
+    adopted = listed.filter((pl.col("result") == "ok") & (pl.col("stage") == "adopted") & (pl.col("budget_year").str.slice(0, 4) >= args.since))
+    found = pl.concat([adopted, _drafts(listed, kinds, date.today().year)]).unique("file").sort("place", "budget_year", "file")
     args.files.mkdir(parents=True, exist_ok=True)
     keys, listing, reading = _reading_keys(found.to_dicts()), args.out / "report.json", args.out / "read.json"
     before = json.loads(reading.read_text()) if reading.exists() and listing.exists() else {}
@@ -310,7 +334,8 @@ def municipal(args) -> int:
             if hashlib.sha256(content).hexdigest() != row["sha256"]:
                 raise ValueError(f"{row['file']} is not the file the finder stored")
             path.write_bytes(content)
-        return {k: row[k] for k in ("place", "budget_year", "file")} | {"kind": kinds[row["place"]], "source": row["url"], "copy": address}, path
+        draft = {} if row["stage"] == "adopted" else {"stage": _draft_stage(path, row["stage"])}
+        return {k: row[k] for k in ("place", "budget_year", "file")} | draft | {"kind": kinds[row["place"]], "source": row["url"], "copy": address}, path
 
     with ThreadPoolExecutor(6) as pool:
         jobs = list(pool.map(get, found.to_dicts()))
@@ -356,7 +381,7 @@ def municipal(args) -> int:
     listing.write_text(json.dumps(everything, indent=1) + "\n")
     reading.write_text(json.dumps({p: k for p, k in sorted(keys.items()) if p not in broken}, indent=1) + "\n")
     good = [r for r in everything if r["verified"]]
-    print(f"{len(everything)} adopted budgets, {len(good)} add up")
+    print(f"{len(everything)} budgets, {len(good)} add up; {sum('stage' in r for r in good)} of these are not adopted yet")
     for r in results:
         print(" ", "ok " if r["verified"] else "-- ", r["file"], r["layout"], r["lines"], r.get("problem_count", ""), *r["problems"][:1])
     return 0

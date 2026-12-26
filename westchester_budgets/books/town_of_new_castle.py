@@ -25,14 +25,15 @@ import pymupdf
 from .. import scans
 from ..municipal_pdf import MOST_PAGES_AGAIN, ROUNDING, Line, MunicipalBudget, Total, page_rows, parse_amount
 
-REPORT = "Budget Preparation Publication"
+REPORT = re.compile(r"Budget Preparation (Publication|Report)")
 NEAR = 10  # points between the right edges of a heading and of its amounts
 FEWEST_PAGES = 50
 COLUMNS = 8  # last year's actuals, this year's budget twice, actuals and projection, and three stages of the new budget
 FEWEST = 4  # a row of a scan with at least this many amounts is a row of amounts
-STAGES = re.compile(r"\bDEPT\W+ADMIN\W+TOWNBD$")
+STAGES = re.compile(r"\bDEPT\W+ADMIN\W+TOWNBD(?P<change> TOWNBD)?$")
 NOT_ENTERED = re.compile(r"_{5,}$")
 CODE = re.compile(r"(?P<fund>[A-Z]{1,3}\d?)\.(?P<function>\d{4})\.(?P<object>\d{4}(?:\.\d{4})*)$")
+CODE_AND_NAME = re.compile(r"([A-Z]{1,3}\d?\.\d{4}\.\d{4}(?:\.\d{4})*) (.+)$")
 HEADING = re.compile(r"(?P<total>Total )?(?P<level>Fund|Type|Budget|Dept|Sort1)\b ?(?P<code>[A-Z]{1,3}\d?\b|\d+)? ?(?P<name>.*)$")
 SAVINGS = "6000"  # this town's own code for the fund balance it uses
 CENTS = re.compile(r"\.\d\d\)?$")
@@ -100,22 +101,30 @@ def add_report(budget: MunicipalBudget, pages) -> dict[int, tuple]:
     under: dict[int, tuple] = {}
     waiting = None  # the account or total whose amounts come next, sometimes on the next page
     named = None  # the line whose name can run on below its amounts
+    title = ""  # the name beside the last code
     account = ""  # the code of the last line
     again: list[str] = []  # what follows an account code before any amounts
     for number, rows in pages:
         texts = [_text(r) for r in rows]
         top = next((i for i, t in enumerate(texts[:9]) if STAGES.search(t)), None)
-        if top is None or not texts[top - 1].endswith(budget.year):
+        newer = top is not None and STAGES.search(texts[top])["change"]
+        if top is None or not re.search(rf"\b{budget.year}( Variance To)?$", texts[top - 1]):
             budget.skipped.append(number)
             continue
         named = None
-        edges = [x1 for _, x1, _ in rows[top][-COLUMNS:]]
+        # Since 2026 the change follows the amounts, and an account's name stands beside its code.
+        edges = [x1 for _, x1, word in rows[top + 1][:-1] if word != "Per"] if newer else [x1 for _, x1, _ in rows[top][-COLUMNS:]]
         for row in _mend_rows(rows[top + 2:]) if budget.scanned else rows[top + 2:]:
             text = _mend(_text(row)) if budget.scanned else _text(row)
             label, amounts = _split(row, edges)
+            if newer and not label and any(a is not None for a in amounts):
+                amounts[-1] = amounts[-1] or Decimal(0)  # these blanks stay empty; the totals prove it
+            beside = newer and CODE_AND_NAME.match(text)
+            if beside:
+                text = beside[1]
             if budget.scanned and sum(a is not None for a in amounts) >= FEWEST and not any(abs(x1 - edges[-1]) < NEAR and re.search(r"\d", word) for _, x1, word in row if _amount(word) is None):
                 amounts[-3:] = [a or Decimal(0) for a in amounts[-3:]]  # the text of a scan leaves out the blanks to fill in; the totals prove it
-            filled = amounts[-1] is not None and (budget.scanned or None not in amounts)
+            filled = amounts[-1] is not None and (budget.scanned or newer or None not in amounts)
             code, heading = CODE.match(text), HEADING.match(text)
             # An account at the foot of a page is printed again at the top of the next, for the rest of its name or for all of it.
             if (code or heading) and isinstance(waiting, re.Match):
@@ -127,10 +136,14 @@ def add_report(budget: MunicipalBudget, pages) -> dict[int, tuple]:
             if filled:
                 if label == "Grand Total":
                     _add(budget, number, label, amounts[-1], budget.lines)
+                elif newer and label == "Grand":  # "Total" is below it; this one takes the spending from the revenue
+                    net = sum(x.amount if x.side == "expense" else -x.amount for x in budget.lines)
+                    if abs(net - amounts[-1]) > ROUNDING:
+                        budget.unread.append((number, f"{text}: the lines come to {net:,}"))
                 elif waiting is None:
                     budget.unread.append((number, text))
                 elif isinstance(waiting, re.Match):
-                    named = Line(number, waiting["fund"], waiting["function"], waiting["object"], label, amounts[-1], "",
+                    named = Line(number, waiting["fund"], waiting["function"], waiting["object"], label or title, amounts[-1], "",
                                  {"R": "revenue", "E": "expense"}.get(at["Type"], ""),
                                  "Savings from earlier years" if waiting["object"].startswith(SAVINGS) else "")
                     if waiting["fund"] != at["Fund"] or at["Dept"] not in ("", waiting["function"]) or not named.side:
@@ -147,6 +160,7 @@ def add_report(budget: MunicipalBudget, pages) -> dict[int, tuple]:
                 if waiting:
                     budget.unread.append((number, f"no amounts before {text}"))
                 waiting, named, again = code, None, []
+                title = beside[2].rstrip(".") if beside else ""
             elif heading:
                 level = LEVELS.index(heading["level"])
                 named = None
@@ -227,7 +241,7 @@ def add_summary(budget: MunicipalBudget, pages, under: dict[int, tuple]) -> None
 def read_pages(doc, year: str) -> MunicipalBudget | None:
     scanned = doc.metadata.get("producer") == scans.PRODUCER
     texts = [" ".join(p.get_text().split()) for p in doc]
-    report = [(n, page_rows(doc[n - 1])) for n, t in enumerate(texts, 1) if REPORT in t]
+    report = [(n, page_rows(doc[n - 1])) for n, t in enumerate(texts, 1) if REPORT.search(t)]
     if len(report) < FEWEST_PAGES:
         return None
     front = [(n, page_rows(doc[n - 1])) for n in range(2, report[0][0])]

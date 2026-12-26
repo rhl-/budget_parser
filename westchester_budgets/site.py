@@ -340,7 +340,7 @@ def municipal_budget(model: Model, root: Path, place: str, reports: list[dict]) 
             "count": sum(len(s["lines"]) for g in ordered for s in g["sections"]),
             "revenue": budgeted_revenue(books[0], list(zip(earlier, books[1:])), period),
             "notes": list(dict.fromkeys(n for f in used for n in files[f]["notes"])), "url": files[used[0]]["copy"], "source": files[used[0]]["source"],
-            "detail": files[used[0]].get("detail", ""), "parts": [files[f]["copy"] for f in used[1:]]}
+            "stage": files[used[0]].get("stage", "adopted"), "detail": files[used[0]].get("detail", ""), "parts": [files[f]["copy"] for f in used[1:]]}
 
 
 def revenue_group(line: dict) -> str | None:

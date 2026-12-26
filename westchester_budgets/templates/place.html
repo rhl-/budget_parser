@@ -46,6 +46,7 @@
 <p class="note cite">Source: <a href="{{ sources.comptroller[1] }}">{{ sources.comptroller[0] }}</a>.</p>
 </section>
 {% endif %}{% endmacro %}
+{% macro not_final(m) %}{% if m.stage != "adopted" %} This is the {{ m.stage }} budget, a draft that can still change; the adopted budget is not on this site yet.{% endif %}{% endmacro %}
 {% macro spending_section(page) %}{% set a = page.actual %}{% set plan = page.budget or page.adopted %}
 <section class="band" id="spending">
 <h2>Actual: where the money went in {{ a.year | fy }}</h2>
@@ -64,10 +65,10 @@
 <p>The {{ "proposed " if b.document.stage is defined and b.document.stage != "adopted" and not b.document.voted }}{{ b.year | fy }} budget is <strong data-fact="budget|{{ page.key }}|{{ b.end }}">{{ b.total | money }}</strong>, {{ moved(b.total, b.before_total) }} from {{ b.before_year | fy }}.
 {% if b.changes.up %}The largest increase is {{ b.changes.up[0].name | uncap }}, up {{ (b.changes.up[0].now - b.changes.up[0].before) | money }}.{% endif %}</p>
 {% elif m and page.is_county %}
-<p>The county's {{ m.year | fy }} operating budget is <strong data-fact="budget|{{ page.key }}|{{ m.end }}">{{ m.total | money }}</strong>{% if m.compare %}, {{ moved(m.total, m.before_total) }} from {{ m.before_year | fy }}{% endif %}. It pays for most day-to-day county services.</p>
+<p>The county's {{ m.year | fy }} {{ m.stage ~ " " if m.stage != "adopted" }}operating budget is <strong data-fact="budget|{{ page.key }}|{{ m.end }}">{{ m.total | money }}</strong>{% if m.compare %}, {{ moved(m.total, m.before_total) }} from {{ m.before_year | fy }}{% endif %}. It pays for most day-to-day county services.{{ not_final(m) }}</p>
 <p class="also">Actual spending from all of the county's funds was <span data-fact="spending|{{ page.key }}|{{ page.last.year }}">{{ a.total | money }}</span> in {{ a.year | fy }}. That is a wider measure: it also counts building projects, the sewer and refuse districts, and all of Westchester Community College, which the operating budget leaves out or pays only part of.</p>
 {% elif m %}
-<p>The {{ m.year | fy }} adopted budget spends <strong data-fact="budget|{{ page.key }}|{{ m.end }}">{{ m.total | money }}</strong> from the general fund, which pays for most day-to-day services{% if m.compare %}. That is {{ moved(m.total, m.before_total) }} from {{ m.before_year | fy }}{% endif %}.</p>
+<p>The {{ m.year | fy }} {{ m.stage }} budget {{ "spends" if m.stage == "adopted" else "would spend" }} <strong data-fact="budget|{{ page.key }}|{{ m.end }}">{{ m.total | money }}</strong> from the general fund, which pays for most day-to-day services{% if m.compare %}. That is {{ moved(m.total, m.before_total) }} from {{ m.before_year | fy }}{% endif %}.{{ not_final(m) }}</p>
 {% else %}
 <p>{% if page.is_county %}The county government spent{% else %}Actual spending in {{ a.year | fy }} was{% endif %} <strong data-fact="spending|{{ page.key }}|{{ page.last.year }}">{{ a.total | money }}</strong>{% if page.is_county %} in {{ a.year | fy }}{% endif %}{% if a.compare %}, {{ moved(a.total, a.before_total) }} from {{ a.before_year | fy }}{% endif %}.</p>
 {% endif %}
@@ -140,16 +141,16 @@
 {{ compare_with(r, "budget-revenue-year", "budget") }}
 {{ category_table(r, "budget", "budget|" ~ page.key ~ "|" ~ m.end, "budget|" ~ page.key) }}
 {{ every_line(r, "budget", "Every source", "Source") }}
-<p class="note">What the general fund expected to collect when the budget was adopted, for {{ m.dates }}. It adds up to the budgeted spending below, within a few dollars of rounding.{% if r.groups | selectattr("name", "equalto", "Savings from earlier years") | list %} Savings from earlier years are money left over from past budgets, not new revenue.{% endif %}</p>
-<p class="note cite">Source: <a href="{{ m.url }}">{{ m.year | fy }} adopted budget (PDF)</a>.</p>
+<p class="note">What the general fund {{ "expected to collect when the budget was adopted" if m.stage == "adopted" else "would collect under this " ~ m.stage ~ " budget" }}, for {{ m.dates }}. It adds up to the budgeted spending below, within a few dollars of rounding.{% if r.groups | selectattr("name", "equalto", "Savings from earlier years") | list %} Savings from earlier years are money left over from past budgets, not new revenue.{% endif %}</p>
+<p class="note cite">Source: <a href="{{ m.url }}">{{ m.year | fy }} {{ m.stage }} budget (PDF)</a>.</p>
 </section>
 {% endif %}
 <section class="band" id="budget">
 <h2>Planned: where the {{ m.year | fy }} budget goes</h2>
 {{ compare_with(m, "budget-year", "budget") }}
 {{ category_table(m, "budget", "budget|" ~ page.key ~ "|" ~ m.end, "budget|" ~ page.key) }}
-<p class="note">The general fund, as adopted, for {{ m.dates }}.{% if m.others %} Other funds, such as {% if page.place.kind == "city" %}building projects, parking or debt{% else %}water, sewer or library{% endif %} funds, spend {{ m.others | money }} more. Transfers between funds are counted in both.{% endif %} It is the newest budget read so far, and leaves out changes made after it was adopted.{% if page.is_county %} Sales tax shared with local governments is money the county collects and passes on. The groups are ours; the lines are the county's.{% if m.compare %} The {{ m.before_year | fy }} amounts are as printed in the {{ m.year | fy }} book.{% endif %}{% endif %}</p>
-<p class="note cite">Source: <a href="{{ m.url }}">{{ m.year | fy }} adopted budget (PDF)</a>{% for p in m.parts %}, <a href="{{ p }}">part {{ loop.index + 1 }}</a>{% endfor %}.</p>
+<p class="note">The general fund, as {{ "adopted" if m.stage == "adopted" else "planned in the " ~ m.stage ~ " budget" }}, for {{ m.dates }}.{% if m.others %} Other funds, such as {% if page.place.kind == "city" %}building projects, parking or debt{% else %}water, sewer or library{% endif %} funds, spend {{ m.others | money }} more. Transfers between funds are counted in both.{% endif %} It is the newest budget read so far{% if m.stage == "adopted" %}, and leaves out changes made after it was adopted{% endif %}.{{ not_final(m) }}{% if page.is_county %} Sales tax shared with local governments is money the county collects and passes on. The groups are ours; the lines are the county's.{% if m.compare %} The {{ m.before_year | fy }} amounts are as printed in the {{ m.year | fy }} book.{% endif %}{% endif %}</p>
+<p class="note cite">Source: <a href="{{ m.url }}">{{ m.year | fy }} {{ m.stage }} budget (PDF)</a>{% for p in m.parts %}, <a href="{{ p }}">part {{ loop.index + 1 }}</a>{% endfor %}.</p>
 </section>
 <section class="band" id="lines">
 <h2>All {{ '{:,}'.format(m.count) }} general fund lines</h2>
@@ -278,7 +279,7 @@
 
 <section class="band" id="documents">
 <h2>Documents and sources</h2>
-{% if m %}<ul><li><a href="{{ m.url }}">{{ m.year | fy }} adopted budget (PDF)</a>, from the <a href="{{ m.source }}">official website</a>{% if m.notes %}
+{% if m %}<ul><li><a href="{{ m.url }}">{{ m.year | fy }} {{ m.stage }} budget (PDF)</a>, from the <a href="{{ m.source }}">official website</a>{% if m.notes %}
 <details><summary>{{ m.notes | length }} {{ "note" if m.notes | length == 1 else "notes" }} about the book</summary><ul>{% for n in m.notes %}<li>{{ n }}</li>{% endfor %}</ul></details>{% endif %}</li></ul>{% endif %}
 {% if page.documents %}
 <ul>{% for d in page.documents %}<li><a href="{{ d.url }}">{{ d.budget_year | fy }} budget book (PDF)</a>: {{ "not used, because the lines read do not add up to the budget the district reported to the state" if not d.verified and "stage" in d else "the lines add up to the total printed in the book" if d.verified and d.get("checked_against") == "book" else "not yet verified" if not d.verified else "the lines add up to the budget the district reported to the state" if "stage" in d else "every line adds up to the printed totals" }}.

@@ -1,0 +1,65 @@
+side,fund,function,object,department,description,amount,page,group,file
+expense,A,10,"",Board of Legislators,Board of Legislators,6839991.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,11,"",County Executive,Office of the County Executive,4259055.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,11,"",County Executive,Youth Bureau,3835326.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,11,"",County Executive,Office for People with Disabilities,605785.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,11,"",County Executive,Economic Development,2126816.0,28,Economic development,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,11,"",County Executive,Tourism,1534160.0,28,Economic development,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,11,"",County Executive,Energy Conservation,195737.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,11,"",County Executive,Advocacy & Community Services,988506.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,11,"",County Executive,Office for Women,2465096.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,12,"",Human Resources,Human Resources,6840411.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,13,"",Budget,Budget,3002255.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,14,"",Board of Elections,Board of Elections,29835848.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,15,"",Finance,Finance,6843380.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,16,"",Information Technology,Information Technology,10829919.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,17,"",Acquisition & Contract,Acquisition & Contract,399049.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,18,"",Law,Law,3237784.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,19,"",Planning,Planning,6082233.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,33,"",Human Rights Commission,Human Rights Commission,1485770.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,36,"",Tax Commission,Tax Commission,345778.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,21,"",County Clerk,County Clerk,7588096.0,28,General government,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,22,"",Social Services,Social Services,798486264.0,28,Social services,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,24,"",Senior Programs & Services,Senior Programs & Services,5117088.0,28,Social services,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,25,"",Consumer Protection,Consumer Protection,2777811.0,28,Community services,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,26,"",Community Mental Health,Community Mental Health,16125626.0,29,Health,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,27,"",Health,Health,207427718.0,29,Health,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,31,"",Laboratories & Research,Laboratories & Research,19824425.0,29,Health,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,20,"",Emergency Services,Emergency Services,16256845.0,29,Public safety,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,35,"",Correction,Correction,155794400.0,29,Public safety,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,37,"",District Attorney,District Attorney,38331849.0,29,Public safety,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,38,"",Public Safety,Public Safety,70537757.0,29,Public safety,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,39,"",Probation,Probation,48706687.0,29,Public safety,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,40,"",Public Administrator,Public Administrator,1192237.0,29,Public safety,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,41,"",Solid Waste Commission,Solid Waste Commission,2334768.0,29,Public safety,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,43,"",Office of Assigned Counsel,Office of Assigned Counsel,28178070.0,29,Public safety,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,42,"","Parks, Rec & Conservation","Parks, Rec & Conservation",87863694.0,29,Culture and recreation,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,44,"",Transportation,Transportation,257504883.0,29,Transportation,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,46,"",Public Works,Public Works,23233530.0,29,Public works,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,51,"",Debt Service,Debt Service,113512683.0,29,Debt service,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,52,"",Miscellaneous Budgets,Miscellaneous Budgets,71683911.0,29,Other shared costs,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,"","",Sales Tax Distributed,Sales Tax Distributed,248781270.0,29,Sales tax shared with local governments,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,1650,"",Retirement Systems,Retirement Systems,88106538.0,29,Employee benefits,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,1651,"",FICA/Medicare,FICA/Medicare,36613822.0,29,Employee benefits,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,1680,"",Employee Hlth Insurance,Employee Hlth Insurance,231850401.0,29,Employee benefits,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,1710,"",MCTD Mobility Tax,MCTD Mobility Tax,0.0,29,Employee benefits,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,1715,"",Employee Benefit Fund,Employee Benefit Fund,6167000.0,29,Employee benefits,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,1720,"",Unemployment Insurance,Unemployment Insurance,685000.0,30,Employee benefits,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,4937,"",Contribution 6-N Fund,Contribution 6-N Fund,1000000.0,30,Other shared costs,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,4945,"",Cont-Workers Comp Fund,Cont-Workers Comp Fund,9000000.0,30,Employee benefits,county-of-westchester_2027_proposed_d0539470.pdf
+expense,A,2165,"",WCC Sponsor Contribution,WCC Sponsor Contribution,26200000.0,30,Education,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,State Aid,447696785.0,31,State aid,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Federal Aid,224808455.0,31,Federal aid,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Real Property Taxes,580851659.0,31,Property tax,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Payments in Lieu of Taxes,8424468.0,31,Other property charges,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Sales and Use Tax,1049710000.0,31,Sales and use taxes,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Auto Use Tax (DMV Registrations),18251000.0,31,Other taxes,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Mortgage Recording Tax,21310000.0,31,Other taxes,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Hotel Occupancy Tax,9345000.0,31,Sales and use taxes,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Departmental Income,162818287.0,31,Fees and charges,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Indirect Cost Recovery,3504761.0,31,Transfers from other funds,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Interest on Investments,13121000.0,31,"Fines, interest, rent and other",county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Inter-Fund Transfers,17068739.0,31,Transfers from other funds,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Bond and Note Revenues,12930000.0,31,Borrowing,county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Tobacco Settlement Payment,1240000.0,31,"Fines, interest, rent and other",county-of-westchester_2027_proposed_d0539470.pdf
+revenue,A,"","",Sales Tax Distributed,Miscellaneous,141555118.0,31,"Fines, interest, rent and other",county-of-westchester_2027_proposed_d0539470.pdf

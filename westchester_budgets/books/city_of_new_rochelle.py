@@ -18,6 +18,15 @@ Books up to 2018 are from older software, with the city's own codes:
 
 The book of 2014 is a scan. Its text copy misreads digits in too many lines and totals for them to prove each other, so it is not read.
 
+The budget for 2027 is from an online budget tool. A page or more for each department lists its accounts, then all of the general
+fund's revenue is listed again in one place. A long name or account number is wrapped above and below its amounts:
+
+                               1230-41350-
+    NOT FOR PROFIT GRANT                             -     70,000     70,000     70,000     70,000
+                                     24137
+
+It prints totals for every kind of cost and department, but none for the general fund's spending. Its revenue proves that.
+
 Summary Table I states the revenue and the spending of every fund, so each fund is held against it.
 """
 from __future__ import annotations
@@ -30,7 +39,7 @@ from pathlib import Path
 import pymupdf
 
 from ..municipal_pdf import (OTHER_REVENUE, PAGE_TITLE, ROUNDING, TOTAL, Line, MunicipalBudget, Total, _collapse, _trailing_amounts,
-                             page_rows, read_department_pages)
+                             page_rows, parse_amount, read_department_pages)
 
 LEAST_PAGES = 5  # of spending, in any book this knows
 OVERPRINTED = re.compile(r"\b([A-Z]{3,}) \1 \1\b")  # "CITY CITY CITY"; a year can head three columns in any book
@@ -50,6 +59,14 @@ OLD_JOINED = re.compile(r"(?P<object>\d{3}\.[\dA-Z]|\d{5})(?=[A-Z])")  # "148.3O
 OLD_OVERLAP = re.compile(r"(?<=^\d{3}\.\d)([A-Z])(\d)(?=[A-Z])")  # "220.1E7QUIPMENT" is 220.17 with its last digit over the name
 UNFINISHED = ("PROPOSED", "RECOMMEND")  # headings that were left standing over an adopted budget
 DEPARTMENT_LETTERS = re.compile(r"^[A-Z\d]{1,4} ?- ?(?=\S)")  # "CC - CITY COUNCIL"
+
+ONLINE_FOOTER = re.compile(r"20\d\d (Proposed|Adopted) Budget \| City of New Rochelle\s+Page \d+")
+ONLINE_ACCOUNT = re.compile(r"(?P<function>\d{4})-(?P<object>\d{4,5}(-\d{3,5}[A-Z]?)*)")
+ONLINE_CODE = re.compile(r"\d{4}-\d{4,5}(-\d{3,5}[A-Z]?)*-?")
+ONLINE_CODE_END = re.compile(r"\d{3,5}[A-Z]?")
+ONLINE_END = re.compile(r"^INTERNAL SERVICE FUNDS$", re.M)  # the general fund is before this page
+ONLINE_ROW_GAP = 8  # points between the middles of two rows
+ONLINE_COLUMNS = 5  # last year's actuals, this year's budget, actuals and forecast, and the new budget
 
 FUND_NAMES = {  # the funds as Summary Table I calls them, by the start of the name on their own pages
     "A": "GENERAL", "Community": "COMMUNITY DEVELOPMENT", "Housing": "HOUSING ASSISTANCE", "Home": "HOME PROGRAM", "Liability": "LIABILITY AND CASUALTY",
@@ -373,8 +390,94 @@ def _with_state_codes(budget: MunicipalBudget) -> None:
             budget.names[code] = name
 
 
+def _online_rows(page) -> list[tuple[str, str, list[Decimal | None]]]:
+    """Each row as (words, account number, amounts), with a name or number that is wrapped put together."""
+    words = sorted(((w[1] + w[3]) / 2, w[0], w[2], w[4]) for w in page.get_text("words"))
+    rows, last = [], None
+    for word in words:
+        if last is None or word[0] - last >= ONLINE_ROW_GAP:
+            rows.append([])
+        rows[-1].append(word)
+        last = word[0]
+    out = []
+    for row in rows:
+        code, across = "", sorted(row, key=lambda w: w[1])
+        if first := next((w for w in across if ONLINE_CODE.fullmatch(w[3])), None):
+            left, right = first[1], first[2]
+            rest = [w for w in across if w[3][-1:] != "-" and w[0] > first[0] and left <= w[1] and w[2] <= right + 2 and ONLINE_CODE_END.fullmatch(w[3])]
+            code = first[3] + (rest[0][3] if first[3].endswith("-") and rest else "")
+            left = min([left, *(w[1] for w in rest)])
+            named, amounts = [w for w in row if w[1] < left], [w for w in across if w[1] > right]
+        else:
+            cut = len(across)
+            while cut and (across[cut - 1][3] == "-" or parse_amount(across[cut - 1][3]) is not None):
+                cut -= 1
+            named, amounts = [w for w in row if w in across[:cut]], across[cut:]
+        names: list[list[tuple]] = []
+        for word in named:
+            if not names or word[0] - names[-1][0][0] > 2:  # words of one printed line can differ by a fraction of a point
+                names.append([])
+            names[-1].append(word)
+        out.append((" ".join(w[3] for line in names for w in sorted(line, key=lambda n: n[1])), code,
+                    [Decimal(0) if w[3] == "-" else parse_amount(w[3]) for w in amounts]))
+    return out
+
+
+def _read_online(doc, year: str) -> MunicipalBudget:
+    budget = MunicipalBudget("new-rochelle-online", year)
+    side = ""
+    group_from = department_from = 0  # the first line that the next total adds up
+    everything: dict[str, Decimal] = {}  # the revenue as listed in one place
+    listed = False
+    by_department: Counter = Counter()
+    for number, page in enumerate(doc, 1):
+        if ONLINE_END.search(page.get_text()):
+            budget.remarks.append("only the general fund is read; this book numbers the accounts of its other funds in another way")
+            break
+        for name, code, amounts in _online_rows(page):
+            if heading := re.match(r"(?:SUMMARY OF (REVENUE|EXPENDITURE)S|(Revenue|Expenditure)s by )", name):
+                side = "revenue" if (heading[1] or heading[2]).upper() == "REVENUE" else "expense"
+            if named := re.fullmatch(r"(\d{4}) - ([A-Z].*)", name):  # the chart above the table cuts a long name short
+                words = " ".join(w for w in named[2].split() if not re.fullmatch(r"-?\$?[\d,.]+%?", w)).removesuffix(" -")
+                budget.names[named[1]] = max(words, budget.names.get(named[1], ""), key=len)
+            account = ONLINE_ACCOUNT.fullmatch(code)
+            filled = len(amounts) == ONLINE_COLUMNS and None not in amounts
+            if account and not filled:
+                budget.unread.append((number, f"{name} {code}"))
+            elif account and side == "revenue" and listed:  # again, with its department
+                by_department[code] += amounts[-1]
+            elif account:
+                line = Line(number, "A", account["function"], account["object"].replace("-", "."), name, amounts[-1], "", side,
+                            "Savings from earlier years" if side == "revenue" and account["object"].startswith(("98", "99")) else "")
+                budget.lines.append(line)
+                if side == "revenue":
+                    everything[code] = everything.get(code, Decimal(0)) + amounts[-1]
+            elif filled and name.startswith("Total "):
+                whole = name in ("Total Revenues", "Total Expenditures")
+                lines = budget.lines[department_from if whole else group_from:]
+                if lines:
+                    total = Total(number, name, amounts[-1], lines=lines, after=lines[-1])
+                    total.off_by = total.amount - sum(x.amount for x in lines)
+                    total.matches = abs(total.off_by) <= ROUNDING
+                    budget.totals.append(total)
+                group_from = len(budget.lines)
+                if whole:
+                    department_from = group_from
+                    listed = listed or bool(lines) and side == "revenue"
+    budget.uncovered = [x for x in budget.lines[department_from:] if x.amount]
+    for code in sorted({*everything, *by_department}):
+        if by_department and everything.get(code, 0) != by_department[code]:
+            budget.unread.append((0, f"revenue {code}: {everything.get(code, 0):,} in the full list, {by_department[code]:,} by department"))
+    sums = {s: sum(x.amount for x in budget.lines if x.side == s) for s in ("revenue", "expense")}
+    if abs(sums["revenue"] - sums["expense"]) > ROUNDING:
+        budget.unread.append((0, f"revenue of {sums['revenue']:,} against spending of {sums['expense']:,}"))
+    return budget
+
+
 def read(path: Path, year: str, scan: Path | None) -> MunicipalBudget | None:
     with pymupdf.open(path) as doc:
+        if sum(bool(ONLINE_FOOTER.search(p.get_text())) for p in doc) > len(doc) / 2:
+            return _read_online(doc, year)
         pages, old = _pages(doc)
     titles = [t for t in map(_title, pages) if t]
     if sum(t["kind"] == "APPROPRIATIONS" for t in titles) < LEAST_PAGES:

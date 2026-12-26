@@ -88,7 +88,7 @@ class Link:
 class Statement:
     government: str
     period: Period
-    basis: str  # actual or adopted
+    basis: str  # actual or adopted, or what a budget not adopted yet calls itself: proposed, tentative or preliminary
     funds: str  # all, general or other
     source: str
     spending: float
@@ -278,7 +278,7 @@ class Model:
         return Period.ending(year, self.governments[government].year_ends)
 
     def _read_adopted(self):
-        books = {f: r["budget_year"] for r in json.loads((self.data / "municipal/report.json").read_text()) for f in (*r.get("parts", {}), r["file"])}
+        books = {f: r for r in json.loads((self.data / "municipal/report.json").read_text()) for f in (*r.get("parts", {}), r["file"])}
         for path in sorted((self.data / "municipal").glob("*/*.csv")):
             place, period = path.parent.name, self.budget_period(path.parent.name, path.stem)
             by_funds = defaultdict(list)
@@ -291,7 +291,9 @@ class Model:
                     "description": r["description"], "amount": float(r["amount"]), "page": int(r["page"])})
             for funds, rows in by_funds.items():
                 spent, raised = (sum(r["amount"] for r in rows if r["side"] == side) for side in ("spending", "revenue"))
-                self._add(Statement(place, period, "adopted", funds, f"{books[r['file']]} budget book", spent, raised), rows)
+                source = books[book[-1]["file"]]
+                basis = source.get("stage", "adopted") if self.budget_period(place, source["budget_year"]) == period else "adopted"  # beside it is last year's
+                self._add(Statement(place, period, basis, funds, f"{source['budget_year']} budget book", spent, raised), rows)
         for document in json.loads((self.data / "budgets/report.json").read_text()):
             if not document["verified"]:
                 continue

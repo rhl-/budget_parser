@@ -606,6 +606,24 @@
   ]
  },
  {
+  "place": "city-of-new-rochelle",
+  "budget_year": "2027",
+  "file": "city-of-new-rochelle_2027_proposed_54419356.pdf",
+  "stage": "proposed",
+  "source": "https://www.newrochelleny.gov/DocumentCenter/View/23580/2027-Proposed-Budget",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-city/city-of-new-rochelle_2027_proposed_54419356.pdf",
+  "layout": "new-rochelle-online",
+  "verified": true,
+  "lines": 1588,
+  "problems": [],
+  "totals": 340,
+  "detail": "",
+  "problem_count": 0,
+  "notes": [
+   "only the general fund is read; this book numbers the accounts of its other funds in another way"
+  ]
+ },
+ {
   "place": "city-of-peekskill",
   "budget_year": "2017",
   "file": "city-of-peekskill_2017_adopted_98dc1b9a.pdf",
@@ -1669,6 +1687,52 @@
   ]
  },
  {
+  "place": "county-of-westchester",
+  "budget_year": "2027",
+  "file": "county-of-westchester_2027_proposed_d0539470.pdf",
+  "stage": "proposed",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2027/2027_Proposed_Operating_Budget_Book.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2027_proposed_d0539470.pdf",
+  "layout": "county-comparison",
+  "verified": true,
+  "lines": 64,
+  "problems": [],
+  "totals": 9,
+  "detail": "",
+  "problem_count": 0,
+  "notes": [
+   "page 29: Pub Safety, Correct. & Courts: printed total differs from its lines by $1"
+  ]
+ },
+ {
+  "place": "county-of-westchester",
+  "budget_year": "2027",
+  "file": "county-of-westchester_2027_proposed_dc7c001c.pdf",
+  "stage": "proposed",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2027/2027_Proposed_Special_Districts_Budget.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2027_proposed_dc7c001c.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
+  "place": "county-of-westchester",
+  "budget_year": "2027",
+  "file": "county-of-westchester_2027_proposed_e67cf882.pdf",
+  "stage": "proposed",
+  "source": "https://www.westchestercountyny.gov/images/stories/budget/2027/2027_proposed_capital_budget.pdf",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-county/county-of-westchester_2027_proposed_e67cf882.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
   "place": "town-of-bedford",
   "budget_year": "2019",
   "file": "town-of-bedford_2019_adopted_cf3fc2ac.pdf",
@@ -1813,8 +1877,25 @@
   "detail": "",
   "problem_count": 0,
   "notes": [
+   "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
    "pages 105: accounts listed without a column headed as adopted for this year; not read"
   ]
+ },
+ {
+  "place": "town-of-bedford",
+  "budget_year": "2027",
+  "file": "town-of-bedford_2027_tentative_e6c6f15f.pdf",
+  "stage": "tentative",
+  "source": "https://www.bedfordny.gov/DocumentCenter/View/5403/2027-TENTATIVE-BUDGET",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-bedford_2027_tentative_e6c6f15f.pdf",
+  "layout": "org-object",
+  "verified": true,
+  "lines": 1220,
+  "problems": [],
+  "totals": 239,
+  "detail": "",
+  "problem_count": 0,
+  "notes": []
  },
  {
   "place": "town-of-cortlandt",
@@ -2416,6 +2497,34 @@
   "notes": []
  },
  {
+  "place": "town-of-mamaroneck",
+  "budget_year": "2027",
+  "file": "town-of-mamaroneck_2027_tentative_0a7920e4.pdf",
+  "stage": "preliminary",
+  "source": "https://www.townofmamaroneckny.gov/DocumentCenter/View/8934/2027-Preliminary-Budget-Book-PDF",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-mamaroneck_2027_tentative_0a7920e4.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
+  "place": "town-of-mamaroneck",
+  "budget_year": "2027",
+  "file": "town-of-mamaroneck_2027_tentative_5b1f9084.pdf",
+  "stage": "tentative",
+  "source": "https://www.townofmamaroneckny.gov/DocumentCenter/View/8869/2027-Tentative-Budget-PDF",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-mamaroneck_2027_tentative_5b1f9084.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
+  ]
+ },
+ {
   "place": "town-of-mount-pleasant",
   "budget_year": "2026",
   "file": "town-of-mount-pleasant_2026_adopted_c1d62f22.pdf",
@@ -2718,6 +2827,24 @@
   "problem_count": 0,
   "notes": [
    "The summary at the front of the book sorts some amounts of these funds under other headings than its list of accounts, with the same totals: Commercial Refuse District #1."
+  ]
+ },
+ {
+  "place": "town-of-new-castle",
+  "budget_year": "2027",
+  "file": "town-of-new-castle_2027_tentative_14befe36.pdf",
+  "stage": "preliminary",
+  "source": "https://www.mynewcastleny.gov/DocumentCenter/View/5959/2027-Preliminary-Budget-PDF",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-new-castle_2027_tentative_14befe36.pdf",
+  "layout": "budget-publication",
+  "verified": true,
+  "lines": 779,
+  "problems": [],
+  "totals": 708,
+  "detail": "",
+  "problem_count": 0,
+  "notes": [
+   "The summary at the front of the book sorts some amounts of these funds under other headings than its list of accounts, with the same totals: Commercial Refuse District #1, Enhanced Ambulance District, Highway Fund."
   ]
  },
  {
@@ -17717,6 +17844,7 @@
    "page 189: Total Fund A GENERAL FUND: the book prints -8,818,481.00, which is not what its lines add up to; the larger total they belong to is right",
    "page 189: Grand Total: the book prints -8,818,481.00, which is not what its lines add up to; the larger total they belong to is right",
    "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
+   "page 167: account A8040 0802 is out of order, but every reading of the scan gave the same code",
    "pages 85, 91, 161, 165, 172: accounts listed without a column headed as adopted for this year; not read"
   ]
  },
@@ -18139,6 +18267,28 @@
   "notes": [
    "the book prints some of its tables as they stood in the tentative budget; the changes it lists were made to them, and every fund then equals the book's summary of the adopted budget"
   ]
+ },
+ {
+  "place": "village-of-mamaroneck",
+  "budget_year": "2026-27",
+  "file": "village-of-mamaroneck_2026-27_tentative_f6047f9d.pdf",
+  "stage": "tentative",
+  "source": "https://www.villageofmamaroneckny.gov/DocumentCenter/View/2283/Fiscal-Year-2026-2027-Tentative-Budget-PDF",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-mamaroneck_2026-27_tentative_f6047f9d.pdf",
+  "layout": "mamaroneck-report",
+  "verified": false,
+  "lines": 710,
+  "problems": [
+   "page 18: unread row: Exp Cat 000010 LEGISLATIVE",
+   "page 18: unread row: Exp Cat 000011 JUDICIAL",
+   "page 18: unread row: Exp Cat 000012 EXECUTIVE",
+   "page 18: unread row: Exp Cat 000013 FINANCE",
+   "page 18: unread row: Exp Cat 000014 STAFF"
+  ],
+  "totals": 294,
+  "detail": "",
+  "problem_count": 25,
+  "notes": []
  },
  {
   "place": "village-of-mount-kisco",
@@ -20659,6 +20809,20 @@
    "page 8: Exhibit A, spending of fund F: printed total differs from its lines by $1",
    "this book also prints the 2024-25 budget as adopted, beside its own, but does not say how much of the village's savings that one used",
    "pages 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91: accounts listed without a column headed as adopted for this year; not read"
+  ]
+ },
+ {
+  "place": "village-of-sleepy-hollow",
+  "budget_year": "2026-27",
+  "file": "village-of-sleepy-hollow_2026-27_tentative_15d00608.pdf",
+  "stage": "tentative",
+  "source": "https://sleepyhollowny.gov/DocumentCenter/View/4498/tentative-26-27-budget",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-village/village-of-sleepy-hollow_2026-27_tentative_15d00608.pdf",
+  "layout": null,
+  "verified": false,
+  "lines": 0,
+  "problems": [
+   "no known layout"
   ]
  },
  {
