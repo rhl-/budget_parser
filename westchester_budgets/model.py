@@ -18,6 +18,7 @@ from pathlib import Path
 
 from .municipal_pdf import general_fund
 from .places import slug
+from .school_books import year_columns
 
 GOVERNS = {"city": "City", "town": "Town", "village": "Village"}
 # How the comptroller's groups that sit outside its printed totals move money.
@@ -296,9 +297,9 @@ class Model:
                 continue
             place, year = document["place"], document["budget_year"]
             rows = read_csv(self.data / "budgets" / place / f"{year}.csv")
-            # Each book prints two years. The older one is that book's version, which can differ from the year's own book.
+            # Each book prints two or three years. An older one is that book's version, which can differ from the year's own book.
             settled = "url" not in document or document["voted"] or document["stage"] == "adopted"
-            for column in list(rows[0])[5:7]:
+            for column in year_columns(rows[0]):
                 lines = [{"side": "spending", "flow": "own", "category": r["section"], "code": r["code"], "description": r["description"],
                           "amount": float(r[column] or 0), "page": int(r["page"])} for r in rows]
                 self._add(Statement(place, self.budget_period(place, column), "adopted" if settled or column != year else "proposed", "general", f"{year} budget book",

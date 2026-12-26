@@ -19,6 +19,7 @@ from pathlib import Path
 from .crosscheck import with_money
 from .headcount import steady
 from .municipal_pdf import general_fund
+from .school_books import year_columns
 
 NOT_REVENUE = {"Other Sources", "Proceeds of Debt"}  # borrowing and transfers in, which the state leaves out of its total
 NOT_SPENDING = {"Other Uses"}  # transfers out, which the state leaves out of its total
@@ -192,7 +193,7 @@ def expected(data: Path) -> dict[str, float]:
     # Older school budgets are shown as the newest book that has them prints them.
     for r in sorted((r for r in json.loads((data / "budgets/report.json").read_text()) if r["verified"]), key=lambda r: r["budget_year"]):
         rows = _read(data / "budgets" / r["place"] / f"{r['budget_year']}.csv")
-        for column in list(rows[0])[5:7]:
+        for column in year_columns(rows[0]):
             out[f"printed|{r['place']}|{int(column[:4]) + 1}"] = sum(float(x[column] or 0) for x in rows)
     beds = {p["beds_code"]: p["place"] for p in loaded["places"].values() if p["beds_code"]}
     for r in _read(data / "accounts/spending.csv"):

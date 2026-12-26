@@ -2,6 +2,7 @@
 import csv
 import json
 from collections import defaultdict
+from decimal import Decimal
 from pathlib import Path
 
 import pymupdf
@@ -98,3 +99,11 @@ def test_every_listed_book_is_published_or_says_why():
     for r in REPORT:
         assert r["verified"] or r["errors"]
         assert (ROOT / f"data/budgets/{r['place']}/{r['budget_year']}.csv").exists() == r["verified"]
+
+
+def test_a_budget_from_two_years_before_has_a_column_of_its_own():
+    line = lambda amount: school_books.school_pdf.Line(19, "1010", "400", "", "CONTRACTUAL", Decimal(amount), "1010.400", 7)
+    read = {"names": {}, "lines": {(19, 7): {"2021-22": line(3), "2020-21": line(2), "2019-20": line(1)}, (20, 1): {"2019-20": line(9)}}}
+    rows = school_books.table(read, "2021-22", {"1010": "Board of Education"})
+    assert school_books.year_columns(rows[0]) == ["2021-22", "2020-21", "2019-20"]
+    assert [(r["2021-22"], r["2020-21"], r["2019-20"]) for r in rows] == [(3, 2, 1), ("", "", 9)]

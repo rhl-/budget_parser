@@ -90,3 +90,21 @@ def test_the_code_a_place_is_read_with():
     names = {p.name for p in books.code_for("village-of-tarrytown")}  # it borrows from two other places' readers
     assert {"municipal_pdf.py", "scans.py", "village_of_tarrytown.py", "village_of_pelham.py", "town_of_cortlandt.py"} <= names
     assert "village_of_pelham.py" not in {p.name for p in books.code_for("village-of-larchmont")}
+
+
+def test_new_rochelles_older_books_list_some_accounts_by_school():
+    from westchester_budgets.books import new_rochelle_city_school_district as new_rochelle
+
+    def row(label, *figures):
+        return words((60 + 5 * len(label), label), *((x, t) for x, t in zip((400, 480, 550), figures) if t is not None))
+
+    pages = [[row("ACTUAL BUDGET BUDGET"), row("2110 - TEACHING"), row("164 AIDES SALARIES", "40,779", "42,021", "42,651"),
+              row("480 TEXTBOOKS"), row("NRHS", "222,805", "200,000", "180,000"), row("PRIVATE SCHOOLS", "69,975", "892672", "89,672"),
+              row("480 TOTAL", "292,780", "289,672", "269,672"), row("45E DURABLE SUPPLIES", "553", "tO,OOO", None), row("TOTAL", "293,333", "299,672", "269,672"),
+              words((400, "2,724"), (480, "o"), (550, "5,000")), row("1964.400 REFUND ON PROPERTY"),
+              row("Instruction, Supervision", "1,000", "1,000", "1,000")]]
+    budgets = new_rochelle.read([pages], "2017-18")
+    assert [(x.code, int(x.amount)) for x in budgets["2017-18"].lines] == [
+        ("2110.164", 42651), ("2110.480", 180000), ("2110.480", 89672), ("1964.400", 5000)]
+    assert [int(x.amount) for x in budgets["2016-17"].lines] == [42021, 200000, 89672, 10000, 0]
+    assert new_rochelle.read([[[row("A1010.400 CONTRACTUAL", "1", "2", "3")]]], "2024-25") == {}

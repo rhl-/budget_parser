@@ -20,6 +20,7 @@ from .trends import Trends
 from .words import listing, money, moved, percent, short
 from .municipal_pdf import general_fund
 from .places import slug
+from .school_books import year_columns
 from .rollover import AID_SURGE, Rollover
 
 HERE = Path(__file__).parent
@@ -220,12 +221,12 @@ def with_bars(rows: list[dict]) -> list[dict]:
 
 
 def school_budget(root: Path, place: str, documents: list[dict]) -> dict:
-    """The newest parsed budget. Each book prints the year before beside its own, and older books add the years before that."""
+    """The newest parsed budget. Each book prints a year or two before beside its own, and older books add the years before that."""
     books = [pl.read_csv(root / "budgets" / place / f"{d['budget_year']}.csv", schema_overrides={**CODES, "code": pl.String}, infer_schema_length=None) for d in documents]
     now = books[0].columns[5]
     amounts = {}  # year: amount by function; a year is taken from the newest book that prints it
     for book in books:
-        for column in book.columns[5:7]:
+        for column in year_columns(book.columns):
             if column not in amounts:
                 amounts[column] = dict(book.group_by("function").agg(pl.col(column).fill_null(0).sum()).rows())
     past = sorted((y for y in amounts if y < now), reverse=True)

@@ -158,6 +158,13 @@ def read(book: dict, reported: dict[str, dict[str, int]], st3: dict[str, dict[st
         result["notes"] += [f"{year}: {n}" for n in budget.notes()]
         for x in budget.lines:
             lines.setdefault((x.page, x.row), {})[year] = x
+    if wide:  # it also prints the budget of two years before, which counts only where it adds up too
+        year = year_before(year_before(book["budget_year"]))
+        budget = wide.budget(year, book["budget_year"])
+        if any(not budget.problems(amount) for amount in reported.get(year, {}).values()):
+            result["also"] = year
+            for x in budget.lines:
+                lines[x.page, x.row][year] = x
     if place and hasattr(place, "actuals"):
         result["st3"] = {year: against_st3(spent, st3[year]) for year, spent in place.actuals(readings, book["budget_year"]).items() if (st3 or {}).get(year)}
     # In the shared reader, a book without objects prints line names, not function names. A place's own reader knows which it has.
@@ -203,14 +210,20 @@ def function_title(function: str, state: dict[str, str], printed: dict[str, str]
 
 
 def table(read: dict, year: str, names: dict[str, str]) -> list[dict]:
-    """Rows in the format of data/budgets: this year's amount and the year before's, blank where the book has none."""
+    """Rows in the format of data/budgets: this year's amount and those of earlier years, blank where the book has none."""
     before, out = year_before(year), []
+    earlier = sorted({y for years in read["lines"].values() for y in years} - {year, before})
     for (page, _), years in sorted(read["lines"].items()):
-        x = years.get(year) or years[before]
+        x = years.get(year) or years.get(before) or years[earlier[0]]
         out.append({"code": x.code or x.function, "function": x.function, "object": x.object,
                     "section": (title := function_title(x.function, names, read["names"])), "description": x.description or title,
-                    **{y: plain(years[y].amount) if y in years else "" for y in (year, before)}, "printed_change": "", "page": page})
+                    **{y: plain(years[y].amount) if y in years else "" for y in (year, before, *earlier)}, "printed_change": "", "page": page})
     return out
+
+
+def year_columns(names) -> list[str]:
+    """The budgets a file in data/budgets holds, its own year first."""
+    return [n for n in names if re.fullmatch(r"\d{4}-\d\d", n)]
 
 
 def write(rows: list[dict], path: Path) -> None:

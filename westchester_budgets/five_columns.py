@@ -67,8 +67,8 @@ class Book:
         return tuple(sum((x.amounts[i] for x in self.lines), Decimal(0)) for i in range(5))
 
     def budget(self, year: str, book_year: str) -> SchoolBudget:
-        """The budget for the book's own year, or for the year before it."""
-        column = 4 if year == book_year else 2
+        """The budget for the book's own year, or for one of the two years before it."""
+        column = 4 - 2 * (int(book_year[:4]) - int(year[:4]))
         out = SchoolBudget(year, names={x.function: x.section for x in reversed(self.lines)})
         out.lines = [Line(x.page, x.function, x.object, x.section, x.description, x.amounts[column],
                           f"{x.function}.{x.object}" if x.object else x.function, x.row) for x in self.lines]

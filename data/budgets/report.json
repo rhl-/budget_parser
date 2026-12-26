@@ -1837,6 +1837,27 @@
  },
  {
   "place": "new-rochelle-city-school-district",
+  "budget_year": "2017-18",
+  "stage": "proposed",
+  "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2207/Nrps/d2fb0c33-da6b-47ea-9cb9-6f583659861c/City_School_District_of_New_Rochelle_2017-2018.pdf?disposition=inline",
+  "file": "new-rochelle-city-school-district_2017-18_proposed_b4f5d208.pdf",
+  "layout": "school-book",
+  "verified": false,
+  "total": 259761790,
+  "lines": 378,
+  "errors": [
+   "2017-18: the lines add up to $259,761,790, but the district reported $259,622,488 to the state"
+  ],
+  "notes": [],
+  "off": [
+   "the FY2016-17 lines come to $20,002 more"
+  ],
+  "voted": true,
+  "checked_against": "state",
+  "remarks": []
+ },
+ {
+  "place": "new-rochelle-city-school-district",
   "budget_year": "2021-22",
   "stage": "adopted",
   "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2207/Nrps/46cace73-12aa-4d92-befa-b9644eebf495/21-22_Budget_FINAL_Searchable_May_18_2021.pdf",
@@ -1853,7 +1874,8 @@
   ],
   "voted": true,
   "checked_against": "state",
-  "remarks": []
+  "remarks": [],
+  "also": "2019-20"
  },
  {
   "place": "new-rochelle-city-school-district",

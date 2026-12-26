@@ -160,6 +160,12 @@ def read_school_books(args) -> int:
     with ProcessPoolExecutor() as pool:
         read = {id(job): result for group, results in zip(turns.values(), pool.map(_read_school_books, turns.values())) for job, result in zip(group, results)}
     results = [read[id(job)] for job in jobs]
+    printed = {(r["place"], y) for r, _ in results if r["verified"] for y in (r["budget_year"], school_books.year_before(r["budget_year"]))}
+    for result, lines in results:
+        if (result["place"], result.get("also")) in printed:  # that year has a newer version or a book of its own
+            year = result.pop("also")
+            for years in lines["lines"].values():
+                years.pop(year, None)
     report = args.out / "report.json"
     own = [r for r in json.loads(report.read_text()) if "url" not in r]
     for entry in (r for r in json.loads(report.read_text()) if "url" in r):
