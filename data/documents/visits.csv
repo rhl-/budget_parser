@@ -5,41 +5,41 @@ city-of-peekskill,https://www.cityofpeekskillny.gov/,33,ok,"",0,47,47
 city-of-rye,http://www.ryeny.gov,0,refused,HTTP 403 for robots.txt,0,0,0
 city-of-white-plains,http://www.cityofwhiteplains.com,20,ok,"",0,37,36
 city-of-yonkers,http://www.yonkersny.gov,0,refused,HTTP 403 for robots.txt,0,0,0
-county-of-westchester,https://www.westchestercountyny.gov/,40,ok,"",4,15,14
-ardsley-union-free-school-district,http://www.ardsleyschools.org,0,refused,HTTP 403,0,0,1
+county-of-westchester,https://www.westchestercountyny.gov/,40,ok,"",0,15,14
+ardsley-union-free-school-district,http://www.ardsleyschools.org,0,refused,HTTP 403,0,0,3
 bedford-central-school-district,http://www.bcsdny.org,0,refused,HTTP 403,0,0,1
 blind-brook-rye-union-free-school-district,http://www.blindbrook.org,0,refused,HTTP 403,0,0,1
 briarcliff-manor-union-free-school-district,http://www.briarcliffschools.org,0,refused,HTTP 403,0,0,2
 bronxville-union-free-school-district,http://www.bronxvilleschool.org,0,refused,HTTP 403,0,0,0
 byram-hills-central-school-district,http://www.byramhills.org,0,refused,HTTP 403,0,0,0
-chappaqua-central-school-district,http://www.chappaquaschools.org,0,refused,HTTP 403,0,0,2
-croton-harmon-union-free-school-district,http://www.chufsd.org,0,refused,HTTP 403,0,0,1
+chappaqua-central-school-district,http://www.chappaquaschools.org,0,refused,HTTP 403,0,0,5
+croton-harmon-union-free-school-district,http://www.chufsd.org,0,refused,HTTP 403,0,0,2
 dobbs-ferry-union-free-school-district,http://www.dfsd.org,0,refused,HTTP 403,0,0,2
 eastchester-union-free-school-district,https://www.eufsdk12.org/,0,refused,HTTP 403,0,0,0
 edgemont-union-free-school-district,http://www.edgemont.org,0,refused,HTTP 403,0,0,1
-elmsford-union-free-school-district,http://www.eufsd.org,0,refused,HTTP 403,0,0,1
+elmsford-union-free-school-district,http://www.eufsd.org,0,refused,HTTP 403,0,0,2
 greenburgh-central-school-district,http://www.greenburghcsd.org,20,ok,"",2,19,0
 harrison-central-school-district,http://www.harrisoncsd.org,0,refused,HTTP 403,0,0,0
 hastings-on-hudson-union-free-school-district,http://www.hohschools.org,0,refused,HTTP 403,0,0,1
 hendrick-hudson-central-school-district,http://www.henhudschools.org,0,refused,HTTP 403,0,0,0
 irvington-union-free-school-district,http://www.irvingtonschools.org,0,refused,HTTP 403,0,0,1
 katonah-lewisboro-union-free-school-district,http://www.klschools.org,40,ok,"",0,0,11
-lakeland-central-school-district,http://www.lakelandschools.org,20,ok,"",147,101,56
-mamaroneck-union-free-school-district,http://www.mamkschools.org,0,refused,HTTP 403,0,0,2
+lakeland-central-school-district,http://www.lakelandschools.org,40,ok,"",267,115,56
+mamaroneck-union-free-school-district,http://www.mamkschools.org,0,refused,HTTP 403,0,0,3
 mount-pleasant-central-school-district,http://www.mtplcsd.org,0,refused,HTTP 403,0,0,2
-mount-vernon-school-district,https://www.mtvernoncsd.org/,0,refused,HTTP 403,0,0,1
+mount-vernon-school-district,https://www.mtvernoncsd.org/,0,refused,HTTP 403,0,0,2
 new-rochelle-city-school-district,https://www.nred.org/,40,ok,"",1,0,4
 north-salem-central-school-district,http://www.northsalemschools.org,0,refused,HTTP 403,0,0,1
 ossining-union-free-school-district,http://www.ossiningufsd.org,0,refused,HTTP 403,0,0,0
 peekskill-city-school-district,http://www.peekskillcsd.org,40,ok,"",0,67,0
-pelham-union-free-school-district,http://www.pelhamschools.org,0,refused,HTTP 403,0,0,1
+pelham-union-free-school-district,http://www.pelhamschools.org,0,refused,HTTP 403,0,0,2
 pleasantville-union-free-school-district,https://www.pleasantvilleschools.org/,40,ok,"",3,42,0
 pocantico-hills-central-school-district,https://www.pocanticohills.org/,36,ok,"",1,0,0
 port-chester-rye-union-free-school-district,http://www.portchesterschools.org,0,refused,HTTP 403,0,0,1
 rye-city-school-district,http://www.ryeschools.org,0,refused,HTTP 403,0,0,0
 rye-neck-union-free-school-district,https://www.ryeneck.org/,0,refused,HTTP 403,0,0,3
 scarsdale-union-free-school-district,http://www.scarsdaleschools.org,40,ok,"",5,48,0
-somers-central-school-district,http://www.somersschools.org,0,refused,HTTP 403,0,0,1
+somers-central-school-district,http://www.somersschools.org,0,refused,HTTP 403,0,0,4
 tuckahoe-union-free-school-district,http://www.tuckahoeschools.org,16,ok,"",0,30,4
 union-free-school-district-of-the-tarrytowns,http://www.tufsd.org,0,refused,HTTP 403,0,0,2
 valhalla-union-free-school-district,http://www.valhallaschools.org/,0,refused,robots.txt,0,0,0
@@ -51,10 +51,10 @@ town-of-cortlandt,https://www.townofcortlandtny.gov/,17,ok,"",0,13,13
 town-of-eastchester,https://www.eastchester.gov/,40,ok,"",0,13,13
 town-of-greenburgh,http://www.greenburghny.com/,0,refused,HTTP 403 for robots.txt,0,0,0
 town-of-lewisboro,https://www.lewisborony.gov/,0,refused,HTTP 403,0,0,0
-town-of-mamaroneck,https://www.townofmamaroneckny.gov/,39,ok,"",0,14,14
-town-of-mount-pleasant,https://www.mtpleasantny.gov/,37,ok,"",0,14,14
+town-of-mamaroneck,https://www.townofmamaroneckny.gov/,39,ok,"",0,11,15
+town-of-mount-pleasant,https://www.mtpleasantny.gov/,35,ok,"",0,14,14
 town-of-new-castle,https://www.mynewcastleny.gov/,37,ok,"",0,20,20
-town-of-north-castle,https://www.northcastleny.gov/,39,ok,"",0,22,22
+town-of-north-castle,https://www.northcastleny.gov/,38,ok,"",0,22,22
 town-of-north-salem,https://www.northsalemny.gov/,14,ok,"",7,5,7
 town-of-ossining,https://www.townofossiningny.gov/,40,ok,"",0,56,51
 town-of-pelham,https://townofpelhamny.gov/,15,ok,"",1,13,13
@@ -65,7 +65,7 @@ town-of-yorktown,https://www.yorktownny.gov/,40,ok,"",0,21,20
 village-of-ardsley,https://www.ardsleyvillage.gov/,0,refused,HTTP 403,0,0,0
 village-of-briarcliff-manor,http://www.briarcliffmanor.org,36,ok,"",3,19,52
 village-of-bronxville,https://www.villageofbronxville.gov/,15,ok,"",0,11,11
-village-of-buchanan,https://www.buchananny.gov/,2,ok,"",0,19,11
+village-of-buchanan,https://www.buchananny.gov/,3,ok,"",0,19,11
 village-of-croton-on-hudson,https://www.crotononhudson-ny.gov/,36,ok,"",3,374,371
 village-of-dobbs-ferry,http://www.dobbsferry.com,0,refused,HTTP 403,0,0,0
 village-of-elmsford,https://www.elmsford.gov/,18,ok,"",0,4,4
