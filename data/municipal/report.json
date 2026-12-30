@@ -2352,7 +2352,7 @@
   ],
   "totals": 365,
   "detail": "",
-  "problem_count": 749,
+  "problem_count": 754,
   "notes": [
    "page 164: Total Group 1 PERSONNEL SERVICES: printed total differs from its lines by $2.00",
    "this book is a scan; a program turned its pages into text, and the lines were then checked against its totals",
@@ -2367,9 +2367,11 @@
    "page 84: account A1385 1015 is out of order, but every reading of the scan gave the same code",
    "page 107: account A6310 4149 is out of order, but every reading of the scan gave the same code",
    "page 116: account A1318 4009 is out of order, but every reading of the scan gave the same code",
+   "page 117: account A41315 4101 is out of order, but every reading of the scan gave the same code",
    "page 148: account SF3470 4012 is out of order, but every reading of the scan gave the same code",
    "page 149: account F3410 4016 is out of order, but every reading of the scan gave the same code",
    "page 149: account F3410 4052 is out of order, but every reading of the scan gave the same code",
+   "page 155: account SR8160 4059 is out of order, but every reading of the scan gave the same code",
    "page 183: account B5650 1021 is out of order, but every reading of the scan gave the same code",
    "page 195: account B1900 4337 is out of order, but every reading of the scan gave the same code",
    "page 202: account A1680 2136 is out of order, but every reading of the scan gave the same code",
@@ -2484,24 +2486,9 @@
  {
   "place": "town-of-mamaroneck",
   "budget_year": "2027",
-  "file": "town-of-mamaroneck_2027_tentative_0a7920e4.pdf",
-  "stage": "preliminary",
-  "source": "https://www.townofmamaroneckny.gov/DocumentCenter/View/8934/2027-Preliminary-Budget-Book-PDF",
-  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-mamaroneck_2027_tentative_0a7920e4.pdf",
-  "layout": null,
-  "verified": false,
-  "lines": 0,
-  "problems": [
-   "no known layout"
-  ]
- },
- {
-  "place": "town-of-mamaroneck",
-  "budget_year": "2027",
-  "file": "town-of-mamaroneck_2027_tentative_5b1f9084.pdf",
-  "stage": "tentative",
-  "source": "https://www.townofmamaroneckny.gov/DocumentCenter/View/8869/2027-Tentative-Budget-PDF",
-  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-mamaroneck_2027_tentative_5b1f9084.pdf",
+  "file": "town-of-mamaroneck_2027_adopted_1c734ad5.pdf",
+  "source": "https://www.townofmamaroneckny.gov/DocumentCenter/View/9128/2027-Adopted-Budget-Book-PDF",
+  "copy": "https://github.com/rhl-/budget_parser/releases/download/documents-town/town-of-mamaroneck_2027_adopted_1c734ad5.pdf",
   "layout": null,
   "verified": false,
   "lines": 0,
