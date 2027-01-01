@@ -3,6 +3,7 @@ from . import offered, st3, staff
 
 SOURCES = {
     "comptroller": ("financial reports of local governments, State Comptroller", offered.COMPTROLLER),
+    "detailed": ("account-by-account financial reports, State Comptroller", offered.COMPTROLLER),
     "levies": ("tax rates and levies by municipality, Open NY", "https://data.ny.gov/d/iq85-sdzs"),
     "aid": ("state aid to school districts, Open NY", "https://data.ny.gov/d/9pb8-dg53"),
     "accounts": ("ST-3 financial reports, State Education Department", st3.PAGE),

@@ -206,6 +206,9 @@ def expected(data: Path) -> dict[str, float]:
             town, school = towns_by_code[r["swis_code"][:4]], codes[r["school_code"]]
             for k, payee in (("school", school), ("municipal", town), ("county", county)):
                 out[f"share|{town}|{school}|{payee}|{r['fiscal_year_ending']}"] = rates[k] / sum(rates.values()) * 100
+    for r in _read(data / "general_fund.csv"):
+        name = f"generalfund|{r['place']}|{r['ends'][:4]}"
+        out[name] = out.get(name, 0) + float(r["amount"])
     for r in _read(data / "checks/books.csv"):
         out[f"checked|{r['place']}|{r['budget_year']}"] = int(r["confirmed"])
         out[f"differ|{r['place']}|{r['budget_year']}"] = int(r["differs"])

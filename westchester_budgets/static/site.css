@@ -199,6 +199,22 @@ footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: 15px;
 #trend-elsewhere thead th:first-child { width: 26%; }
 #trend-elsewhere thead th:nth-child(2) { width: 32%; }
 .added .n { width: 6em; }
+.overs { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 26px 28px; margin: 18px 0 8px; }
+.overs > div { display: flex; flex-direction: column; }
+.overs .note { margin: 2px 0 10px; }
+.columns { display: flex; gap: 2px; height: 130px; position: relative; margin-top: auto; }
+.columns span { flex: 1 1 0; position: relative; }
+.columns b { position: absolute; left: 0; right: 0; min-height: 1px; background: var(--s1); }
+.columns .over { background: var(--s2); border-radius: 3px 3px 0 0; }
+.columns .under { border-radius: 0 0 3px 3px; }
+.columns .moved { background: var(--bg); border: 1.5px dashed var(--soft); }
+.columns hr { position: absolute; left: 0; right: 0; margin: 0; border: 0; border-top: 1px solid var(--soft); }
+.ends { display: flex; justify-content: space-between; margin: 4px 0 0; color: var(--soft); font-size: 13px; }
+.key.over-key::before { height: 12px; border: 0; background: var(--s2); border-radius: 3px; vertical-align: -1px; }
+.key.moved-key::before { height: 12px; border: 1.5px dashed var(--soft); border-radius: 3px; vertical-align: -1px; }
+#overspending .past { font-weight: 650; }
+#overspending .past small { font-weight: 400; }
+#overspending td.n small { white-space: nowrap; }
 .wide { overflow-x: auto; }
 .wide tbody th { white-space: nowrap; }
 #rollover .capped th { white-space: nowrap; }
