@@ -1,5 +1,5 @@
 {# Adopted budgets against actual spending, by category and year. Bars above the line are over budget. #}
-{% macro over_by(c) %}{{ c.over | abs | money }} {{ "over" if c.over >= 0 else "under" }}{% if c.percent is not none %} ({{ "%.1f" | format(c.percent | abs) }}%){% endif %}{% endmacro %}
+{% macro over_by(c) %}{{ c.over | abs | money }} {{ "over" if c.over >= 0 else "under" }}{% if c.percent is not none and c.percent < 200 %} ({{ "%.1f" | format(c.percent | abs) }}%){% endif %}{% endmacro %}
 {% macro cells(years) %}{% for c in years %}<td class="n{{ " past" if c.counts }}">{{ c.over | short(true) }}{{ "*" if c.moved }}<small>{{ c.spent | short }} of {{ c.budget | short }}</small></td>{% endfor %}{% endmacro %}
 {% macro lowered(name) %}{{ name | uncap }}{% endmacro %}
 {% macro listed(rows) %}{% for r in rows %}{{ caller(r) }}{{ "; " if not loop.last }}{% endfor %}{% endmacro %}
