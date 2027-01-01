@@ -16,6 +16,7 @@ from collections import defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
 
+from . import bond_budgets
 from .crosscheck import with_money
 from .headcount import steady
 from .municipal_pdf import general_fund
@@ -209,6 +210,9 @@ def expected(data: Path) -> dict[str, float]:
     for r in _read(data / "general_fund.csv"):
         name = f"generalfund|{r['place']}|{r['ends'][:4]}"
         out[name] = out.get(name, 0) + float(r["amount"])
+    for (place, year, basis), rows in bond_budgets.settled(_read(data / "bond_budgets.csv")).items():
+        if basis == "actual":
+            out[f"bondfund|{place}|{year}"] = sum(float(r["amount"]) for r in rows)
     for r in _read(data / "checks/books.csv"):
         out[f"checked|{r['place']}|{r['budget_year']}"] = int(r["confirmed"])
         out[f"differ|{r['place']}|{r['budget_year']}"] = int(r["differs"])

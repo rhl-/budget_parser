@@ -19,7 +19,7 @@ from urllib.error import HTTPError
 import polars as pl
 import pymupdf
 
-from . import book_errors, books as place_books, boundaries, comptroller, contracts, costs, council, county_pdf, crosscheck, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, scans, school_books, site, st3, staff, statements, steps, teacher_raises as teacher_table, verify, websites as directory
+from . import bond_budgets, book_errors, books as place_books, boundaries, comptroller, contracts, costs, council, county_pdf, crosscheck, enrollment, finder, headcount, model, municipal_pdf, objects, offered, opendata, places, prices, raises, report_cards, scans, school_books, site, st3, staff, statements, steps, teacher_raises as teacher_table, verify, websites as directory
 from .budget_pdf import Budget, read_budget
 from .checks import check
 from .fetch import Fetcher
@@ -773,6 +773,18 @@ def contract_ends(args) -> int:
     return 0
 
 
+def bond_budget_tables(args) -> int:
+    """Read adopted budgets and audited spending from the statements Yonkers gives bond buyers."""
+    before = pl.read_csv(args.out, infer_schema=False).to_dicts() if args.out.exists() else []
+    found, problems = bond_budgets.collect(finder.Browser(), {r["source"] for r in before})
+    rows = [{k: str(r[k]) for k in bond_budgets.COLUMNS} for r in before + found]
+    pl.DataFrame(rows, schema={k: pl.String for k in bond_budgets.COLUMNS}).sort("place", "posted", "source", maintain_order=True).write_csv(args.out)
+    for p in problems:
+        print(f"{p['source']}: {p['problem']}")
+    print(f"{len({r['source'] for r in found})} new statements read, {len(rows)} figures on file")
+    return 0
+
+
 def contract_raises(args) -> int:
     """List the pay raises in every posted contract that can be opened."""
     listed = list(csv.DictReader((args.out / "found.csv").open()))
@@ -1013,6 +1025,9 @@ def main() -> int:
     p.add_argument("--data", type=Path, default=Path("data"))
     p.add_argument("--out", type=Path, default=Path("data/contracts"))
     p.set_defaults(run=contract_ends)
+    p = commands.add_parser("bond-budgets", help="read adopted budgets and audited spending from bond statements")
+    p.add_argument("--out", type=Path, default=Path("data/bond_budgets.csv"))
+    p.set_defaults(run=bond_budget_tables)
     p = commands.add_parser("raises", help="list the pay raises in the posted contracts")
     p.add_argument("--pages", type=Path, default=Path("reference/contract_pages.csv"))
     p.add_argument("--out", type=Path, default=Path("data/contracts"))

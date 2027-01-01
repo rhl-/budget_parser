@@ -104,6 +104,8 @@ jobs:
         continue-on-error: true  # the budget documents do not depend on it
       - run: python -m westchester_budgets contract-ends
         continue-on-error: true  # the budget documents do not depend on it
+      - run: python -m westchester_budgets bond-budgets
+        continue-on-error: true  # the budget documents do not depend on it
       - name: Read the raises in the posted contracts
         run: |
           python -m westchester_budgets raises

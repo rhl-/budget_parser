@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from westchester_budgets import overspending
+from westchester_budgets import bond_budgets, overspending
 from westchester_budgets.model import Model, Period
 from westchester_budgets.overspending import ASIDE, MOVES, PROGRAMS, Overspending, compare
 
@@ -89,3 +89,42 @@ def test_the_published_table_has_every_comparison(built, made):
         rows = list(csv.DictReader(handle))
     assert {r["government"] for r in rows} == {g for g in made.model.governments if not made.page(g)["why"]}
     assert all(abs(int(r["spent"]) - int(r["adopted_budget"]) - int(r["over_budget"])) <= 1 for r in rows)
+
+
+TABLE = """City General Fund
+Summary of Operations and Changes in Fund Balance(1)
+(000's Omitted)
+   Adopted   Adopted   Actual   Actual
+   Budget   Budget   (Unaudited)   (Audited)
+   FY24-25   FY23-24   FY22-23   FY21-22
+Expenditures:
+  General Government Support   $ 50   $ 40   30   20
+  Public Safety   50   40   30   20
+  Transportation   -   1   1   1
+  Culture and Recreation   1   1   1   1
+  Home and Community Services   1   1   1   1
+  Employee Benefits (3)   10   10   10   {benefits}
+  Debt Service   5   5   5   5
+Total Expenditures   117   98   78   58
+"""
+
+
+def test_a_bond_statement_gives_adopted_and_audited_years_only():
+    found = bond_budgets.table(TABLE.format(benefits=10))
+    assert [(c["year"], c["basis"], c["total"]) for c in found] == [(2025, "adopted", 117_000), (2024, "adopted", 98_000), (2022, "actual", 58_000)]
+    assert found[0]["lines"]["Employee Benefits"] == 10_000 and found[0]["lines"]["Transportation"] == 0
+
+
+def test_a_bond_statement_year_that_does_not_add_up_is_left_out():
+    assert [c["year"] for c in bond_budgets.table(TABLE.format(benefits=90))] == [2025, 2024]
+
+
+def test_the_school_table_in_a_bond_statement_is_not_the_citys():
+    assert bond_budgets.table(TABLE.format(benefits=10).replace("City General Fund", "BOARD OF EDUCATION – GENERAL FUND")) == []
+
+
+def test_yonkers_bond_statements_agree_with_its_reports_to_the_state(made):
+    for period, _, spent in made.years("city-of-yonkers"):
+        reported = made.spent["city-of-yonkers", f"{period.end:%Y-%m}"]
+        assert spent["Employee benefits"] == pytest.approx(reported["Employee benefits"], abs=1000), period
+        assert spent["Public safety"] == pytest.approx(reported["Public safety"], rel=0.02), period

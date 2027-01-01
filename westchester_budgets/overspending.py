@@ -14,9 +14,11 @@ from __future__ import annotations
 import csv
 import re
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 from statistics import median
 
+from . import bond_budgets
 from .model import Model, Period, read_csv
 from .municipal_pdf import general_fund
 from .words import listing
@@ -31,6 +33,7 @@ NOTICED = 0.005  # a heading is named on a page only if it runs over by this sha
 
 MOVES, ASIDE = "Debt payments and transfers to other funds", "Set aside, or not given to a department"
 PROGRAMS = "Recreation, libraries, health and community programs"
+BOND = {"General Government Support": "General government", "Transportation": "Roads and transportation", "Debt Service": MOVES}  # other names stay as printed
 MUNICIPAL = (("199", ASIDE), ("1", "General government"), ("3", "Public safety"), ("5", "Roads and transportation"), ("81", "Sanitation"), ("83", "Water and utilities"),
              ("90", "Employee benefits"), ("9999", ASIDE), ("9", MOVES), ("", ASIDE))
 SCHOOL = (("2110", "Classroom teaching"), ("2250", "Special education"), ("2", "Other instruction and student services"), ("1", "Administration, buildings and security"),
@@ -94,7 +97,7 @@ def compare(years: list[tuple[Period, Counter, Counter]]) -> dict:
     joined = []
     small = tuple(sorted(n for n in {n for p in sides for s in p for n in s} - {MOVES, ASIDE, PROGRAMS}
                          if all(s[n] <= SMALL * sum(plan.values()) for plan, spent in sides for s in (plan, spent))))
-    if small:
+    if len(small) > 1:
         _rename(sides, small, "Other")
     while pair := _pair(sides):
         new = "; ".join([pair[0], pair[1][:1].lower() + pair[1][1:]])
@@ -141,6 +144,7 @@ class Overspending:
         self.spent = defaultdict(Counter)  # (place, last month of the year): dollars by heading
         for r in read_csv(data / "general_fund.csv"):
             self.spent[r["place"], r["ends"][:7]][municipal(r["function"], r["object"])] += float(r["amount"])
+        self.bonds = bond_budgets.settled(read_csv(data / "bond_budgets.csv"))
         self.reported = defaultdict(list)
         for place, ends in sorted(self.spent):
             self.reported[place].append(ends)
@@ -163,7 +167,21 @@ class Overspending:
             spent = self.spent.get((place, f"{period.end:%Y-%m}"))
             if period in wanted and spent:
                 out.append((period, self._book(path), spent))
-        return sorted(out, key=lambda y: y[0])
+        return sorted(out, key=lambda y: y[0]) or [(period, *(self._bond(rows) for rows in sides)) for period, *sides in self.statements(place)]
+
+    def statements(self, place: str) -> list[tuple[Period, list[dict], list[dict]]]:
+        """Years whose adopted budget and audited spending are both printed in statements to bond buyers."""
+        ends = self.model.governments[place].year_ends
+        return [(Period.ending(year, ends), rows, self.bonds[where, year, "actual"]) for (where, year, basis), rows in sorted(self.bonds.items())
+                if (where, basis) == (place, "adopted") and (where, year, "actual") in self.bonds]
+
+    @staticmethod
+    def _bond(rows: list[dict]) -> Counter:
+        side = Counter()
+        for r in rows:
+            name = r["category"]
+            side[BOND.get(name, name.capitalize())] += float(r["amount"])
+        return side
 
     @staticmethod
     def _book(path: Path) -> Counter:
@@ -199,8 +217,12 @@ class Overspending:
             held = {c["end"]: c for c in row["years"]}
             row["slots"] = [held.get(y) for y in slots]
         ends = {p.end.year for p in periods}
+        bonds = [] if self.model.adopted(place) else self.statements(place)
+        papers = dict.fromkeys((rows[0]["posted"], rows[0]["source"], int(rows[0]["page"])) for _, *sides in bonds for rows in sides)
+        misprints = [{"year": p.fy, "by": abs(sum(float(r["amount"]) for r in plan) - float(plan[0]["printed_total"]))} for p, plan, _ in bonds]
         return {"why": "", **found, "first": periods[0], "last": periods[-1], "zero": most * scale, "heads": [{"year": p.fy, "end": p.end.year, "spent": [round(r["years"][i]["spent"]) for r in found["rows"]]} for i, p in enumerate(periods)],
-                "books": list(dict.fromkeys(s.source.removesuffix(" budget book") for s in self.model.adopted(place) if s.period in periods)), "missing": [Period.ending(y, periods[-1].end.month).fy for y in range(min(ends), max(ends)) if y not in ends], "school": g.kind == "school"}
+                "books": list(dict.fromkeys(s.source.removesuffix(" budget book") for s in self.model.adopted(place) if s.period in periods)), "missing": [Period.ending(y, periods[-1].end.month).fy for y in range(min(ends), max(ends)) if y not in ends], "school": g.kind == "school",
+                "bonds": [(f"{date.fromisoformat(posted):%B} {int(posted[8:])}, {posted[:4]}", link, number) for posted, link, number in sorted(papers)], "misprints": [m for m in misprints if m["by"] > 2000]}  # the lines are rounded to thousands
 
     def everyone(self) -> list[dict]:
         """One line for each government with a comparison, by kind, for the county's page."""
