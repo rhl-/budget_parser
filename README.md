@@ -87,6 +87,10 @@ is usually one cost filed under two headings; where it happens in one year, the 
 their limits are at the top of the file. The results are published as `data/overspending.csv`. The county is left out because its
 book and its state report group costs differently.
 
+Yonkers' own website refuses programs. `python -m westchester_budgets bond-budgets` reads its adopted budgets and audited spending
+from the official statements it gives bond buyers, into `data/bond_budgets.csv`, with the page of each. A year is left out
+if its lines do not add up to the printed total. Nothing is read for Rye, whose statements print budgets but no matching spending.
+
 ## The data model
 
 The files in `data/` keep each source as its agency publishes it. `model.py` turns them into one
