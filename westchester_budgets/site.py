@@ -21,6 +21,7 @@ from .words import listing, money, moved, percent, short
 from .municipal_pdf import general_fund
 from .places import slug
 from .school_books import year_columns
+from .overspending import OVER, Overspending
 from .rollover import AID_SURGE, Rollover
 
 HERE = Path(__file__).parent
@@ -582,6 +583,10 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
     trends = Trends(data, model, prices.load(data / "prices.csv"))
     rollover = Rollover(data, data.parent / "reference", prices.load(data / "prices.csv"))
     rollover.export(out / "data" / "rollover.csv")
+    overspending = Overspending(data, model)
+    overspending.export(out / "data" / "overspending.csv")
+    books = {(r["place"], r["budget_year"]): r["copy"] for r in municipal if r["verified"]}
+    env.globals["over_limit"] = OVER
     env.globals["rollover_test"] = {"stated": rollover.stated_test(), "spending": rollover.spending_test(), "surge": f"{Period.ending(min(AID_SURGE), 6).fy} to {Period.ending(max(AID_SURGE), 6).fy}", "municipal": rollover.municipal_test()}
     pages = {}
     for slug_, place in places.items():
@@ -634,6 +639,11 @@ def build(data: Path, manifest: Path, out: Path, pdf_base: str | None = None) ->
         }
         page["rollover"] = (rollover.school_page if is_school else rollover.municipal_page)(slug_)
         page["trends"] = (trends.school if is_school else trends.municipality)(slug_, page["actual"], page["revenue"])
+        page["over"] = overspending.page(slug_)
+        if not page["over"]["why"]:
+            links = books | {(slug_, d["budget_year"]): d["url"] for d in docs}
+            page["over"]["links"] = [(y, links[slug_, y]) for y in page["over"]["books"]]
+        page["overs"] = overspending.everyone() if place is county else None
         pages[slug_] = page
         (out / env.globals["url"](slug_)).write_text(env.get_template("place.html").render(page=page))
 

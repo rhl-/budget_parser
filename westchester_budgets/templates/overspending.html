@@ -1,0 +1,55 @@
+{# Adopted budgets against actual spending, by category and year. Bars above the line are over budget. #}
+{% macro over_by(c) %}{{ c.over | abs | money }} {{ "over" if c.over >= 0 else "under" }}{% if c.percent is not none %} ({{ "%.1f" | format(c.percent | abs) }}%){% endif %}{% endmacro %}
+{% macro cells(years) %}{% for c in years %}<td class="n{{ " past" if c.counts }}">{{ c.over | short(true) }}{{ "*" if c.moved }}<small>{{ c.spent | short }} of {{ c.budget | short }}</small></td>{% endfor %}{% endmacro %}
+{% macro lowered(name) %}{{ name | uncap }}{% endmacro %}
+{% macro listed(rows) %}{% for r in rows %}{{ caller(r) }}{{ "; " if not loop.last }}{% endfor %}{% endmacro %}
+{% macro overspending_section(page) %}{% set o = page.over %}
+<section class="band" id="overspending">
+<h2>Spending over and under budget</h2>
+{% if o.why %}<p>There is no comparison here yet. {{ o.why }}</p>
+{% else %}{% set t = o.total %}{% set many = t.of > 1 %}
+<p>{% if many %}{{ page.title }} {{ "went" if t.times else "did not go" }} more than {{ over_limit }}% over {{ "the" if t.times else "its" }} adopted general fund budget in {% if t.times %}<strong>{{ t.times }} of {{ t.of }} years</strong>{% else %}any of {{ t.of }} years{% endif %} we can compare, from {{ o.first.fy }} to {{ o.last.fy }}.{% else %}We can compare one year so far, {{ o.last.fy }}.{% endif %} {% if t.last.moved %}We cannot give a total for {{ o.last.fy }}, because some costs seem to have moved between the general fund and other funds.{% else %}In {{ o.last.fy }} spending was <strong>{{ over_by(t.last) }}</strong>.{% endif %} This leaves out debt payments and transfers to other funds.</p>
+{% if o.newest %}<p>Furthest over budget in {{ o.last.fy }}: {% call(r) listed(o.newest) %}{{ lowered(r.name) }}, {{ over_by(r.last) }}{% endcall %}.</p>{% endif %}
+{% if many and t.of >= 3 and o.worst %}<p>Over budget in most years: {% call(r) listed(o.worst) %}{{ lowered(r.name) }}, in {{ r.times }} of {{ r.of }} years{% endcall %}.</p>{% endif %}
+<p class="keys"><span class="key over-key">Spent more than budgeted</span><span class="key bar-key">Spent less</span>{% if o.rows | selectattr("any_moved") | list %}<span class="key moved-key">Probably filed under another heading, not counted</span>{% endif %}</p>
+<div class="overs">
+{% for r in o.rows %}
+<div><h3>{{ r.name }}</h3>
+<p class="note">{% if r.name.startswith("Set aside") %}Meant to be spent under other headings{% elif r.apart %}Not counted in the totals above{% elif many %}Over in {{ r.times }} of {{ r.of }} years. {{ o.last.fy }}: {{ "not counted" if r.last.moved else over_by(r.last) }}{% else %}{{ over_by(r.last) | capitalize_first }}{% endif %}</p>
+<div class="columns" style="max-width:{{ r.slots | length * 36 }}px" role="img" aria-label="{{ r.name }}, by year. The table below has every figure."><hr style="top:{{ "%.2f" | format(o.zero) }}%">{% for c in r.slots %}<span{% if c %} title="{{ c.year }}: {{ over_by(c) }}"><b class="{{ "moved" if c.moved else "over" if c.over > 0 else "under" }}" style="top:{{ "%.2f" | format(c.top) }}%;height:{{ "%.2f" | format(c.height) }}%"></b{% endif %}></span>{% endfor %}</div>
+<p class="ends" style="max-width:{{ r.slots | length * 36 }}px"><span>{{ o.first.fy }}</span>{% if many %}<span>{{ o.last.fy }}</span>{% endif %}</p></div>
+{% endfor %}
+</div>
+<p class="note">All charts here share one scale, in dollars.{% if o.missing %} There are no bars for {{ o.missing | join(", ") }}, because we do not have both the budget and the spending.{% endif %}</p>
+<details><summary>Every figure: amount over or under, with spending and budget</summary>
+<div class="wide" tabindex="0" role="region" aria-label="Table: spending over and under budget">
+<table>
+<thead><tr><th>Category</th>{% for h in o.heads %}<th class="n" data-sum="{{ "general" if o.school else "generalfund" }}|{{ page.key }}|{{ h.end }}" data-amounts="{{ h.spent }}">{{ h.year }}</th>{% endfor %}</tr></thead>
+<tbody>{% for r in o.rows %}<tr><th scope="row">{{ r.name }}</th>{{ cells(r.years) }}</tr>
+{% endfor %}</tbody>
+<tfoot><tr><th scope="row">{{ t.name }}</th>{{ cells(t.years) }}</tr><tr><th scope="row">Whole general fund</th>{{ cells(o.whole) }}</tr></tfoot>
+</table></div></details>
+<p class="note">The budget is the one adopted before each year began{% if o.school %}, as printed in the district's budget books, in some years a later year's book{% endif %}. Changes made during the year are not in it, so spending from a grant or a transfer approved later also shows as over budget. A category counts as over when it is more than {{ over_limit }}% above its budget. Both sides are the general fund only, from {{ o.first.dates }}{% if many %} up to {{ o.last.dates }}{% endif %}.</p>
+<p class="note">Debt payments and transfers are kept apart because moving surplus money into a building fund is not overspending.{% if o.joined %} Categories joined by a semicolon are shown together because the budget and the report to the state seem to put the same costs under different headings.{% endif %}{% if o.rows | selectattr("any_moved") | list %} An asterisk marks a year when a category missed its budget by more than half while another missed by a similar amount the other way, which usually means costs were filed under another heading.{% endif %} A gap in one category can still be a difference in bookkeeping.{% if page.book_errors %} <a href="#book-errors">Some figures printed in the budget books do not agree.</a>{% endif %}</p>
+<p class="note cite">Sources: {% for year, link in o.links %}<a href="{{ link }}">{{ year | fy }} budget</a>{{ ", " }}{% endfor %}<a href="{{ sources.accounts[1] if o.school else sources.detailed[1] }}">{{ sources.accounts[0] if o.school else sources.detailed[0] }}</a>.</p>
+{% endif %}
+</section>
+{% endmacro %}
+{% macro overspending_everywhere(page) %}
+<section class="band" id="overspending">
+<h2>Who spends more than budgeted</h2>
+<p>Actual general fund spending against the budget adopted before each year began, for every government where we have both. It leaves out debt payments and transfers to other funds. Choose a name to see each category, year by year.</p>
+{% for g in page.overs %}
+<details class="group"{{ " open" if loop.first }}><summary>{{ g.title }} ({{ g.rows | length }} compared)</summary>
+{% if g.rows %}<table>
+<thead><tr><th>Name</th><th class="n">Years over budget</th><th class="n">Newest year</th><th class="opt">Over in most years</th></tr></thead>
+<tbody>{% for r in g.rows %}<tr><th scope="row"><a href="{{ url(r.place) }}#overspending">{{ r.title }}</a><small>{{ r.first.fy }}{% if r.total.of > 1 %} to {{ r.last.fy }}{% endif %}</small></th><td class="n">{{ r.total.times }} of {{ r.total.of }}</td><td class="n">{% if r.total.last.moved %}Unclear{% else %}{{ r.total.last.over | short(true) }}<small>{{ "%+.1f%%" | format(r.total.last.percent) }}</small>{% endif %}</td><td class="opt">{% if r.total.of < 3 %}Too few years{% else %}{% for w in r.worst %}{{ w.name if loop.first else lowered(w.name) }} ({{ w.times }} of {{ w.of }}){{ ", " if not loop.last }}{% else %}None{% endfor %}{% endif %}</td></tr>
+{% endfor %}</tbody>
+</table>{% endif %}
+{% if g.without %}<p class="note">No comparison yet: {{ g.without | join(", ") }}. We need both an adopted budget we can read and a report of actual spending for the same year.</p>{% endif %}
+</details>
+{% endfor %}
+<p class="note">A year counts as over when spending was more than {{ over_limit }}% above the adopted budget. The county government is not in the list: {{ page.over.why | uncap }}</p>
+<p class="note cite">Sources: the adopted budgets linked on each page, <a href="{{ sources.detailed[1] }}">{{ sources.detailed[0] }}</a>, and <a href="{{ sources.accounts[1] }}">{{ sources.accounts[0] }}</a>.</p>
+</section>
+{% endmacro %}

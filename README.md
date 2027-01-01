@@ -32,6 +32,7 @@ pytest
 | `prices.csv` | Consumer price index for the New York area by month, from the Bureau of Labor Statistics |
 | `steps.csv` | What yearly pay steps add to teachers' pay in each New York district if nobody leaves, worked out from pay by years of experience, 2016-17 on | State Education Department, Personnel Master File |
 | `municipal_costs.csv` | What each city, town and village spends on pay, benefits, debt and purchases, 2016 on | State Comptroller, detailed files |
+| `general_fund.csv` | What each city, town and village spent from its general fund, by state function code and first digit of the object, 2011 on | State Comptroller, detailed files |
 | `towns.csv` | Whether each town has land outside its villages | County boundary maps |
 | `village_districts.csv` | School districts serving each village, by share of the village's area | County boundary maps |
 | `accounts/statewide.csv` | School general fund spending of every New York district by what it pays for, 2012 on | State Education Department, ST-3 |
@@ -76,6 +77,15 @@ district's last raise is used if it was above the middle one.
 The newest year is the budget still ahead. Its levy limit and state aid are not filed yet, so `next_gap` moves this year's money
 by the cap and by what limits and aid have usually brought beyond it. A rate the state has only given a range for has `low` and
 `high` in `pensions.csv`. When the filings appear in the state's file, the year switches to the filed limit by itself.
+
+## Spending against budget
+
+`overspending.py` compares each adopted general fund budget with what was spent, by category and year: cities, towns and
+villages against `general_fund.csv`, schools against `accounts/spending.csv`. Debt payments and transfers between funds are kept
+out of the totals. Two categories that miss in opposite directions by similar amounts in most years are joined, because that
+is usually one cost filed under two headings; where it happens in one year, the year is marked and not counted. The rules and
+their limits are at the top of the file. The results are published as `data/overspending.csv`. The county is left out because its
+book and its state report group costs differently.
 
 ## The data model
 

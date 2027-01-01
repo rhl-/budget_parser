@@ -2,6 +2,7 @@
 {% from "tax.html" import tax_section with context %}
 {% from "trends.html" import trends_section %}
 {% from "rollover.html" import rollover_section with context %}
+{% from "overspending.html" import overspending_section, overspending_everywhere with context %}
 {% block title %}{{ page.title }}{% if not page.is_county %} | Westchester Budgets{% else %} budgets{% endif %}{% endblock %}
 {% block description %}Taxes, spending and budgets for {{ page.title }}, from public records.{% endblock %}
 {# A table with "changes" columns lists every earlier year in data-past, so a reader can pick the year to compare with. #}
@@ -187,6 +188,7 @@
 {{ spending_section(page) }}
 {% endif %}
 
+{{ overspending_everywhere(page) if page.is_county else overspending_section(page) }}
 <section class="band" id="history">
 {% set f = page.first %}{% set l = page.last %}
 {% set fy = "FY" ~ f.label %}{% set ly = "FY" ~ l.label %}

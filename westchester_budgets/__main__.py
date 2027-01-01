@@ -589,15 +589,18 @@ def municipal_costs(args) -> int:
     """Load what every city, town and village spends on pay, benefits and purchases, from the comptroller's detailed files."""
     fetcher = Fetcher(args.raw)
     listing = {r["muni_code"]: r["place"] for r in pl.read_csv(args.out / "places.csv", infer_schema=False).to_dicts() if r["muni_code"]}
-    rows = []
+    rows, general = [], []
     for kind in objects.KINDS:
         path, _ = fetcher.get(f"detailed/{kind}.zip", objects.URL, objects.request(kind))
         rows += objects.read(path, listing)
+        general += objects.general_fund(path, listing)
     table = pl.DataFrame(rows).select(objects.COLUMNS).sort("place", "year", "part")
-    target = args.out / "municipal_costs.csv"
-    if target.exists() and len(table) < 0.95 * len(pl.read_csv(target)):
-        raise ValueError(f"only {len(table)} rows, fewer than are on file")
-    table.write_csv(target)
+    accounts = pl.DataFrame(general).select(objects.GENERAL).sort("place", "year", "function", "object")
+    for target, new in ((args.out / "municipal_costs.csv", table), (args.out / "general_fund.csv", accounts)):
+        if target.exists() and len(new) < 0.95 * len(pl.read_csv(target, infer_schema=False)):
+            raise ValueError(f"{target.name}: only {len(new)} rows, fewer than are on file")
+    table.write_csv(args.out / "municipal_costs.csv")
+    accounts.write_csv(args.out / "general_fund.csv")
     fetcher.write_sources(args.out / "municipal_costs_sources.json")
     print(f"municipal costs: {len(table):,} rows, {table['year'].min()} to {table['year'].max()}")
     return 0
